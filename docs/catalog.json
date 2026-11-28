@@ -6,6 +6,1015 @@
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-11-29",
+      "example": false,
+      "notes": "正式五筆。主管道：CXR Energy 為新聞；ButiShield、Plenibiotic、HairAGE Vitae 為展覽；Humiome Post LB 為產業報導。未收未確認安全性項目：S-腺苷甲硫胺酸（Adonat 的成分，id 16558）、心葉青牛膽（AuraFen 的成分，Tinospora cordifolia，id 16363）、神經醯胺純化物（Ceramosides 對到的類別，id 16538）、印度小檗（Novaberin 的成分，Berberis aristata，id 16080）、阿勃勒果實與葉（CaFi 的來源，Cassia fistula，id 16685）、橙皮苷純化物（DiosVein Forte 含的 hesperidin，id 16545）。BilVora 官網只寫 wood apple、沒有拉丁學名；木橘 Aegle marmelos 果實（id 16467）是未確認分類，學名沒分開前整筆不收。香料丁酸不是丁酸鈣。綠咖啡萃取物與苦橙不是微囊咖啡因。酪蛋白不是副乾酪乳桿菌。K-1 不是 Plenibiotic 的原廠代理。AdareBiome 的 Lactobacillus LB 頁沒有寫 Humiome。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2026-11-18 的運動營養新聞進入 Zeus 專頁與 NXT 目錄。同一則新聞裡的 CreaStab 是肌酸，沒有併進這一筆。綠咖啡萃取物與苦橙也沒有併進添加物的咖啡因列。",
+            "scoutDate": "2026-11-29"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "NutraIngredients 2026-11-18：CXR Energy 用多層包覆做出比一般咖啡因更緩的釋放，並寫適合持續能量與耐力取向的產品。同一篇引述公司：目前證據是安定性、溶解度與釋放的實驗室評估，沒有完成的人體試驗，也不把技術結果當成臨床功效。",
+              "NXT Ingredients 的 CXR 頁：體外溶出比一般 99% 咖啡因慢。頁上另有持續能量、警覺、運動表現等句子，沒有給試驗人數。"
+            ],
+            "dosageNote": "60% 是供應商新聞寫的咖啡因含量，不是平台上限。添加物上限是飲料中咖啡因總量 320 mg/kg，而且限作調味劑。沒有把 NXT 頁的 50mg 當成臨床劑量。",
+            "suggestedDosage": "這次打開的新聞與 Zeus 專頁沒有寫每日毫克。規格是 60% 咖啡因。NXT 目錄在同一區塊出現 50mg 與 25Kg，沒有寫哪一個是每日建議量。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "cxr-energy",
+          "images": [
+            {
+              "caption": "Zeus Hygia 原料專頁載入的 CXR 標誌，不是粉末照片。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://zeushygia.com/wp-content/uploads/2025/11/CXR-logo.jpg"
+            }
+          ],
+          "literature": {
+            "note": "公司在 2026-11-18 新聞明白說沒有完成的人體試驗。NXT 頁的溶出比較是體外技術描述，沒有期刊出處。這次沒有把實驗室釋放寫成臨床。",
+            "refs": [],
+            "status": "no"
+          },
+          "names": {
+            "commonEn": "microencapsulated caffeine",
+            "commonZh": "微囊化咖啡因",
+            "scientific": "不適用植物學名。成分是咖啡因。NutraIngredients 2026-11-18 寫多層包覆、標準化 60% 咖啡因。NXT 目錄寫 bioactive 為 caffeine anhydrous。不是綠咖啡種子萃取，也不是苦橙。",
+            "trade": "CXR Energy（Zeus Hygia 的緩釋咖啡因商品名；官網專頁圖檔名是 CXR-logo）"
+          },
+          "patent": {
+            "note": "2026-11-29 以 CXR Energy、Zeus Hygia、microencapsulated caffeine 查公開專利頁，沒有對到標題寫這個商品名的專利。官網計數器寫 Patents 1+，同一列還有 Customers 1+，看起來是版面數字，不當成專利件數。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-11-29",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "Zeus Hygia addresses evolving demands in creatine, energy-focused sports nutrition",
+              "url": "https://www.nutraingredients.com/Article/2026/11/18/zeus-hygia-addresses-evolving-demands-in-creatine-energy-focused-sports-nutrition/",
+              "whatItContributes": "2026-11-18：商品名、60% 咖啡因、多層包覆，以及公司聲明沒有人體臨床。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "supplier_site",
+              "publisher": "Zeus Hygia",
+              "title": "Specialty Nutraceutical Ingredients",
+              "url": "https://zeushygia.com/specialty-ingredients/",
+              "whatItContributes": "官網專頁有 Micro Encapsulated Caffeine，並載入 CXR-logo.jpg。頁上沒有寫每日毫克。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "other",
+              "publisher": "NXT Ingredients",
+              "title": "CXR Energy by Zeus Hygia",
+              "url": "https://nxtingredients.com/specialty-ingredient/cxr-energy-by-zeus-hygia/",
+              "whatItContributes": "美國目錄頁寫 60% 與體外溶出比 99% 咖啡因慢。聯絡信箱是 zeususa@zeushygia.com，地址在佛羅里達。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-11-29 以 CXR Energy、CXR、Zeus Hygia、微囊化咖啡因、緩釋咖啡因、encapsulated caffeine，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Zeus 官方聯絡頁、專頁與 NXT Ingredients 的 CXR 頁。聯絡頁只有印度海德拉巴與美國佛羅里達辦公室。LinkedIn 貼文寫東歐由 Brenntag 獨家經銷，以及 SupplySide 攤位在 CK Ingredients，沒有台灣公司。site:com.tw 複查命中的 ZEUS 是 BURGES 的頭皮精華，成分寫咖啡因與 PROCAPIL，不是這支原料。查核日 2026-11-29。",
+            "supplierCountry": "印度",
+            "supplierName": "Zeus Hygia LifeSciences",
+            "taiwanPartyName": "本次查無台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "CXR 在原料和添加物都是 0 筆。添加物「咖啡因」有 1 筆，類別調味劑，可用於飲料，以食品中咖啡因總量計 320 mg/kg 以下，並限作調味劑。原料關鍵字「咖啡因」2 筆是苦橙與綠咖啡萃取物，不是這支微囊。調味劑列名不是能量補充品的每日劑量核准。",
+            "lookupDate": "2026-11-29",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-11-29 連線 consumer.fda.gov.tw 的添加物列表與原料平臺出現 curl exit 35，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-28 06:19，添加物欄位已收錄調味劑咖啡因的範圍與限制。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "CXR",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "咖啡因",
+                "matchedName": "苦橙；綠咖啡萃取物",
+                "note": "命中是因為備註寫到咖啡因，不是微囊咖啡因這一列。",
+                "restrictionNote": "id 16893 苦橙果實，辛弗林每日 20 mg，且不得與含咖啡因物質放在同一食品。id 17278 綠咖啡萃取物，每日 400 mg；咖啡因 0.05% 以下者每日 1500 mg。兩筆都不是未確認分類。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "caffeine",
+                "matchedName": "",
+                "note": "英文在原料 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "咖啡因",
+                "matchedName": "咖啡因",
+                "note": "這一筆是化合物，不是 CXR 的 60% 規格。",
+                "restrictionNote": "類別(十一)調味劑。外文名 Caffeine。可用於飲料，用量以食品中咖啡因總含量計 320 mg/kg 以下。使用限制：限作調味劑使用。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "caffeine",
+                "matchedName": "咖啡因",
+                "note": "英文命中調味劑。",
+                "restrictionNote": "與中文「咖啡因」同一筆。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "CXR",
+                "matchedName": "",
+                "note": "商品名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "咖啡因",
+                "matchedName": "",
+                "note": "助手更新歷程（2026-11-01 至 2026-11-28）的新增與變更文字沒有咖啡因或 CXR。資料時間戳 2026-11-28 06:19。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_additive"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 NutraIngredients 2026-10-14 的 SupplySide Global 攤位預告進入 Kemin 產品頁、NCT06397482 與 US9867809B2。酪酸菌與 γ-胺基丁酸沒有併進這一筆。日本獨家銷售沒有寫成台灣代理。",
+            "scoutDate": "2026-11-29"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Kemin 產品頁：低氣味的丁酸來源，丁酸高於 35%，並寫腸壁與腸道環境。頁首聲明這些句子沒有經美國 FDA 評估，而且部分句子只限美國，除非網站另有說明。",
+              "NutraIngredients 的試驗摘要：單臂、20 名有輕微腸胃症狀的成人，每日 600 mg（丁酸至少 210 mg），6 週。寫消化不良等分數下降，並寫沒有嚴重不良事件。這不是安慰劑對照。"
+            ],
+            "dosageNote": "600 mg 是這次單臂試驗的每日膠囊量，不是平台上限。丁酸鈣這次沒有列名。香料丁酸的「視需要適量」不能套到這個膠囊。",
+            "suggestedDosage": "ClinicalTrials.gov NCT06397482：每日一顆 600 mg，空腹，至少在第一餐前 30 分鐘；膠囊含丁酸至少 35%。龍泉堂轉述同一次試驗為 600 mg／日、相當於丁酸 210 mg、42 天。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "butishield",
+          "images": [
+            {
+              "caption": "ButiShield 產品頁這次載入的 Kemin 標誌，不是粉末照片。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.kemin.com/content/dam/kemin/corporate/ki/company/image/logos/Kemin-Logo-Full-Color.jpg"
+            }
+          ],
+          "literature": {
+            "note": "人體資料這次看到的是試驗登錄與 2025 年 Probiota Americas 的會議摘要，不是安慰劑對照的期刊論文。證據等級仍標臨床，因為有人體攝取；沒有把它寫成隨機雙盲。",
+            "refs": [
+              {
+                "note": "Kemin Foods LC。單臂、20 人、2023-10-23 至 2024-01-24、狀態完成。每日 600 mg，丁酸至少 35%。",
+                "title": "NCT06397482 Effects of an Encapsulated Calcium Butyrate Dietary Supplement on Gut Health",
+                "url": "https://clinicaltrials.gov/study/NCT06397482"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "microencapsulated calcium butyrate",
+            "commonZh": "微囊化丁酸鈣",
+            "scientific": "不適用植物學名。成分是丁酸鈣。Kemin 產品頁寫丁酸高於 35%。龍泉堂頁寫一般名酪酸鈣，規格丁酸 35% 以上、鈣 7% 以上。不是酪酸菌 Clostridium butyricum，也不是 γ-胺基丁酸。",
+            "trade": "ButiShield（Kemin 的人用丁酸鈣商品名；技術名 MicroPEARLS）"
+          },
+          "patent": {
+            "note": "Kemin 2024-01-25 的腸道趨勢文把 US9867809B2 寫成噴霧冷凍技術的專利。專利頁的用途句子是飼料，沒有升格成人用商品專利。",
+            "refs": [
+              {
+                "note": "受讓人 Kemin Industries Inc。摘要寫動物食用的顆粒，活性包含丁酸金屬鹽。說明書把鈣列在可包覆的金屬鹽裡，較佳例是鋅鹽，並寫噴霧冷凍。標題與這次讀到的摘要沒有 ButiShield。讀取日 2026-11-29。",
+                "title": "US9867809B2 Encapsulated active ingredients for controlled enteric release",
+                "url": "https://patents.google.com/patent/US9867809B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-11-29",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "SupplySide Global 2026: What’s happening on the show floor",
+              "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+              "whatItContributes": "2026-10-14 展前稿：Kemin 攤位的 Gutopia 包含 ButiShield 微囊丁酸。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "supplier_site",
+              "publisher": "Kemin",
+              "title": "ButiShield",
+              "url": "https://www.kemin.com/na/en-us/markets/human-nutrition/products/butishield",
+              "whatItContributes": "商品名、丁酸高於 35%、MicroPEARLS，以及美國宣稱限制。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "other",
+              "publisher": "ClinicalTrials.gov",
+              "title": "NCT06397482",
+              "url": "https://clinicaltrials.gov/study/NCT06397482",
+              "whatItContributes": "600 mg、單臂、20 人、丁酸至少 35%。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US9867809B2",
+              "url": "https://patents.google.com/patent/US9867809B2/en",
+              "whatItContributes": "Kemin 的丁酸金屬鹽包覆專利。摘要寫的是動物。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "news",
+              "publisher": "PR Times",
+              "title": "龍泉堂 ButiShield 上市稿",
+              "url": "https://prtimes.jp/main/html/rd/p/000000028.000025145.html",
+              "whatItContributes": "2025-05-12：龍泉堂寫取得日本獨家銷售權。地址在東京。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-11-29 以 ButiShield、ブチシールド、MicroPEARLS、Kemin、丁酸鈣、酪酸鈣、calcium butyrate，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Kemin 北美與亞太產品頁、龍泉堂原料頁與 2025-05-12 新聞稿。龍泉堂寫自 Kemin 取得日本獨家銷售權，地址在東京，不是台灣公司。site:com.tw 複查沒有這個商品名。和聚登錄資料裡的 3-羥基-3-甲基丁酸鈣是另一個添加物，不是丁酸鈣。查核日 2026-11-29。",
+            "supplierCountry": "美國",
+            "supplierName": "Kemin Industries",
+            "taiwanPartyName": "本次查無台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "ButiShield、丁酸鈣與 butyrate 在原料分頁是 0 筆。關鍵字「丁酸」在原料只落到 γ-胺基丁酸。添加物「丁酸」有 8 筆，其中品名丁酸是香料、限用為香料，其餘是丁酸酯或其他丁酸鹽。香料丁酸不是這支微囊丁酸鈣，這次不把它寫成腸道原料已經列名。",
+            "lookupDate": "2026-11-29",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-11-29 連線 consumer.fda.gov.tw 的原料平臺與添加物列表出現 curl exit 35，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-28 06:19。香料丁酸沒有併進丁酸鈣。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "ButiShield",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "丁酸鈣",
+                "matchedName": "",
+                "note": "中文鹽名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "丁酸",
+                "matchedName": "γ-胺基丁酸",
+                "note": "因為「γ-胺基丁酸」含有丁酸兩個字。",
+                "restrictionNote": "id 17739。不是未確認分類。備註是發酵製取的 GABA 使用限制，不是丁酸鈣。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "butyric",
+                "matchedName": "酪酸菌；γ-胺基丁酸",
+                "note": "兩筆都不是丁酸鈣。",
+                "restrictionNote": "id 17501 酪酸菌，學名 Clostridium butyricum，部位菌體。id 17739 是 GABA。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "丁酸",
+                "matchedName": "丁酸（另有丁酸酯等）",
+                "note": "8 筆都不是微囊丁酸鈣。",
+                "restrictionNote": "品名「丁酸」、外文名 Butyric Acid 的那一筆是香料，各類食品視需要適量，限用為香料。同一次還有丁酸乙酯、丁酸丁酯，以及 3-羥基-3-甲基丁酸鈣、核黃素四丁酸酯。",
+                "resultCount": 8,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "butyric",
+                "matchedName": "丁酸",
+                "note": "英文只命中香料那一筆。",
+                "restrictionNote": "香料 Butyric Acid。限用為香料。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "ButiShield",
+                "matchedName": "",
+                "note": "商品名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "丁酸鈣",
+                "matchedName": "",
+                "note": "助手更新歷程（2026-11-01 至 2026-11-28）的新增與變更文字沒有丁酸鈣或 ButiShield。資料時間戳 2026-11-28 06:19。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 展前稿的 Concordix BeautyBiotic 進入 Kerry 消化健康頁、PMC6081609，以及呈定與荃新的台灣頁。K-1 沒有升格成 Plenibiotic 的原廠代理。酪蛋白沒有併進乳酸菌列。",
+            "scoutDate": "2026-11-29"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Kerry 消化健康頁：Plenibiotic 是稻米來源的熱處理後生元，並寫腸道臨床劑量 50 mg、皮膚 100 mg。這是供應商頁的劑量。",
+              "Bioscience of Microbiota, Food and Health 2018（PMC6081609）：熱殺菌 L. casei subsp. casei 327，每日 25 mg，約 5×10^10 個菌，2 週。排便次數與排便天數高於安慰劑。受試者是排便偏少的健康成人。",
+              "呈定頁把皮膚劑量寫成 100 mg，並引用 Kumagai 等 2017。這次沒有打開那篇，不另補百分比。"
+            ],
+            "dosageNote": "三份來源的毫克不一致，都留下。50 mg 與 100 mg 是 Kerry 與呈定頁的建議，不是平台上限。平台乳酸菌列沒有毫克上限，也沒有寫 327。",
+            "suggestedDosage": "Kerry 銷售頁：腸道 50 mg／日、皮膚 100 mg／日。2018 年排便試驗的每日劑量是 25 mg。2016 年皮膚試驗（PMC5510156）是每日 50 mg、約 1×10^11 個菌、8 週。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "plenibiotic",
+          "images": [
+            {
+              "caption": "Kerry 消化健康頁的圖片。該頁寫到 Plenibiotic，這張不是粉末近照。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://supplements.kerry.com/wp-content/uploads/2026/07/DigestiveHealth-ry.png"
+            }
+          ],
+          "literature": {
+            "note": "這篇是人體隨機雙盲試驗。Kerry 頁的 50 mg 與論文的 25 mg 不同，功效句以論文摘要的 25 mg 為準。",
+            "refs": [
+              {
+                "note": "Bioscience of Microbiota, Food and Health。DOI 10.12938/bmfh.17-025。每日 25 mg，2 週。材料由龜田製菓提供。",
+                "title": "Effects of heat-killed Lactobacillus casei subsp. casei 327 intake on defecation in healthy volunteers",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6081609/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "heat-killed rice-derived Lacticaseibacillus paracasei 327",
+            "commonZh": "稻米來源副乾酪乳桿菌 327（熱殺菌後生元）",
+            "scientific": "Kerry 現行頁寫 inanimate Lacticaseibacillus paracasei 327。2018 年論文寫 Lactobacillus casei subsp. casei 327，從糙米分離、熱殺菌。兩處菌名都留下。不是植物乳植桿菌 299v。",
+            "trade": "Plenibiotic（Kerry 的商品名。日本商業名 K-1。早期論文寫 Lactobacillus casei subsp. casei 327）"
+          },
+          "patent": {
+            "note": "呈定頁寫「專利後生元」。2026-11-29 以 Plenibiotic 與 Lactobacillus casei 327 查公開專利標題，沒有對到可核對請求項的號碼，所以不把「專利」兩個字填成已查到的專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-11-29",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "SupplySide Global 2026: What’s happening on the show floor",
+              "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+              "whatItContributes": "2026-10-14：Concordix 的 BeautyBiotic 概念把 Plenibiotic 與生物素放在一起。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "supplier_site",
+              "publisher": "Kerry",
+              "title": "Digestive Health",
+              "url": "https://supplements.kerry.com/proactive-health/digestive-health/",
+              "whatItContributes": "商品名、熱處理 Lacticaseibacillus paracasei 327，以及 50 mg 與 100 mg。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "paper",
+              "publisher": "Bioscience of Microbiota, Food and Health",
+              "title": "PMC6081609",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6081609/",
+              "whatItContributes": "每日 25 mg、2 週，以及排便次數的摘要。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "other",
+              "publisher": "呈定企業有限公司",
+              "title": "Plenibiotic 稻米來源後生元",
+              "url": "https://www.chending.com.tw/catalog-detail/plenibiotic/",
+              "whatItContributes": "台灣目錄列出商品名，並寫它屬於 Kerry。沒有寫獨家。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "other",
+              "publisher": "呈定企業有限公司",
+              "title": "呈定經銷品牌",
+              "url": "https://www.chending.com.tw/brand/",
+              "whatItContributes": "Kerry 那一列寫的是粉末油脂、MCT 油粉與芥花油粉。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "other",
+              "publisher": "台灣荃新",
+              "title": "植物性乳酸桿菌 K-1",
+              "url": "https://newin.com.tw/post/1417/",
+              "whatItContributes": "同菌株的 K-1 原料頁。沒有寫 Plenibiotic。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_distributor",
+            "relationshipNote": "2026-11-29 以 Plenibiotic、Kerry、副乾酪乳桿菌 327、Lacticaseibacillus paracasei 327、Lactobacillus casei 327、K-1、稻米後生元，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開呈定的產品頁、型錄、經銷品牌頁與關於頁，以及荃新的 K-1 文。呈定產品頁寫 Plenibiotic 是 Kerry 健康原料組合的成員，地址在台北市信義區。經銷品牌頁的「愛爾蘭 Kerry」後面寫粉末油脂、MCT 油粉、芥花油粉，沒有寫 Plenibiotic。關於頁自述代理 IFF、Firmenich、Haco，沒有把 Plenibiotic 寫成 Kerry 獨家。荃新寫菌株 Lactobacillus casei subsp. casei 327 與日本米菓廠的 K-1，沒有寫 Kerry。這些都是公司自己的頁，不是 Kerry 官網的夥伴名單。查核日 2026-11-29。",
+            "supplierCountry": "愛爾蘭",
+            "supplierName": "Kerry",
+            "taiwanPartyName": "呈定企業有限公司（目錄列出 Plenibiotic，並寫它屬於 Kerry。經銷品牌頁的 Kerry 列寫的是油脂，不是這支後生元）。台灣荃新另有同菌株 K-1 的原料頁，沒有寫 Plenibiotic。"
+          },
+          "tfda": {
+            "evidenceNotes": "Plenibiotic 在原料和添加物是 0 筆。副乾酪乳桿菌有列：id 17517 是 Lactobacillus paracasei，id 17721 含 Lacticaseibacillus paracasei subsp. paracasei，部位都是菌體，可供食品原料或加工使用，不是未確認分類。卡片沒有寫菌株 327 或熱殺菌。關鍵字 casei 的 7 筆還含酪蛋白，因為英文 casein 裡有 casei 這四個字母。",
+            "lookupDate": "2026-11-29",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-11-29 連線 consumer.fda.gov.tw 的 id 17517 詳細頁出現 curl exit 35，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-28 06:19，欄位含該官方詳細頁網址。酪蛋白沒有併進乳酸菌列。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Plenibiotic",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "paracasei",
+                "matchedName": "乳酸菌",
+                "note": "兩筆都沒有寫 327。",
+                "restrictionNote": "id 17517 學名 Lactobacillus paracasei。id 17721 學名 Lactobacillus paracasei subsp. paracasei, Lacticaseibacillus paracasei subsp. paracasei。部位菌體。備註皆為可供為食品原料或食品加工使用。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Lacticaseibacillus",
+                "matchedName": "乳酸菌",
+                "note": "新屬名有列，沒有菌株編號。",
+                "restrictionNote": "id 17506 含 Lacticaseibacillus casei。id 17507 是鼠李糖乳桿菌那一列。id 17721 是副乾酪乳桿菌亞種。",
+                "resultCount": 3,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "casei",
+                "matchedName": "乳酸菌（另含酪蛋白）",
+                "note": "酪蛋白不是這株菌。",
+                "restrictionNote": "乳酸菌列含 id 17506 的 Lactobacillus casei subsp. casei。同一次也落到酪蛋白、酪蛋白水解物、酪蛋白磷酸胜肽，因為英文 casein 含有 casei。",
+                "resultCount": 7,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Plenibiotic",
+                "matchedName": "",
+                "note": "商品名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "paracasei",
+                "matchedName": "",
+                "note": "菌名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "paracasei",
+                "matchedName": "",
+                "note": "助手更新歷程（2026-11-01 至 2026-11-28）的新增與變更文字沒有 paracasei 或 Plenibiotic。資料時間戳 2026-11-28 06:19。乳酸菌列已在這份資料裡。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Nutrition Insight 2026-11-03 的展後產業報導進入 dsm-firmenich 圖說、PMC4699271 與 NCT06937814。同一篇報導的 Novaberin 含印度小檗，那一筆是未確認分類，沒有收進本日。綠茵的 AdareBiome 與宸品的 Humiome 沒有併成同一份代理。",
+            "scoutDate": "2026-11-29"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Nutrition Insight 2026-11-03：展場引述 dsm-firmenich 人員，Humiome Post LB 有超過 41 項臨床試驗，並說它幫助腸壁完整與菌群多樣性。這是報導裡的公司說法，不是這次讀到的論文人數。",
+              "公司圖說：兩株熱穩定後生元加發酵培養基，粉末每克 600 億個失活菌，建議每日 340 mg。",
+              "2016 年綜述：同一組 CNCM 編號的熱處理培養，在藥品 Lactéol 是 100 億個菌加 160 mg 培養基。其中厄瓜多的嬰兒試驗寫腹瀉比安慰劑少約 1 天。那是藥品劑型，不是 340 mg 粉末。"
+            ],
+            "dosageNote": "340 mg、170 mg 與藥品的 100 億個菌不是同一份文件的劑量，都留下。平台乳酸菌列沒有毫克上限。列名不是這支混合物或藥品劑量的核准。",
+            "suggestedDosage": "公司圖說與軟糖資料：340 mg／日，並寫約 200 億個失活菌。NCT06937814 的招募試驗是 170 mg／日、8 週，還沒有結果。2016 年綜述的藥品膠囊是 100 億個菌加 160 mg 培養基。"
+          },
+          "evidenceLevels": [
+            "cell",
+            "clinical"
+          ],
+          "example": false,
+          "id": "humiome-post-lb",
+          "images": [
+            {
+              "caption": "dsm-firmenich 後生元頁的頁面縮圖，不是 Humiome 粉末近照。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.dsm-firmenich.com/en/businesses/health-nutrition-care/products/biotics/postbiotics.thumb.800.480.png"
+            }
+          ],
+          "literature": {
+            "note": "臨床數字來自藥品 Lactéol 的舊試驗，不是 Humiome 這個商品名的 340 mg 粉末。證據等級同時標細胞與臨床。NCT06937814 仍在招募，沒有結果可引用。",
+            "refs": [
+              {
+                "note": "Therapeutic Advances in Gastroenterology，2016。DOI 10.1177/1756283X15602831。寫明 CNCM I-2998 與 CNCM I-4831，並整理細胞試驗與腹瀉臨床。",
+                "title": "A gastrointestinal anti-infectious biotherapeutic agent: the heat-treated Lactobacillus LB",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4699271/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "heat-treated Limosilactobacillus fermentum and Lactobacillus delbrueckii postbiotic",
+            "commonZh": "熱處理發酵乳桿菌與德氏乳桿菌組合（後生元）",
+            "scientific": "dsm-firmenich 圖說寫 L. fermentum（CNCM I-2998）與 L. delbrueckii（CNCM I-4831）。2016 年 Therapeutic Advances 綜述把同一組編號寫成 L. fermentum LB-f 與 L. delbrueckii LB-d，比例 95:5，並沿用舊名 L. acidophilus LB。ClinicalTrials.gov NCT07471659 有一處把兩株都寫成 CNCM I-4831，與圖說不一致，都留下。",
+            "trade": "Humiome Post LB（dsm-firmenich 的商品名。舊文獻寫 Lactobacillus acidophilus LB、Lactobacillus LB，藥品名 Lactéol）"
+          },
+          "patent": {
+            "note": "EP1608737A1 寫的是 L. fermentum LB-f（CNCM I-2998），不是商品名。Google Patents 事件欄寫 Withdrawn。綠茵頁另寫 9 張多國專利，沒有號碼，這次沒有逐件核對。",
+            "refs": [
+              {
+                "note": "申請人欄寫 Institut National de la Santé et de la Recherche Médicale 與 Axcan Pharma SA。請求項 1 是 2003-03-27 寄存的 Lactobacillus fermentum LB-f，編號 CNCM I-2998。頁面事件寫 Withdrawn。標題沒有 Humiome。讀取日 2026-11-29。",
+                "title": "EP1608737A1 Lactobacillus fermentum strain and uses thereof",
+                "url": "https://patents.google.com/patent/EP1608737A1/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-11-29",
+              "channel": "industry_report",
+              "publisher": "Nutrition Insight",
+              "title": "SupplySide Global 2026: Healthy aging drives GLP-1, gut & menopause launches",
+              "url": "https://www.nutritioninsight.com/news/supplyside-global-2026-healthy-aging-glp-1-menopause.html",
+              "whatItContributes": "2026-11-03 展後報導：引述公司說 Humiome Post LB 有超過 41 項臨床試驗。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "supplier_site",
+              "publisher": "dsm-firmenich",
+              "title": "Humiome Postbiotics infographic",
+              "url": "https://www.dsm-firmenich.com/content/dam/dsm-firmenich/health-nutrition-care/human-nutrition/pdfs/humiome-biotics/DS_Humiome-Postbiotics_Infographic.pdf",
+              "whatItContributes": "CNCM I-2998 與 I-4831、每克 600 億、每日 340 mg。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "paper",
+              "publisher": "Therapeutic Advances in Gastroenterology",
+              "title": "PMC4699271",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4699271/",
+              "whatItContributes": "同一組保存編號、95:5，以及藥品劑型的臨床整理。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "other",
+              "publisher": "ClinicalTrials.gov",
+              "title": "NCT06937814",
+              "url": "https://clinicaltrials.gov/study/NCT06937814",
+              "whatItContributes": "招募中的 170 mg、8 週試驗。菌株編號與圖說一致。還沒有結果。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "other",
+              "publisher": "宸品股份有限公司",
+              "title": "Humiome Post LB 後生元",
+              "url": "https://www.champion-bio.com/tw/product-detail/postbiotics_humiome_post_lb/",
+              "whatItContributes": "台灣原料頁列出商品名，並寫兩株熱滅活菌。沒有寫獨家。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "other",
+              "publisher": "宸品股份有限公司",
+              "title": "宸品的帝斯曼-芬美意品牌頁",
+              "url": "https://www.champion-bio.com/tw/brand-detail/dsm/",
+              "whatItContributes": "把 Humiome Post LB 放在帝斯曼-芬美意品牌下。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "other",
+              "publisher": "綠茵生技",
+              "title": "綠茵益生菌系列",
+              "url": "https://www.greenynbio.com/product/agent/probiotics/",
+              "whatItContributes": "Lactobacillus LB 寫成法國 AdareBiome。沒有寫 Humiome。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "other",
+              "publisher": "向日芽有限公司",
+              "title": "BENEFITS10 乳桿菌後生元",
+              "url": "https://www.sundanceofficial.com/products/benefits10-probiotics-postlb-1box",
+              "whatItContributes": "成品頁寫採用 DSM 的 Humiome Postbiotics。不是原料代理契約。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_distributor",
+            "relationshipNote": "2026-11-29 以 Humiome、Post LB、Lactobacillus LB、Lacteol、發酵乳桿菌、德氏乳桿菌、dsm-firmenich、帝斯曼，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開宸品產品頁、宸品 DSM 品牌頁、綠茵益生菌頁與向日芽成品頁。宸品把 Humiome Post LB 放在帝斯曼-芬美意品牌下，頁面自述提供原料與代工，沒有寫總代理。向日芽成品標題有 POST LB，正文寫採用 DSM 的 Humiome Postbiotics，這是成品採用。綠茵寫法國 AdareBiome 的 Lactobacillus LB、ECHO 與超過 40 篇研究，沒有寫 Humiome 或 dsm-firmenich。三頁沒有互相指名，也不把綠茵升格成 Humiome 的代理。沒有看到 dsm-firmenich 官網的台灣夥伴名單。查核日 2026-11-29。",
+            "supplierCountry": "瑞士",
+            "supplierName": "dsm-firmenich",
+            "taiwanPartyName": "宸品股份有限公司（原料頁與帝斯曼-芬美意品牌頁列出 Humiome Post LB；沒有寫獨家）。向日芽有限公司的成品寫採用 DSM 的 Humiome 後生元。綠茵生技另把 Lactobacillus LB 寫成法國 AdareBiome，沒有寫 Humiome。"
+          },
+          "tfda": {
+            "evidenceNotes": "Humiome 在原料和添加物是 0 筆。Lactobacillus fermentum（id 17511）與 Lactobacillus delbrueckii（id 17509）都列在乳酸菌，部位菌體，可供食品原料或加工使用，不是未確認分類。平台仍用舊屬名，關鍵字 Limosilactobacillus 是 0 筆。卡片沒有寫 CNCM 編號、熱殺菌，或這兩株必須一起用。",
+            "lookupDate": "2026-11-29",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-11-29 連線 consumer.fda.gov.tw 的 id 17511 詳細頁出現 curl exit 35，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-28 06:19，兩株乳酸菌的學名與備註已收在細節欄。新屬名沒有併進舊屬名那兩列。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Humiome",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "fermentum",
+                "matchedName": "乳酸菌",
+                "note": "沒有寫 CNCM I-2998。",
+                "restrictionNote": "id 17511。學名 Lactobacillus fermentum。部位菌體。備註：可供為食品原料或食品加工使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "delbrueckii",
+                "matchedName": "乳酸菌",
+                "note": "亞種的大小寫依助手原文，Lactis 的 L 是大寫。",
+                "restrictionNote": "id 17509 是 Lactobacillus delbrueckii。id 17510 是 subsp. bulgaricus。id 17515 寫 Lactobacillus lactis, Lactobacillus delbrueckii subsp. Lactis。三筆都是菌體，可供食品原料或加工使用。",
+                "resultCount": 3,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Limosilactobacillus",
+                "matchedName": "",
+                "note": "新屬名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Humiome",
+                "matchedName": "",
+                "note": "商品名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "fermentum",
+                "matchedName": "",
+                "note": "菌名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "delbrueckii",
+                "matchedName": "",
+                "note": "菌名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Humiome",
+                "matchedName": "",
+                "note": "助手更新歷程（2026-11-01 至 2026-11-28）的新增與變更文字沒有 Humiome、fermentum 或 delbrueckii。資料時間戳 2026-11-28 06:19。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 展前稿的 Saanroo 攤位進入原料頁、2023 年口服試驗、2025 年細胞與小鼠論文，以及 US11357809B2。博丹的化妝品萃取沒有寫成這支口服原料的代理。",
+            "scoutDate": "2026-11-29"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Saanroo 原料頁：口服或外用，並寫抑制 5α-還原酶與 PGD2，以及不含吡咯里西啶生物鹼。這些是公司頁的句子。",
+              "Trichology and Cosmetology – Open Journal 2023：口服 250 mg 或安慰劑，12 週，84 名有掉髮的成人。摘要寫髮線後退比安慰劑少；髮量密度是趨勢；梳髮與拉髮的掉髮數，以及 Norwood／Ludwig 分級，沒有顯著差異。",
+              "Nutrients 2025：Gencor Pacific 提供的萃取，在人毛乳頭細胞與小鼠。小鼠口服 50 mg/kg 那組毛囊數與深度高於對照。這不是人體劑量。"
+            ],
+            "dosageNote": "250 mg 是供應商頁與那篇口服試驗的每日膠囊量，不是平台上限。這次原料與添加物都沒有這一筆。外用 0.5% 是另一條途徑，不能當成食品劑量。",
+            "suggestedDosage": "Saanroo 頁：口服 250 mg，或外用 0.5%。2023 年口服試驗是每日 250 mg、12 週。"
+          },
+          "evidenceLevels": [
+            "cell",
+            "animal",
+            "clinical"
+          ],
+          "example": false,
+          "id": "hairage-vitae",
+          "images": [
+            {
+              "caption": "Saanroo 的 HairAGE Vitae 原料頁圖片，檔名是 Pillar Image，不是標成粉末的近照。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://cdn.prod.website-files.com/6adc724705cdb2f7f66a4532/6adc724705cdb2f7f66a4779_Pillar%20Image-57.jpg"
+            }
+          ],
+          "literature": {
+            "note": "人體那篇的顯著結果只依摘要的髮線後退。小鼠 50 mg/kg 沒有換算成人體毫克。公司頁的無吡咯里西啶生物鹼是供應商句子，這兩篇摘要沒有重寫這句。",
+            "refs": [
+              {
+                "note": "Trichology and Cosmetology – Open Journal，2023-06-23。84 人，250 mg，12 週。摘要的顯著項目是髮線後退，不是所有掉髮指標。",
+                "title": "Efficacy of an Oral Ageratum conyzoides Formulation on Increasing Hair Growth and Decreasing Hair Loss",
+                "url": "https://doi.org/10.17140/tcoj-6-119"
+              },
+              {
+                "note": "Nutrients，2025-08-12。DOI 10.3390/nu17162617。細胞與小鼠。萃取由 Gencor Pacific 提供。",
+                "title": "Hair Growth and Health Promoting Effects of Standardized Ageratum conyzoides Extract",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12389722/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "billygoat weed aerial-part extract",
+            "commonZh": "藿香薊地上部萃取物",
+            "scientific": "Ageratum conyzoides（Saanroo 寫地上部。2025 年 Nutrients 論文寫印度產地上部，由 Gencor Pacific 提供，乙醇比水 90:10 萃取後加 5% 麥芽糊精。不是化妝品原料頁的甘油萃取成品。）",
+            "trade": "HairAGE Vitae（Saanroo 的商品名；公司前稱 Gencor。頁上亦寫 HairAge Vitae）"
+          },
+          "patent": {
+            "note": "有藿香薊毛髮製備的專利。WO 標題沒有商品名。美國核准頁的受讓人是 GE Nutrients，與現在的 Saanroo 名稱不同，都留下。",
+            "refs": [
+              {
+                "note": "原受讓人欄寫 GENCOR ARMATS BIOTEK PVT Ltd。標題是藿香薊屬的毛髮製備。這次讀到的標題沒有 HairAGE。",
+                "title": "WO2014027370A1 Herbal preparation for stimulation of hair growth using Ageratum spp.",
+                "url": "https://patents.google.com/patent/WO2014027370A1/en"
+              },
+              {
+                "note": "公開紀錄寫 2022-06-14 核准，受讓人 GE Nutrients, Inc.。請求項 1 是 Ageratum conyzoides 萃取，並寫皂苷、萜烯與單寧的下限。Nutritional Outlook 2022-07-08 把這件專利和 HairAge Vitae 連在一起。讀取日 2026-11-29。",
+                "title": "US11357809B2 Herbal preparation for stimulation of hair growth, control of hair fall, dandruff and infections thereof using Ageratum spp.",
+                "url": "https://patents.google.com/patent/US11357809B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-11-29",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "SupplySide Global 2026: What’s happening on the show floor",
+              "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+              "whatItContributes": "2026-10-14：Saanroo 攤位預告 HairAGE 的新研究，並寫它是 billygoat weed 萃取，外用看髮色、口服看髮量。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "supplier_site",
+              "publisher": "Saanroo",
+              "title": "HairAGE Vitae",
+              "url": "https://www.saanroo.com/ingredients/hairage-vitae",
+              "whatItContributes": "地上部、印度萃取、口服 250 mg 或外用 0.5%，以及無吡咯里西啶生物鹼的公司句子。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "paper",
+              "publisher": "Trichology and Cosmetology – Open Journal",
+              "title": "Oral Ageratum trial",
+              "url": "https://doi.org/10.17140/tcoj-6-119",
+              "whatItContributes": "84 人、250 mg、12 週，以及摘要裡真正顯著的是髮線後退。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "paper",
+              "publisher": "Nutrients",
+              "title": "PMC12389722",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12389722/",
+              "whatItContributes": "細胞與小鼠，以及 Gencor Pacific 的萃取製程。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US11357809B2",
+              "url": "https://patents.google.com/patent/US11357809B2/en",
+              "whatItContributes": "Ageratum conyzoides 萃取的毛髮專利。受讓人寫 GE Nutrients。"
+            },
+            {
+              "accessed": "2026-11-29",
+              "channel": "other",
+              "publisher": "博丹有限公司",
+              "title": "BLUE AGERATE EXTRACT",
+              "url": "http://www.kligate.com.tw/COMMERCIAL_NAMES/BLUE_AGERATE_EXTRACT.html",
+              "whatItContributes": "台灣化妝品頁的藿香薊花、葉、莖甘油萃取。不是 HairAGE Vitae。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-11-29 以 HairAGE、HairAge Vitae、Ageratum conyzoides、藿香薊、勝紅薊、Saanroo、Gencor，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Saanroo 原料頁、博丹的 BLUE AGERATE EXTRACT 頁，以及和聚關於頁。Saanroo 頁的地址在美國德州 Austin，萃取寫在印度，沒有台灣夥伴名單。和聚關於頁自述代理國際原料，這次打開的頁沒有 HairAGE 或藿香薊。博丹頁是化妝品 INCI 萃取，含甘油、苯甲醇與脫氫乙酸，沒有寫口服原料或 Saanroo。site:com.tw 再查 HairAGE 與 HairAge Vitae，沒有這個商品名。同植物的化妝品萃取不等於這支口服原料的代理。查核日 2026-11-29。",
+            "supplierCountry": "美國",
+            "supplierName": "Saanroo Health Sciences（前稱 Gencor）",
+            "taiwanPartyName": "博丹有限公司（化妝品原料頁列出藿香薊花／葉／莖的甘油萃取，INCI 名 Ageratum Conyzoides Flower/Leaf/Stem Extract。不是 HairAGE Vitae）"
+          },
+          "tfda": {
+            "evidenceNotes": "HairAGE、Ageratum、藿香薊與勝紅薊在原料和添加物都是 0 筆。這次沒有查到未確認安全性那一類。查無不是准用，能不能當食品原料仍要另看適用規定。助手資料時間戳 2026-11-28 06:19。",
+            "lookupDate": "2026-11-29",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-11-29 連線 consumer.fda.gov.tw 的原料平臺出現 curl exit 35，沒有取得官方 HTML。查詢助手四個關鍵字在原料與添加物都是 0 筆，資料時間戳 2026-11-28 06:19。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Ageratum",
+                "matchedName": "",
+                "note": "學名屬名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "藿香薊",
+                "matchedName": "",
+                "note": "中文俗名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "勝紅薊",
+                "matchedName": "",
+                "note": "別名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "HairAGE",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Ageratum",
+                "matchedName": "",
+                "note": "學名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "藿香薊",
+                "matchedName": "",
+                "note": "中文在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "HairAGE",
+                "matchedName": "",
+                "note": "商品名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "藿香薊",
+                "matchedName": "",
+                "note": "助手更新歷程（2026-11-01 至 2026-11-28）的新增與變更文字沒有藿香薊、Ageratum 或 HairAGE。資料時間戳 2026-11-28 06:19。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-11-29 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-11-28",
       "example": false,
       "notes": "正式五筆。主管道：Eriomin、Zooca Calanus Oil 為新聞；LX03、INGOOD CLEAR 為展覽；GLYCARE 2FL/DFL 為產業報導。未收未確認安全性項目：芒果葉（Zynamite S 的部位，Mangifera indica，id 16220）、麥角硫因純化物（id 17744）、吡咯喹啉醌二鈉鹽（id 17743）、嗜粘蛋白阿克曼菌（id 16441）、心葉青牛膽（id 16363）、神經醯胺純化物（id 16538）。香檸檬不是檸檬。山扁豆不是小扁豆。單獨的 2′-岩藻糖基乳糖不是 2FL/DFL 混合物。DSM 33407 的專利頁沒有寫 LX03。",
@@ -24786,6 +25795,205 @@
     {
       "discovery": {
         "channel": "exhibition",
+        "notes": "從 NutraIngredients 2026-10-14 的 SupplySide Global 攤位預告進入 Kemin 產品頁、NCT06397482 與 US9867809B2。酪酸菌與 γ-胺基丁酸沒有併進這一筆。日本獨家銷售沒有寫成台灣代理。",
+        "scoutDate": "2026-11-29"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Kemin 產品頁：低氣味的丁酸來源，丁酸高於 35%，並寫腸壁與腸道環境。頁首聲明這些句子沒有經美國 FDA 評估，而且部分句子只限美國，除非網站另有說明。",
+          "NutraIngredients 的試驗摘要：單臂、20 名有輕微腸胃症狀的成人，每日 600 mg（丁酸至少 210 mg），6 週。寫消化不良等分數下降，並寫沒有嚴重不良事件。這不是安慰劑對照。"
+        ],
+        "dosageNote": "600 mg 是這次單臂試驗的每日膠囊量，不是平台上限。丁酸鈣這次沒有列名。香料丁酸的「視需要適量」不能套到這個膠囊。",
+        "suggestedDosage": "ClinicalTrials.gov NCT06397482：每日一顆 600 mg，空腹，至少在第一餐前 30 分鐘；膠囊含丁酸至少 35%。龍泉堂轉述同一次試驗為 600 mg／日、相當於丁酸 210 mg、42 天。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "butishield",
+      "images": [
+        {
+          "caption": "ButiShield 產品頁這次載入的 Kemin 標誌，不是粉末照片。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.kemin.com/content/dam/kemin/corporate/ki/company/image/logos/Kemin-Logo-Full-Color.jpg"
+        }
+      ],
+      "literature": {
+        "note": "人體資料這次看到的是試驗登錄與 2025 年 Probiota Americas 的會議摘要，不是安慰劑對照的期刊論文。證據等級仍標臨床，因為有人體攝取；沒有把它寫成隨機雙盲。",
+        "refs": [
+          {
+            "note": "Kemin Foods LC。單臂、20 人、2023-10-23 至 2024-01-24、狀態完成。每日 600 mg，丁酸至少 35%。",
+            "title": "NCT06397482 Effects of an Encapsulated Calcium Butyrate Dietary Supplement on Gut Health",
+            "url": "https://clinicaltrials.gov/study/NCT06397482"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "microencapsulated calcium butyrate",
+        "commonZh": "微囊化丁酸鈣",
+        "scientific": "不適用植物學名。成分是丁酸鈣。Kemin 產品頁寫丁酸高於 35%。龍泉堂頁寫一般名酪酸鈣，規格丁酸 35% 以上、鈣 7% 以上。不是酪酸菌 Clostridium butyricum，也不是 γ-胺基丁酸。",
+        "trade": "ButiShield（Kemin 的人用丁酸鈣商品名；技術名 MicroPEARLS）"
+      },
+      "patent": {
+        "note": "Kemin 2024-01-25 的腸道趨勢文把 US9867809B2 寫成噴霧冷凍技術的專利。專利頁的用途句子是飼料，沒有升格成人用商品專利。",
+        "refs": [
+          {
+            "note": "受讓人 Kemin Industries Inc。摘要寫動物食用的顆粒，活性包含丁酸金屬鹽。說明書把鈣列在可包覆的金屬鹽裡，較佳例是鋅鹽，並寫噴霧冷凍。標題與這次讀到的摘要沒有 ButiShield。讀取日 2026-11-29。",
+            "title": "US9867809B2 Encapsulated active ingredients for controlled enteric release",
+            "url": "https://patents.google.com/patent/US9867809B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-11-29",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "SupplySide Global 2026: What’s happening on the show floor",
+          "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+          "whatItContributes": "2026-10-14 展前稿：Kemin 攤位的 Gutopia 包含 ButiShield 微囊丁酸。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "supplier_site",
+          "publisher": "Kemin",
+          "title": "ButiShield",
+          "url": "https://www.kemin.com/na/en-us/markets/human-nutrition/products/butishield",
+          "whatItContributes": "商品名、丁酸高於 35%、MicroPEARLS，以及美國宣稱限制。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "other",
+          "publisher": "ClinicalTrials.gov",
+          "title": "NCT06397482",
+          "url": "https://clinicaltrials.gov/study/NCT06397482",
+          "whatItContributes": "600 mg、單臂、20 人、丁酸至少 35%。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US9867809B2",
+          "url": "https://patents.google.com/patent/US9867809B2/en",
+          "whatItContributes": "Kemin 的丁酸金屬鹽包覆專利。摘要寫的是動物。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "news",
+          "publisher": "PR Times",
+          "title": "龍泉堂 ButiShield 上市稿",
+          "url": "https://prtimes.jp/main/html/rd/p/000000028.000025145.html",
+          "whatItContributes": "2025-05-12：龍泉堂寫取得日本獨家銷售權。地址在東京。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-11-29 以 ButiShield、ブチシールド、MicroPEARLS、Kemin、丁酸鈣、酪酸鈣、calcium butyrate，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Kemin 北美與亞太產品頁、龍泉堂原料頁與 2025-05-12 新聞稿。龍泉堂寫自 Kemin 取得日本獨家銷售權，地址在東京，不是台灣公司。site:com.tw 複查沒有這個商品名。和聚登錄資料裡的 3-羥基-3-甲基丁酸鈣是另一個添加物，不是丁酸鈣。查核日 2026-11-29。",
+        "supplierCountry": "美國",
+        "supplierName": "Kemin Industries",
+        "taiwanPartyName": "本次查無台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "ButiShield、丁酸鈣與 butyrate 在原料分頁是 0 筆。關鍵字「丁酸」在原料只落到 γ-胺基丁酸。添加物「丁酸」有 8 筆，其中品名丁酸是香料、限用為香料，其餘是丁酸酯或其他丁酸鹽。香料丁酸不是這支微囊丁酸鈣，這次不把它寫成腸道原料已經列名。",
+        "lookupDate": "2026-11-29",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-11-29 連線 consumer.fda.gov.tw 的原料平臺與添加物列表出現 curl exit 35，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-28 06:19。香料丁酸沒有併進丁酸鈣。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "ButiShield",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "丁酸鈣",
+            "matchedName": "",
+            "note": "中文鹽名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "丁酸",
+            "matchedName": "γ-胺基丁酸",
+            "note": "因為「γ-胺基丁酸」含有丁酸兩個字。",
+            "restrictionNote": "id 17739。不是未確認分類。備註是發酵製取的 GABA 使用限制，不是丁酸鈣。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "butyric",
+            "matchedName": "酪酸菌；γ-胺基丁酸",
+            "note": "兩筆都不是丁酸鈣。",
+            "restrictionNote": "id 17501 酪酸菌，學名 Clostridium butyricum，部位菌體。id 17739 是 GABA。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "丁酸",
+            "matchedName": "丁酸（另有丁酸酯等）",
+            "note": "8 筆都不是微囊丁酸鈣。",
+            "restrictionNote": "品名「丁酸」、外文名 Butyric Acid 的那一筆是香料，各類食品視需要適量，限用為香料。同一次還有丁酸乙酯、丁酸丁酯，以及 3-羥基-3-甲基丁酸鈣、核黃素四丁酸酯。",
+            "resultCount": 8,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "butyric",
+            "matchedName": "丁酸",
+            "note": "英文只命中香料那一筆。",
+            "restrictionNote": "香料 Butyric Acid。限用為香料。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "ButiShield",
+            "matchedName": "",
+            "note": "商品名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "丁酸鈣",
+            "matchedName": "",
+            "note": "助手更新歷程（2026-11-01 至 2026-11-28）的新增與變更文字沒有丁酸鈣或 ButiShield。資料時間戳 2026-11-28 06:19。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
         "notes": "從 SupplySide Global 2026 的 Verdure 攤位 5724 名單看到 Calzbone，再對 vs-corp.com 的劑量與 US20050048141A1。台灣頁上的 CISSUS／CQR-300、和司特與若亞方舟是別的四棱白粉藤商品，沒有併進這個牌子。專利申請已放棄，這點寫在劑量註記，避免卡片上的「有」被讀成仍有效。",
         "scoutDate": "2026-11-20"
       },
@@ -27101,6 +28309,165 @@
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2026-11-18 的運動營養新聞進入 Zeus 專頁與 NXT 目錄。同一則新聞裡的 CreaStab 是肌酸，沒有併進這一筆。綠咖啡萃取物與苦橙也沒有併進添加物的咖啡因列。",
+        "scoutDate": "2026-11-29"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "NutraIngredients 2026-11-18：CXR Energy 用多層包覆做出比一般咖啡因更緩的釋放，並寫適合持續能量與耐力取向的產品。同一篇引述公司：目前證據是安定性、溶解度與釋放的實驗室評估，沒有完成的人體試驗，也不把技術結果當成臨床功效。",
+          "NXT Ingredients 的 CXR 頁：體外溶出比一般 99% 咖啡因慢。頁上另有持續能量、警覺、運動表現等句子，沒有給試驗人數。"
+        ],
+        "dosageNote": "60% 是供應商新聞寫的咖啡因含量，不是平台上限。添加物上限是飲料中咖啡因總量 320 mg/kg，而且限作調味劑。沒有把 NXT 頁的 50mg 當成臨床劑量。",
+        "suggestedDosage": "這次打開的新聞與 Zeus 專頁沒有寫每日毫克。規格是 60% 咖啡因。NXT 目錄在同一區塊出現 50mg 與 25Kg，沒有寫哪一個是每日建議量。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "cxr-energy",
+      "images": [
+        {
+          "caption": "Zeus Hygia 原料專頁載入的 CXR 標誌，不是粉末照片。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://zeushygia.com/wp-content/uploads/2025/11/CXR-logo.jpg"
+        }
+      ],
+      "literature": {
+        "note": "公司在 2026-11-18 新聞明白說沒有完成的人體試驗。NXT 頁的溶出比較是體外技術描述，沒有期刊出處。這次沒有把實驗室釋放寫成臨床。",
+        "refs": [],
+        "status": "no"
+      },
+      "names": {
+        "commonEn": "microencapsulated caffeine",
+        "commonZh": "微囊化咖啡因",
+        "scientific": "不適用植物學名。成分是咖啡因。NutraIngredients 2026-11-18 寫多層包覆、標準化 60% 咖啡因。NXT 目錄寫 bioactive 為 caffeine anhydrous。不是綠咖啡種子萃取，也不是苦橙。",
+        "trade": "CXR Energy（Zeus Hygia 的緩釋咖啡因商品名；官網專頁圖檔名是 CXR-logo）"
+      },
+      "patent": {
+        "note": "2026-11-29 以 CXR Energy、Zeus Hygia、microencapsulated caffeine 查公開專利頁，沒有對到標題寫這個商品名的專利。官網計數器寫 Patents 1+，同一列還有 Customers 1+，看起來是版面數字，不當成專利件數。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-11-29",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "Zeus Hygia addresses evolving demands in creatine, energy-focused sports nutrition",
+          "url": "https://www.nutraingredients.com/Article/2026/11/18/zeus-hygia-addresses-evolving-demands-in-creatine-energy-focused-sports-nutrition/",
+          "whatItContributes": "2026-11-18：商品名、60% 咖啡因、多層包覆，以及公司聲明沒有人體臨床。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "supplier_site",
+          "publisher": "Zeus Hygia",
+          "title": "Specialty Nutraceutical Ingredients",
+          "url": "https://zeushygia.com/specialty-ingredients/",
+          "whatItContributes": "官網專頁有 Micro Encapsulated Caffeine，並載入 CXR-logo.jpg。頁上沒有寫每日毫克。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "other",
+          "publisher": "NXT Ingredients",
+          "title": "CXR Energy by Zeus Hygia",
+          "url": "https://nxtingredients.com/specialty-ingredient/cxr-energy-by-zeus-hygia/",
+          "whatItContributes": "美國目錄頁寫 60% 與體外溶出比 99% 咖啡因慢。聯絡信箱是 zeususa@zeushygia.com，地址在佛羅里達。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-11-29 以 CXR Energy、CXR、Zeus Hygia、微囊化咖啡因、緩釋咖啡因、encapsulated caffeine，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Zeus 官方聯絡頁、專頁與 NXT Ingredients 的 CXR 頁。聯絡頁只有印度海德拉巴與美國佛羅里達辦公室。LinkedIn 貼文寫東歐由 Brenntag 獨家經銷，以及 SupplySide 攤位在 CK Ingredients，沒有台灣公司。site:com.tw 複查命中的 ZEUS 是 BURGES 的頭皮精華，成分寫咖啡因與 PROCAPIL，不是這支原料。查核日 2026-11-29。",
+        "supplierCountry": "印度",
+        "supplierName": "Zeus Hygia LifeSciences",
+        "taiwanPartyName": "本次查無台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "CXR 在原料和添加物都是 0 筆。添加物「咖啡因」有 1 筆，類別調味劑，可用於飲料，以食品中咖啡因總量計 320 mg/kg 以下，並限作調味劑。原料關鍵字「咖啡因」2 筆是苦橙與綠咖啡萃取物，不是這支微囊。調味劑列名不是能量補充品的每日劑量核准。",
+        "lookupDate": "2026-11-29",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-11-29 連線 consumer.fda.gov.tw 的添加物列表與原料平臺出現 curl exit 35，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-28 06:19，添加物欄位已收錄調味劑咖啡因的範圍與限制。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "CXR",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "咖啡因",
+            "matchedName": "苦橙；綠咖啡萃取物",
+            "note": "命中是因為備註寫到咖啡因，不是微囊咖啡因這一列。",
+            "restrictionNote": "id 16893 苦橙果實，辛弗林每日 20 mg，且不得與含咖啡因物質放在同一食品。id 17278 綠咖啡萃取物，每日 400 mg；咖啡因 0.05% 以下者每日 1500 mg。兩筆都不是未確認分類。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "caffeine",
+            "matchedName": "",
+            "note": "英文在原料 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "咖啡因",
+            "matchedName": "咖啡因",
+            "note": "這一筆是化合物，不是 CXR 的 60% 規格。",
+            "restrictionNote": "類別(十一)調味劑。外文名 Caffeine。可用於飲料，用量以食品中咖啡因總含量計 320 mg/kg 以下。使用限制：限作調味劑使用。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "caffeine",
+            "matchedName": "咖啡因",
+            "note": "英文命中調味劑。",
+            "restrictionNote": "與中文「咖啡因」同一筆。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "CXR",
+            "matchedName": "",
+            "note": "商品名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "咖啡因",
+            "matchedName": "",
+            "note": "助手更新歷程（2026-11-01 至 2026-11-28）的新增與變更文字沒有咖啡因或 CXR。資料時間戳 2026-11-28 06:19。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_additive"
       }
     },
     {
@@ -29828,6 +31195,226 @@
     {
       "discovery": {
         "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 展前稿的 Saanroo 攤位進入原料頁、2023 年口服試驗、2025 年細胞與小鼠論文，以及 US11357809B2。博丹的化妝品萃取沒有寫成這支口服原料的代理。",
+        "scoutDate": "2026-11-29"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Saanroo 原料頁：口服或外用，並寫抑制 5α-還原酶與 PGD2，以及不含吡咯里西啶生物鹼。這些是公司頁的句子。",
+          "Trichology and Cosmetology – Open Journal 2023：口服 250 mg 或安慰劑，12 週，84 名有掉髮的成人。摘要寫髮線後退比安慰劑少；髮量密度是趨勢；梳髮與拉髮的掉髮數，以及 Norwood／Ludwig 分級，沒有顯著差異。",
+          "Nutrients 2025：Gencor Pacific 提供的萃取，在人毛乳頭細胞與小鼠。小鼠口服 50 mg/kg 那組毛囊數與深度高於對照。這不是人體劑量。"
+        ],
+        "dosageNote": "250 mg 是供應商頁與那篇口服試驗的每日膠囊量，不是平台上限。這次原料與添加物都沒有這一筆。外用 0.5% 是另一條途徑，不能當成食品劑量。",
+        "suggestedDosage": "Saanroo 頁：口服 250 mg，或外用 0.5%。2023 年口服試驗是每日 250 mg、12 週。"
+      },
+      "evidenceLevels": [
+        "cell",
+        "animal",
+        "clinical"
+      ],
+      "example": false,
+      "id": "hairage-vitae",
+      "images": [
+        {
+          "caption": "Saanroo 的 HairAGE Vitae 原料頁圖片，檔名是 Pillar Image，不是標成粉末的近照。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://cdn.prod.website-files.com/6adc724705cdb2f7f66a4532/6adc724705cdb2f7f66a4779_Pillar%20Image-57.jpg"
+        }
+      ],
+      "literature": {
+        "note": "人體那篇的顯著結果只依摘要的髮線後退。小鼠 50 mg/kg 沒有換算成人體毫克。公司頁的無吡咯里西啶生物鹼是供應商句子，這兩篇摘要沒有重寫這句。",
+        "refs": [
+          {
+            "note": "Trichology and Cosmetology – Open Journal，2023-06-23。84 人，250 mg，12 週。摘要的顯著項目是髮線後退，不是所有掉髮指標。",
+            "title": "Efficacy of an Oral Ageratum conyzoides Formulation on Increasing Hair Growth and Decreasing Hair Loss",
+            "url": "https://doi.org/10.17140/tcoj-6-119"
+          },
+          {
+            "note": "Nutrients，2025-08-12。DOI 10.3390/nu17162617。細胞與小鼠。萃取由 Gencor Pacific 提供。",
+            "title": "Hair Growth and Health Promoting Effects of Standardized Ageratum conyzoides Extract",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12389722/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "billygoat weed aerial-part extract",
+        "commonZh": "藿香薊地上部萃取物",
+        "scientific": "Ageratum conyzoides（Saanroo 寫地上部。2025 年 Nutrients 論文寫印度產地上部，由 Gencor Pacific 提供，乙醇比水 90:10 萃取後加 5% 麥芽糊精。不是化妝品原料頁的甘油萃取成品。）",
+        "trade": "HairAGE Vitae（Saanroo 的商品名；公司前稱 Gencor。頁上亦寫 HairAge Vitae）"
+      },
+      "patent": {
+        "note": "有藿香薊毛髮製備的專利。WO 標題沒有商品名。美國核准頁的受讓人是 GE Nutrients，與現在的 Saanroo 名稱不同，都留下。",
+        "refs": [
+          {
+            "note": "原受讓人欄寫 GENCOR ARMATS BIOTEK PVT Ltd。標題是藿香薊屬的毛髮製備。這次讀到的標題沒有 HairAGE。",
+            "title": "WO2014027370A1 Herbal preparation for stimulation of hair growth using Ageratum spp.",
+            "url": "https://patents.google.com/patent/WO2014027370A1/en"
+          },
+          {
+            "note": "公開紀錄寫 2022-06-14 核准，受讓人 GE Nutrients, Inc.。請求項 1 是 Ageratum conyzoides 萃取，並寫皂苷、萜烯與單寧的下限。Nutritional Outlook 2022-07-08 把這件專利和 HairAge Vitae 連在一起。讀取日 2026-11-29。",
+            "title": "US11357809B2 Herbal preparation for stimulation of hair growth, control of hair fall, dandruff and infections thereof using Ageratum spp.",
+            "url": "https://patents.google.com/patent/US11357809B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-11-29",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "SupplySide Global 2026: What’s happening on the show floor",
+          "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+          "whatItContributes": "2026-10-14：Saanroo 攤位預告 HairAGE 的新研究，並寫它是 billygoat weed 萃取，外用看髮色、口服看髮量。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "supplier_site",
+          "publisher": "Saanroo",
+          "title": "HairAGE Vitae",
+          "url": "https://www.saanroo.com/ingredients/hairage-vitae",
+          "whatItContributes": "地上部、印度萃取、口服 250 mg 或外用 0.5%，以及無吡咯里西啶生物鹼的公司句子。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "paper",
+          "publisher": "Trichology and Cosmetology – Open Journal",
+          "title": "Oral Ageratum trial",
+          "url": "https://doi.org/10.17140/tcoj-6-119",
+          "whatItContributes": "84 人、250 mg、12 週，以及摘要裡真正顯著的是髮線後退。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "paper",
+          "publisher": "Nutrients",
+          "title": "PMC12389722",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12389722/",
+          "whatItContributes": "細胞與小鼠，以及 Gencor Pacific 的萃取製程。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US11357809B2",
+          "url": "https://patents.google.com/patent/US11357809B2/en",
+          "whatItContributes": "Ageratum conyzoides 萃取的毛髮專利。受讓人寫 GE Nutrients。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "other",
+          "publisher": "博丹有限公司",
+          "title": "BLUE AGERATE EXTRACT",
+          "url": "http://www.kligate.com.tw/COMMERCIAL_NAMES/BLUE_AGERATE_EXTRACT.html",
+          "whatItContributes": "台灣化妝品頁的藿香薊花、葉、莖甘油萃取。不是 HairAGE Vitae。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-11-29 以 HairAGE、HairAge Vitae、Ageratum conyzoides、藿香薊、勝紅薊、Saanroo、Gencor，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Saanroo 原料頁、博丹的 BLUE AGERATE EXTRACT 頁，以及和聚關於頁。Saanroo 頁的地址在美國德州 Austin，萃取寫在印度，沒有台灣夥伴名單。和聚關於頁自述代理國際原料，這次打開的頁沒有 HairAGE 或藿香薊。博丹頁是化妝品 INCI 萃取，含甘油、苯甲醇與脫氫乙酸，沒有寫口服原料或 Saanroo。site:com.tw 再查 HairAGE 與 HairAge Vitae，沒有這個商品名。同植物的化妝品萃取不等於這支口服原料的代理。查核日 2026-11-29。",
+        "supplierCountry": "美國",
+        "supplierName": "Saanroo Health Sciences（前稱 Gencor）",
+        "taiwanPartyName": "博丹有限公司（化妝品原料頁列出藿香薊花／葉／莖的甘油萃取，INCI 名 Ageratum Conyzoides Flower/Leaf/Stem Extract。不是 HairAGE Vitae）"
+      },
+      "tfda": {
+        "evidenceNotes": "HairAGE、Ageratum、藿香薊與勝紅薊在原料和添加物都是 0 筆。這次沒有查到未確認安全性那一類。查無不是准用，能不能當食品原料仍要另看適用規定。助手資料時間戳 2026-11-28 06:19。",
+        "lookupDate": "2026-11-29",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-11-29 連線 consumer.fda.gov.tw 的原料平臺出現 curl exit 35，沒有取得官方 HTML。查詢助手四個關鍵字在原料與添加物都是 0 筆，資料時間戳 2026-11-28 06:19。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Ageratum",
+            "matchedName": "",
+            "note": "學名屬名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "藿香薊",
+            "matchedName": "",
+            "note": "中文俗名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "勝紅薊",
+            "matchedName": "",
+            "note": "別名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "HairAGE",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Ageratum",
+            "matchedName": "",
+            "note": "學名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "藿香薊",
+            "matchedName": "",
+            "note": "中文在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "HairAGE",
+            "matchedName": "",
+            "note": "商品名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "藿香薊",
+            "matchedName": "",
+            "note": "助手更新歷程（2026-11-01 至 2026-11-28）的新增與變更文字沒有藿香薊、Ageratum 或 HairAGE。資料時間戳 2026-11-28 06:19。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
         "notes": "從 SupplySide Supplement Journal 2026-11-20 的展場整理進入 Helm 官網、來源頁與 US12441783B2。牛初乳免疫球蛋白與字串誤中的兩株未確認植物沒有併進這張卡。",
         "scoutDate": "2026-11-23"
       },
@@ -30202,6 +31789,231 @@
             "keyword": "聖羅勒",
             "matchedName": "",
             "note": "助手更新歷程（11/01–11/13）沒有這筆異動。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 Nutrition Insight 2026-11-03 的展後產業報導進入 dsm-firmenich 圖說、PMC4699271 與 NCT06937814。同一篇報導的 Novaberin 含印度小檗，那一筆是未確認分類，沒有收進本日。綠茵的 AdareBiome 與宸品的 Humiome 沒有併成同一份代理。",
+        "scoutDate": "2026-11-29"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Nutrition Insight 2026-11-03：展場引述 dsm-firmenich 人員，Humiome Post LB 有超過 41 項臨床試驗，並說它幫助腸壁完整與菌群多樣性。這是報導裡的公司說法，不是這次讀到的論文人數。",
+          "公司圖說：兩株熱穩定後生元加發酵培養基，粉末每克 600 億個失活菌，建議每日 340 mg。",
+          "2016 年綜述：同一組 CNCM 編號的熱處理培養，在藥品 Lactéol 是 100 億個菌加 160 mg 培養基。其中厄瓜多的嬰兒試驗寫腹瀉比安慰劑少約 1 天。那是藥品劑型，不是 340 mg 粉末。"
+        ],
+        "dosageNote": "340 mg、170 mg 與藥品的 100 億個菌不是同一份文件的劑量，都留下。平台乳酸菌列沒有毫克上限。列名不是這支混合物或藥品劑量的核准。",
+        "suggestedDosage": "公司圖說與軟糖資料：340 mg／日，並寫約 200 億個失活菌。NCT06937814 的招募試驗是 170 mg／日、8 週，還沒有結果。2016 年綜述的藥品膠囊是 100 億個菌加 160 mg 培養基。"
+      },
+      "evidenceLevels": [
+        "cell",
+        "clinical"
+      ],
+      "example": false,
+      "id": "humiome-post-lb",
+      "images": [
+        {
+          "caption": "dsm-firmenich 後生元頁的頁面縮圖，不是 Humiome 粉末近照。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.dsm-firmenich.com/en/businesses/health-nutrition-care/products/biotics/postbiotics.thumb.800.480.png"
+        }
+      ],
+      "literature": {
+        "note": "臨床數字來自藥品 Lactéol 的舊試驗，不是 Humiome 這個商品名的 340 mg 粉末。證據等級同時標細胞與臨床。NCT06937814 仍在招募，沒有結果可引用。",
+        "refs": [
+          {
+            "note": "Therapeutic Advances in Gastroenterology，2016。DOI 10.1177/1756283X15602831。寫明 CNCM I-2998 與 CNCM I-4831，並整理細胞試驗與腹瀉臨床。",
+            "title": "A gastrointestinal anti-infectious biotherapeutic agent: the heat-treated Lactobacillus LB",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4699271/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "heat-treated Limosilactobacillus fermentum and Lactobacillus delbrueckii postbiotic",
+        "commonZh": "熱處理發酵乳桿菌與德氏乳桿菌組合（後生元）",
+        "scientific": "dsm-firmenich 圖說寫 L. fermentum（CNCM I-2998）與 L. delbrueckii（CNCM I-4831）。2016 年 Therapeutic Advances 綜述把同一組編號寫成 L. fermentum LB-f 與 L. delbrueckii LB-d，比例 95:5，並沿用舊名 L. acidophilus LB。ClinicalTrials.gov NCT07471659 有一處把兩株都寫成 CNCM I-4831，與圖說不一致，都留下。",
+        "trade": "Humiome Post LB（dsm-firmenich 的商品名。舊文獻寫 Lactobacillus acidophilus LB、Lactobacillus LB，藥品名 Lactéol）"
+      },
+      "patent": {
+        "note": "EP1608737A1 寫的是 L. fermentum LB-f（CNCM I-2998），不是商品名。Google Patents 事件欄寫 Withdrawn。綠茵頁另寫 9 張多國專利，沒有號碼，這次沒有逐件核對。",
+        "refs": [
+          {
+            "note": "申請人欄寫 Institut National de la Santé et de la Recherche Médicale 與 Axcan Pharma SA。請求項 1 是 2003-03-27 寄存的 Lactobacillus fermentum LB-f，編號 CNCM I-2998。頁面事件寫 Withdrawn。標題沒有 Humiome。讀取日 2026-11-29。",
+            "title": "EP1608737A1 Lactobacillus fermentum strain and uses thereof",
+            "url": "https://patents.google.com/patent/EP1608737A1/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-11-29",
+          "channel": "industry_report",
+          "publisher": "Nutrition Insight",
+          "title": "SupplySide Global 2026: Healthy aging drives GLP-1, gut & menopause launches",
+          "url": "https://www.nutritioninsight.com/news/supplyside-global-2026-healthy-aging-glp-1-menopause.html",
+          "whatItContributes": "2026-11-03 展後報導：引述公司說 Humiome Post LB 有超過 41 項臨床試驗。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "supplier_site",
+          "publisher": "dsm-firmenich",
+          "title": "Humiome Postbiotics infographic",
+          "url": "https://www.dsm-firmenich.com/content/dam/dsm-firmenich/health-nutrition-care/human-nutrition/pdfs/humiome-biotics/DS_Humiome-Postbiotics_Infographic.pdf",
+          "whatItContributes": "CNCM I-2998 與 I-4831、每克 600 億、每日 340 mg。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "paper",
+          "publisher": "Therapeutic Advances in Gastroenterology",
+          "title": "PMC4699271",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4699271/",
+          "whatItContributes": "同一組保存編號、95:5，以及藥品劑型的臨床整理。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "other",
+          "publisher": "ClinicalTrials.gov",
+          "title": "NCT06937814",
+          "url": "https://clinicaltrials.gov/study/NCT06937814",
+          "whatItContributes": "招募中的 170 mg、8 週試驗。菌株編號與圖說一致。還沒有結果。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "other",
+          "publisher": "宸品股份有限公司",
+          "title": "Humiome Post LB 後生元",
+          "url": "https://www.champion-bio.com/tw/product-detail/postbiotics_humiome_post_lb/",
+          "whatItContributes": "台灣原料頁列出商品名，並寫兩株熱滅活菌。沒有寫獨家。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "other",
+          "publisher": "宸品股份有限公司",
+          "title": "宸品的帝斯曼-芬美意品牌頁",
+          "url": "https://www.champion-bio.com/tw/brand-detail/dsm/",
+          "whatItContributes": "把 Humiome Post LB 放在帝斯曼-芬美意品牌下。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "other",
+          "publisher": "綠茵生技",
+          "title": "綠茵益生菌系列",
+          "url": "https://www.greenynbio.com/product/agent/probiotics/",
+          "whatItContributes": "Lactobacillus LB 寫成法國 AdareBiome。沒有寫 Humiome。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "other",
+          "publisher": "向日芽有限公司",
+          "title": "BENEFITS10 乳桿菌後生元",
+          "url": "https://www.sundanceofficial.com/products/benefits10-probiotics-postlb-1box",
+          "whatItContributes": "成品頁寫採用 DSM 的 Humiome Postbiotics。不是原料代理契約。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_distributor",
+        "relationshipNote": "2026-11-29 以 Humiome、Post LB、Lactobacillus LB、Lacteol、發酵乳桿菌、德氏乳桿菌、dsm-firmenich、帝斯曼，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開宸品產品頁、宸品 DSM 品牌頁、綠茵益生菌頁與向日芽成品頁。宸品把 Humiome Post LB 放在帝斯曼-芬美意品牌下，頁面自述提供原料與代工，沒有寫總代理。向日芽成品標題有 POST LB，正文寫採用 DSM 的 Humiome Postbiotics，這是成品採用。綠茵寫法國 AdareBiome 的 Lactobacillus LB、ECHO 與超過 40 篇研究，沒有寫 Humiome 或 dsm-firmenich。三頁沒有互相指名，也不把綠茵升格成 Humiome 的代理。沒有看到 dsm-firmenich 官網的台灣夥伴名單。查核日 2026-11-29。",
+        "supplierCountry": "瑞士",
+        "supplierName": "dsm-firmenich",
+        "taiwanPartyName": "宸品股份有限公司（原料頁與帝斯曼-芬美意品牌頁列出 Humiome Post LB；沒有寫獨家）。向日芽有限公司的成品寫採用 DSM 的 Humiome 後生元。綠茵生技另把 Lactobacillus LB 寫成法國 AdareBiome，沒有寫 Humiome。"
+      },
+      "tfda": {
+        "evidenceNotes": "Humiome 在原料和添加物是 0 筆。Lactobacillus fermentum（id 17511）與 Lactobacillus delbrueckii（id 17509）都列在乳酸菌，部位菌體，可供食品原料或加工使用，不是未確認分類。平台仍用舊屬名，關鍵字 Limosilactobacillus 是 0 筆。卡片沒有寫 CNCM 編號、熱殺菌，或這兩株必須一起用。",
+        "lookupDate": "2026-11-29",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-11-29 連線 consumer.fda.gov.tw 的 id 17511 詳細頁出現 curl exit 35，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-28 06:19，兩株乳酸菌的學名與備註已收在細節欄。新屬名沒有併進舊屬名那兩列。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Humiome",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "fermentum",
+            "matchedName": "乳酸菌",
+            "note": "沒有寫 CNCM I-2998。",
+            "restrictionNote": "id 17511。學名 Lactobacillus fermentum。部位菌體。備註：可供為食品原料或食品加工使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "delbrueckii",
+            "matchedName": "乳酸菌",
+            "note": "亞種的大小寫依助手原文，Lactis 的 L 是大寫。",
+            "restrictionNote": "id 17509 是 Lactobacillus delbrueckii。id 17510 是 subsp. bulgaricus。id 17515 寫 Lactobacillus lactis, Lactobacillus delbrueckii subsp. Lactis。三筆都是菌體，可供食品原料或加工使用。",
+            "resultCount": 3,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Limosilactobacillus",
+            "matchedName": "",
+            "note": "新屬名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Humiome",
+            "matchedName": "",
+            "note": "商品名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "fermentum",
+            "matchedName": "",
+            "note": "菌名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "delbrueckii",
+            "matchedName": "",
+            "note": "菌名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Humiome",
+            "matchedName": "",
+            "note": "助手更新歷程（2026-11-01 至 2026-11-28）的新增與變更文字沒有 Humiome、fermentum 或 delbrueckii。資料時間戳 2026-11-28 06:19。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -38202,6 +40014,198 @@
             "keyword": "白腎豆",
             "matchedName": "",
             "note": "助手更新歷程（2026-11-01 至 2026-11-16）沒有這筆異動。資料時間戳 2026-11-16 06:23。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 展前稿的 Concordix BeautyBiotic 進入 Kerry 消化健康頁、PMC6081609，以及呈定與荃新的台灣頁。K-1 沒有升格成 Plenibiotic 的原廠代理。酪蛋白沒有併進乳酸菌列。",
+        "scoutDate": "2026-11-29"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Kerry 消化健康頁：Plenibiotic 是稻米來源的熱處理後生元，並寫腸道臨床劑量 50 mg、皮膚 100 mg。這是供應商頁的劑量。",
+          "Bioscience of Microbiota, Food and Health 2018（PMC6081609）：熱殺菌 L. casei subsp. casei 327，每日 25 mg，約 5×10^10 個菌，2 週。排便次數與排便天數高於安慰劑。受試者是排便偏少的健康成人。",
+          "呈定頁把皮膚劑量寫成 100 mg，並引用 Kumagai 等 2017。這次沒有打開那篇，不另補百分比。"
+        ],
+        "dosageNote": "三份來源的毫克不一致，都留下。50 mg 與 100 mg 是 Kerry 與呈定頁的建議，不是平台上限。平台乳酸菌列沒有毫克上限，也沒有寫 327。",
+        "suggestedDosage": "Kerry 銷售頁：腸道 50 mg／日、皮膚 100 mg／日。2018 年排便試驗的每日劑量是 25 mg。2016 年皮膚試驗（PMC5510156）是每日 50 mg、約 1×10^11 個菌、8 週。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "plenibiotic",
+      "images": [
+        {
+          "caption": "Kerry 消化健康頁的圖片。該頁寫到 Plenibiotic，這張不是粉末近照。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://supplements.kerry.com/wp-content/uploads/2026/07/DigestiveHealth-ry.png"
+        }
+      ],
+      "literature": {
+        "note": "這篇是人體隨機雙盲試驗。Kerry 頁的 50 mg 與論文的 25 mg 不同，功效句以論文摘要的 25 mg 為準。",
+        "refs": [
+          {
+            "note": "Bioscience of Microbiota, Food and Health。DOI 10.12938/bmfh.17-025。每日 25 mg，2 週。材料由龜田製菓提供。",
+            "title": "Effects of heat-killed Lactobacillus casei subsp. casei 327 intake on defecation in healthy volunteers",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6081609/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "heat-killed rice-derived Lacticaseibacillus paracasei 327",
+        "commonZh": "稻米來源副乾酪乳桿菌 327（熱殺菌後生元）",
+        "scientific": "Kerry 現行頁寫 inanimate Lacticaseibacillus paracasei 327。2018 年論文寫 Lactobacillus casei subsp. casei 327，從糙米分離、熱殺菌。兩處菌名都留下。不是植物乳植桿菌 299v。",
+        "trade": "Plenibiotic（Kerry 的商品名。日本商業名 K-1。早期論文寫 Lactobacillus casei subsp. casei 327）"
+      },
+      "patent": {
+        "note": "呈定頁寫「專利後生元」。2026-11-29 以 Plenibiotic 與 Lactobacillus casei 327 查公開專利標題，沒有對到可核對請求項的號碼，所以不把「專利」兩個字填成已查到的專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-11-29",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "SupplySide Global 2026: What’s happening on the show floor",
+          "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+          "whatItContributes": "2026-10-14：Concordix 的 BeautyBiotic 概念把 Plenibiotic 與生物素放在一起。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "supplier_site",
+          "publisher": "Kerry",
+          "title": "Digestive Health",
+          "url": "https://supplements.kerry.com/proactive-health/digestive-health/",
+          "whatItContributes": "商品名、熱處理 Lacticaseibacillus paracasei 327，以及 50 mg 與 100 mg。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "paper",
+          "publisher": "Bioscience of Microbiota, Food and Health",
+          "title": "PMC6081609",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6081609/",
+          "whatItContributes": "每日 25 mg、2 週，以及排便次數的摘要。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "other",
+          "publisher": "呈定企業有限公司",
+          "title": "Plenibiotic 稻米來源後生元",
+          "url": "https://www.chending.com.tw/catalog-detail/plenibiotic/",
+          "whatItContributes": "台灣目錄列出商品名，並寫它屬於 Kerry。沒有寫獨家。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "other",
+          "publisher": "呈定企業有限公司",
+          "title": "呈定經銷品牌",
+          "url": "https://www.chending.com.tw/brand/",
+          "whatItContributes": "Kerry 那一列寫的是粉末油脂、MCT 油粉與芥花油粉。"
+        },
+        {
+          "accessed": "2026-11-29",
+          "channel": "other",
+          "publisher": "台灣荃新",
+          "title": "植物性乳酸桿菌 K-1",
+          "url": "https://newin.com.tw/post/1417/",
+          "whatItContributes": "同菌株的 K-1 原料頁。沒有寫 Plenibiotic。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_distributor",
+        "relationshipNote": "2026-11-29 以 Plenibiotic、Kerry、副乾酪乳桿菌 327、Lacticaseibacillus paracasei 327、Lactobacillus casei 327、K-1、稻米後生元，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開呈定的產品頁、型錄、經銷品牌頁與關於頁，以及荃新的 K-1 文。呈定產品頁寫 Plenibiotic 是 Kerry 健康原料組合的成員，地址在台北市信義區。經銷品牌頁的「愛爾蘭 Kerry」後面寫粉末油脂、MCT 油粉、芥花油粉，沒有寫 Plenibiotic。關於頁自述代理 IFF、Firmenich、Haco，沒有把 Plenibiotic 寫成 Kerry 獨家。荃新寫菌株 Lactobacillus casei subsp. casei 327 與日本米菓廠的 K-1，沒有寫 Kerry。這些都是公司自己的頁，不是 Kerry 官網的夥伴名單。查核日 2026-11-29。",
+        "supplierCountry": "愛爾蘭",
+        "supplierName": "Kerry",
+        "taiwanPartyName": "呈定企業有限公司（目錄列出 Plenibiotic，並寫它屬於 Kerry。經銷品牌頁的 Kerry 列寫的是油脂，不是這支後生元）。台灣荃新另有同菌株 K-1 的原料頁，沒有寫 Plenibiotic。"
+      },
+      "tfda": {
+        "evidenceNotes": "Plenibiotic 在原料和添加物是 0 筆。副乾酪乳桿菌有列：id 17517 是 Lactobacillus paracasei，id 17721 含 Lacticaseibacillus paracasei subsp. paracasei，部位都是菌體，可供食品原料或加工使用，不是未確認分類。卡片沒有寫菌株 327 或熱殺菌。關鍵字 casei 的 7 筆還含酪蛋白，因為英文 casein 裡有 casei 這四個字母。",
+        "lookupDate": "2026-11-29",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-11-29 連線 consumer.fda.gov.tw 的 id 17517 詳細頁出現 curl exit 35，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-28 06:19，欄位含該官方詳細頁網址。酪蛋白沒有併進乳酸菌列。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Plenibiotic",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "paracasei",
+            "matchedName": "乳酸菌",
+            "note": "兩筆都沒有寫 327。",
+            "restrictionNote": "id 17517 學名 Lactobacillus paracasei。id 17721 學名 Lactobacillus paracasei subsp. paracasei, Lacticaseibacillus paracasei subsp. paracasei。部位菌體。備註皆為可供為食品原料或食品加工使用。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Lacticaseibacillus",
+            "matchedName": "乳酸菌",
+            "note": "新屬名有列，沒有菌株編號。",
+            "restrictionNote": "id 17506 含 Lacticaseibacillus casei。id 17507 是鼠李糖乳桿菌那一列。id 17721 是副乾酪乳桿菌亞種。",
+            "resultCount": 3,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "casei",
+            "matchedName": "乳酸菌（另含酪蛋白）",
+            "note": "酪蛋白不是這株菌。",
+            "restrictionNote": "乳酸菌列含 id 17506 的 Lactobacillus casei subsp. casei。同一次也落到酪蛋白、酪蛋白水解物、酪蛋白磷酸胜肽，因為英文 casein 含有 casei。",
+            "resultCount": 7,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Plenibiotic",
+            "matchedName": "",
+            "note": "商品名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "paracasei",
+            "matchedName": "",
+            "note": "菌名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "paracasei",
+            "matchedName": "",
+            "note": "助手更新歷程（2026-11-01 至 2026-11-28）的新增與變更文字沒有 paracasei 或 Plenibiotic。資料時間戳 2026-11-28 06:19。乳酸菌列已在這份資料裡。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",

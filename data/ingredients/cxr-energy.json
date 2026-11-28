@@ -1,0 +1,159 @@
+{
+  "id": "cxr-energy",
+  "example": false,
+  "names": {
+    "commonZh": "微囊化咖啡因",
+    "commonEn": "microencapsulated caffeine",
+    "trade": "CXR Energy（Zeus Hygia 的緩釋咖啡因商品名；官網專頁圖檔名是 CXR-logo）",
+    "scientific": "不適用植物學名。成分是咖啡因。NutraIngredients 2026-11-18 寫多層包覆、標準化 60% 咖啡因。NXT 目錄寫 bioactive 為 caffeine anhydrous。不是綠咖啡種子萃取，也不是苦橙。"
+  },
+  "supply": {
+    "supplierName": "Zeus Hygia LifeSciences",
+    "supplierCountry": "印度",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無台灣關聯廠商",
+    "relationshipNote": "2026-11-29 以 CXR Energy、CXR、Zeus Hygia、微囊化咖啡因、緩釋咖啡因、encapsulated caffeine，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Zeus 官方聯絡頁、專頁與 NXT Ingredients 的 CXR 頁。聯絡頁只有印度海德拉巴與美國佛羅里達辦公室。LinkedIn 貼文寫東歐由 Brenntag 獨家經銷，以及 SupplySide 攤位在 CK Ingredients，沒有台灣公司。site:com.tw 複查命中的 ZEUS 是 BURGES 的頭皮精華，成分寫咖啡因與 PROCAPIL，不是這支原料。查核日 2026-11-29。"
+  },
+  "tfda": {
+    "usable": "listed_food_additive",
+    "evidenceNotes": "CXR 在原料和添加物都是 0 筆。添加物「咖啡因」有 1 筆，類別調味劑，可用於飲料，以食品中咖啡因總量計 320 mg/kg 以下，並限作調味劑。原料關鍵字「咖啡因」2 筆是苦橙與綠咖啡萃取物，不是這支微囊。調味劑列名不是能量補充品的每日劑量核准。",
+    "lookupDate": "2026-11-29",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "CXR",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "咖啡因",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "苦橙；綠咖啡萃取物",
+        "restrictionNote": "id 16893 苦橙果實，辛弗林每日 20 mg，且不得與含咖啡因物質放在同一食品。id 17278 綠咖啡萃取物，每日 400 mg；咖啡因 0.05% 以下者每日 1500 mg。兩筆都不是未確認分類。",
+        "unconfirmedSafety": false,
+        "note": "命中是因為備註寫到咖啡因，不是微囊咖啡因這一列。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "caffeine",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "英文在原料 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "咖啡因",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "咖啡因",
+        "restrictionNote": "類別(十一)調味劑。外文名 Caffeine。可用於飲料，用量以食品中咖啡因總含量計 320 mg/kg 以下。使用限制：限作調味劑使用。",
+        "unconfirmedSafety": false,
+        "note": "這一筆是化合物，不是 CXR 的 60% 規格。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "caffeine",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "咖啡因",
+        "restrictionNote": "與中文「咖啡因」同一筆。",
+        "unconfirmedSafety": false,
+        "note": "英文命中調味劑。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "CXR",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名在添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "咖啡因",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程（2026-11-01 至 2026-11-28）的新增與變更文字沒有咖啡因或 CXR。資料時間戳 2026-11-28 06:19。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-11-29 連線 consumer.fda.gov.tw 的添加物列表與原料平臺出現 curl exit 35，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-28 06:19，添加物欄位已收錄調味劑咖啡因的範圍與限制。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "NutraIngredients 2026-11-18：CXR Energy 用多層包覆做出比一般咖啡因更緩的釋放，並寫適合持續能量與耐力取向的產品。同一篇引述公司：目前證據是安定性、溶解度與釋放的實驗室評估，沒有完成的人體試驗，也不把技術結果當成臨床功效。",
+      "NXT Ingredients 的 CXR 頁：體外溶出比一般 99% 咖啡因慢。頁上另有持續能量、警覺、運動表現等句子，沒有給試驗人數。"
+    ],
+    "suggestedDosage": "這次打開的新聞與 Zeus 專頁沒有寫每日毫克。規格是 60% 咖啡因。NXT 目錄在同一區塊出現 50mg 與 25Kg，沒有寫哪一個是每日建議量。",
+    "dosageNote": "60% 是供應商新聞寫的咖啡因含量，不是平台上限。添加物上限是飲料中咖啡因總量 320 mg/kg，而且限作調味劑。沒有把 NXT 頁的 50mg 當成臨床劑量。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-11-29 以 CXR Energy、Zeus Hygia、microencapsulated caffeine 查公開專利頁，沒有對到標題寫這個商品名的專利。官網計數器寫 Patents 1+，同一列還有 Customers 1+，看起來是版面數字，不當成專利件數。"
+  },
+  "literature": {
+    "status": "no",
+    "refs": [],
+    "note": "公司在 2026-11-18 新聞明白說沒有完成的人體試驗。NXT 頁的溶出比較是體外技術描述，沒有期刊出處。這次沒有把實驗室釋放寫成臨床。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://zeushygia.com/wp-content/uploads/2025/11/CXR-logo.jpg",
+      "localPath": "",
+      "caption": "Zeus Hygia 原料專頁載入的 CXR 標誌，不是粉末照片。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Zeus Hygia addresses evolving demands in creatine, energy-focused sports nutrition",
+      "url": "https://www.nutraingredients.com/Article/2026/11/18/zeus-hygia-addresses-evolving-demands-in-creatine-energy-focused-sports-nutrition/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-11-29",
+      "whatItContributes": "2026-11-18：商品名、60% 咖啡因、多層包覆，以及公司聲明沒有人體臨床。"
+    },
+    {
+      "title": "Specialty Nutraceutical Ingredients",
+      "url": "https://zeushygia.com/specialty-ingredients/",
+      "publisher": "Zeus Hygia",
+      "channel": "supplier_site",
+      "accessed": "2026-11-29",
+      "whatItContributes": "官網專頁有 Micro Encapsulated Caffeine，並載入 CXR-logo.jpg。頁上沒有寫每日毫克。"
+    },
+    {
+      "title": "CXR Energy by Zeus Hygia",
+      "url": "https://nxtingredients.com/specialty-ingredient/cxr-energy-by-zeus-hygia/",
+      "publisher": "NXT Ingredients",
+      "channel": "other",
+      "accessed": "2026-11-29",
+      "whatItContributes": "美國目錄頁寫 60% 與體外溶出比 99% 咖啡因慢。聯絡信箱是 zeususa@zeushygia.com，地址在佛羅里達。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-11-29",
+    "notes": "從 NutraIngredients 2026-11-18 的運動營養新聞進入 Zeus 專頁與 NXT 目錄。同一則新聞裡的 CreaStab 是肌酸，沒有併進這一筆。綠咖啡萃取物與苦橙也沒有併進添加物的咖啡因列。"
+  }
+}

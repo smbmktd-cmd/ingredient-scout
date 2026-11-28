@@ -1,0 +1,220 @@
+{
+  "id": "hairage-vitae",
+  "example": false,
+  "names": {
+    "commonZh": "藿香薊地上部萃取物",
+    "commonEn": "billygoat weed aerial-part extract",
+    "trade": "HairAGE Vitae（Saanroo 的商品名；公司前稱 Gencor。頁上亦寫 HairAge Vitae）",
+    "scientific": "Ageratum conyzoides（Saanroo 寫地上部。2025 年 Nutrients 論文寫印度產地上部，由 Gencor Pacific 提供，乙醇比水 90:10 萃取後加 5% 麥芽糊精。不是化妝品原料頁的甘油萃取成品。）"
+  },
+  "supply": {
+    "supplierName": "Saanroo Health Sciences（前稱 Gencor）",
+    "supplierCountry": "美國",
+    "relationship": "unknown",
+    "taiwanPartyName": "博丹有限公司（化妝品原料頁列出藿香薊花／葉／莖的甘油萃取，INCI 名 Ageratum Conyzoides Flower/Leaf/Stem Extract。不是 HairAGE Vitae）",
+    "relationshipNote": "2026-11-29 以 HairAGE、HairAge Vitae、Ageratum conyzoides、藿香薊、勝紅薊、Saanroo、Gencor，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Saanroo 原料頁、博丹的 BLUE AGERATE EXTRACT 頁，以及和聚關於頁。Saanroo 頁的地址在美國德州 Austin，萃取寫在印度，沒有台灣夥伴名單。和聚關於頁自述代理國際原料，這次打開的頁沒有 HairAGE 或藿香薊。博丹頁是化妝品 INCI 萃取，含甘油、苯甲醇與脫氫乙酸，沒有寫口服原料或 Saanroo。site:com.tw 再查 HairAGE 與 HairAge Vitae，沒有這個商品名。同植物的化妝品萃取不等於這支口服原料的代理。查核日 2026-11-29。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "HairAGE、Ageratum、藿香薊與勝紅薊在原料和添加物都是 0 筆。這次沒有查到未確認安全性那一類。查無不是准用，能不能當食品原料仍要另看適用規定。助手資料時間戳 2026-11-28 06:19。",
+    "lookupDate": "2026-11-29",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Ageratum",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "學名屬名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "藿香薊",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "中文俗名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "勝紅薊",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "別名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "HairAGE",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Ageratum",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "學名在添加物 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "藿香薊",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "中文在添加物 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "HairAGE",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名在添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "藿香薊",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程（2026-11-01 至 2026-11-28）的新增與變更文字沒有藿香薊、Ageratum 或 HairAGE。資料時間戳 2026-11-28 06:19。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-11-29 連線 consumer.fda.gov.tw 的原料平臺出現 curl exit 35，沒有取得官方 HTML。查詢助手四個關鍵字在原料與添加物都是 0 筆，資料時間戳 2026-11-28 06:19。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Saanroo 原料頁：口服或外用，並寫抑制 5α-還原酶與 PGD2，以及不含吡咯里西啶生物鹼。這些是公司頁的句子。",
+      "Trichology and Cosmetology – Open Journal 2023：口服 250 mg 或安慰劑，12 週，84 名有掉髮的成人。摘要寫髮線後退比安慰劑少；髮量密度是趨勢；梳髮與拉髮的掉髮數，以及 Norwood／Ludwig 分級，沒有顯著差異。",
+      "Nutrients 2025：Gencor Pacific 提供的萃取，在人毛乳頭細胞與小鼠。小鼠口服 50 mg/kg 那組毛囊數與深度高於對照。這不是人體劑量。"
+    ],
+    "suggestedDosage": "Saanroo 頁：口服 250 mg，或外用 0.5%。2023 年口服試驗是每日 250 mg、12 週。",
+    "dosageNote": "250 mg 是供應商頁與那篇口服試驗的每日膠囊量，不是平台上限。這次原料與添加物都沒有這一筆。外用 0.5% 是另一條途徑，不能當成食品劑量。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "WO2014027370A1 Herbal preparation for stimulation of hair growth using Ageratum spp.",
+        "url": "https://patents.google.com/patent/WO2014027370A1/en",
+        "note": "原受讓人欄寫 GENCOR ARMATS BIOTEK PVT Ltd。標題是藿香薊屬的毛髮製備。這次讀到的標題沒有 HairAGE。"
+      },
+      {
+        "title": "US11357809B2 Herbal preparation for stimulation of hair growth, control of hair fall, dandruff and infections thereof using Ageratum spp.",
+        "url": "https://patents.google.com/patent/US11357809B2/en",
+        "note": "公開紀錄寫 2022-06-14 核准，受讓人 GE Nutrients, Inc.。請求項 1 是 Ageratum conyzoides 萃取，並寫皂苷、萜烯與單寧的下限。Nutritional Outlook 2022-07-08 把這件專利和 HairAge Vitae 連在一起。讀取日 2026-11-29。"
+      }
+    ],
+    "note": "有藿香薊毛髮製備的專利。WO 標題沒有商品名。美國核准頁的受讓人是 GE Nutrients，與現在的 Saanroo 名稱不同，都留下。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Efficacy of an Oral Ageratum conyzoides Formulation on Increasing Hair Growth and Decreasing Hair Loss",
+        "url": "https://doi.org/10.17140/tcoj-6-119",
+        "note": "Trichology and Cosmetology – Open Journal，2023-06-23。84 人，250 mg，12 週。摘要的顯著項目是髮線後退，不是所有掉髮指標。"
+      },
+      {
+        "title": "Hair Growth and Health Promoting Effects of Standardized Ageratum conyzoides Extract",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12389722/",
+        "note": "Nutrients，2025-08-12。DOI 10.3390/nu17162617。細胞與小鼠。萃取由 Gencor Pacific 提供。"
+      }
+    ],
+    "note": "人體那篇的顯著結果只依摘要的髮線後退。小鼠 50 mg/kg 沒有換算成人體毫克。公司頁的無吡咯里西啶生物鹼是供應商句子，這兩篇摘要沒有重寫這句。"
+  },
+  "evidenceLevels": [
+    "cell",
+    "animal",
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://cdn.prod.website-files.com/6adc724705cdb2f7f66a4532/6adc724705cdb2f7f66a4779_Pillar%20Image-57.jpg",
+      "localPath": "",
+      "caption": "Saanroo 的 HairAGE Vitae 原料頁圖片，檔名是 Pillar Image，不是標成粉末的近照。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SupplySide Global 2026: What’s happening on the show floor",
+      "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-11-29",
+      "whatItContributes": "2026-10-14：Saanroo 攤位預告 HairAGE 的新研究，並寫它是 billygoat weed 萃取，外用看髮色、口服看髮量。"
+    },
+    {
+      "title": "HairAGE Vitae",
+      "url": "https://www.saanroo.com/ingredients/hairage-vitae",
+      "publisher": "Saanroo",
+      "channel": "supplier_site",
+      "accessed": "2026-11-29",
+      "whatItContributes": "地上部、印度萃取、口服 250 mg 或外用 0.5%，以及無吡咯里西啶生物鹼的公司句子。"
+    },
+    {
+      "title": "Oral Ageratum trial",
+      "url": "https://doi.org/10.17140/tcoj-6-119",
+      "publisher": "Trichology and Cosmetology – Open Journal",
+      "channel": "paper",
+      "accessed": "2026-11-29",
+      "whatItContributes": "84 人、250 mg、12 週，以及摘要裡真正顯著的是髮線後退。"
+    },
+    {
+      "title": "PMC12389722",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12389722/",
+      "publisher": "Nutrients",
+      "channel": "paper",
+      "accessed": "2026-11-29",
+      "whatItContributes": "細胞與小鼠，以及 Gencor Pacific 的萃取製程。"
+    },
+    {
+      "title": "US11357809B2",
+      "url": "https://patents.google.com/patent/US11357809B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-11-29",
+      "whatItContributes": "Ageratum conyzoides 萃取的毛髮專利。受讓人寫 GE Nutrients。"
+    },
+    {
+      "title": "BLUE AGERATE EXTRACT",
+      "url": "http://www.kligate.com.tw/COMMERCIAL_NAMES/BLUE_AGERATE_EXTRACT.html",
+      "publisher": "博丹有限公司",
+      "channel": "other",
+      "accessed": "2026-11-29",
+      "whatItContributes": "台灣化妝品頁的藿香薊花、葉、莖甘油萃取。不是 HairAGE Vitae。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-11-29",
+    "notes": "從 SupplySide Global 2026 展前稿的 Saanroo 攤位進入原料頁、2023 年口服試驗、2025 年細胞與小鼠論文，以及 US11357809B2。博丹的化妝品萃取沒有寫成這支口服原料的代理。"
+  }
+}

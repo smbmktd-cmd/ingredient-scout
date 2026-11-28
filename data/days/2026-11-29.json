@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-29",
+  "example": false,
+  "title": "2026-11-29 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：CXR Energy 為新聞；ButiShield、Plenibiotic、HairAGE Vitae 為展覽；Humiome Post LB 為產業報導。未收未確認安全性項目：S-腺苷甲硫胺酸（Adonat 的成分，id 16558）、心葉青牛膽（AuraFen 的成分，Tinospora cordifolia，id 16363）、神經醯胺純化物（Ceramosides 對到的類別，id 16538）、印度小檗（Novaberin 的成分，Berberis aristata，id 16080）、阿勃勒果實與葉（CaFi 的來源，Cassia fistula，id 16685）、橙皮苷純化物（DiosVein Forte 含的 hesperidin，id 16545）。BilVora 官網只寫 wood apple、沒有拉丁學名；木橘 Aegle marmelos 果實（id 16467）是未確認分類，學名沒分開前整筆不收。香料丁酸不是丁酸鈣。綠咖啡萃取物與苦橙不是微囊咖啡因。酪蛋白不是副乾酪乳桿菌。K-1 不是 Plenibiotic 的原廠代理。AdareBiome 的 Lactobacillus LB 頁沒有寫 Humiome。",
+  "picks": [
+    "cxr-energy",
+    "butishield",
+    "plenibiotic",
+    "humiome-post-lb",
+    "hairage-vitae"
+  ]
+}

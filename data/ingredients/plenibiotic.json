@@ -1,0 +1,192 @@
+{
+  "id": "plenibiotic",
+  "example": false,
+  "names": {
+    "commonZh": "稻米來源副乾酪乳桿菌 327（熱殺菌後生元）",
+    "commonEn": "heat-killed rice-derived Lacticaseibacillus paracasei 327",
+    "trade": "Plenibiotic（Kerry 的商品名。日本商業名 K-1。早期論文寫 Lactobacillus casei subsp. casei 327）",
+    "scientific": "Kerry 現行頁寫 inanimate Lacticaseibacillus paracasei 327。2018 年論文寫 Lactobacillus casei subsp. casei 327，從糙米分離、熱殺菌。兩處菌名都留下。不是植物乳植桿菌 299v。"
+  },
+  "supply": {
+    "supplierName": "Kerry",
+    "supplierCountry": "愛爾蘭",
+    "relationship": "taiwan_distributor",
+    "taiwanPartyName": "呈定企業有限公司（目錄列出 Plenibiotic，並寫它屬於 Kerry。經銷品牌頁的 Kerry 列寫的是油脂，不是這支後生元）。台灣荃新另有同菌株 K-1 的原料頁，沒有寫 Plenibiotic。",
+    "relationshipNote": "2026-11-29 以 Plenibiotic、Kerry、副乾酪乳桿菌 327、Lacticaseibacillus paracasei 327、Lactobacillus casei 327、K-1、稻米後生元，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開呈定的產品頁、型錄、經銷品牌頁與關於頁，以及荃新的 K-1 文。呈定產品頁寫 Plenibiotic 是 Kerry 健康原料組合的成員，地址在台北市信義區。經銷品牌頁的「愛爾蘭 Kerry」後面寫粉末油脂、MCT 油粉、芥花油粉，沒有寫 Plenibiotic。關於頁自述代理 IFF、Firmenich、Haco，沒有把 Plenibiotic 寫成 Kerry 獨家。荃新寫菌株 Lactobacillus casei subsp. casei 327 與日本米菓廠的 K-1，沒有寫 Kerry。這些都是公司自己的頁，不是 Kerry 官網的夥伴名單。查核日 2026-11-29。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "Plenibiotic 在原料和添加物是 0 筆。副乾酪乳桿菌有列：id 17517 是 Lactobacillus paracasei，id 17721 含 Lacticaseibacillus paracasei subsp. paracasei，部位都是菌體，可供食品原料或加工使用，不是未確認分類。卡片沒有寫菌株 327 或熱殺菌。關鍵字 casei 的 7 筆還含酪蛋白，因為英文 casein 裡有 casei 這四個字母。",
+    "lookupDate": "2026-11-29",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Plenibiotic",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "paracasei",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "id 17517 學名 Lactobacillus paracasei。id 17721 學名 Lactobacillus paracasei subsp. paracasei, Lacticaseibacillus paracasei subsp. paracasei。部位菌體。備註皆為可供為食品原料或食品加工使用。",
+        "unconfirmedSafety": false,
+        "note": "兩筆都沒有寫 327。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Lacticaseibacillus",
+        "category": "",
+        "resultCount": 3,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "id 17506 含 Lacticaseibacillus casei。id 17507 是鼠李糖乳桿菌那一列。id 17721 是副乾酪乳桿菌亞種。",
+        "unconfirmedSafety": false,
+        "note": "新屬名有列，沒有菌株編號。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "casei",
+        "category": "",
+        "resultCount": 7,
+        "matchedName": "乳酸菌（另含酪蛋白）",
+        "restrictionNote": "乳酸菌列含 id 17506 的 Lactobacillus casei subsp. casei。同一次也落到酪蛋白、酪蛋白水解物、酪蛋白磷酸胜肽，因為英文 casein 含有 casei。",
+        "unconfirmedSafety": false,
+        "note": "酪蛋白不是這株菌。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Plenibiotic",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名在添加物 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "paracasei",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "菌名在添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "paracasei",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程（2026-11-01 至 2026-11-28）的新增與變更文字沒有 paracasei 或 Plenibiotic。資料時間戳 2026-11-28 06:19。乳酸菌列已在這份資料裡。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-11-29 連線 consumer.fda.gov.tw 的 id 17517 詳細頁出現 curl exit 35，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-28 06:19，欄位含該官方詳細頁網址。酪蛋白沒有併進乳酸菌列。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Kerry 消化健康頁：Plenibiotic 是稻米來源的熱處理後生元，並寫腸道臨床劑量 50 mg、皮膚 100 mg。這是供應商頁的劑量。",
+      "Bioscience of Microbiota, Food and Health 2018（PMC6081609）：熱殺菌 L. casei subsp. casei 327，每日 25 mg，約 5×10^10 個菌，2 週。排便次數與排便天數高於安慰劑。受試者是排便偏少的健康成人。",
+      "呈定頁把皮膚劑量寫成 100 mg，並引用 Kumagai 等 2017。這次沒有打開那篇，不另補百分比。"
+    ],
+    "suggestedDosage": "Kerry 銷售頁：腸道 50 mg／日、皮膚 100 mg／日。2018 年排便試驗的每日劑量是 25 mg。2016 年皮膚試驗（PMC5510156）是每日 50 mg、約 1×10^11 個菌、8 週。",
+    "dosageNote": "三份來源的毫克不一致，都留下。50 mg 與 100 mg 是 Kerry 與呈定頁的建議，不是平台上限。平台乳酸菌列沒有毫克上限，也沒有寫 327。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "呈定頁寫「專利後生元」。2026-11-29 以 Plenibiotic 與 Lactobacillus casei 327 查公開專利標題，沒有對到可核對請求項的號碼，所以不把「專利」兩個字填成已查到的專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effects of heat-killed Lactobacillus casei subsp. casei 327 intake on defecation in healthy volunteers",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6081609/",
+        "note": "Bioscience of Microbiota, Food and Health。DOI 10.12938/bmfh.17-025。每日 25 mg，2 週。材料由龜田製菓提供。"
+      }
+    ],
+    "note": "這篇是人體隨機雙盲試驗。Kerry 頁的 50 mg 與論文的 25 mg 不同，功效句以論文摘要的 25 mg 為準。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://supplements.kerry.com/wp-content/uploads/2026/07/DigestiveHealth-ry.png",
+      "localPath": "",
+      "caption": "Kerry 消化健康頁的圖片。該頁寫到 Plenibiotic，這張不是粉末近照。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SupplySide Global 2026: What’s happening on the show floor",
+      "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-11-29",
+      "whatItContributes": "2026-10-14：Concordix 的 BeautyBiotic 概念把 Plenibiotic 與生物素放在一起。"
+    },
+    {
+      "title": "Digestive Health",
+      "url": "https://supplements.kerry.com/proactive-health/digestive-health/",
+      "publisher": "Kerry",
+      "channel": "supplier_site",
+      "accessed": "2026-11-29",
+      "whatItContributes": "商品名、熱處理 Lacticaseibacillus paracasei 327，以及 50 mg 與 100 mg。"
+    },
+    {
+      "title": "PMC6081609",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6081609/",
+      "publisher": "Bioscience of Microbiota, Food and Health",
+      "channel": "paper",
+      "accessed": "2026-11-29",
+      "whatItContributes": "每日 25 mg、2 週，以及排便次數的摘要。"
+    },
+    {
+      "title": "Plenibiotic 稻米來源後生元",
+      "url": "https://www.chending.com.tw/catalog-detail/plenibiotic/",
+      "publisher": "呈定企業有限公司",
+      "channel": "other",
+      "accessed": "2026-11-29",
+      "whatItContributes": "台灣目錄列出商品名，並寫它屬於 Kerry。沒有寫獨家。"
+    },
+    {
+      "title": "呈定經銷品牌",
+      "url": "https://www.chending.com.tw/brand/",
+      "publisher": "呈定企業有限公司",
+      "channel": "other",
+      "accessed": "2026-11-29",
+      "whatItContributes": "Kerry 那一列寫的是粉末油脂、MCT 油粉與芥花油粉。"
+    },
+    {
+      "title": "植物性乳酸桿菌 K-1",
+      "url": "https://newin.com.tw/post/1417/",
+      "publisher": "台灣荃新",
+      "channel": "other",
+      "accessed": "2026-11-29",
+      "whatItContributes": "同菌株的 K-1 原料頁。沒有寫 Plenibiotic。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-11-29",
+    "notes": "從 SupplySide Global 2026 展前稿的 Concordix BeautyBiotic 進入 Kerry 消化健康頁、PMC6081609，以及呈定與荃新的台灣頁。K-1 沒有升格成 Plenibiotic 的原廠代理。酪蛋白沒有併進乳酸菌列。"
+  }
+}

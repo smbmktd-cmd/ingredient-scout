@@ -1,0 +1,199 @@
+{
+  "id": "butishield",
+  "example": false,
+  "names": {
+    "commonZh": "微囊化丁酸鈣",
+    "commonEn": "microencapsulated calcium butyrate",
+    "trade": "ButiShield（Kemin 的人用丁酸鈣商品名；技術名 MicroPEARLS）",
+    "scientific": "不適用植物學名。成分是丁酸鈣。Kemin 產品頁寫丁酸高於 35%。龍泉堂頁寫一般名酪酸鈣，規格丁酸 35% 以上、鈣 7% 以上。不是酪酸菌 Clostridium butyricum，也不是 γ-胺基丁酸。"
+  },
+  "supply": {
+    "supplierName": "Kemin Industries",
+    "supplierCountry": "美國",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無台灣關聯廠商",
+    "relationshipNote": "2026-11-29 以 ButiShield、ブチシールド、MicroPEARLS、Kemin、丁酸鈣、酪酸鈣、calcium butyrate，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Kemin 北美與亞太產品頁、龍泉堂原料頁與 2025-05-12 新聞稿。龍泉堂寫自 Kemin 取得日本獨家銷售權，地址在東京，不是台灣公司。site:com.tw 複查沒有這個商品名。和聚登錄資料裡的 3-羥基-3-甲基丁酸鈣是另一個添加物，不是丁酸鈣。查核日 2026-11-29。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "ButiShield、丁酸鈣與 butyrate 在原料分頁是 0 筆。關鍵字「丁酸」在原料只落到 γ-胺基丁酸。添加物「丁酸」有 8 筆，其中品名丁酸是香料、限用為香料，其餘是丁酸酯或其他丁酸鹽。香料丁酸不是這支微囊丁酸鈣，這次不把它寫成腸道原料已經列名。",
+    "lookupDate": "2026-11-29",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "ButiShield",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "丁酸鈣",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "中文鹽名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "丁酸",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "γ-胺基丁酸",
+        "restrictionNote": "id 17739。不是未確認分類。備註是發酵製取的 GABA 使用限制，不是丁酸鈣。",
+        "unconfirmedSafety": false,
+        "note": "因為「γ-胺基丁酸」含有丁酸兩個字。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "butyric",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "酪酸菌；γ-胺基丁酸",
+        "restrictionNote": "id 17501 酪酸菌，學名 Clostridium butyricum，部位菌體。id 17739 是 GABA。",
+        "unconfirmedSafety": false,
+        "note": "兩筆都不是丁酸鈣。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "丁酸",
+        "category": "",
+        "resultCount": 8,
+        "matchedName": "丁酸（另有丁酸酯等）",
+        "restrictionNote": "品名「丁酸」、外文名 Butyric Acid 的那一筆是香料，各類食品視需要適量，限用為香料。同一次還有丁酸乙酯、丁酸丁酯，以及 3-羥基-3-甲基丁酸鈣、核黃素四丁酸酯。",
+        "unconfirmedSafety": false,
+        "note": "8 筆都不是微囊丁酸鈣。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "butyric",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "丁酸",
+        "restrictionNote": "香料 Butyric Acid。限用為香料。",
+        "unconfirmedSafety": false,
+        "note": "英文只命中香料那一筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "ButiShield",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名在添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "丁酸鈣",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程（2026-11-01 至 2026-11-28）的新增與變更文字沒有丁酸鈣或 ButiShield。資料時間戳 2026-11-28 06:19。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-11-29 連線 consumer.fda.gov.tw 的原料平臺與添加物列表出現 curl exit 35，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-28 06:19。香料丁酸沒有併進丁酸鈣。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Kemin 產品頁：低氣味的丁酸來源，丁酸高於 35%，並寫腸壁與腸道環境。頁首聲明這些句子沒有經美國 FDA 評估，而且部分句子只限美國，除非網站另有說明。",
+      "NutraIngredients 的試驗摘要：單臂、20 名有輕微腸胃症狀的成人，每日 600 mg（丁酸至少 210 mg），6 週。寫消化不良等分數下降，並寫沒有嚴重不良事件。這不是安慰劑對照。"
+    ],
+    "suggestedDosage": "ClinicalTrials.gov NCT06397482：每日一顆 600 mg，空腹，至少在第一餐前 30 分鐘；膠囊含丁酸至少 35%。龍泉堂轉述同一次試驗為 600 mg／日、相當於丁酸 210 mg、42 天。",
+    "dosageNote": "600 mg 是這次單臂試驗的每日膠囊量，不是平台上限。丁酸鈣這次沒有列名。香料丁酸的「視需要適量」不能套到這個膠囊。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US9867809B2 Encapsulated active ingredients for controlled enteric release",
+        "url": "https://patents.google.com/patent/US9867809B2/en",
+        "note": "受讓人 Kemin Industries Inc。摘要寫動物食用的顆粒，活性包含丁酸金屬鹽。說明書把鈣列在可包覆的金屬鹽裡，較佳例是鋅鹽，並寫噴霧冷凍。標題與這次讀到的摘要沒有 ButiShield。讀取日 2026-11-29。"
+      }
+    ],
+    "note": "Kemin 2024-01-25 的腸道趨勢文把 US9867809B2 寫成噴霧冷凍技術的專利。專利頁的用途句子是飼料，沒有升格成人用商品專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "NCT06397482 Effects of an Encapsulated Calcium Butyrate Dietary Supplement on Gut Health",
+        "url": "https://clinicaltrials.gov/study/NCT06397482",
+        "note": "Kemin Foods LC。單臂、20 人、2023-10-23 至 2024-01-24、狀態完成。每日 600 mg，丁酸至少 35%。"
+      }
+    ],
+    "note": "人體資料這次看到的是試驗登錄與 2025 年 Probiota Americas 的會議摘要，不是安慰劑對照的期刊論文。證據等級仍標臨床，因為有人體攝取；沒有把它寫成隨機雙盲。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.kemin.com/content/dam/kemin/corporate/ki/company/image/logos/Kemin-Logo-Full-Color.jpg",
+      "localPath": "",
+      "caption": "ButiShield 產品頁這次載入的 Kemin 標誌，不是粉末照片。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SupplySide Global 2026: What’s happening on the show floor",
+      "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-11-29",
+      "whatItContributes": "2026-10-14 展前稿：Kemin 攤位的 Gutopia 包含 ButiShield 微囊丁酸。"
+    },
+    {
+      "title": "ButiShield",
+      "url": "https://www.kemin.com/na/en-us/markets/human-nutrition/products/butishield",
+      "publisher": "Kemin",
+      "channel": "supplier_site",
+      "accessed": "2026-11-29",
+      "whatItContributes": "商品名、丁酸高於 35%、MicroPEARLS，以及美國宣稱限制。"
+    },
+    {
+      "title": "NCT06397482",
+      "url": "https://clinicaltrials.gov/study/NCT06397482",
+      "publisher": "ClinicalTrials.gov",
+      "channel": "other",
+      "accessed": "2026-11-29",
+      "whatItContributes": "600 mg、單臂、20 人、丁酸至少 35%。"
+    },
+    {
+      "title": "US9867809B2",
+      "url": "https://patents.google.com/patent/US9867809B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-11-29",
+      "whatItContributes": "Kemin 的丁酸金屬鹽包覆專利。摘要寫的是動物。"
+    },
+    {
+      "title": "龍泉堂 ButiShield 上市稿",
+      "url": "https://prtimes.jp/main/html/rd/p/000000028.000025145.html",
+      "publisher": "PR Times",
+      "channel": "news",
+      "accessed": "2026-11-29",
+      "whatItContributes": "2025-05-12：龍泉堂寫取得日本獨家銷售權。地址在東京。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-11-29",
+    "notes": "從 NutraIngredients 2026-10-14 的 SupplySide Global 攤位預告進入 Kemin 產品頁、NCT06397482 與 US9867809B2。酪酸菌與 γ-胺基丁酸沒有併進這一筆。日本獨家銷售沒有寫成台灣代理。"
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "id": "humiome-post-lb",
+  "example": false,
+  "names": {
+    "commonZh": "熱處理發酵乳桿菌與德氏乳桿菌組合（後生元）",
+    "commonEn": "heat-treated Limosilactobacillus fermentum and Lactobacillus delbrueckii postbiotic",
+    "trade": "Humiome Post LB（dsm-firmenich 的商品名。舊文獻寫 Lactobacillus acidophilus LB、Lactobacillus LB，藥品名 Lactéol）",
+    "scientific": "dsm-firmenich 圖說寫 L. fermentum（CNCM I-2998）與 L. delbrueckii（CNCM I-4831）。2016 年 Therapeutic Advances 綜述把同一組編號寫成 L. fermentum LB-f 與 L. delbrueckii LB-d，比例 95:5，並沿用舊名 L. acidophilus LB。ClinicalTrials.gov NCT07471659 有一處把兩株都寫成 CNCM I-4831，與圖說不一致，都留下。"
+  },
+  "supply": {
+    "supplierName": "dsm-firmenich",
+    "supplierCountry": "瑞士",
+    "relationship": "taiwan_distributor",
+    "taiwanPartyName": "宸品股份有限公司（原料頁與帝斯曼-芬美意品牌頁列出 Humiome Post LB；沒有寫獨家）。向日芽有限公司的成品寫採用 DSM 的 Humiome 後生元。綠茵生技另把 Lactobacillus LB 寫成法國 AdareBiome，沒有寫 Humiome。",
+    "relationshipNote": "2026-11-29 以 Humiome、Post LB、Lactobacillus LB、Lacteol、發酵乳桿菌、德氏乳桿菌、dsm-firmenich、帝斯曼，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開宸品產品頁、宸品 DSM 品牌頁、綠茵益生菌頁與向日芽成品頁。宸品把 Humiome Post LB 放在帝斯曼-芬美意品牌下，頁面自述提供原料與代工，沒有寫總代理。向日芽成品標題有 POST LB，正文寫採用 DSM 的 Humiome Postbiotics，這是成品採用。綠茵寫法國 AdareBiome 的 Lactobacillus LB、ECHO 與超過 40 篇研究，沒有寫 Humiome 或 dsm-firmenich。三頁沒有互相指名，也不把綠茵升格成 Humiome 的代理。沒有看到 dsm-firmenich 官網的台灣夥伴名單。查核日 2026-11-29。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "Humiome 在原料和添加物是 0 筆。Lactobacillus fermentum（id 17511）與 Lactobacillus delbrueckii（id 17509）都列在乳酸菌，部位菌體，可供食品原料或加工使用，不是未確認分類。平台仍用舊屬名，關鍵字 Limosilactobacillus 是 0 筆。卡片沒有寫 CNCM 編號、熱殺菌，或這兩株必須一起用。",
+    "lookupDate": "2026-11-29",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Humiome",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "fermentum",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "id 17511。學名 Lactobacillus fermentum。部位菌體。備註：可供為食品原料或食品加工使用。",
+        "unconfirmedSafety": false,
+        "note": "沒有寫 CNCM I-2998。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "delbrueckii",
+        "category": "",
+        "resultCount": 3,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "id 17509 是 Lactobacillus delbrueckii。id 17510 是 subsp. bulgaricus。id 17515 寫 Lactobacillus lactis, Lactobacillus delbrueckii subsp. Lactis。三筆都是菌體，可供食品原料或加工使用。",
+        "unconfirmedSafety": false,
+        "note": "亞種的大小寫依助手原文，Lactis 的 L 是大寫。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Limosilactobacillus",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "新屬名 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Humiome",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名在添加物 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "fermentum",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "菌名在添加物 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "delbrueckii",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "菌名在添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Humiome",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程（2026-11-01 至 2026-11-28）的新增與變更文字沒有 Humiome、fermentum 或 delbrueckii。資料時間戳 2026-11-28 06:19。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-11-29 連線 consumer.fda.gov.tw 的 id 17511 詳細頁出現 curl exit 35，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-28 06:19，兩株乳酸菌的學名與備註已收在細節欄。新屬名沒有併進舊屬名那兩列。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Nutrition Insight 2026-11-03：展場引述 dsm-firmenich 人員，Humiome Post LB 有超過 41 項臨床試驗，並說它幫助腸壁完整與菌群多樣性。這是報導裡的公司說法，不是這次讀到的論文人數。",
+      "公司圖說：兩株熱穩定後生元加發酵培養基，粉末每克 600 億個失活菌，建議每日 340 mg。",
+      "2016 年綜述：同一組 CNCM 編號的熱處理培養，在藥品 Lactéol 是 100 億個菌加 160 mg 培養基。其中厄瓜多的嬰兒試驗寫腹瀉比安慰劑少約 1 天。那是藥品劑型，不是 340 mg 粉末。"
+    ],
+    "suggestedDosage": "公司圖說與軟糖資料：340 mg／日，並寫約 200 億個失活菌。NCT06937814 的招募試驗是 170 mg／日、8 週，還沒有結果。2016 年綜述的藥品膠囊是 100 億個菌加 160 mg 培養基。",
+    "dosageNote": "340 mg、170 mg 與藥品的 100 億個菌不是同一份文件的劑量，都留下。平台乳酸菌列沒有毫克上限。列名不是這支混合物或藥品劑量的核准。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "EP1608737A1 Lactobacillus fermentum strain and uses thereof",
+        "url": "https://patents.google.com/patent/EP1608737A1/en",
+        "note": "申請人欄寫 Institut National de la Santé et de la Recherche Médicale 與 Axcan Pharma SA。請求項 1 是 2003-03-27 寄存的 Lactobacillus fermentum LB-f，編號 CNCM I-2998。頁面事件寫 Withdrawn。標題沒有 Humiome。讀取日 2026-11-29。"
+      }
+    ],
+    "note": "EP1608737A1 寫的是 L. fermentum LB-f（CNCM I-2998），不是商品名。Google Patents 事件欄寫 Withdrawn。綠茵頁另寫 9 張多國專利，沒有號碼，這次沒有逐件核對。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "A gastrointestinal anti-infectious biotherapeutic agent: the heat-treated Lactobacillus LB",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4699271/",
+        "note": "Therapeutic Advances in Gastroenterology，2016。DOI 10.1177/1756283X15602831。寫明 CNCM I-2998 與 CNCM I-4831，並整理細胞試驗與腹瀉臨床。"
+      }
+    ],
+    "note": "臨床數字來自藥品 Lactéol 的舊試驗，不是 Humiome 這個商品名的 340 mg 粉末。證據等級同時標細胞與臨床。NCT06937814 仍在招募，沒有結果可引用。"
+  },
+  "evidenceLevels": [
+    "cell",
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.dsm-firmenich.com/en/businesses/health-nutrition-care/products/biotics/postbiotics.thumb.800.480.png",
+      "localPath": "",
+      "caption": "dsm-firmenich 後生元頁的頁面縮圖，不是 Humiome 粉末近照。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SupplySide Global 2026: Healthy aging drives GLP-1, gut & menopause launches",
+      "url": "https://www.nutritioninsight.com/news/supplyside-global-2026-healthy-aging-glp-1-menopause.html",
+      "publisher": "Nutrition Insight",
+      "channel": "industry_report",
+      "accessed": "2026-11-29",
+      "whatItContributes": "2026-11-03 展後報導：引述公司說 Humiome Post LB 有超過 41 項臨床試驗。"
+    },
+    {
+      "title": "Humiome Postbiotics infographic",
+      "url": "https://www.dsm-firmenich.com/content/dam/dsm-firmenich/health-nutrition-care/human-nutrition/pdfs/humiome-biotics/DS_Humiome-Postbiotics_Infographic.pdf",
+      "publisher": "dsm-firmenich",
+      "channel": "supplier_site",
+      "accessed": "2026-11-29",
+      "whatItContributes": "CNCM I-2998 與 I-4831、每克 600 億、每日 340 mg。"
+    },
+    {
+      "title": "PMC4699271",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4699271/",
+      "publisher": "Therapeutic Advances in Gastroenterology",
+      "channel": "paper",
+      "accessed": "2026-11-29",
+      "whatItContributes": "同一組保存編號、95:5，以及藥品劑型的臨床整理。"
+    },
+    {
+      "title": "NCT06937814",
+      "url": "https://clinicaltrials.gov/study/NCT06937814",
+      "publisher": "ClinicalTrials.gov",
+      "channel": "other",
+      "accessed": "2026-11-29",
+      "whatItContributes": "招募中的 170 mg、8 週試驗。菌株編號與圖說一致。還沒有結果。"
+    },
+    {
+      "title": "Humiome Post LB 後生元",
+      "url": "https://www.champion-bio.com/tw/product-detail/postbiotics_humiome_post_lb/",
+      "publisher": "宸品股份有限公司",
+      "channel": "other",
+      "accessed": "2026-11-29",
+      "whatItContributes": "台灣原料頁列出商品名，並寫兩株熱滅活菌。沒有寫獨家。"
+    },
+    {
+      "title": "宸品的帝斯曼-芬美意品牌頁",
+      "url": "https://www.champion-bio.com/tw/brand-detail/dsm/",
+      "publisher": "宸品股份有限公司",
+      "channel": "other",
+      "accessed": "2026-11-29",
+      "whatItContributes": "把 Humiome Post LB 放在帝斯曼-芬美意品牌下。"
+    },
+    {
+      "title": "綠茵益生菌系列",
+      "url": "https://www.greenynbio.com/product/agent/probiotics/",
+      "publisher": "綠茵生技",
+      "channel": "other",
+      "accessed": "2026-11-29",
+      "whatItContributes": "Lactobacillus LB 寫成法國 AdareBiome。沒有寫 Humiome。"
+    },
+    {
+      "title": "BENEFITS10 乳桿菌後生元",
+      "url": "https://www.sundanceofficial.com/products/benefits10-probiotics-postlb-1box",
+      "publisher": "向日芽有限公司",
+      "channel": "other",
+      "accessed": "2026-11-29",
+      "whatItContributes": "成品頁寫採用 DSM 的 Humiome Postbiotics。不是原料代理契約。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-11-29",
+    "notes": "從 Nutrition Insight 2026-11-03 的展後產業報導進入 dsm-firmenich 圖說、PMC4699271 與 NCT06937814。同一篇報導的 Novaberin 含印度小檗，那一筆是未確認分類，沒有收進本日。綠茵的 AdareBiome 與宸品的 Humiome 沒有併成同一份代理。"
+  }
+}

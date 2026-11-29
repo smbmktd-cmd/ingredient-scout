@@ -1,0 +1,147 @@
+{
+  "id": "covitol",
+  "example": false,
+  "names": {
+    "commonZh": "天然來源維生素E（RRR-α-生育醇）",
+    "commonEn": "natural-source vitamin E (RRR-alpha-tocopherol)",
+    "trade": "Covitol（Kensing 的天然來源維生素 E 商品名。同頁另有葵花來源的 Sun E，不是這支）",
+    "scientific": "不適用植物學名。Fi Europe 展品頁寫純 RRR-alpha-tocopherol。F-1300 規格頁寫游離型，最低 872 mg／g（1300 IU／g）。不是已收錄的葵花植物固醇酯。"
+  },
+  "supply": {
+    "supplierName": "Kensing",
+    "supplierCountry": "美國",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無台灣關聯廠商",
+    "relationshipNote": "2026-11-30 以 Covitol、Kensing、天然維生素E、vitamin E、tocopherol，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Kensing 植物維生素 E 頁、F-1300 頁與 Fi Europe 展品頁。維生素 E 頁寫產品在美國製造，地址在伊利諾州 Kankakee。展商卡的國家欄寫西班牙，Ingredients Network 的 Covitol 供應地也寫西班牙，與「美國製造」並存，都留下。同日再用「Covitol 台灣」「Kensing 台灣 維生素E」獨立複查，沒有打開寫明這個商品名的台灣廠商產品頁。查核日 2026-11-30。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "商品名 Covitol 在原料和添加物都是 0 筆。原料「維生素E」0 筆。添加物「維生素E」12 筆，含抗氧化劑與營養添加劑、合成與天然、游離與乙酸酯。最接近游離 RRR-α 的營養添加劑是濃縮 d-α-生育醇：膠囊與錠狀每日總維生素 E 不得高於 400 I.U.（268 mg d-α-tocopherol），一般食品不得高於 18 mg α-T.E.，並限於補充營養素。12 筆不是同一規格。",
+    "lookupDate": "2026-11-30",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Covitol",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名在原料 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "維生素E",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "原料 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "維生素E",
+        "category": "",
+        "resultCount": 12,
+        "matchedName": "生育醇；混合濃縮生育醇；濃縮 d-α-生育醇；乙酸 d-α-生育醇酯等",
+        "restrictionNote": "營養添加劑 id 184 濃縮 d-α-生育醇：膠囊錠狀每日總維生素 E 不得高於 400 I.U.（268 mg d-α-tocopherol）；其他一般食品不得高於 18 mg α-T.E.；嬰兒食品不得高於 7.5 mg α-T.E.。使用限制：限於補充食品中不足之營養素時使用。id 185 是乙酸酯，上限文字相同。抗氧化劑列另有合成 dl-α 與混合濃縮生育醇。",
+        "unconfirmedSafety": false,
+        "note": "12 筆都是添加物。F-1300 寫的是游離 RRR-α，較接近 id 184，不是整列 12 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Covitol",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名在添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "維生素E",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程（2026-11-01 至 2026-11-30）沒有維生素 E 或 Covitol 的異動。資料時間戳 2026-11-30 06:17。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-11-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17，siteTotals 原料 1709、添加物 804。營養添加劑 id 184、185 的上限如上。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Fi Europe 展品頁：Covitol 是純 RRR-alpha-tocopherol，並寫生物利用率是合成型的兩倍。同頁把心臟、腦、眼、免疫與皮膚寫成支持方向。沒有附試驗人數。",
+      "Kensing 維生素 E 頁：Covitol 是天然來源維生素 E，用於保健食品、食品與飲料。同頁寫植物維生素 E 產品在美國製造。沒有寫每日毫克。"
+    ],
+    "suggestedDosage": "這次打開的展品頁、品牌頁與 F-1300 頁都沒有寫每日攝取毫克。F-1300 寫的是油劑含量：游離 RRR-α-生育醇最低 872 mg／g（1300 IU／g）。",
+    "dosageNote": "1300 IU／g 是規格濃度，不是每日劑量。「兩倍生物利用率」是展品頁的句子，這次沒有打開對應論文。營養添加劑的膠囊錠狀上限是每日總維生素 E 400 I.U.，而且限於補充營養素。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-11-30 以 Covitol、Kensing、RRR-alpha-tocopherol 查打開的產品頁與展品頁，沒有對到掛這個商品名的專利號。沒有查完就不能寫成無專利。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "展品頁的兩倍生物利用率沒有附期刊。這次沒有打開一篇以 Covitol 為材料的人體試驗，不把天然與合成維生素 E 的通論算成這支的文獻。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://kensingsolutions.com/wp-content/uploads/2022/11/RRR-Plant-based-Vitamin-E_v1.jpg",
+      "localPath": "",
+      "caption": "Kensing 植物來源維生素 E 頁的主圖，涵蓋 Covitol 所在的產品線，不是單罐 F-1300。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Covitol — Twice the Bioavailability, Naturally Better Vitamin E",
+      "url": "https://visitor.figlobal.com/event/fi-europe2026/product/UHJvZHVjdF8xNTYzNTU3",
+      "publisher": "Fi Europe 2026 展品頁",
+      "channel": "exhibition",
+      "accessed": "2026-11-30",
+      "whatItContributes": "商品名、RRR-alpha-tocopherol，以及合成型兩倍生物利用率這句。沒有試驗人數。"
+    },
+    {
+      "title": "Supplement industry must-sees at Fi Europe 2026",
+      "url": "https://www.nutraingredients.com/Article/2026/11/17/supplement-industry-must-sees-at-fi-europe-2026/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-11-30",
+      "whatItContributes": "Kensing 攤位 30H38 把 Covitol 寫成運動營養飲料用的天然來源維生素 E。同段的 Sunvasterol 是植物固醇，不是這支。"
+    },
+    {
+      "title": "Plant-based Natural Vitamin E",
+      "url": "https://kensingsolutions.com/products/plant-based-vitamin-e/",
+      "publisher": "Kensing",
+      "channel": "supplier_site",
+      "accessed": "2026-11-30",
+      "whatItContributes": "Covitol 產品線名單，含 F-1300。並寫植物維生素 E 在美國製造。"
+    },
+    {
+      "title": "Covitol F-1300",
+      "url": "https://kensingsolutions.com/kensing-products/covitol-f-1300/",
+      "publisher": "Kensing",
+      "channel": "supplier_site",
+      "accessed": "2026-11-30",
+      "whatItContributes": "一個油劑規格：游離 RRR-α-生育醇最低 872 mg／g（1300 IU／g）。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-11-30",
+    "notes": "從 Fi Europe 2026 的 Covitol 展品頁進到 Kensing 產品線與 F-1300。同展的 Sunvasterol 已在先前日報，沒有併進維生素 E。美國製造與西班牙供應地的寫法都留下。"
+  }
+}

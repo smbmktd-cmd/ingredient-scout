@@ -1,0 +1,197 @@
+{
+  "id": "vitacholine",
+  "example": false,
+  "names": {
+    "commonZh": "膽鹼（重酒石酸鹽與氯化鹽）",
+    "commonEn": "choline (bitartrate and chloride salts)",
+    "trade": "VitaCholine（Balchem 的膽鹼鹽商品名。系列另有包覆規格 Pro-Flo。統園目錄寫重酒石酸膽鹼／氯化膽鹼）",
+    "scientific": "不適用植物學名。成分是膽鹼的鹽。Balchem 重酒石酸頁寫膽鹼陽離子約佔 40%。不是未確認分類的磷脂醯膽鹼純化物，也不是已收錄的胞磷膽鹼。"
+  },
+  "supply": {
+    "supplierName": "Balchem",
+    "supplierCountry": "美國",
+    "relationship": "unknown",
+    "taiwanPartyName": "統園企業股份有限公司（機能性素材目錄列出 VitaCholine；頁首自述公司做原料代理，這頁沒有寫 Balchem 授權或獨家）",
+    "relationshipNote": "2026-11-30 打開統園機能性素材頁，目錄文字是「重酒石酸膽鹼/氯化膽鹼 VitaCholine™」。同頁頁首是「專業保健食品原料代理」，沒有針對這支寫指定或獨家。Balchem 重酒石酸頁與 Nutrition Insight 2026-11-05 沒有點名台灣公司。這是該公司目錄與頁首自述，不升格為原廠已證實的代理。查核日 2026-11-30。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "商品名在原料和添加物都是 0 筆。添加物「膽生僉」2 筆，英文是 Choline Bitartrate 與 Choline Chloride，都屬營養添加劑，可於各類食品視需要適量使用，但限於補充營養素。原料「膽鹼」1 筆是未確認的磷脂醯膽鹼純化物，不是這兩種鹽。檸檬酸膽鹼是 0 筆。統園寫膽鹼，助手中文寫膽生僉，官方頁這次沒打開。",
+    "lookupDate": "2026-11-30",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "VitaCholine",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名在原料 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "膽鹼",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "磷脂醯膽鹼",
+        "restrictionNote": "id 16554。外文名 Phosphatidylcholine。部位純化物。備註：非屬准用之食品添加物或可供食品使用之原料，尚不得用於食品。",
+        "unconfirmedSafety": true,
+        "note": "這一筆是磷脂醯膽鹼，不是重酒石酸鹽或氯化鹽。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "膽生僉",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "重酒石酸膽生僉；氯化膽生僉",
+        "restrictionNote": "id 229 外文名 Choline Bitartrate。id 230 外文名 Choline Chloride。兩筆都是(八)營養添加劑。使用食品範圍及限量：可於各類食品中視實際需要適量使用。使用限制：限於補充食品中不足之營養素時使用。",
+        "unconfirmedSafety": false,
+        "note": "助手中文是「膽生僉」。統園目錄寫「膽鹼」。兩種寫法都留下。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "choline bitartrate",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "重酒石酸膽生僉",
+        "restrictionNote": "與 id 229 同一筆。",
+        "unconfirmedSafety": false,
+        "note": "英文對到重酒石酸鹽。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "choline chloride",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "氯化膽生僉",
+        "restrictionNote": "與 id 230 同一筆。",
+        "unconfirmedSafety": false,
+        "note": "英文對到氯化鹽。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "choline citrate",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Nutrition Insight 引述的檸檬酸鹽規格，添加物是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "VitaCholine",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名在添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "膽鹼",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程（2026-11-01 至 2026-11-30）沒有膽鹼、VitaCholine 或膽生僉的異動。資料時間戳 2026-11-30 06:17。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-11-30 連線 consumer.fda.gov.tw 的原料平臺與添加物列表都出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17，siteTotals 原料 1709、添加物 804。添加物 id 229、230 的英文名與限制如上。原料 id 16554 是另一個化合物。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Nutrition Insight 2026-11-05：Balchem 說 VitaCholine 是乙醯膽鹼的前驅物，並引一項停經後婦女的 fMRI。同篇引述氯化膽鹼適合高劑量液體、檸檬酸鹽適合酸性飲料，Pro-Flo 是包覆後方便打錠的規格。",
+      "Nutrients 2026-01-30（doi 10.3390/nu18030459）：20 名 50–65 歲停經後婦女，單次 1650 mg 重酒石酸膽鹼（約 678 mg 元素膽鹼）或安慰劑，三小時後掃描。工作記憶成績沒有差異；2-back 相對 0-back 時，右側顳葉活化下降。論文方法段寫的是 choline bitartrate，沒有寫 VitaCholine。",
+      "Balchem 研究頁把同一項佛蒙特大學試驗寫成使用 VitaCholine。論文與供應商頁的品名不一致，都留下。"
+    ],
+    "suggestedDosage": "這次打開的 Balchem 重酒石酸頁沒有寫每日毫克。論文的單次試驗量是 1650 mg 重酒石酸膽鹼。同頁寫膽鹼陽離子約佔 40%。",
+    "dosageNote": "1650 mg 是這篇試點試驗的單次重酒石酸鹽量，不是平台上限，也不是 Balchem 寫成的每日建議。添加物只寫補充營養素時可視需要適量使用，沒有毫克上限。Nutrition Insight 把試驗量寫成 1650 mg choline，比論文少寫了 bitartrate。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US12274994 Choline chloride compositions",
+        "url": "https://patents.justia.com/patent/12274994",
+        "note": "Balchem。2025-04-15 核准。摘要是不結塊、可自由流動的氯化膽鹼組成物。沒有寫 VitaCholine 這個商品名。"
+      },
+      {
+        "title": "WO2025194109A1 Compositions and methods for improving brain function",
+        "url": "https://patents.google.com/patent/WO2025194109A1/en",
+        "note": "申請人含 Balchem 與 University of Vermont。2025-09-18 公開，狀態是 pending。說明書提到口服 1650 mg 膽鹼後的 fMRI。"
+      }
+    ],
+    "note": "Pro-Flo 在 Nutrition Insight 被寫成 Group-IPS 的專利粒子技術。這次沒有對到那個包覆專利的號碼，不把 US12274994 說成 Pro-Flo 的專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Oral Choline Reduced Working Memory-Related Brain Activation in Postmenopausal Women: A Pilot Study",
+        "url": "https://doi.org/10.3390/nu18030459",
+        "note": "Nutrients，2026-01-30。20 人交叉、單次 1650 mg 重酒石酸膽鹼。成績沒有優於安慰劑；有腦部活化差異。"
+      }
+    ],
+    "note": "已打開這一篇。它是試點，而且方法段沒有寫商品名。供應商另有行銷頁把材料寫成 VitaCholine。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://balchem.com/wp-content/uploads/2024/08/800x533_logos_VitaCholine.jpg",
+      "localPath": "",
+      "caption": "Balchem 重酒石酸膽鹼頁載入的 VitaCholine 標誌，不是粉末照片。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brain health supplements expand into digital overload and menopause brain fog",
+      "url": "https://www.nutritioninsight.com/news/brain-health-supplements-kemin-balchem-saanroo-probi.html",
+      "publisher": "Nutrition Insight",
+      "channel": "industry_report",
+      "accessed": "2026-11-30",
+      "whatItContributes": "2026-11-05：商品名、停經後 fMRI 的敘述、氯化鹽與檸檬酸鹽的應用，以及 Pro-Flo。"
+    },
+    {
+      "title": "Supplement industry must-sees at Fi Europe 2026",
+      "url": "https://www.nutraingredients.com/Article/2026/11/17/supplement-industry-must-sees-at-fi-europe-2026/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-11-30",
+      "whatItContributes": "2026-11-17：Balchem 攤位 30D68 展出 VitaCholine，並寫認知與肝臟、用於即飲。"
+    },
+    {
+      "title": "Choline Bitartrate",
+      "url": "https://balchem.com/hnh/products/mn/choline/choline-bitartrate/",
+      "publisher": "Balchem",
+      "channel": "supplier_site",
+      "accessed": "2026-11-30",
+      "whatItContributes": "重酒石酸鹽頁：膽鹼陽離子約 40%，並連結 VitaCholine 品牌。沒有寫每日毫克。"
+    },
+    {
+      "title": "統園機能性素材",
+      "url": "https://www.tyig.com.tw/web/product/product.jsp?lang=tw",
+      "publisher": "統園企業",
+      "channel": "other",
+      "accessed": "2026-11-30",
+      "whatItContributes": "目錄列出「重酒石酸膽鹼/氯化膽鹼 VitaCholine™」。頁首自述原料代理，沒有寫獨家。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-11-30",
+    "notes": "從 Nutrition Insight 2026-11-05 的腦健康產業稿進到 Balchem 頁、Fi Europe 名錄、Nutrients 論文與統園目錄。磷脂醯膽鹼那一筆未確認，沒有併進這支鹽。胞磷膽鹼也沒有併進來。"
+  }
+}

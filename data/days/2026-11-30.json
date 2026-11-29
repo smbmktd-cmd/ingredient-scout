@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-30",
+  "example": false,
+  "title": "2026-11-30 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：AngeoPro 為新聞；Fibregum、Covitol、PurusPro 為展覽；VitaCholine 為產業報導。未收未確認安全性項目：蘋果薄荷（MintyBright Nu，Mentha suaveolens，id 16226）、麵包蟲（Nutriearth 維生素 D3 油的來源，Tenebrio molitor，id 16458）、總序天冬（Aspurūs，Asparagus racemosus，id 16069）。金合歡與兒茶不是阿拉伯膠。磷脂醯膽鹼不是膽鹼鹽。啤酒酵母未純化的列名不是酵母蛋白。β-聚葡萄糖不是大麥蛋白。Sunvasterol 不是 Covitol。",
+  "picks": [
+    "angeopro",
+    "fibregum",
+    "vitacholine",
+    "covitol",
+    "puruspro"
+  ]
+}

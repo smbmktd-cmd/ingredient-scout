@@ -1,0 +1,181 @@
+{
+  "id": "fibregum",
+  "example": false,
+  "names": {
+    "commonZh": "阿拉伯膠（金合歡膠）",
+    "commonEn": "acacia gum (gum arabic)",
+    "trade": "Fibregum（Nexira 的預生元阿拉伯膠商品名。同站另有 inavea 系列，不是這支）",
+    "scientific": "Nexira 阿拉伯膠頁寫樹液來自 Acacia senegal 或 Acacia seyal。原料檔另寫 Acacia senegal (L.) Willd. 與 Acacia seyal Delile。不是未確認的金合歡 Acacia farnesiana，也不是未確認的兒茶 Acacia catechu。"
+  },
+  "supply": {
+    "supplierName": "Nexira",
+    "supplierCountry": "法國",
+    "relationship": "unknown",
+    "taiwanPartyName": "待確認",
+    "relationshipNote": "2026-11-30 以 Fibregum、Nexira、阿拉伯膠、acacia gum，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。已打開盛美的 Carolean 頁，那是 Nexira 的另一支原料，頁上沒有 Fibregum。已打開捷成 2021-06-30 新聞，公司自述是 Nexira 大中國區一級經銷，研討會在上海，不是台灣公司。佳研國際的新聞頁回 HTTP 500，搜尋摘要提到引進 nexira，原文沒打開，不能當成 Fibregum 的代理。缺一份寫明 Fibregum 的台灣產品頁。查核日 2026-11-30。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "商品名 Fibregum 在原料和添加物都是 0 筆。原料「阿拉伯膠」1 筆（id 17284），次分類是草木本植物來源製取，外文名 Acacia gum, Arabic gum。學名、部位、備註都是空的，沒有未確認標記。關鍵字 acacia 另命中未確認的金合歡與兒茶，學名不同，不是這支膠。添加物「阿拉伯膠」0 筆。",
+    "lookupDate": "2026-11-30",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Fibregum",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名在原料 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "阿拉伯膠",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "阿拉伯膠",
+        "restrictionNote": "id 17284。大分類可供食品使用之原料。次分類草、木本植物類來源製取之原料。外文名 Acacia gum, Arabic gum。學名、部位、備註皆空白。",
+        "unconfirmedSafety": false,
+        "note": "這一筆沒有樹種，也沒有每日公克。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "金合歡",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "金合歡",
+        "restrictionNote": "id 16035。外文名 sweet acacia huisache。學名 Acacia farnesiana。未經確認其食用安全性前，不得供為食品原料使用。",
+        "unconfirmedSafety": true,
+        "note": "另一個樹種。不是 senegal 或 seyal 的膠。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "兒茶",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "兒茶",
+        "restrictionNote": "id 16526。學名 Acacia catechu。未經確認其食用安全性前，不得供作食品原料使用。",
+        "unconfirmedSafety": true,
+        "note": "關鍵字 acacia 會掃到。不是這支膠。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "阿拉伯膠",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Fibregum",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名在添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "阿拉伯膠",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程（2026-11-01 至 2026-11-30）沒有阿拉伯膠或 Fibregum 的異動。資料時間戳 2026-11-30 06:17。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-11-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17，siteTotals 原料 1709、添加物 804。id 17284 欄位如上。id 16035、16526 是另外兩個學名。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Nexira 纖維頁：Fibregum 與 inavea Pure Acacia 含至少 90% 可溶性纖維（乾重），並寫每日 10 g 有益生元效果。同頁把兩支商品寫在一起。",
+      "2003 年 Microbial Ecology in Health and Disease：材料寫 Fibregum（Colloides Naturels International）。兩個各 10 人的試驗。10 與 15 g／日、10 天，糞便雙歧桿菌與乳酸菌增加。耐受試驗加到 70 g／日，文中寫到 30 g／日與蔗糖的腸道不適沒有統計差異。"
+    ],
+    "suggestedDosage": "Nexira 纖維頁寫益生元效果的建議量是每日 10 g。2003 年試驗用 10 與 15 g／日、10 天。",
+    "dosageNote": "10 g 是供應商頁對 Fibregum 與 inavea 一起寫的建議，也是 2003 年 Fibregum 試驗的一個劑量。平台阿拉伯膠沒有公克上限。2024 年 European Journal of Nutrition 的 10 g 便秘型腸躁試驗寫的是 inavea Pure Acacia，不是 Fibregum。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US20150306162A1 Use of a composition comprising arabic gum for improving gut impermeability",
+        "url": "https://patents.google.com/patent/US20150306162A1/en",
+        "note": "申請人 Nexira International。請求項是使用阿拉伯膠，並可再加果寡糖。說明書把食品用樹種寫成 Acacia senegal 與 Acacia seyal。沒有把商品名寫進請求項。"
+      }
+    ],
+    "note": "這是用途申請公開，不是一件標題就叫 Fibregum 的組成物專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Acacia Gum is a Bifidogenic Dietary Fibre with High Digestive Tolerance in Healthy Humans",
+        "url": "https://doi.org/10.1080/08910600310014377",
+        "note": "Cherbut 等，2003。方法寫材料是 Fibregum，CNI，Rouen。10 與 15 g／日。"
+      }
+    ],
+    "note": "已打開這一篇，材料名稱就是 Fibregum。inavea 的 2024 年試驗沒有算進這支的臨床。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.nexira.com/wp-content/uploads/2020/03/fibregum-4.png",
+      "localPath": "",
+      "caption": "Nexira Fibregum 品牌頁的產品圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fibregum — Celebrating 30 Years of Acacia Fiber Expertise",
+      "url": "https://visitor.figlobal.com/event/fi-europe2026/product/UHJvZHVjdF8xNTY5MzE5",
+      "publisher": "Fi Europe 2026 展品頁",
+      "channel": "exhibition",
+      "accessed": "2026-11-30",
+      "whatItContributes": "展品名、法國製造、非基改，以及乾重至少 90% 可溶性纖維。"
+    },
+    {
+      "title": "Supplement industry must-sees at Fi Europe 2026",
+      "url": "https://www.nutraingredients.com/Article/2026/11/17/supplement-industry-must-sees-at-fi-europe-2026/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-11-30",
+      "whatItContributes": "Nexira 攤位 31H64 同時提到 Fibregum 與 inavea，以及酸性飲料與熱處理後的安定性資料。"
+    },
+    {
+      "title": "Fibregum",
+      "url": "https://www.nexira.com/brand/fibregum/",
+      "publisher": "Nexira",
+      "channel": "supplier_site",
+      "accessed": "2026-11-30",
+      "whatItContributes": "品牌頁：樹液、乾重至少 90% 可溶性纖維、法國製造。沒有在這頁單獨再寫 10 g。"
+    },
+    {
+      "title": "Natural fibers: the key to boosting your prebiotic formulations",
+      "url": "https://www.nexira.com/natural-fibers-the-key-to-boosting-your-prebiotic-formulations/",
+      "publisher": "Nexira",
+      "channel": "supplier_site",
+      "accessed": "2026-11-30",
+      "whatItContributes": "2025-06-17：兩種金合歡、至少 90% 纖維，以及每日 10 g 的益生元建議。Fibregum 與 inavea 寫在同一段。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-11-30",
+    "notes": "從 Fi Europe 2026 的 Fibregum 展品頁進到 Nexira 品牌頁、2003 年論文與 US20150306162A1。金合歡與兒茶是另外的未確認學名，沒有併進阿拉伯膠這一筆。inavea 的臨床也沒有併進來。"
+  }
+}

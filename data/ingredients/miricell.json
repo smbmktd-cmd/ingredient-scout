@@ -1,0 +1,155 @@
+{
+  "id": "miricell",
+  "example": false,
+  "names": {
+    "commonZh": "米胚芽多胺萃取物（含亞精胺）",
+    "commonEn": "spermidine-standardized rice germ polyamine extract",
+    "trade": "Miricell（Nutraland USA 的米胚芽多胺商品名。常見問答寫 1% 與 2% 兩種亞精胺規格）",
+    "scientific": "不適用單一植物學名以外的純化物。來源是稻米 Oryza sativa 碾白時的米胚芽。標準化標記是亞精胺，不是分離的 γ-穀維素，也不是小麥胚芽萃取。"
+  },
+  "supply": {
+    "supplierName": "Nutraland USA",
+    "supplierCountry": "美國",
+    "relationship": "unknown",
+    "taiwanPartyName": "生資有限公司（原料頁列出 Miricell，產地寫中國。這頁沒有寫 Nutraland 指定或獨家代理）",
+    "relationshipNote": "2026-12-01 以 Miricell、米胚芽、亞精胺、spermidine、Nutraland，搭配台灣、臺灣、Taiwan、代理、經銷搜尋，並打開生資原料頁與品牌頁。原料頁列出 1% 規格、灰白粉末、可水溶，產地欄寫中國。原廠常見問答寫 BRCGS 與美國 FDA 查廠的設施，公司地址在加州 Irvine，沒有寫中國工廠。兩處產地不一致，都留下。生資首頁寫代理多項國際品牌、獨家代理 31 家，但沒有在 Miricell 這頁點名自己是指定或獨家。台灣商標 MIRICELL（註冊 02470667）權人是 Nutraland USA，代理人是商標申請代理人，不是經銷商。查核日 2026-12-01。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "Miricell、亞精胺、spermidine 在原料與添加物都是 0 筆。原料「米胚芽」1 筆，是 γ-穀維素（id 17377），寫由米糠或米胚芽萃取，每日 300 毫克。那是穀維素，不是這支多胺萃取。添加物的米胚芽與亞精胺是 0 筆，不能把穀維素上限套過來。",
+    "lookupDate": "2026-12-01",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Miricell",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "亞精胺",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "中文成分名 0 筆。spermidine 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "米胚芽",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "γ-穀維素",
+        "restrictionNote": "id 17377：由米糠或米胚芽經萃取製得。每日食用限量 300 毫克。",
+        "unconfirmedSafety": false,
+        "note": "命中的是穀維素，不是米胚芽多胺。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "亞精胺",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。spermidine、米胚芽、Miricell 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "亞精胺",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程沒有亞精胺、Miricell 或米胚芽多胺的異動。資料時間戳 2026-11-30 06:17。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-01 連線 consumer.fda.gov.tw 出現 SSL unexpected EOF，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17。id 17377 的米胚芽字句與 300 毫克上限與上述一致。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "PubMed 40862848 摘要：56 天、單盲、平行、12 名成人，隨機分到每日 1.5 mg 或 3.3 mg 亞精胺（來自 Miricell 米胚芽萃取）。摘要寫與基線比，只有 3.3 mg 組 Beclin-1 增 7.3%、ULK-1 增 13.4%、BDNF 增 12.1%，hs-CRP 降 20.8%、VLDL 降 20.1%、三酸甘油酯降 26.9%。摘要沒有寫安慰劑臂。",
+      "miricell.co 常見問答：把這支定位成自噬與細胞健康的米胚芽多胺，並寫 self-affirmed GRAS。自噬是該頁的定位，不是上面那篇試驗的已確認療效。"
+    ],
+    "suggestedDosage": "試驗摘要的兩個每日劑量是亞精胺 1.5 mg 與 3.3 mg。原廠 2026 簡報另把 2% 規格的 250 mg 萃取寫成 5 mg 亞精胺，當作與其他原料的比較，不是試驗劑量。",
+    "dosageNote": "1.5 mg 與 3.3 mg 是試驗裡的亞精胺量，摘要沒有寫對應的萃取物毫克。All4Nutra 把這兩個劑量換算成 2% 規格的 75 mg 與 165 mg 萃取；那是該文的換算，試驗摘要本身沒有寫 2%。self-affirmed GRAS 不是 FDA 無異議函。平台沒有亞精胺的毫克上限。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "原廠常見問答寫 patent-pending。2026-12-01 以 Miricell、Nutraland rice germ spermidine 查打開的產品頁與 All4Nutra 文，沒有對到公開專利號。沒有查完就不能寫成無專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effects of Spermidine-Rich Rice Germ Extract Supplement on Biomarkers of Healthy Aging and Autophagy: Proof-of-Concept Pilot Study",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40862848/",
+        "note": "Alternative Therapies in Health and Medicine，PubMed 2026-02-07 收錄，PMID 40862848。單盲試點，n=12，Miricell，與基線比。這次讀的是 PubMed 摘要。"
+      }
+    ],
+    "note": "All4Nutra 另提到小麥胚芽的 SmartAge 試驗（JAMA Network Open 2022）主要記憶終點沒有達標。那不是 Miricell，這次沒有重讀全文。證據等級只標這篇人體試點。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://img1.wsimg.com/isteam/ip/36abb6f3-8b1d-4fb5-91af-7928d9345920/Miricell%20Rice%20Germ%20Polyamines_Logo-f1c535d.png",
+      "localPath": "",
+      "caption": "miricell.co 首頁的 Miricell Rice Germ Polyamines 標誌。同頁主視覺是 Getty 的米粒照片，不是包裝。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Longevity Ingredients at SupplySide Global 2026: Recap",
+      "url": "https://www.all4nutra.com/news/longevity-ingredients-ssg2026-7568/",
+      "publisher": "All4Nutra",
+      "channel": "industry_report",
+      "accessed": "2026-12-01",
+      "whatItContributes": "2026-11-20：SupplySide Global 2026 展場的 Miricell 為 2% 米胚芽亞精胺，並整理試點劑量與小麥胚芽試驗的差別。"
+    },
+    {
+      "title": "Miricell FAQ",
+      "url": "https://miricell.co/faq",
+      "publisher": "Nutraland USA",
+      "channel": "supplier_site",
+      "accessed": "2026-12-01",
+      "whatItContributes": "1% 與 2% 規格、米胚芽來源、self-affirmed GRAS，以及不是合成亞精胺鹽的說明。"
+    },
+    {
+      "title": "Effects of Spermidine-Rich Rice Germ Extract Supplement",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40862848/",
+      "publisher": "PubMed",
+      "channel": "paper",
+      "accessed": "2026-12-01",
+      "whatItContributes": "試點摘要的人數、劑量與相對基線的百分比。"
+    },
+    {
+      "title": "米胚芽萃取（含亞精胺）Miricell",
+      "url": "https://www.nutrisense.com.tw/ingredients/rice-germ-extract-miricell/",
+      "publisher": "生資",
+      "channel": "other",
+      "accessed": "2026-12-01",
+      "whatItContributes": "台灣公司原料頁：1% 規格，產地寫中國。沒有寫代理。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-01",
+    "notes": "從 All4Nutra 2026-11-20 的 SupplySide 長壽原料整理進到 miricell.co、PubMed 摘要與生資原料頁。γ-穀維素不是這支。小麥胚芽亞精胺試驗沒有算成 Miricell 的證據。"
+  }
+}

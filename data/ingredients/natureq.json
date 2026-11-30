@@ -1,0 +1,155 @@
+{
+  "id": "natureq",
+  "example": false,
+  "names": {
+    "commonZh": "S-雌馬酚（非大豆植物發酵）",
+    "commonEn": "S-equol from a non-soy plant fermentation",
+    "trade": "NaturEQ（Tech-Inno Health／泰一健康的商品名。頁上亦寫 Natur EQ 99。同站另售日本田村屋的 5% 發酵大豆粉，那支含大豆，不是這支）",
+    "scientific": "不適用植物學名。成分是 S-（−）-雌馬酚。官網寫由非大豆植物前體發酵，植物與菌株在保密協議下才揭露，所以這裡不補學名。不是大豆異黃酮萃取物。"
+  },
+  "supply": {
+    "supplierName": "Tech-Inno Health（泰一健康）",
+    "supplierCountry": "官網中英文頁沒有寫總部國家。聯絡信箱網域是 taiyi-nb.com",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 NaturEQ 的台灣原料代理或經銷。cosmebear 販售 HONGO 雌馬酚成品，標示大豆胚芽抽出發酵物，不是這支",
+    "relationshipNote": "2026-12-01 以 NaturEQ、Natur EQ、S-equol、S-雌馬酚、雌馬酚、Tech-Inno、泰一，搭配台灣、臺灣、Taiwan、代理、經銷、供應商各搜一輪，並打開泰一中英文產品頁。沒有台灣公司頁寫這個商品名。cosmebear 的 HONGO 母之精美寫每 2 粒 S-雌馬酚 10 mg，原料是大豆胚芽抽出發酵物，與 NaturEQ 的非大豆規格不同，只記成品販售。若亞方舟的公司簡介是綜合原料進口，頁上沒有雌馬酚。查核日 2026-12-01。發布前用雌馬酚與 S-equol 再搜一次，仍沒有 NaturEQ 的台灣原料頁。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "NaturEQ、S-equol、雌馬酚、equol 在原料與添加物都是 0 筆。大豆萃取物（id 16930）是種子萃取，每日以異黃酮計 50 毫克。官網寫 NaturEQ 不用大豆原料，不能沿用那一筆。添加物沒有雌馬酚。這次沒查到，不是准用，也不是禁用。",
+    "lookupDate": "2026-12-01",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "NaturEQ",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。Natur EQ 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "雌馬酚",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "中文成分名 0 筆。S-雌馬酚、equol、S-equol 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "異黃酮",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "大豆萃取物；黃豆萃取物",
+        "restrictionNote": "id 16930：大豆 Glycine max 種子萃取。每日以異黃酮計 50 毫克。",
+        "unconfirmedSafety": false,
+        "note": "異黃酮萃取不是 S-雌馬酚。官網寫第三方人體研究的受試物也不是 NaturEQ。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "雌馬酚",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。equol、S-equol、NaturEQ 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "雌馬酚",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程沒有雌馬酚、equol 或 NaturEQ 的異動。資料時間戳 2026-11-30 06:17。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-01 連線 consumer.fda.gov.tw 出現 SSL unexpected EOF，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17。上述 0 筆與 id 16930 的 50 毫克句子依助手資料。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "泰一英文產品頁：建議每日 10 mg S-雌馬酚，並寫這是多數 S-雌馬酚人體研究的劑量。同一頁寫那 9 項人體研究的受試物都不是 NaturEQ。",
+      "同一頁的自有資料：卵巢切除加陰道擴張的大鼠，外用 S-雌馬酚 28 天，看漏尿點壓與組織。頁上寫動物結果不代表人體，數據未發表，人體試驗還在規劃。中文頁把這項用途的中國發明專利寫成 2026 年 9 月已受理，沒有公開號。"
+    ],
+    "suggestedDosage": "官網建議 NaturEQ 99 每日 10 mg S-雌馬酚。同頁寫文獻範圍 10–40 mg，並寫那些人體研究不是用這支原料做的。",
+    "dosageNote": "10 mg 是供應商把其他 S-雌馬酚研究的常見劑量拿來當建議，不是 NaturEQ 自己的已發表人體劑量。同站 5% 發酵大豆粉的建議是每日 200 mg 粉（S-雌馬酚至少 10 mg），那是另一支含大豆的原料。平台沒有雌馬酚的毫克上限。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "中英文產品頁寫盆底用途的中國發明專利申請於 2026 年 9 月受理。頁上沒有申請號或公開號。沒有公開號就不能標成已有專利。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "官網點名的人體研究寫明受試物不是 NaturEQ，這次沒有逐篇打開，所以不標成這支原料的臨床文獻。自有大鼠資料頁上寫尚未發表。證據等級先留空。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://techinnohealth.com/assets/og-equol.jpg",
+      "localPath": "",
+      "caption": "泰一英文 S-雌馬酚頁的社群預覽圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tech-Inno Health Launches Branded Ingredients Business, Highlighting Urolithin A, S-Equol and Mulberry Leaf Extract",
+      "url": "https://www.businesswire.com/news/home/20261112773293/en/Tech-Inno-Health-Launches-Branded-Ingredients-Business-Highlighting-Urolithin-A-S-Equol-and-Mulberry-Leaf-Extract",
+      "publisher": "Business Wire",
+      "channel": "news",
+      "accessed": "2026-12-01",
+      "whatItContributes": "2026-11-12：SupplySide Global 2026 推出 NaturEQ，寫非大豆、至少 99%、碳-14 與手性 HPLC，以及盆底臨床前與專利申請。"
+    },
+    {
+      "title": "泰一健康品牌原料發布",
+      "url": "https://techinnohealth.com/news/branded-ingredients-launch-2026/",
+      "publisher": "Tech-Inno Health",
+      "channel": "supplier_site",
+      "accessed": "2026-12-01",
+      "whatItContributes": "公司新聞頁複述 2026-11-12 的發布，並把展會寫成 SupplySide Global 2026。"
+    },
+    {
+      "title": "Natural S-Equol",
+      "url": "https://techinnohealth.com/en/equol/",
+      "publisher": "Tech-Inno Health",
+      "channel": "supplier_site",
+      "accessed": "2026-12-01",
+      "whatItContributes": "10 mg 建議、第三方研究不是這支原料，以及未發表的大鼠外用資料。"
+    },
+    {
+      "title": "泰一天然 S-雌馬酚",
+      "url": "https://techinnohealth.com/equol/",
+      "publisher": "泰一健康",
+      "channel": "supplier_site",
+      "accessed": "2026-12-01",
+      "whatItContributes": "中文頁把 99% 非大豆規格與 5% 發酵大豆粉分開，並寫專利 2026 年 9 月受理。"
+    },
+    {
+      "title": "HONGO 母之精美 雌馬酚 Equol 10 Plus",
+      "url": "https://cosmebear.tw/products/hongo-%E6%AF%8D%E4%B9%8B%E7%B2%BE%E7%BE%8E-%E9%9B%8C%E9%A6%AC%E9%85%9A-equol-10-plus-60%E7%B2%92",
+      "publisher": "cosmebear",
+      "channel": "other",
+      "accessed": "2026-12-01",
+      "whatItContributes": "台灣賣場的另一支雌馬酚成品，原料寫大豆胚芽發酵。不是 NaturEQ。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-01",
+    "notes": "從 Business Wire 2026-11-12 的品牌原料稿進到泰一中英文頁。尿石素 A 與桑葉萃取是同一則新聞的另外兩支，已有相同化合物收錄，沒有放進這筆。5% 發酵大豆粉也分開。"
+  }
+}

@@ -7,6 +7,844 @@ window.INGREDIENT_CATALOG = {
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-01",
+      "example": false,
+      "notes": "正式五筆。主管道：Immuno-LP20、NaturEQ 為新聞；Aquamin、Prodiet Hydrolysate B40 為展覽；Miricell 為產業報導。未收未確認安全性項目：印度小檗（Novaberin 的成分，Berberis aristata，id 16080）、總序天冬（Fenavari 的成分，Asparagus racemosus，id 16069）、吡咯喹啉醌二鈉鹽（LifePQQ，id 17743）、鋸棕櫚果實（VeriPalmetto，Serenoa repens，id 16336）。啤酒花葉（id 16404）是未確認分類；Lifenol 與已收錄的 Amarasate 同為 Humulus lupulus，未收。L-137 不是 LP299V。米胚芽多胺不是 γ-穀維素。Aquamin 的 Lithothamnion sp. 沒有直接套成珊瑚藻。酪蛋白水解物不是乳清，S 25 不是 B40。NaturEQ 不是大豆異黃酮，也不是同站的 5% 發酵大豆粉。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2026-11-09 的試驗新聞進到 Nutrients 論文、immuno-lp20.com、供應商頁與黑松 2020 年成品稿。LP299V 是另一株，沒有併進來。",
+            "scoutDate": "2026-12-01"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "NutraIngredients 2026-11-09 轉述 Nutrients 試驗：119 名完成的日本女性，每日 10 mg HK L-137 共 12 週。整體的情緒、更年期症狀與睡眠問卷沒有組間顯著差。血清 sCD14 與 LDH 的變化對補充組較有利。負向情緒較高的預設子群，熱潮紅項目與睡眠維持有改善。論文作者單位是 House Wellness Foods。",
+              "immuno-lp20.com：寫支持免疫、減少上呼吸道感染、改善牙周囊袋深度、抗發炎，以及加速與皮膚有關的玻尿酸生成。這些是官網句子，不是上述 2026 年試驗的主要終點。"
+            ],
+            "dosageNote": "50 mg 是商品建議量，10 mg 是其中的菌體量，也是這篇試驗的每日菌體量。US8114658B2 的方法請求項另寫熱殺死菌體每日約 1 mg 到 1 g（約 60 公斤成人），那是專利範圍，不是這支商品的建議量。平台乳酸菌沒有寫每日毫克。",
+            "suggestedDosage": "官網與 NutraIngredients 供應商頁寫 Immuno-LP20 每日 50 mg，其中 HK L-137 10 mg、糊精 40 mg。2026 年試驗用的是含 10 mg HK L-137 的一錠。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "immuno-lp20",
+          "images": [
+            {
+              "caption": "Immuno-LP20 官網首頁的品牌圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://immuno-lp20.com/cdn/shop/files/Immuno-LP20-1200x628_f12cbe27-11df-4b47-b182-7d52db0a48b3_600x600.gif?v=1602259648"
+            }
+          ],
+          "literature": {
+            "note": "已讀這篇的摘要與試驗食品段落。黑松稿寫累積 36 篇文獻、18 項專利，這次沒有逐篇打開。證據等級只標這篇人體試驗。",
+            "refs": [
+              {
+                "note": "Nakajima 等，Nutrients 2026, 18(21):3641。隨機雙盲安慰劑對照，12 週，完成 119 人。每日 10 mg HK L-137。整體問卷無顯著組間差；sCD14 與 LDH 有組間差。UMIN000055687。",
+                "title": "Effects of Heat-Killed Lactiplantibacillus plantarum L-137 on Menopause-Related Outcomes and Gut Barrier-Related Biomarkers in Japanese Women",
+                "url": "https://doi.org/10.3390/nu18213641"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "heat-killed Lactiplantibacillus plantarum L-137",
+            "commonZh": "熱處理植物乳植桿菌 L-137（後生元）",
+            "scientific": "Lactiplantibacillus plantarum L-137，舊名 Lactobacillus plantarum L-137。US8114658B2 寫寄存編號 FERM BP-08607（由 FERM P-15317 移轉）。不是已收錄的植物乳植桿菌 299v（DSM 9843）。",
+            "trade": "Immuno-LP20（House Wellness Foods 的商品名。官網寫粉末為 20% HK L-137 與 80% 糊精。HK L-137 是熱殺死菌體的簡稱）"
+          },
+          "patent": {
+            "note": "另有 EP4628089A1（2025-10-08 公開）寫 L-137 或加工物與疲勞、睡眠、眼疲勞、更年期症狀。這次沒有把它算成已核准專利。",
+            "refs": [
+              {
+                "note": "2012-02-14 核准，受讓人 House Wellness Foods。請求項寫口服熱殺死的 Lactobacillus plantarum，並點名 L-137（FERM BP-08607），約 70 到 90°C 殺死。讀取日 2026-12-01。",
+                "title": "US8114658B2 Method of moisturizing skin",
+                "url": "https://patents.google.com/patent/US8114658B2/en"
+              },
+              {
+                "note": "2023-02-07 核准，受讓人 House Wellness Foods。請求項寫 L-137（FERM BP-08607）。說明書寫熱殺死菌體可由活菌熱處理後乾燥取得。讀取日 2026-12-01。",
+                "title": "US11571447B2 Composition for preventing, ameliorating or treating metabolic syndrome",
+                "url": "https://patents.google.com/patent/US11571447B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-01",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "Postbiotic may improve symptoms in menopausal women with high stress, study suggests",
+              "url": "https://www.nutraingredients.com/Article/2026/11/09/postbiotic-may-improve-symptoms-in-menopausal-women-with-high-stress-study-suggests/",
+              "whatItContributes": "2026-11-09：12 週、每日 10 mg、119 人完成，以及整體問卷與子群結果的差異。"
+            },
+            {
+              "accessed": "2026-12-01",
+              "channel": "supplier_site",
+              "publisher": "House Wellness Foods",
+              "title": "Immuno-LP20 / HK L-137 by House Wellness Foods",
+              "url": "https://immuno-lp20.com/",
+              "whatItContributes": "20% HK L-137 與 80% 糊精、官網功效句，以及頁面品牌圖。"
+            },
+            {
+              "accessed": "2026-12-01",
+              "channel": "supplier_site",
+              "publisher": "NutraIngredients",
+              "title": "House Wellness Foods Corporation supplier profile",
+              "url": "https://www.nutraingredients.com/Suppliers/House-Wellness-Foods-Corporation/",
+              "whatItContributes": "寫 Immuno-LP20 為 20% HK L-137 與木薯糊精 80%，每日 50 mg，室溫架壽 5 年。並寫 self-affirmed GRAS 與 NDI 通知，不是 FDA 無異議函。"
+            },
+            {
+              "accessed": "2026-12-01",
+              "channel": "news",
+              "publisher": "黑松",
+              "title": "黑松攜日本好侍集團推 L-137 乳酸菌膠囊",
+              "url": "https://www.heysong.com.tw/%E9%BB%91%E6%9D%BE%E6%94%9C%E6%97%A5%E6%9C%AC%E5%A5%BD%E4%BE%8D%E9%9B%86%E5%9C%98%E6%8E%A8l-137%E4%B9%B3%E9%85%B8%E8%8F%8C%E8%86%A0%E5%9B%8A%E3%80%80%E8%81%AF%E6%89%8B%E6%8F%AE%E8%BB%8D%E4%BF%9D/",
+              "whatItContributes": "2020-06-01：台灣成品採用，並自述指定授權。不是原料經銷契約。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-01 以 Immuno-LP20、HK L-137、L-137、植物乳植桿菌，搭配台灣、臺灣、Taiwan、代理、經銷、授權搜尋，並打開黑松 2020-06-01 新聞稿。稿上寫膠囊與 FIN、C&C 飲料使用 L-137，產品特色自述「日本好侍食品指定授權 L-137 乳酸菌」。這是該公司新聞稿，沒有升格成原料總代理，也沒有看到原廠經銷名單點名黑松。另打開 immuno-lp20.com 與 NutraIngredients 供應商頁，沒有台灣公司。查核日 2026-12-01。",
+            "supplierCountry": "日本",
+            "supplierName": "House Wellness Foods（好侍健康食品，House Foods 集團）",
+            "taiwanPartyName": "黑松股份有限公司（成品採用。2020-06-01 新聞稿自述使用好侍指定授權的 L-137，不是原料經銷頁）"
+          },
+          "tfda": {
+            "evidenceNotes": "Immuno-LP20、HK L-137 與 L-137 在原料、添加物都是 0 筆。Lactiplantibacillus plantarum 命中乳酸菌（id 17518），學名含這個種，部位菌體，備註寫可供食品原料或加工使用，沒有未確認標記，也沒有菌株編號。Lactobacillus plantarum 另命中亞種那一筆（id 17603）。添加物的 plantarum 與乳酸菌是 0 筆。",
+            "lookupDate": "2026-12-01",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-01 連線 consumer.fda.gov.tw 出現 SSL unexpected EOF，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17。id 17518 與 id 17603 的菌體備註與上述一致。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Immuno-LP20",
+                "matchedName": "",
+                "note": "商品名 0 筆。HK L-137 與 L-137 同樣 0 筆。關鍵字 Immuno 會撞到牛初乳免疫球蛋白（id 17626），不是這支。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Lactiplantibacillus plantarum",
+                "matchedName": "乳酸菌",
+                "note": "沒有寫 L-137 或 FERM BP-08607。",
+                "restrictionNote": "id 17518：學名 Lactobacillus plantarum, Lactiplantibacillus plantarum。部位菌體。可供為食品原料或食品加工使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Lactobacillus plantarum",
+                "matchedName": "乳酸菌；乳酸菌",
+                "note": "字串 plantarum 另會命中 Lactobacillus paraplantarum（id 17552），那是另一個學名。關鍵字若含空格的 Lactobacillus plantarum 是 2 筆。",
+                "restrictionNote": "id 17518 同上。id 17603 學名是 Lactobacillus plantarum subsp. Plantarum，部位菌體，同樣寫可供食品原料或加工使用。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "乳酸菌",
+                "matchedName": "",
+                "note": "添加物 0 筆。plantarum 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Immuno-LP20",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "L-137",
+                "matchedName": "",
+                "note": "助手更新歷程沒有 L-137、Immuno-LP20 或植物乳植桿菌 L-137 的異動。資料時間戳 2026-11-30 06:17。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Atura 對 Vitafoods Europe 2026 的展後整理進到 aquamin.com、Frontiers 試點、生資與艾維特。海水鎂規格與雨生紅球藻沒有併進這支。種名在官網、成品頁與平台兩筆之間不一致，維持待覆核。",
+            "scoutDate": "2026-12-01"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Frontiers in Medicine 2026-06-22：開放標籤試點，輕度或緩解期潰瘍性結腸炎與健康對照各 8 人，Aquamin-TG 每日鈣 800 mg、共 90 天。潰瘍性結腸炎組 0–2 小時尿甘露醇降 28%（p=0.015），全程甘露醇排泄降 29%（p=0.024）。沒有嚴重不良事件。這不是安慰劑對照試驗。",
+              "生資 Aquamin F 頁：寫鈣至少 32%、鎂大於 2.2%，以及蜂窩結構有助吸收、停經後骨骼健康。這些是該頁句子。官網產品頁這次沒有寫百分比。"
+            ],
+            "dosageNote": "800 mg 是這篇試點的元素鈣，不是官網的每日建議。艾維特的 1000 mg 是成品每錠的原料重量。若將來對上珊瑚藻那一筆，每日鈣上限是 1800 mg；種名沒對上之前，不把這條上限寫成這支的現行限制。論文寫 GRAS 000028，這次沒有打開 FDA 那封信。",
+            "suggestedDosage": "Frontiers 這篇用 Aquamin-TG，每粒 600 mg、含鈣 200 mg，一日四粒，鈣合計 800 mg。艾維特成品頁寫每錠 Aquamin 海藻鈣 1000 mg（標鈣 32%），一次 1 錠、一日 1 到 2 次。兩處不是同一種建議。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "aquamin",
+          "images": [
+            {
+              "caption": "aquamin.com 海藻礦物產品頁的頁面圖。直接抓該站時回 403，網址是查詢當下頁面轉出的圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://aquamin.com/wp-content/uploads/2020/11/Coral.png"
+            }
+          ],
+          "literature": {
+            "note": "已讀這篇的摘要與介入段落。生資頁的骨骼句子沒有在這次對到另一篇全文。證據等級只標這篇人體試點。",
+            "refs": [
+              {
+                "note": "Frontiers in Medicine，2026-06-22。開放標籤，NCT04855799。Aquamin-TG，每日鈣 800 mg，90 天。n=8 加 8。",
+                "title": "A multi-mineral intervention is associated with improved intestinal permeability in patients with ulcerative colitis",
+                "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1805900/full"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "calcified red-algae multi-mineral",
+            "commonZh": "鈣化紅藻多礦物（海藻鈣）",
+            "scientific": "官網現行頁寫 Lithothamnion sp.，沒有寫到種。艾維特成品頁寫 Lithothamnion calcareum。2013 年 Ingredion 手冊亦寫 Lithothamnion calcareum。平台珊瑚藻那一筆是 Lithothamnium corallioides。種名沒有對齊，都留下。不是雨生紅球藻 Haematococcus pluvialis。",
+            "trade": "Aquamin（Marigot 的海藻礦物商品名。這次收的是 Lithothamnion 藻體規格，如 F、TG、S。海水來源的 Aquamin Mg 不是這支）"
+          },
+          "patent": {
+            "note": "生資頁標題寫「英國專利雙規格」，頁內沒有專利號。2026-12-01 打開的 aquamin.com 產品頁也沒有專利號。沒有查完就不能寫成無專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-01",
+              "channel": "exhibition",
+              "publisher": "Atura",
+              "title": "Vitafoods Europe 2026: From Ingredient Innovation to Market-Ready Concepts",
+              "url": "https://aturaproteins.com/news/vitafoods-europe-2026-from-ingredient-innovation-to-market-ready-concepts/",
+              "whatItContributes": "2026-05-12：Vitafoods Europe 2026 展出含 Aquamin 藻鈣與海鎂的飲品概念，以及含藻鈣的冰淇淋概念。"
+            },
+            {
+              "accessed": "2026-12-01",
+              "channel": "supplier_site",
+              "publisher": "Marigot",
+              "title": "Aquamin Marine Minerals Product Range",
+              "url": "https://aquamin.com/marine-minerals/",
+              "whatItContributes": "F、TG、S 等寫 Lithothamnion sp.。Mg 規格寫海水來源，不是這支。"
+            },
+            {
+              "accessed": "2026-12-01",
+              "channel": "paper",
+              "publisher": "Frontiers in Medicine",
+              "title": "A multi-mineral intervention and intestinal permeability",
+              "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1805900/full",
+              "whatItContributes": "試點設計、每日鈣 800 mg，以及甘露醇的百分比。"
+            },
+            {
+              "accessed": "2026-12-01",
+              "channel": "other",
+              "publisher": "生資",
+              "title": "海藻鈣 Aquamin F",
+              "url": "https://www.nutrisense.com.tw/ingredients/marine-minerals-aquamin-f/",
+              "whatItContributes": "台灣原料頁：鈣至少 32%、鎂大於 2.2%，產地寫英國，並把法規指到珊瑚藻。沒有寫自己是指定經銷。"
+            },
+            {
+              "accessed": "2026-12-01",
+              "channel": "other",
+              "publisher": "艾維特生技",
+              "title": "艾維特海藻鈣可嚼錠",
+              "url": "https://www.ivital.com.tw/p/47/143/aquamin",
+              "whatItContributes": "成品頁自述 Marigot 授權，並寫 Lithothamnion calcareum。每錠 1000 mg。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-01 以 Aquamin、海藻鈣、Lithothamnion、Marigot，搭配台灣、臺灣、Taiwan、代理、經銷、授權搜尋，並打開生資 Aquamin F 頁與艾維特成品頁。生資頁介紹原廠「透過指定分銷商在 40 多國銷售」，這頁沒有寫生資本身是指定經銷。艾維特頁寫「經 Marigot Ltd 公司授權台灣艾維特生技有限公司，使用其註冊商標及海藻鈣原料於台灣生產製造與銷售」，這是該公司成品頁的自述，不是原廠經銷名單。aquamin.com 這次沒有打開點名台灣公司的夥伴頁。兩家都留下，都不升格為原廠已證實的代理。查核日 2026-12-01。",
+            "supplierCountry": "愛爾蘭",
+            "supplierName": "Marigot Ltd.",
+            "taiwanPartyName": "生資有限公司（原料頁列出 Aquamin F 與 Soluble）；艾維特生技有限公司（成品頁自述獲 Marigot 授權使用商標與原料）"
+          },
+          "tfda": {
+            "evidenceNotes": "商品名 Aquamin 在原料與添加物都是 0 筆。Lithothamnion calcareum 在紅藻（id 17670），同一列還有掌狀紅皮藻與雨生紅球藻，部位藻體，備註空白。珊瑚藻（id 17693）是 Lithothamnium corallioides，每日以產品中的鈣計 1800 毫克。官網只寫 Lithothamnion sp.，種名沒對上，不把 1800 毫克直接套上。添加物沒有這兩個學名。",
+            "lookupDate": "2026-12-01",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-01 連線 consumer.fda.gov.tw 出現 SSL unexpected EOF，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17。id 17670 與 id 17693 的學名和 1800 毫克句子與上述一致。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Aquamin",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Lithothamnion",
+                "matchedName": "紅藻",
+                "note": "同一列有多種紅藻。雨生紅球藻是已收錄的蝦紅素來源，不是這支礦物。",
+                "restrictionNote": "id 17670：學名含 Palmaria palmata、Lithothamnium calcareum、Lithothamnion calcareum、Haematococcus pluvialis、Phymatolithon calcareum。部位藻體。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Lithothamnium",
+                "matchedName": "紅藻；珊瑚藻",
+                "note": "生資頁把 Aquamin 指到珊瑚藻。官網沒有寫 corallioides。",
+                "restrictionNote": "id 17670 同上。id 17693 珊瑚藻學名 Lithothamnium corallioides，部位藻體。每日食用限量以產品中鈣之總含量計為 1800 毫克。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "海藻鈣",
+                "matchedName": "",
+                "note": "這個中文商品說法 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Lithothamnion",
+                "matchedName": "",
+                "note": "添加物 0 筆。珊瑚藻、Aquamin 同樣 0 筆。碳酸鈣等鈣鹽是別的添加物，不是這支藻體。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "珊瑚藻",
+                "matchedName": "",
+                "note": "助手更新歷程沒有珊瑚藻、紅藻或 Aquamin 的異動。資料時間戳 2026-11-30 06:17。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 All4Nutra 2026-11-20 的 SupplySide 長壽原料整理進到 miricell.co、PubMed 摘要與生資原料頁。γ-穀維素不是這支。小麥胚芽亞精胺試驗沒有算成 Miricell 的證據。",
+            "scoutDate": "2026-12-01"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "PubMed 40862848 摘要：56 天、單盲、平行、12 名成人，隨機分到每日 1.5 mg 或 3.3 mg 亞精胺（來自 Miricell 米胚芽萃取）。摘要寫與基線比，只有 3.3 mg 組 Beclin-1 增 7.3%、ULK-1 增 13.4%、BDNF 增 12.1%，hs-CRP 降 20.8%、VLDL 降 20.1%、三酸甘油酯降 26.9%。摘要沒有寫安慰劑臂。",
+              "miricell.co 常見問答：把這支定位成自噬與細胞健康的米胚芽多胺，並寫 self-affirmed GRAS。自噬是該頁的定位，不是上面那篇試驗的已確認療效。"
+            ],
+            "dosageNote": "1.5 mg 與 3.3 mg 是試驗裡的亞精胺量，摘要沒有寫對應的萃取物毫克。All4Nutra 把這兩個劑量換算成 2% 規格的 75 mg 與 165 mg 萃取；那是該文的換算，試驗摘要本身沒有寫 2%。self-affirmed GRAS 不是 FDA 無異議函。平台沒有亞精胺的毫克上限。",
+            "suggestedDosage": "試驗摘要的兩個每日劑量是亞精胺 1.5 mg 與 3.3 mg。原廠 2026 簡報另把 2% 規格的 250 mg 萃取寫成 5 mg 亞精胺，當作與其他原料的比較，不是試驗劑量。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "miricell",
+          "images": [
+            {
+              "caption": "miricell.co 首頁的 Miricell Rice Germ Polyamines 標誌。同頁主視覺是 Getty 的米粒照片，不是包裝。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://img1.wsimg.com/isteam/ip/36abb6f3-8b1d-4fb5-91af-7928d9345920/Miricell%20Rice%20Germ%20Polyamines_Logo-f1c535d.png"
+            }
+          ],
+          "literature": {
+            "note": "All4Nutra 另提到小麥胚芽的 SmartAge 試驗（JAMA Network Open 2022）主要記憶終點沒有達標。那不是 Miricell，這次沒有重讀全文。證據等級只標這篇人體試點。",
+            "refs": [
+              {
+                "note": "Alternative Therapies in Health and Medicine，PubMed 2026-02-07 收錄，PMID 40862848。單盲試點，n=12，Miricell，與基線比。這次讀的是 PubMed 摘要。",
+                "title": "Effects of Spermidine-Rich Rice Germ Extract Supplement on Biomarkers of Healthy Aging and Autophagy: Proof-of-Concept Pilot Study",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/40862848/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "spermidine-standardized rice germ polyamine extract",
+            "commonZh": "米胚芽多胺萃取物（含亞精胺）",
+            "scientific": "不適用單一植物學名以外的純化物。來源是稻米 Oryza sativa 碾白時的米胚芽。標準化標記是亞精胺，不是分離的 γ-穀維素，也不是小麥胚芽萃取。",
+            "trade": "Miricell（Nutraland USA 的米胚芽多胺商品名。常見問答寫 1% 與 2% 兩種亞精胺規格）"
+          },
+          "patent": {
+            "note": "原廠常見問答寫 patent-pending。2026-12-01 以 Miricell、Nutraland rice germ spermidine 查打開的產品頁與 All4Nutra 文，沒有對到公開專利號。沒有查完就不能寫成無專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-01",
+              "channel": "industry_report",
+              "publisher": "All4Nutra",
+              "title": "Longevity Ingredients at SupplySide Global 2026: Recap",
+              "url": "https://www.all4nutra.com/news/longevity-ingredients-ssg2026-7568/",
+              "whatItContributes": "2026-11-20：SupplySide Global 2026 展場的 Miricell 為 2% 米胚芽亞精胺，並整理試點劑量與小麥胚芽試驗的差別。"
+            },
+            {
+              "accessed": "2026-12-01",
+              "channel": "supplier_site",
+              "publisher": "Nutraland USA",
+              "title": "Miricell FAQ",
+              "url": "https://miricell.co/faq",
+              "whatItContributes": "1% 與 2% 規格、米胚芽來源、self-affirmed GRAS，以及不是合成亞精胺鹽的說明。"
+            },
+            {
+              "accessed": "2026-12-01",
+              "channel": "paper",
+              "publisher": "PubMed",
+              "title": "Effects of Spermidine-Rich Rice Germ Extract Supplement",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40862848/",
+              "whatItContributes": "試點摘要的人數、劑量與相對基線的百分比。"
+            },
+            {
+              "accessed": "2026-12-01",
+              "channel": "other",
+              "publisher": "生資",
+              "title": "米胚芽萃取（含亞精胺）Miricell",
+              "url": "https://www.nutrisense.com.tw/ingredients/rice-germ-extract-miricell/",
+              "whatItContributes": "台灣公司原料頁：1% 規格，產地寫中國。沒有寫代理。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-01 以 Miricell、米胚芽、亞精胺、spermidine、Nutraland，搭配台灣、臺灣、Taiwan、代理、經銷搜尋，並打開生資原料頁與品牌頁。原料頁列出 1% 規格、灰白粉末、可水溶，產地欄寫中國。原廠常見問答寫 BRCGS 與美國 FDA 查廠的設施，公司地址在加州 Irvine，沒有寫中國工廠。兩處產地不一致，都留下。生資首頁寫代理多項國際品牌、獨家代理 31 家，但沒有在 Miricell 這頁點名自己是指定或獨家。台灣商標 MIRICELL（註冊 02470667）權人是 Nutraland USA，代理人是商標申請代理人，不是經銷商。查核日 2026-12-01。",
+            "supplierCountry": "美國",
+            "supplierName": "Nutraland USA",
+            "taiwanPartyName": "生資有限公司（原料頁列出 Miricell，產地寫中國。這頁沒有寫 Nutraland 指定或獨家代理）"
+          },
+          "tfda": {
+            "evidenceNotes": "Miricell、亞精胺、spermidine 在原料與添加物都是 0 筆。原料「米胚芽」1 筆，是 γ-穀維素（id 17377），寫由米糠或米胚芽萃取，每日 300 毫克。那是穀維素，不是這支多胺萃取。添加物的米胚芽與亞精胺是 0 筆，不能把穀維素上限套過來。",
+            "lookupDate": "2026-12-01",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-01 連線 consumer.fda.gov.tw 出現 SSL unexpected EOF，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17。id 17377 的米胚芽字句與 300 毫克上限與上述一致。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Miricell",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "亞精胺",
+                "matchedName": "",
+                "note": "中文成分名 0 筆。spermidine 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "米胚芽",
+                "matchedName": "γ-穀維素",
+                "note": "命中的是穀維素，不是米胚芽多胺。",
+                "restrictionNote": "id 17377：由米糠或米胚芽經萃取製得。每日食用限量 300 毫克。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "亞精胺",
+                "matchedName": "",
+                "note": "添加物 0 筆。spermidine、米胚芽、Miricell 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "亞精胺",
+                "matchedName": "",
+                "note": "助手更新歷程沒有亞精胺、Miricell 或米胚芽多胺的異動。資料時間戳 2026-11-30 06:17。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 FoodBev 的 Vitafoods Europe 2026 整理進到 Ingredia 兩頁，再核對晟桂與和司特。乳清水解物 S 25、Pep2Dia 與 Lactium 沒有併進這支。酪蛋白鈣與乾酪素黏稠劑也沒有當成水解物的准許。",
+            "scoutDate": "2026-12-01"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Ingredia 產品頁：40% 水解的微膠束酪蛋白，乾基蛋白高於 80%。寫分子量低、消化快、含必需胺基酸與支鏈胺基酸，尤其白胺酸，並寫用來啟動肌肉合成、同時維持肌肉。這是該頁的句子，頁上沒有附試驗。",
+              "FoodBev 對 Vitafoods Europe 2026 的整理：同一規格，寫耐熱、適合即飲，消化快。同樣沒有寫每日公克或人體人數。"
+            ],
+            "dosageNote": "沒有供應商的每日建議量，也沒有在這次打開的頁面上看到 B40 的人體試驗劑量。平台酪蛋白水解物沒有每日上限。S 25 是同名系列的乳清水解物，不是這支。",
+            "suggestedDosage": "這次打開的產品頁與 FoodBev 整理都沒有寫每日公克。40% 是水解度，80% 是乾基蛋白。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "prodiet-b40",
+          "images": [
+            {
+              "caption": "Ingredia 的 B40 產品頁上的蛋白粉沖泡圖，不是規格書上的原料特寫。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.ingredia-food.com/wp-content/uploads/2026/11/Protein-powder-in-shaker.webp"
+            }
+          ],
+          "literature": {
+            "note": "2026-12-01 打開的產品頁與展會整理沒有期刊論文。肌肉合成是產品頁的句子。不把乳清水解物 Pep2Dia 或 Lactium 的文獻算成這支。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "hydrolyzed micellar casein",
+            "commonZh": "微膠束酪蛋白水解物",
+            "scientific": "不適用植物學名。成分是牛乳的微膠束酪蛋白，水解度 40%。不是乳清蛋白，也不是乳鐵蛋白或乳橋蛋白。",
+            "trade": "Prodiet Hydrolysate B40（Ingredia 的商品名。頁上亦寫 PRODIET HYDROLYSATE B 40。同系列的 S 25 是乳清水解物，不是這支）"
+          },
+          "patent": {
+            "note": "2026-12-01 打開的 B40 產品頁與 FoodBev 整理沒有專利號。沒有查完就不能寫成無專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-01",
+              "channel": "exhibition",
+              "publisher": "FoodBev",
+              "title": "Vitafoods Europe 2026: GLP-1, longevity and women's health take centre stage",
+              "url": "https://www.foodbev.com/news/vitafoods-europe-2026-glp-1-longevity-and-women-s-health-take-centre-stage",
+              "whatItContributes": "Vitafoods Europe 2026（5 月 5–7 日，巴塞隆納）：Ingredia 展示 B40，40% 水解微膠束酪蛋白、蛋白高於 80%，寫耐熱與即飲。"
+            },
+            {
+              "accessed": "2026-12-01",
+              "channel": "supplier_site",
+              "publisher": "Ingredia",
+              "title": "Prodiet Hydrolysate B40",
+              "url": "https://www.ingredia-food.com/nutrition/prodiet-hydrolysate-b/",
+              "whatItContributes": "水解度、乾基蛋白、胺基酸與肌肉合成的產品頁句子，以及沖泡圖。"
+            },
+            {
+              "accessed": "2026-12-01",
+              "channel": "supplier_site",
+              "publisher": "Ingredia",
+              "title": "Nutritional Milk Proteins – PRODIET range",
+              "url": "https://www.ingredia-food.com/nutritional-proteins/",
+              "whatItContributes": "把 B40 寫成微膠束酪蛋白水解物，S 25 寫成原生乳清水解物。兩者分開。"
+            },
+            {
+              "accessed": "2026-12-01",
+              "channel": "other",
+              "publisher": "晟桂草本",
+              "title": "法國酪蛋白胜肽 Xelflex",
+              "url": "https://www.msunrich.com.tw/article/119/1",
+              "whatItContributes": "該公司自述引進 Ingredia 的 Xelflex。頁上沒有 B40。"
+            },
+            {
+              "accessed": "2026-12-01",
+              "channel": "other",
+              "publisher": "和司特",
+              "title": "酪蛋白水解物",
+              "url": "https://healthtake.com.tw/catalog/misc/casein-hydrolysates/",
+              "whatItContributes": "台灣原料頁寫一般名酪蛋白水解物與平台列名。沒有 ProDiet 或 Ingredia。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-01 以 ProDiet、Prodiet、Hydrolysate B40、Ingredia、酪蛋白水解，搭配台灣、臺灣、Taiwan、代理、經銷搜尋。晟桂 2026-09-15 與 2026-10-27 的文章寫引進 Ingredia 的 Xelflex 與 Lactium，那是同公司的其他商品。和司特酪蛋白水解物頁只寫一般名與平台列名，沒有 Ingredia 或 B40；同站 Pep2Dia 頁寫 Ingredia 的乳清水解物，也不是 B40。同化合物或同公司其他品牌沒有升格成這支的代理。沒有看到原廠點名台灣經銷。查核日 2026-12-01。",
+            "supplierCountry": "法國",
+            "supplierName": "Ingredia",
+            "taiwanPartyName": "晟桂草本自述引進 Ingredia 的 Lactium 與 Xelflex；打開的頁面沒有寫 Prodiet Hydrolysate B40。和司特的酪蛋白水解物頁也沒有寫這個商品名"
+          },
+          "tfda": {
+            "evidenceNotes": "ProDiet 與 Hydrolysate B40 在原料、添加物都是 0 筆。酪蛋白水解物（id 17615）有列，外文 Casein Hydrolysates，部位由牛乳所製取，備註空白，沒有未確認標記。同區還有酪蛋白與酪蛋白磷酸胜肽。添加物「酪蛋白」命中酪蛋白鈣；乾酪素、乾酪素鈉、乾酪素鈣是黏稠劑，不是這支水解物。",
+            "lookupDate": "2026-12-01",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-01 連線 consumer.fda.gov.tw 出現 SSL unexpected EOF，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17。id 17615 的空白備註與上述一致。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "ProDiet",
+                "matchedName": "",
+                "note": "商品名 0 筆。Hydrolysate B40 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "酪蛋白水解物",
+                "matchedName": "酪蛋白水解物",
+                "note": "沒有寫水解度或微膠束。",
+                "restrictionNote": "id 17615：外文 Casein Hydrolysates。部位由牛乳所製取。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "酪蛋白",
+                "matchedName": "酪蛋白；酪蛋白水解物；酪蛋白磷酸胜肽",
+                "note": "三筆都不是未確認分類。磷酸胜肽不是 B40 的商品規格。",
+                "restrictionNote": "id 17614 酪蛋白，由牛乳所製取。id 17615 同上。id 17616 酪蛋白磷酸胜肽，備註寫由牛乳所製取。",
+                "resultCount": 3,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "酪蛋白水解",
+                "matchedName": "",
+                "note": "水解物這個詞在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "酪蛋白",
+                "matchedName": "酪蛋白鈣",
+                "note": "這些不是微膠束酪蛋白水解物。",
+                "restrictionNote": "營養添加劑裡的酪蛋白鈣。另以乾酪素查到黏稠劑：乾酪素、乾酪素鈉、乾酪素鈣。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "酪蛋白水解",
+                "matchedName": "",
+                "note": "助手更新歷程沒有酪蛋白水解物或 ProDiet 的異動。資料時間戳 2026-11-30 06:17。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 Business Wire 2026-11-12 的品牌原料稿進到泰一中英文頁。尿石素 A 與桑葉萃取是同一則新聞的另外兩支，已有相同化合物收錄，沒有放進這筆。5% 發酵大豆粉也分開。",
+            "scoutDate": "2026-12-01"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "泰一英文產品頁：建議每日 10 mg S-雌馬酚，並寫這是多數 S-雌馬酚人體研究的劑量。同一頁寫那 9 項人體研究的受試物都不是 NaturEQ。",
+              "同一頁的自有資料：卵巢切除加陰道擴張的大鼠，外用 S-雌馬酚 28 天，看漏尿點壓與組織。頁上寫動物結果不代表人體，數據未發表，人體試驗還在規劃。中文頁把這項用途的中國發明專利寫成 2026 年 9 月已受理，沒有公開號。"
+            ],
+            "dosageNote": "10 mg 是供應商把其他 S-雌馬酚研究的常見劑量拿來當建議，不是 NaturEQ 自己的已發表人體劑量。同站 5% 發酵大豆粉的建議是每日 200 mg 粉（S-雌馬酚至少 10 mg），那是另一支含大豆的原料。平台沒有雌馬酚的毫克上限。",
+            "suggestedDosage": "官網建議 NaturEQ 99 每日 10 mg S-雌馬酚。同頁寫文獻範圍 10–40 mg，並寫那些人體研究不是用這支原料做的。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "natureq",
+          "images": [
+            {
+              "caption": "泰一英文 S-雌馬酚頁的社群預覽圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://techinnohealth.com/assets/og-equol.jpg"
+            }
+          ],
+          "literature": {
+            "note": "官網點名的人體研究寫明受試物不是 NaturEQ，這次沒有逐篇打開，所以不標成這支原料的臨床文獻。自有大鼠資料頁上寫尚未發表。證據等級先留空。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "S-equol from a non-soy plant fermentation",
+            "commonZh": "S-雌馬酚（非大豆植物發酵）",
+            "scientific": "不適用植物學名。成分是 S-（−）-雌馬酚。官網寫由非大豆植物前體發酵，植物與菌株在保密協議下才揭露，所以這裡不補學名。不是大豆異黃酮萃取物。",
+            "trade": "NaturEQ（Tech-Inno Health／泰一健康的商品名。頁上亦寫 Natur EQ 99。同站另售日本田村屋的 5% 發酵大豆粉，那支含大豆，不是這支）"
+          },
+          "patent": {
+            "note": "中英文產品頁寫盆底用途的中國發明專利申請於 2026 年 9 月受理。頁上沒有申請號或公開號。沒有公開號就不能標成已有專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-01",
+              "channel": "news",
+              "publisher": "Business Wire",
+              "title": "Tech-Inno Health Launches Branded Ingredients Business, Highlighting Urolithin A, S-Equol and Mulberry Leaf Extract",
+              "url": "https://www.businesswire.com/news/home/20261112773293/en/Tech-Inno-Health-Launches-Branded-Ingredients-Business-Highlighting-Urolithin-A-S-Equol-and-Mulberry-Leaf-Extract",
+              "whatItContributes": "2026-11-12：SupplySide Global 2026 推出 NaturEQ，寫非大豆、至少 99%、碳-14 與手性 HPLC，以及盆底臨床前與專利申請。"
+            },
+            {
+              "accessed": "2026-12-01",
+              "channel": "supplier_site",
+              "publisher": "Tech-Inno Health",
+              "title": "泰一健康品牌原料發布",
+              "url": "https://techinnohealth.com/news/branded-ingredients-launch-2026/",
+              "whatItContributes": "公司新聞頁複述 2026-11-12 的發布，並把展會寫成 SupplySide Global 2026。"
+            },
+            {
+              "accessed": "2026-12-01",
+              "channel": "supplier_site",
+              "publisher": "Tech-Inno Health",
+              "title": "Natural S-Equol",
+              "url": "https://techinnohealth.com/en/equol/",
+              "whatItContributes": "10 mg 建議、第三方研究不是這支原料，以及未發表的大鼠外用資料。"
+            },
+            {
+              "accessed": "2026-12-01",
+              "channel": "supplier_site",
+              "publisher": "泰一健康",
+              "title": "泰一天然 S-雌馬酚",
+              "url": "https://techinnohealth.com/equol/",
+              "whatItContributes": "中文頁把 99% 非大豆規格與 5% 發酵大豆粉分開，並寫專利 2026 年 9 月受理。"
+            },
+            {
+              "accessed": "2026-12-01",
+              "channel": "other",
+              "publisher": "cosmebear",
+              "title": "HONGO 母之精美 雌馬酚 Equol 10 Plus",
+              "url": "https://cosmebear.tw/products/hongo-%E6%AF%8D%E4%B9%8B%E7%B2%BE%E7%BE%8E-%E9%9B%8C%E9%A6%AC%E9%85%9A-equol-10-plus-60%E7%B2%92",
+              "whatItContributes": "台灣賣場的另一支雌馬酚成品，原料寫大豆胚芽發酵。不是 NaturEQ。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-01 以 NaturEQ、Natur EQ、S-equol、S-雌馬酚、雌馬酚、Tech-Inno、泰一，搭配台灣、臺灣、Taiwan、代理、經銷、供應商各搜一輪，並打開泰一中英文產品頁。沒有台灣公司頁寫這個商品名。cosmebear 的 HONGO 母之精美寫每 2 粒 S-雌馬酚 10 mg，原料是大豆胚芽抽出發酵物，與 NaturEQ 的非大豆規格不同，只記成品販售。若亞方舟的公司簡介是綜合原料進口，頁上沒有雌馬酚。查核日 2026-12-01。發布前用雌馬酚與 S-equol 再搜一次，仍沒有 NaturEQ 的台灣原料頁。",
+            "supplierCountry": "官網中英文頁沒有寫總部國家。聯絡信箱網域是 taiyi-nb.com",
+            "supplierName": "Tech-Inno Health（泰一健康）",
+            "taiwanPartyName": "本次查無 NaturEQ 的台灣原料代理或經銷。cosmebear 販售 HONGO 雌馬酚成品，標示大豆胚芽抽出發酵物，不是這支"
+          },
+          "tfda": {
+            "evidenceNotes": "NaturEQ、S-equol、雌馬酚、equol 在原料與添加物都是 0 筆。大豆萃取物（id 16930）是種子萃取，每日以異黃酮計 50 毫克。官網寫 NaturEQ 不用大豆原料，不能沿用那一筆。添加物沒有雌馬酚。這次沒查到，不是准用，也不是禁用。",
+            "lookupDate": "2026-12-01",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-01 連線 consumer.fda.gov.tw 出現 SSL unexpected EOF，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17。上述 0 筆與 id 16930 的 50 毫克句子依助手資料。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "NaturEQ",
+                "matchedName": "",
+                "note": "商品名 0 筆。Natur EQ 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "雌馬酚",
+                "matchedName": "",
+                "note": "中文成分名 0 筆。S-雌馬酚、equol、S-equol 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "異黃酮",
+                "matchedName": "大豆萃取物；黃豆萃取物",
+                "note": "異黃酮萃取不是 S-雌馬酚。官網寫第三方人體研究的受試物也不是 NaturEQ。",
+                "restrictionNote": "id 16930：大豆 Glycine max 種子萃取。每日以異黃酮計 50 毫克。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "雌馬酚",
+                "matchedName": "",
+                "note": "添加物 0 筆。equol、S-equol、NaturEQ 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "雌馬酚",
+                "matchedName": "",
+                "note": "助手更新歷程沒有雌馬酚、equol 或 NaturEQ 的異動。資料時間戳 2026-11-30 06:17。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-01 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-11-30",
       "example": false,
       "notes": "正式五筆。主管道：AngeoPro 為新聞；Fibregum、Covitol、PurusPro 為展覽；VitaCholine 為產業報導。未收未確認安全性項目：蘋果薄荷（MintyBright Nu，Mentha suaveolens，id 16226）、麵包蟲（Nutriearth 維生素 D3 油的來源，Tenebrio molitor，id 16458）、總序天冬（Aspurūs，Asparagus racemosus，id 16069）。金合歡與兒茶不是阿拉伯膠。磷脂醯膽鹼不是膽鹼鹽。啤酒酵母未純化的列名不是酵母蛋白。β-聚葡萄糖不是大麥蛋白。Sunvasterol 不是 Covitol。",
@@ -25558,6 +26396,179 @@ window.INGREDIENT_CATALOG = {
     {
       "discovery": {
         "channel": "exhibition",
+        "notes": "從 Atura 對 Vitafoods Europe 2026 的展後整理進到 aquamin.com、Frontiers 試點、生資與艾維特。海水鎂規格與雨生紅球藻沒有併進這支。種名在官網、成品頁與平台兩筆之間不一致，維持待覆核。",
+        "scoutDate": "2026-12-01"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Frontiers in Medicine 2026-06-22：開放標籤試點，輕度或緩解期潰瘍性結腸炎與健康對照各 8 人，Aquamin-TG 每日鈣 800 mg、共 90 天。潰瘍性結腸炎組 0–2 小時尿甘露醇降 28%（p=0.015），全程甘露醇排泄降 29%（p=0.024）。沒有嚴重不良事件。這不是安慰劑對照試驗。",
+          "生資 Aquamin F 頁：寫鈣至少 32%、鎂大於 2.2%，以及蜂窩結構有助吸收、停經後骨骼健康。這些是該頁句子。官網產品頁這次沒有寫百分比。"
+        ],
+        "dosageNote": "800 mg 是這篇試點的元素鈣，不是官網的每日建議。艾維特的 1000 mg 是成品每錠的原料重量。若將來對上珊瑚藻那一筆，每日鈣上限是 1800 mg；種名沒對上之前，不把這條上限寫成這支的現行限制。論文寫 GRAS 000028，這次沒有打開 FDA 那封信。",
+        "suggestedDosage": "Frontiers 這篇用 Aquamin-TG，每粒 600 mg、含鈣 200 mg，一日四粒，鈣合計 800 mg。艾維特成品頁寫每錠 Aquamin 海藻鈣 1000 mg（標鈣 32%），一次 1 錠、一日 1 到 2 次。兩處不是同一種建議。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "aquamin",
+      "images": [
+        {
+          "caption": "aquamin.com 海藻礦物產品頁的頁面圖。直接抓該站時回 403，網址是查詢當下頁面轉出的圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://aquamin.com/wp-content/uploads/2020/11/Coral.png"
+        }
+      ],
+      "literature": {
+        "note": "已讀這篇的摘要與介入段落。生資頁的骨骼句子沒有在這次對到另一篇全文。證據等級只標這篇人體試點。",
+        "refs": [
+          {
+            "note": "Frontiers in Medicine，2026-06-22。開放標籤，NCT04855799。Aquamin-TG，每日鈣 800 mg，90 天。n=8 加 8。",
+            "title": "A multi-mineral intervention is associated with improved intestinal permeability in patients with ulcerative colitis",
+            "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1805900/full"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "calcified red-algae multi-mineral",
+        "commonZh": "鈣化紅藻多礦物（海藻鈣）",
+        "scientific": "官網現行頁寫 Lithothamnion sp.，沒有寫到種。艾維特成品頁寫 Lithothamnion calcareum。2013 年 Ingredion 手冊亦寫 Lithothamnion calcareum。平台珊瑚藻那一筆是 Lithothamnium corallioides。種名沒有對齊，都留下。不是雨生紅球藻 Haematococcus pluvialis。",
+        "trade": "Aquamin（Marigot 的海藻礦物商品名。這次收的是 Lithothamnion 藻體規格，如 F、TG、S。海水來源的 Aquamin Mg 不是這支）"
+      },
+      "patent": {
+        "note": "生資頁標題寫「英國專利雙規格」，頁內沒有專利號。2026-12-01 打開的 aquamin.com 產品頁也沒有專利號。沒有查完就不能寫成無專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-01",
+          "channel": "exhibition",
+          "publisher": "Atura",
+          "title": "Vitafoods Europe 2026: From Ingredient Innovation to Market-Ready Concepts",
+          "url": "https://aturaproteins.com/news/vitafoods-europe-2026-from-ingredient-innovation-to-market-ready-concepts/",
+          "whatItContributes": "2026-05-12：Vitafoods Europe 2026 展出含 Aquamin 藻鈣與海鎂的飲品概念，以及含藻鈣的冰淇淋概念。"
+        },
+        {
+          "accessed": "2026-12-01",
+          "channel": "supplier_site",
+          "publisher": "Marigot",
+          "title": "Aquamin Marine Minerals Product Range",
+          "url": "https://aquamin.com/marine-minerals/",
+          "whatItContributes": "F、TG、S 等寫 Lithothamnion sp.。Mg 規格寫海水來源，不是這支。"
+        },
+        {
+          "accessed": "2026-12-01",
+          "channel": "paper",
+          "publisher": "Frontiers in Medicine",
+          "title": "A multi-mineral intervention and intestinal permeability",
+          "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1805900/full",
+          "whatItContributes": "試點設計、每日鈣 800 mg，以及甘露醇的百分比。"
+        },
+        {
+          "accessed": "2026-12-01",
+          "channel": "other",
+          "publisher": "生資",
+          "title": "海藻鈣 Aquamin F",
+          "url": "https://www.nutrisense.com.tw/ingredients/marine-minerals-aquamin-f/",
+          "whatItContributes": "台灣原料頁：鈣至少 32%、鎂大於 2.2%，產地寫英國，並把法規指到珊瑚藻。沒有寫自己是指定經銷。"
+        },
+        {
+          "accessed": "2026-12-01",
+          "channel": "other",
+          "publisher": "艾維特生技",
+          "title": "艾維特海藻鈣可嚼錠",
+          "url": "https://www.ivital.com.tw/p/47/143/aquamin",
+          "whatItContributes": "成品頁自述 Marigot 授權，並寫 Lithothamnion calcareum。每錠 1000 mg。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-01 以 Aquamin、海藻鈣、Lithothamnion、Marigot，搭配台灣、臺灣、Taiwan、代理、經銷、授權搜尋，並打開生資 Aquamin F 頁與艾維特成品頁。生資頁介紹原廠「透過指定分銷商在 40 多國銷售」，這頁沒有寫生資本身是指定經銷。艾維特頁寫「經 Marigot Ltd 公司授權台灣艾維特生技有限公司，使用其註冊商標及海藻鈣原料於台灣生產製造與銷售」，這是該公司成品頁的自述，不是原廠經銷名單。aquamin.com 這次沒有打開點名台灣公司的夥伴頁。兩家都留下，都不升格為原廠已證實的代理。查核日 2026-12-01。",
+        "supplierCountry": "愛爾蘭",
+        "supplierName": "Marigot Ltd.",
+        "taiwanPartyName": "生資有限公司（原料頁列出 Aquamin F 與 Soluble）；艾維特生技有限公司（成品頁自述獲 Marigot 授權使用商標與原料）"
+      },
+      "tfda": {
+        "evidenceNotes": "商品名 Aquamin 在原料與添加物都是 0 筆。Lithothamnion calcareum 在紅藻（id 17670），同一列還有掌狀紅皮藻與雨生紅球藻，部位藻體，備註空白。珊瑚藻（id 17693）是 Lithothamnium corallioides，每日以產品中的鈣計 1800 毫克。官網只寫 Lithothamnion sp.，種名沒對上，不把 1800 毫克直接套上。添加物沒有這兩個學名。",
+        "lookupDate": "2026-12-01",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-01 連線 consumer.fda.gov.tw 出現 SSL unexpected EOF，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17。id 17670 與 id 17693 的學名和 1800 毫克句子與上述一致。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Aquamin",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Lithothamnion",
+            "matchedName": "紅藻",
+            "note": "同一列有多種紅藻。雨生紅球藻是已收錄的蝦紅素來源，不是這支礦物。",
+            "restrictionNote": "id 17670：學名含 Palmaria palmata、Lithothamnium calcareum、Lithothamnion calcareum、Haematococcus pluvialis、Phymatolithon calcareum。部位藻體。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Lithothamnium",
+            "matchedName": "紅藻；珊瑚藻",
+            "note": "生資頁把 Aquamin 指到珊瑚藻。官網沒有寫 corallioides。",
+            "restrictionNote": "id 17670 同上。id 17693 珊瑚藻學名 Lithothamnium corallioides，部位藻體。每日食用限量以產品中鈣之總含量計為 1800 毫克。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "海藻鈣",
+            "matchedName": "",
+            "note": "這個中文商品說法 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Lithothamnion",
+            "matchedName": "",
+            "note": "添加物 0 筆。珊瑚藻、Aquamin 同樣 0 筆。碳酸鈣等鈣鹽是別的添加物，不是這支藻體。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "珊瑚藻",
+            "matchedName": "",
+            "note": "助手更新歷程沒有珊瑚藻、紅藻或 Aquamin 的異動。資料時間戳 2026-11-30 06:17。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
         "notes": "從 Solabia 的 Vitafoods Asia 2026 攤位頁與 NutraIngredients 展前記看到 BrainBerry，再打開產品頁與 2020 年 PMC 全文，並用 Google Patents 核對 BioActor 的美國專利。TFDA 對的是果實列名，不是商品名。",
         "scoutDate": "2026-11-05"
       },
@@ -33758,6 +34769,182 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2026-11-09 的試驗新聞進到 Nutrients 論文、immuno-lp20.com、供應商頁與黑松 2020 年成品稿。LP299V 是另一株，沒有併進來。",
+        "scoutDate": "2026-12-01"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "NutraIngredients 2026-11-09 轉述 Nutrients 試驗：119 名完成的日本女性，每日 10 mg HK L-137 共 12 週。整體的情緒、更年期症狀與睡眠問卷沒有組間顯著差。血清 sCD14 與 LDH 的變化對補充組較有利。負向情緒較高的預設子群，熱潮紅項目與睡眠維持有改善。論文作者單位是 House Wellness Foods。",
+          "immuno-lp20.com：寫支持免疫、減少上呼吸道感染、改善牙周囊袋深度、抗發炎，以及加速與皮膚有關的玻尿酸生成。這些是官網句子，不是上述 2026 年試驗的主要終點。"
+        ],
+        "dosageNote": "50 mg 是商品建議量，10 mg 是其中的菌體量，也是這篇試驗的每日菌體量。US8114658B2 的方法請求項另寫熱殺死菌體每日約 1 mg 到 1 g（約 60 公斤成人），那是專利範圍，不是這支商品的建議量。平台乳酸菌沒有寫每日毫克。",
+        "suggestedDosage": "官網與 NutraIngredients 供應商頁寫 Immuno-LP20 每日 50 mg，其中 HK L-137 10 mg、糊精 40 mg。2026 年試驗用的是含 10 mg HK L-137 的一錠。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "immuno-lp20",
+      "images": [
+        {
+          "caption": "Immuno-LP20 官網首頁的品牌圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://immuno-lp20.com/cdn/shop/files/Immuno-LP20-1200x628_f12cbe27-11df-4b47-b182-7d52db0a48b3_600x600.gif?v=1602259648"
+        }
+      ],
+      "literature": {
+        "note": "已讀這篇的摘要與試驗食品段落。黑松稿寫累積 36 篇文獻、18 項專利，這次沒有逐篇打開。證據等級只標這篇人體試驗。",
+        "refs": [
+          {
+            "note": "Nakajima 等，Nutrients 2026, 18(21):3641。隨機雙盲安慰劑對照，12 週，完成 119 人。每日 10 mg HK L-137。整體問卷無顯著組間差；sCD14 與 LDH 有組間差。UMIN000055687。",
+            "title": "Effects of Heat-Killed Lactiplantibacillus plantarum L-137 on Menopause-Related Outcomes and Gut Barrier-Related Biomarkers in Japanese Women",
+            "url": "https://doi.org/10.3390/nu18213641"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "heat-killed Lactiplantibacillus plantarum L-137",
+        "commonZh": "熱處理植物乳植桿菌 L-137（後生元）",
+        "scientific": "Lactiplantibacillus plantarum L-137，舊名 Lactobacillus plantarum L-137。US8114658B2 寫寄存編號 FERM BP-08607（由 FERM P-15317 移轉）。不是已收錄的植物乳植桿菌 299v（DSM 9843）。",
+        "trade": "Immuno-LP20（House Wellness Foods 的商品名。官網寫粉末為 20% HK L-137 與 80% 糊精。HK L-137 是熱殺死菌體的簡稱）"
+      },
+      "patent": {
+        "note": "另有 EP4628089A1（2025-10-08 公開）寫 L-137 或加工物與疲勞、睡眠、眼疲勞、更年期症狀。這次沒有把它算成已核准專利。",
+        "refs": [
+          {
+            "note": "2012-02-14 核准，受讓人 House Wellness Foods。請求項寫口服熱殺死的 Lactobacillus plantarum，並點名 L-137（FERM BP-08607），約 70 到 90°C 殺死。讀取日 2026-12-01。",
+            "title": "US8114658B2 Method of moisturizing skin",
+            "url": "https://patents.google.com/patent/US8114658B2/en"
+          },
+          {
+            "note": "2023-02-07 核准，受讓人 House Wellness Foods。請求項寫 L-137（FERM BP-08607）。說明書寫熱殺死菌體可由活菌熱處理後乾燥取得。讀取日 2026-12-01。",
+            "title": "US11571447B2 Composition for preventing, ameliorating or treating metabolic syndrome",
+            "url": "https://patents.google.com/patent/US11571447B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-01",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "Postbiotic may improve symptoms in menopausal women with high stress, study suggests",
+          "url": "https://www.nutraingredients.com/Article/2026/11/09/postbiotic-may-improve-symptoms-in-menopausal-women-with-high-stress-study-suggests/",
+          "whatItContributes": "2026-11-09：12 週、每日 10 mg、119 人完成，以及整體問卷與子群結果的差異。"
+        },
+        {
+          "accessed": "2026-12-01",
+          "channel": "supplier_site",
+          "publisher": "House Wellness Foods",
+          "title": "Immuno-LP20 / HK L-137 by House Wellness Foods",
+          "url": "https://immuno-lp20.com/",
+          "whatItContributes": "20% HK L-137 與 80% 糊精、官網功效句，以及頁面品牌圖。"
+        },
+        {
+          "accessed": "2026-12-01",
+          "channel": "supplier_site",
+          "publisher": "NutraIngredients",
+          "title": "House Wellness Foods Corporation supplier profile",
+          "url": "https://www.nutraingredients.com/Suppliers/House-Wellness-Foods-Corporation/",
+          "whatItContributes": "寫 Immuno-LP20 為 20% HK L-137 與木薯糊精 80%，每日 50 mg，室溫架壽 5 年。並寫 self-affirmed GRAS 與 NDI 通知，不是 FDA 無異議函。"
+        },
+        {
+          "accessed": "2026-12-01",
+          "channel": "news",
+          "publisher": "黑松",
+          "title": "黑松攜日本好侍集團推 L-137 乳酸菌膠囊",
+          "url": "https://www.heysong.com.tw/%E9%BB%91%E6%9D%BE%E6%94%9C%E6%97%A5%E6%9C%AC%E5%A5%BD%E4%BE%8D%E9%9B%86%E5%9C%98%E6%8E%A8l-137%E4%B9%B3%E9%85%B8%E8%8F%8C%E8%86%A0%E5%9B%8A%E3%80%80%E8%81%AF%E6%89%8B%E6%8F%AE%E8%BB%8D%E4%BF%9D/",
+          "whatItContributes": "2020-06-01：台灣成品採用，並自述指定授權。不是原料經銷契約。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-01 以 Immuno-LP20、HK L-137、L-137、植物乳植桿菌，搭配台灣、臺灣、Taiwan、代理、經銷、授權搜尋，並打開黑松 2020-06-01 新聞稿。稿上寫膠囊與 FIN、C&C 飲料使用 L-137，產品特色自述「日本好侍食品指定授權 L-137 乳酸菌」。這是該公司新聞稿，沒有升格成原料總代理，也沒有看到原廠經銷名單點名黑松。另打開 immuno-lp20.com 與 NutraIngredients 供應商頁，沒有台灣公司。查核日 2026-12-01。",
+        "supplierCountry": "日本",
+        "supplierName": "House Wellness Foods（好侍健康食品，House Foods 集團）",
+        "taiwanPartyName": "黑松股份有限公司（成品採用。2020-06-01 新聞稿自述使用好侍指定授權的 L-137，不是原料經銷頁）"
+      },
+      "tfda": {
+        "evidenceNotes": "Immuno-LP20、HK L-137 與 L-137 在原料、添加物都是 0 筆。Lactiplantibacillus plantarum 命中乳酸菌（id 17518），學名含這個種，部位菌體，備註寫可供食品原料或加工使用，沒有未確認標記，也沒有菌株編號。Lactobacillus plantarum 另命中亞種那一筆（id 17603）。添加物的 plantarum 與乳酸菌是 0 筆。",
+        "lookupDate": "2026-12-01",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-01 連線 consumer.fda.gov.tw 出現 SSL unexpected EOF，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17。id 17518 與 id 17603 的菌體備註與上述一致。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Immuno-LP20",
+            "matchedName": "",
+            "note": "商品名 0 筆。HK L-137 與 L-137 同樣 0 筆。關鍵字 Immuno 會撞到牛初乳免疫球蛋白（id 17626），不是這支。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Lactiplantibacillus plantarum",
+            "matchedName": "乳酸菌",
+            "note": "沒有寫 L-137 或 FERM BP-08607。",
+            "restrictionNote": "id 17518：學名 Lactobacillus plantarum, Lactiplantibacillus plantarum。部位菌體。可供為食品原料或食品加工使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Lactobacillus plantarum",
+            "matchedName": "乳酸菌；乳酸菌",
+            "note": "字串 plantarum 另會命中 Lactobacillus paraplantarum（id 17552），那是另一個學名。關鍵字若含空格的 Lactobacillus plantarum 是 2 筆。",
+            "restrictionNote": "id 17518 同上。id 17603 學名是 Lactobacillus plantarum subsp. Plantarum，部位菌體，同樣寫可供食品原料或加工使用。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "乳酸菌",
+            "matchedName": "",
+            "note": "添加物 0 筆。plantarum 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Immuno-LP20",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "L-137",
+            "matchedName": "",
+            "note": "助手更新歷程沒有 L-137、Immuno-LP20 或植物乳植桿菌 L-137 的異動。資料時間戳 2026-11-30 06:17。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "exhibition",
         "notes": "從 Food Ingredients First 2026-11-25 的 Fi Europe 展後報導進入 Les Echos、Ingredients Network 與 NutraIngredients 特稿。isolate 與水解物、鉀鎂與鉀鈉鋅都留下。盛美的澳洲扁豆蛋白沒有寫成這支的經銷。山扁豆的未確認列沒有併進小扁豆。",
         "scoutDate": "2026-11-28"
@@ -37565,6 +38752,161 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "industry_report",
+        "notes": "從 All4Nutra 2026-11-20 的 SupplySide 長壽原料整理進到 miricell.co、PubMed 摘要與生資原料頁。γ-穀維素不是這支。小麥胚芽亞精胺試驗沒有算成 Miricell 的證據。",
+        "scoutDate": "2026-12-01"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "PubMed 40862848 摘要：56 天、單盲、平行、12 名成人，隨機分到每日 1.5 mg 或 3.3 mg 亞精胺（來自 Miricell 米胚芽萃取）。摘要寫與基線比，只有 3.3 mg 組 Beclin-1 增 7.3%、ULK-1 增 13.4%、BDNF 增 12.1%，hs-CRP 降 20.8%、VLDL 降 20.1%、三酸甘油酯降 26.9%。摘要沒有寫安慰劑臂。",
+          "miricell.co 常見問答：把這支定位成自噬與細胞健康的米胚芽多胺，並寫 self-affirmed GRAS。自噬是該頁的定位，不是上面那篇試驗的已確認療效。"
+        ],
+        "dosageNote": "1.5 mg 與 3.3 mg 是試驗裡的亞精胺量，摘要沒有寫對應的萃取物毫克。All4Nutra 把這兩個劑量換算成 2% 規格的 75 mg 與 165 mg 萃取；那是該文的換算，試驗摘要本身沒有寫 2%。self-affirmed GRAS 不是 FDA 無異議函。平台沒有亞精胺的毫克上限。",
+        "suggestedDosage": "試驗摘要的兩個每日劑量是亞精胺 1.5 mg 與 3.3 mg。原廠 2026 簡報另把 2% 規格的 250 mg 萃取寫成 5 mg 亞精胺，當作與其他原料的比較，不是試驗劑量。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "miricell",
+      "images": [
+        {
+          "caption": "miricell.co 首頁的 Miricell Rice Germ Polyamines 標誌。同頁主視覺是 Getty 的米粒照片，不是包裝。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://img1.wsimg.com/isteam/ip/36abb6f3-8b1d-4fb5-91af-7928d9345920/Miricell%20Rice%20Germ%20Polyamines_Logo-f1c535d.png"
+        }
+      ],
+      "literature": {
+        "note": "All4Nutra 另提到小麥胚芽的 SmartAge 試驗（JAMA Network Open 2022）主要記憶終點沒有達標。那不是 Miricell，這次沒有重讀全文。證據等級只標這篇人體試點。",
+        "refs": [
+          {
+            "note": "Alternative Therapies in Health and Medicine，PubMed 2026-02-07 收錄，PMID 40862848。單盲試點，n=12，Miricell，與基線比。這次讀的是 PubMed 摘要。",
+            "title": "Effects of Spermidine-Rich Rice Germ Extract Supplement on Biomarkers of Healthy Aging and Autophagy: Proof-of-Concept Pilot Study",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40862848/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "spermidine-standardized rice germ polyamine extract",
+        "commonZh": "米胚芽多胺萃取物（含亞精胺）",
+        "scientific": "不適用單一植物學名以外的純化物。來源是稻米 Oryza sativa 碾白時的米胚芽。標準化標記是亞精胺，不是分離的 γ-穀維素，也不是小麥胚芽萃取。",
+        "trade": "Miricell（Nutraland USA 的米胚芽多胺商品名。常見問答寫 1% 與 2% 兩種亞精胺規格）"
+      },
+      "patent": {
+        "note": "原廠常見問答寫 patent-pending。2026-12-01 以 Miricell、Nutraland rice germ spermidine 查打開的產品頁與 All4Nutra 文，沒有對到公開專利號。沒有查完就不能寫成無專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-01",
+          "channel": "industry_report",
+          "publisher": "All4Nutra",
+          "title": "Longevity Ingredients at SupplySide Global 2026: Recap",
+          "url": "https://www.all4nutra.com/news/longevity-ingredients-ssg2026-7568/",
+          "whatItContributes": "2026-11-20：SupplySide Global 2026 展場的 Miricell 為 2% 米胚芽亞精胺，並整理試點劑量與小麥胚芽試驗的差別。"
+        },
+        {
+          "accessed": "2026-12-01",
+          "channel": "supplier_site",
+          "publisher": "Nutraland USA",
+          "title": "Miricell FAQ",
+          "url": "https://miricell.co/faq",
+          "whatItContributes": "1% 與 2% 規格、米胚芽來源、self-affirmed GRAS，以及不是合成亞精胺鹽的說明。"
+        },
+        {
+          "accessed": "2026-12-01",
+          "channel": "paper",
+          "publisher": "PubMed",
+          "title": "Effects of Spermidine-Rich Rice Germ Extract Supplement",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40862848/",
+          "whatItContributes": "試點摘要的人數、劑量與相對基線的百分比。"
+        },
+        {
+          "accessed": "2026-12-01",
+          "channel": "other",
+          "publisher": "生資",
+          "title": "米胚芽萃取（含亞精胺）Miricell",
+          "url": "https://www.nutrisense.com.tw/ingredients/rice-germ-extract-miricell/",
+          "whatItContributes": "台灣公司原料頁：1% 規格，產地寫中國。沒有寫代理。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-01 以 Miricell、米胚芽、亞精胺、spermidine、Nutraland，搭配台灣、臺灣、Taiwan、代理、經銷搜尋，並打開生資原料頁與品牌頁。原料頁列出 1% 規格、灰白粉末、可水溶，產地欄寫中國。原廠常見問答寫 BRCGS 與美國 FDA 查廠的設施，公司地址在加州 Irvine，沒有寫中國工廠。兩處產地不一致，都留下。生資首頁寫代理多項國際品牌、獨家代理 31 家，但沒有在 Miricell 這頁點名自己是指定或獨家。台灣商標 MIRICELL（註冊 02470667）權人是 Nutraland USA，代理人是商標申請代理人，不是經銷商。查核日 2026-12-01。",
+        "supplierCountry": "美國",
+        "supplierName": "Nutraland USA",
+        "taiwanPartyName": "生資有限公司（原料頁列出 Miricell，產地寫中國。這頁沒有寫 Nutraland 指定或獨家代理）"
+      },
+      "tfda": {
+        "evidenceNotes": "Miricell、亞精胺、spermidine 在原料與添加物都是 0 筆。原料「米胚芽」1 筆，是 γ-穀維素（id 17377），寫由米糠或米胚芽萃取，每日 300 毫克。那是穀維素，不是這支多胺萃取。添加物的米胚芽與亞精胺是 0 筆，不能把穀維素上限套過來。",
+        "lookupDate": "2026-12-01",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-01 連線 consumer.fda.gov.tw 出現 SSL unexpected EOF，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17。id 17377 的米胚芽字句與 300 毫克上限與上述一致。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Miricell",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "亞精胺",
+            "matchedName": "",
+            "note": "中文成分名 0 筆。spermidine 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "米胚芽",
+            "matchedName": "γ-穀維素",
+            "note": "命中的是穀維素，不是米胚芽多胺。",
+            "restrictionNote": "id 17377：由米糠或米胚芽經萃取製得。每日食用限量 300 毫克。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "亞精胺",
+            "matchedName": "",
+            "note": "添加物 0 筆。spermidine、米胚芽、Miricell 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "亞精胺",
+            "matchedName": "",
+            "note": "助手更新歷程沒有亞精胺、Miricell 或米胚芽多胺的異動。資料時間戳 2026-11-30 06:17。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
         "channel": "exhibition",
         "notes": "從 SupplySide Global 2026 的 Indena USA 名錄品牌清單看到 Mirtoselect，再對 Indena 產品頁、規格表、乾眼 RCT 與台灣多家供應頁。與 11 月 7 日葉黃素（萬壽菊）不同原料。",
         "scoutDate": "2026-11-09"
@@ -38631,6 +39973,161 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 Business Wire 2026-11-12 的品牌原料稿進到泰一中英文頁。尿石素 A 與桑葉萃取是同一則新聞的另外兩支，已有相同化合物收錄，沒有放進這筆。5% 發酵大豆粉也分開。",
+        "scoutDate": "2026-12-01"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "泰一英文產品頁：建議每日 10 mg S-雌馬酚，並寫這是多數 S-雌馬酚人體研究的劑量。同一頁寫那 9 項人體研究的受試物都不是 NaturEQ。",
+          "同一頁的自有資料：卵巢切除加陰道擴張的大鼠，外用 S-雌馬酚 28 天，看漏尿點壓與組織。頁上寫動物結果不代表人體，數據未發表，人體試驗還在規劃。中文頁把這項用途的中國發明專利寫成 2026 年 9 月已受理，沒有公開號。"
+        ],
+        "dosageNote": "10 mg 是供應商把其他 S-雌馬酚研究的常見劑量拿來當建議，不是 NaturEQ 自己的已發表人體劑量。同站 5% 發酵大豆粉的建議是每日 200 mg 粉（S-雌馬酚至少 10 mg），那是另一支含大豆的原料。平台沒有雌馬酚的毫克上限。",
+        "suggestedDosage": "官網建議 NaturEQ 99 每日 10 mg S-雌馬酚。同頁寫文獻範圍 10–40 mg，並寫那些人體研究不是用這支原料做的。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "natureq",
+      "images": [
+        {
+          "caption": "泰一英文 S-雌馬酚頁的社群預覽圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://techinnohealth.com/assets/og-equol.jpg"
+        }
+      ],
+      "literature": {
+        "note": "官網點名的人體研究寫明受試物不是 NaturEQ，這次沒有逐篇打開，所以不標成這支原料的臨床文獻。自有大鼠資料頁上寫尚未發表。證據等級先留空。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "S-equol from a non-soy plant fermentation",
+        "commonZh": "S-雌馬酚（非大豆植物發酵）",
+        "scientific": "不適用植物學名。成分是 S-（−）-雌馬酚。官網寫由非大豆植物前體發酵，植物與菌株在保密協議下才揭露，所以這裡不補學名。不是大豆異黃酮萃取物。",
+        "trade": "NaturEQ（Tech-Inno Health／泰一健康的商品名。頁上亦寫 Natur EQ 99。同站另售日本田村屋的 5% 發酵大豆粉，那支含大豆，不是這支）"
+      },
+      "patent": {
+        "note": "中英文產品頁寫盆底用途的中國發明專利申請於 2026 年 9 月受理。頁上沒有申請號或公開號。沒有公開號就不能標成已有專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-01",
+          "channel": "news",
+          "publisher": "Business Wire",
+          "title": "Tech-Inno Health Launches Branded Ingredients Business, Highlighting Urolithin A, S-Equol and Mulberry Leaf Extract",
+          "url": "https://www.businesswire.com/news/home/20261112773293/en/Tech-Inno-Health-Launches-Branded-Ingredients-Business-Highlighting-Urolithin-A-S-Equol-and-Mulberry-Leaf-Extract",
+          "whatItContributes": "2026-11-12：SupplySide Global 2026 推出 NaturEQ，寫非大豆、至少 99%、碳-14 與手性 HPLC，以及盆底臨床前與專利申請。"
+        },
+        {
+          "accessed": "2026-12-01",
+          "channel": "supplier_site",
+          "publisher": "Tech-Inno Health",
+          "title": "泰一健康品牌原料發布",
+          "url": "https://techinnohealth.com/news/branded-ingredients-launch-2026/",
+          "whatItContributes": "公司新聞頁複述 2026-11-12 的發布，並把展會寫成 SupplySide Global 2026。"
+        },
+        {
+          "accessed": "2026-12-01",
+          "channel": "supplier_site",
+          "publisher": "Tech-Inno Health",
+          "title": "Natural S-Equol",
+          "url": "https://techinnohealth.com/en/equol/",
+          "whatItContributes": "10 mg 建議、第三方研究不是這支原料，以及未發表的大鼠外用資料。"
+        },
+        {
+          "accessed": "2026-12-01",
+          "channel": "supplier_site",
+          "publisher": "泰一健康",
+          "title": "泰一天然 S-雌馬酚",
+          "url": "https://techinnohealth.com/equol/",
+          "whatItContributes": "中文頁把 99% 非大豆規格與 5% 發酵大豆粉分開，並寫專利 2026 年 9 月受理。"
+        },
+        {
+          "accessed": "2026-12-01",
+          "channel": "other",
+          "publisher": "cosmebear",
+          "title": "HONGO 母之精美 雌馬酚 Equol 10 Plus",
+          "url": "https://cosmebear.tw/products/hongo-%E6%AF%8D%E4%B9%8B%E7%B2%BE%E7%BE%8E-%E9%9B%8C%E9%A6%AC%E9%85%9A-equol-10-plus-60%E7%B2%92",
+          "whatItContributes": "台灣賣場的另一支雌馬酚成品，原料寫大豆胚芽發酵。不是 NaturEQ。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-01 以 NaturEQ、Natur EQ、S-equol、S-雌馬酚、雌馬酚、Tech-Inno、泰一，搭配台灣、臺灣、Taiwan、代理、經銷、供應商各搜一輪，並打開泰一中英文產品頁。沒有台灣公司頁寫這個商品名。cosmebear 的 HONGO 母之精美寫每 2 粒 S-雌馬酚 10 mg，原料是大豆胚芽抽出發酵物，與 NaturEQ 的非大豆規格不同，只記成品販售。若亞方舟的公司簡介是綜合原料進口，頁上沒有雌馬酚。查核日 2026-12-01。發布前用雌馬酚與 S-equol 再搜一次，仍沒有 NaturEQ 的台灣原料頁。",
+        "supplierCountry": "官網中英文頁沒有寫總部國家。聯絡信箱網域是 taiyi-nb.com",
+        "supplierName": "Tech-Inno Health（泰一健康）",
+        "taiwanPartyName": "本次查無 NaturEQ 的台灣原料代理或經銷。cosmebear 販售 HONGO 雌馬酚成品，標示大豆胚芽抽出發酵物，不是這支"
+      },
+      "tfda": {
+        "evidenceNotes": "NaturEQ、S-equol、雌馬酚、equol 在原料與添加物都是 0 筆。大豆萃取物（id 16930）是種子萃取，每日以異黃酮計 50 毫克。官網寫 NaturEQ 不用大豆原料，不能沿用那一筆。添加物沒有雌馬酚。這次沒查到，不是准用，也不是禁用。",
+        "lookupDate": "2026-12-01",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-01 連線 consumer.fda.gov.tw 出現 SSL unexpected EOF，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17。上述 0 筆與 id 16930 的 50 毫克句子依助手資料。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "NaturEQ",
+            "matchedName": "",
+            "note": "商品名 0 筆。Natur EQ 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "雌馬酚",
+            "matchedName": "",
+            "note": "中文成分名 0 筆。S-雌馬酚、equol、S-equol 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "異黃酮",
+            "matchedName": "大豆萃取物；黃豆萃取物",
+            "note": "異黃酮萃取不是 S-雌馬酚。官網寫第三方人體研究的受試物也不是 NaturEQ。",
+            "restrictionNote": "id 16930：大豆 Glycine max 種子萃取。每日以異黃酮計 50 毫克。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "雌馬酚",
+            "matchedName": "",
+            "note": "添加物 0 筆。equol、S-equol、NaturEQ 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "雌馬酚",
+            "matchedName": "",
+            "note": "助手更新歷程沒有雌馬酚、equol 或 NaturEQ 的異動。資料時間戳 2026-11-30 06:17。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
       }
     },
     {
@@ -41590,6 +43087,171 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 FoodBev 的 Vitafoods Europe 2026 整理進到 Ingredia 兩頁，再核對晟桂與和司特。乳清水解物 S 25、Pep2Dia 與 Lactium 沒有併進這支。酪蛋白鈣與乾酪素黏稠劑也沒有當成水解物的准許。",
+        "scoutDate": "2026-12-01"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Ingredia 產品頁：40% 水解的微膠束酪蛋白，乾基蛋白高於 80%。寫分子量低、消化快、含必需胺基酸與支鏈胺基酸，尤其白胺酸，並寫用來啟動肌肉合成、同時維持肌肉。這是該頁的句子，頁上沒有附試驗。",
+          "FoodBev 對 Vitafoods Europe 2026 的整理：同一規格，寫耐熱、適合即飲，消化快。同樣沒有寫每日公克或人體人數。"
+        ],
+        "dosageNote": "沒有供應商的每日建議量，也沒有在這次打開的頁面上看到 B40 的人體試驗劑量。平台酪蛋白水解物沒有每日上限。S 25 是同名系列的乳清水解物，不是這支。",
+        "suggestedDosage": "這次打開的產品頁與 FoodBev 整理都沒有寫每日公克。40% 是水解度，80% 是乾基蛋白。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "prodiet-b40",
+      "images": [
+        {
+          "caption": "Ingredia 的 B40 產品頁上的蛋白粉沖泡圖，不是規格書上的原料特寫。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.ingredia-food.com/wp-content/uploads/2026/11/Protein-powder-in-shaker.webp"
+        }
+      ],
+      "literature": {
+        "note": "2026-12-01 打開的產品頁與展會整理沒有期刊論文。肌肉合成是產品頁的句子。不把乳清水解物 Pep2Dia 或 Lactium 的文獻算成這支。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "hydrolyzed micellar casein",
+        "commonZh": "微膠束酪蛋白水解物",
+        "scientific": "不適用植物學名。成分是牛乳的微膠束酪蛋白，水解度 40%。不是乳清蛋白，也不是乳鐵蛋白或乳橋蛋白。",
+        "trade": "Prodiet Hydrolysate B40（Ingredia 的商品名。頁上亦寫 PRODIET HYDROLYSATE B 40。同系列的 S 25 是乳清水解物，不是這支）"
+      },
+      "patent": {
+        "note": "2026-12-01 打開的 B40 產品頁與 FoodBev 整理沒有專利號。沒有查完就不能寫成無專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-01",
+          "channel": "exhibition",
+          "publisher": "FoodBev",
+          "title": "Vitafoods Europe 2026: GLP-1, longevity and women's health take centre stage",
+          "url": "https://www.foodbev.com/news/vitafoods-europe-2026-glp-1-longevity-and-women-s-health-take-centre-stage",
+          "whatItContributes": "Vitafoods Europe 2026（5 月 5–7 日，巴塞隆納）：Ingredia 展示 B40，40% 水解微膠束酪蛋白、蛋白高於 80%，寫耐熱與即飲。"
+        },
+        {
+          "accessed": "2026-12-01",
+          "channel": "supplier_site",
+          "publisher": "Ingredia",
+          "title": "Prodiet Hydrolysate B40",
+          "url": "https://www.ingredia-food.com/nutrition/prodiet-hydrolysate-b/",
+          "whatItContributes": "水解度、乾基蛋白、胺基酸與肌肉合成的產品頁句子，以及沖泡圖。"
+        },
+        {
+          "accessed": "2026-12-01",
+          "channel": "supplier_site",
+          "publisher": "Ingredia",
+          "title": "Nutritional Milk Proteins – PRODIET range",
+          "url": "https://www.ingredia-food.com/nutritional-proteins/",
+          "whatItContributes": "把 B40 寫成微膠束酪蛋白水解物，S 25 寫成原生乳清水解物。兩者分開。"
+        },
+        {
+          "accessed": "2026-12-01",
+          "channel": "other",
+          "publisher": "晟桂草本",
+          "title": "法國酪蛋白胜肽 Xelflex",
+          "url": "https://www.msunrich.com.tw/article/119/1",
+          "whatItContributes": "該公司自述引進 Ingredia 的 Xelflex。頁上沒有 B40。"
+        },
+        {
+          "accessed": "2026-12-01",
+          "channel": "other",
+          "publisher": "和司特",
+          "title": "酪蛋白水解物",
+          "url": "https://healthtake.com.tw/catalog/misc/casein-hydrolysates/",
+          "whatItContributes": "台灣原料頁寫一般名酪蛋白水解物與平台列名。沒有 ProDiet 或 Ingredia。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-01 以 ProDiet、Prodiet、Hydrolysate B40、Ingredia、酪蛋白水解，搭配台灣、臺灣、Taiwan、代理、經銷搜尋。晟桂 2026-09-15 與 2026-10-27 的文章寫引進 Ingredia 的 Xelflex 與 Lactium，那是同公司的其他商品。和司特酪蛋白水解物頁只寫一般名與平台列名，沒有 Ingredia 或 B40；同站 Pep2Dia 頁寫 Ingredia 的乳清水解物，也不是 B40。同化合物或同公司其他品牌沒有升格成這支的代理。沒有看到原廠點名台灣經銷。查核日 2026-12-01。",
+        "supplierCountry": "法國",
+        "supplierName": "Ingredia",
+        "taiwanPartyName": "晟桂草本自述引進 Ingredia 的 Lactium 與 Xelflex；打開的頁面沒有寫 Prodiet Hydrolysate B40。和司特的酪蛋白水解物頁也沒有寫這個商品名"
+      },
+      "tfda": {
+        "evidenceNotes": "ProDiet 與 Hydrolysate B40 在原料、添加物都是 0 筆。酪蛋白水解物（id 17615）有列，外文 Casein Hydrolysates，部位由牛乳所製取，備註空白，沒有未確認標記。同區還有酪蛋白與酪蛋白磷酸胜肽。添加物「酪蛋白」命中酪蛋白鈣；乾酪素、乾酪素鈉、乾酪素鈣是黏稠劑，不是這支水解物。",
+        "lookupDate": "2026-12-01",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-01 連線 consumer.fda.gov.tw 出現 SSL unexpected EOF，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17。id 17615 的空白備註與上述一致。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "ProDiet",
+            "matchedName": "",
+            "note": "商品名 0 筆。Hydrolysate B40 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "酪蛋白水解物",
+            "matchedName": "酪蛋白水解物",
+            "note": "沒有寫水解度或微膠束。",
+            "restrictionNote": "id 17615：外文 Casein Hydrolysates。部位由牛乳所製取。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "酪蛋白",
+            "matchedName": "酪蛋白；酪蛋白水解物；酪蛋白磷酸胜肽",
+            "note": "三筆都不是未確認分類。磷酸胜肽不是 B40 的商品規格。",
+            "restrictionNote": "id 17614 酪蛋白，由牛乳所製取。id 17615 同上。id 17616 酪蛋白磷酸胜肽，備註寫由牛乳所製取。",
+            "resultCount": 3,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "酪蛋白水解",
+            "matchedName": "",
+            "note": "水解物這個詞在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "酪蛋白",
+            "matchedName": "酪蛋白鈣",
+            "note": "這些不是微膠束酪蛋白水解物。",
+            "restrictionNote": "營養添加劑裡的酪蛋白鈣。另以乾酪素查到黏稠劑：乾酪素、乾酪素鈉、乾酪素鈣。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "酪蛋白水解",
+            "matchedName": "",
+            "note": "助手更新歷程沒有酪蛋白水解物或 ProDiet 的異動。資料時間戳 2026-11-30 06:17。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
       }
     },
     {

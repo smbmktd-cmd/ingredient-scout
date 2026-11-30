@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-01",
+  "example": false,
+  "title": "2026-12-01 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：Immuno-LP20、NaturEQ 為新聞；Aquamin、Prodiet Hydrolysate B40 為展覽；Miricell 為產業報導。未收未確認安全性項目：印度小檗（Novaberin 的成分，Berberis aristata，id 16080）、總序天冬（Fenavari 的成分，Asparagus racemosus，id 16069）、吡咯喹啉醌二鈉鹽（LifePQQ，id 17743）、鋸棕櫚果實（VeriPalmetto，Serenoa repens，id 16336）。啤酒花葉（id 16404）是未確認分類；Lifenol 與已收錄的 Amarasate 同為 Humulus lupulus，未收。L-137 不是 LP299V。米胚芽多胺不是 γ-穀維素。Aquamin 的 Lithothamnion sp. 沒有直接套成珊瑚藻。酪蛋白水解物不是乳清，S 25 不是 B40。NaturEQ 不是大豆異黃酮，也不是同站的 5% 發酵大豆粉。",
+  "picks": [
+    "immuno-lp20",
+    "aquamin",
+    "miricell",
+    "prodiet-b40",
+    "natureq"
+  ]
+}

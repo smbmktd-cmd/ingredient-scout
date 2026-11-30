@@ -1,0 +1,176 @@
+{
+  "id": "immuno-lp20",
+  "example": false,
+  "names": {
+    "commonZh": "熱處理植物乳植桿菌 L-137（後生元）",
+    "commonEn": "heat-killed Lactiplantibacillus plantarum L-137",
+    "trade": "Immuno-LP20（House Wellness Foods 的商品名。官網寫粉末為 20% HK L-137 與 80% 糊精。HK L-137 是熱殺死菌體的簡稱）",
+    "scientific": "Lactiplantibacillus plantarum L-137，舊名 Lactobacillus plantarum L-137。US8114658B2 寫寄存編號 FERM BP-08607（由 FERM P-15317 移轉）。不是已收錄的植物乳植桿菌 299v（DSM 9843）。"
+  },
+  "supply": {
+    "supplierName": "House Wellness Foods（好侍健康食品，House Foods 集團）",
+    "supplierCountry": "日本",
+    "relationship": "unknown",
+    "taiwanPartyName": "黑松股份有限公司（成品採用。2020-06-01 新聞稿自述使用好侍指定授權的 L-137，不是原料經銷頁）",
+    "relationshipNote": "2026-12-01 以 Immuno-LP20、HK L-137、L-137、植物乳植桿菌，搭配台灣、臺灣、Taiwan、代理、經銷、授權搜尋，並打開黑松 2020-06-01 新聞稿。稿上寫膠囊與 FIN、C&C 飲料使用 L-137，產品特色自述「日本好侍食品指定授權 L-137 乳酸菌」。這是該公司新聞稿，沒有升格成原料總代理，也沒有看到原廠經銷名單點名黑松。另打開 immuno-lp20.com 與 NutraIngredients 供應商頁，沒有台灣公司。查核日 2026-12-01。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "Immuno-LP20、HK L-137 與 L-137 在原料、添加物都是 0 筆。Lactiplantibacillus plantarum 命中乳酸菌（id 17518），學名含這個種，部位菌體，備註寫可供食品原料或加工使用，沒有未確認標記，也沒有菌株編號。Lactobacillus plantarum 另命中亞種那一筆（id 17603）。添加物的 plantarum 與乳酸菌是 0 筆。",
+    "lookupDate": "2026-12-01",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Immuno-LP20",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。HK L-137 與 L-137 同樣 0 筆。關鍵字 Immuno 會撞到牛初乳免疫球蛋白（id 17626），不是這支。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Lactiplantibacillus plantarum",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "id 17518：學名 Lactobacillus plantarum, Lactiplantibacillus plantarum。部位菌體。可供為食品原料或食品加工使用。",
+        "unconfirmedSafety": false,
+        "note": "沒有寫 L-137 或 FERM BP-08607。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Lactobacillus plantarum",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "乳酸菌；乳酸菌",
+        "restrictionNote": "id 17518 同上。id 17603 學名是 Lactobacillus plantarum subsp. Plantarum，部位菌體，同樣寫可供食品原料或加工使用。",
+        "unconfirmedSafety": false,
+        "note": "字串 plantarum 另會命中 Lactobacillus paraplantarum（id 17552），那是另一個學名。關鍵字若含空格的 Lactobacillus plantarum 是 2 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "乳酸菌",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。plantarum 同樣 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Immuno-LP20",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "L-137",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程沒有 L-137、Immuno-LP20 或植物乳植桿菌 L-137 的異動。資料時間戳 2026-11-30 06:17。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-01 連線 consumer.fda.gov.tw 出現 SSL unexpected EOF，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17。id 17518 與 id 17603 的菌體備註與上述一致。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "NutraIngredients 2026-11-09 轉述 Nutrients 試驗：119 名完成的日本女性，每日 10 mg HK L-137 共 12 週。整體的情緒、更年期症狀與睡眠問卷沒有組間顯著差。血清 sCD14 與 LDH 的變化對補充組較有利。負向情緒較高的預設子群，熱潮紅項目與睡眠維持有改善。論文作者單位是 House Wellness Foods。",
+      "immuno-lp20.com：寫支持免疫、減少上呼吸道感染、改善牙周囊袋深度、抗發炎，以及加速與皮膚有關的玻尿酸生成。這些是官網句子，不是上述 2026 年試驗的主要終點。"
+    ],
+    "suggestedDosage": "官網與 NutraIngredients 供應商頁寫 Immuno-LP20 每日 50 mg，其中 HK L-137 10 mg、糊精 40 mg。2026 年試驗用的是含 10 mg HK L-137 的一錠。",
+    "dosageNote": "50 mg 是商品建議量，10 mg 是其中的菌體量，也是這篇試驗的每日菌體量。US8114658B2 的方法請求項另寫熱殺死菌體每日約 1 mg 到 1 g（約 60 公斤成人），那是專利範圍，不是這支商品的建議量。平台乳酸菌沒有寫每日毫克。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US8114658B2 Method of moisturizing skin",
+        "url": "https://patents.google.com/patent/US8114658B2/en",
+        "note": "2012-02-14 核准，受讓人 House Wellness Foods。請求項寫口服熱殺死的 Lactobacillus plantarum，並點名 L-137（FERM BP-08607），約 70 到 90°C 殺死。讀取日 2026-12-01。"
+      },
+      {
+        "title": "US11571447B2 Composition for preventing, ameliorating or treating metabolic syndrome",
+        "url": "https://patents.google.com/patent/US11571447B2/en",
+        "note": "2023-02-07 核准，受讓人 House Wellness Foods。請求項寫 L-137（FERM BP-08607）。說明書寫熱殺死菌體可由活菌熱處理後乾燥取得。讀取日 2026-12-01。"
+      }
+    ],
+    "note": "另有 EP4628089A1（2025-10-08 公開）寫 L-137 或加工物與疲勞、睡眠、眼疲勞、更年期症狀。這次沒有把它算成已核准專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effects of Heat-Killed Lactiplantibacillus plantarum L-137 on Menopause-Related Outcomes and Gut Barrier-Related Biomarkers in Japanese Women",
+        "url": "https://doi.org/10.3390/nu18213641",
+        "note": "Nakajima 等，Nutrients 2026, 18(21):3641。隨機雙盲安慰劑對照，12 週，完成 119 人。每日 10 mg HK L-137。整體問卷無顯著組間差；sCD14 與 LDH 有組間差。UMIN000055687。"
+      }
+    ],
+    "note": "已讀這篇的摘要與試驗食品段落。黑松稿寫累積 36 篇文獻、18 項專利，這次沒有逐篇打開。證據等級只標這篇人體試驗。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://immuno-lp20.com/cdn/shop/files/Immuno-LP20-1200x628_f12cbe27-11df-4b47-b182-7d52db0a48b3_600x600.gif?v=1602259648",
+      "localPath": "",
+      "caption": "Immuno-LP20 官網首頁的品牌圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Postbiotic may improve symptoms in menopausal women with high stress, study suggests",
+      "url": "https://www.nutraingredients.com/Article/2026/11/09/postbiotic-may-improve-symptoms-in-menopausal-women-with-high-stress-study-suggests/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-01",
+      "whatItContributes": "2026-11-09：12 週、每日 10 mg、119 人完成，以及整體問卷與子群結果的差異。"
+    },
+    {
+      "title": "Immuno-LP20 / HK L-137 by House Wellness Foods",
+      "url": "https://immuno-lp20.com/",
+      "publisher": "House Wellness Foods",
+      "channel": "supplier_site",
+      "accessed": "2026-12-01",
+      "whatItContributes": "20% HK L-137 與 80% 糊精、官網功效句，以及頁面品牌圖。"
+    },
+    {
+      "title": "House Wellness Foods Corporation supplier profile",
+      "url": "https://www.nutraingredients.com/Suppliers/House-Wellness-Foods-Corporation/",
+      "publisher": "NutraIngredients",
+      "channel": "supplier_site",
+      "accessed": "2026-12-01",
+      "whatItContributes": "寫 Immuno-LP20 為 20% HK L-137 與木薯糊精 80%，每日 50 mg，室溫架壽 5 年。並寫 self-affirmed GRAS 與 NDI 通知，不是 FDA 無異議函。"
+    },
+    {
+      "title": "黑松攜日本好侍集團推 L-137 乳酸菌膠囊",
+      "url": "https://www.heysong.com.tw/%E9%BB%91%E6%9D%BE%E6%94%9C%E6%97%A5%E6%9C%AC%E5%A5%BD%E4%BE%8D%E9%9B%86%E5%9C%98%E6%8E%A8l-137%E4%B9%B3%E9%85%B8%E8%8F%8C%E8%86%A0%E5%9B%8A%E3%80%80%E8%81%AF%E6%89%8B%E6%8F%AE%E8%BB%8D%E4%BF%9D/",
+      "publisher": "黑松",
+      "channel": "news",
+      "accessed": "2026-12-01",
+      "whatItContributes": "2020-06-01：台灣成品採用，並自述指定授權。不是原料經銷契約。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-01",
+    "notes": "從 NutraIngredients 2026-11-09 的試驗新聞進到 Nutrients 論文、immuno-lp20.com、供應商頁與黑松 2020 年成品稿。LP299V 是另一株，沒有併進來。"
+  }
+}

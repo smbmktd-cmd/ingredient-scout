@@ -1,0 +1,173 @@
+{
+  "id": "aquamin",
+  "example": false,
+  "names": {
+    "commonZh": "鈣化紅藻多礦物（海藻鈣）",
+    "commonEn": "calcified red-algae multi-mineral",
+    "trade": "Aquamin（Marigot 的海藻礦物商品名。這次收的是 Lithothamnion 藻體規格，如 F、TG、S。海水來源的 Aquamin Mg 不是這支）",
+    "scientific": "官網現行頁寫 Lithothamnion sp.，沒有寫到種。艾維特成品頁寫 Lithothamnion calcareum。2013 年 Ingredion 手冊亦寫 Lithothamnion calcareum。平台珊瑚藻那一筆是 Lithothamnium corallioides。種名沒有對齊，都留下。不是雨生紅球藻 Haematococcus pluvialis。"
+  },
+  "supply": {
+    "supplierName": "Marigot Ltd.",
+    "supplierCountry": "愛爾蘭",
+    "relationship": "unknown",
+    "taiwanPartyName": "生資有限公司（原料頁列出 Aquamin F 與 Soluble）；艾維特生技有限公司（成品頁自述獲 Marigot 授權使用商標與原料）",
+    "relationshipNote": "2026-12-01 以 Aquamin、海藻鈣、Lithothamnion、Marigot，搭配台灣、臺灣、Taiwan、代理、經銷、授權搜尋，並打開生資 Aquamin F 頁與艾維特成品頁。生資頁介紹原廠「透過指定分銷商在 40 多國銷售」，這頁沒有寫生資本身是指定經銷。艾維特頁寫「經 Marigot Ltd 公司授權台灣艾維特生技有限公司，使用其註冊商標及海藻鈣原料於台灣生產製造與銷售」，這是該公司成品頁的自述，不是原廠經銷名單。aquamin.com 這次沒有打開點名台灣公司的夥伴頁。兩家都留下，都不升格為原廠已證實的代理。查核日 2026-12-01。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "商品名 Aquamin 在原料與添加物都是 0 筆。Lithothamnion calcareum 在紅藻（id 17670），同一列還有掌狀紅皮藻與雨生紅球藻，部位藻體，備註空白。珊瑚藻（id 17693）是 Lithothamnium corallioides，每日以產品中的鈣計 1800 毫克。官網只寫 Lithothamnion sp.，種名沒對上，不把 1800 毫克直接套上。添加物沒有這兩個學名。",
+    "lookupDate": "2026-12-01",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Aquamin",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Lithothamnion",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "紅藻",
+        "restrictionNote": "id 17670：學名含 Palmaria palmata、Lithothamnium calcareum、Lithothamnion calcareum、Haematococcus pluvialis、Phymatolithon calcareum。部位藻體。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "同一列有多種紅藻。雨生紅球藻是已收錄的蝦紅素來源，不是這支礦物。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Lithothamnium",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "紅藻；珊瑚藻",
+        "restrictionNote": "id 17670 同上。id 17693 珊瑚藻學名 Lithothamnium corallioides，部位藻體。每日食用限量以產品中鈣之總含量計為 1800 毫克。",
+        "unconfirmedSafety": false,
+        "note": "生資頁把 Aquamin 指到珊瑚藻。官網沒有寫 corallioides。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "海藻鈣",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "這個中文商品說法 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Lithothamnion",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。珊瑚藻、Aquamin 同樣 0 筆。碳酸鈣等鈣鹽是別的添加物，不是這支藻體。"
+      },
+      {
+        "tab": "history",
+        "keyword": "珊瑚藻",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程沒有珊瑚藻、紅藻或 Aquamin 的異動。資料時間戳 2026-11-30 06:17。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-01 連線 consumer.fda.gov.tw 出現 SSL unexpected EOF，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17。id 17670 與 id 17693 的學名和 1800 毫克句子與上述一致。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Frontiers in Medicine 2026-06-22：開放標籤試點，輕度或緩解期潰瘍性結腸炎與健康對照各 8 人，Aquamin-TG 每日鈣 800 mg、共 90 天。潰瘍性結腸炎組 0–2 小時尿甘露醇降 28%（p=0.015），全程甘露醇排泄降 29%（p=0.024）。沒有嚴重不良事件。這不是安慰劑對照試驗。",
+      "生資 Aquamin F 頁：寫鈣至少 32%、鎂大於 2.2%，以及蜂窩結構有助吸收、停經後骨骼健康。這些是該頁句子。官網產品頁這次沒有寫百分比。"
+    ],
+    "suggestedDosage": "Frontiers 這篇用 Aquamin-TG，每粒 600 mg、含鈣 200 mg，一日四粒，鈣合計 800 mg。艾維特成品頁寫每錠 Aquamin 海藻鈣 1000 mg（標鈣 32%），一次 1 錠、一日 1 到 2 次。兩處不是同一種建議。",
+    "dosageNote": "800 mg 是這篇試點的元素鈣，不是官網的每日建議。艾維特的 1000 mg 是成品每錠的原料重量。若將來對上珊瑚藻那一筆，每日鈣上限是 1800 mg；種名沒對上之前，不把這條上限寫成這支的現行限制。論文寫 GRAS 000028，這次沒有打開 FDA 那封信。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "生資頁標題寫「英國專利雙規格」，頁內沒有專利號。2026-12-01 打開的 aquamin.com 產品頁也沒有專利號。沒有查完就不能寫成無專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "A multi-mineral intervention is associated with improved intestinal permeability in patients with ulcerative colitis",
+        "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1805900/full",
+        "note": "Frontiers in Medicine，2026-06-22。開放標籤，NCT04855799。Aquamin-TG，每日鈣 800 mg，90 天。n=8 加 8。"
+      }
+    ],
+    "note": "已讀這篇的摘要與介入段落。生資頁的骨骼句子沒有在這次對到另一篇全文。證據等級只標這篇人體試點。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://aquamin.com/wp-content/uploads/2020/11/Coral.png",
+      "localPath": "",
+      "caption": "aquamin.com 海藻礦物產品頁的頁面圖。直接抓該站時回 403，網址是查詢當下頁面轉出的圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vitafoods Europe 2026: From Ingredient Innovation to Market-Ready Concepts",
+      "url": "https://aturaproteins.com/news/vitafoods-europe-2026-from-ingredient-innovation-to-market-ready-concepts/",
+      "publisher": "Atura",
+      "channel": "exhibition",
+      "accessed": "2026-12-01",
+      "whatItContributes": "2026-05-12：Vitafoods Europe 2026 展出含 Aquamin 藻鈣與海鎂的飲品概念，以及含藻鈣的冰淇淋概念。"
+    },
+    {
+      "title": "Aquamin Marine Minerals Product Range",
+      "url": "https://aquamin.com/marine-minerals/",
+      "publisher": "Marigot",
+      "channel": "supplier_site",
+      "accessed": "2026-12-01",
+      "whatItContributes": "F、TG、S 等寫 Lithothamnion sp.。Mg 規格寫海水來源，不是這支。"
+    },
+    {
+      "title": "A multi-mineral intervention and intestinal permeability",
+      "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1805900/full",
+      "publisher": "Frontiers in Medicine",
+      "channel": "paper",
+      "accessed": "2026-12-01",
+      "whatItContributes": "試點設計、每日鈣 800 mg，以及甘露醇的百分比。"
+    },
+    {
+      "title": "海藻鈣 Aquamin F",
+      "url": "https://www.nutrisense.com.tw/ingredients/marine-minerals-aquamin-f/",
+      "publisher": "生資",
+      "channel": "other",
+      "accessed": "2026-12-01",
+      "whatItContributes": "台灣原料頁：鈣至少 32%、鎂大於 2.2%，產地寫英國，並把法規指到珊瑚藻。沒有寫自己是指定經銷。"
+    },
+    {
+      "title": "艾維特海藻鈣可嚼錠",
+      "url": "https://www.ivital.com.tw/p/47/143/aquamin",
+      "publisher": "艾維特生技",
+      "channel": "other",
+      "accessed": "2026-12-01",
+      "whatItContributes": "成品頁自述 Marigot 授權，並寫 Lithothamnion calcareum。每錠 1000 mg。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-01",
+    "notes": "從 Atura 對 Vitafoods Europe 2026 的展後整理進到 aquamin.com、Frontiers 試點、生資與艾維特。海水鎂規格與雨生紅球藻沒有併進這支。種名在官網、成品頁與平台兩筆之間不一致，維持待覆核。"
+  }
+}

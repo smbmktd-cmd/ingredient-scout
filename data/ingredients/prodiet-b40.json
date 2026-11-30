@@ -1,0 +1,165 @@
+{
+  "id": "prodiet-b40",
+  "example": false,
+  "names": {
+    "commonZh": "微膠束酪蛋白水解物",
+    "commonEn": "hydrolyzed micellar casein",
+    "trade": "Prodiet Hydrolysate B40（Ingredia 的商品名。頁上亦寫 PRODIET HYDROLYSATE B 40。同系列的 S 25 是乳清水解物，不是這支）",
+    "scientific": "不適用植物學名。成分是牛乳的微膠束酪蛋白，水解度 40%。不是乳清蛋白，也不是乳鐵蛋白或乳橋蛋白。"
+  },
+  "supply": {
+    "supplierName": "Ingredia",
+    "supplierCountry": "法國",
+    "relationship": "unknown",
+    "taiwanPartyName": "晟桂草本自述引進 Ingredia 的 Lactium 與 Xelflex；打開的頁面沒有寫 Prodiet Hydrolysate B40。和司特的酪蛋白水解物頁也沒有寫這個商品名",
+    "relationshipNote": "2026-12-01 以 ProDiet、Prodiet、Hydrolysate B40、Ingredia、酪蛋白水解，搭配台灣、臺灣、Taiwan、代理、經銷搜尋。晟桂 2026-09-15 與 2026-10-27 的文章寫引進 Ingredia 的 Xelflex 與 Lactium，那是同公司的其他商品。和司特酪蛋白水解物頁只寫一般名與平台列名，沒有 Ingredia 或 B40；同站 Pep2Dia 頁寫 Ingredia 的乳清水解物，也不是 B40。同化合物或同公司其他品牌沒有升格成這支的代理。沒有看到原廠點名台灣經銷。查核日 2026-12-01。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "ProDiet 與 Hydrolysate B40 在原料、添加物都是 0 筆。酪蛋白水解物（id 17615）有列，外文 Casein Hydrolysates，部位由牛乳所製取，備註空白，沒有未確認標記。同區還有酪蛋白與酪蛋白磷酸胜肽。添加物「酪蛋白」命中酪蛋白鈣；乾酪素、乾酪素鈉、乾酪素鈣是黏稠劑，不是這支水解物。",
+    "lookupDate": "2026-12-01",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "ProDiet",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。Hydrolysate B40 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "酪蛋白水解物",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "酪蛋白水解物",
+        "restrictionNote": "id 17615：外文 Casein Hydrolysates。部位由牛乳所製取。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "沒有寫水解度或微膠束。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "酪蛋白",
+        "category": "",
+        "resultCount": 3,
+        "matchedName": "酪蛋白；酪蛋白水解物；酪蛋白磷酸胜肽",
+        "restrictionNote": "id 17614 酪蛋白，由牛乳所製取。id 17615 同上。id 17616 酪蛋白磷酸胜肽，備註寫由牛乳所製取。",
+        "unconfirmedSafety": false,
+        "note": "三筆都不是未確認分類。磷酸胜肽不是 B40 的商品規格。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "酪蛋白水解",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "水解物這個詞在添加物 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "酪蛋白",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "酪蛋白鈣",
+        "restrictionNote": "營養添加劑裡的酪蛋白鈣。另以乾酪素查到黏稠劑：乾酪素、乾酪素鈉、乾酪素鈣。",
+        "unconfirmedSafety": false,
+        "note": "這些不是微膠束酪蛋白水解物。"
+      },
+      {
+        "tab": "history",
+        "keyword": "酪蛋白水解",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程沒有酪蛋白水解物或 ProDiet 的異動。資料時間戳 2026-11-30 06:17。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-01 連線 consumer.fda.gov.tw 出現 SSL unexpected EOF，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17。id 17615 的空白備註與上述一致。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Ingredia 產品頁：40% 水解的微膠束酪蛋白，乾基蛋白高於 80%。寫分子量低、消化快、含必需胺基酸與支鏈胺基酸，尤其白胺酸，並寫用來啟動肌肉合成、同時維持肌肉。這是該頁的句子，頁上沒有附試驗。",
+      "FoodBev 對 Vitafoods Europe 2026 的整理：同一規格，寫耐熱、適合即飲，消化快。同樣沒有寫每日公克或人體人數。"
+    ],
+    "suggestedDosage": "這次打開的產品頁與 FoodBev 整理都沒有寫每日公克。40% 是水解度，80% 是乾基蛋白。",
+    "dosageNote": "沒有供應商的每日建議量，也沒有在這次打開的頁面上看到 B40 的人體試驗劑量。平台酪蛋白水解物沒有每日上限。S 25 是同名系列的乳清水解物，不是這支。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-01 打開的 B40 產品頁與 FoodBev 整理沒有專利號。沒有查完就不能寫成無專利。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-01 打開的產品頁與展會整理沒有期刊論文。肌肉合成是產品頁的句子。不把乳清水解物 Pep2Dia 或 Lactium 的文獻算成這支。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://www.ingredia-food.com/wp-content/uploads/2026/11/Protein-powder-in-shaker.webp",
+      "localPath": "",
+      "caption": "Ingredia 的 B40 產品頁上的蛋白粉沖泡圖，不是規格書上的原料特寫。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vitafoods Europe 2026: GLP-1, longevity and women's health take centre stage",
+      "url": "https://www.foodbev.com/news/vitafoods-europe-2026-glp-1-longevity-and-women-s-health-take-centre-stage",
+      "publisher": "FoodBev",
+      "channel": "exhibition",
+      "accessed": "2026-12-01",
+      "whatItContributes": "Vitafoods Europe 2026（5 月 5–7 日，巴塞隆納）：Ingredia 展示 B40，40% 水解微膠束酪蛋白、蛋白高於 80%，寫耐熱與即飲。"
+    },
+    {
+      "title": "Prodiet Hydrolysate B40",
+      "url": "https://www.ingredia-food.com/nutrition/prodiet-hydrolysate-b/",
+      "publisher": "Ingredia",
+      "channel": "supplier_site",
+      "accessed": "2026-12-01",
+      "whatItContributes": "水解度、乾基蛋白、胺基酸與肌肉合成的產品頁句子，以及沖泡圖。"
+    },
+    {
+      "title": "Nutritional Milk Proteins – PRODIET range",
+      "url": "https://www.ingredia-food.com/nutritional-proteins/",
+      "publisher": "Ingredia",
+      "channel": "supplier_site",
+      "accessed": "2026-12-01",
+      "whatItContributes": "把 B40 寫成微膠束酪蛋白水解物，S 25 寫成原生乳清水解物。兩者分開。"
+    },
+    {
+      "title": "法國酪蛋白胜肽 Xelflex",
+      "url": "https://www.msunrich.com.tw/article/119/1",
+      "publisher": "晟桂草本",
+      "channel": "other",
+      "accessed": "2026-12-01",
+      "whatItContributes": "該公司自述引進 Ingredia 的 Xelflex。頁上沒有 B40。"
+    },
+    {
+      "title": "酪蛋白水解物",
+      "url": "https://healthtake.com.tw/catalog/misc/casein-hydrolysates/",
+      "publisher": "和司特",
+      "channel": "other",
+      "accessed": "2026-12-01",
+      "whatItContributes": "台灣原料頁寫一般名酪蛋白水解物與平台列名。沒有 ProDiet 或 Ingredia。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-01",
+    "notes": "從 FoodBev 的 Vitafoods Europe 2026 整理進到 Ingredia 兩頁，再核對晟桂與和司特。乳清水解物 S 25、Pep2Dia 與 Lactium 沒有併進這支。酪蛋白鈣與乾酪素黏稠劑也沒有當成水解物的准許。"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "id": "angeopro",
+  "example": false,
+  "names": {
+    "commonZh": "酵母蛋白（麵包酵母）",
+    "commonEn": "yeast protein (baker's yeast)",
+    "trade": "AngeoPro（安琪酵母的酵母蛋白商品名。2026-11-25 新聞的新規格是 Hi90-A 與 S80-A）",
+    "scientific": "Saccharomyces cerevisiae。PR Newswire 寫 Hi90-A 蛋白 88%，S80-A 則寫完全水溶。不是已收錄的酵母發酵物，也不是酵母 β-葡聚醣。"
+  },
+  "supply": {
+    "supplierName": "Angel Yeast（安琪酵母）",
+    "supplierCountry": "中國",
+    "relationship": "unknown",
+    "taiwanPartyName": "盛美股份有限公司（產品頁列出 AngeoPro 酵母蛋白；關於頁寫食品原料供應商，沒有寫安琪指定代理或獨家）",
+    "relationshipNote": "2026-11-30 打開盛美中文產品頁與關於頁。產品頁寫麵包酵母發酵、蛋白 88% 以上，地址在台南。關於頁寫 1996 年成立、2019 年跨入營養保健並與國際大廠合作，沒有出現「代理」「總代理」或「獨家」。安琪 Fi Europe 新聞與 FIC 頁沒有點名台灣公司。這是該公司產品頁，不升格為原廠已證實的代理。查核日 2026-11-30。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "商品名與「酵母蛋白」在原料、添加物都是 0 筆。原料「啤酒酵母」3 筆，其中 id 17276 是 Saccharomyces cerevisiae 菌體，寫未把特定成分分離純化才可當食品原料。這支是分離出的蛋白，對不上那句未純化的許可。另有 boulardii 與礦物質酵母，都不是 Hi90-A。添加物「酵母」0 筆。",
+    "lookupDate": "2026-11-30",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "AngeoPro",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。Angeopro 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "酵母蛋白",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "中文品類 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "啤酒酵母",
+        "category": "",
+        "resultCount": 3,
+        "matchedName": "啤酒酵母；啤酒酵母；反式白藜蘆醇",
+        "restrictionNote": "id 17276：Saccharomyces cerevisiae，菌體。可供食品使用；若培養基用准用添加物、傳統加工且未分離純化特定成分，得供食品原料使用。id 17605 是 Saccharomyces boulardii。反式白藜蘆醇是備註寫到啤酒酵母而命中。",
+        "unconfirmedSafety": false,
+        "note": "未純化那句使分離蛋白不能直接沿用 id 17276。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Saccharomyces cerevisiae",
+        "category": "",
+        "resultCount": 11,
+        "matchedName": "啤酒酵母；鋅酵母；硒酵母；鉻酵母等",
+        "restrictionNote": "同菌還有鋅、硒、鉻、鐵、鎂等礦物質酵母，各有該礦物質的每日上限。",
+        "unconfirmedSafety": false,
+        "note": "礦物質酵母不是這支蛋白。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "酵母",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "酵母蛋白",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "酵母蛋白",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程（2026-11-01 至 2026-11-30）沒有酵母蛋白或 AngeoPro 的異動。資料時間戳 2026-11-30 06:17。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-11-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17，siteTotals 原料 1709、添加物 804。id 17276 的未純化備註與上述一致。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "PR Newswire 2026-11-25：Fi Europe 推出 Hi90-A 與 S80-A。Hi90-A 蛋白 88%，寫中性風味，目標是運動營養。S80-A 寫完全水溶，目標是即飲。沒有寫人體試驗。",
+      "盛美產品頁：AngeoPro 蛋白 88% 以上、九種必需胺基酸、PDCAAS 1.0、EAA 至少 45.9%、BCAA 至少 21%。同頁寫美國法規允許 baker's yeast protein 作營養補充。這是該頁的句子。"
+    ],
+    "suggestedDosage": "這次打開的新聞、安琪 FIC 頁與盛美頁都沒有寫每日公克。88% 是 Hi90-A 的蛋白含量；盛美寫 88% 以上。",
+    "dosageNote": "沒有供應商的每日建議量，也沒有看到 Hi90-A 的人體試驗劑量。平台啤酒酵母沒有蛋白百分比。盛美寫美國法規允許 baker's yeast protein，沒有對到 AngeoPro 的文號。安琪英文稿標題寫 Self-affirmed GRAS，同頁又用 approval，這不是 FDA 公開的 no-questions letter。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-11-30 以 AngeoPro、Hi90-A、Angel Yeast protein 查打開的新聞與產品頁，沒有對到掛這個商品名的專利號。沒有查完就不能寫成無專利。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-11-30 打開的 Fi Europe 新聞與盛美頁沒有期刊論文。PDCAAS 與胺基酸比例是產品頁數字。不把 self-affirmed GRAS 算成人體文獻。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://en.angelyeast.com/en/upload/images/2026/3/a2dfaa1f4b7cb132.jpg",
+      "localPath": "",
+      "caption": "安琪英文站 FIC 2026 新聞頁的主圖。該則新聞宣布 Hi90-A 與 S80-A。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Angel Yeast Showcases Taste and Protein Innovation at Fi Europe 2026",
+      "url": "https://www.prnewswire.com/news-releases/angel-yeast-showcases-taste-and-protein-innovation-at-fi-europe-2026-302950002.html",
+      "publisher": "PR Newswire",
+      "channel": "news",
+      "accessed": "2026-11-30",
+      "whatItContributes": "2026-11-25：Fi Europe 11 月 17–19 日推出 Hi90-A（蛋白 88%）與 S80-A（完全水溶）。"
+    },
+    {
+      "title": "Angel Yeast showcases clear yeast protein water at Fi Europe",
+      "url": "https://www.proteinproductiontechnology.com/post/angel-yeast-showcases-clear-yeast-protein-water-fi-europe-2026",
+      "publisher": "PPTI News",
+      "channel": "news",
+      "accessed": "2026-11-30",
+      "whatItContributes": "2026-11-25：兩支規格在 3 月 FIC 已先發表，法蘭克福展的是清水蛋白等應用。沒有寫每日公克。"
+    },
+    {
+      "title": "Quality Protein No Longer a Luxury? Angel Yeast Shows How at FIC 2026",
+      "url": "https://en.angelyeast.com/news/company/angel-yeast-shows-how-at-fic-2026.html",
+      "publisher": "Angel Yeast",
+      "channel": "supplier_site",
+      "accessed": "2026-11-30",
+      "whatItContributes": "原廠頁重複 Hi90-A 蛋白 88% 與 S80-A 水溶。並載入上述主圖。"
+    },
+    {
+      "title": "AngeoPro 酵母蛋白",
+      "url": "https://www.shinemate.com.tw/zh-tw/healthcare.php?id=37",
+      "publisher": "盛美",
+      "channel": "other",
+      "accessed": "2026-11-30",
+      "whatItContributes": "台灣公司產品頁：88% 以上、PDCAAS 1.0，以及 baker's yeast protein 那句。沒有寫代理。"
+    },
+    {
+      "title": "AngeoPro Attains Self-affirmed GRAS Certification",
+      "url": "https://en.angelyeast.com/news/ye-savory/angeopro-attains-self-affirmed-gras-certification-angel-yeast-sets-new-benchmark-in-alternative-protein-safety.html",
+      "publisher": "Angel Yeast",
+      "channel": "supplier_site",
+      "accessed": "2026-11-30",
+      "whatItContributes": "原廠英文標題寫 self-affirmed GRAS。不是 FDA 已發函的 no-questions letter。GRN 1279 是另一株釀酒酵母菌元，不是這支蛋白。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-11-30",
+    "notes": "從 PR Newswire 2026-11-25 的 Fi Europe 新聞進到 PPTI、安琪 FIC 頁與盛美產品頁。啤酒酵母未純化的列名沒有當成蛋白分離物的准許。酵母 β-葡聚醣與發酵物也沒有併進來。"
+  }
+}

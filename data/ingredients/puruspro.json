@@ -1,0 +1,159 @@
+{
+  "id": "puruspro",
+  "example": false,
+  "names": {
+    "commonZh": "大麥蛋白（濃縮、微米化規格）",
+    "commonEn": "barley protein concentrate (micronised grade)",
+    "trade": "PurusPro（ClonBio Foods 的大麥蛋白商品名。Fi Europe 新規格寫 Micronised Barley Protein）",
+    "scientific": "Hordeum vulgare。產品頁沒有再寫拉丁學名，平台大麥這一筆的學名是 Hordeum vulgare L.，部位含種子。不是平台上由大麥等穀物製取的 β-聚葡萄糖。"
+  },
+  "supply": {
+    "supplierName": "ClonBio Foods",
+    "supplierCountry": "愛爾蘭",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無台灣關聯廠商",
+    "relationshipNote": "2026-11-30 以 PurusPro、ClonBio、大麥蛋白、micronised barley protein、Hordeum，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 ClonBio 產品頁與科學頁。兩頁沒有台灣公司。LinkedIn 公司頁寫總部都柏林，貼文寫 Fi Europe 攤位 30C79 與 New Product Zone，沒有台灣經銷。同日再用「PurusPro 台灣」「ClonBio 台灣」獨立複查，沒有打開寫明這個商品名的台灣廠商頁。查核日 2026-11-30。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "商品名 PurusPro 與「大麥蛋白」在原料、添加物都是 0 筆。原料「大麥」2 筆：id 16937 是 Hordeum vulgare，部位全草與種子，備註空白，不是未確認分類；另一筆是 β-聚葡萄糖，因為備註寫到大麥才命中。列名是大麥種子，沒有蛋白百分比。添加物「大麥」0 筆。",
+    "lookupDate": "2026-11-30",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "PurusPro",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "大麥蛋白",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "中文品類 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "大麥",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "大麥；β-聚葡萄糖",
+        "restrictionNote": "id 16937：外文名 Barley。學名 Hordeum vulgare L.。部位全草、種子。備註空白。id 17360：β-聚葡萄糖，備註寫由大麥、燕麥、黑麥、小麥所製取。",
+        "unconfirmedSafety": false,
+        "note": "蛋白濃縮物對到的是種子那一筆。β-聚葡萄糖是另一支原料。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Hordeum",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "大麥",
+        "restrictionNote": "與 id 16937 同一筆。",
+        "unconfirmedSafety": false,
+        "note": "學名只命中大麥。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "大麥",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "PurusPro",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名在添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "大麥",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程（2026-11-01 至 2026-11-30）沒有大麥或 PurusPro 的異動。資料時間戳 2026-11-30 06:17。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-11-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17，siteTotals 原料 1709、添加物 804。id 16937 的部位與空白備註如上。id 17360 是 β-聚葡萄糖。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "ClonBio 產品頁：PurusPro 是大麥蛋白濃縮物，寫蛋白超過 65%、纖維超過 15%，並寫迴腸胺基酸消化率 92.5%。沒有寫每日公克，也沒有人體功效試驗。",
+      "科學頁：同一支 B100-05 出現兩份「典型值」。一處蛋白 61.4 g／100 g、纖維 16.3 g；表格另寫蛋白 65.1 g、纖維 13.8 g。保證值寫乾物至少 90%、蛋白至少為乾物的 65%。同頁寫迷你豬迴腸消化率 92.5%、成人 DIAAS 45。沒有附期刊連結。"
+    ],
+    "suggestedDosage": "產品頁、科學頁與 Fi Europe 新產品區這次看到的文字都沒有每日公克。65% 與 15% 是含量，不是攝取量。",
+    "dosageNote": "沒有供應商的保健劑量。61.4 g 與 65.1 g 都在科學頁，標成典型值而不是規格，不取其中一個當成唯一成分。平台列的是大麥種子，沒有蛋白濃縮物的百分比或上限。迷你豬數據是公司頁的動物描述，不是人體劑量。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-11-30 以 PurusPro、ClonBio barley protein 查打開的產品頁、科學頁與展區名單，沒有對到掛這個商品名的專利號。沒有查完就不能寫成無專利。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "科學頁描述迷你豬消化試驗，但沒有論文連結。這次沒有打開一篇以 PurusPro 為材料的期刊。不把公司頁的 DIAAS 45 寫成已發表文獻。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://cdn.prod.website-files.com/67dbc8781195859db3284108/68e79263ead8133eeed50c37_clonbio_foods_img04.webp",
+      "localPath": "",
+      "caption": "ClonBio PurusPro 產品頁的主圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fi Europe 2026 New Product Zone",
+      "url": "https://visitor.figlobal.com/event/fi-europe2026/products/RXZlbnRWaWV3XzI1MzQ1MTY",
+      "publisher": "Fi Europe 2026",
+      "channel": "exhibition",
+      "accessed": "2026-11-30",
+      "whatItContributes": "新產品區列出 PurusPro Micronised Barley Protein，展商 ClonBio Foods。"
+    },
+    {
+      "title": "PurusPro Barley Protein Concentrate",
+      "url": "https://www.clonbiofoods.com/solutions/puruspro",
+      "publisher": "ClonBio Foods",
+      "channel": "supplier_site",
+      "accessed": "2026-11-30",
+      "whatItContributes": "蛋白超過 65%、纖維超過 15%，以及迴腸胺基酸消化率 92.5%。沒有每日公克。"
+    },
+    {
+      "title": "The Science Behind PurusPro",
+      "url": "https://www.clonbiofoods.com/science",
+      "publisher": "ClonBio Foods",
+      "channel": "supplier_site",
+      "accessed": "2026-11-30",
+      "whatItContributes": "B100-05 的兩組典型成分，以及迷你豬消化率與 DIAAS。百分比在頁內不一致。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-11-30",
+    "notes": "從 Fi Europe 2026 新產品區的 PurusPro Micronised 進到 ClonBio 產品頁與科學頁。β-聚葡萄糖那一筆是備註命中，沒有併進大麥蛋白。LinkedIn 寫總部都柏林，產品頁只寫歐洲工廠。"
+  }
+}

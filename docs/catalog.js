@@ -7,6 +7,879 @@ window.INGREDIENT_CATALOG = {
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-11-30",
+      "example": false,
+      "notes": "正式五筆。主管道：AngeoPro 為新聞；Fibregum、Covitol、PurusPro 為展覽；VitaCholine 為產業報導。未收未確認安全性項目：蘋果薄荷（MintyBright Nu，Mentha suaveolens，id 16226）、麵包蟲（Nutriearth 維生素 D3 油的來源，Tenebrio molitor，id 16458）、總序天冬（Aspurūs，Asparagus racemosus，id 16069）。金合歡與兒茶不是阿拉伯膠。磷脂醯膽鹼不是膽鹼鹽。啤酒酵母未純化的列名不是酵母蛋白。β-聚葡萄糖不是大麥蛋白。Sunvasterol 不是 Covitol。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 PR Newswire 2026-11-25 的 Fi Europe 新聞進到 PPTI、安琪 FIC 頁與盛美產品頁。啤酒酵母未純化的列名沒有當成蛋白分離物的准許。酵母 β-葡聚醣與發酵物也沒有併進來。",
+            "scoutDate": "2026-11-30"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "PR Newswire 2026-11-25：Fi Europe 推出 Hi90-A 與 S80-A。Hi90-A 蛋白 88%，寫中性風味，目標是運動營養。S80-A 寫完全水溶，目標是即飲。沒有寫人體試驗。",
+              "盛美產品頁：AngeoPro 蛋白 88% 以上、九種必需胺基酸、PDCAAS 1.0、EAA 至少 45.9%、BCAA 至少 21%。同頁寫美國法規允許 baker's yeast protein 作營養補充。這是該頁的句子。"
+            ],
+            "dosageNote": "沒有供應商的每日建議量，也沒有看到 Hi90-A 的人體試驗劑量。平台啤酒酵母沒有蛋白百分比。盛美寫美國法規允許 baker's yeast protein，沒有對到 AngeoPro 的文號。安琪英文稿標題寫 Self-affirmed GRAS，同頁又用 approval，這不是 FDA 公開的 no-questions letter。",
+            "suggestedDosage": "這次打開的新聞、安琪 FIC 頁與盛美頁都沒有寫每日公克。88% 是 Hi90-A 的蛋白含量；盛美寫 88% 以上。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "angeopro",
+          "images": [
+            {
+              "caption": "安琪英文站 FIC 2026 新聞頁的主圖。該則新聞宣布 Hi90-A 與 S80-A。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://en.angelyeast.com/en/upload/images/2026/3/a2dfaa1f4b7cb132.jpg"
+            }
+          ],
+          "literature": {
+            "note": "2026-11-30 打開的 Fi Europe 新聞與盛美頁沒有期刊論文。PDCAAS 與胺基酸比例是產品頁數字。不把 self-affirmed GRAS 算成人體文獻。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "yeast protein (baker's yeast)",
+            "commonZh": "酵母蛋白（麵包酵母）",
+            "scientific": "Saccharomyces cerevisiae。PR Newswire 寫 Hi90-A 蛋白 88%，S80-A 則寫完全水溶。不是已收錄的酵母發酵物，也不是酵母 β-葡聚醣。",
+            "trade": "AngeoPro（安琪酵母的酵母蛋白商品名。2026-11-25 新聞的新規格是 Hi90-A 與 S80-A）"
+          },
+          "patent": {
+            "note": "2026-11-30 以 AngeoPro、Hi90-A、Angel Yeast protein 查打開的新聞與產品頁，沒有對到掛這個商品名的專利號。沒有查完就不能寫成無專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-11-30",
+              "channel": "news",
+              "publisher": "PR Newswire",
+              "title": "Angel Yeast Showcases Taste and Protein Innovation at Fi Europe 2026",
+              "url": "https://www.prnewswire.com/news-releases/angel-yeast-showcases-taste-and-protein-innovation-at-fi-europe-2026-302950002.html",
+              "whatItContributes": "2026-11-25：Fi Europe 11 月 17–19 日推出 Hi90-A（蛋白 88%）與 S80-A（完全水溶）。"
+            },
+            {
+              "accessed": "2026-11-30",
+              "channel": "news",
+              "publisher": "PPTI News",
+              "title": "Angel Yeast showcases clear yeast protein water at Fi Europe",
+              "url": "https://www.proteinproductiontechnology.com/post/angel-yeast-showcases-clear-yeast-protein-water-fi-europe-2026",
+              "whatItContributes": "2026-11-25：兩支規格在 3 月 FIC 已先發表，法蘭克福展的是清水蛋白等應用。沒有寫每日公克。"
+            },
+            {
+              "accessed": "2026-11-30",
+              "channel": "supplier_site",
+              "publisher": "Angel Yeast",
+              "title": "Quality Protein No Longer a Luxury? Angel Yeast Shows How at FIC 2026",
+              "url": "https://en.angelyeast.com/news/company/angel-yeast-shows-how-at-fic-2026.html",
+              "whatItContributes": "原廠頁重複 Hi90-A 蛋白 88% 與 S80-A 水溶。並載入上述主圖。"
+            },
+            {
+              "accessed": "2026-11-30",
+              "channel": "other",
+              "publisher": "盛美",
+              "title": "AngeoPro 酵母蛋白",
+              "url": "https://www.shinemate.com.tw/zh-tw/healthcare.php?id=37",
+              "whatItContributes": "台灣公司產品頁：88% 以上、PDCAAS 1.0，以及 baker's yeast protein 那句。沒有寫代理。"
+            },
+            {
+              "accessed": "2026-11-30",
+              "channel": "supplier_site",
+              "publisher": "Angel Yeast",
+              "title": "AngeoPro Attains Self-affirmed GRAS Certification",
+              "url": "https://en.angelyeast.com/news/ye-savory/angeopro-attains-self-affirmed-gras-certification-angel-yeast-sets-new-benchmark-in-alternative-protein-safety.html",
+              "whatItContributes": "原廠英文標題寫 self-affirmed GRAS。不是 FDA 已發函的 no-questions letter。GRN 1279 是另一株釀酒酵母菌元，不是這支蛋白。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-11-30 打開盛美中文產品頁與關於頁。產品頁寫麵包酵母發酵、蛋白 88% 以上，地址在台南。關於頁寫 1996 年成立、2019 年跨入營養保健並與國際大廠合作，沒有出現「代理」「總代理」或「獨家」。安琪 Fi Europe 新聞與 FIC 頁沒有點名台灣公司。這是該公司產品頁，不升格為原廠已證實的代理。查核日 2026-11-30。",
+            "supplierCountry": "中國",
+            "supplierName": "Angel Yeast（安琪酵母）",
+            "taiwanPartyName": "盛美股份有限公司（產品頁列出 AngeoPro 酵母蛋白；關於頁寫食品原料供應商，沒有寫安琪指定代理或獨家）"
+          },
+          "tfda": {
+            "evidenceNotes": "商品名與「酵母蛋白」在原料、添加物都是 0 筆。原料「啤酒酵母」3 筆，其中 id 17276 是 Saccharomyces cerevisiae 菌體，寫未把特定成分分離純化才可當食品原料。這支是分離出的蛋白，對不上那句未純化的許可。另有 boulardii 與礦物質酵母，都不是 Hi90-A。添加物「酵母」0 筆。",
+            "lookupDate": "2026-11-30",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-11-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17，siteTotals 原料 1709、添加物 804。id 17276 的未純化備註與上述一致。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "AngeoPro",
+                "matchedName": "",
+                "note": "商品名 0 筆。Angeopro 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "酵母蛋白",
+                "matchedName": "",
+                "note": "中文品類 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "啤酒酵母",
+                "matchedName": "啤酒酵母；啤酒酵母；反式白藜蘆醇",
+                "note": "未純化那句使分離蛋白不能直接沿用 id 17276。",
+                "restrictionNote": "id 17276：Saccharomyces cerevisiae，菌體。可供食品使用；若培養基用准用添加物、傳統加工且未分離純化特定成分，得供食品原料使用。id 17605 是 Saccharomyces boulardii。反式白藜蘆醇是備註寫到啤酒酵母而命中。",
+                "resultCount": 3,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Saccharomyces cerevisiae",
+                "matchedName": "啤酒酵母；鋅酵母；硒酵母；鉻酵母等",
+                "note": "礦物質酵母不是這支蛋白。",
+                "restrictionNote": "同菌還有鋅、硒、鉻、鐵、鎂等礦物質酵母，各有該礦物質的每日上限。",
+                "resultCount": 11,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "酵母",
+                "matchedName": "",
+                "note": "添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "酵母蛋白",
+                "matchedName": "",
+                "note": "添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "酵母蛋白",
+                "matchedName": "",
+                "note": "助手更新歷程（2026-11-01 至 2026-11-30）沒有酵母蛋白或 AngeoPro 的異動。資料時間戳 2026-11-30 06:17。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Fi Europe 2026 的 Fibregum 展品頁進到 Nexira 品牌頁、2003 年論文與 US20150306162A1。金合歡與兒茶是另外的未確認學名，沒有併進阿拉伯膠這一筆。inavea 的臨床也沒有併進來。",
+            "scoutDate": "2026-11-30"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Nexira 纖維頁：Fibregum 與 inavea Pure Acacia 含至少 90% 可溶性纖維（乾重），並寫每日 10 g 有益生元效果。同頁把兩支商品寫在一起。",
+              "2003 年 Microbial Ecology in Health and Disease：材料寫 Fibregum（Colloides Naturels International）。兩個各 10 人的試驗。10 與 15 g／日、10 天，糞便雙歧桿菌與乳酸菌增加。耐受試驗加到 70 g／日，文中寫到 30 g／日與蔗糖的腸道不適沒有統計差異。"
+            ],
+            "dosageNote": "10 g 是供應商頁對 Fibregum 與 inavea 一起寫的建議，也是 2003 年 Fibregum 試驗的一個劑量。平台阿拉伯膠沒有公克上限。2024 年 European Journal of Nutrition 的 10 g 便秘型腸躁試驗寫的是 inavea Pure Acacia，不是 Fibregum。",
+            "suggestedDosage": "Nexira 纖維頁寫益生元效果的建議量是每日 10 g。2003 年試驗用 10 與 15 g／日、10 天。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "fibregum",
+          "images": [
+            {
+              "caption": "Nexira Fibregum 品牌頁的產品圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.nexira.com/wp-content/uploads/2020/03/fibregum-4.png"
+            }
+          ],
+          "literature": {
+            "note": "已打開這一篇，材料名稱就是 Fibregum。inavea 的 2024 年試驗沒有算進這支的臨床。",
+            "refs": [
+              {
+                "note": "Cherbut 等，2003。方法寫材料是 Fibregum，CNI，Rouen。10 與 15 g／日。",
+                "title": "Acacia Gum is a Bifidogenic Dietary Fibre with High Digestive Tolerance in Healthy Humans",
+                "url": "https://doi.org/10.1080/08910600310014377"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "acacia gum (gum arabic)",
+            "commonZh": "阿拉伯膠（金合歡膠）",
+            "scientific": "Nexira 阿拉伯膠頁寫樹液來自 Acacia senegal 或 Acacia seyal。原料檔另寫 Acacia senegal (L.) Willd. 與 Acacia seyal Delile。不是未確認的金合歡 Acacia farnesiana，也不是未確認的兒茶 Acacia catechu。",
+            "trade": "Fibregum（Nexira 的預生元阿拉伯膠商品名。同站另有 inavea 系列，不是這支）"
+          },
+          "patent": {
+            "note": "這是用途申請公開，不是一件標題就叫 Fibregum 的組成物專利。",
+            "refs": [
+              {
+                "note": "申請人 Nexira International。請求項是使用阿拉伯膠，並可再加果寡糖。說明書把食品用樹種寫成 Acacia senegal 與 Acacia seyal。沒有把商品名寫進請求項。",
+                "title": "US20150306162A1 Use of a composition comprising arabic gum for improving gut impermeability",
+                "url": "https://patents.google.com/patent/US20150306162A1/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-11-30",
+              "channel": "exhibition",
+              "publisher": "Fi Europe 2026 展品頁",
+              "title": "Fibregum — Celebrating 30 Years of Acacia Fiber Expertise",
+              "url": "https://visitor.figlobal.com/event/fi-europe2026/product/UHJvZHVjdF8xNTY5MzE5",
+              "whatItContributes": "展品名、法國製造、非基改，以及乾重至少 90% 可溶性纖維。"
+            },
+            {
+              "accessed": "2026-11-30",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "Supplement industry must-sees at Fi Europe 2026",
+              "url": "https://www.nutraingredients.com/Article/2026/11/17/supplement-industry-must-sees-at-fi-europe-2026/",
+              "whatItContributes": "Nexira 攤位 31H64 同時提到 Fibregum 與 inavea，以及酸性飲料與熱處理後的安定性資料。"
+            },
+            {
+              "accessed": "2026-11-30",
+              "channel": "supplier_site",
+              "publisher": "Nexira",
+              "title": "Fibregum",
+              "url": "https://www.nexira.com/brand/fibregum/",
+              "whatItContributes": "品牌頁：樹液、乾重至少 90% 可溶性纖維、法國製造。沒有在這頁單獨再寫 10 g。"
+            },
+            {
+              "accessed": "2026-11-30",
+              "channel": "supplier_site",
+              "publisher": "Nexira",
+              "title": "Natural fibers: the key to boosting your prebiotic formulations",
+              "url": "https://www.nexira.com/natural-fibers-the-key-to-boosting-your-prebiotic-formulations/",
+              "whatItContributes": "2025-06-17：兩種金合歡、至少 90% 纖維，以及每日 10 g 的益生元建議。Fibregum 與 inavea 寫在同一段。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-11-30 以 Fibregum、Nexira、阿拉伯膠、acacia gum，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。已打開盛美的 Carolean 頁，那是 Nexira 的另一支原料，頁上沒有 Fibregum。已打開捷成 2021-06-30 新聞，公司自述是 Nexira 大中國區一級經銷，研討會在上海，不是台灣公司。佳研國際的新聞頁回 HTTP 500，搜尋摘要提到引進 nexira，原文沒打開，不能當成 Fibregum 的代理。缺一份寫明 Fibregum 的台灣產品頁。查核日 2026-11-30。",
+            "supplierCountry": "法國",
+            "supplierName": "Nexira",
+            "taiwanPartyName": "待確認"
+          },
+          "tfda": {
+            "evidenceNotes": "商品名 Fibregum 在原料和添加物都是 0 筆。原料「阿拉伯膠」1 筆（id 17284），次分類是草木本植物來源製取，外文名 Acacia gum, Arabic gum。學名、部位、備註都是空的，沒有未確認標記。關鍵字 acacia 另命中未確認的金合歡與兒茶，學名不同，不是這支膠。添加物「阿拉伯膠」0 筆。",
+            "lookupDate": "2026-11-30",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-11-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17，siteTotals 原料 1709、添加物 804。id 17284 欄位如上。id 16035、16526 是另外兩個學名。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Fibregum",
+                "matchedName": "",
+                "note": "商品名在原料 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "阿拉伯膠",
+                "matchedName": "阿拉伯膠",
+                "note": "這一筆沒有樹種，也沒有每日公克。",
+                "restrictionNote": "id 17284。大分類可供食品使用之原料。次分類草、木本植物類來源製取之原料。外文名 Acacia gum, Arabic gum。學名、部位、備註皆空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "金合歡",
+                "matchedName": "金合歡",
+                "note": "另一個樹種。不是 senegal 或 seyal 的膠。",
+                "restrictionNote": "id 16035。外文名 sweet acacia huisache。學名 Acacia farnesiana。未經確認其食用安全性前，不得供為食品原料使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "兒茶",
+                "matchedName": "兒茶",
+                "note": "關鍵字 acacia 會掃到。不是這支膠。",
+                "restrictionNote": "id 16526。學名 Acacia catechu。未經確認其食用安全性前，不得供作食品原料使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "阿拉伯膠",
+                "matchedName": "",
+                "note": "添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Fibregum",
+                "matchedName": "",
+                "note": "商品名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "阿拉伯膠",
+                "matchedName": "",
+                "note": "助手更新歷程（2026-11-01 至 2026-11-30）沒有阿拉伯膠或 Fibregum 的異動。資料時間戳 2026-11-30 06:17。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Nutrition Insight 2026-11-05 的腦健康產業稿進到 Balchem 頁、Fi Europe 名錄、Nutrients 論文與統園目錄。磷脂醯膽鹼那一筆未確認，沒有併進這支鹽。胞磷膽鹼也沒有併進來。",
+            "scoutDate": "2026-11-30"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Nutrition Insight 2026-11-05：Balchem 說 VitaCholine 是乙醯膽鹼的前驅物，並引一項停經後婦女的 fMRI。同篇引述氯化膽鹼適合高劑量液體、檸檬酸鹽適合酸性飲料，Pro-Flo 是包覆後方便打錠的規格。",
+              "Nutrients 2026-01-30（doi 10.3390/nu18030459）：20 名 50–65 歲停經後婦女，單次 1650 mg 重酒石酸膽鹼（約 678 mg 元素膽鹼）或安慰劑，三小時後掃描。工作記憶成績沒有差異；2-back 相對 0-back 時，右側顳葉活化下降。論文方法段寫的是 choline bitartrate，沒有寫 VitaCholine。",
+              "Balchem 研究頁把同一項佛蒙特大學試驗寫成使用 VitaCholine。論文與供應商頁的品名不一致，都留下。"
+            ],
+            "dosageNote": "1650 mg 是這篇試點試驗的單次重酒石酸鹽量，不是平台上限，也不是 Balchem 寫成的每日建議。添加物只寫補充營養素時可視需要適量使用，沒有毫克上限。Nutrition Insight 把試驗量寫成 1650 mg choline，比論文少寫了 bitartrate。",
+            "suggestedDosage": "這次打開的 Balchem 重酒石酸頁沒有寫每日毫克。論文的單次試驗量是 1650 mg 重酒石酸膽鹼。同頁寫膽鹼陽離子約佔 40%。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "vitacholine",
+          "images": [
+            {
+              "caption": "Balchem 重酒石酸膽鹼頁載入的 VitaCholine 標誌，不是粉末照片。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://balchem.com/wp-content/uploads/2024/08/800x533_logos_VitaCholine.jpg"
+            }
+          ],
+          "literature": {
+            "note": "已打開這一篇。它是試點，而且方法段沒有寫商品名。供應商另有行銷頁把材料寫成 VitaCholine。",
+            "refs": [
+              {
+                "note": "Nutrients，2026-01-30。20 人交叉、單次 1650 mg 重酒石酸膽鹼。成績沒有優於安慰劑；有腦部活化差異。",
+                "title": "Oral Choline Reduced Working Memory-Related Brain Activation in Postmenopausal Women: A Pilot Study",
+                "url": "https://doi.org/10.3390/nu18030459"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "choline (bitartrate and chloride salts)",
+            "commonZh": "膽鹼（重酒石酸鹽與氯化鹽）",
+            "scientific": "不適用植物學名。成分是膽鹼的鹽。Balchem 重酒石酸頁寫膽鹼陽離子約佔 40%。不是未確認分類的磷脂醯膽鹼純化物，也不是已收錄的胞磷膽鹼。",
+            "trade": "VitaCholine（Balchem 的膽鹼鹽商品名。系列另有包覆規格 Pro-Flo。統園目錄寫重酒石酸膽鹼／氯化膽鹼）"
+          },
+          "patent": {
+            "note": "Pro-Flo 在 Nutrition Insight 被寫成 Group-IPS 的專利粒子技術。這次沒有對到那個包覆專利的號碼，不把 US12274994 說成 Pro-Flo 的專利。",
+            "refs": [
+              {
+                "note": "Balchem。2025-04-15 核准。摘要是不結塊、可自由流動的氯化膽鹼組成物。沒有寫 VitaCholine 這個商品名。",
+                "title": "US12274994 Choline chloride compositions",
+                "url": "https://patents.justia.com/patent/12274994"
+              },
+              {
+                "note": "申請人含 Balchem 與 University of Vermont。2025-09-18 公開，狀態是 pending。說明書提到口服 1650 mg 膽鹼後的 fMRI。",
+                "title": "WO2025194109A1 Compositions and methods for improving brain function",
+                "url": "https://patents.google.com/patent/WO2025194109A1/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-11-30",
+              "channel": "industry_report",
+              "publisher": "Nutrition Insight",
+              "title": "Brain health supplements expand into digital overload and menopause brain fog",
+              "url": "https://www.nutritioninsight.com/news/brain-health-supplements-kemin-balchem-saanroo-probi.html",
+              "whatItContributes": "2026-11-05：商品名、停經後 fMRI 的敘述、氯化鹽與檸檬酸鹽的應用，以及 Pro-Flo。"
+            },
+            {
+              "accessed": "2026-11-30",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "Supplement industry must-sees at Fi Europe 2026",
+              "url": "https://www.nutraingredients.com/Article/2026/11/17/supplement-industry-must-sees-at-fi-europe-2026/",
+              "whatItContributes": "2026-11-17：Balchem 攤位 30D68 展出 VitaCholine，並寫認知與肝臟、用於即飲。"
+            },
+            {
+              "accessed": "2026-11-30",
+              "channel": "supplier_site",
+              "publisher": "Balchem",
+              "title": "Choline Bitartrate",
+              "url": "https://balchem.com/hnh/products/mn/choline/choline-bitartrate/",
+              "whatItContributes": "重酒石酸鹽頁：膽鹼陽離子約 40%，並連結 VitaCholine 品牌。沒有寫每日毫克。"
+            },
+            {
+              "accessed": "2026-11-30",
+              "channel": "other",
+              "publisher": "統園企業",
+              "title": "統園機能性素材",
+              "url": "https://www.tyig.com.tw/web/product/product.jsp?lang=tw",
+              "whatItContributes": "目錄列出「重酒石酸膽鹼/氯化膽鹼 VitaCholine™」。頁首自述原料代理，沒有寫獨家。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-11-30 打開統園機能性素材頁，目錄文字是「重酒石酸膽鹼/氯化膽鹼 VitaCholine™」。同頁頁首是「專業保健食品原料代理」，沒有針對這支寫指定或獨家。Balchem 重酒石酸頁與 Nutrition Insight 2026-11-05 沒有點名台灣公司。這是該公司目錄與頁首自述，不升格為原廠已證實的代理。查核日 2026-11-30。",
+            "supplierCountry": "美國",
+            "supplierName": "Balchem",
+            "taiwanPartyName": "統園企業股份有限公司（機能性素材目錄列出 VitaCholine；頁首自述公司做原料代理，這頁沒有寫 Balchem 授權或獨家）"
+          },
+          "tfda": {
+            "evidenceNotes": "商品名在原料和添加物都是 0 筆。添加物「膽生僉」2 筆，英文是 Choline Bitartrate 與 Choline Chloride，都屬營養添加劑，可於各類食品視需要適量使用，但限於補充營養素。原料「膽鹼」1 筆是未確認的磷脂醯膽鹼純化物，不是這兩種鹽。檸檬酸膽鹼是 0 筆。統園寫膽鹼，助手中文寫膽生僉，官方頁這次沒打開。",
+            "lookupDate": "2026-11-30",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-11-30 連線 consumer.fda.gov.tw 的原料平臺與添加物列表都出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17，siteTotals 原料 1709、添加物 804。添加物 id 229、230 的英文名與限制如上。原料 id 16554 是另一個化合物。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "VitaCholine",
+                "matchedName": "",
+                "note": "商品名在原料 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "膽鹼",
+                "matchedName": "磷脂醯膽鹼",
+                "note": "這一筆是磷脂醯膽鹼，不是重酒石酸鹽或氯化鹽。",
+                "restrictionNote": "id 16554。外文名 Phosphatidylcholine。部位純化物。備註：非屬准用之食品添加物或可供食品使用之原料，尚不得用於食品。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "膽生僉",
+                "matchedName": "重酒石酸膽生僉；氯化膽生僉",
+                "note": "助手中文是「膽生僉」。統園目錄寫「膽鹼」。兩種寫法都留下。",
+                "restrictionNote": "id 229 外文名 Choline Bitartrate。id 230 外文名 Choline Chloride。兩筆都是(八)營養添加劑。使用食品範圍及限量：可於各類食品中視實際需要適量使用。使用限制：限於補充食品中不足之營養素時使用。",
+                "resultCount": 2,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "choline bitartrate",
+                "matchedName": "重酒石酸膽生僉",
+                "note": "英文對到重酒石酸鹽。",
+                "restrictionNote": "與 id 229 同一筆。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "choline chloride",
+                "matchedName": "氯化膽生僉",
+                "note": "英文對到氯化鹽。",
+                "restrictionNote": "與 id 230 同一筆。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "choline citrate",
+                "matchedName": "",
+                "note": "Nutrition Insight 引述的檸檬酸鹽規格，添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "VitaCholine",
+                "matchedName": "",
+                "note": "商品名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "膽鹼",
+                "matchedName": "",
+                "note": "助手更新歷程（2026-11-01 至 2026-11-30）沒有膽鹼、VitaCholine 或膽生僉的異動。資料時間戳 2026-11-30 06:17。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Fi Europe 2026 的 Covitol 展品頁進到 Kensing 產品線與 F-1300。同展的 Sunvasterol 已在先前日報，沒有併進維生素 E。美國製造與西班牙供應地的寫法都留下。",
+            "scoutDate": "2026-11-30"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Fi Europe 展品頁：Covitol 是純 RRR-alpha-tocopherol，並寫生物利用率是合成型的兩倍。同頁把心臟、腦、眼、免疫與皮膚寫成支持方向。沒有附試驗人數。",
+              "Kensing 維生素 E 頁：Covitol 是天然來源維生素 E，用於保健食品、食品與飲料。同頁寫植物維生素 E 產品在美國製造。沒有寫每日毫克。"
+            ],
+            "dosageNote": "1300 IU／g 是規格濃度，不是每日劑量。「兩倍生物利用率」是展品頁的句子，這次沒有打開對應論文。營養添加劑的膠囊錠狀上限是每日總維生素 E 400 I.U.，而且限於補充營養素。",
+            "suggestedDosage": "這次打開的展品頁、品牌頁與 F-1300 頁都沒有寫每日攝取毫克。F-1300 寫的是油劑含量：游離 RRR-α-生育醇最低 872 mg／g（1300 IU／g）。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "covitol",
+          "images": [
+            {
+              "caption": "Kensing 植物來源維生素 E 頁的主圖，涵蓋 Covitol 所在的產品線，不是單罐 F-1300。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://kensingsolutions.com/wp-content/uploads/2022/11/RRR-Plant-based-Vitamin-E_v1.jpg"
+            }
+          ],
+          "literature": {
+            "note": "展品頁的兩倍生物利用率沒有附期刊。這次沒有打開一篇以 Covitol 為材料的人體試驗，不把天然與合成維生素 E 的通論算成這支的文獻。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "natural-source vitamin E (RRR-alpha-tocopherol)",
+            "commonZh": "天然來源維生素E（RRR-α-生育醇）",
+            "scientific": "不適用植物學名。Fi Europe 展品頁寫純 RRR-alpha-tocopherol。F-1300 規格頁寫游離型，最低 872 mg／g（1300 IU／g）。不是已收錄的葵花植物固醇酯。",
+            "trade": "Covitol（Kensing 的天然來源維生素 E 商品名。同頁另有葵花來源的 Sun E，不是這支）"
+          },
+          "patent": {
+            "note": "2026-11-30 以 Covitol、Kensing、RRR-alpha-tocopherol 查打開的產品頁與展品頁，沒有對到掛這個商品名的專利號。沒有查完就不能寫成無專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-11-30",
+              "channel": "exhibition",
+              "publisher": "Fi Europe 2026 展品頁",
+              "title": "Covitol — Twice the Bioavailability, Naturally Better Vitamin E",
+              "url": "https://visitor.figlobal.com/event/fi-europe2026/product/UHJvZHVjdF8xNTYzNTU3",
+              "whatItContributes": "商品名、RRR-alpha-tocopherol，以及合成型兩倍生物利用率這句。沒有試驗人數。"
+            },
+            {
+              "accessed": "2026-11-30",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "Supplement industry must-sees at Fi Europe 2026",
+              "url": "https://www.nutraingredients.com/Article/2026/11/17/supplement-industry-must-sees-at-fi-europe-2026/",
+              "whatItContributes": "Kensing 攤位 30H38 把 Covitol 寫成運動營養飲料用的天然來源維生素 E。同段的 Sunvasterol 是植物固醇，不是這支。"
+            },
+            {
+              "accessed": "2026-11-30",
+              "channel": "supplier_site",
+              "publisher": "Kensing",
+              "title": "Plant-based Natural Vitamin E",
+              "url": "https://kensingsolutions.com/products/plant-based-vitamin-e/",
+              "whatItContributes": "Covitol 產品線名單，含 F-1300。並寫植物維生素 E 在美國製造。"
+            },
+            {
+              "accessed": "2026-11-30",
+              "channel": "supplier_site",
+              "publisher": "Kensing",
+              "title": "Covitol F-1300",
+              "url": "https://kensingsolutions.com/kensing-products/covitol-f-1300/",
+              "whatItContributes": "一個油劑規格：游離 RRR-α-生育醇最低 872 mg／g（1300 IU／g）。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-11-30 以 Covitol、Kensing、天然維生素E、vitamin E、tocopherol，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Kensing 植物維生素 E 頁、F-1300 頁與 Fi Europe 展品頁。維生素 E 頁寫產品在美國製造，地址在伊利諾州 Kankakee。展商卡的國家欄寫西班牙，Ingredients Network 的 Covitol 供應地也寫西班牙，與「美國製造」並存，都留下。同日再用「Covitol 台灣」「Kensing 台灣 維生素E」獨立複查，沒有打開寫明這個商品名的台灣廠商產品頁。查核日 2026-11-30。",
+            "supplierCountry": "美國",
+            "supplierName": "Kensing",
+            "taiwanPartyName": "本次查無台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "商品名 Covitol 在原料和添加物都是 0 筆。原料「維生素E」0 筆。添加物「維生素E」12 筆，含抗氧化劑與營養添加劑、合成與天然、游離與乙酸酯。最接近游離 RRR-α 的營養添加劑是濃縮 d-α-生育醇：膠囊與錠狀每日總維生素 E 不得高於 400 I.U.（268 mg d-α-tocopherol），一般食品不得高於 18 mg α-T.E.，並限於補充營養素。12 筆不是同一規格。",
+            "lookupDate": "2026-11-30",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-11-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17，siteTotals 原料 1709、添加物 804。營養添加劑 id 184、185 的上限如上。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Covitol",
+                "matchedName": "",
+                "note": "商品名在原料 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "維生素E",
+                "matchedName": "",
+                "note": "原料 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "維生素E",
+                "matchedName": "生育醇；混合濃縮生育醇；濃縮 d-α-生育醇；乙酸 d-α-生育醇酯等",
+                "note": "12 筆都是添加物。F-1300 寫的是游離 RRR-α，較接近 id 184，不是整列 12 筆。",
+                "restrictionNote": "營養添加劑 id 184 濃縮 d-α-生育醇：膠囊錠狀每日總維生素 E 不得高於 400 I.U.（268 mg d-α-tocopherol）；其他一般食品不得高於 18 mg α-T.E.；嬰兒食品不得高於 7.5 mg α-T.E.。使用限制：限於補充食品中不足之營養素時使用。id 185 是乙酸酯，上限文字相同。抗氧化劑列另有合成 dl-α 與混合濃縮生育醇。",
+                "resultCount": 12,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Covitol",
+                "matchedName": "",
+                "note": "商品名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "維生素E",
+                "matchedName": "",
+                "note": "助手更新歷程（2026-11-01 至 2026-11-30）沒有維生素 E 或 Covitol 的異動。資料時間戳 2026-11-30 06:17。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Fi Europe 2026 新產品區的 PurusPro Micronised 進到 ClonBio 產品頁與科學頁。β-聚葡萄糖那一筆是備註命中，沒有併進大麥蛋白。LinkedIn 寫總部都柏林，產品頁只寫歐洲工廠。",
+            "scoutDate": "2026-11-30"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "ClonBio 產品頁：PurusPro 是大麥蛋白濃縮物，寫蛋白超過 65%、纖維超過 15%，並寫迴腸胺基酸消化率 92.5%。沒有寫每日公克，也沒有人體功效試驗。",
+              "科學頁：同一支 B100-05 出現兩份「典型值」。一處蛋白 61.4 g／100 g、纖維 16.3 g；表格另寫蛋白 65.1 g、纖維 13.8 g。保證值寫乾物至少 90%、蛋白至少為乾物的 65%。同頁寫迷你豬迴腸消化率 92.5%、成人 DIAAS 45。沒有附期刊連結。"
+            ],
+            "dosageNote": "沒有供應商的保健劑量。61.4 g 與 65.1 g 都在科學頁，標成典型值而不是規格，不取其中一個當成唯一成分。平台列的是大麥種子，沒有蛋白濃縮物的百分比或上限。迷你豬數據是公司頁的動物描述，不是人體劑量。",
+            "suggestedDosage": "產品頁、科學頁與 Fi Europe 新產品區這次看到的文字都沒有每日公克。65% 與 15% 是含量，不是攝取量。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "puruspro",
+          "images": [
+            {
+              "caption": "ClonBio PurusPro 產品頁的主圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://cdn.prod.website-files.com/67dbc8781195859db3284108/68e79263ead8133eeed50c37_clonbio_foods_img04.webp"
+            }
+          ],
+          "literature": {
+            "note": "科學頁描述迷你豬消化試驗，但沒有論文連結。這次沒有打開一篇以 PurusPro 為材料的期刊。不把公司頁的 DIAAS 45 寫成已發表文獻。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "barley protein concentrate (micronised grade)",
+            "commonZh": "大麥蛋白（濃縮、微米化規格）",
+            "scientific": "Hordeum vulgare。產品頁沒有再寫拉丁學名，平台大麥這一筆的學名是 Hordeum vulgare L.，部位含種子。不是平台上由大麥等穀物製取的 β-聚葡萄糖。",
+            "trade": "PurusPro（ClonBio Foods 的大麥蛋白商品名。Fi Europe 新規格寫 Micronised Barley Protein）"
+          },
+          "patent": {
+            "note": "2026-11-30 以 PurusPro、ClonBio barley protein 查打開的產品頁、科學頁與展區名單，沒有對到掛這個商品名的專利號。沒有查完就不能寫成無專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-11-30",
+              "channel": "exhibition",
+              "publisher": "Fi Europe 2026",
+              "title": "Fi Europe 2026 New Product Zone",
+              "url": "https://visitor.figlobal.com/event/fi-europe2026/products/RXZlbnRWaWV3XzI1MzQ1MTY",
+              "whatItContributes": "新產品區列出 PurusPro Micronised Barley Protein，展商 ClonBio Foods。"
+            },
+            {
+              "accessed": "2026-11-30",
+              "channel": "supplier_site",
+              "publisher": "ClonBio Foods",
+              "title": "PurusPro Barley Protein Concentrate",
+              "url": "https://www.clonbiofoods.com/solutions/puruspro",
+              "whatItContributes": "蛋白超過 65%、纖維超過 15%，以及迴腸胺基酸消化率 92.5%。沒有每日公克。"
+            },
+            {
+              "accessed": "2026-11-30",
+              "channel": "supplier_site",
+              "publisher": "ClonBio Foods",
+              "title": "The Science Behind PurusPro",
+              "url": "https://www.clonbiofoods.com/science",
+              "whatItContributes": "B100-05 的兩組典型成分，以及迷你豬消化率與 DIAAS。百分比在頁內不一致。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-11-30 以 PurusPro、ClonBio、大麥蛋白、micronised barley protein、Hordeum，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 ClonBio 產品頁與科學頁。兩頁沒有台灣公司。LinkedIn 公司頁寫總部都柏林，貼文寫 Fi Europe 攤位 30C79 與 New Product Zone，沒有台灣經銷。同日再用「PurusPro 台灣」「ClonBio 台灣」獨立複查，沒有打開寫明這個商品名的台灣廠商頁。查核日 2026-11-30。",
+            "supplierCountry": "愛爾蘭",
+            "supplierName": "ClonBio Foods",
+            "taiwanPartyName": "本次查無台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "商品名 PurusPro 與「大麥蛋白」在原料、添加物都是 0 筆。原料「大麥」2 筆：id 16937 是 Hordeum vulgare，部位全草與種子，備註空白，不是未確認分類；另一筆是 β-聚葡萄糖，因為備註寫到大麥才命中。列名是大麥種子，沒有蛋白百分比。添加物「大麥」0 筆。",
+            "lookupDate": "2026-11-30",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-11-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17，siteTotals 原料 1709、添加物 804。id 16937 的部位與空白備註如上。id 17360 是 β-聚葡萄糖。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "PurusPro",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "大麥蛋白",
+                "matchedName": "",
+                "note": "中文品類 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "大麥",
+                "matchedName": "大麥；β-聚葡萄糖",
+                "note": "蛋白濃縮物對到的是種子那一筆。β-聚葡萄糖是另一支原料。",
+                "restrictionNote": "id 16937：外文名 Barley。學名 Hordeum vulgare L.。部位全草、種子。備註空白。id 17360：β-聚葡萄糖，備註寫由大麥、燕麥、黑麥、小麥所製取。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Hordeum",
+                "matchedName": "大麥",
+                "note": "學名只命中大麥。",
+                "restrictionNote": "與 id 16937 同一筆。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "大麥",
+                "matchedName": "",
+                "note": "添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "PurusPro",
+                "matchedName": "",
+                "note": "商品名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "大麥",
+                "matchedName": "",
+                "note": "助手更新歷程（2026-11-01 至 2026-11-30）沒有大麥或 PurusPro 的異動。資料時間戳 2026-11-30 06:17。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-11-30 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-11-29",
       "example": false,
       "notes": "正式五筆。主管道：CXR Energy 為新聞；ButiShield、Plenibiotic、HairAGE Vitae 為展覽；Humiome Post LB 為產業報導。未收未確認安全性項目：S-腺苷甲硫胺酸（Adonat 的成分，id 16558）、心葉青牛膽（AuraFen 的成分，Tinospora cordifolia，id 16363）、神經醯胺純化物（Ceramosides 對到的類別，id 16538）、印度小檗（Novaberin 的成分，Berberis aristata，id 16080）、阿勃勒果實與葉（CaFi 的來源，Cassia fistula，id 16685）、橙皮苷純化物（DiosVein Forte 含的 hesperidin，id 16545）。BilVora 官網只寫 wood apple、沒有拉丁學名；木橘 Aegle marmelos 果實（id 16467）是未確認分類，學名沒分開前整筆不收。香料丁酸不是丁酸鈣。綠咖啡萃取物與苦橙不是微囊咖啡因。酪蛋白不是副乾酪乳桿菌。K-1 不是 Plenibiotic 的原廠代理。AdareBiome 的 Lactobacillus LB 頁沒有寫 Humiome。",
@@ -24130,6 +25003,181 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "news",
+        "notes": "從 PR Newswire 2026-11-25 的 Fi Europe 新聞進到 PPTI、安琪 FIC 頁與盛美產品頁。啤酒酵母未純化的列名沒有當成蛋白分離物的准許。酵母 β-葡聚醣與發酵物也沒有併進來。",
+        "scoutDate": "2026-11-30"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "PR Newswire 2026-11-25：Fi Europe 推出 Hi90-A 與 S80-A。Hi90-A 蛋白 88%，寫中性風味，目標是運動營養。S80-A 寫完全水溶，目標是即飲。沒有寫人體試驗。",
+          "盛美產品頁：AngeoPro 蛋白 88% 以上、九種必需胺基酸、PDCAAS 1.0、EAA 至少 45.9%、BCAA 至少 21%。同頁寫美國法規允許 baker's yeast protein 作營養補充。這是該頁的句子。"
+        ],
+        "dosageNote": "沒有供應商的每日建議量，也沒有看到 Hi90-A 的人體試驗劑量。平台啤酒酵母沒有蛋白百分比。盛美寫美國法規允許 baker's yeast protein，沒有對到 AngeoPro 的文號。安琪英文稿標題寫 Self-affirmed GRAS，同頁又用 approval，這不是 FDA 公開的 no-questions letter。",
+        "suggestedDosage": "這次打開的新聞、安琪 FIC 頁與盛美頁都沒有寫每日公克。88% 是 Hi90-A 的蛋白含量；盛美寫 88% 以上。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "angeopro",
+      "images": [
+        {
+          "caption": "安琪英文站 FIC 2026 新聞頁的主圖。該則新聞宣布 Hi90-A 與 S80-A。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://en.angelyeast.com/en/upload/images/2026/3/a2dfaa1f4b7cb132.jpg"
+        }
+      ],
+      "literature": {
+        "note": "2026-11-30 打開的 Fi Europe 新聞與盛美頁沒有期刊論文。PDCAAS 與胺基酸比例是產品頁數字。不把 self-affirmed GRAS 算成人體文獻。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "yeast protein (baker's yeast)",
+        "commonZh": "酵母蛋白（麵包酵母）",
+        "scientific": "Saccharomyces cerevisiae。PR Newswire 寫 Hi90-A 蛋白 88%，S80-A 則寫完全水溶。不是已收錄的酵母發酵物，也不是酵母 β-葡聚醣。",
+        "trade": "AngeoPro（安琪酵母的酵母蛋白商品名。2026-11-25 新聞的新規格是 Hi90-A 與 S80-A）"
+      },
+      "patent": {
+        "note": "2026-11-30 以 AngeoPro、Hi90-A、Angel Yeast protein 查打開的新聞與產品頁，沒有對到掛這個商品名的專利號。沒有查完就不能寫成無專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-11-30",
+          "channel": "news",
+          "publisher": "PR Newswire",
+          "title": "Angel Yeast Showcases Taste and Protein Innovation at Fi Europe 2026",
+          "url": "https://www.prnewswire.com/news-releases/angel-yeast-showcases-taste-and-protein-innovation-at-fi-europe-2026-302950002.html",
+          "whatItContributes": "2026-11-25：Fi Europe 11 月 17–19 日推出 Hi90-A（蛋白 88%）與 S80-A（完全水溶）。"
+        },
+        {
+          "accessed": "2026-11-30",
+          "channel": "news",
+          "publisher": "PPTI News",
+          "title": "Angel Yeast showcases clear yeast protein water at Fi Europe",
+          "url": "https://www.proteinproductiontechnology.com/post/angel-yeast-showcases-clear-yeast-protein-water-fi-europe-2026",
+          "whatItContributes": "2026-11-25：兩支規格在 3 月 FIC 已先發表，法蘭克福展的是清水蛋白等應用。沒有寫每日公克。"
+        },
+        {
+          "accessed": "2026-11-30",
+          "channel": "supplier_site",
+          "publisher": "Angel Yeast",
+          "title": "Quality Protein No Longer a Luxury? Angel Yeast Shows How at FIC 2026",
+          "url": "https://en.angelyeast.com/news/company/angel-yeast-shows-how-at-fic-2026.html",
+          "whatItContributes": "原廠頁重複 Hi90-A 蛋白 88% 與 S80-A 水溶。並載入上述主圖。"
+        },
+        {
+          "accessed": "2026-11-30",
+          "channel": "other",
+          "publisher": "盛美",
+          "title": "AngeoPro 酵母蛋白",
+          "url": "https://www.shinemate.com.tw/zh-tw/healthcare.php?id=37",
+          "whatItContributes": "台灣公司產品頁：88% 以上、PDCAAS 1.0，以及 baker's yeast protein 那句。沒有寫代理。"
+        },
+        {
+          "accessed": "2026-11-30",
+          "channel": "supplier_site",
+          "publisher": "Angel Yeast",
+          "title": "AngeoPro Attains Self-affirmed GRAS Certification",
+          "url": "https://en.angelyeast.com/news/ye-savory/angeopro-attains-self-affirmed-gras-certification-angel-yeast-sets-new-benchmark-in-alternative-protein-safety.html",
+          "whatItContributes": "原廠英文標題寫 self-affirmed GRAS。不是 FDA 已發函的 no-questions letter。GRN 1279 是另一株釀酒酵母菌元，不是這支蛋白。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-11-30 打開盛美中文產品頁與關於頁。產品頁寫麵包酵母發酵、蛋白 88% 以上，地址在台南。關於頁寫 1996 年成立、2019 年跨入營養保健並與國際大廠合作，沒有出現「代理」「總代理」或「獨家」。安琪 Fi Europe 新聞與 FIC 頁沒有點名台灣公司。這是該公司產品頁，不升格為原廠已證實的代理。查核日 2026-11-30。",
+        "supplierCountry": "中國",
+        "supplierName": "Angel Yeast（安琪酵母）",
+        "taiwanPartyName": "盛美股份有限公司（產品頁列出 AngeoPro 酵母蛋白；關於頁寫食品原料供應商，沒有寫安琪指定代理或獨家）"
+      },
+      "tfda": {
+        "evidenceNotes": "商品名與「酵母蛋白」在原料、添加物都是 0 筆。原料「啤酒酵母」3 筆，其中 id 17276 是 Saccharomyces cerevisiae 菌體，寫未把特定成分分離純化才可當食品原料。這支是分離出的蛋白，對不上那句未純化的許可。另有 boulardii 與礦物質酵母，都不是 Hi90-A。添加物「酵母」0 筆。",
+        "lookupDate": "2026-11-30",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-11-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17，siteTotals 原料 1709、添加物 804。id 17276 的未純化備註與上述一致。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "AngeoPro",
+            "matchedName": "",
+            "note": "商品名 0 筆。Angeopro 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "酵母蛋白",
+            "matchedName": "",
+            "note": "中文品類 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "啤酒酵母",
+            "matchedName": "啤酒酵母；啤酒酵母；反式白藜蘆醇",
+            "note": "未純化那句使分離蛋白不能直接沿用 id 17276。",
+            "restrictionNote": "id 17276：Saccharomyces cerevisiae，菌體。可供食品使用；若培養基用准用添加物、傳統加工且未分離純化特定成分，得供食品原料使用。id 17605 是 Saccharomyces boulardii。反式白藜蘆醇是備註寫到啤酒酵母而命中。",
+            "resultCount": 3,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Saccharomyces cerevisiae",
+            "matchedName": "啤酒酵母；鋅酵母；硒酵母；鉻酵母等",
+            "note": "礦物質酵母不是這支蛋白。",
+            "restrictionNote": "同菌還有鋅、硒、鉻、鐵、鎂等礦物質酵母，各有該礦物質的每日上限。",
+            "resultCount": 11,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "酵母",
+            "matchedName": "",
+            "note": "添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "酵母蛋白",
+            "matchedName": "",
+            "note": "添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "酵母蛋白",
+            "matchedName": "",
+            "note": "助手更新歷程（2026-11-01 至 2026-11-30）沒有酵母蛋白或 AngeoPro 的異動。資料時間戳 2026-11-30 06:17。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
         "channel": "exhibition",
         "notes": "從 SupplySide Global 2026 展前記者的 BGG 攤位進入 ApplePhenon，再對 BGG 產品頁、2010 年論文與 US6855352B2。台灣關聯用 ApplePhenon、蘋果多酚、Malus pumila 搭配台灣、代理、經銷，打開仕琦產品頁與商標頁。",
         "scoutDate": "2026-11-14"
@@ -27785,6 +28833,153 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Fi Europe 2026 的 Covitol 展品頁進到 Kensing 產品線與 F-1300。同展的 Sunvasterol 已在先前日報，沒有併進維生素 E。美國製造與西班牙供應地的寫法都留下。",
+        "scoutDate": "2026-11-30"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Fi Europe 展品頁：Covitol 是純 RRR-alpha-tocopherol，並寫生物利用率是合成型的兩倍。同頁把心臟、腦、眼、免疫與皮膚寫成支持方向。沒有附試驗人數。",
+          "Kensing 維生素 E 頁：Covitol 是天然來源維生素 E，用於保健食品、食品與飲料。同頁寫植物維生素 E 產品在美國製造。沒有寫每日毫克。"
+        ],
+        "dosageNote": "1300 IU／g 是規格濃度，不是每日劑量。「兩倍生物利用率」是展品頁的句子，這次沒有打開對應論文。營養添加劑的膠囊錠狀上限是每日總維生素 E 400 I.U.，而且限於補充營養素。",
+        "suggestedDosage": "這次打開的展品頁、品牌頁與 F-1300 頁都沒有寫每日攝取毫克。F-1300 寫的是油劑含量：游離 RRR-α-生育醇最低 872 mg／g（1300 IU／g）。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "covitol",
+      "images": [
+        {
+          "caption": "Kensing 植物來源維生素 E 頁的主圖，涵蓋 Covitol 所在的產品線，不是單罐 F-1300。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://kensingsolutions.com/wp-content/uploads/2022/11/RRR-Plant-based-Vitamin-E_v1.jpg"
+        }
+      ],
+      "literature": {
+        "note": "展品頁的兩倍生物利用率沒有附期刊。這次沒有打開一篇以 Covitol 為材料的人體試驗，不把天然與合成維生素 E 的通論算成這支的文獻。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "natural-source vitamin E (RRR-alpha-tocopherol)",
+        "commonZh": "天然來源維生素E（RRR-α-生育醇）",
+        "scientific": "不適用植物學名。Fi Europe 展品頁寫純 RRR-alpha-tocopherol。F-1300 規格頁寫游離型，最低 872 mg／g（1300 IU／g）。不是已收錄的葵花植物固醇酯。",
+        "trade": "Covitol（Kensing 的天然來源維生素 E 商品名。同頁另有葵花來源的 Sun E，不是這支）"
+      },
+      "patent": {
+        "note": "2026-11-30 以 Covitol、Kensing、RRR-alpha-tocopherol 查打開的產品頁與展品頁，沒有對到掛這個商品名的專利號。沒有查完就不能寫成無專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-11-30",
+          "channel": "exhibition",
+          "publisher": "Fi Europe 2026 展品頁",
+          "title": "Covitol — Twice the Bioavailability, Naturally Better Vitamin E",
+          "url": "https://visitor.figlobal.com/event/fi-europe2026/product/UHJvZHVjdF8xNTYzNTU3",
+          "whatItContributes": "商品名、RRR-alpha-tocopherol，以及合成型兩倍生物利用率這句。沒有試驗人數。"
+        },
+        {
+          "accessed": "2026-11-30",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "Supplement industry must-sees at Fi Europe 2026",
+          "url": "https://www.nutraingredients.com/Article/2026/11/17/supplement-industry-must-sees-at-fi-europe-2026/",
+          "whatItContributes": "Kensing 攤位 30H38 把 Covitol 寫成運動營養飲料用的天然來源維生素 E。同段的 Sunvasterol 是植物固醇，不是這支。"
+        },
+        {
+          "accessed": "2026-11-30",
+          "channel": "supplier_site",
+          "publisher": "Kensing",
+          "title": "Plant-based Natural Vitamin E",
+          "url": "https://kensingsolutions.com/products/plant-based-vitamin-e/",
+          "whatItContributes": "Covitol 產品線名單，含 F-1300。並寫植物維生素 E 在美國製造。"
+        },
+        {
+          "accessed": "2026-11-30",
+          "channel": "supplier_site",
+          "publisher": "Kensing",
+          "title": "Covitol F-1300",
+          "url": "https://kensingsolutions.com/kensing-products/covitol-f-1300/",
+          "whatItContributes": "一個油劑規格：游離 RRR-α-生育醇最低 872 mg／g（1300 IU／g）。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-11-30 以 Covitol、Kensing、天然維生素E、vitamin E、tocopherol，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Kensing 植物維生素 E 頁、F-1300 頁與 Fi Europe 展品頁。維生素 E 頁寫產品在美國製造，地址在伊利諾州 Kankakee。展商卡的國家欄寫西班牙，Ingredients Network 的 Covitol 供應地也寫西班牙，與「美國製造」並存，都留下。同日再用「Covitol 台灣」「Kensing 台灣 維生素E」獨立複查，沒有打開寫明這個商品名的台灣廠商產品頁。查核日 2026-11-30。",
+        "supplierCountry": "美國",
+        "supplierName": "Kensing",
+        "taiwanPartyName": "本次查無台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "商品名 Covitol 在原料和添加物都是 0 筆。原料「維生素E」0 筆。添加物「維生素E」12 筆，含抗氧化劑與營養添加劑、合成與天然、游離與乙酸酯。最接近游離 RRR-α 的營養添加劑是濃縮 d-α-生育醇：膠囊與錠狀每日總維生素 E 不得高於 400 I.U.（268 mg d-α-tocopherol），一般食品不得高於 18 mg α-T.E.，並限於補充營養素。12 筆不是同一規格。",
+        "lookupDate": "2026-11-30",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-11-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17，siteTotals 原料 1709、添加物 804。營養添加劑 id 184、185 的上限如上。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Covitol",
+            "matchedName": "",
+            "note": "商品名在原料 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "維生素E",
+            "matchedName": "",
+            "note": "原料 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "維生素E",
+            "matchedName": "生育醇；混合濃縮生育醇；濃縮 d-α-生育醇；乙酸 d-α-生育醇酯等",
+            "note": "12 筆都是添加物。F-1300 寫的是游離 RRR-α，較接近 id 184，不是整列 12 筆。",
+            "restrictionNote": "營養添加劑 id 184 濃縮 d-α-生育醇：膠囊錠狀每日總維生素 E 不得高於 400 I.U.（268 mg d-α-tocopherol）；其他一般食品不得高於 18 mg α-T.E.；嬰兒食品不得高於 7.5 mg α-T.E.。使用限制：限於補充食品中不足之營養素時使用。id 185 是乙酸酯，上限文字相同。抗氧化劑列另有合成 dl-α 與混合濃縮生育醇。",
+            "resultCount": 12,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Covitol",
+            "matchedName": "",
+            "note": "商品名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "維生素E",
+            "matchedName": "",
+            "note": "助手更新歷程（2026-11-01 至 2026-11-30）沒有維生素 E 或 Covitol 的異動。資料時間戳 2026-11-30 06:17。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
         "channel": "industry_report",
         "notes": "從 NutraIngredients 2026-11-23 的 CP2305 專題進入 Frontiers in Nutrition、朝日產品頁與 2025-02-25 供貨新聞，再打開台灣可爾必思健康商店的頁首。Lactobacillus paragasseri 沒有併進這一株。",
         "scoutDate": "2026-11-24"
@@ -29815,6 +31010,187 @@ window.INGREDIENT_CATALOG = {
             "keyword": "果寡糖",
             "matchedName": "",
             "note": "助手更新歷程（2026-11-01 至 2026-11-18）沒有這筆異動。資料時間戳 2026-11-18 06:20。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Fi Europe 2026 的 Fibregum 展品頁進到 Nexira 品牌頁、2003 年論文與 US20150306162A1。金合歡與兒茶是另外的未確認學名，沒有併進阿拉伯膠這一筆。inavea 的臨床也沒有併進來。",
+        "scoutDate": "2026-11-30"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Nexira 纖維頁：Fibregum 與 inavea Pure Acacia 含至少 90% 可溶性纖維（乾重），並寫每日 10 g 有益生元效果。同頁把兩支商品寫在一起。",
+          "2003 年 Microbial Ecology in Health and Disease：材料寫 Fibregum（Colloides Naturels International）。兩個各 10 人的試驗。10 與 15 g／日、10 天，糞便雙歧桿菌與乳酸菌增加。耐受試驗加到 70 g／日，文中寫到 30 g／日與蔗糖的腸道不適沒有統計差異。"
+        ],
+        "dosageNote": "10 g 是供應商頁對 Fibregum 與 inavea 一起寫的建議，也是 2003 年 Fibregum 試驗的一個劑量。平台阿拉伯膠沒有公克上限。2024 年 European Journal of Nutrition 的 10 g 便秘型腸躁試驗寫的是 inavea Pure Acacia，不是 Fibregum。",
+        "suggestedDosage": "Nexira 纖維頁寫益生元效果的建議量是每日 10 g。2003 年試驗用 10 與 15 g／日、10 天。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "fibregum",
+      "images": [
+        {
+          "caption": "Nexira Fibregum 品牌頁的產品圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.nexira.com/wp-content/uploads/2020/03/fibregum-4.png"
+        }
+      ],
+      "literature": {
+        "note": "已打開這一篇，材料名稱就是 Fibregum。inavea 的 2024 年試驗沒有算進這支的臨床。",
+        "refs": [
+          {
+            "note": "Cherbut 等，2003。方法寫材料是 Fibregum，CNI，Rouen。10 與 15 g／日。",
+            "title": "Acacia Gum is a Bifidogenic Dietary Fibre with High Digestive Tolerance in Healthy Humans",
+            "url": "https://doi.org/10.1080/08910600310014377"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "acacia gum (gum arabic)",
+        "commonZh": "阿拉伯膠（金合歡膠）",
+        "scientific": "Nexira 阿拉伯膠頁寫樹液來自 Acacia senegal 或 Acacia seyal。原料檔另寫 Acacia senegal (L.) Willd. 與 Acacia seyal Delile。不是未確認的金合歡 Acacia farnesiana，也不是未確認的兒茶 Acacia catechu。",
+        "trade": "Fibregum（Nexira 的預生元阿拉伯膠商品名。同站另有 inavea 系列，不是這支）"
+      },
+      "patent": {
+        "note": "這是用途申請公開，不是一件標題就叫 Fibregum 的組成物專利。",
+        "refs": [
+          {
+            "note": "申請人 Nexira International。請求項是使用阿拉伯膠，並可再加果寡糖。說明書把食品用樹種寫成 Acacia senegal 與 Acacia seyal。沒有把商品名寫進請求項。",
+            "title": "US20150306162A1 Use of a composition comprising arabic gum for improving gut impermeability",
+            "url": "https://patents.google.com/patent/US20150306162A1/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-11-30",
+          "channel": "exhibition",
+          "publisher": "Fi Europe 2026 展品頁",
+          "title": "Fibregum — Celebrating 30 Years of Acacia Fiber Expertise",
+          "url": "https://visitor.figlobal.com/event/fi-europe2026/product/UHJvZHVjdF8xNTY5MzE5",
+          "whatItContributes": "展品名、法國製造、非基改，以及乾重至少 90% 可溶性纖維。"
+        },
+        {
+          "accessed": "2026-11-30",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "Supplement industry must-sees at Fi Europe 2026",
+          "url": "https://www.nutraingredients.com/Article/2026/11/17/supplement-industry-must-sees-at-fi-europe-2026/",
+          "whatItContributes": "Nexira 攤位 31H64 同時提到 Fibregum 與 inavea，以及酸性飲料與熱處理後的安定性資料。"
+        },
+        {
+          "accessed": "2026-11-30",
+          "channel": "supplier_site",
+          "publisher": "Nexira",
+          "title": "Fibregum",
+          "url": "https://www.nexira.com/brand/fibregum/",
+          "whatItContributes": "品牌頁：樹液、乾重至少 90% 可溶性纖維、法國製造。沒有在這頁單獨再寫 10 g。"
+        },
+        {
+          "accessed": "2026-11-30",
+          "channel": "supplier_site",
+          "publisher": "Nexira",
+          "title": "Natural fibers: the key to boosting your prebiotic formulations",
+          "url": "https://www.nexira.com/natural-fibers-the-key-to-boosting-your-prebiotic-formulations/",
+          "whatItContributes": "2025-06-17：兩種金合歡、至少 90% 纖維，以及每日 10 g 的益生元建議。Fibregum 與 inavea 寫在同一段。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-11-30 以 Fibregum、Nexira、阿拉伯膠、acacia gum，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。已打開盛美的 Carolean 頁，那是 Nexira 的另一支原料，頁上沒有 Fibregum。已打開捷成 2021-06-30 新聞，公司自述是 Nexira 大中國區一級經銷，研討會在上海，不是台灣公司。佳研國際的新聞頁回 HTTP 500，搜尋摘要提到引進 nexira，原文沒打開，不能當成 Fibregum 的代理。缺一份寫明 Fibregum 的台灣產品頁。查核日 2026-11-30。",
+        "supplierCountry": "法國",
+        "supplierName": "Nexira",
+        "taiwanPartyName": "待確認"
+      },
+      "tfda": {
+        "evidenceNotes": "商品名 Fibregum 在原料和添加物都是 0 筆。原料「阿拉伯膠」1 筆（id 17284），次分類是草木本植物來源製取，外文名 Acacia gum, Arabic gum。學名、部位、備註都是空的，沒有未確認標記。關鍵字 acacia 另命中未確認的金合歡與兒茶，學名不同，不是這支膠。添加物「阿拉伯膠」0 筆。",
+        "lookupDate": "2026-11-30",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-11-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17，siteTotals 原料 1709、添加物 804。id 17284 欄位如上。id 16035、16526 是另外兩個學名。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Fibregum",
+            "matchedName": "",
+            "note": "商品名在原料 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "阿拉伯膠",
+            "matchedName": "阿拉伯膠",
+            "note": "這一筆沒有樹種，也沒有每日公克。",
+            "restrictionNote": "id 17284。大分類可供食品使用之原料。次分類草、木本植物類來源製取之原料。外文名 Acacia gum, Arabic gum。學名、部位、備註皆空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "金合歡",
+            "matchedName": "金合歡",
+            "note": "另一個樹種。不是 senegal 或 seyal 的膠。",
+            "restrictionNote": "id 16035。外文名 sweet acacia huisache。學名 Acacia farnesiana。未經確認其食用安全性前，不得供為食品原料使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "兒茶",
+            "matchedName": "兒茶",
+            "note": "關鍵字 acacia 會掃到。不是這支膠。",
+            "restrictionNote": "id 16526。學名 Acacia catechu。未經確認其食用安全性前，不得供作食品原料使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "阿拉伯膠",
+            "matchedName": "",
+            "note": "添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Fibregum",
+            "matchedName": "",
+            "note": "商品名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "阿拉伯膠",
+            "matchedName": "",
+            "note": "助手更新歷程（2026-11-01 至 2026-11-30）沒有阿拉伯膠或 Fibregum 的異動。資料時間戳 2026-11-30 06:17。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -40412,6 +41788,165 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Fi Europe 2026 新產品區的 PurusPro Micronised 進到 ClonBio 產品頁與科學頁。β-聚葡萄糖那一筆是備註命中，沒有併進大麥蛋白。LinkedIn 寫總部都柏林，產品頁只寫歐洲工廠。",
+        "scoutDate": "2026-11-30"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "ClonBio 產品頁：PurusPro 是大麥蛋白濃縮物，寫蛋白超過 65%、纖維超過 15%，並寫迴腸胺基酸消化率 92.5%。沒有寫每日公克，也沒有人體功效試驗。",
+          "科學頁：同一支 B100-05 出現兩份「典型值」。一處蛋白 61.4 g／100 g、纖維 16.3 g；表格另寫蛋白 65.1 g、纖維 13.8 g。保證值寫乾物至少 90%、蛋白至少為乾物的 65%。同頁寫迷你豬迴腸消化率 92.5%、成人 DIAAS 45。沒有附期刊連結。"
+        ],
+        "dosageNote": "沒有供應商的保健劑量。61.4 g 與 65.1 g 都在科學頁，標成典型值而不是規格，不取其中一個當成唯一成分。平台列的是大麥種子，沒有蛋白濃縮物的百分比或上限。迷你豬數據是公司頁的動物描述，不是人體劑量。",
+        "suggestedDosage": "產品頁、科學頁與 Fi Europe 新產品區這次看到的文字都沒有每日公克。65% 與 15% 是含量，不是攝取量。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "puruspro",
+      "images": [
+        {
+          "caption": "ClonBio PurusPro 產品頁的主圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://cdn.prod.website-files.com/67dbc8781195859db3284108/68e79263ead8133eeed50c37_clonbio_foods_img04.webp"
+        }
+      ],
+      "literature": {
+        "note": "科學頁描述迷你豬消化試驗，但沒有論文連結。這次沒有打開一篇以 PurusPro 為材料的期刊。不把公司頁的 DIAAS 45 寫成已發表文獻。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "barley protein concentrate (micronised grade)",
+        "commonZh": "大麥蛋白（濃縮、微米化規格）",
+        "scientific": "Hordeum vulgare。產品頁沒有再寫拉丁學名，平台大麥這一筆的學名是 Hordeum vulgare L.，部位含種子。不是平台上由大麥等穀物製取的 β-聚葡萄糖。",
+        "trade": "PurusPro（ClonBio Foods 的大麥蛋白商品名。Fi Europe 新規格寫 Micronised Barley Protein）"
+      },
+      "patent": {
+        "note": "2026-11-30 以 PurusPro、ClonBio barley protein 查打開的產品頁、科學頁與展區名單，沒有對到掛這個商品名的專利號。沒有查完就不能寫成無專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-11-30",
+          "channel": "exhibition",
+          "publisher": "Fi Europe 2026",
+          "title": "Fi Europe 2026 New Product Zone",
+          "url": "https://visitor.figlobal.com/event/fi-europe2026/products/RXZlbnRWaWV3XzI1MzQ1MTY",
+          "whatItContributes": "新產品區列出 PurusPro Micronised Barley Protein，展商 ClonBio Foods。"
+        },
+        {
+          "accessed": "2026-11-30",
+          "channel": "supplier_site",
+          "publisher": "ClonBio Foods",
+          "title": "PurusPro Barley Protein Concentrate",
+          "url": "https://www.clonbiofoods.com/solutions/puruspro",
+          "whatItContributes": "蛋白超過 65%、纖維超過 15%，以及迴腸胺基酸消化率 92.5%。沒有每日公克。"
+        },
+        {
+          "accessed": "2026-11-30",
+          "channel": "supplier_site",
+          "publisher": "ClonBio Foods",
+          "title": "The Science Behind PurusPro",
+          "url": "https://www.clonbiofoods.com/science",
+          "whatItContributes": "B100-05 的兩組典型成分，以及迷你豬消化率與 DIAAS。百分比在頁內不一致。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-11-30 以 PurusPro、ClonBio、大麥蛋白、micronised barley protein、Hordeum，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 ClonBio 產品頁與科學頁。兩頁沒有台灣公司。LinkedIn 公司頁寫總部都柏林，貼文寫 Fi Europe 攤位 30C79 與 New Product Zone，沒有台灣經銷。同日再用「PurusPro 台灣」「ClonBio 台灣」獨立複查，沒有打開寫明這個商品名的台灣廠商頁。查核日 2026-11-30。",
+        "supplierCountry": "愛爾蘭",
+        "supplierName": "ClonBio Foods",
+        "taiwanPartyName": "本次查無台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "商品名 PurusPro 與「大麥蛋白」在原料、添加物都是 0 筆。原料「大麥」2 筆：id 16937 是 Hordeum vulgare，部位全草與種子，備註空白，不是未確認分類；另一筆是 β-聚葡萄糖，因為備註寫到大麥才命中。列名是大麥種子，沒有蛋白百分比。添加物「大麥」0 筆。",
+        "lookupDate": "2026-11-30",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-11-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17，siteTotals 原料 1709、添加物 804。id 16937 的部位與空白備註如上。id 17360 是 β-聚葡萄糖。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "PurusPro",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "大麥蛋白",
+            "matchedName": "",
+            "note": "中文品類 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "大麥",
+            "matchedName": "大麥；β-聚葡萄糖",
+            "note": "蛋白濃縮物對到的是種子那一筆。β-聚葡萄糖是另一支原料。",
+            "restrictionNote": "id 16937：外文名 Barley。學名 Hordeum vulgare L.。部位全草、種子。備註空白。id 17360：β-聚葡萄糖，備註寫由大麥、燕麥、黑麥、小麥所製取。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Hordeum",
+            "matchedName": "大麥",
+            "note": "學名只命中大麥。",
+            "restrictionNote": "與 id 16937 同一筆。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "大麥",
+            "matchedName": "",
+            "note": "添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "PurusPro",
+            "matchedName": "",
+            "note": "商品名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "大麥",
+            "matchedName": "",
+            "note": "助手更新歷程（2026-11-01 至 2026-11-30）沒有大麥或 PurusPro 的異動。資料時間戳 2026-11-30 06:17。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "news",
         "notes": "從 2025 與 2026 的 NutraIngredients 臨床新聞進入，打開 Frontiers 2024 綜述與 Horphag 法律頁，再對英凡特授權頁。SupplySide 名錄用來核 Horphag 攤位。海岸松樹幹的未確認列名已分開，不把那一筆當成這個原料。",
         "scoutDate": "2026-11-08"
@@ -45324,6 +46859,203 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 Nutrition Insight 2026-11-05 的腦健康產業稿進到 Balchem 頁、Fi Europe 名錄、Nutrients 論文與統園目錄。磷脂醯膽鹼那一筆未確認，沒有併進這支鹽。胞磷膽鹼也沒有併進來。",
+        "scoutDate": "2026-11-30"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Nutrition Insight 2026-11-05：Balchem 說 VitaCholine 是乙醯膽鹼的前驅物，並引一項停經後婦女的 fMRI。同篇引述氯化膽鹼適合高劑量液體、檸檬酸鹽適合酸性飲料，Pro-Flo 是包覆後方便打錠的規格。",
+          "Nutrients 2026-01-30（doi 10.3390/nu18030459）：20 名 50–65 歲停經後婦女，單次 1650 mg 重酒石酸膽鹼（約 678 mg 元素膽鹼）或安慰劑，三小時後掃描。工作記憶成績沒有差異；2-back 相對 0-back 時，右側顳葉活化下降。論文方法段寫的是 choline bitartrate，沒有寫 VitaCholine。",
+          "Balchem 研究頁把同一項佛蒙特大學試驗寫成使用 VitaCholine。論文與供應商頁的品名不一致，都留下。"
+        ],
+        "dosageNote": "1650 mg 是這篇試點試驗的單次重酒石酸鹽量，不是平台上限，也不是 Balchem 寫成的每日建議。添加物只寫補充營養素時可視需要適量使用，沒有毫克上限。Nutrition Insight 把試驗量寫成 1650 mg choline，比論文少寫了 bitartrate。",
+        "suggestedDosage": "這次打開的 Balchem 重酒石酸頁沒有寫每日毫克。論文的單次試驗量是 1650 mg 重酒石酸膽鹼。同頁寫膽鹼陽離子約佔 40%。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "vitacholine",
+      "images": [
+        {
+          "caption": "Balchem 重酒石酸膽鹼頁載入的 VitaCholine 標誌，不是粉末照片。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://balchem.com/wp-content/uploads/2024/08/800x533_logos_VitaCholine.jpg"
+        }
+      ],
+      "literature": {
+        "note": "已打開這一篇。它是試點，而且方法段沒有寫商品名。供應商另有行銷頁把材料寫成 VitaCholine。",
+        "refs": [
+          {
+            "note": "Nutrients，2026-01-30。20 人交叉、單次 1650 mg 重酒石酸膽鹼。成績沒有優於安慰劑；有腦部活化差異。",
+            "title": "Oral Choline Reduced Working Memory-Related Brain Activation in Postmenopausal Women: A Pilot Study",
+            "url": "https://doi.org/10.3390/nu18030459"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "choline (bitartrate and chloride salts)",
+        "commonZh": "膽鹼（重酒石酸鹽與氯化鹽）",
+        "scientific": "不適用植物學名。成分是膽鹼的鹽。Balchem 重酒石酸頁寫膽鹼陽離子約佔 40%。不是未確認分類的磷脂醯膽鹼純化物，也不是已收錄的胞磷膽鹼。",
+        "trade": "VitaCholine（Balchem 的膽鹼鹽商品名。系列另有包覆規格 Pro-Flo。統園目錄寫重酒石酸膽鹼／氯化膽鹼）"
+      },
+      "patent": {
+        "note": "Pro-Flo 在 Nutrition Insight 被寫成 Group-IPS 的專利粒子技術。這次沒有對到那個包覆專利的號碼，不把 US12274994 說成 Pro-Flo 的專利。",
+        "refs": [
+          {
+            "note": "Balchem。2025-04-15 核准。摘要是不結塊、可自由流動的氯化膽鹼組成物。沒有寫 VitaCholine 這個商品名。",
+            "title": "US12274994 Choline chloride compositions",
+            "url": "https://patents.justia.com/patent/12274994"
+          },
+          {
+            "note": "申請人含 Balchem 與 University of Vermont。2025-09-18 公開，狀態是 pending。說明書提到口服 1650 mg 膽鹼後的 fMRI。",
+            "title": "WO2025194109A1 Compositions and methods for improving brain function",
+            "url": "https://patents.google.com/patent/WO2025194109A1/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-11-30",
+          "channel": "industry_report",
+          "publisher": "Nutrition Insight",
+          "title": "Brain health supplements expand into digital overload and menopause brain fog",
+          "url": "https://www.nutritioninsight.com/news/brain-health-supplements-kemin-balchem-saanroo-probi.html",
+          "whatItContributes": "2026-11-05：商品名、停經後 fMRI 的敘述、氯化鹽與檸檬酸鹽的應用，以及 Pro-Flo。"
+        },
+        {
+          "accessed": "2026-11-30",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "Supplement industry must-sees at Fi Europe 2026",
+          "url": "https://www.nutraingredients.com/Article/2026/11/17/supplement-industry-must-sees-at-fi-europe-2026/",
+          "whatItContributes": "2026-11-17：Balchem 攤位 30D68 展出 VitaCholine，並寫認知與肝臟、用於即飲。"
+        },
+        {
+          "accessed": "2026-11-30",
+          "channel": "supplier_site",
+          "publisher": "Balchem",
+          "title": "Choline Bitartrate",
+          "url": "https://balchem.com/hnh/products/mn/choline/choline-bitartrate/",
+          "whatItContributes": "重酒石酸鹽頁：膽鹼陽離子約 40%，並連結 VitaCholine 品牌。沒有寫每日毫克。"
+        },
+        {
+          "accessed": "2026-11-30",
+          "channel": "other",
+          "publisher": "統園企業",
+          "title": "統園機能性素材",
+          "url": "https://www.tyig.com.tw/web/product/product.jsp?lang=tw",
+          "whatItContributes": "目錄列出「重酒石酸膽鹼/氯化膽鹼 VitaCholine™」。頁首自述原料代理，沒有寫獨家。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-11-30 打開統園機能性素材頁，目錄文字是「重酒石酸膽鹼/氯化膽鹼 VitaCholine™」。同頁頁首是「專業保健食品原料代理」，沒有針對這支寫指定或獨家。Balchem 重酒石酸頁與 Nutrition Insight 2026-11-05 沒有點名台灣公司。這是該公司目錄與頁首自述，不升格為原廠已證實的代理。查核日 2026-11-30。",
+        "supplierCountry": "美國",
+        "supplierName": "Balchem",
+        "taiwanPartyName": "統園企業股份有限公司（機能性素材目錄列出 VitaCholine；頁首自述公司做原料代理，這頁沒有寫 Balchem 授權或獨家）"
+      },
+      "tfda": {
+        "evidenceNotes": "商品名在原料和添加物都是 0 筆。添加物「膽生僉」2 筆，英文是 Choline Bitartrate 與 Choline Chloride，都屬營養添加劑，可於各類食品視需要適量使用，但限於補充營養素。原料「膽鹼」1 筆是未確認的磷脂醯膽鹼純化物，不是這兩種鹽。檸檬酸膽鹼是 0 筆。統園寫膽鹼，助手中文寫膽生僉，官方頁這次沒打開。",
+        "lookupDate": "2026-11-30",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-11-30 連線 consumer.fda.gov.tw 的原料平臺與添加物列表都出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-11-30 06:17，siteTotals 原料 1709、添加物 804。添加物 id 229、230 的英文名與限制如上。原料 id 16554 是另一個化合物。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "VitaCholine",
+            "matchedName": "",
+            "note": "商品名在原料 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "膽鹼",
+            "matchedName": "磷脂醯膽鹼",
+            "note": "這一筆是磷脂醯膽鹼，不是重酒石酸鹽或氯化鹽。",
+            "restrictionNote": "id 16554。外文名 Phosphatidylcholine。部位純化物。備註：非屬准用之食品添加物或可供食品使用之原料，尚不得用於食品。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "膽生僉",
+            "matchedName": "重酒石酸膽生僉；氯化膽生僉",
+            "note": "助手中文是「膽生僉」。統園目錄寫「膽鹼」。兩種寫法都留下。",
+            "restrictionNote": "id 229 外文名 Choline Bitartrate。id 230 外文名 Choline Chloride。兩筆都是(八)營養添加劑。使用食品範圍及限量：可於各類食品中視實際需要適量使用。使用限制：限於補充食品中不足之營養素時使用。",
+            "resultCount": 2,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "choline bitartrate",
+            "matchedName": "重酒石酸膽生僉",
+            "note": "英文對到重酒石酸鹽。",
+            "restrictionNote": "與 id 229 同一筆。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "choline chloride",
+            "matchedName": "氯化膽生僉",
+            "note": "英文對到氯化鹽。",
+            "restrictionNote": "與 id 230 同一筆。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "choline citrate",
+            "matchedName": "",
+            "note": "Nutrition Insight 引述的檸檬酸鹽規格，添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "VitaCholine",
+            "matchedName": "",
+            "note": "商品名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "膽鹼",
+            "matchedName": "",
+            "note": "助手更新歷程（2026-11-01 至 2026-11-30）沒有膽鹼、VitaCholine 或膽生僉的異動。資料時間戳 2026-11-30 06:17。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
       }
     },
     {

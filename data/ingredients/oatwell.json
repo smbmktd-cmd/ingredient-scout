@@ -1,0 +1,182 @@
+{
+  "id": "oatwell",
+  "example": false,
+  "names": {
+    "commonZh": "燕麥麩 β-葡聚醣",
+    "commonEn": "oat bran beta-glucan",
+    "trade": "OatWell（Swedish Oat Fiber／Givaudan 的商品名。規格含 BG14、BG22、BG28。仕琦頁寫燕麥粉22，對到 22% 這一檔）",
+    "scientific": "Avena sativa（燕麥麩。Swedish Oat Fiber 寫溫和分級，濃縮穀粒的纖維部位，β-葡聚醣 14–28%。不是燕麥殼，也不是綠燕麥的麥穗、麥桿與葉，更不是啤酒酵母的 β-葡聚醣。）"
+  },
+  "supply": {
+    "supplierName": "Swedish Oat Fiber（頁面寫由 Givaudan 支持；奇華頓亦以自己的頁面銷售 OatWell）",
+    "supplierCountry": "瑞典（Swedish Oat Fiber AB 在 Bua。奇華頓頁寫燕麥在瑞典與芬蘭加工）",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "仕琦（Sky Rich，原料目錄。站名自述代理銷售）；康寶萊台灣倍他營養燕麥飲（成品採用）",
+    "relationshipNote": "2026-12-02 以 OatWell、Oatwell、燕麥β-葡聚醣、燕麥麩、Avena sativa、Givaudan、Swedish Oat Fiber，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開仕琦產品頁。頁名是「燕麥粉22- Oatwell®」，站名自述「代理銷售全球頂尖供應商機能性保健素材」。這一頁沒有寫獨家，也沒有寫 Givaudan 或 Swedish Oat Fiber 授權仕琦。Swedish Oat Fiber 的聯絡頁把亞太寫成 Givaudan 信箱，沒有點名仕琦，所以不升格成原廠證實或獨家代理。康寶萊 2023-12-14 新聞稿寫台灣 Beta Heart／倍他營養燕麥飲含 Oatwell，那是成品採用。abudaigo 賣場頁寫每份 3 克燕麥 β-葡聚醣，是經銷成品的賣場，不是原料契約。查核日 2026-12-02。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "OatWell 在原料與添加物都是 0 筆。中文名 β-聚葡萄糖有兩筆：id 17360 寫由大麥、燕麥、黑麥、小麥製取；id 17548 寫由出芽短梗黴與啤酒酵母製取。OatWell 是燕麥麩，對到 17360，不是 17548。燕麥另命中殼（id 16390）與綠燕麥萃取粉（id 17367，每日 300 毫克，部位麥穗、麥桿、葉），都不是麩的 β-葡聚醣。同名兩筆，先待覆核。",
+    "lookupDate": "2026-12-02",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "OatWell",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。Oatwell 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "β-聚葡萄糖",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "β-聚葡萄糖；β-聚葡萄糖",
+        "restrictionNote": "id 17360：外文名 β-glucan。備註「由大麥、燕麥、黑麥、小麥所製取。」id 17548：備註「由Aureobasidium pullulans,Saccharomyces cerevisiae為來源製成。」",
+        "unconfirmedSafety": false,
+        "note": "兩筆都沒有未確認標記，也沒有寫 OatWell 或每日克數。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "燕麥",
+        "category": "",
+        "resultCount": 4,
+        "matchedName": "燕麥；β-聚葡萄糖；綠燕麥萃取粉；膳食纖維",
+        "restrictionNote": "id 16390：Avena sativa L.，部位殼。id 17367：綠燕麥萃取粉，部位麥穗、麥桿、葉，每日 300 毫克以下。id 17386：膳食纖維，備註舉例可標「燕麥纖維」。",
+        "unconfirmedSafety": false,
+        "note": "殼與綠燕麥不是這支麩濃縮物。300 毫克上限只寫在綠燕麥那一筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "β-聚葡萄糖",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。OatWell 同樣 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "燕麥",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "焦糖色素",
+        "restrictionNote": "id 854 的使用範圍寫穀類早餐不包括燕麥片。這是排除句子，不是燕麥添加物。",
+        "unconfirmedSafety": false,
+        "note": "沒有把焦糖色素當成 OatWell 的規格。"
+      },
+      {
+        "tab": "history",
+        "keyword": "燕麥",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程沒有燕麥、β-聚葡萄糖或 OatWell 的異動。資料時間戳 2026-12-02 06:14。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-02 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-12-02 06:14。id 17360、17548、16390、17367 依助手資料。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "奇華頓 OatWell 頁：寫超過 60 篇出版物，範圍包含菌相、腸道、膽固醇與血糖。頁面把這些寫成燕麥 β-葡聚醣的相關效益，不是單一篇的結論。",
+      "Swedish Oat Fiber 頁：寫膽固醇、腸道菌相、飽足與餐後血糖，並寫 EFSA 與 FDA 對 β-葡聚醣有已核准宣稱。這一頁沒有抄出宣稱所需的克數。",
+      "BELT 試驗：83 名義大利成人、交叉設計、每日 3 g 燕麥 β-葡聚醣，來源寫 Oatwell 基底的 Beta Heart。8 週時 LDL 膽固醇較基線下降 15.1%，文中寫與安慰劑相比也有顯著差。空腹血糖沒有改變。"
+    ],
+    "suggestedDosage": "這次打開的奇華頓與 Swedish Oat Fiber 產品頁沒有寫每日克數。BELT 用的是每日 3 g 燕麥 β-葡聚醣。仕琦的燕麥粉22頁也沒有寫克數。",
+    "dosageNote": "3 g 是這篇試驗裡 β-葡聚醣的量，不是 BG28 粉末本身的克數，也不是平台上限。奇華頓表把 BG28 寫成纖維 50%、β-葡聚醣 28%、蛋白 23%。Swedish Oat Fiber 表把 BG28 寫成纖維 49–57%、β-葡聚醣 26.5–29.5%、蛋白 ≤22%。兩表不一致，都留下。綠燕麥的 300 毫克不套到這支。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "仕琦頁寫「專利製程」，沒有專利號。奇華頓與 Swedish Oat Fiber 這次打開的頁也沒有公開號。沒有公開號就不能標成已有專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "A Randomized Placebo-Controlled Clinical Trial to Evaluate the Medium-Term Effects of Oat Fibers on Human Health: The BELT Study",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7146517/",
+        "note": "交叉、雙盲、安慰劑對照，83 人，每日 3 g 燕麥 β-葡聚醣，產品寫 The Oatwell based Beta Heart（Herbalife），8 週。LDL 較基線下降，空腹血糖無變化。讀取的是摘要與試驗食品段落。"
+      }
+    ],
+    "note": "奇華頓另點名 Ferguson 2019 與 Poeker 2018。這次沒有逐篇打開，證據等級只標 BELT 這篇人體試驗。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.givaudan.com/sites/givaudanweb.int/files/2023-01/GIV_MorningCereals_800x800.webp",
+      "localPath": "",
+      "caption": "奇華頓 OatWell 頁的穀物情境圖，不是原料粉末特寫。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2026 SupplySide Global Preview",
+      "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+      "publisher": "WholeFoods Magazine",
+      "channel": "exhibition",
+      "accessed": "2026-12-02",
+      "whatItContributes": "2026-09-21：Givaudan 攤位 3264 將展示 OatWell，與 Svetol、Glucevia 列在同一句。"
+    },
+    {
+      "title": "Oat fibre goodness for nutritious food experiences",
+      "url": "https://www.givaudan.com/taste-wellbeing/does-good/nutri-essentials/oatwell",
+      "publisher": "Givaudan",
+      "channel": "supplier_site",
+      "accessed": "2026-12-02",
+      "whatItContributes": "BG14、BG22、BG28 的纖維、β-葡聚醣與蛋白比例，以及頁面情境圖。"
+    },
+    {
+      "title": "OatWell",
+      "url": "https://sweoat.com/our-products/oatwell/",
+      "publisher": "Swedish Oat Fiber",
+      "channel": "supplier_site",
+      "accessed": "2026-12-02",
+      "whatItContributes": "14–28% 的範圍、BG28 的區間規格、瑞典產地，以及亞太聯絡不是台灣公司。"
+    },
+    {
+      "title": "The BELT Study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7146517/",
+      "publisher": "Nutrients",
+      "channel": "paper",
+      "accessed": "2026-12-02",
+      "whatItContributes": "每日 3 g、Oatwell 基底 Beta Heart、83 人與 LDL、血糖結果。"
+    },
+    {
+      "title": "燕麥粉22- Oatwell",
+      "url": "https://www.skyrich.com.tw/product.php?act=view&no=43",
+      "publisher": "仕琦",
+      "channel": "other",
+      "accessed": "2026-12-02",
+      "whatItContributes": "台灣目錄列出 Oatwell 燕麥粉22，站名自述代理銷售。"
+    },
+    {
+      "title": "康寶萊推出一系列為亞太區消費者度身訂造的新保健產品",
+      "url": "https://www.prnewswire.com/apac/zh/news-releases/-302015342.html",
+      "publisher": "PR Newswire",
+      "channel": "news",
+      "accessed": "2026-12-02",
+      "whatItContributes": "2023-12-14：台灣 Beta Heart／倍他營養燕麥飲含 Oatwell。這是成品採用。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-02",
+    "notes": "從 WholeFoods 的 SupplySide Global 2026 攤位預告看到 Givaudan 將展示 OatWell，再進到奇華頓與 Swedish Oat Fiber 頁、BELT 論文、仕琦目錄與康寶萊 2023 年成品稿。同一句裡的 Glucevia 是歐洲白蠟樹，平台列未確認，沒有收。Svetol 是綠咖啡，這次沒有併進燕麥這一筆。酵母來源的 β-葡聚醣已另有收錄。"
+  }
+}

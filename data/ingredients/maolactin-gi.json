@@ -1,0 +1,145 @@
+{
+  "id": "maolactin-gi",
+  "example": false,
+  "names": {
+    "commonZh": "牛初乳蛋白分餾物（腸道取向）",
+    "commonEn": "bovine colostrum bioactive protein fraction",
+    "trade": "MaolactinGI（Maolac 的商品名。同站另有 SuperColostrum、MaolactinFMR、SuperColoSKN，不是這支）",
+    "scientific": "不適用植物學名。來源是牛初乳。Nutrients 2026 寫以過濾與純化降低酪蛋白、脂質與低分子量成分，濃縮含免疫球蛋白、醣蛋白與其他結構蛋白的分餾物。不是牛乳乳鐵蛋白，也不是整包未分餾的初乳粉。"
+  },
+  "supply": {
+    "supplierName": "Maolac Ltd.",
+    "supplierCountry": "以色列（官網與 Ingredients Network 地址在 Tirat Carmel）",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 MaolactinGI 的台灣原料代理、經銷或成品採用",
+    "relationshipNote": "2026-12-02 以 MaolactinGI、Maolactin、Maolac、SuperColostrum、牛初乳蛋白、精準初乳，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各搜一輪，並打開 maolac.com 的 MaolactinGI 頁。沒有台灣公司頁寫這個商品名。Ingredients Network 寫銷售市場含亞洲，供貨地是德國與以色列，沒有點名台灣公司。akta.pro 寫北美由 Caldic 經銷，那不是台灣。查核日 2026-12-02。發布前用「Maolac 台灣」與「Maolactin 台灣」再搜一次，仍沒有原料頁。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "MaolactinGI 與 Maolactin 在原料、添加物都是 0 筆。牛初乳命中兩筆：id 17617 牛初乳，備註空白；id 17626 牛初乳免疫球蛋白，備註只寫由牛初乳所製取。論文寫這支是濃縮後的蛋白分餾，含免疫球蛋白等，不是整包初乳，也不是單一免疫球蛋白。兩筆都沒有未確認標記，但對不到其中一列，先待覆核。添加物沒有牛初乳。",
+    "lookupDate": "2026-12-02",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "MaolactinGI",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。Maolactin、Maolac、SuperColostrum 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "牛初乳",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "牛初乳；牛初乳免疫球蛋白",
+        "restrictionNote": "id 17617：外文名 Colostrum, Colostral milk。學名、部位、備註都空白。id 17626：外文名 Immunoglobulin。備註「由牛初乳所製取。」",
+        "unconfirmedSafety": false,
+        "note": "colostrum 只命中 id 17617。immunoglobulin 只命中 id 17626。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "牛初乳",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。colostrum、immunoglobulin、MaolactinGI 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "牛初乳",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程沒有牛初乳、免疫球蛋白或 MaolactinGI 的異動。資料時間戳 2026-12-02 06:14。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-02 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-12-02 06:14（Asia/Taipei）。id 17617 與 id 17626 的句子依助手資料。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "PR Newswire 2026-12-01：Maolac 寫高劑量 MaolactinGI 相對安慰劑改善整體消化症狀與消化相關生活品質，並寫 500 mg 有助維持腸道菌相豐富度。",
+      "Nutrients 2026-10-28：高劑量組第 8 週 GSRS 總分變化 −2.66±1.58，安慰劑 −1.17±3.58（p=0.044）。腹痛、消化不良、便秘的組間差有標出 p 值。GERD-Q 沒有顯著組間差。Chao1 豐富度的高劑量對安慰劑差異在校正後 p=0.0496；Shannon 指數在高劑量與安慰劑組內都上升。經費由 Maolac 贊助。利益衝突節寫作者宣告沒有利益衝突。"
+    ],
+    "suggestedDosage": "論文的高劑量是每日 500 mg、低劑量每日 250 mg，早餐前兩顆膠囊吃 8 週。官網首頁把這支的每日量寫成 330–620 mg。兩處不一致，都留下。",
+    "dosageNote": "500 mg 與 250 mg 是這篇試驗的劑量。330–620 mg 是官網句子，不是論文的分組。平台牛初乳兩筆都沒有寫每日毫克。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-02 以 Maolac、MaolactinGI、colostrum protein fraction 檢索，沒有打開受讓人為 Maolac 的專利公開文本。沒有公開號就不能標成已有專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Targeted Colostrum Bioactive Proteins Improve Gastrointestinal Symptoms and Modulate the Gut Microbiome",
+        "url": "https://doi.org/10.3390/nu18213561",
+        "note": "Rao 等，Nutrients 2026, 18(21):3561。隨機雙盲安慰劑對照，納入 90 人、分析 83 人。高劑量每日 500 mg、低劑量 250 mg，介入 8 週。作者單位是 RDC Clinical、特拉維夫大學、Shamir Medical Center 與中央昆士蘭大學。經費來源寫 Maolac。"
+      }
+    ],
+    "note": "已讀試驗食品、主要終點與菌相段落。低劑量多數沒有對安慰劑達到顯著。菌相的單屬變化論文寫成探索性。證據等級只標這篇人體試驗。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://maolac.com/wp-content/uploads/2026/04/GI-hero.jpg",
+      "localPath": "",
+      "caption": "Maolac 官網 MaolactinGI 頁的主視覺。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Maolac's Precision Colostrum Show Gut Benefits in Clinical Trial",
+      "url": "https://www.prnewswire.com/news-releases/maolacs-precision-colostrum-show-gut-benefits-in-clinical-trial-302953744.html",
+      "publisher": "PR Newswire",
+      "channel": "news",
+      "accessed": "2026-12-02",
+      "whatItContributes": "2026-12-01：500 mg 與 250 mg、83 人、症狀與菌相豐富度的公司說法，以及初乳取自小牛第一餐之後的剩餘初乳。"
+    },
+    {
+      "title": "Targeted Colostrum Bioactive Proteins Improve Gastrointestinal Symptoms and Modulate the Gut Microbiome",
+      "url": "https://www.mdpi.com/2072-6643/18/21/3561",
+      "publisher": "Nutrients",
+      "channel": "paper",
+      "accessed": "2026-12-02",
+      "whatItContributes": "分餾製程、GSRS 數字、GERD-Q 無顯著差、Chao1 與 Shannon 的差別，以及 Maolac 贊助。"
+    },
+    {
+      "title": "MaolactinGI",
+      "url": "https://maolac.com/maolactingi/",
+      "publisher": "Maolac",
+      "channel": "supplier_site",
+      "accessed": "2026-12-02",
+      "whatItContributes": "商品定位是初乳來源的腸道蛋白原料，以及頁面主視覺。"
+    },
+    {
+      "title": "Home",
+      "url": "https://maolac.com/",
+      "publisher": "Maolac",
+      "channel": "supplier_site",
+      "accessed": "2026-12-02",
+      "whatItContributes": "首頁把這支的每日量寫成 330–620 mg，並與 SuperColostrum 的 140 mg 分開。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-02",
+    "notes": "從 PR Newswire 2026-12-01 的試驗稿進到 Nutrients 論文與 maolac.com。SuperColostrum、MaolactinFMR、SuperColoSKN 是同公司的其他規格，沒有併進來。乳鐵蛋白已另有收錄。"
+  }
+}

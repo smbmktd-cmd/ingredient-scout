@@ -1,0 +1,137 @@
+{
+  "id": "ascomya-pk88",
+  "example": false,
+  "names": {
+    "commonZh": "克魯維畢赤酵母 PK88（真菌益生菌）",
+    "commonEn": "Pichia kluyveri PK88",
+    "trade": "Ascomya PK88（Biohm Technologies 的商品名。平台名 Ascomya，菌株名 PK88）",
+    "scientific": "Pichia kluyveri，菌株 PK88。不是圓酵母那一列的 Pichia jadinii，也不是基因改造畢赤酵母 Pichia pastoris，更不是啤酒酵母 Saccharomyces cerevisiae。"
+  },
+  "supply": {
+    "supplierName": "Biohm Technologies",
+    "supplierCountry": "這次打開的產品頁、公司新聞與 Nutraceuticals World 稿沒有寫總部國家",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 PK88 的台灣原料代理、經銷或成品採用",
+    "relationshipNote": "2026-12-02 以 PK88、Ascomya、Pichia kluyveri、克魯維畢赤酵母、Biohm，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各搜一輪，並打開 biohmtechnologies.com 的 PK88 頁。沒有台灣公司頁寫這個商品名或菌株。克魯維畢赤酵母的中文文獻是葡萄酒酵母，不是保健原料代理。查核日 2026-12-02。發布前用「Ascomya 台灣」與「PK88 益生菌 台灣」再搜一次，仍沒有原料頁。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "PK88、Ascomya、Pichia kluyveri、克魯維畢赤酵母在原料與添加物都是 0 筆。Pichia 會命中圓酵母（id 17538，學名含 Pichia jadinii）與只供克弗爾發酵的 Pichia fermentans（id 17594），以及 Pichia pastoris 生產的小孢子靈芝類球蛋白（id 17720）。都不是這株。這次沒查到，不是准用，也不是禁用。",
+    "lookupDate": "2026-12-02",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Pichia kluyveri",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "學名 0 筆。PK88、Ascomya、克魯維畢赤酵母同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Pichia",
+        "category": "",
+        "resultCount": 3,
+        "matchedName": "圓酵母；酵母菌；小孢子靈芝類球蛋白濃縮液",
+        "restrictionNote": "id 17538：Candida utilis、Cyberlindnera jadinii、Pichia jadinii，部位菌體，可供食品原料或加工使用。id 17594：Pichia fermentans，得供克弗爾發酵加工。id 17720：基因改造畢赤酵母 Pichia pastoris Ey72 生產的小孢子靈芝類球蛋白濃縮液，須符合 111 年 2 月 16 日公告。",
+        "unconfirmedSafety": false,
+        "note": "三筆都沒有寫 kluyveri 或 PK88。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Pichia",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。kluyveri、PK88、畢赤同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "kluyveri",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程沒有 kluyveri、PK88 或 Ascomya 的異動。資料時間戳 2026-12-02 06:14。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-02 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-12-02 06:14。上述 0 筆與 id 17538、17594、17720 依助手資料。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Biohm 產品頁：PK88 的細胞壁有 β-葡聚醣，並寫菌株可產生 GABA、B 群維生素與亞精胺，以及抗氧化系統。同頁註 1 寫這些是內部資料，論文尚在準備。人體試驗寫成進行中。",
+      "Nutraceuticals World 2026-11-03：臨床前研究顯示可產生 GABA、B 群維生素與亞精胺。稿上沒有試驗編號或論文連結。"
+    ],
+    "suggestedDosage": "產品頁寫建議量 1 億 CFU，適用膠囊、錠劑與粉末。頁面沒有寫這是每日一次或分次。",
+    "dosageNote": "1 億 CFU 是供應商建議。沒有已發表的人體劑量。平台沒有這株的菌數上限。品質欄寫 GRAS status，沒有通知編號，不能看成 FDA 無異議函。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-02 以 PK88、Ascomya、Pichia kluyveri、Biohm Technologies 檢索，沒有打開寫明這株的專利公開文本。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "產品頁把 GABA、B 群與亞精胺寫成內部資料，並註明論文準備中。這次沒有可引用的公開論文，證據等級先留空。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://biohmtechnologies.com/wp-content/uploads/2026/11/BT_Ascomya-PK88-1200x628-1.png",
+      "localPath": "",
+      "caption": "Biohm 新聞頁的 Ascomya PK88 品牌圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biohm Technologies Launches Ascomya Fungal Probiotic Platform",
+      "url": "https://www.nutraceuticalsworld.com/breaking-news/biohm-technologies-launches-ascomya-fungal-probiotic-platform/",
+      "publisher": "Nutraceuticals World",
+      "channel": "news",
+      "accessed": "2026-12-02",
+      "whatItContributes": "2026-11-03：SupplySide Global 推出 Ascomya，第一支是 Pichia kluyveri PK88，以及臨床前代謝物的範圍。"
+    },
+    {
+      "title": "Biohm Technologies Launches Ascomya Fungal Probiotic Platform at SupplySide Global 2026",
+      "url": "https://biohmtechnologies.com/articles/news/biohm-technologies-launches-ascomya-fungal-probiotic-platform-at-supplyside-global-2026/",
+      "publisher": "Biohm Technologies",
+      "channel": "supplier_site",
+      "accessed": "2026-12-02",
+      "whatItContributes": "公司新聞把展會、Ingredient Idol 決賽與菌株學名寫在一起，並提供品牌圖。"
+    },
+    {
+      "title": "Ascomya PK88",
+      "url": "https://biohmtechnologies.com/ascomya-pk88/",
+      "publisher": "Biohm Technologies",
+      "channel": "supplier_site",
+      "accessed": "2026-12-02",
+      "whatItContributes": "1 億 CFU、膠囊錠劑粉末，以及臨床前資料是內部手稿的註腳。"
+    },
+    {
+      "title": "Biohm Technologies launches Ascomya fungal probiotic platform with first ingredient PK88",
+      "url": "https://nutraceuticalbusinessreview.com/biohm-technologies-launches-ascomya-fungal-probiotic-platform-pk88",
+      "publisher": "Nutraceutical Business Review",
+      "channel": "news",
+      "accessed": "2026-12-02",
+      "whatItContributes": "2026-11-04 的另一則發布，重述展會與 PK88 是平台第一支原料。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-02",
+    "notes": "從 Nutraceuticals World 2026-11-03 的發布稿進到公司新聞、產品頁與 Nutraceutical Business Review。圓酵母與啤酒酵母發酵物已另有收錄，沒有併進來。"
+  }
+}

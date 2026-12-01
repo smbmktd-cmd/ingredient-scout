@@ -1,0 +1,163 @@
+{
+  "id": "bloomease",
+  "example": false,
+  "names": {
+    "commonZh": "西洋耆草花萃取與海洋來源鎂",
+    "commonEn": "yarrow flower extract with marine magnesium",
+    "trade": "BloomEase（Nexira 的商品名）",
+    "scientific": "Achillea millefolium（Nexira 寫 white yarrow 的花萃取）。搭配海洋來源鎂，這次打開的頁面沒有寫鎂的鹽型。不是晒亞生醫頁上的西洋耆草萃取液。"
+  },
+  "supply": {
+    "supplierName": "Nexira",
+    "supplierCountry": "法國",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 BloomEase 的台灣原料代理或經銷。GiWan 有介紹貼文；晒亞生醫販售的是另一支西洋耆草萃取",
+    "relationshipNote": "2026-12-02 以 BloomEase、Nexira、西洋耆草、西洋蓍草、Achillea millefolium、yarrow，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各搜一輪。已打開登盛企業的 Nexira 頁，列出的是 NeOpuntia、CactiNea、Serenzo、enoSTIM，沒有 BloomEase。已打開漢馨科技的 Nexira 供應商頁，列出 Carolean、Exocyan、瓜拿納與西印度櫻桃，沒有 BloomEase。GiWan 2026-11-11 的 LinkedIn 貼文介紹 BloomEase，並自述為品牌連結國際原料；giwan.com.tw 的原料下載清單沒有 BloomEase 或 Nexira，不能升格成代理。晒亞生醫商品頁賣西洋耆草萃取液，good-sa.com.tw 的原料表有西洋耆草萃取物且傳真與晒亞相同，兩頁都沒有 BloomEase，只記同植物的其他萃取。查核日 2026-12-02。發布前用「BloomEase 台灣」再搜一次，仍沒有寫明這個商品名的代理頁。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "BloomEase 與 yarrow 在原料、添加物都是 0 筆。西洋耆草與 Achillea millefolium 命中 id 16651，外文名 Milfoil、Mehajiki，學名含 Achillea moschata，部位全草，次分類是茶包、膳食調理包或萃取後作為原料，備註空白，沒有未確認標記。產品另含海洋來源鎂，頁面沒有寫鹽型；添加物「鎂」有 26 筆，不能指定一筆。原料與未指明的鎂鹽都沾到，先待覆核。",
+    "lookupDate": "2026-12-02",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "BloomEase",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。yarrow 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "西洋耆草",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "西洋耆草",
+        "restrictionNote": "id 16651：學名 Achillea millefolium L., Achillea moschata Jacquin。部位全草。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "Achillea 與 millefolium 同樣只命中這一筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "西洋耆草",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。Achillea、yarrow、BloomEase 同樣 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "鎂",
+        "category": "",
+        "resultCount": 26,
+        "matchedName": "",
+        "restrictionNote": "26 筆是各種鎂鹽。原料另有鎂酵母（id 17529），學名 Saccharomyces cerevisiae，鎂每日最高 600 mg，不是海洋來源鎂。",
+        "unconfirmedSafety": false,
+        "note": "Nexira 只寫 marine magnesium 或 marine-sourced magnesium，沒有寫氧化鎂、甘胺酸鎂或其他鹽名，所以不指定其中一筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "耆草",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程沒有耆草、Achillea 或 BloomEase 的異動。資料時間戳 2026-12-02 06:14。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-02 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得該筆詳細 HTML。同日搜尋摘要仍可看到原料平台列出西洋耆草、全草、Achillea millefolium 與 Achillea moschata。id 16651 的欄位依查詢助手，時間戳 2026-12-02 06:14。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Nexira 2026-09-30 的 SupplySide 預告：167 名女性、每日 520 mg，相對安慰劑較快減輕經期不適，並寫生活品質與經前症狀嚴重度有改善。試驗尚未在這頁給出論文連結。",
+      "NutraIngredients 2026-05-13 引述 Nexira：同一未發表試驗，痛感相對安慰劑下降、乳房脹痛最多減少 50%、情緒與睡眠項目有改善、兩週期後不適對生活品質的影響改善 52%。Nutrition Insight 2026-05-22 把人數寫成 168。167 與 168 都留下。"
+    ],
+    "suggestedDosage": "Nexira 的展前頁與 NutraIngredients 都寫每日一次 520 mg。品牌頁只寫低建議量，沒有再寫毫克。Nutrition Insight 另寫前兩到三個週期連續使用，其後可改為經前 7 天加經期前 2 到 3 天、共約 10 天。",
+    "dosageNote": "520 mg 是供應商對未發表試驗的說法，不是已刊出論文的劑量。頁面沒有把 520 mg 拆成耆草與鎂各多少。歐盟鎂宣稱被公司用來說明劑量夠用，沒有抄出鎂的毫克數。平台西洋耆草沒有每日上限。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "這次打開的 Nexira 頁與新聞沒有專利號。Nutrition Insight 寫耆草有一項尚待核准的宣稱，那是歐盟宣稱，不是專利。沒有公開號就不能標成已有專利。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "167 或 168 人的對照試驗在公司與新聞頁都寫尚未發表。沒有論文連結，證據等級先留空。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://www.nexira.com/wp-content/uploads/2026/04/bloomease1.png",
+      "localPath": "",
+      "caption": "Nexira BloomEase 品牌頁的產品圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nexira at SupplySide Global 2026",
+      "url": "https://www.nexira.com/nexira-brings-new-science-backed-solutions-to-supplyside-global-2026/",
+      "publisher": "Nexira",
+      "channel": "exhibition",
+      "accessed": "2026-12-02",
+      "whatItContributes": "2026-09-30：展會預告，花萃取加海洋來源鎂、167 人、每日 520 mg，以及 NIE Awards 2026 條件類獎。"
+    },
+    {
+      "title": "SupplySide Global 2026: Nexira spotlights women’s health, sports performance & GLP-1 nutrition",
+      "url": "https://www.nutritioninsight.com/video/supplyside-2026-nexira-bloomease-vinitrox.html",
+      "publisher": "Nutrition Insight",
+      "channel": "exhibition",
+      "accessed": "2026-12-02",
+      "whatItContributes": "2026-11-05：展場訪談，167 名女性、四個經期，並把 ViNitrox 與阿拉伯膠分開。"
+    },
+    {
+      "title": "Nexira launches PMS ingredient for menstrual pain and mood",
+      "url": "https://www.nutraingredients.com/Article/2026/05/13/nexira-launches-pms-ingredient-for-menstrual-pain-and-mood/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-02",
+      "whatItContributes": "2026-05-13：Vitafoods Europe 首度對客戶展示、520 mg，以及未發表試驗的百分比說法。"
+    },
+    {
+      "title": "BloomEase",
+      "url": "https://www.nexira.com/brand/bloomease/",
+      "publisher": "Nexira",
+      "channel": "supplier_site",
+      "accessed": "2026-12-02",
+      "whatItContributes": "品牌頁的組成、167 人與三項公司摘要，以及產品圖。"
+    },
+    {
+      "title": "Nexira introduces BloomEase to reduce menstrual discomfort and fatigue",
+      "url": "https://www.nutritioninsight.com/news/nexira-womens-health-menstruation-pain-discomfort.html",
+      "publisher": "Nutrition Insight",
+      "channel": "news",
+      "accessed": "2026-12-02",
+      "whatItContributes": "2026-05-22：人數寫成 168，並寫後續可改為約 10 天的用法。"
+    },
+    {
+      "title": "GiWan Ltd. company posts",
+      "url": "https://www.linkedin.com/company/giwan",
+      "publisher": "GiWan",
+      "channel": "other",
+      "accessed": "2026-12-02",
+      "whatItContributes": "2026-11-11 貼文介紹 BloomEase。官網清單沒有這支，不當成代理契約。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-02",
+    "notes": "從 Nexira 的 SupplySide Global 2026 預告與 Nutrition Insight 展場影片進到品牌頁、5 月新聞，再核對登盛、漢馨、GiWan 與晒亞。ViNitrox 是同一攤的另一支，葡萄與蘋果已有收錄，沒有併進來。阿拉伯膠已另有收錄。"
+  }
+}

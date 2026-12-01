@@ -1,0 +1,178 @@
+{
+  "id": "carnosyn-4x",
+  "example": false,
+  "names": {
+    "commonZh": "β-丙胺酸（高生物利用度規格）",
+    "commonEn": "beta-alanine",
+    "trade": "CarnoSyn 4X（Natural Alternatives International 的商品名。速釋 CarnoSyn、緩釋 SR CarnoSyn、TriBsyn 是同公司的其他規格）",
+    "scientific": "不適用植物學名。化合物是 β-丙胺酸（beta-alanine，3-aminopropanoic acid）。不是添加物 L-丙胺酸，也不是肌肽。肌肽是 β-丙胺酸與組胺酸組成的二肽。"
+  },
+  "supply": {
+    "supplierName": "Natural Alternatives International（CarnoSyn Brands）",
+    "supplierCountry": "美國（2026-04-20 發布稿的發稿地是加州 Carlsbad。專利受讓人地址寫 San Marcos）",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 CarnoSyn 或 CarnoSyn 4X 的台灣原料代理、經銷或成品採用",
+    "relationshipNote": "2026-12-02 以 CarnoSyn、CarnoSyn 4X、TriBsyn、beta-alanine、β-丙胺酸、貝他丙胺酸，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各搜一輪，並打開 carnosyn.com 的常見問答。問答寫除日本由清水化學經銷外，其餘國家由 NAI 自己經銷。沒有台灣公司頁寫 CarnoSyn 或 4X。iHealthy 與健身運動協會的文章談的是 β-丙胺酸這個成分，沒有這個商品名。查核日 2026-12-02。發布前用「CarnoSyn 台灣」與「β-丙胺酸 代理」再搜一次，仍沒有寫明 4X 的台灣原料頁。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "CarnoSyn、beta-alanine、β-丙胺酸在原料與添加物都是 0 筆。添加物「丙胺酸」命中的是 L-丙胺酸（id 283）與 L-苯丙胺酸（id 220），外文名是 L-Alanine 與 L-Phenylalanine，不是 β-丙胺酸。這次沒查到，不是准用，也不是禁用。",
+    "lookupDate": "2026-12-02",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "beta-alanine",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "英文 0 筆。CarnoSyn、β-丙胺酸、貝他丙胺酸同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "丙胺酸",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "原料 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "丙胺酸",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "L-苯丙胺酸；L-丙胺酸",
+        "restrictionNote": "id 220：L-Phenylalanine。id 283：L-Alanine。兩筆都是營養添加劑，限於補充食品中不足之營養素時使用，可於各類食品視需要使用。",
+        "unconfirmedSafety": false,
+        "note": "beta-alanine 與 β-丙胺酸在添加物是 0 筆。L-丙胺酸不是 β-丙胺酸。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "beta-alanine",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 CarnoSyn 在添加物同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "丙胺酸",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程沒有丙胺酸、beta-alanine 或 CarnoSyn 的異動。資料時間戳 2026-12-02 06:14。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-02 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-12-02 06:14。L-丙胺酸與 L-苯丙胺酸的句子依助手資料。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "CarnoSyn 4X 產品頁：寫生物利用度超過傳統 β-丙胺酸的 4 倍，並寫在有效劑量下不再出現感覺異常。頁面把機轉寫成 Hydro Oleo 的雙重吸收。沒有附這項比較的論文連結。",
+      "常見問答：速釋與緩釋的建議是每日 3.2–6.4 g、至少 28 天，用來提高肌肉肌肽。這句寫的是 CarnoSyn 或 SR CarnoSyn，不是 4X 的毫克數。問答另寫 CarnoSyn 有 NDI 狀態，並把 NDI 說成 FDA approval。那是問答用詞，不是這次另查到的無異議函。",
+      "del Favero 等 2012：60–80 歲成人，緩釋 Carnosyn 每日 3.2 g、12 週。摘要的分組是 12 人對安慰劑 6 人。腓腸肌肌肽較安慰劑增加。這是緩釋錠，不是 4X。"
+    ],
+    "suggestedDosage": "4X 產品頁只寫可以用較低劑量，沒有寫毫克。速釋與緩釋的常見問答寫每日 3.2–6.4 g、至少 28 天。TriBsyn 的問答另寫每日兩次 386 mg 粉（其中 β-丙胺酸 270 mg），那是另一支。",
+    "dosageNote": "3.2–6.4 g 是速釋與緩釋 CarnoSyn 的供應商建議，也是 del Favero 論文裡緩釋錠的每日 3.2 g。不能把這兩個數字直接寫成 4X 的建議量。平台沒有 β-丙胺酸的毫克上限。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US8329207B2 Compositions and methods for the sustained release of beta-alanine",
+        "url": "https://patents.google.com/patent/US8329207B2/en",
+        "note": "2012-12-11 核准，受讓人 Natural Alternatives International。請求項寫緩釋的游離 β-丙胺酸。商標與專利頁把 8329207 列在 CarnoSyn 組合裡，並把 4X 與 TriBsyn 寫成 patent-pending。讀取日 2026-12-02。"
+      }
+    ],
+    "note": "已核准的這件是緩釋劑型，不是 4X 頁面寫的 Hydro Oleo。4X 頁與商標頁寫專利申請中，列出的申請號這次沒有打開對應的公開文本，所以不把 4X 本身寫成已核准。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Beta-alanine (Carnosyn) supplementation in elderly subjects (60–80 years)",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3374124/",
+        "note": "del Favero 等，Amino Acids 2012。每日 3.2 g 緩釋 Carnosyn 錠，12 週。供應商寫 Natural Alternatives International。肌肽與竭盡時間相對安慰劑增加。這不是 4X。"
+      }
+    ],
+    "note": "4X 頁寫有臨床比較，但沒有論文連結，這次沒有把那句標成 4X 的臨床文獻。證據等級標的是上面這篇緩釋 CarnoSyn 的人體試驗。公司說的 55 篇沒有逐篇打開。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.carnosyn.com/wp-content/uploads/2026/04/CarnoSyn-4X-Paresthesia-Elimination-Graph-4.15.26-v4.png",
+      "localPath": "",
+      "caption": "CarnoSyn 4X 官網的感覺異常比較圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NutraCast: Tingling-free beta-alanine opens up new opportunities in active nutrition",
+      "url": "https://www.nutraingredients.com/Article/2026/05/29/nutracast-itch-free-beta-alanine-opens-new-opportunities-in-active-nutrition/",
+      "publisher": "NutraIngredients",
+      "channel": "industry_report",
+      "accessed": "2026-12-02",
+      "whatItContributes": "2026-05-29：產業訪談，4X 用 Hydro Oleo、主打沒有麻感，以及從運動前補充擴到日常與女性使用者的說法。"
+    },
+    {
+      "title": "2026 SupplySide Global Preview",
+      "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+      "publisher": "WholeFoods Magazine",
+      "channel": "exhibition",
+      "accessed": "2026-12-02",
+      "whatItContributes": "攤位 4065 同時展示 CarnoSyn 4X 與 TriBsyn，並寫較低有效劑量、沒有感覺異常。沒有寫毫克。"
+    },
+    {
+      "title": "CarnoSyn 4X",
+      "url": "https://www.carnosyn.com/carnosyn-4x/",
+      "publisher": "CarnoSyn",
+      "channel": "supplier_site",
+      "accessed": "2026-12-02",
+      "whatItContributes": "超過 4 倍生物利用度、Hydro Oleo，以及官網比較圖。沒有毫克數。"
+    },
+    {
+      "title": "CarnoSyn FAQs",
+      "url": "https://www.carnosyn.com/faqs/",
+      "publisher": "CarnoSyn",
+      "channel": "supplier_site",
+      "accessed": "2026-12-02",
+      "whatItContributes": "3.2–6.4 g 是速釋與緩釋的建議、日本以外由 NAI 經銷，以及 TriBsyn 的 386 mg 是另一支。"
+    },
+    {
+      "title": "US8329207B2",
+      "url": "https://patents.google.com/patent/US8329207B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-02",
+      "whatItContributes": "緩釋 β-丙胺酸的已核准專利，受讓人是 NAI。"
+    },
+    {
+      "title": "Beta-alanine (Carnosyn) supplementation in elderly subjects",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3374124/",
+      "publisher": "Amino Acids",
+      "channel": "paper",
+      "accessed": "2026-12-02",
+      "whatItContributes": "緩釋 Carnosyn 每日 3.2 g、12 週的人體資料。不是 4X。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-02",
+    "notes": "從 NutraIngredients 2026-05-29 的產業訪談進到 4X 產品頁、常見問答、SupplySide 攤位預告、US8329207B2 與 2012 年緩釋試驗。TriBsyn 的 386 mg 沒有併成 4X 的劑量。L-丙胺酸與肌肽都不是這支。"
+  }
+}

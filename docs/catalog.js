@@ -7,6 +7,825 @@ window.INGREDIENT_CATALOG = {
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-02",
+      "example": false,
+      "notes": "正式五筆。主管道：MaolactinGI、Ascomya PK88 為新聞；BloomEase、OatWell 為展覽；CarnoSyn 4X 為產業報導。未收未確認安全性項目：歐洲白蠟樹（Glucevia 的植物，Fraxinus excelsior，id 16159）、松葉菊（Zembrin 的植物，Sceletium tortuosum，id 16332）、鋸棕櫚果實（VeriPalmetto，Serenoa repens，id 16336）、嗜粘蛋白阿克曼菌（AKKBG-001，Akkermansia muciniphila，id 16441）、印度小檗（Novaberin 的成分，Berberis aristata，id 16080）。Pichia kluyveri 不是圓酵母的 Pichia jadinii，也不是畢赤酵母 Pichia pastoris。OatWell 對穀物 β-聚葡萄糖，不是酵母那一筆，也不是綠燕麥或燕麥殼。β-丙胺酸不是 L-丙胺酸。西洋耆草的其他萃取不是 BloomEase。初乳蛋白分餾不是乳鐵蛋白。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 PR Newswire 2026-12-01 的試驗稿進到 Nutrients 論文與 maolac.com。SuperColostrum、MaolactinFMR、SuperColoSKN 是同公司的其他規格，沒有併進來。乳鐵蛋白已另有收錄。",
+            "scoutDate": "2026-12-02"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "PR Newswire 2026-12-01：Maolac 寫高劑量 MaolactinGI 相對安慰劑改善整體消化症狀與消化相關生活品質，並寫 500 mg 有助維持腸道菌相豐富度。",
+              "Nutrients 2026-10-28：高劑量組第 8 週 GSRS 總分變化 −2.66±1.58，安慰劑 −1.17±3.58（p=0.044）。腹痛、消化不良、便秘的組間差有標出 p 值。GERD-Q 沒有顯著組間差。Chao1 豐富度的高劑量對安慰劑差異在校正後 p=0.0496；Shannon 指數在高劑量與安慰劑組內都上升。經費由 Maolac 贊助。利益衝突節寫作者宣告沒有利益衝突。"
+            ],
+            "dosageNote": "500 mg 與 250 mg 是這篇試驗的劑量。330–620 mg 是官網句子，不是論文的分組。平台牛初乳兩筆都沒有寫每日毫克。",
+            "suggestedDosage": "論文的高劑量是每日 500 mg、低劑量每日 250 mg，早餐前兩顆膠囊吃 8 週。官網首頁把這支的每日量寫成 330–620 mg。兩處不一致，都留下。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "maolactin-gi",
+          "images": [
+            {
+              "caption": "Maolac 官網 MaolactinGI 頁的主視覺。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://maolac.com/wp-content/uploads/2026/04/GI-hero.jpg"
+            }
+          ],
+          "literature": {
+            "note": "已讀試驗食品、主要終點與菌相段落。低劑量多數沒有對安慰劑達到顯著。菌相的單屬變化論文寫成探索性。證據等級只標這篇人體試驗。",
+            "refs": [
+              {
+                "note": "Rao 等，Nutrients 2026, 18(21):3561。隨機雙盲安慰劑對照，納入 90 人、分析 83 人。高劑量每日 500 mg、低劑量 250 mg，介入 8 週。作者單位是 RDC Clinical、特拉維夫大學、Shamir Medical Center 與中央昆士蘭大學。經費來源寫 Maolac。",
+                "title": "Targeted Colostrum Bioactive Proteins Improve Gastrointestinal Symptoms and Modulate the Gut Microbiome",
+                "url": "https://doi.org/10.3390/nu18213561"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "bovine colostrum bioactive protein fraction",
+            "commonZh": "牛初乳蛋白分餾物（腸道取向）",
+            "scientific": "不適用植物學名。來源是牛初乳。Nutrients 2026 寫以過濾與純化降低酪蛋白、脂質與低分子量成分，濃縮含免疫球蛋白、醣蛋白與其他結構蛋白的分餾物。不是牛乳乳鐵蛋白，也不是整包未分餾的初乳粉。",
+            "trade": "MaolactinGI（Maolac 的商品名。同站另有 SuperColostrum、MaolactinFMR、SuperColoSKN，不是這支）"
+          },
+          "patent": {
+            "note": "2026-12-02 以 Maolac、MaolactinGI、colostrum protein fraction 檢索，沒有打開受讓人為 Maolac 的專利公開文本。沒有公開號就不能標成已有專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-02",
+              "channel": "news",
+              "publisher": "PR Newswire",
+              "title": "Maolac's Precision Colostrum Show Gut Benefits in Clinical Trial",
+              "url": "https://www.prnewswire.com/news-releases/maolacs-precision-colostrum-show-gut-benefits-in-clinical-trial-302953744.html",
+              "whatItContributes": "2026-12-01：500 mg 與 250 mg、83 人、症狀與菌相豐富度的公司說法，以及初乳取自小牛第一餐之後的剩餘初乳。"
+            },
+            {
+              "accessed": "2026-12-02",
+              "channel": "paper",
+              "publisher": "Nutrients",
+              "title": "Targeted Colostrum Bioactive Proteins Improve Gastrointestinal Symptoms and Modulate the Gut Microbiome",
+              "url": "https://www.mdpi.com/2072-6643/18/21/3561",
+              "whatItContributes": "分餾製程、GSRS 數字、GERD-Q 無顯著差、Chao1 與 Shannon 的差別，以及 Maolac 贊助。"
+            },
+            {
+              "accessed": "2026-12-02",
+              "channel": "supplier_site",
+              "publisher": "Maolac",
+              "title": "MaolactinGI",
+              "url": "https://maolac.com/maolactingi/",
+              "whatItContributes": "商品定位是初乳來源的腸道蛋白原料，以及頁面主視覺。"
+            },
+            {
+              "accessed": "2026-12-02",
+              "channel": "supplier_site",
+              "publisher": "Maolac",
+              "title": "Home",
+              "url": "https://maolac.com/",
+              "whatItContributes": "首頁把這支的每日量寫成 330–620 mg，並與 SuperColostrum 的 140 mg 分開。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-02 以 MaolactinGI、Maolactin、Maolac、SuperColostrum、牛初乳蛋白、精準初乳，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各搜一輪，並打開 maolac.com 的 MaolactinGI 頁。沒有台灣公司頁寫這個商品名。Ingredients Network 寫銷售市場含亞洲，供貨地是德國與以色列，沒有點名台灣公司。akta.pro 寫北美由 Caldic 經銷，那不是台灣。查核日 2026-12-02。發布前用「Maolac 台灣」與「Maolactin 台灣」再搜一次，仍沒有原料頁。",
+            "supplierCountry": "以色列（官網與 Ingredients Network 地址在 Tirat Carmel）",
+            "supplierName": "Maolac Ltd.",
+            "taiwanPartyName": "本次查無 MaolactinGI 的台灣原料代理、經銷或成品採用"
+          },
+          "tfda": {
+            "evidenceNotes": "MaolactinGI 與 Maolactin 在原料、添加物都是 0 筆。牛初乳命中兩筆：id 17617 牛初乳，備註空白；id 17626 牛初乳免疫球蛋白，備註只寫由牛初乳所製取。論文寫這支是濃縮後的蛋白分餾，含免疫球蛋白等，不是整包初乳，也不是單一免疫球蛋白。兩筆都沒有未確認標記，但對不到其中一列，先待覆核。添加物沒有牛初乳。",
+            "lookupDate": "2026-12-02",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-02 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-12-02 06:14（Asia/Taipei）。id 17617 與 id 17626 的句子依助手資料。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "MaolactinGI",
+                "matchedName": "",
+                "note": "商品名 0 筆。Maolactin、Maolac、SuperColostrum 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "牛初乳",
+                "matchedName": "牛初乳；牛初乳免疫球蛋白",
+                "note": "colostrum 只命中 id 17617。immunoglobulin 只命中 id 17626。",
+                "restrictionNote": "id 17617：外文名 Colostrum, Colostral milk。學名、部位、備註都空白。id 17626：外文名 Immunoglobulin。備註「由牛初乳所製取。」",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "牛初乳",
+                "matchedName": "",
+                "note": "添加物 0 筆。colostrum、immunoglobulin、MaolactinGI 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "牛初乳",
+                "matchedName": "",
+                "note": "助手更新歷程沒有牛初乳、免疫球蛋白或 MaolactinGI 的異動。資料時間戳 2026-12-02 06:14。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 Nutraceuticals World 2026-11-03 的發布稿進到公司新聞、產品頁與 Nutraceutical Business Review。圓酵母與啤酒酵母發酵物已另有收錄，沒有併進來。",
+            "scoutDate": "2026-12-02"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Biohm 產品頁：PK88 的細胞壁有 β-葡聚醣，並寫菌株可產生 GABA、B 群維生素與亞精胺，以及抗氧化系統。同頁註 1 寫這些是內部資料，論文尚在準備。人體試驗寫成進行中。",
+              "Nutraceuticals World 2026-11-03：臨床前研究顯示可產生 GABA、B 群維生素與亞精胺。稿上沒有試驗編號或論文連結。"
+            ],
+            "dosageNote": "1 億 CFU 是供應商建議。沒有已發表的人體劑量。平台沒有這株的菌數上限。品質欄寫 GRAS status，沒有通知編號，不能看成 FDA 無異議函。",
+            "suggestedDosage": "產品頁寫建議量 1 億 CFU，適用膠囊、錠劑與粉末。頁面沒有寫這是每日一次或分次。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "ascomya-pk88",
+          "images": [
+            {
+              "caption": "Biohm 新聞頁的 Ascomya PK88 品牌圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://biohmtechnologies.com/wp-content/uploads/2026/11/BT_Ascomya-PK88-1200x628-1.png"
+            }
+          ],
+          "literature": {
+            "note": "產品頁把 GABA、B 群與亞精胺寫成內部資料，並註明論文準備中。這次沒有可引用的公開論文，證據等級先留空。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "Pichia kluyveri PK88",
+            "commonZh": "克魯維畢赤酵母 PK88（真菌益生菌）",
+            "scientific": "Pichia kluyveri，菌株 PK88。不是圓酵母那一列的 Pichia jadinii，也不是基因改造畢赤酵母 Pichia pastoris，更不是啤酒酵母 Saccharomyces cerevisiae。",
+            "trade": "Ascomya PK88（Biohm Technologies 的商品名。平台名 Ascomya，菌株名 PK88）"
+          },
+          "patent": {
+            "note": "2026-12-02 以 PK88、Ascomya、Pichia kluyveri、Biohm Technologies 檢索，沒有打開寫明這株的專利公開文本。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-02",
+              "channel": "news",
+              "publisher": "Nutraceuticals World",
+              "title": "Biohm Technologies Launches Ascomya Fungal Probiotic Platform",
+              "url": "https://www.nutraceuticalsworld.com/breaking-news/biohm-technologies-launches-ascomya-fungal-probiotic-platform/",
+              "whatItContributes": "2026-11-03：SupplySide Global 推出 Ascomya，第一支是 Pichia kluyveri PK88，以及臨床前代謝物的範圍。"
+            },
+            {
+              "accessed": "2026-12-02",
+              "channel": "supplier_site",
+              "publisher": "Biohm Technologies",
+              "title": "Biohm Technologies Launches Ascomya Fungal Probiotic Platform at SupplySide Global 2026",
+              "url": "https://biohmtechnologies.com/articles/news/biohm-technologies-launches-ascomya-fungal-probiotic-platform-at-supplyside-global-2026/",
+              "whatItContributes": "公司新聞把展會、Ingredient Idol 決賽與菌株學名寫在一起，並提供品牌圖。"
+            },
+            {
+              "accessed": "2026-12-02",
+              "channel": "supplier_site",
+              "publisher": "Biohm Technologies",
+              "title": "Ascomya PK88",
+              "url": "https://biohmtechnologies.com/ascomya-pk88/",
+              "whatItContributes": "1 億 CFU、膠囊錠劑粉末，以及臨床前資料是內部手稿的註腳。"
+            },
+            {
+              "accessed": "2026-12-02",
+              "channel": "news",
+              "publisher": "Nutraceutical Business Review",
+              "title": "Biohm Technologies launches Ascomya fungal probiotic platform with first ingredient PK88",
+              "url": "https://nutraceuticalbusinessreview.com/biohm-technologies-launches-ascomya-fungal-probiotic-platform-pk88",
+              "whatItContributes": "2026-11-04 的另一則發布，重述展會與 PK88 是平台第一支原料。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-02 以 PK88、Ascomya、Pichia kluyveri、克魯維畢赤酵母、Biohm，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各搜一輪，並打開 biohmtechnologies.com 的 PK88 頁。沒有台灣公司頁寫這個商品名或菌株。克魯維畢赤酵母的中文文獻是葡萄酒酵母，不是保健原料代理。查核日 2026-12-02。發布前用「Ascomya 台灣」與「PK88 益生菌 台灣」再搜一次，仍沒有原料頁。",
+            "supplierCountry": "這次打開的產品頁、公司新聞與 Nutraceuticals World 稿沒有寫總部國家",
+            "supplierName": "Biohm Technologies",
+            "taiwanPartyName": "本次查無 PK88 的台灣原料代理、經銷或成品採用"
+          },
+          "tfda": {
+            "evidenceNotes": "PK88、Ascomya、Pichia kluyveri、克魯維畢赤酵母在原料與添加物都是 0 筆。Pichia 會命中圓酵母（id 17538，學名含 Pichia jadinii）與只供克弗爾發酵的 Pichia fermentans（id 17594），以及 Pichia pastoris 生產的小孢子靈芝類球蛋白（id 17720）。都不是這株。這次沒查到，不是准用，也不是禁用。",
+            "lookupDate": "2026-12-02",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-02 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-12-02 06:14。上述 0 筆與 id 17538、17594、17720 依助手資料。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Pichia kluyveri",
+                "matchedName": "",
+                "note": "學名 0 筆。PK88、Ascomya、克魯維畢赤酵母同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Pichia",
+                "matchedName": "圓酵母；酵母菌；小孢子靈芝類球蛋白濃縮液",
+                "note": "三筆都沒有寫 kluyveri 或 PK88。",
+                "restrictionNote": "id 17538：Candida utilis、Cyberlindnera jadinii、Pichia jadinii，部位菌體，可供食品原料或加工使用。id 17594：Pichia fermentans，得供克弗爾發酵加工。id 17720：基因改造畢赤酵母 Pichia pastoris Ey72 生產的小孢子靈芝類球蛋白濃縮液，須符合 111 年 2 月 16 日公告。",
+                "resultCount": 3,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Pichia",
+                "matchedName": "",
+                "note": "添加物 0 筆。kluyveri、PK88、畢赤同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "kluyveri",
+                "matchedName": "",
+                "note": "助手更新歷程沒有 kluyveri、PK88 或 Ascomya 的異動。資料時間戳 2026-12-02 06:14。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Nexira 的 SupplySide Global 2026 預告與 Nutrition Insight 展場影片進到品牌頁、5 月新聞，再核對登盛、漢馨、GiWan 與晒亞。ViNitrox 是同一攤的另一支，葡萄與蘋果已有收錄，沒有併進來。阿拉伯膠已另有收錄。",
+            "scoutDate": "2026-12-02"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Nexira 2026-09-30 的 SupplySide 預告：167 名女性、每日 520 mg，相對安慰劑較快減輕經期不適，並寫生活品質與經前症狀嚴重度有改善。試驗尚未在這頁給出論文連結。",
+              "NutraIngredients 2026-05-13 引述 Nexira：同一未發表試驗，痛感相對安慰劑下降、乳房脹痛最多減少 50%、情緒與睡眠項目有改善、兩週期後不適對生活品質的影響改善 52%。Nutrition Insight 2026-05-22 把人數寫成 168。167 與 168 都留下。"
+            ],
+            "dosageNote": "520 mg 是供應商對未發表試驗的說法，不是已刊出論文的劑量。頁面沒有把 520 mg 拆成耆草與鎂各多少。歐盟鎂宣稱被公司用來說明劑量夠用，沒有抄出鎂的毫克數。平台西洋耆草沒有每日上限。",
+            "suggestedDosage": "Nexira 的展前頁與 NutraIngredients 都寫每日一次 520 mg。品牌頁只寫低建議量，沒有再寫毫克。Nutrition Insight 另寫前兩到三個週期連續使用，其後可改為經前 7 天加經期前 2 到 3 天、共約 10 天。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "bloomease",
+          "images": [
+            {
+              "caption": "Nexira BloomEase 品牌頁的產品圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.nexira.com/wp-content/uploads/2026/04/bloomease1.png"
+            }
+          ],
+          "literature": {
+            "note": "167 或 168 人的對照試驗在公司與新聞頁都寫尚未發表。沒有論文連結，證據等級先留空。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "yarrow flower extract with marine magnesium",
+            "commonZh": "西洋耆草花萃取與海洋來源鎂",
+            "scientific": "Achillea millefolium（Nexira 寫 white yarrow 的花萃取）。搭配海洋來源鎂，這次打開的頁面沒有寫鎂的鹽型。不是晒亞生醫頁上的西洋耆草萃取液。",
+            "trade": "BloomEase（Nexira 的商品名）"
+          },
+          "patent": {
+            "note": "這次打開的 Nexira 頁與新聞沒有專利號。Nutrition Insight 寫耆草有一項尚待核准的宣稱，那是歐盟宣稱，不是專利。沒有公開號就不能標成已有專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-02",
+              "channel": "exhibition",
+              "publisher": "Nexira",
+              "title": "Nexira at SupplySide Global 2026",
+              "url": "https://www.nexira.com/nexira-brings-new-science-backed-solutions-to-supplyside-global-2026/",
+              "whatItContributes": "2026-09-30：展會預告，花萃取加海洋來源鎂、167 人、每日 520 mg，以及 NIE Awards 2026 條件類獎。"
+            },
+            {
+              "accessed": "2026-12-02",
+              "channel": "exhibition",
+              "publisher": "Nutrition Insight",
+              "title": "SupplySide Global 2026: Nexira spotlights women’s health, sports performance & GLP-1 nutrition",
+              "url": "https://www.nutritioninsight.com/video/supplyside-2026-nexira-bloomease-vinitrox.html",
+              "whatItContributes": "2026-11-05：展場訪談，167 名女性、四個經期，並把 ViNitrox 與阿拉伯膠分開。"
+            },
+            {
+              "accessed": "2026-12-02",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "Nexira launches PMS ingredient for menstrual pain and mood",
+              "url": "https://www.nutraingredients.com/Article/2026/05/13/nexira-launches-pms-ingredient-for-menstrual-pain-and-mood/",
+              "whatItContributes": "2026-05-13：Vitafoods Europe 首度對客戶展示、520 mg，以及未發表試驗的百分比說法。"
+            },
+            {
+              "accessed": "2026-12-02",
+              "channel": "supplier_site",
+              "publisher": "Nexira",
+              "title": "BloomEase",
+              "url": "https://www.nexira.com/brand/bloomease/",
+              "whatItContributes": "品牌頁的組成、167 人與三項公司摘要，以及產品圖。"
+            },
+            {
+              "accessed": "2026-12-02",
+              "channel": "news",
+              "publisher": "Nutrition Insight",
+              "title": "Nexira introduces BloomEase to reduce menstrual discomfort and fatigue",
+              "url": "https://www.nutritioninsight.com/news/nexira-womens-health-menstruation-pain-discomfort.html",
+              "whatItContributes": "2026-05-22：人數寫成 168，並寫後續可改為約 10 天的用法。"
+            },
+            {
+              "accessed": "2026-12-02",
+              "channel": "other",
+              "publisher": "GiWan",
+              "title": "GiWan Ltd. company posts",
+              "url": "https://www.linkedin.com/company/giwan",
+              "whatItContributes": "2026-11-11 貼文介紹 BloomEase。官網清單沒有這支，不當成代理契約。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-02 以 BloomEase、Nexira、西洋耆草、西洋蓍草、Achillea millefolium、yarrow，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各搜一輪。已打開登盛企業的 Nexira 頁，列出的是 NeOpuntia、CactiNea、Serenzo、enoSTIM，沒有 BloomEase。已打開漢馨科技的 Nexira 供應商頁，列出 Carolean、Exocyan、瓜拿納與西印度櫻桃，沒有 BloomEase。GiWan 2026-11-11 的 LinkedIn 貼文介紹 BloomEase，並自述為品牌連結國際原料；giwan.com.tw 的原料下載清單沒有 BloomEase 或 Nexira，不能升格成代理。晒亞生醫商品頁賣西洋耆草萃取液，good-sa.com.tw 的原料表有西洋耆草萃取物且傳真與晒亞相同，兩頁都沒有 BloomEase，只記同植物的其他萃取。查核日 2026-12-02。發布前用「BloomEase 台灣」再搜一次，仍沒有寫明這個商品名的代理頁。",
+            "supplierCountry": "法國",
+            "supplierName": "Nexira",
+            "taiwanPartyName": "本次查無 BloomEase 的台灣原料代理或經銷。GiWan 有介紹貼文；晒亞生醫販售的是另一支西洋耆草萃取"
+          },
+          "tfda": {
+            "evidenceNotes": "BloomEase 與 yarrow 在原料、添加物都是 0 筆。西洋耆草與 Achillea millefolium 命中 id 16651，外文名 Milfoil、Mehajiki，學名含 Achillea moschata，部位全草，次分類是茶包、膳食調理包或萃取後作為原料，備註空白，沒有未確認標記。產品另含海洋來源鎂，頁面沒有寫鹽型；添加物「鎂」有 26 筆，不能指定一筆。原料與未指明的鎂鹽都沾到，先待覆核。",
+            "lookupDate": "2026-12-02",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-02 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得該筆詳細 HTML。同日搜尋摘要仍可看到原料平台列出西洋耆草、全草、Achillea millefolium 與 Achillea moschata。id 16651 的欄位依查詢助手，時間戳 2026-12-02 06:14。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "BloomEase",
+                "matchedName": "",
+                "note": "商品名 0 筆。yarrow 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "西洋耆草",
+                "matchedName": "西洋耆草",
+                "note": "Achillea 與 millefolium 同樣只命中這一筆。",
+                "restrictionNote": "id 16651：學名 Achillea millefolium L., Achillea moschata Jacquin。部位全草。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "西洋耆草",
+                "matchedName": "",
+                "note": "添加物 0 筆。Achillea、yarrow、BloomEase 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "鎂",
+                "matchedName": "",
+                "note": "Nexira 只寫 marine magnesium 或 marine-sourced magnesium，沒有寫氧化鎂、甘胺酸鎂或其他鹽名，所以不指定其中一筆。",
+                "restrictionNote": "26 筆是各種鎂鹽。原料另有鎂酵母（id 17529），學名 Saccharomyces cerevisiae，鎂每日最高 600 mg，不是海洋來源鎂。",
+                "resultCount": 26,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "耆草",
+                "matchedName": "",
+                "note": "助手更新歷程沒有耆草、Achillea 或 BloomEase 的異動。資料時間戳 2026-12-02 06:14。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 WholeFoods 的 SupplySide Global 2026 攤位預告看到 Givaudan 將展示 OatWell，再進到奇華頓與 Swedish Oat Fiber 頁、BELT 論文、仕琦目錄與康寶萊 2023 年成品稿。同一句裡的 Glucevia 是歐洲白蠟樹，平台列未確認，沒有收。Svetol 是綠咖啡，這次沒有併進燕麥這一筆。酵母來源的 β-葡聚醣已另有收錄。",
+            "scoutDate": "2026-12-02"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "奇華頓 OatWell 頁：寫超過 60 篇出版物，範圍包含菌相、腸道、膽固醇與血糖。頁面把這些寫成燕麥 β-葡聚醣的相關效益，不是單一篇的結論。",
+              "Swedish Oat Fiber 頁：寫膽固醇、腸道菌相、飽足與餐後血糖，並寫 EFSA 與 FDA 對 β-葡聚醣有已核准宣稱。這一頁沒有抄出宣稱所需的克數。",
+              "BELT 試驗：83 名義大利成人、交叉設計、每日 3 g 燕麥 β-葡聚醣，來源寫 Oatwell 基底的 Beta Heart。8 週時 LDL 膽固醇較基線下降 15.1%，文中寫與安慰劑相比也有顯著差。空腹血糖沒有改變。"
+            ],
+            "dosageNote": "3 g 是這篇試驗裡 β-葡聚醣的量，不是 BG28 粉末本身的克數，也不是平台上限。奇華頓表把 BG28 寫成纖維 50%、β-葡聚醣 28%、蛋白 23%。Swedish Oat Fiber 表把 BG28 寫成纖維 49–57%、β-葡聚醣 26.5–29.5%、蛋白 ≤22%。兩表不一致，都留下。綠燕麥的 300 毫克不套到這支。",
+            "suggestedDosage": "這次打開的奇華頓與 Swedish Oat Fiber 產品頁沒有寫每日克數。BELT 用的是每日 3 g 燕麥 β-葡聚醣。仕琦的燕麥粉22頁也沒有寫克數。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "oatwell",
+          "images": [
+            {
+              "caption": "奇華頓 OatWell 頁的穀物情境圖，不是原料粉末特寫。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.givaudan.com/sites/givaudanweb.int/files/2023-01/GIV_MorningCereals_800x800.webp"
+            }
+          ],
+          "literature": {
+            "note": "奇華頓另點名 Ferguson 2019 與 Poeker 2018。這次沒有逐篇打開，證據等級只標 BELT 這篇人體試驗。",
+            "refs": [
+              {
+                "note": "交叉、雙盲、安慰劑對照，83 人，每日 3 g 燕麥 β-葡聚醣，產品寫 The Oatwell based Beta Heart（Herbalife），8 週。LDL 較基線下降，空腹血糖無變化。讀取的是摘要與試驗食品段落。",
+                "title": "A Randomized Placebo-Controlled Clinical Trial to Evaluate the Medium-Term Effects of Oat Fibers on Human Health: The BELT Study",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7146517/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "oat bran beta-glucan",
+            "commonZh": "燕麥麩 β-葡聚醣",
+            "scientific": "Avena sativa（燕麥麩。Swedish Oat Fiber 寫溫和分級，濃縮穀粒的纖維部位，β-葡聚醣 14–28%。不是燕麥殼，也不是綠燕麥的麥穗、麥桿與葉，更不是啤酒酵母的 β-葡聚醣。）",
+            "trade": "OatWell（Swedish Oat Fiber／Givaudan 的商品名。規格含 BG14、BG22、BG28。仕琦頁寫燕麥粉22，對到 22% 這一檔）"
+          },
+          "patent": {
+            "note": "仕琦頁寫「專利製程」，沒有專利號。奇華頓與 Swedish Oat Fiber 這次打開的頁也沒有公開號。沒有公開號就不能標成已有專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-02",
+              "channel": "exhibition",
+              "publisher": "WholeFoods Magazine",
+              "title": "2026 SupplySide Global Preview",
+              "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+              "whatItContributes": "2026-09-21：Givaudan 攤位 3264 將展示 OatWell，與 Svetol、Glucevia 列在同一句。"
+            },
+            {
+              "accessed": "2026-12-02",
+              "channel": "supplier_site",
+              "publisher": "Givaudan",
+              "title": "Oat fibre goodness for nutritious food experiences",
+              "url": "https://www.givaudan.com/taste-wellbeing/does-good/nutri-essentials/oatwell",
+              "whatItContributes": "BG14、BG22、BG28 的纖維、β-葡聚醣與蛋白比例，以及頁面情境圖。"
+            },
+            {
+              "accessed": "2026-12-02",
+              "channel": "supplier_site",
+              "publisher": "Swedish Oat Fiber",
+              "title": "OatWell",
+              "url": "https://sweoat.com/our-products/oatwell/",
+              "whatItContributes": "14–28% 的範圍、BG28 的區間規格、瑞典產地，以及亞太聯絡不是台灣公司。"
+            },
+            {
+              "accessed": "2026-12-02",
+              "channel": "paper",
+              "publisher": "Nutrients",
+              "title": "The BELT Study",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7146517/",
+              "whatItContributes": "每日 3 g、Oatwell 基底 Beta Heart、83 人與 LDL、血糖結果。"
+            },
+            {
+              "accessed": "2026-12-02",
+              "channel": "other",
+              "publisher": "仕琦",
+              "title": "燕麥粉22- Oatwell",
+              "url": "https://www.skyrich.com.tw/product.php?act=view&no=43",
+              "whatItContributes": "台灣目錄列出 Oatwell 燕麥粉22，站名自述代理銷售。"
+            },
+            {
+              "accessed": "2026-12-02",
+              "channel": "news",
+              "publisher": "PR Newswire",
+              "title": "康寶萊推出一系列為亞太區消費者度身訂造的新保健產品",
+              "url": "https://www.prnewswire.com/apac/zh/news-releases/-302015342.html",
+              "whatItContributes": "2023-12-14：台灣 Beta Heart／倍他營養燕麥飲含 Oatwell。這是成品採用。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-02 以 OatWell、Oatwell、燕麥β-葡聚醣、燕麥麩、Avena sativa、Givaudan、Swedish Oat Fiber，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開仕琦產品頁。頁名是「燕麥粉22- Oatwell®」，站名自述「代理銷售全球頂尖供應商機能性保健素材」。這一頁沒有寫獨家，也沒有寫 Givaudan 或 Swedish Oat Fiber 授權仕琦。Swedish Oat Fiber 的聯絡頁把亞太寫成 Givaudan 信箱，沒有點名仕琦，所以不升格成原廠證實或獨家代理。康寶萊 2023-12-14 新聞稿寫台灣 Beta Heart／倍他營養燕麥飲含 Oatwell，那是成品採用。abudaigo 賣場頁寫每份 3 克燕麥 β-葡聚醣，是經銷成品的賣場，不是原料契約。查核日 2026-12-02。",
+            "supplierCountry": "瑞典（Swedish Oat Fiber AB 在 Bua。奇華頓頁寫燕麥在瑞典與芬蘭加工）",
+            "supplierName": "Swedish Oat Fiber（頁面寫由 Givaudan 支持；奇華頓亦以自己的頁面銷售 OatWell）",
+            "taiwanPartyName": "仕琦（Sky Rich，原料目錄。站名自述代理銷售）；康寶萊台灣倍他營養燕麥飲（成品採用）"
+          },
+          "tfda": {
+            "evidenceNotes": "OatWell 在原料與添加物都是 0 筆。中文名 β-聚葡萄糖有兩筆：id 17360 寫由大麥、燕麥、黑麥、小麥製取；id 17548 寫由出芽短梗黴與啤酒酵母製取。OatWell 是燕麥麩，對到 17360，不是 17548。燕麥另命中殼（id 16390）與綠燕麥萃取粉（id 17367，每日 300 毫克，部位麥穗、麥桿、葉），都不是麩的 β-葡聚醣。同名兩筆，先待覆核。",
+            "lookupDate": "2026-12-02",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-02 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-12-02 06:14。id 17360、17548、16390、17367 依助手資料。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "OatWell",
+                "matchedName": "",
+                "note": "商品名 0 筆。Oatwell 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "β-聚葡萄糖",
+                "matchedName": "β-聚葡萄糖；β-聚葡萄糖",
+                "note": "兩筆都沒有未確認標記，也沒有寫 OatWell 或每日克數。",
+                "restrictionNote": "id 17360：外文名 β-glucan。備註「由大麥、燕麥、黑麥、小麥所製取。」id 17548：備註「由Aureobasidium pullulans,Saccharomyces cerevisiae為來源製成。」",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "燕麥",
+                "matchedName": "燕麥；β-聚葡萄糖；綠燕麥萃取粉；膳食纖維",
+                "note": "殼與綠燕麥不是這支麩濃縮物。300 毫克上限只寫在綠燕麥那一筆。",
+                "restrictionNote": "id 16390：Avena sativa L.，部位殼。id 17367：綠燕麥萃取粉，部位麥穗、麥桿、葉，每日 300 毫克以下。id 17386：膳食纖維，備註舉例可標「燕麥纖維」。",
+                "resultCount": 4,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "β-聚葡萄糖",
+                "matchedName": "",
+                "note": "添加物 0 筆。OatWell 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "燕麥",
+                "matchedName": "焦糖色素",
+                "note": "沒有把焦糖色素當成 OatWell 的規格。",
+                "restrictionNote": "id 854 的使用範圍寫穀類早餐不包括燕麥片。這是排除句子，不是燕麥添加物。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "燕麥",
+                "matchedName": "",
+                "note": "助手更新歷程沒有燕麥、β-聚葡萄糖或 OatWell 的異動。資料時間戳 2026-12-02 06:14。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 NutraIngredients 2026-05-29 的產業訪談進到 4X 產品頁、常見問答、SupplySide 攤位預告、US8329207B2 與 2012 年緩釋試驗。TriBsyn 的 386 mg 沒有併成 4X 的劑量。L-丙胺酸與肌肽都不是這支。",
+            "scoutDate": "2026-12-02"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "CarnoSyn 4X 產品頁：寫生物利用度超過傳統 β-丙胺酸的 4 倍，並寫在有效劑量下不再出現感覺異常。頁面把機轉寫成 Hydro Oleo 的雙重吸收。沒有附這項比較的論文連結。",
+              "常見問答：速釋與緩釋的建議是每日 3.2–6.4 g、至少 28 天，用來提高肌肉肌肽。這句寫的是 CarnoSyn 或 SR CarnoSyn，不是 4X 的毫克數。問答另寫 CarnoSyn 有 NDI 狀態，並把 NDI 說成 FDA approval。那是問答用詞，不是這次另查到的無異議函。",
+              "del Favero 等 2012：60–80 歲成人，緩釋 Carnosyn 每日 3.2 g、12 週。摘要的分組是 12 人對安慰劑 6 人。腓腸肌肌肽較安慰劑增加。這是緩釋錠，不是 4X。"
+            ],
+            "dosageNote": "3.2–6.4 g 是速釋與緩釋 CarnoSyn 的供應商建議，也是 del Favero 論文裡緩釋錠的每日 3.2 g。不能把這兩個數字直接寫成 4X 的建議量。平台沒有 β-丙胺酸的毫克上限。",
+            "suggestedDosage": "4X 產品頁只寫可以用較低劑量，沒有寫毫克。速釋與緩釋的常見問答寫每日 3.2–6.4 g、至少 28 天。TriBsyn 的問答另寫每日兩次 386 mg 粉（其中 β-丙胺酸 270 mg），那是另一支。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "carnosyn-4x",
+          "images": [
+            {
+              "caption": "CarnoSyn 4X 官網的感覺異常比較圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.carnosyn.com/wp-content/uploads/2026/04/CarnoSyn-4X-Paresthesia-Elimination-Graph-4.15.26-v4.png"
+            }
+          ],
+          "literature": {
+            "note": "4X 頁寫有臨床比較，但沒有論文連結，這次沒有把那句標成 4X 的臨床文獻。證據等級標的是上面這篇緩釋 CarnoSyn 的人體試驗。公司說的 55 篇沒有逐篇打開。",
+            "refs": [
+              {
+                "note": "del Favero 等，Amino Acids 2012。每日 3.2 g 緩釋 Carnosyn 錠，12 週。供應商寫 Natural Alternatives International。肌肽與竭盡時間相對安慰劑增加。這不是 4X。",
+                "title": "Beta-alanine (Carnosyn) supplementation in elderly subjects (60–80 years)",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3374124/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "beta-alanine",
+            "commonZh": "β-丙胺酸（高生物利用度規格）",
+            "scientific": "不適用植物學名。化合物是 β-丙胺酸（beta-alanine，3-aminopropanoic acid）。不是添加物 L-丙胺酸，也不是肌肽。肌肽是 β-丙胺酸與組胺酸組成的二肽。",
+            "trade": "CarnoSyn 4X（Natural Alternatives International 的商品名。速釋 CarnoSyn、緩釋 SR CarnoSyn、TriBsyn 是同公司的其他規格）"
+          },
+          "patent": {
+            "note": "已核准的這件是緩釋劑型，不是 4X 頁面寫的 Hydro Oleo。4X 頁與商標頁寫專利申請中，列出的申請號這次沒有打開對應的公開文本，所以不把 4X 本身寫成已核准。",
+            "refs": [
+              {
+                "note": "2012-12-11 核准，受讓人 Natural Alternatives International。請求項寫緩釋的游離 β-丙胺酸。商標與專利頁把 8329207 列在 CarnoSyn 組合裡，並把 4X 與 TriBsyn 寫成 patent-pending。讀取日 2026-12-02。",
+                "title": "US8329207B2 Compositions and methods for the sustained release of beta-alanine",
+                "url": "https://patents.google.com/patent/US8329207B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-02",
+              "channel": "industry_report",
+              "publisher": "NutraIngredients",
+              "title": "NutraCast: Tingling-free beta-alanine opens up new opportunities in active nutrition",
+              "url": "https://www.nutraingredients.com/Article/2026/05/29/nutracast-itch-free-beta-alanine-opens-new-opportunities-in-active-nutrition/",
+              "whatItContributes": "2026-05-29：產業訪談，4X 用 Hydro Oleo、主打沒有麻感，以及從運動前補充擴到日常與女性使用者的說法。"
+            },
+            {
+              "accessed": "2026-12-02",
+              "channel": "exhibition",
+              "publisher": "WholeFoods Magazine",
+              "title": "2026 SupplySide Global Preview",
+              "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+              "whatItContributes": "攤位 4065 同時展示 CarnoSyn 4X 與 TriBsyn，並寫較低有效劑量、沒有感覺異常。沒有寫毫克。"
+            },
+            {
+              "accessed": "2026-12-02",
+              "channel": "supplier_site",
+              "publisher": "CarnoSyn",
+              "title": "CarnoSyn 4X",
+              "url": "https://www.carnosyn.com/carnosyn-4x/",
+              "whatItContributes": "超過 4 倍生物利用度、Hydro Oleo，以及官網比較圖。沒有毫克數。"
+            },
+            {
+              "accessed": "2026-12-02",
+              "channel": "supplier_site",
+              "publisher": "CarnoSyn",
+              "title": "CarnoSyn FAQs",
+              "url": "https://www.carnosyn.com/faqs/",
+              "whatItContributes": "3.2–6.4 g 是速釋與緩釋的建議、日本以外由 NAI 經銷，以及 TriBsyn 的 386 mg 是另一支。"
+            },
+            {
+              "accessed": "2026-12-02",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US8329207B2",
+              "url": "https://patents.google.com/patent/US8329207B2/en",
+              "whatItContributes": "緩釋 β-丙胺酸的已核准專利，受讓人是 NAI。"
+            },
+            {
+              "accessed": "2026-12-02",
+              "channel": "paper",
+              "publisher": "Amino Acids",
+              "title": "Beta-alanine (Carnosyn) supplementation in elderly subjects",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3374124/",
+              "whatItContributes": "緩釋 Carnosyn 每日 3.2 g、12 週的人體資料。不是 4X。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-02 以 CarnoSyn、CarnoSyn 4X、TriBsyn、beta-alanine、β-丙胺酸、貝他丙胺酸，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各搜一輪，並打開 carnosyn.com 的常見問答。問答寫除日本由清水化學經銷外，其餘國家由 NAI 自己經銷。沒有台灣公司頁寫 CarnoSyn 或 4X。iHealthy 與健身運動協會的文章談的是 β-丙胺酸這個成分，沒有這個商品名。查核日 2026-12-02。發布前用「CarnoSyn 台灣」與「β-丙胺酸 代理」再搜一次，仍沒有寫明 4X 的台灣原料頁。",
+            "supplierCountry": "美國（2026-04-20 發布稿的發稿地是加州 Carlsbad。專利受讓人地址寫 San Marcos）",
+            "supplierName": "Natural Alternatives International（CarnoSyn Brands）",
+            "taiwanPartyName": "本次查無 CarnoSyn 或 CarnoSyn 4X 的台灣原料代理、經銷或成品採用"
+          },
+          "tfda": {
+            "evidenceNotes": "CarnoSyn、beta-alanine、β-丙胺酸在原料與添加物都是 0 筆。添加物「丙胺酸」命中的是 L-丙胺酸（id 283）與 L-苯丙胺酸（id 220），外文名是 L-Alanine 與 L-Phenylalanine，不是 β-丙胺酸。這次沒查到，不是准用，也不是禁用。",
+            "lookupDate": "2026-12-02",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-02 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-12-02 06:14。L-丙胺酸與 L-苯丙胺酸的句子依助手資料。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "beta-alanine",
+                "matchedName": "",
+                "note": "英文 0 筆。CarnoSyn、β-丙胺酸、貝他丙胺酸同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "丙胺酸",
+                "matchedName": "",
+                "note": "原料 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "丙胺酸",
+                "matchedName": "L-苯丙胺酸；L-丙胺酸",
+                "note": "beta-alanine 與 β-丙胺酸在添加物是 0 筆。L-丙胺酸不是 β-丙胺酸。",
+                "restrictionNote": "id 220：L-Phenylalanine。id 283：L-Alanine。兩筆都是營養添加劑，限於補充食品中不足之營養素時使用，可於各類食品視需要使用。",
+                "resultCount": 2,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "beta-alanine",
+                "matchedName": "",
+                "note": "商品名 CarnoSyn 在添加物同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "丙胺酸",
+                "matchedName": "",
+                "note": "助手更新歷程沒有丙胺酸、beta-alanine 或 CarnoSyn 的異動。資料時間戳 2026-12-02 06:14。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-02 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-01",
       "example": false,
       "notes": "正式五筆。主管道：Immuno-LP20、NaturEQ 為新聞；Aquamin、Prodiet Hydrolysate B40 為展覽；Miricell 為產業報導。未收未確認安全性項目：印度小檗（Novaberin 的成分，Berberis aristata，id 16080）、總序天冬（Fenavari 的成分，Asparagus racemosus，id 16069）、吡咯喹啉醌二鈉鹽（LifePQQ，id 17743）、鋸棕櫚果實（VeriPalmetto，Serenoa repens，id 16336）。啤酒花葉（id 16404）是未確認分類；Lifenol 與已收錄的 Amarasate 同為 Humulus lupulus，未收。L-137 不是 LP299V。米胚芽多胺不是 γ-穀維素。Aquamin 的 Lithothamnion sp. 沒有直接套成珊瑚藻。酪蛋白水解物不是乳清，S 25 不是 B40。NaturEQ 不是大豆異黃酮，也不是同站的 5% 發酵大豆粉。",
@@ -26750,6 +27569,143 @@ window.INGREDIENT_CATALOG = {
     {
       "discovery": {
         "channel": "news",
+        "notes": "從 Nutraceuticals World 2026-11-03 的發布稿進到公司新聞、產品頁與 Nutraceutical Business Review。圓酵母與啤酒酵母發酵物已另有收錄，沒有併進來。",
+        "scoutDate": "2026-12-02"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Biohm 產品頁：PK88 的細胞壁有 β-葡聚醣，並寫菌株可產生 GABA、B 群維生素與亞精胺，以及抗氧化系統。同頁註 1 寫這些是內部資料，論文尚在準備。人體試驗寫成進行中。",
+          "Nutraceuticals World 2026-11-03：臨床前研究顯示可產生 GABA、B 群維生素與亞精胺。稿上沒有試驗編號或論文連結。"
+        ],
+        "dosageNote": "1 億 CFU 是供應商建議。沒有已發表的人體劑量。平台沒有這株的菌數上限。品質欄寫 GRAS status，沒有通知編號，不能看成 FDA 無異議函。",
+        "suggestedDosage": "產品頁寫建議量 1 億 CFU，適用膠囊、錠劑與粉末。頁面沒有寫這是每日一次或分次。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "ascomya-pk88",
+      "images": [
+        {
+          "caption": "Biohm 新聞頁的 Ascomya PK88 品牌圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://biohmtechnologies.com/wp-content/uploads/2026/11/BT_Ascomya-PK88-1200x628-1.png"
+        }
+      ],
+      "literature": {
+        "note": "產品頁把 GABA、B 群與亞精胺寫成內部資料，並註明論文準備中。這次沒有可引用的公開論文，證據等級先留空。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "Pichia kluyveri PK88",
+        "commonZh": "克魯維畢赤酵母 PK88（真菌益生菌）",
+        "scientific": "Pichia kluyveri，菌株 PK88。不是圓酵母那一列的 Pichia jadinii，也不是基因改造畢赤酵母 Pichia pastoris，更不是啤酒酵母 Saccharomyces cerevisiae。",
+        "trade": "Ascomya PK88（Biohm Technologies 的商品名。平台名 Ascomya，菌株名 PK88）"
+      },
+      "patent": {
+        "note": "2026-12-02 以 PK88、Ascomya、Pichia kluyveri、Biohm Technologies 檢索，沒有打開寫明這株的專利公開文本。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-02",
+          "channel": "news",
+          "publisher": "Nutraceuticals World",
+          "title": "Biohm Technologies Launches Ascomya Fungal Probiotic Platform",
+          "url": "https://www.nutraceuticalsworld.com/breaking-news/biohm-technologies-launches-ascomya-fungal-probiotic-platform/",
+          "whatItContributes": "2026-11-03：SupplySide Global 推出 Ascomya，第一支是 Pichia kluyveri PK88，以及臨床前代謝物的範圍。"
+        },
+        {
+          "accessed": "2026-12-02",
+          "channel": "supplier_site",
+          "publisher": "Biohm Technologies",
+          "title": "Biohm Technologies Launches Ascomya Fungal Probiotic Platform at SupplySide Global 2026",
+          "url": "https://biohmtechnologies.com/articles/news/biohm-technologies-launches-ascomya-fungal-probiotic-platform-at-supplyside-global-2026/",
+          "whatItContributes": "公司新聞把展會、Ingredient Idol 決賽與菌株學名寫在一起，並提供品牌圖。"
+        },
+        {
+          "accessed": "2026-12-02",
+          "channel": "supplier_site",
+          "publisher": "Biohm Technologies",
+          "title": "Ascomya PK88",
+          "url": "https://biohmtechnologies.com/ascomya-pk88/",
+          "whatItContributes": "1 億 CFU、膠囊錠劑粉末，以及臨床前資料是內部手稿的註腳。"
+        },
+        {
+          "accessed": "2026-12-02",
+          "channel": "news",
+          "publisher": "Nutraceutical Business Review",
+          "title": "Biohm Technologies launches Ascomya fungal probiotic platform with first ingredient PK88",
+          "url": "https://nutraceuticalbusinessreview.com/biohm-technologies-launches-ascomya-fungal-probiotic-platform-pk88",
+          "whatItContributes": "2026-11-04 的另一則發布，重述展會與 PK88 是平台第一支原料。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-02 以 PK88、Ascomya、Pichia kluyveri、克魯維畢赤酵母、Biohm，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各搜一輪，並打開 biohmtechnologies.com 的 PK88 頁。沒有台灣公司頁寫這個商品名或菌株。克魯維畢赤酵母的中文文獻是葡萄酒酵母，不是保健原料代理。查核日 2026-12-02。發布前用「Ascomya 台灣」與「PK88 益生菌 台灣」再搜一次，仍沒有原料頁。",
+        "supplierCountry": "這次打開的產品頁、公司新聞與 Nutraceuticals World 稿沒有寫總部國家",
+        "supplierName": "Biohm Technologies",
+        "taiwanPartyName": "本次查無 PK88 的台灣原料代理、經銷或成品採用"
+      },
+      "tfda": {
+        "evidenceNotes": "PK88、Ascomya、Pichia kluyveri、克魯維畢赤酵母在原料與添加物都是 0 筆。Pichia 會命中圓酵母（id 17538，學名含 Pichia jadinii）與只供克弗爾發酵的 Pichia fermentans（id 17594），以及 Pichia pastoris 生產的小孢子靈芝類球蛋白（id 17720）。都不是這株。這次沒查到，不是准用，也不是禁用。",
+        "lookupDate": "2026-12-02",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-02 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-12-02 06:14。上述 0 筆與 id 17538、17594、17720 依助手資料。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Pichia kluyveri",
+            "matchedName": "",
+            "note": "學名 0 筆。PK88、Ascomya、克魯維畢赤酵母同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Pichia",
+            "matchedName": "圓酵母；酵母菌；小孢子靈芝類球蛋白濃縮液",
+            "note": "三筆都沒有寫 kluyveri 或 PK88。",
+            "restrictionNote": "id 17538：Candida utilis、Cyberlindnera jadinii、Pichia jadinii，部位菌體，可供食品原料或加工使用。id 17594：Pichia fermentans，得供克弗爾發酵加工。id 17720：基因改造畢赤酵母 Pichia pastoris Ey72 生產的小孢子靈芝類球蛋白濃縮液，須符合 111 年 2 月 16 日公告。",
+            "resultCount": 3,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Pichia",
+            "matchedName": "",
+            "note": "添加物 0 筆。kluyveri、PK88、畢赤同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "kluyveri",
+            "matchedName": "",
+            "note": "助手更新歷程沒有 kluyveri、PK88 或 Ascomya 的異動。資料時間戳 2026-12-02 06:14。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
         "notes": "從 NutritionInsight SupplySide Global 2026 專訪進入，對 AstaReal 官網劑量頁，再對惠民產品頁與 AstaReal 獨家代理活動頁。",
         "scoutDate": "2026-11-06"
       },
@@ -27855,6 +28811,169 @@ window.INGREDIENT_CATALOG = {
     {
       "discovery": {
         "channel": "exhibition",
+        "notes": "從 Nexira 的 SupplySide Global 2026 預告與 Nutrition Insight 展場影片進到品牌頁、5 月新聞，再核對登盛、漢馨、GiWan 與晒亞。ViNitrox 是同一攤的另一支，葡萄與蘋果已有收錄，沒有併進來。阿拉伯膠已另有收錄。",
+        "scoutDate": "2026-12-02"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Nexira 2026-09-30 的 SupplySide 預告：167 名女性、每日 520 mg，相對安慰劑較快減輕經期不適，並寫生活品質與經前症狀嚴重度有改善。試驗尚未在這頁給出論文連結。",
+          "NutraIngredients 2026-05-13 引述 Nexira：同一未發表試驗，痛感相對安慰劑下降、乳房脹痛最多減少 50%、情緒與睡眠項目有改善、兩週期後不適對生活品質的影響改善 52%。Nutrition Insight 2026-05-22 把人數寫成 168。167 與 168 都留下。"
+        ],
+        "dosageNote": "520 mg 是供應商對未發表試驗的說法，不是已刊出論文的劑量。頁面沒有把 520 mg 拆成耆草與鎂各多少。歐盟鎂宣稱被公司用來說明劑量夠用，沒有抄出鎂的毫克數。平台西洋耆草沒有每日上限。",
+        "suggestedDosage": "Nexira 的展前頁與 NutraIngredients 都寫每日一次 520 mg。品牌頁只寫低建議量，沒有再寫毫克。Nutrition Insight 另寫前兩到三個週期連續使用，其後可改為經前 7 天加經期前 2 到 3 天、共約 10 天。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "bloomease",
+      "images": [
+        {
+          "caption": "Nexira BloomEase 品牌頁的產品圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.nexira.com/wp-content/uploads/2026/04/bloomease1.png"
+        }
+      ],
+      "literature": {
+        "note": "167 或 168 人的對照試驗在公司與新聞頁都寫尚未發表。沒有論文連結，證據等級先留空。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "yarrow flower extract with marine magnesium",
+        "commonZh": "西洋耆草花萃取與海洋來源鎂",
+        "scientific": "Achillea millefolium（Nexira 寫 white yarrow 的花萃取）。搭配海洋來源鎂，這次打開的頁面沒有寫鎂的鹽型。不是晒亞生醫頁上的西洋耆草萃取液。",
+        "trade": "BloomEase（Nexira 的商品名）"
+      },
+      "patent": {
+        "note": "這次打開的 Nexira 頁與新聞沒有專利號。Nutrition Insight 寫耆草有一項尚待核准的宣稱，那是歐盟宣稱，不是專利。沒有公開號就不能標成已有專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-02",
+          "channel": "exhibition",
+          "publisher": "Nexira",
+          "title": "Nexira at SupplySide Global 2026",
+          "url": "https://www.nexira.com/nexira-brings-new-science-backed-solutions-to-supplyside-global-2026/",
+          "whatItContributes": "2026-09-30：展會預告，花萃取加海洋來源鎂、167 人、每日 520 mg，以及 NIE Awards 2026 條件類獎。"
+        },
+        {
+          "accessed": "2026-12-02",
+          "channel": "exhibition",
+          "publisher": "Nutrition Insight",
+          "title": "SupplySide Global 2026: Nexira spotlights women’s health, sports performance & GLP-1 nutrition",
+          "url": "https://www.nutritioninsight.com/video/supplyside-2026-nexira-bloomease-vinitrox.html",
+          "whatItContributes": "2026-11-05：展場訪談，167 名女性、四個經期，並把 ViNitrox 與阿拉伯膠分開。"
+        },
+        {
+          "accessed": "2026-12-02",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "Nexira launches PMS ingredient for menstrual pain and mood",
+          "url": "https://www.nutraingredients.com/Article/2026/05/13/nexira-launches-pms-ingredient-for-menstrual-pain-and-mood/",
+          "whatItContributes": "2026-05-13：Vitafoods Europe 首度對客戶展示、520 mg，以及未發表試驗的百分比說法。"
+        },
+        {
+          "accessed": "2026-12-02",
+          "channel": "supplier_site",
+          "publisher": "Nexira",
+          "title": "BloomEase",
+          "url": "https://www.nexira.com/brand/bloomease/",
+          "whatItContributes": "品牌頁的組成、167 人與三項公司摘要，以及產品圖。"
+        },
+        {
+          "accessed": "2026-12-02",
+          "channel": "news",
+          "publisher": "Nutrition Insight",
+          "title": "Nexira introduces BloomEase to reduce menstrual discomfort and fatigue",
+          "url": "https://www.nutritioninsight.com/news/nexira-womens-health-menstruation-pain-discomfort.html",
+          "whatItContributes": "2026-05-22：人數寫成 168，並寫後續可改為約 10 天的用法。"
+        },
+        {
+          "accessed": "2026-12-02",
+          "channel": "other",
+          "publisher": "GiWan",
+          "title": "GiWan Ltd. company posts",
+          "url": "https://www.linkedin.com/company/giwan",
+          "whatItContributes": "2026-11-11 貼文介紹 BloomEase。官網清單沒有這支，不當成代理契約。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-02 以 BloomEase、Nexira、西洋耆草、西洋蓍草、Achillea millefolium、yarrow，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各搜一輪。已打開登盛企業的 Nexira 頁，列出的是 NeOpuntia、CactiNea、Serenzo、enoSTIM，沒有 BloomEase。已打開漢馨科技的 Nexira 供應商頁，列出 Carolean、Exocyan、瓜拿納與西印度櫻桃，沒有 BloomEase。GiWan 2026-11-11 的 LinkedIn 貼文介紹 BloomEase，並自述為品牌連結國際原料；giwan.com.tw 的原料下載清單沒有 BloomEase 或 Nexira，不能升格成代理。晒亞生醫商品頁賣西洋耆草萃取液，good-sa.com.tw 的原料表有西洋耆草萃取物且傳真與晒亞相同，兩頁都沒有 BloomEase，只記同植物的其他萃取。查核日 2026-12-02。發布前用「BloomEase 台灣」再搜一次，仍沒有寫明這個商品名的代理頁。",
+        "supplierCountry": "法國",
+        "supplierName": "Nexira",
+        "taiwanPartyName": "本次查無 BloomEase 的台灣原料代理或經銷。GiWan 有介紹貼文；晒亞生醫販售的是另一支西洋耆草萃取"
+      },
+      "tfda": {
+        "evidenceNotes": "BloomEase 與 yarrow 在原料、添加物都是 0 筆。西洋耆草與 Achillea millefolium 命中 id 16651，外文名 Milfoil、Mehajiki，學名含 Achillea moschata，部位全草，次分類是茶包、膳食調理包或萃取後作為原料，備註空白，沒有未確認標記。產品另含海洋來源鎂，頁面沒有寫鹽型；添加物「鎂」有 26 筆，不能指定一筆。原料與未指明的鎂鹽都沾到，先待覆核。",
+        "lookupDate": "2026-12-02",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-02 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得該筆詳細 HTML。同日搜尋摘要仍可看到原料平台列出西洋耆草、全草、Achillea millefolium 與 Achillea moschata。id 16651 的欄位依查詢助手，時間戳 2026-12-02 06:14。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "BloomEase",
+            "matchedName": "",
+            "note": "商品名 0 筆。yarrow 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "西洋耆草",
+            "matchedName": "西洋耆草",
+            "note": "Achillea 與 millefolium 同樣只命中這一筆。",
+            "restrictionNote": "id 16651：學名 Achillea millefolium L., Achillea moschata Jacquin。部位全草。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "西洋耆草",
+            "matchedName": "",
+            "note": "添加物 0 筆。Achillea、yarrow、BloomEase 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "鎂",
+            "matchedName": "",
+            "note": "Nexira 只寫 marine magnesium 或 marine-sourced magnesium，沒有寫氧化鎂、甘胺酸鎂或其他鹽名，所以不指定其中一筆。",
+            "restrictionNote": "26 筆是各種鎂鹽。原料另有鎂酵母（id 17529），學名 Saccharomyces cerevisiae，鎂每日最高 600 mg，不是海洋來源鎂。",
+            "resultCount": 26,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "耆草",
+            "matchedName": "",
+            "note": "助手更新歷程沒有耆草、Achillea 或 BloomEase 的異動。資料時間戳 2026-12-02 06:14。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
         "notes": "從 NutraIngredients 2026-10-14 的 SupplySide Global 攤位預告進入 Kemin 產品頁、NCT06397482 與 US9867809B2。酪酸菌與 γ-胺基丁酸沒有併進這一筆。日本獨家銷售沒有寫成台灣代理。",
         "scoutDate": "2026-11-29"
       },
@@ -28748,6 +29867,184 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 NutraIngredients 2026-05-29 的產業訪談進到 4X 產品頁、常見問答、SupplySide 攤位預告、US8329207B2 與 2012 年緩釋試驗。TriBsyn 的 386 mg 沒有併成 4X 的劑量。L-丙胺酸與肌肽都不是這支。",
+        "scoutDate": "2026-12-02"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "CarnoSyn 4X 產品頁：寫生物利用度超過傳統 β-丙胺酸的 4 倍，並寫在有效劑量下不再出現感覺異常。頁面把機轉寫成 Hydro Oleo 的雙重吸收。沒有附這項比較的論文連結。",
+          "常見問答：速釋與緩釋的建議是每日 3.2–6.4 g、至少 28 天，用來提高肌肉肌肽。這句寫的是 CarnoSyn 或 SR CarnoSyn，不是 4X 的毫克數。問答另寫 CarnoSyn 有 NDI 狀態，並把 NDI 說成 FDA approval。那是問答用詞，不是這次另查到的無異議函。",
+          "del Favero 等 2012：60–80 歲成人，緩釋 Carnosyn 每日 3.2 g、12 週。摘要的分組是 12 人對安慰劑 6 人。腓腸肌肌肽較安慰劑增加。這是緩釋錠，不是 4X。"
+        ],
+        "dosageNote": "3.2–6.4 g 是速釋與緩釋 CarnoSyn 的供應商建議，也是 del Favero 論文裡緩釋錠的每日 3.2 g。不能把這兩個數字直接寫成 4X 的建議量。平台沒有 β-丙胺酸的毫克上限。",
+        "suggestedDosage": "4X 產品頁只寫可以用較低劑量，沒有寫毫克。速釋與緩釋的常見問答寫每日 3.2–6.4 g、至少 28 天。TriBsyn 的問答另寫每日兩次 386 mg 粉（其中 β-丙胺酸 270 mg），那是另一支。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "carnosyn-4x",
+      "images": [
+        {
+          "caption": "CarnoSyn 4X 官網的感覺異常比較圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.carnosyn.com/wp-content/uploads/2026/04/CarnoSyn-4X-Paresthesia-Elimination-Graph-4.15.26-v4.png"
+        }
+      ],
+      "literature": {
+        "note": "4X 頁寫有臨床比較，但沒有論文連結，這次沒有把那句標成 4X 的臨床文獻。證據等級標的是上面這篇緩釋 CarnoSyn 的人體試驗。公司說的 55 篇沒有逐篇打開。",
+        "refs": [
+          {
+            "note": "del Favero 等，Amino Acids 2012。每日 3.2 g 緩釋 Carnosyn 錠，12 週。供應商寫 Natural Alternatives International。肌肽與竭盡時間相對安慰劑增加。這不是 4X。",
+            "title": "Beta-alanine (Carnosyn) supplementation in elderly subjects (60–80 years)",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3374124/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "beta-alanine",
+        "commonZh": "β-丙胺酸（高生物利用度規格）",
+        "scientific": "不適用植物學名。化合物是 β-丙胺酸（beta-alanine，3-aminopropanoic acid）。不是添加物 L-丙胺酸，也不是肌肽。肌肽是 β-丙胺酸與組胺酸組成的二肽。",
+        "trade": "CarnoSyn 4X（Natural Alternatives International 的商品名。速釋 CarnoSyn、緩釋 SR CarnoSyn、TriBsyn 是同公司的其他規格）"
+      },
+      "patent": {
+        "note": "已核准的這件是緩釋劑型，不是 4X 頁面寫的 Hydro Oleo。4X 頁與商標頁寫專利申請中，列出的申請號這次沒有打開對應的公開文本，所以不把 4X 本身寫成已核准。",
+        "refs": [
+          {
+            "note": "2012-12-11 核准，受讓人 Natural Alternatives International。請求項寫緩釋的游離 β-丙胺酸。商標與專利頁把 8329207 列在 CarnoSyn 組合裡，並把 4X 與 TriBsyn 寫成 patent-pending。讀取日 2026-12-02。",
+            "title": "US8329207B2 Compositions and methods for the sustained release of beta-alanine",
+            "url": "https://patents.google.com/patent/US8329207B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-02",
+          "channel": "industry_report",
+          "publisher": "NutraIngredients",
+          "title": "NutraCast: Tingling-free beta-alanine opens up new opportunities in active nutrition",
+          "url": "https://www.nutraingredients.com/Article/2026/05/29/nutracast-itch-free-beta-alanine-opens-new-opportunities-in-active-nutrition/",
+          "whatItContributes": "2026-05-29：產業訪談，4X 用 Hydro Oleo、主打沒有麻感，以及從運動前補充擴到日常與女性使用者的說法。"
+        },
+        {
+          "accessed": "2026-12-02",
+          "channel": "exhibition",
+          "publisher": "WholeFoods Magazine",
+          "title": "2026 SupplySide Global Preview",
+          "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+          "whatItContributes": "攤位 4065 同時展示 CarnoSyn 4X 與 TriBsyn，並寫較低有效劑量、沒有感覺異常。沒有寫毫克。"
+        },
+        {
+          "accessed": "2026-12-02",
+          "channel": "supplier_site",
+          "publisher": "CarnoSyn",
+          "title": "CarnoSyn 4X",
+          "url": "https://www.carnosyn.com/carnosyn-4x/",
+          "whatItContributes": "超過 4 倍生物利用度、Hydro Oleo，以及官網比較圖。沒有毫克數。"
+        },
+        {
+          "accessed": "2026-12-02",
+          "channel": "supplier_site",
+          "publisher": "CarnoSyn",
+          "title": "CarnoSyn FAQs",
+          "url": "https://www.carnosyn.com/faqs/",
+          "whatItContributes": "3.2–6.4 g 是速釋與緩釋的建議、日本以外由 NAI 經銷，以及 TriBsyn 的 386 mg 是另一支。"
+        },
+        {
+          "accessed": "2026-12-02",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US8329207B2",
+          "url": "https://patents.google.com/patent/US8329207B2/en",
+          "whatItContributes": "緩釋 β-丙胺酸的已核准專利，受讓人是 NAI。"
+        },
+        {
+          "accessed": "2026-12-02",
+          "channel": "paper",
+          "publisher": "Amino Acids",
+          "title": "Beta-alanine (Carnosyn) supplementation in elderly subjects",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3374124/",
+          "whatItContributes": "緩釋 Carnosyn 每日 3.2 g、12 週的人體資料。不是 4X。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-02 以 CarnoSyn、CarnoSyn 4X、TriBsyn、beta-alanine、β-丙胺酸、貝他丙胺酸，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各搜一輪，並打開 carnosyn.com 的常見問答。問答寫除日本由清水化學經銷外，其餘國家由 NAI 自己經銷。沒有台灣公司頁寫 CarnoSyn 或 4X。iHealthy 與健身運動協會的文章談的是 β-丙胺酸這個成分，沒有這個商品名。查核日 2026-12-02。發布前用「CarnoSyn 台灣」與「β-丙胺酸 代理」再搜一次，仍沒有寫明 4X 的台灣原料頁。",
+        "supplierCountry": "美國（2026-04-20 發布稿的發稿地是加州 Carlsbad。專利受讓人地址寫 San Marcos）",
+        "supplierName": "Natural Alternatives International（CarnoSyn Brands）",
+        "taiwanPartyName": "本次查無 CarnoSyn 或 CarnoSyn 4X 的台灣原料代理、經銷或成品採用"
+      },
+      "tfda": {
+        "evidenceNotes": "CarnoSyn、beta-alanine、β-丙胺酸在原料與添加物都是 0 筆。添加物「丙胺酸」命中的是 L-丙胺酸（id 283）與 L-苯丙胺酸（id 220），外文名是 L-Alanine 與 L-Phenylalanine，不是 β-丙胺酸。這次沒查到，不是准用，也不是禁用。",
+        "lookupDate": "2026-12-02",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-02 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-12-02 06:14。L-丙胺酸與 L-苯丙胺酸的句子依助手資料。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "beta-alanine",
+            "matchedName": "",
+            "note": "英文 0 筆。CarnoSyn、β-丙胺酸、貝他丙胺酸同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "丙胺酸",
+            "matchedName": "",
+            "note": "原料 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "丙胺酸",
+            "matchedName": "L-苯丙胺酸；L-丙胺酸",
+            "note": "beta-alanine 與 β-丙胺酸在添加物是 0 筆。L-丙胺酸不是 β-丙胺酸。",
+            "restrictionNote": "id 220：L-Phenylalanine。id 283：L-Alanine。兩筆都是營養添加劑，限於補充食品中不足之營養素時使用，可於各類食品視需要使用。",
+            "resultCount": 2,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "beta-alanine",
+            "matchedName": "",
+            "note": "商品名 CarnoSyn 在添加物同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "丙胺酸",
+            "matchedName": "",
+            "note": "助手更新歷程沒有丙胺酸、beta-alanine 或 CarnoSyn 的異動。資料時間戳 2026-12-02 06:14。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
       }
     },
     {
@@ -37776,6 +39073,151 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "news",
+        "notes": "從 PR Newswire 2026-12-01 的試驗稿進到 Nutrients 論文與 maolac.com。SuperColostrum、MaolactinFMR、SuperColoSKN 是同公司的其他規格，沒有併進來。乳鐵蛋白已另有收錄。",
+        "scoutDate": "2026-12-02"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "PR Newswire 2026-12-01：Maolac 寫高劑量 MaolactinGI 相對安慰劑改善整體消化症狀與消化相關生活品質，並寫 500 mg 有助維持腸道菌相豐富度。",
+          "Nutrients 2026-10-28：高劑量組第 8 週 GSRS 總分變化 −2.66±1.58，安慰劑 −1.17±3.58（p=0.044）。腹痛、消化不良、便秘的組間差有標出 p 值。GERD-Q 沒有顯著組間差。Chao1 豐富度的高劑量對安慰劑差異在校正後 p=0.0496；Shannon 指數在高劑量與安慰劑組內都上升。經費由 Maolac 贊助。利益衝突節寫作者宣告沒有利益衝突。"
+        ],
+        "dosageNote": "500 mg 與 250 mg 是這篇試驗的劑量。330–620 mg 是官網句子，不是論文的分組。平台牛初乳兩筆都沒有寫每日毫克。",
+        "suggestedDosage": "論文的高劑量是每日 500 mg、低劑量每日 250 mg，早餐前兩顆膠囊吃 8 週。官網首頁把這支的每日量寫成 330–620 mg。兩處不一致，都留下。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "maolactin-gi",
+      "images": [
+        {
+          "caption": "Maolac 官網 MaolactinGI 頁的主視覺。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://maolac.com/wp-content/uploads/2026/04/GI-hero.jpg"
+        }
+      ],
+      "literature": {
+        "note": "已讀試驗食品、主要終點與菌相段落。低劑量多數沒有對安慰劑達到顯著。菌相的單屬變化論文寫成探索性。證據等級只標這篇人體試驗。",
+        "refs": [
+          {
+            "note": "Rao 等，Nutrients 2026, 18(21):3561。隨機雙盲安慰劑對照，納入 90 人、分析 83 人。高劑量每日 500 mg、低劑量 250 mg，介入 8 週。作者單位是 RDC Clinical、特拉維夫大學、Shamir Medical Center 與中央昆士蘭大學。經費來源寫 Maolac。",
+            "title": "Targeted Colostrum Bioactive Proteins Improve Gastrointestinal Symptoms and Modulate the Gut Microbiome",
+            "url": "https://doi.org/10.3390/nu18213561"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "bovine colostrum bioactive protein fraction",
+        "commonZh": "牛初乳蛋白分餾物（腸道取向）",
+        "scientific": "不適用植物學名。來源是牛初乳。Nutrients 2026 寫以過濾與純化降低酪蛋白、脂質與低分子量成分，濃縮含免疫球蛋白、醣蛋白與其他結構蛋白的分餾物。不是牛乳乳鐵蛋白，也不是整包未分餾的初乳粉。",
+        "trade": "MaolactinGI（Maolac 的商品名。同站另有 SuperColostrum、MaolactinFMR、SuperColoSKN，不是這支）"
+      },
+      "patent": {
+        "note": "2026-12-02 以 Maolac、MaolactinGI、colostrum protein fraction 檢索，沒有打開受讓人為 Maolac 的專利公開文本。沒有公開號就不能標成已有專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-02",
+          "channel": "news",
+          "publisher": "PR Newswire",
+          "title": "Maolac's Precision Colostrum Show Gut Benefits in Clinical Trial",
+          "url": "https://www.prnewswire.com/news-releases/maolacs-precision-colostrum-show-gut-benefits-in-clinical-trial-302953744.html",
+          "whatItContributes": "2026-12-01：500 mg 與 250 mg、83 人、症狀與菌相豐富度的公司說法，以及初乳取自小牛第一餐之後的剩餘初乳。"
+        },
+        {
+          "accessed": "2026-12-02",
+          "channel": "paper",
+          "publisher": "Nutrients",
+          "title": "Targeted Colostrum Bioactive Proteins Improve Gastrointestinal Symptoms and Modulate the Gut Microbiome",
+          "url": "https://www.mdpi.com/2072-6643/18/21/3561",
+          "whatItContributes": "分餾製程、GSRS 數字、GERD-Q 無顯著差、Chao1 與 Shannon 的差別，以及 Maolac 贊助。"
+        },
+        {
+          "accessed": "2026-12-02",
+          "channel": "supplier_site",
+          "publisher": "Maolac",
+          "title": "MaolactinGI",
+          "url": "https://maolac.com/maolactingi/",
+          "whatItContributes": "商品定位是初乳來源的腸道蛋白原料，以及頁面主視覺。"
+        },
+        {
+          "accessed": "2026-12-02",
+          "channel": "supplier_site",
+          "publisher": "Maolac",
+          "title": "Home",
+          "url": "https://maolac.com/",
+          "whatItContributes": "首頁把這支的每日量寫成 330–620 mg，並與 SuperColostrum 的 140 mg 分開。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-02 以 MaolactinGI、Maolactin、Maolac、SuperColostrum、牛初乳蛋白、精準初乳，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各搜一輪，並打開 maolac.com 的 MaolactinGI 頁。沒有台灣公司頁寫這個商品名。Ingredients Network 寫銷售市場含亞洲，供貨地是德國與以色列，沒有點名台灣公司。akta.pro 寫北美由 Caldic 經銷，那不是台灣。查核日 2026-12-02。發布前用「Maolac 台灣」與「Maolactin 台灣」再搜一次，仍沒有原料頁。",
+        "supplierCountry": "以色列（官網與 Ingredients Network 地址在 Tirat Carmel）",
+        "supplierName": "Maolac Ltd.",
+        "taiwanPartyName": "本次查無 MaolactinGI 的台灣原料代理、經銷或成品採用"
+      },
+      "tfda": {
+        "evidenceNotes": "MaolactinGI 與 Maolactin 在原料、添加物都是 0 筆。牛初乳命中兩筆：id 17617 牛初乳，備註空白；id 17626 牛初乳免疫球蛋白，備註只寫由牛初乳所製取。論文寫這支是濃縮後的蛋白分餾，含免疫球蛋白等，不是整包初乳，也不是單一免疫球蛋白。兩筆都沒有未確認標記，但對不到其中一列，先待覆核。添加物沒有牛初乳。",
+        "lookupDate": "2026-12-02",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-02 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-12-02 06:14（Asia/Taipei）。id 17617 與 id 17626 的句子依助手資料。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "MaolactinGI",
+            "matchedName": "",
+            "note": "商品名 0 筆。Maolactin、Maolac、SuperColostrum 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "牛初乳",
+            "matchedName": "牛初乳；牛初乳免疫球蛋白",
+            "note": "colostrum 只命中 id 17617。immunoglobulin 只命中 id 17626。",
+            "restrictionNote": "id 17617：外文名 Colostrum, Colostral milk。學名、部位、備註都空白。id 17626：外文名 Immunoglobulin。備註「由牛初乳所製取。」",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "牛初乳",
+            "matchedName": "",
+            "note": "添加物 0 筆。colostrum、immunoglobulin、MaolactinGI 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "牛初乳",
+            "matchedName": "",
+            "note": "助手更新歷程沒有牛初乳、免疫球蛋白或 MaolactinGI 的異動。資料時間戳 2026-12-02 06:14。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
         "channel": "industry_report",
         "notes": "從 Future Market Insights 2026-11-18 更新的褐藻糖膠市場頁點名的 Marinova 進入 Maritech Undaria 產品頁、GRN 565 與 PMC5950942，再打開翰新、宸品與登盛。墨角藻規格與 Mozuku 沒有併進這張卡。InSea2 的多酚也不是這支。",
         "scoutDate": "2026-11-23"
@@ -40786,6 +42228,188 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 WholeFoods 的 SupplySide Global 2026 攤位預告看到 Givaudan 將展示 OatWell，再進到奇華頓與 Swedish Oat Fiber 頁、BELT 論文、仕琦目錄與康寶萊 2023 年成品稿。同一句裡的 Glucevia 是歐洲白蠟樹，平台列未確認，沒有收。Svetol 是綠咖啡，這次沒有併進燕麥這一筆。酵母來源的 β-葡聚醣已另有收錄。",
+        "scoutDate": "2026-12-02"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "奇華頓 OatWell 頁：寫超過 60 篇出版物，範圍包含菌相、腸道、膽固醇與血糖。頁面把這些寫成燕麥 β-葡聚醣的相關效益，不是單一篇的結論。",
+          "Swedish Oat Fiber 頁：寫膽固醇、腸道菌相、飽足與餐後血糖，並寫 EFSA 與 FDA 對 β-葡聚醣有已核准宣稱。這一頁沒有抄出宣稱所需的克數。",
+          "BELT 試驗：83 名義大利成人、交叉設計、每日 3 g 燕麥 β-葡聚醣，來源寫 Oatwell 基底的 Beta Heart。8 週時 LDL 膽固醇較基線下降 15.1%，文中寫與安慰劑相比也有顯著差。空腹血糖沒有改變。"
+        ],
+        "dosageNote": "3 g 是這篇試驗裡 β-葡聚醣的量，不是 BG28 粉末本身的克數，也不是平台上限。奇華頓表把 BG28 寫成纖維 50%、β-葡聚醣 28%、蛋白 23%。Swedish Oat Fiber 表把 BG28 寫成纖維 49–57%、β-葡聚醣 26.5–29.5%、蛋白 ≤22%。兩表不一致，都留下。綠燕麥的 300 毫克不套到這支。",
+        "suggestedDosage": "這次打開的奇華頓與 Swedish Oat Fiber 產品頁沒有寫每日克數。BELT 用的是每日 3 g 燕麥 β-葡聚醣。仕琦的燕麥粉22頁也沒有寫克數。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "oatwell",
+      "images": [
+        {
+          "caption": "奇華頓 OatWell 頁的穀物情境圖，不是原料粉末特寫。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.givaudan.com/sites/givaudanweb.int/files/2023-01/GIV_MorningCereals_800x800.webp"
+        }
+      ],
+      "literature": {
+        "note": "奇華頓另點名 Ferguson 2019 與 Poeker 2018。這次沒有逐篇打開，證據等級只標 BELT 這篇人體試驗。",
+        "refs": [
+          {
+            "note": "交叉、雙盲、安慰劑對照，83 人，每日 3 g 燕麥 β-葡聚醣，產品寫 The Oatwell based Beta Heart（Herbalife），8 週。LDL 較基線下降，空腹血糖無變化。讀取的是摘要與試驗食品段落。",
+            "title": "A Randomized Placebo-Controlled Clinical Trial to Evaluate the Medium-Term Effects of Oat Fibers on Human Health: The BELT Study",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7146517/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "oat bran beta-glucan",
+        "commonZh": "燕麥麩 β-葡聚醣",
+        "scientific": "Avena sativa（燕麥麩。Swedish Oat Fiber 寫溫和分級，濃縮穀粒的纖維部位，β-葡聚醣 14–28%。不是燕麥殼，也不是綠燕麥的麥穗、麥桿與葉，更不是啤酒酵母的 β-葡聚醣。）",
+        "trade": "OatWell（Swedish Oat Fiber／Givaudan 的商品名。規格含 BG14、BG22、BG28。仕琦頁寫燕麥粉22，對到 22% 這一檔）"
+      },
+      "patent": {
+        "note": "仕琦頁寫「專利製程」，沒有專利號。奇華頓與 Swedish Oat Fiber 這次打開的頁也沒有公開號。沒有公開號就不能標成已有專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-02",
+          "channel": "exhibition",
+          "publisher": "WholeFoods Magazine",
+          "title": "2026 SupplySide Global Preview",
+          "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+          "whatItContributes": "2026-09-21：Givaudan 攤位 3264 將展示 OatWell，與 Svetol、Glucevia 列在同一句。"
+        },
+        {
+          "accessed": "2026-12-02",
+          "channel": "supplier_site",
+          "publisher": "Givaudan",
+          "title": "Oat fibre goodness for nutritious food experiences",
+          "url": "https://www.givaudan.com/taste-wellbeing/does-good/nutri-essentials/oatwell",
+          "whatItContributes": "BG14、BG22、BG28 的纖維、β-葡聚醣與蛋白比例，以及頁面情境圖。"
+        },
+        {
+          "accessed": "2026-12-02",
+          "channel": "supplier_site",
+          "publisher": "Swedish Oat Fiber",
+          "title": "OatWell",
+          "url": "https://sweoat.com/our-products/oatwell/",
+          "whatItContributes": "14–28% 的範圍、BG28 的區間規格、瑞典產地，以及亞太聯絡不是台灣公司。"
+        },
+        {
+          "accessed": "2026-12-02",
+          "channel": "paper",
+          "publisher": "Nutrients",
+          "title": "The BELT Study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7146517/",
+          "whatItContributes": "每日 3 g、Oatwell 基底 Beta Heart、83 人與 LDL、血糖結果。"
+        },
+        {
+          "accessed": "2026-12-02",
+          "channel": "other",
+          "publisher": "仕琦",
+          "title": "燕麥粉22- Oatwell",
+          "url": "https://www.skyrich.com.tw/product.php?act=view&no=43",
+          "whatItContributes": "台灣目錄列出 Oatwell 燕麥粉22，站名自述代理銷售。"
+        },
+        {
+          "accessed": "2026-12-02",
+          "channel": "news",
+          "publisher": "PR Newswire",
+          "title": "康寶萊推出一系列為亞太區消費者度身訂造的新保健產品",
+          "url": "https://www.prnewswire.com/apac/zh/news-releases/-302015342.html",
+          "whatItContributes": "2023-12-14：台灣 Beta Heart／倍他營養燕麥飲含 Oatwell。這是成品採用。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-02 以 OatWell、Oatwell、燕麥β-葡聚醣、燕麥麩、Avena sativa、Givaudan、Swedish Oat Fiber，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開仕琦產品頁。頁名是「燕麥粉22- Oatwell®」，站名自述「代理銷售全球頂尖供應商機能性保健素材」。這一頁沒有寫獨家，也沒有寫 Givaudan 或 Swedish Oat Fiber 授權仕琦。Swedish Oat Fiber 的聯絡頁把亞太寫成 Givaudan 信箱，沒有點名仕琦，所以不升格成原廠證實或獨家代理。康寶萊 2023-12-14 新聞稿寫台灣 Beta Heart／倍他營養燕麥飲含 Oatwell，那是成品採用。abudaigo 賣場頁寫每份 3 克燕麥 β-葡聚醣，是經銷成品的賣場，不是原料契約。查核日 2026-12-02。",
+        "supplierCountry": "瑞典（Swedish Oat Fiber AB 在 Bua。奇華頓頁寫燕麥在瑞典與芬蘭加工）",
+        "supplierName": "Swedish Oat Fiber（頁面寫由 Givaudan 支持；奇華頓亦以自己的頁面銷售 OatWell）",
+        "taiwanPartyName": "仕琦（Sky Rich，原料目錄。站名自述代理銷售）；康寶萊台灣倍他營養燕麥飲（成品採用）"
+      },
+      "tfda": {
+        "evidenceNotes": "OatWell 在原料與添加物都是 0 筆。中文名 β-聚葡萄糖有兩筆：id 17360 寫由大麥、燕麥、黑麥、小麥製取；id 17548 寫由出芽短梗黴與啤酒酵母製取。OatWell 是燕麥麩，對到 17360，不是 17548。燕麥另命中殼（id 16390）與綠燕麥萃取粉（id 17367，每日 300 毫克，部位麥穗、麥桿、葉），都不是麩的 β-葡聚醣。同名兩筆，先待覆核。",
+        "lookupDate": "2026-12-02",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-02 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查詢助手細節時間戳 2026-12-02 06:14。id 17360、17548、16390、17367 依助手資料。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "OatWell",
+            "matchedName": "",
+            "note": "商品名 0 筆。Oatwell 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "β-聚葡萄糖",
+            "matchedName": "β-聚葡萄糖；β-聚葡萄糖",
+            "note": "兩筆都沒有未確認標記，也沒有寫 OatWell 或每日克數。",
+            "restrictionNote": "id 17360：外文名 β-glucan。備註「由大麥、燕麥、黑麥、小麥所製取。」id 17548：備註「由Aureobasidium pullulans,Saccharomyces cerevisiae為來源製成。」",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "燕麥",
+            "matchedName": "燕麥；β-聚葡萄糖；綠燕麥萃取粉；膳食纖維",
+            "note": "殼與綠燕麥不是這支麩濃縮物。300 毫克上限只寫在綠燕麥那一筆。",
+            "restrictionNote": "id 16390：Avena sativa L.，部位殼。id 17367：綠燕麥萃取粉，部位麥穗、麥桿、葉，每日 300 毫克以下。id 17386：膳食纖維，備註舉例可標「燕麥纖維」。",
+            "resultCount": 4,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "β-聚葡萄糖",
+            "matchedName": "",
+            "note": "添加物 0 筆。OatWell 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "燕麥",
+            "matchedName": "焦糖色素",
+            "note": "沒有把焦糖色素當成 OatWell 的規格。",
+            "restrictionNote": "id 854 的使用範圍寫穀類早餐不包括燕麥片。這是排除句子，不是燕麥添加物。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "燕麥",
+            "matchedName": "",
+            "note": "助手更新歷程沒有燕麥、β-聚葡萄糖或 OatWell 的異動。資料時間戳 2026-12-02 06:14。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
       }
     },
     {

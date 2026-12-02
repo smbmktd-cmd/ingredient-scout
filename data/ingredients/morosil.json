@@ -1,0 +1,173 @@
+{
+  "id": "morosil",
+  "example": false,
+  "names": {
+    "commonZh": "摩洛血橙果汁萃取粉",
+    "commonEn": "Moro blood orange juice extract",
+    "trade": "MOROSIL（Bionap 的商品名；頁上亦寫 Morosil）",
+    "scientific": "Citrus sinensis (L.) Osbeck（Moro 品種的果汁做成粉末。Bionap 產品頁這樣寫。不是陳皮的果皮，也不是橙皮苷純化物。）"
+  },
+  "supply": {
+    "supplierName": "Bionap",
+    "supplierCountry": "義大利（試驗寫 Bionap S.R.L.，Belpasso, Catania）",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "統園企業（產品頁自述獨家代理）",
+    "relationshipNote": "2026-12-03 以 MOROSIL、Morosil、摩洛血橙、血橙、Bionap、Citrus sinensis，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開統園產品頁。頁文寫「Morosil ® 是統園獨家代理品牌原料」，並寫 75：1。這是統園自述，不是 Bionap 經銷名單，不升格成原廠證實的獨家。這次打開的 Bionap 產品頁沒有寫 75：1，也沒有點名統園。會昌實業的 MOROSIL 頁轉述「品牌原料由統園企業獨家代理」，會昌不是另一家代理。台灣商標 MOROSIL 的權利人是義大利 Bionap。查核日 2026-12-03。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "MOROSIL、血橙與甜橙在原料、添加物都是 0 筆。Citrus sinensis 只命中陳皮，id 16896，部位果皮，不是果汁。橙皮苷有兩筆：α-醣化橙皮苷 id 17381 有列，純化物 id 16545 標未確認、尚不得用於食品。這支是果汁萃取，不是那兩筆，但果汁沒有單獨列名，先待覆核。",
+    "lookupDate": "2026-12-03",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "MOROSIL",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。Morosil、血橙、甜橙同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Citrus sinensis",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "陳皮",
+        "restrictionNote": "id 16896：外文名 Citri Reticulatae Pericarpium。學名 Citrus reticulata Blanco, Citrus sinensis (L.) Osbeck。部位果皮。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "只對到果皮。沒有把陳皮當成這支果汁。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "橙皮苷",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "α-醣化橙皮苷；α-醣化柑果苷；柑果苷；橙皮苷",
+        "restrictionNote": "id 17381：α-醣化橙皮苷有使用限制，每日以 α-醣化橙皮苷計 450 毫克。id 16545：部位純化物。備註「非屬准用之食品添加物或可供食品使用之原料，尚不得用於食品。」",
+        "unconfirmedSafety": true,
+        "note": "未確認的是純化物那一筆。hesperidin 同樣這兩筆。試驗批次含橙皮苷，不把整支果汁萃取改成那一筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "MOROSIL",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。血橙同樣 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "橙皮苷",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "甲基柑果苷（維生素P）",
+        "restrictionNote": "外文名 Methyl Hesperidin。各類食品視實際需要適量使用。限於補充食品中不足之營養素時使用。",
+        "unconfirmedSafety": false,
+        "note": "甲基柑果苷不是 MOROSIL。"
+      },
+      {
+        "tab": "history",
+        "keyword": "橙皮苷",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程沒有橙皮苷、陳皮或 MOROSIL 的異動。資料時間戳 2026-12-03 06:15。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-03 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。id 16896、17381、16545 依查詢助手，時間戳 2026-12-03 06:15。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Bionap 產品頁：寫 MOROSIL 可用於體重管理，並寫對脂肪堆積的作用可間接連到心血管功能。建議量每日 400 mg。這些是供應商句子。",
+      "Nutrients 2022：超重成人、隨機雙盲安慰劑對照、每日 400 mg、6 個月。體重下降 4.2% 對安慰劑 2.2%（p = 0.015）。腰圍、臀圍、脂肪量也寫成與安慰劑有差。肝臟安全指標在文中寫維持在正常範圍。"
+    ],
+    "suggestedDosage": "Bionap 產品頁寫每日 400 mg。同一劑量用在 2022 年試驗，每粒 400 mg，早餐後配水。統園頁另寫 75：1，沒有寫每日毫克。",
+    "dosageNote": "400 mg 同時是供應商建議與這篇試驗的每日劑量，不是平台上限。75：1 只出現在統園頁。試驗那一批的 HPLC 寫橙皮苷 2.13%、抗壞血酸 4.5%、總多酚 4%；紫外法花青素 0.9%。這是該批次，不是每一批的規格表。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "這次打開的 Bionap 產品頁、統園頁與 2022 年論文沒有專利號。台灣商標不是專利。沒有公開號就不能標成已有專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effectiveness of “Moro” Blood Orange Citrus sinensis Osbeck (Rutaceae) Standardized Extract on Weight Loss in Overweight but Otherwise Healthy Men and Women",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8838101/",
+        "note": "隨機、雙盲、安慰劑對照。批次 02201901-06，Bionap 提供，每粒 400 mg，早餐後，6 個月。體重 4.2% 對 2.2%。讀取的是摘要與萃取規格段。"
+      }
+    ],
+    "note": "供應商文宣寫有兩項人體試驗。這次只打開這一篇，證據等級只標這一篇。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://bionap.com/assets/images/products/morosil/morosil_1.png",
+      "localPath": "",
+      "caption": "Bionap MOROSIL 產品頁的圖片。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2026 SupplySide Global Preview",
+      "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+      "publisher": "WholeFoods Magazine",
+      "channel": "exhibition",
+      "accessed": "2026-12-03",
+      "whatItContributes": "Bionap 攤位將介紹 MOROSIL，並與 VERBALIEF、ODILIA 分開寫。"
+    },
+    {
+      "title": "MOROSIL",
+      "url": "https://bionap.com/products/morosil",
+      "publisher": "Bionap",
+      "channel": "supplier_site",
+      "accessed": "2026-12-03",
+      "whatItContributes": "果汁來源、Moro 品種、每日 400 mg，以及產品圖。"
+    },
+    {
+      "title": "Moro blood orange standardized extract and weight loss",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8838101/",
+      "publisher": "Nutrients",
+      "channel": "paper",
+      "accessed": "2026-12-03",
+      "whatItContributes": "6 個月、400 mg、體重百分比，以及該批次的橙皮苷含量。"
+    },
+    {
+      "title": "摩洛血橙濃縮粉",
+      "url": "https://www.tyig.com.tw/web/product/product_in.jsp?dm_no=DM1585834353649&lang=tw&pdid=PD1587092921052&sub_no=DM1585834497190",
+      "publisher": "統園企業",
+      "channel": "other",
+      "accessed": "2026-12-03",
+      "whatItContributes": "統園自述獨家代理，並寫 75：1。"
+    },
+    {
+      "title": "MOROSIL 摩洛血橙萃取",
+      "url": "https://www.atp-bio.com/exclusive/atp-exclusive/morosil-214.html",
+      "publisher": "會昌實業",
+      "channel": "other",
+      "accessed": "2026-12-03",
+      "whatItContributes": "轉述原料由統園獨家代理。會昌不是第二家代理。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-03",
+    "notes": "從 WholeFoods 的 SupplySide Global 2026 預告看到 Bionap 攤位的 MOROSIL，再進到產品頁、2022 年論文、統園與會昌。同一攤的 VERBALIEF 與 ODILIA 已另有收錄。香檸檬與檸檬不是這支血橙。"
+  }
+}

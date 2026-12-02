@@ -1,0 +1,169 @@
+{
+  "id": "gutgard",
+  "example": false,
+  "names": {
+    "commonZh": "光果甘草根萃取（低甘草酸）",
+    "commonEn": "deglycyrrhizinated licorice root extract",
+    "trade": "GutGard（Natural Remedies 的商品名；頁上亦寫 Gutgard）",
+    "scientific": "Glycyrrhiza glabra L.（根。官網寫類黃酮大於 10%、光甘草定 3.5%、甘草酸小於 0.5%。2011 年消化不良試驗寫甘草酸 ≤0.5%。2025 年胃食道逆流試驗寫 ≤3.0%。三處不一致，都留下。不是野甘草 Scoparia dulcis。）"
+  },
+  "supply": {
+    "supplierName": "Natural Remedies",
+    "supplierCountry": "印度（試驗寫 Bengaluru／Bangalore）",
+    "relationship": "unknown",
+    "taiwanPartyName": "待確認",
+    "relationshipNote": "2026-12-03 以 GutGard、Gutgard、Natural Remedies、光果甘草、甘草萃取、Glycyrrhiza glabra，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。搜尋摘要有一則生資 2018-08-15 標題寫獨家代理 GutGard。直接開啟該網址時，這次的程式請求得到 HTTP 406；另一個讀取落到生資現行原料清單，清單裡沒有 GutGard。標題摘要不能當成已核對的代理正文，所以不升格，也不把沒讀完的那一頁寫成查無。已打開麥司克產品列表，看得到的是 Gutreset 印度甘草，不是 GutGard。英國草本舖賣的是光果甘草草本，不是這個商品名。查核日 2026-12-03。還缺的是 2018 年那則公告的正文。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "GutGard 在原料與添加物都是 0 筆。中文「甘草」原料有 2 筆：id 16931 是光果甘草與烏拉爾甘草的根、莖，備註不得單一原料使用；另一筆是野甘草。添加物「甘草」有 6 筆甜味劑，包括甘草萃，不得用於代糖錠劑及粉末。根萃取與甜味劑都沾到，先待覆核。",
+    "lookupDate": "2026-12-03",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "GutGard",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。Gutgard 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "甘草",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "甜珠草；珠仔草；金荔枝；野甘草；甘草",
+        "restrictionNote": "id 16931：外文名 Glycyrrhizae Radix。學名 Glycyrrhiza glabra L., Glycyrrhiza uralensis Fisch.。部位根、莖。備註「不得單一原料使用。」id 16806：學名 Scoparia dulcis L.，部位全草。",
+        "unconfirmedSafety": false,
+        "note": "Glycyrrhiza 與 glabra 的甘草那一筆是 id 16931。野甘草不是這支。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "甘草",
+        "category": "",
+        "resultCount": 6,
+        "matchedName": "甘草素；甘草酸鈉；甘草萃；甘草酸銨；甘草酸一銨；單尿甘酸甘草酸",
+        "restrictionNote": "六筆都是甜味劑，可於各類食品視需要適量使用，不得使用於代糖錠劑及粉末。甘草萃的外文名是 Licorice Extracts。",
+        "unconfirmedSafety": false,
+        "note": "GutGard 沒有寫成這六個品名中的哪一個。Glycyrrhizin 命中的是甘草素，不是根萃取商品名。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "GutGard",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名在添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "甘草",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程沒有甘草或 GutGard 的異動。資料時間戳 2026-12-03 06:15。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-03 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。id 16931 與添加物甘草萃依查詢助手，時間戳 2026-12-03 06:15。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Natural Remedies 的 GutGard 頁：燒心與逆流那一項寫每日兩次、每次 75 mg、飯前，並把燒心頻率減少 87%、逆流頻率減少 95% 寫成結果。這些百分比是這一頁的句子。",
+      "2011 年消化不良試驗：GutGard 75 mg、每日兩次、30 天。總症狀分數與 Nepean 消化不良指數相對安慰劑下降。納入時 54 人。",
+      "2025 年胃食道逆流試驗：篩檢 296 人、納入 200 人、28 天、每次 75 mg、每日兩次、飯後。生活品質 p = 0.014。燒心在第 14 與 28 天、逆流在第 7、14、28 天寫成早於安慰劑改善。"
+    ],
+    "suggestedDosage": "官網的燒心項目與兩篇打開的試驗都用 75 mg、每日兩次。2013 年幽門螺旋桿菌試驗是每日一次 150 mg、60 天。官網另寫一項代謝研究每日一次 300 mg。",
+    "dosageNote": "75 mg 兩次是供應商頁與 2011、2025 兩篇試驗的劑量。150 mg 一次與 300 mg 一次是另外的用法，沒有合成一個每日上限。平台對甘草根的句子是不得單一原料使用，沒有寫毫克。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "這次打開的 GutGard 頁沒有專利號。2013 年一篇光甘草定綜述寫 GutGard 的萃取方法沒有公開。沒有公開號就不能標成已有專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "An Extract of Glycyrrhiza glabra (GutGard) Alleviates Symptoms of Functional Dyspepsia",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3123991/",
+        "note": "隨機、雙盲、安慰劑對照。75 mg 每日兩次、30 天。規格寫甘草酸 ≤0.5%、類黃酮 ≥10%、光甘草定 ≥3.5%。"
+      },
+      {
+        "title": "Efficacy and Safety of GutGard in Managing Gastroesophageal Reflux-Related Symptoms",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11892464/",
+        "note": "隨機、雙盲、安慰劑對照。納入 200 人、28 天、75 mg 每日兩次、飯後。規格寫甘草酸 ≤3.0%，與官網及 2011 年論文的 0.5% 不一致。"
+      }
+    ],
+    "note": "官網寫 6 項以上人體試驗。證據等級只標這兩篇已打開的試驗。幽門螺旋桿菌那篇這次沒有逐段核對數字，不另標。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://cdn.prod.website-files.com/6a0d43b82a41cfe209379fdd/6ac8ddc321c74f2ac2a2ef4a_gutgard-banner.webp",
+      "localPath": "",
+      "caption": "Natural Remedies GutGard 頁的橫幅圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2026 SupplySide Global Preview",
+      "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+      "publisher": "WholeFoods Magazine",
+      "channel": "exhibition",
+      "accessed": "2026-12-03",
+      "whatItContributes": "Natural Remedies 攤位列出 GutGard，與 BacoMind、Ashwa 30 分開。"
+    },
+    {
+      "title": "GutGard",
+      "url": "https://naturalremedieshumanhealth.com/gutgard/",
+      "publisher": "Natural Remedies",
+      "channel": "supplier_site",
+      "accessed": "2026-12-03",
+      "whatItContributes": "類黃酮、光甘草定、甘草酸小於 0.5%，以及 75 mg 兩次的頁面結果。"
+    },
+    {
+      "title": "GutGard for functional dyspepsia",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3123991/",
+      "publisher": "Evidence-Based Complementary and Alternative Medicine",
+      "channel": "paper",
+      "accessed": "2026-12-03",
+      "whatItContributes": "75 mg 每日兩次、30 天，以及甘草酸 ≤0.5% 的規格。"
+    },
+    {
+      "title": "GutGard for reflux-related symptoms",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11892464/",
+      "publisher": "Evidence-Based Complementary and Alternative Medicine",
+      "channel": "paper",
+      "accessed": "2026-12-03",
+      "whatItContributes": "200 人、28 天、飯後 75 mg 兩次，以及甘草酸 ≤3.0% 的另一套規格。"
+    },
+    {
+      "title": "麥司克產品介紹",
+      "url": "https://www.maxcarecorp.com/cat/products",
+      "publisher": "麥司克",
+      "channel": "other",
+      "accessed": "2026-12-03",
+      "whatItContributes": "列表看得到 Gutreset，沒有 GutGard。兩支不合併。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-03",
+    "notes": "從 WholeFoods 的 SupplySide Global 2026 預告看到 Natural Remedies 攤位的 GutGard，再進到品牌頁與兩篇試驗，並核對生資網址與麥司克列表。同一攤的 BacoMind 是未確認方向的假馬齒莧，沒有收。野甘草不是光果甘草。"
+  }
+}

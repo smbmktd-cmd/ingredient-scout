@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-03",
+  "example": false,
+  "title": "2026-12-03 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：Layn 羅漢果水煎為新聞；MOROSIL、GutGard、MyCondro 為展覽；NUTRIOSE 為產業報導。未收未確認安全性項目：印度小檗（Novaberin，Berberis aristata，id 16080）、總序天冬（SRI-81 等 Shatavari，Asparagus racemosus，id 16069）、槐樹花與果實（Elissara 含的 Sophora japonica，id 16519）、裸藻（BetaVia，Euglena gracilis，id 16426）、納豆激酶純化物（NSK-SD，id 16424）、橙皮苷純化物（DiosVein，id 16545）、菸醯胺單核苷酸（Layn 攤位另提的 NMN，id 16552）、芒果葉（Zynamite，id 16220）。羅漢果果實不是醣苷甜味劑。血橙果汁不是陳皮，也不是橙皮苷純化物。野甘草不是光果甘草。家禽畜軟骨素不是發酵軟骨素。玉米澱粉那一筆不能直接套小麥 FB06。Gutreset 不是 GutGard。",
+  "picks": [
+    "layn-monk-decoction",
+    "morosil",
+    "gutgard",
+    "nutriose",
+    "mycondro"
+  ]
+}

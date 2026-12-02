@@ -1,0 +1,177 @@
+{
+  "id": "mycondro",
+  "example": false,
+  "names": {
+    "commonZh": "發酵來源軟骨素",
+    "commonEn": "fermentation-derived chondroitin sulfate",
+    "trade": "MyCondro（Gnosis by Lesaffre 的現行商品名。Nutraceutical Business Review 2025-04-02 寫 2016 年推出時叫 Mythocondro，後來改名。2019 年論文仍寫 Mythocondro）",
+    "scientific": "不適用植物學名。2019 年論文寫非硫酸化骨架來自大腸桿菌 O5:K4:H4 菌株 U1-41（ATCC 23502）的莢膜多醣，菌株非基改，再經化學硫酸化。不是家禽或家畜軟骨。"
+  },
+  "supply": {
+    "supplierName": "Gnosis by Lesaffre",
+    "supplierCountry": "義大利（論文寫受試物由義大利 Desio 的 Gnosis by Lesaffre 提供；集團為法國 Lesaffre）",
+    "relationship": "unknown",
+    "taiwanPartyName": "你的補充品（自述 2024-03 與 Gnosis S.p.A. 簽約；該頁沒有寫 MyCondro）",
+    "relationshipNote": "2026-12-03 以 MyCondro、Mythocondro、Gnosis、Lesaffre、樂斯福、發酵軟骨素、非動物軟骨素、chondroitin fermentation，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。已打開漢馨的 Gnosis 頁，有 Quatrefolic，沒有 MyCondro。2024 年交流會寫的是 Quatrefolic、Quatreflora 與 ibSium。生資清單的軟骨素 90% 是豬與鯊魚。已打開你的補充品品牌授權頁，原文是「2024.03與 Gnosis S.p.A.原廠簽約」，同一頁沒有 MyCondro 或 Mythocondro。頁首寫直接賣給終端消費者。這是該公司自述的原廠合約，不能升成這個商品的原料代理。Denk 是德國頁。沒有看到寫明 MyCondro 的台灣原料頁，但這條合約還沒對到商品，所以不寫查無。查核日 2026-12-03。發布前再搜「MyCondro 台灣」，新打開的就是這一頁。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "MyCondro 與 Mythocondro 在原料、添加物都是 0 筆。軟骨素有列名，id 17629，部位限家禽、畜類的傳統供食部位，備註空白。論文寫這支由大腸桿菌莢膜多醣再硫酸化，不是那個部位。名稱命中但部位不符，先待覆核。",
+    "lookupDate": "2026-12-03",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "MyCondro",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。Mythocondro 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "軟骨素",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "軟骨素",
+        "restrictionNote": "id 17629：外文名 Chondroitin。部位「由家禽、畜類之傳統供食用部位製取」。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "chondroitin 同樣只命中這一筆。沒有未確認標記。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "軟骨素",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。chondroitin 與 MyCondro 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "軟骨素",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程沒有軟骨素或 MyCondro 的異動。資料時間戳 2026-12-03 06:15。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-03 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。id 17629 依查詢助手，時間戳 2026-12-03 06:15。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Nutraceutical Business Review 2025-04-02 引述 Gnosis：發酵製程有專利，兩項藥物動力學寫生物利用度比動物來源高 45%，兩項臨床寫每日 600 mg。專利號沒有出現在這一頁。45% 是公司說法，這次沒有打開那兩篇藥物動力學全文。",
+      "Nutrients 2019：60 名超重且有症狀的膝關節炎成人，每日 600 mg Mythocondro 或安慰劑、12 週。Tegner Lysholm 膝分數增加 10.64 分，WOMAC 下降 12.24 分，C 反應蛋白下降 0.14 mg/dL。受試物由 Gnosis by Lesaffre 提供。"
+    ],
+    "suggestedDosage": "2019 年試驗用的是每日 600 mg、12 週。ClinicalTrials.gov NCT07493239 另列 MyCondro 每日 300 mg 與 600 mg 兩組、12 週。Denk 頁沒有寫毫克。",
+    "dosageNote": "600 mg 是 2019 年論文的每日劑量。300 mg 只出現在試驗登記，這次沒有讀到結果，不能把兩個劑量寫成已有同樣效果。平台的軟骨素列名沒有寫每日毫克，部位也不是發酵。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "Denk 頁與 2025-04-02 的改名報導都寫專利發酵製程，兩頁都沒有公開號。2019 年論文描述製程，也沒有號碼。沒有公開號就不能標成已有專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effectiveness of Non-Animal Chondroitin Sulfate Supplementation in the Treatment of Moderate Knee Osteoarthritis in a Group of Overweight Subjects",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6769794/",
+        "note": "隨機、雙盲、安慰劑對照試點。60 人、每日 600 mg、12 週。商品名寫 Mythocondro，供應者寫 Gnosis by Lesaffre。菌株寫 E. coli O5:K4:H4 U1-41（ATCC 23502）。"
+      }
+    ],
+    "note": "NCT07493239 登記了 MyCondro 300 mg 與 600 mg。這次沒有讀到結果論文，證據等級只標 2019 這一篇。論文商品名與現行商品名不同，都留下。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.denkingredients.de/wp-content/uploads/2025/10/markenrohstoff_mycondro_01.svg",
+      "localPath": "",
+      "caption": "Denk Ingredients 的 MyCondro 品牌圖。Gnosis 產品頁這次沒有打開。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2026 SupplySide Global Preview",
+      "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+      "publisher": "WholeFoods Magazine",
+      "channel": "exhibition",
+      "accessed": "2026-12-03",
+      "whatItContributes": "Gnosis 攤位 4765 將展示 MyCondro，並寫生物利用度與較低劑量。同一句的 MenaQ7 是維生素 K2，已另有收錄。"
+    },
+    {
+      "title": "SupplySide Global 2026: What’s happening on the show floor",
+      "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-12-03",
+      "whatItContributes": "Gnosis 攤位把 MyCondro 與 MenaQ7、Quatrefolic 並列。後兩支沒有併進這一筆。"
+    },
+    {
+      "title": "Non-animal chondroitin sulfate in overweight adults with knee osteoarthritis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6769794/",
+      "publisher": "Nutrients",
+      "channel": "paper",
+      "accessed": "2026-12-03",
+      "whatItContributes": "每日 600 mg、12 週、菌株與 Mythocondro 名稱。"
+    },
+    {
+      "title": "MyCondro",
+      "url": "https://www.denkingredients.de/en/health-ingredients/mycondro/",
+      "publisher": "Denk Ingredients",
+      "channel": "other",
+      "accessed": "2026-12-03",
+      "whatItContributes": "德國經銷頁寫非動物來源與專利發酵，並提供品牌圖。不是台灣公司。"
+    },
+    {
+      "title": "Gnosis",
+      "url": "https://www.hansient.com.tw/supplier/gnosis/",
+      "publisher": "漢馨科技",
+      "channel": "other",
+      "accessed": "2026-12-03",
+      "whatItContributes": "台灣供應商頁列 Gnosis 的 Quatrefolic，沒有 MyCondro。"
+    },
+    {
+      "title": "MyCondro: a new name for a new era",
+      "url": "https://nutraceuticalbusinessreview.com/mycondro-a-new-name-for-a-new-era",
+      "publisher": "Nutraceutical Business Review",
+      "channel": "news",
+      "accessed": "2026-12-03",
+      "whatItContributes": "2025-04-02：2016 年的 Mythocondro 改名為 MyCondro，並引述每日 600 mg 與生物利用度高 45%。"
+    },
+    {
+      "title": "品牌授權計畫",
+      "url": "https://www.supplements.com.tw/pages/%E5%93%81%E7%89%8C%E6%8E%88%E6%AC%8A%E8%A8%88%E7%95%AB",
+      "publisher": "你的補充品",
+      "channel": "other",
+      "accessed": "2026-12-03",
+      "whatItContributes": "自述 2024-03 與 Gnosis S.p.A. 簽約。頁面沒有寫 MyCondro。"
+    },
+    {
+      "title": "NCT07493239",
+      "url": "https://clinicaltrials.gov/study/NCT07493239",
+      "publisher": "ClinicalTrials.gov",
+      "channel": "other",
+      "accessed": "2026-12-03",
+      "whatItContributes": "登記 MyCondro 每日 300 mg 與 600 mg、12 週。這次沒有讀到結果。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-03",
+    "notes": "從 SupplySide Global 2026 攤位預告看到 MyCondro，再對到 2019 年論文、2025 年改名報導、試驗登記、Denk、漢馨、生資與你的補充品。葡萄糖胺硫酸鹽是另一筆未確認，沒有收。Gnosis 的其他原料合約不是這個商品名。"
+  }
+}

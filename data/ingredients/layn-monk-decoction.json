@@ -1,0 +1,152 @@
+{
+  "id": "layn-monk-decoction",
+  "example": false,
+  "names": {
+    "commonZh": "羅漢果水煎粉與水煎液",
+    "commonEn": "monk fruit decoction powder and liquid",
+    "trade": "無獨立商品名。Layn Natural Ingredients（桂林萊茵生物）以 monk fruit decoction powder／liquid 供應。同站另有高純度羅漢果萃取與複配甜味劑 Lovia，不是這支。",
+    "scientific": "Siraitia grosvenorii（平台亦列 Momordica grosvenori Swingle）。水煎用的是果實。Layn 羅漢果頁寫育種把果實裡的 Mogroside V 從 0.3% 提高到 0.6%，那是果實含量，不是水煎粉規格。"
+  },
+  "supply": {
+    "supplierName": "Layn Natural Ingredients（桂林萊茵生物科技）",
+    "supplierCountry": "中國（SupplySide 新聞稿的對外窗口在美國加州爾灣）",
+    "relationship": "unknown",
+    "taiwanPartyName": "聚瀚國際（化妝品目錄列出萊茵生物羅漢果提取物）；恒宜貿易販售未寫品牌的羅漢果系列",
+    "relationshipNote": "2026-12-03 以 Layn、萊茵生物、桂林萊茵、羅漢果、羅漢果水煎、monk fruit decoction、Siraitia grosvenorii、Mogroside，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。已打開聚瀚國際的萊茵生物頁：抗氧化項下列「羅漢果提取物」，學名寫 Momordica Grosvenorii，站名是化妝品原料與 OEM。這一頁沒有寫食品原料代理、水煎粉或 Mogroside V 1–3%。已打開恒宜貿易的羅漢果系列頁，賣萃取粉、浸膏、羅漢果糖與羅漢果苷，沒有出現 Layn 或萊茵。同植物的其他商品不能當成這支水煎規格的代理。Layn 羅漢果頁沒有點名台灣公司。查核日 2026-12-03。發布前用「羅漢果水煎 台灣」再搜一次，仍沒有寫明這個規格的食品代理頁。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "羅漢果果實有列名，id 17711，學名含 Siraitia grosvenorii，部位果實，次分類是茶包、膳食調理包或萃取後作為原料，備註空白。商品名與英文 Mogroside 在原料是 0 筆。添加物另有羅漢果醣苷萃取物，id 859，各類食品視需要適量，限製造或加工必須時使用。水煎粉同時沾到果實原料與醣苷甜味劑，先待覆核。",
+    "lookupDate": "2026-12-03",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "羅漢果",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "羅漢果",
+        "restrictionNote": "id 17711：外文名 Rakanka, Lo han kuo, Monk Fruit。學名 Momordica grosvenori Swingle, Siraitia grosvenorii。部位果實。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "Siraitia 與 grosvenorii 同樣只命中這一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Mogroside",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "原料 0 筆。羅漢果苷同樣 0 筆。decoction 與 Layn 同樣 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "羅漢果",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "羅漢果醣苷萃取物",
+        "restrictionNote": "id 859：外文名 Mogroside Extract。各類食品視實際需要適量使用。限於食品製造或加工必須時使用。",
+        "unconfirmedSafety": false,
+        "note": "Mogroside 與羅漢果醣苷同樣命中這一筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "羅漢果",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手更新歷程沒有羅漢果或 Mogroside 的異動。資料時間戳 2026-12-03 06:15。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-03 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得 id 17711 的官方 HTML。欄位依查詢助手，時間戳 2026-12-03 06:15。助手給的詳細頁是 MaterialDetail.aspx?nodeID=160&id=17711，添加物是 FoodAdditivesListDetail.aspx?nodeID=521&id=859。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "B2B Nutramedic & Cosmetics 2026-06-25：水煎粉與水煎液用非選擇性的水煎製程，甜度約為糖的 5 到 6 倍，並寫成可支撐果實來源、減糖與潔淨標示。這一頁沒有寫健康功效試驗。"
+    ],
+    "suggestedDosage": "這次打開的 Layn 羅漢果頁與 6 月新聞沒有寫每日毫克。規格是水煎粉與水煎液標準化到 Mogroside V 1%–3%。甜度約為糖的 5 到 6 倍。",
+    "dosageNote": "1%–3% 與 5 到 6 倍是供應商對水煎規格的說法，不是保健每日劑量，也不是平台上限。果實育種頁的 0.3%–0.6% 是果實裡的 Mogroside V，不要套到粉末規格。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "這次打開的羅漢果頁、6 月新聞與 SupplySide 預告沒有水煎製程的專利號。沒有公開號就不能標成已有專利。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "打開的頁面是甜度、規格與展會，沒有這支水煎粉的人體試驗連結。不把一般羅漢果苷文獻算成這個規格的證據。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://layncorp.com/wp-content/uploads/2023/09/monk-fruit.png",
+      "localPath": "",
+      "caption": "Layn 羅漢果頁的果實圖，不是水煎粉特寫。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Layn Natural Ingredients to Highlight Monk Fruit Decoction Solutions at IFT FIRST 2026",
+      "url": "https://nmc-magazine.com/layn-natural-ingredients-to-highlight-monk-fruit-decoction-solutions-at-ift-first-2026/",
+      "publisher": "B2B Nutramedic & Cosmetics",
+      "channel": "news",
+      "accessed": "2026-12-03",
+      "whatItContributes": "2026-06-25：水煎粉與水煎液、Mogroside V 1%–3%、甜度約為糖的 5 到 6 倍。"
+    },
+    {
+      "title": "SupplySide Global 2026: What’s happening on the show floor",
+      "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-12-03",
+      "whatItContributes": "2026-10-14：Layn 攤位 5065 將首度展出羅漢果水煎粉與水煎液。"
+    },
+    {
+      "title": "2026 SupplySide Global Preview",
+      "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+      "publisher": "WholeFoods Magazine",
+      "channel": "exhibition",
+      "accessed": "2026-12-03",
+      "whatItContributes": "攤位 5065B 同時列出水煎規格、SteviUp M2、SophorOx 與 Galacan。後三支沒有併進這一筆。"
+    },
+    {
+      "title": "Monk Fruit",
+      "url": "https://layncorp.com/monk-fruit/",
+      "publisher": "Layn Natural Ingredients",
+      "channel": "supplier_site",
+      "accessed": "2026-12-03",
+      "whatItContributes": "果實圖，以及育種後果實 Mogroside V 0.3%–0.6%。頁面沒有寫台灣經銷。"
+    },
+    {
+      "title": "萊茵生物羅漢果提取物",
+      "url": "https://www.juhan.com.tw/product.php?lid=1025083015_085857F6B",
+      "publisher": "聚瀚國際",
+      "channel": "other",
+      "accessed": "2026-12-03",
+      "whatItContributes": "化妝品目錄列出萊茵生物的羅漢果提取物。沒有水煎規格。"
+    },
+    {
+      "title": "羅漢果系列",
+      "url": "https://www.hengyi-bio.com/tw/products_d.php?pd=1037",
+      "publisher": "恒宜貿易",
+      "channel": "other",
+      "accessed": "2026-12-03",
+      "whatItContributes": "販售羅漢果萃取粉、浸膏與羅漢果苷，頁面沒有 Layn。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-03",
+    "notes": "從 6 月的水煎規格新聞進到 Layn 羅漢果頁、SupplySide 預告、聚瀚與恒宜。同一攤的 NMN 在平台是未確認純化物，沒有收。甜菊醣苷是另一筆添加物，沒有併進來。"
+  }
+}

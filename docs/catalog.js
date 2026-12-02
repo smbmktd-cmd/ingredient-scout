@@ -7,6 +7,864 @@ window.INGREDIENT_CATALOG = {
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-03",
+      "example": false,
+      "notes": "正式五筆。主管道：Layn 羅漢果水煎為新聞；MOROSIL、GutGard、MyCondro 為展覽；NUTRIOSE 為產業報導。未收未確認安全性項目：印度小檗（Novaberin，Berberis aristata，id 16080）、總序天冬（SRI-81 等 Shatavari，Asparagus racemosus，id 16069）、槐樹花與果實（Elissara 含的 Sophora japonica，id 16519）、裸藻（BetaVia，Euglena gracilis，id 16426）、納豆激酶純化物（NSK-SD，id 16424）、橙皮苷純化物（DiosVein，id 16545）、菸醯胺單核苷酸（Layn 攤位另提的 NMN，id 16552）、芒果葉（Zynamite，id 16220）。羅漢果果實不是醣苷甜味劑。血橙果汁不是陳皮，也不是橙皮苷純化物。野甘草不是光果甘草。家禽畜軟骨素不是發酵軟骨素。玉米澱粉那一筆不能直接套小麥 FB06。Gutreset 不是 GutGard。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 6 月的水煎規格新聞進到 Layn 羅漢果頁、SupplySide 預告、聚瀚與恒宜。同一攤的 NMN 在平台是未確認純化物，沒有收。甜菊醣苷是另一筆添加物，沒有併進來。",
+            "scoutDate": "2026-12-03"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "B2B Nutramedic & Cosmetics 2026-06-25：水煎粉與水煎液用非選擇性的水煎製程，甜度約為糖的 5 到 6 倍，並寫成可支撐果實來源、減糖與潔淨標示。這一頁沒有寫健康功效試驗。"
+            ],
+            "dosageNote": "1%–3% 與 5 到 6 倍是供應商對水煎規格的說法，不是保健每日劑量，也不是平台上限。果實育種頁的 0.3%–0.6% 是果實裡的 Mogroside V，不要套到粉末規格。",
+            "suggestedDosage": "這次打開的 Layn 羅漢果頁與 6 月新聞沒有寫每日毫克。規格是水煎粉與水煎液標準化到 Mogroside V 1%–3%。甜度約為糖的 5 到 6 倍。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "layn-monk-decoction",
+          "images": [
+            {
+              "caption": "Layn 羅漢果頁的果實圖，不是水煎粉特寫。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://layncorp.com/wp-content/uploads/2023/09/monk-fruit.png"
+            }
+          ],
+          "literature": {
+            "note": "打開的頁面是甜度、規格與展會，沒有這支水煎粉的人體試驗連結。不把一般羅漢果苷文獻算成這個規格的證據。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "monk fruit decoction powder and liquid",
+            "commonZh": "羅漢果水煎粉與水煎液",
+            "scientific": "Siraitia grosvenorii（平台亦列 Momordica grosvenori Swingle）。水煎用的是果實。Layn 羅漢果頁寫育種把果實裡的 Mogroside V 從 0.3% 提高到 0.6%，那是果實含量，不是水煎粉規格。",
+            "trade": "無獨立商品名。Layn Natural Ingredients（桂林萊茵生物）以 monk fruit decoction powder／liquid 供應。同站另有高純度羅漢果萃取與複配甜味劑 Lovia，不是這支。"
+          },
+          "patent": {
+            "note": "這次打開的羅漢果頁、6 月新聞與 SupplySide 預告沒有水煎製程的專利號。沒有公開號就不能標成已有專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-03",
+              "channel": "news",
+              "publisher": "B2B Nutramedic & Cosmetics",
+              "title": "Layn Natural Ingredients to Highlight Monk Fruit Decoction Solutions at IFT FIRST 2026",
+              "url": "https://nmc-magazine.com/layn-natural-ingredients-to-highlight-monk-fruit-decoction-solutions-at-ift-first-2026/",
+              "whatItContributes": "2026-06-25：水煎粉與水煎液、Mogroside V 1%–3%、甜度約為糖的 5 到 6 倍。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "SupplySide Global 2026: What’s happening on the show floor",
+              "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+              "whatItContributes": "2026-10-14：Layn 攤位 5065 將首度展出羅漢果水煎粉與水煎液。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "exhibition",
+              "publisher": "WholeFoods Magazine",
+              "title": "2026 SupplySide Global Preview",
+              "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+              "whatItContributes": "攤位 5065B 同時列出水煎規格、SteviUp M2、SophorOx 與 Galacan。後三支沒有併進這一筆。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "supplier_site",
+              "publisher": "Layn Natural Ingredients",
+              "title": "Monk Fruit",
+              "url": "https://layncorp.com/monk-fruit/",
+              "whatItContributes": "果實圖，以及育種後果實 Mogroside V 0.3%–0.6%。頁面沒有寫台灣經銷。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "other",
+              "publisher": "聚瀚國際",
+              "title": "萊茵生物羅漢果提取物",
+              "url": "https://www.juhan.com.tw/product.php?lid=1025083015_085857F6B",
+              "whatItContributes": "化妝品目錄列出萊茵生物的羅漢果提取物。沒有水煎規格。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "other",
+              "publisher": "恒宜貿易",
+              "title": "羅漢果系列",
+              "url": "https://www.hengyi-bio.com/tw/products_d.php?pd=1037",
+              "whatItContributes": "販售羅漢果萃取粉、浸膏與羅漢果苷，頁面沒有 Layn。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-03 以 Layn、萊茵生物、桂林萊茵、羅漢果、羅漢果水煎、monk fruit decoction、Siraitia grosvenorii、Mogroside，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。已打開聚瀚國際的萊茵生物頁：抗氧化項下列「羅漢果提取物」，學名寫 Momordica Grosvenorii，站名是化妝品原料與 OEM。這一頁沒有寫食品原料代理、水煎粉或 Mogroside V 1–3%。已打開恒宜貿易的羅漢果系列頁，賣萃取粉、浸膏、羅漢果糖與羅漢果苷，沒有出現 Layn 或萊茵。同植物的其他商品不能當成這支水煎規格的代理。Layn 羅漢果頁沒有點名台灣公司。查核日 2026-12-03。發布前用「羅漢果水煎 台灣」再搜一次，仍沒有寫明這個規格的食品代理頁。",
+            "supplierCountry": "中國（SupplySide 新聞稿的對外窗口在美國加州爾灣）",
+            "supplierName": "Layn Natural Ingredients（桂林萊茵生物科技）",
+            "taiwanPartyName": "聚瀚國際（化妝品目錄列出萊茵生物羅漢果提取物）；恒宜貿易販售未寫品牌的羅漢果系列"
+          },
+          "tfda": {
+            "evidenceNotes": "羅漢果果實有列名，id 17711，學名含 Siraitia grosvenorii，部位果實，次分類是茶包、膳食調理包或萃取後作為原料，備註空白。商品名與英文 Mogroside 在原料是 0 筆。添加物另有羅漢果醣苷萃取物，id 859，各類食品視需要適量，限製造或加工必須時使用。水煎粉同時沾到果實原料與醣苷甜味劑，先待覆核。",
+            "lookupDate": "2026-12-03",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-03 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得 id 17711 的官方 HTML。欄位依查詢助手，時間戳 2026-12-03 06:15。助手給的詳細頁是 MaterialDetail.aspx?nodeID=160&id=17711，添加物是 FoodAdditivesListDetail.aspx?nodeID=521&id=859。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "羅漢果",
+                "matchedName": "羅漢果",
+                "note": "Siraitia 與 grosvenorii 同樣只命中這一筆。",
+                "restrictionNote": "id 17711：外文名 Rakanka, Lo han kuo, Monk Fruit。學名 Momordica grosvenori Swingle, Siraitia grosvenorii。部位果實。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Mogroside",
+                "matchedName": "",
+                "note": "原料 0 筆。羅漢果苷同樣 0 筆。decoction 與 Layn 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "羅漢果",
+                "matchedName": "羅漢果醣苷萃取物",
+                "note": "Mogroside 與羅漢果醣苷同樣命中這一筆。",
+                "restrictionNote": "id 859：外文名 Mogroside Extract。各類食品視實際需要適量使用。限於食品製造或加工必須時使用。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "羅漢果",
+                "matchedName": "",
+                "note": "助手更新歷程沒有羅漢果或 Mogroside 的異動。資料時間戳 2026-12-03 06:15。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 WholeFoods 的 SupplySide Global 2026 預告看到 Bionap 攤位的 MOROSIL，再進到產品頁、2022 年論文、統園與會昌。同一攤的 VERBALIEF 與 ODILIA 已另有收錄。香檸檬與檸檬不是這支血橙。",
+            "scoutDate": "2026-12-03"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Bionap 產品頁：寫 MOROSIL 可用於體重管理，並寫對脂肪堆積的作用可間接連到心血管功能。建議量每日 400 mg。這些是供應商句子。",
+              "Nutrients 2022：超重成人、隨機雙盲安慰劑對照、每日 400 mg、6 個月。體重下降 4.2% 對安慰劑 2.2%（p = 0.015）。腰圍、臀圍、脂肪量也寫成與安慰劑有差。肝臟安全指標在文中寫維持在正常範圍。"
+            ],
+            "dosageNote": "400 mg 同時是供應商建議與這篇試驗的每日劑量，不是平台上限。75：1 只出現在統園頁。試驗那一批的 HPLC 寫橙皮苷 2.13%、抗壞血酸 4.5%、總多酚 4%；紫外法花青素 0.9%。這是該批次，不是每一批的規格表。",
+            "suggestedDosage": "Bionap 產品頁寫每日 400 mg。同一劑量用在 2022 年試驗，每粒 400 mg，早餐後配水。統園頁另寫 75：1，沒有寫每日毫克。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "morosil",
+          "images": [
+            {
+              "caption": "Bionap MOROSIL 產品頁的圖片。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://bionap.com/assets/images/products/morosil/morosil_1.png"
+            }
+          ],
+          "literature": {
+            "note": "供應商文宣寫有兩項人體試驗。這次只打開這一篇，證據等級只標這一篇。",
+            "refs": [
+              {
+                "note": "隨機、雙盲、安慰劑對照。批次 02201901-06，Bionap 提供，每粒 400 mg，早餐後，6 個月。體重 4.2% 對 2.2%。讀取的是摘要與萃取規格段。",
+                "title": "Effectiveness of “Moro” Blood Orange Citrus sinensis Osbeck (Rutaceae) Standardized Extract on Weight Loss in Overweight but Otherwise Healthy Men and Women",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8838101/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Moro blood orange juice extract",
+            "commonZh": "摩洛血橙果汁萃取粉",
+            "scientific": "Citrus sinensis (L.) Osbeck（Moro 品種的果汁做成粉末。Bionap 產品頁這樣寫。不是陳皮的果皮，也不是橙皮苷純化物。）",
+            "trade": "MOROSIL（Bionap 的商品名；頁上亦寫 Morosil）"
+          },
+          "patent": {
+            "note": "這次打開的 Bionap 產品頁、統園頁與 2022 年論文沒有專利號。台灣商標不是專利。沒有公開號就不能標成已有專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-03",
+              "channel": "exhibition",
+              "publisher": "WholeFoods Magazine",
+              "title": "2026 SupplySide Global Preview",
+              "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+              "whatItContributes": "Bionap 攤位將介紹 MOROSIL，並與 VERBALIEF、ODILIA 分開寫。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "supplier_site",
+              "publisher": "Bionap",
+              "title": "MOROSIL",
+              "url": "https://bionap.com/products/morosil",
+              "whatItContributes": "果汁來源、Moro 品種、每日 400 mg，以及產品圖。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "paper",
+              "publisher": "Nutrients",
+              "title": "Moro blood orange standardized extract and weight loss",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8838101/",
+              "whatItContributes": "6 個月、400 mg、體重百分比，以及該批次的橙皮苷含量。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "other",
+              "publisher": "統園企業",
+              "title": "摩洛血橙濃縮粉",
+              "url": "https://www.tyig.com.tw/web/product/product_in.jsp?dm_no=DM1585834353649&lang=tw&pdid=PD1587092921052&sub_no=DM1585834497190",
+              "whatItContributes": "統園自述獨家代理，並寫 75：1。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "other",
+              "publisher": "會昌實業",
+              "title": "MOROSIL 摩洛血橙萃取",
+              "url": "https://www.atp-bio.com/exclusive/atp-exclusive/morosil-214.html",
+              "whatItContributes": "轉述原料由統園獨家代理。會昌不是第二家代理。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-03 以 MOROSIL、Morosil、摩洛血橙、血橙、Bionap、Citrus sinensis，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開統園產品頁。頁文寫「Morosil ® 是統園獨家代理品牌原料」，並寫 75：1。這是統園自述，不是 Bionap 經銷名單，不升格成原廠證實的獨家。這次打開的 Bionap 產品頁沒有寫 75：1，也沒有點名統園。會昌實業的 MOROSIL 頁轉述「品牌原料由統園企業獨家代理」，會昌不是另一家代理。台灣商標 MOROSIL 的權利人是義大利 Bionap。查核日 2026-12-03。",
+            "supplierCountry": "義大利（試驗寫 Bionap S.R.L.，Belpasso, Catania）",
+            "supplierName": "Bionap",
+            "taiwanPartyName": "統園企業（產品頁自述獨家代理）"
+          },
+          "tfda": {
+            "evidenceNotes": "MOROSIL、血橙與甜橙在原料、添加物都是 0 筆。Citrus sinensis 只命中陳皮，id 16896，部位果皮，不是果汁。橙皮苷有兩筆：α-醣化橙皮苷 id 17381 有列，純化物 id 16545 標未確認、尚不得用於食品。這支是果汁萃取，不是那兩筆，但果汁沒有單獨列名，先待覆核。",
+            "lookupDate": "2026-12-03",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-03 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。id 16896、17381、16545 依查詢助手，時間戳 2026-12-03 06:15。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "MOROSIL",
+                "matchedName": "",
+                "note": "商品名 0 筆。Morosil、血橙、甜橙同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Citrus sinensis",
+                "matchedName": "陳皮",
+                "note": "只對到果皮。沒有把陳皮當成這支果汁。",
+                "restrictionNote": "id 16896：外文名 Citri Reticulatae Pericarpium。學名 Citrus reticulata Blanco, Citrus sinensis (L.) Osbeck。部位果皮。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "橙皮苷",
+                "matchedName": "α-醣化橙皮苷；α-醣化柑果苷；柑果苷；橙皮苷",
+                "note": "未確認的是純化物那一筆。hesperidin 同樣這兩筆。試驗批次含橙皮苷，不把整支果汁萃取改成那一筆。",
+                "restrictionNote": "id 17381：α-醣化橙皮苷有使用限制，每日以 α-醣化橙皮苷計 450 毫克。id 16545：部位純化物。備註「非屬准用之食品添加物或可供食品使用之原料，尚不得用於食品。」",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "MOROSIL",
+                "matchedName": "",
+                "note": "添加物 0 筆。血橙同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "橙皮苷",
+                "matchedName": "甲基柑果苷（維生素P）",
+                "note": "甲基柑果苷不是 MOROSIL。",
+                "restrictionNote": "外文名 Methyl Hesperidin。各類食品視實際需要適量使用。限於補充食品中不足之營養素時使用。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "橙皮苷",
+                "matchedName": "",
+                "note": "助手更新歷程沒有橙皮苷、陳皮或 MOROSIL 的異動。資料時間戳 2026-12-03 06:15。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 WholeFoods 的 SupplySide Global 2026 預告看到 Natural Remedies 攤位的 GutGard，再進到品牌頁與兩篇試驗，並核對生資網址與麥司克列表。同一攤的 BacoMind 是未確認方向的假馬齒莧，沒有收。野甘草不是光果甘草。",
+            "scoutDate": "2026-12-03"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Natural Remedies 的 GutGard 頁：燒心與逆流那一項寫每日兩次、每次 75 mg、飯前，並把燒心頻率減少 87%、逆流頻率減少 95% 寫成結果。這些百分比是這一頁的句子。",
+              "2011 年消化不良試驗：GutGard 75 mg、每日兩次、30 天。總症狀分數與 Nepean 消化不良指數相對安慰劑下降。納入時 54 人。",
+              "2025 年胃食道逆流試驗：篩檢 296 人、納入 200 人、28 天、每次 75 mg、每日兩次、飯後。生活品質 p = 0.014。燒心在第 14 與 28 天、逆流在第 7、14、28 天寫成早於安慰劑改善。"
+            ],
+            "dosageNote": "75 mg 兩次是供應商頁與 2011、2025 兩篇試驗的劑量。150 mg 一次與 300 mg 一次是另外的用法，沒有合成一個每日上限。平台對甘草根的句子是不得單一原料使用，沒有寫毫克。",
+            "suggestedDosage": "官網的燒心項目與兩篇打開的試驗都用 75 mg、每日兩次。2013 年幽門螺旋桿菌試驗是每日一次 150 mg、60 天。官網另寫一項代謝研究每日一次 300 mg。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "gutgard",
+          "images": [
+            {
+              "caption": "Natural Remedies GutGard 頁的橫幅圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://cdn.prod.website-files.com/6a0d43b82a41cfe209379fdd/6ac8ddc321c74f2ac2a2ef4a_gutgard-banner.webp"
+            }
+          ],
+          "literature": {
+            "note": "官網寫 6 項以上人體試驗。證據等級只標這兩篇已打開的試驗。幽門螺旋桿菌那篇這次沒有逐段核對數字，不另標。",
+            "refs": [
+              {
+                "note": "隨機、雙盲、安慰劑對照。75 mg 每日兩次、30 天。規格寫甘草酸 ≤0.5%、類黃酮 ≥10%、光甘草定 ≥3.5%。",
+                "title": "An Extract of Glycyrrhiza glabra (GutGard) Alleviates Symptoms of Functional Dyspepsia",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3123991/"
+              },
+              {
+                "note": "隨機、雙盲、安慰劑對照。納入 200 人、28 天、75 mg 每日兩次、飯後。規格寫甘草酸 ≤3.0%，與官網及 2011 年論文的 0.5% 不一致。",
+                "title": "Efficacy and Safety of GutGard in Managing Gastroesophageal Reflux-Related Symptoms",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11892464/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "deglycyrrhizinated licorice root extract",
+            "commonZh": "光果甘草根萃取（低甘草酸）",
+            "scientific": "Glycyrrhiza glabra L.（根。官網寫類黃酮大於 10%、光甘草定 3.5%、甘草酸小於 0.5%。2011 年消化不良試驗寫甘草酸 ≤0.5%。2025 年胃食道逆流試驗寫 ≤3.0%。三處不一致，都留下。不是野甘草 Scoparia dulcis。）",
+            "trade": "GutGard（Natural Remedies 的商品名；頁上亦寫 Gutgard）"
+          },
+          "patent": {
+            "note": "這次打開的 GutGard 頁沒有專利號。2013 年一篇光甘草定綜述寫 GutGard 的萃取方法沒有公開。沒有公開號就不能標成已有專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-03",
+              "channel": "exhibition",
+              "publisher": "WholeFoods Magazine",
+              "title": "2026 SupplySide Global Preview",
+              "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+              "whatItContributes": "Natural Remedies 攤位列出 GutGard，與 BacoMind、Ashwa 30 分開。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "supplier_site",
+              "publisher": "Natural Remedies",
+              "title": "GutGard",
+              "url": "https://naturalremedieshumanhealth.com/gutgard/",
+              "whatItContributes": "類黃酮、光甘草定、甘草酸小於 0.5%，以及 75 mg 兩次的頁面結果。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "paper",
+              "publisher": "Evidence-Based Complementary and Alternative Medicine",
+              "title": "GutGard for functional dyspepsia",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3123991/",
+              "whatItContributes": "75 mg 每日兩次、30 天，以及甘草酸 ≤0.5% 的規格。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "paper",
+              "publisher": "Evidence-Based Complementary and Alternative Medicine",
+              "title": "GutGard for reflux-related symptoms",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11892464/",
+              "whatItContributes": "200 人、28 天、飯後 75 mg 兩次，以及甘草酸 ≤3.0% 的另一套規格。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "other",
+              "publisher": "麥司克",
+              "title": "麥司克產品介紹",
+              "url": "https://www.maxcarecorp.com/cat/products",
+              "whatItContributes": "列表看得到 Gutreset，沒有 GutGard。兩支不合併。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-03 以 GutGard、Gutgard、Natural Remedies、光果甘草、甘草萃取、Glycyrrhiza glabra，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。搜尋摘要有一則生資 2018-08-15 標題寫獨家代理 GutGard。直接開啟該網址時，這次的程式請求得到 HTTP 406；另一個讀取落到生資現行原料清單，清單裡沒有 GutGard。標題摘要不能當成已核對的代理正文，所以不升格，也不把沒讀完的那一頁寫成查無。已打開麥司克產品列表，看得到的是 Gutreset 印度甘草，不是 GutGard。英國草本舖賣的是光果甘草草本，不是這個商品名。查核日 2026-12-03。還缺的是 2018 年那則公告的正文。",
+            "supplierCountry": "印度（試驗寫 Bengaluru／Bangalore）",
+            "supplierName": "Natural Remedies",
+            "taiwanPartyName": "待確認"
+          },
+          "tfda": {
+            "evidenceNotes": "GutGard 在原料與添加物都是 0 筆。中文「甘草」原料有 2 筆：id 16931 是光果甘草與烏拉爾甘草的根、莖，備註不得單一原料使用；另一筆是野甘草。添加物「甘草」有 6 筆甜味劑，包括甘草萃，不得用於代糖錠劑及粉末。根萃取與甜味劑都沾到，先待覆核。",
+            "lookupDate": "2026-12-03",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-03 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。id 16931 與添加物甘草萃依查詢助手，時間戳 2026-12-03 06:15。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "GutGard",
+                "matchedName": "",
+                "note": "商品名 0 筆。Gutgard 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "甘草",
+                "matchedName": "甜珠草；珠仔草；金荔枝；野甘草；甘草",
+                "note": "Glycyrrhiza 與 glabra 的甘草那一筆是 id 16931。野甘草不是這支。",
+                "restrictionNote": "id 16931：外文名 Glycyrrhizae Radix。學名 Glycyrrhiza glabra L., Glycyrrhiza uralensis Fisch.。部位根、莖。備註「不得單一原料使用。」id 16806：學名 Scoparia dulcis L.，部位全草。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "甘草",
+                "matchedName": "甘草素；甘草酸鈉；甘草萃；甘草酸銨；甘草酸一銨；單尿甘酸甘草酸",
+                "note": "GutGard 沒有寫成這六個品名中的哪一個。Glycyrrhizin 命中的是甘草素，不是根萃取商品名。",
+                "restrictionNote": "六筆都是甜味劑，可於各類食品視需要適量使用，不得使用於代糖錠劑及粉末。甘草萃的外文名是 Licorice Extracts。",
+                "resultCount": 6,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "GutGard",
+                "matchedName": "",
+                "note": "商品名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "甘草",
+                "matchedName": "",
+                "note": "助手更新歷程沒有甘草或 GutGard 的異動。資料時間戳 2026-12-03 06:15。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Roquette 2026-10-26 的益生元整理進到 2012 年論文、Fi Europe 展品頁、仕琦目錄與 SupplySide 預告。豌豆蛋白 NUTRALYS 已另有收錄。聚糊精不是這支。荃新的 Fiberest 是另一個商品名。",
+            "scoutDate": "2026-12-03"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Roquette 2026-10-26：寫 NUTRIOSE 約有 75% 到達結腸，並寫 6 項人體試驗在每日 8 到 20 克時增加 Bacteroides 與 Parabacteroides。這是公司對多篇試驗的摘要，不是單一結論。",
+              "2012 年兩項隨機安慰劑對照：分別 48 人與 40 人、14 天。第一個用每日 10、15 或 20 克，第二個用每日 8 克。文中寫 Bacteroides 增加、Clostridium perfringens 受抑制，短鏈脂肪酸的增加沒有統計顯著差，各劑量沒有腸胃不耐。"
+            ],
+            "dosageNote": "8 到 20 克是這兩項試驗的範圍，不是平台上限。06 規格在論文寫纖維接近 85%。FB 是小麥、FM 是玉米。id 17312 的備註只寫玉米澱粉，不能把小麥 FB06 直接套進去。",
+            "suggestedDosage": "這次打開的 Roquette 新聞沒有寫一個每日建議克數。2012 年試驗用的是每日 8 到 20 克。仕琦的 FB06 頁沒有寫克數。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "nutriose",
+          "images": [
+            {
+              "caption": "仕琦 NUTRIOSE 產品頁的圖片，不是 Roquette 官網圖。",
+              "localPath": "",
+              "source": "other",
+              "url": "https://www.skyrich.com.tw/data/goods/1649645508K97QM_0.jpg"
+            }
+          ],
+          "literature": {
+            "note": "Roquette 寫近 30 年有 26 項以上人體試驗。證據等級只標這一篇已打開的報告。",
+            "refs": [
+              {
+                "note": "Journal of International Medical Research，2012。兩項隨機安慰劑對照，48 人與 40 人，14 天，每日 8 到 20 克。來源寫小麥 FB 或玉米 FM。",
+                "title": "Impact of a Resistant Dextrin on Intestinal Ecology",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/22429361/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "resistant dextrin",
+            "commonZh": "抗性糊精（難消化性麥芽糊精）",
+            "scientific": "不適用單一植物學名。2012 年論文寫由小麥澱粉（FB）或玉米澱粉（FM）經控制糊精化製成，除了澱粉原有的 α-1,4 與 α-1,6，還有其他糖苷鍵。不是菊糖，也不是蔗果三糖。",
+            "trade": "NUTRIOSE（Roquette 的商品名。規格含 06、10、FB、FM。仕琦頁寫的是小麥來源 FB06）"
+          },
+          "patent": {
+            "note": "仕琦頁的「專利」標題沒有專利號。Roquette 2026-10-26 的文章也沒有公開號。沒有對上 Roquette 的公開號，就不能標成已有專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-03",
+              "channel": "industry_report",
+              "publisher": "Roquette",
+              "title": "NUTRIOSE: A Prebiotic Fiber Backed by Science",
+              "url": "https://www.roquette.com/food-nutrition/news/nutriose-R-a-prebiotic-fiber-backed-by-science",
+              "whatItContributes": "2026-10-26：約 75% 到達結腸，以及每日 8 到 20 克的菌相摘要。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "exhibition",
+              "publisher": "Fi Europe",
+              "title": "NUTRIOSE 10 soluble fibers",
+              "url": "https://visitor.figlobal.com/event/fi-europe2026/product/UHJvZHVjdF8xNTQ1NDM5",
+              "whatItContributes": "2026 年展品頁寫玉米或小麥來源、纖維約 70%、糖約 15%。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "paper",
+              "publisher": "Journal of International Medical Research",
+              "title": "Impact of a Resistant Dextrin on Intestinal Ecology",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/22429361/",
+              "whatItContributes": "FB 與 FM 的原料差別、06 規格纖維接近 85%，以及 8 到 20 克的試驗。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "other",
+              "publisher": "仕琦",
+              "title": "糊精纖維 Nutriose",
+              "url": "https://www.skyrich.com.tw/product.php?act=view&no=26",
+              "whatItContributes": "台灣目錄列出小麥來源 FB06，站名自述代理銷售。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "exhibition",
+              "publisher": "WholeFoods Magazine",
+              "title": "2026 SupplySide Global Preview",
+              "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+              "whatItContributes": "Roquette 攤位 3657 將展示 NUTRIOSE 可溶性纖維，與 NUTRALYS 分開。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-03 以 NUTRIOSE、Nutriose、抗性糊精、難消化性麥芽糊精、糊精纖維、Roquette、羅蓋特，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開仕琦產品頁。頁名是「糊精纖維 Nutriose®」，內文寫法國 Roquette、小麥來源 FB06。站名自述「代理銷售全球頂尖供應商機能性保健素材」。這一頁沒有寫獨家，也沒有寫 Roquette 授權仕琦。荃新的 Fiberest 是韓國另一支難消化性麥芽糊精，不是 NUTRIOSE。查核日 2026-12-03。",
+            "supplierCountry": "法國（2012 年論文寫 Roquette, Lestrem）",
+            "supplierName": "Roquette",
+            "taiwanPartyName": "仕琦（Sky Rich。原料頁列出 NUTRIOSE FB06；站名自述代理銷售）"
+          },
+          "tfda": {
+            "evidenceNotes": "NUTRIOSE 在原料與添加物都是 0 筆。難消化性麥芽糊精有列名，id 17312，備註寫由玉米澱粉酵素水解。Roquette 同時有玉米 FM 與小麥 FB，仕琦頁寫的是小麥 FB06。玉米那一筆不能直接套到小麥規格，先待覆核。",
+            "lookupDate": "2026-12-03",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-03 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。id 17312 依查詢助手，時間戳 2026-12-03 06:15。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "NUTRIOSE",
+                "matchedName": "",
+                "note": "商品名 0 筆。Nutriose 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "難消化性麥芽糊精",
+                "matchedName": "難消化性麥芽糊精、玉米來源可溶性纖維、玉米來源糊精纖維",
+                "note": "沒有未確認標記，也沒有寫 NUTRIOSE 或小麥。",
+                "restrictionNote": "id 17312：外文名 Indigestible maltodextrin。備註「由玉米澱粉利用酵素水解，所得純化之麥芽糊精製品，或由該麥芽糊精再經氫化或附聚等反應所得之產品」。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "糊精",
+                "matchedName": "糊精；難消化性麥芽糊精；澱粉糊精；環狀糊精等",
+                "note": "沒有把環狀糊精或楊桃葉那一筆（備註提到加入糊精）當成這個商品。",
+                "restrictionNote": "9 筆裡和這支最近的是 id 17312。另有糊精 id 17302、麥芽糊精 id 17409、異麥芽糊精 id 17407，都沒有寫 NUTRIOSE。",
+                "resultCount": 9,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "NUTRIOSE",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "糊精",
+                "matchedName": "聚糊精；聚糊精",
+                "note": "聚糊精不是抗性糊精。",
+                "restrictionNote": "id 145 與 id 694 都是聚糊精 Polydextrose。一次食用量超過 15 公克要標「過量食用對敏感者易引起腹瀉」。",
+                "resultCount": 2,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "糊精",
+                "matchedName": "",
+                "note": "助手更新歷程沒有糊精或 NUTRIOSE 的異動。資料時間戳 2026-12-03 06:15。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 攤位預告看到 MyCondro，再對到 2019 年論文、2025 年改名報導、試驗登記、Denk、漢馨、生資與你的補充品。葡萄糖胺硫酸鹽是另一筆未確認，沒有收。Gnosis 的其他原料合約不是這個商品名。",
+            "scoutDate": "2026-12-03"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Nutraceutical Business Review 2025-04-02 引述 Gnosis：發酵製程有專利，兩項藥物動力學寫生物利用度比動物來源高 45%，兩項臨床寫每日 600 mg。專利號沒有出現在這一頁。45% 是公司說法，這次沒有打開那兩篇藥物動力學全文。",
+              "Nutrients 2019：60 名超重且有症狀的膝關節炎成人，每日 600 mg Mythocondro 或安慰劑、12 週。Tegner Lysholm 膝分數增加 10.64 分，WOMAC 下降 12.24 分，C 反應蛋白下降 0.14 mg/dL。受試物由 Gnosis by Lesaffre 提供。"
+            ],
+            "dosageNote": "600 mg 是 2019 年論文的每日劑量。300 mg 只出現在試驗登記，這次沒有讀到結果，不能把兩個劑量寫成已有同樣效果。平台的軟骨素列名沒有寫每日毫克，部位也不是發酵。",
+            "suggestedDosage": "2019 年試驗用的是每日 600 mg、12 週。ClinicalTrials.gov NCT07493239 另列 MyCondro 每日 300 mg 與 600 mg 兩組、12 週。Denk 頁沒有寫毫克。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "mycondro",
+          "images": [
+            {
+              "caption": "Denk Ingredients 的 MyCondro 品牌圖。Gnosis 產品頁這次沒有打開。",
+              "localPath": "",
+              "source": "other",
+              "url": "https://www.denkingredients.de/wp-content/uploads/2025/10/markenrohstoff_mycondro_01.svg"
+            }
+          ],
+          "literature": {
+            "note": "NCT07493239 登記了 MyCondro 300 mg 與 600 mg。這次沒有讀到結果論文，證據等級只標 2019 這一篇。論文商品名與現行商品名不同，都留下。",
+            "refs": [
+              {
+                "note": "隨機、雙盲、安慰劑對照試點。60 人、每日 600 mg、12 週。商品名寫 Mythocondro，供應者寫 Gnosis by Lesaffre。菌株寫 E. coli O5:K4:H4 U1-41（ATCC 23502）。",
+                "title": "Effectiveness of Non-Animal Chondroitin Sulfate Supplementation in the Treatment of Moderate Knee Osteoarthritis in a Group of Overweight Subjects",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6769794/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "fermentation-derived chondroitin sulfate",
+            "commonZh": "發酵來源軟骨素",
+            "scientific": "不適用植物學名。2019 年論文寫非硫酸化骨架來自大腸桿菌 O5:K4:H4 菌株 U1-41（ATCC 23502）的莢膜多醣，菌株非基改，再經化學硫酸化。不是家禽或家畜軟骨。",
+            "trade": "MyCondro（Gnosis by Lesaffre 的現行商品名。Nutraceutical Business Review 2025-04-02 寫 2016 年推出時叫 Mythocondro，後來改名。2019 年論文仍寫 Mythocondro）"
+          },
+          "patent": {
+            "note": "Denk 頁與 2025-04-02 的改名報導都寫專利發酵製程，兩頁都沒有公開號。2019 年論文描述製程，也沒有號碼。沒有公開號就不能標成已有專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-03",
+              "channel": "exhibition",
+              "publisher": "WholeFoods Magazine",
+              "title": "2026 SupplySide Global Preview",
+              "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+              "whatItContributes": "Gnosis 攤位 4765 將展示 MyCondro，並寫生物利用度與較低劑量。同一句的 MenaQ7 是維生素 K2，已另有收錄。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "SupplySide Global 2026: What’s happening on the show floor",
+              "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+              "whatItContributes": "Gnosis 攤位把 MyCondro 與 MenaQ7、Quatrefolic 並列。後兩支沒有併進這一筆。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "paper",
+              "publisher": "Nutrients",
+              "title": "Non-animal chondroitin sulfate in overweight adults with knee osteoarthritis",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6769794/",
+              "whatItContributes": "每日 600 mg、12 週、菌株與 Mythocondro 名稱。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "other",
+              "publisher": "Denk Ingredients",
+              "title": "MyCondro",
+              "url": "https://www.denkingredients.de/en/health-ingredients/mycondro/",
+              "whatItContributes": "德國經銷頁寫非動物來源與專利發酵，並提供品牌圖。不是台灣公司。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "other",
+              "publisher": "漢馨科技",
+              "title": "Gnosis",
+              "url": "https://www.hansient.com.tw/supplier/gnosis/",
+              "whatItContributes": "台灣供應商頁列 Gnosis 的 Quatrefolic，沒有 MyCondro。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "news",
+              "publisher": "Nutraceutical Business Review",
+              "title": "MyCondro: a new name for a new era",
+              "url": "https://nutraceuticalbusinessreview.com/mycondro-a-new-name-for-a-new-era",
+              "whatItContributes": "2025-04-02：2016 年的 Mythocondro 改名為 MyCondro，並引述每日 600 mg 與生物利用度高 45%。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "other",
+              "publisher": "你的補充品",
+              "title": "品牌授權計畫",
+              "url": "https://www.supplements.com.tw/pages/%E5%93%81%E7%89%8C%E6%8E%88%E6%AC%8A%E8%A8%88%E7%95%AB",
+              "whatItContributes": "自述 2024-03 與 Gnosis S.p.A. 簽約。頁面沒有寫 MyCondro。"
+            },
+            {
+              "accessed": "2026-12-03",
+              "channel": "other",
+              "publisher": "ClinicalTrials.gov",
+              "title": "NCT07493239",
+              "url": "https://clinicaltrials.gov/study/NCT07493239",
+              "whatItContributes": "登記 MyCondro 每日 300 mg 與 600 mg、12 週。這次沒有讀到結果。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-03 以 MyCondro、Mythocondro、Gnosis、Lesaffre、樂斯福、發酵軟骨素、非動物軟骨素、chondroitin fermentation，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。已打開漢馨的 Gnosis 頁，有 Quatrefolic，沒有 MyCondro。2024 年交流會寫的是 Quatrefolic、Quatreflora 與 ibSium。生資清單的軟骨素 90% 是豬與鯊魚。已打開你的補充品品牌授權頁，原文是「2024.03與 Gnosis S.p.A.原廠簽約」，同一頁沒有 MyCondro 或 Mythocondro。頁首寫直接賣給終端消費者。這是該公司自述的原廠合約，不能升成這個商品的原料代理。Denk 是德國頁。沒有看到寫明 MyCondro 的台灣原料頁，但這條合約還沒對到商品，所以不寫查無。查核日 2026-12-03。發布前再搜「MyCondro 台灣」，新打開的就是這一頁。",
+            "supplierCountry": "義大利（論文寫受試物由義大利 Desio 的 Gnosis by Lesaffre 提供；集團為法國 Lesaffre）",
+            "supplierName": "Gnosis by Lesaffre",
+            "taiwanPartyName": "你的補充品（自述 2024-03 與 Gnosis S.p.A. 簽約；該頁沒有寫 MyCondro）"
+          },
+          "tfda": {
+            "evidenceNotes": "MyCondro 與 Mythocondro 在原料、添加物都是 0 筆。軟骨素有列名，id 17629，部位限家禽、畜類的傳統供食部位，備註空白。論文寫這支由大腸桿菌莢膜多醣再硫酸化，不是那個部位。名稱命中但部位不符，先待覆核。",
+            "lookupDate": "2026-12-03",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-03 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。id 17629 依查詢助手，時間戳 2026-12-03 06:15。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "MyCondro",
+                "matchedName": "",
+                "note": "商品名 0 筆。Mythocondro 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "軟骨素",
+                "matchedName": "軟骨素",
+                "note": "chondroitin 同樣只命中這一筆。沒有未確認標記。",
+                "restrictionNote": "id 17629：外文名 Chondroitin。部位「由家禽、畜類之傳統供食用部位製取」。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "軟骨素",
+                "matchedName": "",
+                "note": "添加物 0 筆。chondroitin 與 MyCondro 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "軟骨素",
+                "matchedName": "",
+                "note": "助手更新歷程沒有軟骨素或 MyCondro 的異動。資料時間戳 2026-12-03 06:15。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-03 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-02",
       "example": false,
       "notes": "正式五筆。主管道：MaolactinGI、Ascomya PK88 為新聞；BloomEase、OatWell 為展覽；CarnoSyn 4X 為產業報導。未收未確認安全性項目：歐洲白蠟樹（Glucevia 的植物，Fraxinus excelsior，id 16159）、松葉菊（Zembrin 的植物，Sceletium tortuosum，id 16332）、鋸棕櫚果實（VeriPalmetto，Serenoa repens，id 16336）、嗜粘蛋白阿克曼菌（AKKBG-001，Akkermansia muciniphila，id 16441）、印度小檗（Novaberin 的成分，Berberis aristata，id 16080）。Pichia kluyveri 不是圓酵母的 Pichia jadinii，也不是畢赤酵母 Pichia pastoris。OatWell 對穀物 β-聚葡萄糖，不是酵母那一筆，也不是綠燕麥或燕麥殼。β-丙胺酸不是 L-丙胺酸。西洋耆草的其他萃取不是 BloomEase。初乳蛋白分餾不是乳鐵蛋白。",
@@ -34880,6 +35738,175 @@ window.INGREDIENT_CATALOG = {
     {
       "discovery": {
         "channel": "exhibition",
+        "notes": "從 WholeFoods 的 SupplySide Global 2026 預告看到 Natural Remedies 攤位的 GutGard，再進到品牌頁與兩篇試驗，並核對生資網址與麥司克列表。同一攤的 BacoMind 是未確認方向的假馬齒莧，沒有收。野甘草不是光果甘草。",
+        "scoutDate": "2026-12-03"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Natural Remedies 的 GutGard 頁：燒心與逆流那一項寫每日兩次、每次 75 mg、飯前，並把燒心頻率減少 87%、逆流頻率減少 95% 寫成結果。這些百分比是這一頁的句子。",
+          "2011 年消化不良試驗：GutGard 75 mg、每日兩次、30 天。總症狀分數與 Nepean 消化不良指數相對安慰劑下降。納入時 54 人。",
+          "2025 年胃食道逆流試驗：篩檢 296 人、納入 200 人、28 天、每次 75 mg、每日兩次、飯後。生活品質 p = 0.014。燒心在第 14 與 28 天、逆流在第 7、14、28 天寫成早於安慰劑改善。"
+        ],
+        "dosageNote": "75 mg 兩次是供應商頁與 2011、2025 兩篇試驗的劑量。150 mg 一次與 300 mg 一次是另外的用法，沒有合成一個每日上限。平台對甘草根的句子是不得單一原料使用，沒有寫毫克。",
+        "suggestedDosage": "官網的燒心項目與兩篇打開的試驗都用 75 mg、每日兩次。2013 年幽門螺旋桿菌試驗是每日一次 150 mg、60 天。官網另寫一項代謝研究每日一次 300 mg。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "gutgard",
+      "images": [
+        {
+          "caption": "Natural Remedies GutGard 頁的橫幅圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://cdn.prod.website-files.com/6a0d43b82a41cfe209379fdd/6ac8ddc321c74f2ac2a2ef4a_gutgard-banner.webp"
+        }
+      ],
+      "literature": {
+        "note": "官網寫 6 項以上人體試驗。證據等級只標這兩篇已打開的試驗。幽門螺旋桿菌那篇這次沒有逐段核對數字，不另標。",
+        "refs": [
+          {
+            "note": "隨機、雙盲、安慰劑對照。75 mg 每日兩次、30 天。規格寫甘草酸 ≤0.5%、類黃酮 ≥10%、光甘草定 ≥3.5%。",
+            "title": "An Extract of Glycyrrhiza glabra (GutGard) Alleviates Symptoms of Functional Dyspepsia",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3123991/"
+          },
+          {
+            "note": "隨機、雙盲、安慰劑對照。納入 200 人、28 天、75 mg 每日兩次、飯後。規格寫甘草酸 ≤3.0%，與官網及 2011 年論文的 0.5% 不一致。",
+            "title": "Efficacy and Safety of GutGard in Managing Gastroesophageal Reflux-Related Symptoms",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11892464/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "deglycyrrhizinated licorice root extract",
+        "commonZh": "光果甘草根萃取（低甘草酸）",
+        "scientific": "Glycyrrhiza glabra L.（根。官網寫類黃酮大於 10%、光甘草定 3.5%、甘草酸小於 0.5%。2011 年消化不良試驗寫甘草酸 ≤0.5%。2025 年胃食道逆流試驗寫 ≤3.0%。三處不一致，都留下。不是野甘草 Scoparia dulcis。）",
+        "trade": "GutGard（Natural Remedies 的商品名；頁上亦寫 Gutgard）"
+      },
+      "patent": {
+        "note": "這次打開的 GutGard 頁沒有專利號。2013 年一篇光甘草定綜述寫 GutGard 的萃取方法沒有公開。沒有公開號就不能標成已有專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-03",
+          "channel": "exhibition",
+          "publisher": "WholeFoods Magazine",
+          "title": "2026 SupplySide Global Preview",
+          "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+          "whatItContributes": "Natural Remedies 攤位列出 GutGard，與 BacoMind、Ashwa 30 分開。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "supplier_site",
+          "publisher": "Natural Remedies",
+          "title": "GutGard",
+          "url": "https://naturalremedieshumanhealth.com/gutgard/",
+          "whatItContributes": "類黃酮、光甘草定、甘草酸小於 0.5%，以及 75 mg 兩次的頁面結果。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "paper",
+          "publisher": "Evidence-Based Complementary and Alternative Medicine",
+          "title": "GutGard for functional dyspepsia",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3123991/",
+          "whatItContributes": "75 mg 每日兩次、30 天，以及甘草酸 ≤0.5% 的規格。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "paper",
+          "publisher": "Evidence-Based Complementary and Alternative Medicine",
+          "title": "GutGard for reflux-related symptoms",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11892464/",
+          "whatItContributes": "200 人、28 天、飯後 75 mg 兩次，以及甘草酸 ≤3.0% 的另一套規格。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "other",
+          "publisher": "麥司克",
+          "title": "麥司克產品介紹",
+          "url": "https://www.maxcarecorp.com/cat/products",
+          "whatItContributes": "列表看得到 Gutreset，沒有 GutGard。兩支不合併。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-03 以 GutGard、Gutgard、Natural Remedies、光果甘草、甘草萃取、Glycyrrhiza glabra，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。搜尋摘要有一則生資 2018-08-15 標題寫獨家代理 GutGard。直接開啟該網址時，這次的程式請求得到 HTTP 406；另一個讀取落到生資現行原料清單，清單裡沒有 GutGard。標題摘要不能當成已核對的代理正文，所以不升格，也不把沒讀完的那一頁寫成查無。已打開麥司克產品列表，看得到的是 Gutreset 印度甘草，不是 GutGard。英國草本舖賣的是光果甘草草本，不是這個商品名。查核日 2026-12-03。還缺的是 2018 年那則公告的正文。",
+        "supplierCountry": "印度（試驗寫 Bengaluru／Bangalore）",
+        "supplierName": "Natural Remedies",
+        "taiwanPartyName": "待確認"
+      },
+      "tfda": {
+        "evidenceNotes": "GutGard 在原料與添加物都是 0 筆。中文「甘草」原料有 2 筆：id 16931 是光果甘草與烏拉爾甘草的根、莖，備註不得單一原料使用；另一筆是野甘草。添加物「甘草」有 6 筆甜味劑，包括甘草萃，不得用於代糖錠劑及粉末。根萃取與甜味劑都沾到，先待覆核。",
+        "lookupDate": "2026-12-03",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-03 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。id 16931 與添加物甘草萃依查詢助手，時間戳 2026-12-03 06:15。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "GutGard",
+            "matchedName": "",
+            "note": "商品名 0 筆。Gutgard 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "甘草",
+            "matchedName": "甜珠草；珠仔草；金荔枝；野甘草；甘草",
+            "note": "Glycyrrhiza 與 glabra 的甘草那一筆是 id 16931。野甘草不是這支。",
+            "restrictionNote": "id 16931：外文名 Glycyrrhizae Radix。學名 Glycyrrhiza glabra L., Glycyrrhiza uralensis Fisch.。部位根、莖。備註「不得單一原料使用。」id 16806：學名 Scoparia dulcis L.，部位全草。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "甘草",
+            "matchedName": "甘草素；甘草酸鈉；甘草萃；甘草酸銨；甘草酸一銨；單尿甘酸甘草酸",
+            "note": "GutGard 沒有寫成這六個品名中的哪一個。Glycyrrhizin 命中的是甘草素，不是根萃取商品名。",
+            "restrictionNote": "六筆都是甜味劑，可於各類食品視需要適量使用，不得使用於代糖錠劑及粉末。甘草萃的外文名是 Licorice Extracts。",
+            "resultCount": 6,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "GutGard",
+            "matchedName": "",
+            "note": "商品名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "甘草",
+            "matchedName": "",
+            "note": "助手更新歷程沒有甘草或 GutGard 的異動。資料時間戳 2026-12-03 06:15。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
         "notes": "從 SupplySide Global 2026 展前稿的 Saanroo 攤位進入原料頁、2023 年口服試驗、2025 年細胞與小鼠論文，以及 US11357809B2。博丹的化妝品萃取沒有寫成這支口服原料的代理。",
         "scoutDate": "2026-11-29"
       },
@@ -37493,6 +38520,158 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 6 月的水煎規格新聞進到 Layn 羅漢果頁、SupplySide 預告、聚瀚與恒宜。同一攤的 NMN 在平台是未確認純化物，沒有收。甜菊醣苷是另一筆添加物，沒有併進來。",
+        "scoutDate": "2026-12-03"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "B2B Nutramedic & Cosmetics 2026-06-25：水煎粉與水煎液用非選擇性的水煎製程，甜度約為糖的 5 到 6 倍，並寫成可支撐果實來源、減糖與潔淨標示。這一頁沒有寫健康功效試驗。"
+        ],
+        "dosageNote": "1%–3% 與 5 到 6 倍是供應商對水煎規格的說法，不是保健每日劑量，也不是平台上限。果實育種頁的 0.3%–0.6% 是果實裡的 Mogroside V，不要套到粉末規格。",
+        "suggestedDosage": "這次打開的 Layn 羅漢果頁與 6 月新聞沒有寫每日毫克。規格是水煎粉與水煎液標準化到 Mogroside V 1%–3%。甜度約為糖的 5 到 6 倍。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "layn-monk-decoction",
+      "images": [
+        {
+          "caption": "Layn 羅漢果頁的果實圖，不是水煎粉特寫。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://layncorp.com/wp-content/uploads/2023/09/monk-fruit.png"
+        }
+      ],
+      "literature": {
+        "note": "打開的頁面是甜度、規格與展會，沒有這支水煎粉的人體試驗連結。不把一般羅漢果苷文獻算成這個規格的證據。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "monk fruit decoction powder and liquid",
+        "commonZh": "羅漢果水煎粉與水煎液",
+        "scientific": "Siraitia grosvenorii（平台亦列 Momordica grosvenori Swingle）。水煎用的是果實。Layn 羅漢果頁寫育種把果實裡的 Mogroside V 從 0.3% 提高到 0.6%，那是果實含量，不是水煎粉規格。",
+        "trade": "無獨立商品名。Layn Natural Ingredients（桂林萊茵生物）以 monk fruit decoction powder／liquid 供應。同站另有高純度羅漢果萃取與複配甜味劑 Lovia，不是這支。"
+      },
+      "patent": {
+        "note": "這次打開的羅漢果頁、6 月新聞與 SupplySide 預告沒有水煎製程的專利號。沒有公開號就不能標成已有專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-03",
+          "channel": "news",
+          "publisher": "B2B Nutramedic & Cosmetics",
+          "title": "Layn Natural Ingredients to Highlight Monk Fruit Decoction Solutions at IFT FIRST 2026",
+          "url": "https://nmc-magazine.com/layn-natural-ingredients-to-highlight-monk-fruit-decoction-solutions-at-ift-first-2026/",
+          "whatItContributes": "2026-06-25：水煎粉與水煎液、Mogroside V 1%–3%、甜度約為糖的 5 到 6 倍。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "SupplySide Global 2026: What’s happening on the show floor",
+          "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+          "whatItContributes": "2026-10-14：Layn 攤位 5065 將首度展出羅漢果水煎粉與水煎液。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "exhibition",
+          "publisher": "WholeFoods Magazine",
+          "title": "2026 SupplySide Global Preview",
+          "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+          "whatItContributes": "攤位 5065B 同時列出水煎規格、SteviUp M2、SophorOx 與 Galacan。後三支沒有併進這一筆。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "supplier_site",
+          "publisher": "Layn Natural Ingredients",
+          "title": "Monk Fruit",
+          "url": "https://layncorp.com/monk-fruit/",
+          "whatItContributes": "果實圖，以及育種後果實 Mogroside V 0.3%–0.6%。頁面沒有寫台灣經銷。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "other",
+          "publisher": "聚瀚國際",
+          "title": "萊茵生物羅漢果提取物",
+          "url": "https://www.juhan.com.tw/product.php?lid=1025083015_085857F6B",
+          "whatItContributes": "化妝品目錄列出萊茵生物的羅漢果提取物。沒有水煎規格。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "other",
+          "publisher": "恒宜貿易",
+          "title": "羅漢果系列",
+          "url": "https://www.hengyi-bio.com/tw/products_d.php?pd=1037",
+          "whatItContributes": "販售羅漢果萃取粉、浸膏與羅漢果苷，頁面沒有 Layn。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-03 以 Layn、萊茵生物、桂林萊茵、羅漢果、羅漢果水煎、monk fruit decoction、Siraitia grosvenorii、Mogroside，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。已打開聚瀚國際的萊茵生物頁：抗氧化項下列「羅漢果提取物」，學名寫 Momordica Grosvenorii，站名是化妝品原料與 OEM。這一頁沒有寫食品原料代理、水煎粉或 Mogroside V 1–3%。已打開恒宜貿易的羅漢果系列頁，賣萃取粉、浸膏、羅漢果糖與羅漢果苷，沒有出現 Layn 或萊茵。同植物的其他商品不能當成這支水煎規格的代理。Layn 羅漢果頁沒有點名台灣公司。查核日 2026-12-03。發布前用「羅漢果水煎 台灣」再搜一次，仍沒有寫明這個規格的食品代理頁。",
+        "supplierCountry": "中國（SupplySide 新聞稿的對外窗口在美國加州爾灣）",
+        "supplierName": "Layn Natural Ingredients（桂林萊茵生物科技）",
+        "taiwanPartyName": "聚瀚國際（化妝品目錄列出萊茵生物羅漢果提取物）；恒宜貿易販售未寫品牌的羅漢果系列"
+      },
+      "tfda": {
+        "evidenceNotes": "羅漢果果實有列名，id 17711，學名含 Siraitia grosvenorii，部位果實，次分類是茶包、膳食調理包或萃取後作為原料，備註空白。商品名與英文 Mogroside 在原料是 0 筆。添加物另有羅漢果醣苷萃取物，id 859，各類食品視需要適量，限製造或加工必須時使用。水煎粉同時沾到果實原料與醣苷甜味劑，先待覆核。",
+        "lookupDate": "2026-12-03",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-03 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得 id 17711 的官方 HTML。欄位依查詢助手，時間戳 2026-12-03 06:15。助手給的詳細頁是 MaterialDetail.aspx?nodeID=160&id=17711，添加物是 FoodAdditivesListDetail.aspx?nodeID=521&id=859。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "羅漢果",
+            "matchedName": "羅漢果",
+            "note": "Siraitia 與 grosvenorii 同樣只命中這一筆。",
+            "restrictionNote": "id 17711：外文名 Rakanka, Lo han kuo, Monk Fruit。學名 Momordica grosvenori Swingle, Siraitia grosvenorii。部位果實。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Mogroside",
+            "matchedName": "",
+            "note": "原料 0 筆。羅漢果苷同樣 0 筆。decoction 與 Layn 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "羅漢果",
+            "matchedName": "羅漢果醣苷萃取物",
+            "note": "Mogroside 與羅漢果醣苷同樣命中這一筆。",
+            "restrictionNote": "id 859：外文名 Mogroside Extract。各類食品視實際需要適量使用。限於食品製造或加工必須時使用。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "羅漢果",
+            "matchedName": "",
+            "note": "助手更新歷程沒有羅漢果或 Mogroside 的異動。資料時間戳 2026-12-03 06:15。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
       }
     },
     {
@@ -41092,6 +42271,356 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 WholeFoods 的 SupplySide Global 2026 預告看到 Bionap 攤位的 MOROSIL，再進到產品頁、2022 年論文、統園與會昌。同一攤的 VERBALIEF 與 ODILIA 已另有收錄。香檸檬與檸檬不是這支血橙。",
+        "scoutDate": "2026-12-03"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Bionap 產品頁：寫 MOROSIL 可用於體重管理，並寫對脂肪堆積的作用可間接連到心血管功能。建議量每日 400 mg。這些是供應商句子。",
+          "Nutrients 2022：超重成人、隨機雙盲安慰劑對照、每日 400 mg、6 個月。體重下降 4.2% 對安慰劑 2.2%（p = 0.015）。腰圍、臀圍、脂肪量也寫成與安慰劑有差。肝臟安全指標在文中寫維持在正常範圍。"
+        ],
+        "dosageNote": "400 mg 同時是供應商建議與這篇試驗的每日劑量，不是平台上限。75：1 只出現在統園頁。試驗那一批的 HPLC 寫橙皮苷 2.13%、抗壞血酸 4.5%、總多酚 4%；紫外法花青素 0.9%。這是該批次，不是每一批的規格表。",
+        "suggestedDosage": "Bionap 產品頁寫每日 400 mg。同一劑量用在 2022 年試驗，每粒 400 mg，早餐後配水。統園頁另寫 75：1，沒有寫每日毫克。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "morosil",
+      "images": [
+        {
+          "caption": "Bionap MOROSIL 產品頁的圖片。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://bionap.com/assets/images/products/morosil/morosil_1.png"
+        }
+      ],
+      "literature": {
+        "note": "供應商文宣寫有兩項人體試驗。這次只打開這一篇，證據等級只標這一篇。",
+        "refs": [
+          {
+            "note": "隨機、雙盲、安慰劑對照。批次 02201901-06，Bionap 提供，每粒 400 mg，早餐後，6 個月。體重 4.2% 對 2.2%。讀取的是摘要與萃取規格段。",
+            "title": "Effectiveness of “Moro” Blood Orange Citrus sinensis Osbeck (Rutaceae) Standardized Extract on Weight Loss in Overweight but Otherwise Healthy Men and Women",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8838101/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Moro blood orange juice extract",
+        "commonZh": "摩洛血橙果汁萃取粉",
+        "scientific": "Citrus sinensis (L.) Osbeck（Moro 品種的果汁做成粉末。Bionap 產品頁這樣寫。不是陳皮的果皮，也不是橙皮苷純化物。）",
+        "trade": "MOROSIL（Bionap 的商品名；頁上亦寫 Morosil）"
+      },
+      "patent": {
+        "note": "這次打開的 Bionap 產品頁、統園頁與 2022 年論文沒有專利號。台灣商標不是專利。沒有公開號就不能標成已有專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-03",
+          "channel": "exhibition",
+          "publisher": "WholeFoods Magazine",
+          "title": "2026 SupplySide Global Preview",
+          "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+          "whatItContributes": "Bionap 攤位將介紹 MOROSIL，並與 VERBALIEF、ODILIA 分開寫。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "supplier_site",
+          "publisher": "Bionap",
+          "title": "MOROSIL",
+          "url": "https://bionap.com/products/morosil",
+          "whatItContributes": "果汁來源、Moro 品種、每日 400 mg，以及產品圖。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "paper",
+          "publisher": "Nutrients",
+          "title": "Moro blood orange standardized extract and weight loss",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8838101/",
+          "whatItContributes": "6 個月、400 mg、體重百分比，以及該批次的橙皮苷含量。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "other",
+          "publisher": "統園企業",
+          "title": "摩洛血橙濃縮粉",
+          "url": "https://www.tyig.com.tw/web/product/product_in.jsp?dm_no=DM1585834353649&lang=tw&pdid=PD1587092921052&sub_no=DM1585834497190",
+          "whatItContributes": "統園自述獨家代理，並寫 75：1。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "other",
+          "publisher": "會昌實業",
+          "title": "MOROSIL 摩洛血橙萃取",
+          "url": "https://www.atp-bio.com/exclusive/atp-exclusive/morosil-214.html",
+          "whatItContributes": "轉述原料由統園獨家代理。會昌不是第二家代理。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-03 以 MOROSIL、Morosil、摩洛血橙、血橙、Bionap、Citrus sinensis，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開統園產品頁。頁文寫「Morosil ® 是統園獨家代理品牌原料」，並寫 75：1。這是統園自述，不是 Bionap 經銷名單，不升格成原廠證實的獨家。這次打開的 Bionap 產品頁沒有寫 75：1，也沒有點名統園。會昌實業的 MOROSIL 頁轉述「品牌原料由統園企業獨家代理」，會昌不是另一家代理。台灣商標 MOROSIL 的權利人是義大利 Bionap。查核日 2026-12-03。",
+        "supplierCountry": "義大利（試驗寫 Bionap S.R.L.，Belpasso, Catania）",
+        "supplierName": "Bionap",
+        "taiwanPartyName": "統園企業（產品頁自述獨家代理）"
+      },
+      "tfda": {
+        "evidenceNotes": "MOROSIL、血橙與甜橙在原料、添加物都是 0 筆。Citrus sinensis 只命中陳皮，id 16896，部位果皮，不是果汁。橙皮苷有兩筆：α-醣化橙皮苷 id 17381 有列，純化物 id 16545 標未確認、尚不得用於食品。這支是果汁萃取，不是那兩筆，但果汁沒有單獨列名，先待覆核。",
+        "lookupDate": "2026-12-03",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-03 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。id 16896、17381、16545 依查詢助手，時間戳 2026-12-03 06:15。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "MOROSIL",
+            "matchedName": "",
+            "note": "商品名 0 筆。Morosil、血橙、甜橙同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Citrus sinensis",
+            "matchedName": "陳皮",
+            "note": "只對到果皮。沒有把陳皮當成這支果汁。",
+            "restrictionNote": "id 16896：外文名 Citri Reticulatae Pericarpium。學名 Citrus reticulata Blanco, Citrus sinensis (L.) Osbeck。部位果皮。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "橙皮苷",
+            "matchedName": "α-醣化橙皮苷；α-醣化柑果苷；柑果苷；橙皮苷",
+            "note": "未確認的是純化物那一筆。hesperidin 同樣這兩筆。試驗批次含橙皮苷，不把整支果汁萃取改成那一筆。",
+            "restrictionNote": "id 17381：α-醣化橙皮苷有使用限制，每日以 α-醣化橙皮苷計 450 毫克。id 16545：部位純化物。備註「非屬准用之食品添加物或可供食品使用之原料，尚不得用於食品。」",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "MOROSIL",
+            "matchedName": "",
+            "note": "添加物 0 筆。血橙同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "橙皮苷",
+            "matchedName": "甲基柑果苷（維生素P）",
+            "note": "甲基柑果苷不是 MOROSIL。",
+            "restrictionNote": "外文名 Methyl Hesperidin。各類食品視實際需要適量使用。限於補充食品中不足之營養素時使用。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "橙皮苷",
+            "matchedName": "",
+            "note": "助手更新歷程沒有橙皮苷、陳皮或 MOROSIL 的異動。資料時間戳 2026-12-03 06:15。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 攤位預告看到 MyCondro，再對到 2019 年論文、2025 年改名報導、試驗登記、Denk、漢馨、生資與你的補充品。葡萄糖胺硫酸鹽是另一筆未確認，沒有收。Gnosis 的其他原料合約不是這個商品名。",
+        "scoutDate": "2026-12-03"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Nutraceutical Business Review 2025-04-02 引述 Gnosis：發酵製程有專利，兩項藥物動力學寫生物利用度比動物來源高 45%，兩項臨床寫每日 600 mg。專利號沒有出現在這一頁。45% 是公司說法，這次沒有打開那兩篇藥物動力學全文。",
+          "Nutrients 2019：60 名超重且有症狀的膝關節炎成人，每日 600 mg Mythocondro 或安慰劑、12 週。Tegner Lysholm 膝分數增加 10.64 分，WOMAC 下降 12.24 分，C 反應蛋白下降 0.14 mg/dL。受試物由 Gnosis by Lesaffre 提供。"
+        ],
+        "dosageNote": "600 mg 是 2019 年論文的每日劑量。300 mg 只出現在試驗登記，這次沒有讀到結果，不能把兩個劑量寫成已有同樣效果。平台的軟骨素列名沒有寫每日毫克，部位也不是發酵。",
+        "suggestedDosage": "2019 年試驗用的是每日 600 mg、12 週。ClinicalTrials.gov NCT07493239 另列 MyCondro 每日 300 mg 與 600 mg 兩組、12 週。Denk 頁沒有寫毫克。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "mycondro",
+      "images": [
+        {
+          "caption": "Denk Ingredients 的 MyCondro 品牌圖。Gnosis 產品頁這次沒有打開。",
+          "localPath": "",
+          "source": "other",
+          "url": "https://www.denkingredients.de/wp-content/uploads/2025/10/markenrohstoff_mycondro_01.svg"
+        }
+      ],
+      "literature": {
+        "note": "NCT07493239 登記了 MyCondro 300 mg 與 600 mg。這次沒有讀到結果論文，證據等級只標 2019 這一篇。論文商品名與現行商品名不同，都留下。",
+        "refs": [
+          {
+            "note": "隨機、雙盲、安慰劑對照試點。60 人、每日 600 mg、12 週。商品名寫 Mythocondro，供應者寫 Gnosis by Lesaffre。菌株寫 E. coli O5:K4:H4 U1-41（ATCC 23502）。",
+            "title": "Effectiveness of Non-Animal Chondroitin Sulfate Supplementation in the Treatment of Moderate Knee Osteoarthritis in a Group of Overweight Subjects",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6769794/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "fermentation-derived chondroitin sulfate",
+        "commonZh": "發酵來源軟骨素",
+        "scientific": "不適用植物學名。2019 年論文寫非硫酸化骨架來自大腸桿菌 O5:K4:H4 菌株 U1-41（ATCC 23502）的莢膜多醣，菌株非基改，再經化學硫酸化。不是家禽或家畜軟骨。",
+        "trade": "MyCondro（Gnosis by Lesaffre 的現行商品名。Nutraceutical Business Review 2025-04-02 寫 2016 年推出時叫 Mythocondro，後來改名。2019 年論文仍寫 Mythocondro）"
+      },
+      "patent": {
+        "note": "Denk 頁與 2025-04-02 的改名報導都寫專利發酵製程，兩頁都沒有公開號。2019 年論文描述製程，也沒有號碼。沒有公開號就不能標成已有專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-03",
+          "channel": "exhibition",
+          "publisher": "WholeFoods Magazine",
+          "title": "2026 SupplySide Global Preview",
+          "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+          "whatItContributes": "Gnosis 攤位 4765 將展示 MyCondro，並寫生物利用度與較低劑量。同一句的 MenaQ7 是維生素 K2，已另有收錄。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "SupplySide Global 2026: What’s happening on the show floor",
+          "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+          "whatItContributes": "Gnosis 攤位把 MyCondro 與 MenaQ7、Quatrefolic 並列。後兩支沒有併進這一筆。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "paper",
+          "publisher": "Nutrients",
+          "title": "Non-animal chondroitin sulfate in overweight adults with knee osteoarthritis",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6769794/",
+          "whatItContributes": "每日 600 mg、12 週、菌株與 Mythocondro 名稱。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "other",
+          "publisher": "Denk Ingredients",
+          "title": "MyCondro",
+          "url": "https://www.denkingredients.de/en/health-ingredients/mycondro/",
+          "whatItContributes": "德國經銷頁寫非動物來源與專利發酵，並提供品牌圖。不是台灣公司。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "other",
+          "publisher": "漢馨科技",
+          "title": "Gnosis",
+          "url": "https://www.hansient.com.tw/supplier/gnosis/",
+          "whatItContributes": "台灣供應商頁列 Gnosis 的 Quatrefolic，沒有 MyCondro。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "news",
+          "publisher": "Nutraceutical Business Review",
+          "title": "MyCondro: a new name for a new era",
+          "url": "https://nutraceuticalbusinessreview.com/mycondro-a-new-name-for-a-new-era",
+          "whatItContributes": "2025-04-02：2016 年的 Mythocondro 改名為 MyCondro，並引述每日 600 mg 與生物利用度高 45%。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "other",
+          "publisher": "你的補充品",
+          "title": "品牌授權計畫",
+          "url": "https://www.supplements.com.tw/pages/%E5%93%81%E7%89%8C%E6%8E%88%E6%AC%8A%E8%A8%88%E7%95%AB",
+          "whatItContributes": "自述 2024-03 與 Gnosis S.p.A. 簽約。頁面沒有寫 MyCondro。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "other",
+          "publisher": "ClinicalTrials.gov",
+          "title": "NCT07493239",
+          "url": "https://clinicaltrials.gov/study/NCT07493239",
+          "whatItContributes": "登記 MyCondro 每日 300 mg 與 600 mg、12 週。這次沒有讀到結果。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-03 以 MyCondro、Mythocondro、Gnosis、Lesaffre、樂斯福、發酵軟骨素、非動物軟骨素、chondroitin fermentation，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。已打開漢馨的 Gnosis 頁，有 Quatrefolic，沒有 MyCondro。2024 年交流會寫的是 Quatrefolic、Quatreflora 與 ibSium。生資清單的軟骨素 90% 是豬與鯊魚。已打開你的補充品品牌授權頁，原文是「2024.03與 Gnosis S.p.A.原廠簽約」，同一頁沒有 MyCondro 或 Mythocondro。頁首寫直接賣給終端消費者。這是該公司自述的原廠合約，不能升成這個商品的原料代理。Denk 是德國頁。沒有看到寫明 MyCondro 的台灣原料頁，但這條合約還沒對到商品，所以不寫查無。查核日 2026-12-03。發布前再搜「MyCondro 台灣」，新打開的就是這一頁。",
+        "supplierCountry": "義大利（論文寫受試物由義大利 Desio 的 Gnosis by Lesaffre 提供；集團為法國 Lesaffre）",
+        "supplierName": "Gnosis by Lesaffre",
+        "taiwanPartyName": "你的補充品（自述 2024-03 與 Gnosis S.p.A. 簽約；該頁沒有寫 MyCondro）"
+      },
+      "tfda": {
+        "evidenceNotes": "MyCondro 與 Mythocondro 在原料、添加物都是 0 筆。軟骨素有列名，id 17629，部位限家禽、畜類的傳統供食部位，備註空白。論文寫這支由大腸桿菌莢膜多醣再硫酸化，不是那個部位。名稱命中但部位不符，先待覆核。",
+        "lookupDate": "2026-12-03",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-03 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。id 17629 依查詢助手，時間戳 2026-12-03 06:15。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "MyCondro",
+            "matchedName": "",
+            "note": "商品名 0 筆。Mythocondro 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "軟骨素",
+            "matchedName": "軟骨素",
+            "note": "chondroitin 同樣只命中這一筆。沒有未確認標記。",
+            "restrictionNote": "id 17629：外文名 Chondroitin。部位「由家禽、畜類之傳統供食用部位製取」。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "軟骨素",
+            "matchedName": "",
+            "note": "添加物 0 筆。chondroitin 與 MyCondro 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "軟骨素",
+            "matchedName": "",
+            "note": "助手更新歷程沒有軟骨素或 MyCondro 的異動。資料時間戳 2026-12-03 06:15。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
         "channel": "news",
         "notes": "從 TSI 2026-06-10 的乳清加 HMB 試驗新聞進入 myHMB，再對 Metabolic Technologies 授權頁與 US10758504B2。期刊全文 403，試驗細節停在 TSI 頁的轉述。台灣關聯打開恒宜兩個產品頁，產地與有沒有寫商品名不一致，沒有改成獨家代理。",
         "scoutDate": "2026-11-19"
@@ -42228,6 +43757,179 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 Roquette 2026-10-26 的益生元整理進到 2012 年論文、Fi Europe 展品頁、仕琦目錄與 SupplySide 預告。豌豆蛋白 NUTRALYS 已另有收錄。聚糊精不是這支。荃新的 Fiberest 是另一個商品名。",
+        "scoutDate": "2026-12-03"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Roquette 2026-10-26：寫 NUTRIOSE 約有 75% 到達結腸，並寫 6 項人體試驗在每日 8 到 20 克時增加 Bacteroides 與 Parabacteroides。這是公司對多篇試驗的摘要，不是單一結論。",
+          "2012 年兩項隨機安慰劑對照：分別 48 人與 40 人、14 天。第一個用每日 10、15 或 20 克，第二個用每日 8 克。文中寫 Bacteroides 增加、Clostridium perfringens 受抑制，短鏈脂肪酸的增加沒有統計顯著差，各劑量沒有腸胃不耐。"
+        ],
+        "dosageNote": "8 到 20 克是這兩項試驗的範圍，不是平台上限。06 規格在論文寫纖維接近 85%。FB 是小麥、FM 是玉米。id 17312 的備註只寫玉米澱粉，不能把小麥 FB06 直接套進去。",
+        "suggestedDosage": "這次打開的 Roquette 新聞沒有寫一個每日建議克數。2012 年試驗用的是每日 8 到 20 克。仕琦的 FB06 頁沒有寫克數。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "nutriose",
+      "images": [
+        {
+          "caption": "仕琦 NUTRIOSE 產品頁的圖片，不是 Roquette 官網圖。",
+          "localPath": "",
+          "source": "other",
+          "url": "https://www.skyrich.com.tw/data/goods/1649645508K97QM_0.jpg"
+        }
+      ],
+      "literature": {
+        "note": "Roquette 寫近 30 年有 26 項以上人體試驗。證據等級只標這一篇已打開的報告。",
+        "refs": [
+          {
+            "note": "Journal of International Medical Research，2012。兩項隨機安慰劑對照，48 人與 40 人，14 天，每日 8 到 20 克。來源寫小麥 FB 或玉米 FM。",
+            "title": "Impact of a Resistant Dextrin on Intestinal Ecology",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/22429361/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "resistant dextrin",
+        "commonZh": "抗性糊精（難消化性麥芽糊精）",
+        "scientific": "不適用單一植物學名。2012 年論文寫由小麥澱粉（FB）或玉米澱粉（FM）經控制糊精化製成，除了澱粉原有的 α-1,4 與 α-1,6，還有其他糖苷鍵。不是菊糖，也不是蔗果三糖。",
+        "trade": "NUTRIOSE（Roquette 的商品名。規格含 06、10、FB、FM。仕琦頁寫的是小麥來源 FB06）"
+      },
+      "patent": {
+        "note": "仕琦頁的「專利」標題沒有專利號。Roquette 2026-10-26 的文章也沒有公開號。沒有對上 Roquette 的公開號，就不能標成已有專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-03",
+          "channel": "industry_report",
+          "publisher": "Roquette",
+          "title": "NUTRIOSE: A Prebiotic Fiber Backed by Science",
+          "url": "https://www.roquette.com/food-nutrition/news/nutriose-R-a-prebiotic-fiber-backed-by-science",
+          "whatItContributes": "2026-10-26：約 75% 到達結腸，以及每日 8 到 20 克的菌相摘要。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "exhibition",
+          "publisher": "Fi Europe",
+          "title": "NUTRIOSE 10 soluble fibers",
+          "url": "https://visitor.figlobal.com/event/fi-europe2026/product/UHJvZHVjdF8xNTQ1NDM5",
+          "whatItContributes": "2026 年展品頁寫玉米或小麥來源、纖維約 70%、糖約 15%。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "paper",
+          "publisher": "Journal of International Medical Research",
+          "title": "Impact of a Resistant Dextrin on Intestinal Ecology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22429361/",
+          "whatItContributes": "FB 與 FM 的原料差別、06 規格纖維接近 85%，以及 8 到 20 克的試驗。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "other",
+          "publisher": "仕琦",
+          "title": "糊精纖維 Nutriose",
+          "url": "https://www.skyrich.com.tw/product.php?act=view&no=26",
+          "whatItContributes": "台灣目錄列出小麥來源 FB06，站名自述代理銷售。"
+        },
+        {
+          "accessed": "2026-12-03",
+          "channel": "exhibition",
+          "publisher": "WholeFoods Magazine",
+          "title": "2026 SupplySide Global Preview",
+          "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+          "whatItContributes": "Roquette 攤位 3657 將展示 NUTRIOSE 可溶性纖維，與 NUTRALYS 分開。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-03 以 NUTRIOSE、Nutriose、抗性糊精、難消化性麥芽糊精、糊精纖維、Roquette、羅蓋特，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開仕琦產品頁。頁名是「糊精纖維 Nutriose®」，內文寫法國 Roquette、小麥來源 FB06。站名自述「代理銷售全球頂尖供應商機能性保健素材」。這一頁沒有寫獨家，也沒有寫 Roquette 授權仕琦。荃新的 Fiberest 是韓國另一支難消化性麥芽糊精，不是 NUTRIOSE。查核日 2026-12-03。",
+        "supplierCountry": "法國（2012 年論文寫 Roquette, Lestrem）",
+        "supplierName": "Roquette",
+        "taiwanPartyName": "仕琦（Sky Rich。原料頁列出 NUTRIOSE FB06；站名自述代理銷售）"
+      },
+      "tfda": {
+        "evidenceNotes": "NUTRIOSE 在原料與添加物都是 0 筆。難消化性麥芽糊精有列名，id 17312，備註寫由玉米澱粉酵素水解。Roquette 同時有玉米 FM 與小麥 FB，仕琦頁寫的是小麥 FB06。玉米那一筆不能直接套到小麥規格，先待覆核。",
+        "lookupDate": "2026-12-03",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-03 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。id 17312 依查詢助手，時間戳 2026-12-03 06:15。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "NUTRIOSE",
+            "matchedName": "",
+            "note": "商品名 0 筆。Nutriose 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "難消化性麥芽糊精",
+            "matchedName": "難消化性麥芽糊精、玉米來源可溶性纖維、玉米來源糊精纖維",
+            "note": "沒有未確認標記，也沒有寫 NUTRIOSE 或小麥。",
+            "restrictionNote": "id 17312：外文名 Indigestible maltodextrin。備註「由玉米澱粉利用酵素水解，所得純化之麥芽糊精製品，或由該麥芽糊精再經氫化或附聚等反應所得之產品」。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "糊精",
+            "matchedName": "糊精；難消化性麥芽糊精；澱粉糊精；環狀糊精等",
+            "note": "沒有把環狀糊精或楊桃葉那一筆（備註提到加入糊精）當成這個商品。",
+            "restrictionNote": "9 筆裡和這支最近的是 id 17312。另有糊精 id 17302、麥芽糊精 id 17409、異麥芽糊精 id 17407，都沒有寫 NUTRIOSE。",
+            "resultCount": 9,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "NUTRIOSE",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "糊精",
+            "matchedName": "聚糊精；聚糊精",
+            "note": "聚糊精不是抗性糊精。",
+            "restrictionNote": "id 145 與 id 694 都是聚糊精 Polydextrose。一次食用量超過 15 公克要標「過量食用對敏感者易引起腹瀉」。",
+            "resultCount": 2,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "糊精",
+            "matchedName": "",
+            "note": "助手更新歷程沒有糊精或 NUTRIOSE 的異動。資料時間戳 2026-12-03 06:15。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
       }
     },
     {

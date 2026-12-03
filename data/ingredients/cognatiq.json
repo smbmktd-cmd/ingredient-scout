@@ -1,0 +1,177 @@
+{
+  "id": "cognatiq",
+  "example": false,
+  "names": {
+    "commonZh": "咖啡全果實萃取物",
+    "commonEn": "whole coffee fruit extract",
+    "trade": "CognatiQ（FutureCeuticals 的商品名。同公司舊名 NeuroFactor。利統頁的 Coffeeberry 是另一支，不是這張卡）",
+    "scientific": "Coffea arabica。2024 年試驗寫全果實萃取、咖啡因低於 2%、每劑低於 4 mg。平台另有咖啡葉與綠咖啡種子，都不是果實這一筆。"
+  },
+  "supply": {
+    "supplierName": "FutureCeuticals（VDF FutureCeuticals）",
+    "supplierCountry": "美國（2026-09-03 新聞稿寫伊利諾州 Momence）",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無台灣關聯廠商",
+    "relationshipNote": "2026-12-04 以 CognatiQ、NeuroFactor、NeuroRush、咖啡果萃取、whole coffee fruit、FutureCeuticals，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開利統的 FutureCeuticals 品牌頁、FutureCeuticals 產品頁與 2026-09-04 中文新聞稿。利統頁列出 Coffeeberry、TransAct、Vitacran、S7、Spectra、Fruitex-B，沒有 CognatiQ 或 NeuroFactor。Coffeeberry 頁寫綠原酸 40%，與這支的低咖啡因全果實規格不同，不升成這個商品名的代理。原廠產品頁與中文新聞稿沒有點名台灣公司。發布前再以「CognatiQ 台灣」「NeuroFactor 台灣」複查，沒有新的產品頁。查核日 2026-12-04。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "和果實最接近的是 id 17047 咖啡果肉粉末，學名 Coffea arabica，部位果實（含果皮），備註空白，沒有未確認標記。商品名 CognatiQ 是 0 筆。同一學名還有咖啡葉與綠咖啡種子，後者每日 400 mg、低咖啡因規格 1500 mg。添加物「咖啡」命中的是焦糖色素與咖啡因，不是果肉粉末。",
+    "lookupDate": "2026-12-04",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "咖啡果",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "咖啡果肉粉末",
+        "restrictionNote": "id 17047：外文名 Coffee fruit powder，學名 Coffea arabica，部位果實(含果皮)，次分類可供直接食用，備註空白。",
+        "unconfirmedSafety": false,
+        "note": "沒有寫萃取、CognatiQ 或咖啡因上限。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "CognatiQ",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。NeuroFactor 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Coffea",
+        "category": "",
+        "resultCount": 3,
+        "matchedName": "咖啡葉；咖啡果肉粉末；綠咖啡萃取物",
+        "restrictionNote": "id 16839 咖啡葉另有使用限制。id 17278 綠咖啡萃取物是未烘焙種子，每日 400 mg；咖啡因 0.05% 以下者每日 1500 mg，並要標十二歲以下、孕婦等不宜。",
+        "unconfirmedSafety": false,
+        "note": "三筆都沒有未確認標記。種子與葉不是果肉粉末。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "咖啡",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "焦糖色素；咖啡因",
+        "restrictionNote": "id 668 咖啡因可使用於飲料，以食品中咖啡因總量計 320 mg/kg 以下，限作調味劑。",
+        "unconfirmedSafety": false,
+        "note": "CognatiQ、Coffea 在添加物是 0 筆。焦糖色素與調味用咖啡因不是這支萃取。"
+      },
+      {
+        "tab": "history",
+        "keyword": "咖啡果",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有咖啡果或 CognatiQ 的異動。資料時間戳 2026-12-04 06:15。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-04 連線原料詳細頁 id 17047 與添加物列表，TLS 握手出現 UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-04 06:15。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Nutraceuticals World 2026-09-15 的 FutureCeuticals 供稿：寫全咖啡果實、非刺激性，並寫臨床有效劑量 200 mg、最快 60 分鐘。同頁把遺漏錯誤減少 80.7%、正確率提高 24.9%、衝動錯誤減少 41.1% 寫成研究結果；原廠產品頁把這三個百分點註明是相對基線，不是相對安慰劑。",
+      "2024 年 Nutrients（PMID 39064791）：遠端隨機雙盲，200 mg 全果實萃取或安慰劑、28 天。攝取後 1 小時，1-back 的遺漏次數與正確率較安慰劑有顯著差。文中寫咖啡因低於 2%、每劑低於 4 mg，製程對到美國專利 7,815,959。"
+    ],
+    "suggestedDosage": "原廠頁、供稿與 2024 年試驗都寫 200 mg。2024 年試驗是每日 200 mg、28 天，另有第一天的單次測試。",
+    "dosageNote": "200 mg 是這篇試驗與供應商頁的寫法，不是平台上限。id 17047 沒有萃取或咖啡因限量。綠咖啡種子那一筆的 400 mg 不能套到果實萃取。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US7815959B2",
+        "url": "https://patents.google.com/patent/US7815959B2/en",
+        "note": "2010-10-19 核准，申請人 VDF FutureCeuticals。請求項是低黴菌毒素的咖啡全果實萃取：黃麴毒素總量低於 20 ppb 等，並可再做層析。2026-09-03 新聞是另一件與 Aura 的 NeuroRush 訴訟和解，這次沒有另看到案號。"
+      }
+    ],
+    "note": "這件專利寫的是低黴菌毒素製程，不是認知功能的請求項。2024 年試驗寫產品依這件專利製造。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Whole Coffee Cherry Extract Improves Working Memory and Response Inhibition",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39064791/",
+        "note": "Nutrients，2024。遠端隨機雙盲，200 mg、28 天。登錄 NCT04986956。"
+      }
+    ],
+    "note": "供稿寫一共 6 篇人體研究，並引 2013 年 BDNF 與 2021 年老年試點。這張卡的證據等級只標這篇已讀摘要的 2024 年試驗。80.7% 等百分點是原廠相對基線的說法，沒有寫進文獻等級。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://cdn.prod.website-files.com/6208a6d58bac4ee903536b57/68e81aaa3d67b08abbdfb7b0_fc-cognatiq-header-3-1440X480.webp",
+      "localPath": "",
+      "caption": "FutureCeuticals CognatiQ 產品頁的主視覺。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Future of Cognitive Performance",
+      "url": "https://www.nutraceuticalsworld.com/library/the-future-of-cognitive-performance-delivering-measurable-benefits-that-matter/",
+      "publisher": "Nutraceuticals World",
+      "channel": "industry_report",
+      "accessed": "2026-12-04",
+      "whatItContributes": "2026-09-15 供稿：200 mg、60 分鐘，以及原廠引用的百分點。"
+    },
+    {
+      "title": "FutureCeuticals and Aura resolve coffee fruit patent dispute",
+      "url": "https://www.prnewswire.com/news-releases/futureceuticals--inc-fc-and-aura-scientific-resolve-coffee-fruit-patent-dispute-recognize-fc-patent-rights-and-initiate-seamless-transition-to-cognatiq-302868235.html",
+      "publisher": "PR Newswire",
+      "channel": "news",
+      "accessed": "2026-12-04",
+      "whatItContributes": "2026-09-03：CognatiQ 與 NeuroFactor 同屬 FutureCeuticals，Aura 的 NeuroRush 停止。"
+    },
+    {
+      "title": "CognatiQ",
+      "url": "https://www.futureceuticals.com/cognatiq",
+      "publisher": "FutureCeuticals",
+      "channel": "supplier_site",
+      "accessed": "2026-12-04",
+      "whatItContributes": "200 mg，以及 80.7%、24.9%、41.1% 是相對基線。"
+    },
+    {
+      "title": "Whole coffee cherry extract remote trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39064791/",
+      "publisher": "Nutrients",
+      "channel": "paper",
+      "accessed": "2026-12-04",
+      "whatItContributes": "200 mg、咖啡因低於 2%，以及對安慰劑的 1-back 結果。"
+    },
+    {
+      "title": "利統 FutureCeuticals 品牌頁",
+      "url": "https://www.lytone.com/functional-food/1/FutureCeuticals",
+      "publisher": "利統",
+      "channel": "other",
+      "accessed": "2026-12-04",
+      "whatItContributes": "台灣頁有 Coffeeberry，沒有 CognatiQ。"
+    },
+    {
+      "title": "Seven ingredients at SupplySide Global 2026",
+      "url": "https://nxtingredients.com/seven-ingredients-that-caught-my-attention-at-supplyside-global-2026/",
+      "publisher": "NXT Ingredients",
+      "channel": "exhibition",
+      "accessed": "2026-12-04",
+      "whatItContributes": "展後筆記：CognatiQ 是 NeuroFactor 的新名，劑量 200 mg，植物寫 Coffea arabica 全果實。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-04",
+    "notes": "從 Nutraceuticals World 2026-09-15 的供稿進到原廠頁、2024 年試驗、US7815959B2 與 2026-09-03 和解稿，再對利統品牌頁。Coffeeberry 沒有併成這個商品名。綠咖啡種子與咖啡因添加物也沒有併進來。"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "id": "bpl1",
+  "example": false,
+  "names": {
+    "commonZh": "動物雙歧桿菌乳亞種 CECT 8145（熱處理後生元）",
+    "commonEn": "heat-treated Bifidobacterium animalis subsp. lactis CECT 8145",
+    "trade": "BPL1 Postbiotic（ADM 的商品名。2019 年論文寫 h-k Ba8145，是同一株的熱處理型。活菌規格不是這張卡）",
+    "scientific": "Bifidobacterium animalis subsp. lactis CECT 8145。論文亦簡寫 Ba8145。不是已收錄的長雙歧桿菌 Esflorin1（CECT 7347）。"
+  },
+  "supply": {
+    "supplierName": "ADM",
+    "supplierCountry": "ADM 產品頁沒有在這次打開的段落寫登記國。2019 年論文的熱處理材料由 ADM 的前身試驗供應，頁上寫西班牙團隊。不把國家寫死。",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無台灣關聯廠商",
+    "relationshipNote": "2026-12-04 以 BPL1、BPL1 Postbiotic、HT-BPL1、h-k Ba8145、CECT 8145、Bifidobacterium animalis、動物雙歧桿菌，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各搜一輪。已打開 ADM 產品頁，內文沒有台灣公司。創百後生元目錄有 L-137、K-1 等，沒有 BPL1。發布前再以「BPL1 台灣」「CECT 8145 台灣」獨立複查，沒有打開寫明這個商品名的台灣產品頁或代理頁。查核日 2026-12-04。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "原料「Bifidobacterium animalis」1 筆，id 17499，學名含 Bifidobacterium animalis subsp. lactis，部位菌體，備註寫可供為食品原料或食品加工使用。商品名 BPL1 與菌株 CECT 8145 是 0 筆，平台沒有寫熱處理。添加物是 0 筆。",
+    "lookupDate": "2026-12-04",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Bifidobacterium animalis",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "id 17499：外文名 Lactic acid bacteria，學名 Bifidobacterium lactis, Bifidobacterium animalis subsp. lactis，部位菌體。備註「可供為食品原料或食品加工使用。」",
+        "unconfirmedSafety": false,
+        "note": "沒有寫 CECT 8145 或 BPL1。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "BPL1",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。CECT 8145、動物雙歧同樣 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Bifidobacterium",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "BPL1 在添加物也是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "乳酸菌",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有這支的異動。資料時間戳 2026-12-04 06:15。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-04 連線原料詳細頁與添加物列表，TLS 握手出現 UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。id 17499 依查詢助手，時間戳 2026-12-04 06:15。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "ADM 產品頁：寫熱處理的整細胞後生元，並摘要 12 週試驗裡腰圍較安慰劑下降、內臟脂肪較基線下降。這是公司對 2019 年試驗的說法。",
+      "2019 年 International Journal of Obesity（PMID 30262813）：135 名腹圍偏高的成人，每日 1 粒、3 個月。三組是活菌 10^10 CFU、熱處理菌 10^10 CFU、麥芽糊精。相對安慰劑的腰圍、腰圍／身高與圓錐指數差，在熱處理組達到顯著。內臟脂肪面積只在熱處理組較基線顯著下降。依性別分開後，顯著差只留在女性。"
+    ],
+    "suggestedDosage": "這篇試驗的熱處理組是每日 10^10 個細胞、3 個月。ADM 產品頁寫粉末有每克 1000 億與 3000 億兩種濃度，並把每日 10^10 個細胞寫成試驗用量。",
+    "dosageNote": "10^10 是 2019 年論文的膠囊含量。摘要純文字把上標印成 1010，ADM 頁寫 10 的 10 次方。不是平台上限。id 17499 沒有每日菌數。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "ADM 產品頁這次打開的段落沒有公開號。沒有對上申請人是 ADM 或 Biopolis、標題寫 CECT 8145 的公開號，不標成已有專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effects of daily consumption of Bifidobacterium animalis subsp. lactis CECT 8145",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30262813/",
+        "note": "Int J Obes，2019。135 人、3 個月、活菌與熱處理各 10^10 CFU。熱處理組才在腰圍上對安慰劑顯著。"
+      }
+    ],
+    "note": "證據等級只標這一篇已讀摘要的人體試驗。活菌組的結果沒有算進 BPL1。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.adm.com/vf653e1dc/globalassets/products--services/human-nutrition/products/microbiome-solutions/postbiotics/bpl1-postbiotic--adm/postbiotic-detail-bpl1---hero-c30-image.png",
+      "localPath": "",
+      "caption": "ADM BPL1 Postbiotic 產品頁的主圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fi Europe 2026 preview",
+      "url": "https://www.foodingredientsfirst.com/news/fi-europe-2026-functional-nutrition-trends.html",
+      "publisher": "Food Ingredients First",
+      "channel": "exhibition",
+      "accessed": "2026-12-04",
+      "whatItContributes": "2026-11-09：ADM 在 Fi Europe 的植物蛋白早餐飲概念同時用到 BPL1 與 Esflorin1。"
+    },
+    {
+      "title": "BPL1 Postbiotic",
+      "url": "https://www.adm.com/en-us/products-services/human-nutrition/products/microbiome-solutions/postbiotics/bpl1-postbiotic/",
+      "publisher": "ADM",
+      "channel": "supplier_site",
+      "accessed": "2026-12-04",
+      "whatItContributes": "菌株、熱處理、每克 1000 億與 3000 億，以及對 2019 年試驗的公司摘要。"
+    },
+    {
+      "title": "CECT 8145 anthropometric trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30262813/",
+      "publisher": "International Journal of Obesity",
+      "channel": "paper",
+      "accessed": "2026-12-04",
+      "whatItContributes": "活菌與熱處理分組、10^10 CFU、腰圍只在熱處理組對安慰劑顯著。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-04",
+    "notes": "從 Food Ingredients First 的 Fi Europe 2026 預告進到 ADM 產品頁與 2019 年論文。同一句裡的 Esflorin1 已另有收錄，是長雙歧桿菌 CECT 7347，不是這支。Fibersol 是難消化糊精，也沒有併進來。"
+  }
+}

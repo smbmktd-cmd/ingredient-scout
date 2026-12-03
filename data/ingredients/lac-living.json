@@ -1,0 +1,173 @@
+{
+  "id": "lac-living",
+  "example": false,
+  "names": {
+    "commonZh": "瑞士乳桿菌 MCC1848（熱處理後生元）",
+    "commonEn": "heat-killed Lactobacillus helveticus MCC1848",
+    "trade": "LAC-Living+（森永乳業的海外商品名。日本商業名是はぴねす乳酸菌。Maypro 頁寫 LAC-Living+）",
+    "scientific": "Lactobacillus helveticus MCC1848。US20210000894A1 寫寄存編號 NITE BP-01671，2013-07-29 寄存。不是 LAC-Shield 的副乾酪乳桿菌 MCC1849。"
+  },
+  "supply": {
+    "supplierName": "森永乳業（Morinaga Milk Industry）",
+    "supplierCountry": "日本（2025-10-14 新聞寫菌體在森永北陸乳業福井工廠製造）",
+    "relationship": "unknown",
+    "taiwanPartyName": "登盛企業股份有限公司（展昭參展頁有列出；官網森永品牌頁沒有這一支）",
+    "relationshipNote": "2026-12-04 以 LAC-Living、LAC Living、MCC1848、はぴねす乳酸菌、瑞士乳桿菌、Lactobacillus helveticus，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。已打開登盛官網森永品牌頁（content.php?id=6014）：獨家名單寫 BB536、M-16V、M-63、B-3、LAC-Shield、乳酮糖、乳鐵蛋白，沒有 LAC-Living。展昭 2027 美容保養生技展的登盛參展頁把 LAC-Living+（L. helveticus MCC1848）寫在森永後生元系列，沒有寫代理或獨家。森永 2025-10-14 新聞沒有點名台灣公司。sapios.com.tw 的膠囊配方含 LAC-Living+，是成品採用，不是原料代理。Maypro 是 SupplySide 的美國展商，不是台灣公司。關係待確認。查核日 2026-12-04。發布前再以「LAC-Living 台灣」複查，仍是上述頁面。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "原料「Lactobacillus helveticus」1 筆，id 17513，中文名乳酸菌，部位菌體，備註寫可供為食品原料或食品加工使用，沒有未確認標記。商品名 LAC-Living 與菌株 MCC1848 都是 0 筆，平台沒有寫熱處理。添加物 helveticus 是 0 筆。",
+    "lookupDate": "2026-12-04",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Lactobacillus helveticus",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "id 17513：外文名 Lactic acid bacteria，學名 Lactobacillus helveticus，部位菌體。備註「可供為食品原料或食品加工使用。」",
+        "unconfirmedSafety": false,
+        "note": "helveticus 同樣 1 筆。沒有寫 MCC1848 或熱處理。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "LAC-Living",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。MCC1848、瑞士乳桿菌同樣 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "helveticus",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "LAC-Living 與瑞士乳在添加物也是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "乳酸菌",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有乳酸菌或 LAC-Living 的異動。資料時間戳 2026-12-04 06:15。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-04 連線原料詳細頁與添加物列表，TLS 握手出現 UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。id 17513 依查詢助手，時間戳 2026-12-04 06:15。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Maypro 在 SupplySide Global 2026 的預告：寫 LAC-Living+ 是熱處理 Lactobacillus helveticus 的後生元，供情緒與心理健康配方。這是展商句子，沒有寫細胞數。",
+      "2023 年 Benef Microbes（PMID 37026368）：58 名健康年輕人、4 週、熱處理 MCC1848 粉末對安慰劑。縮短版 POMS 2 的 friendliness 與視覺量表的 relaxed 較安慰劑高。憤怒、緊張、困惑、焦慮、失眠與疲勞分數沒有顯著差。摘要沒有寫細胞數。",
+      "2023 年 Brain Sciences（PMID 37371451）：46 名日本護理學生，每日 50 億個熱處理菌、4 週。PANAS 的 Positive Affect 較安慰劑高。摘要只寫到這一個主要結果。"
+    ],
+    "suggestedDosage": "Brain Sciences 這一篇寫每日 50 億個熱處理菌、4 週。Benef Microbes 摘要沒有寫細胞數。這次打開的森永英文產品頁也沒有寫每日細胞數。",
+    "dosageNote": "50 億是 2023 年第二篇試驗的寫法，不是平台上限。id 17513 只寫菌體可供食品使用，沒有每日菌數。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US20210000894A1",
+        "url": "https://patents.google.com/patent/US20210000894A1/en",
+        "note": "森永的抗壓組成物申請。請求項可寫 Lactobacillus helveticus NITE BP-01671。說明書寫 2013-07-29 以 MCC1848 寄存，實施例把菌體於 90°C 加熱 30 分鐘做成熱致死菌，用在小鼠社交挫敗試驗。"
+      }
+    ],
+    "note": "這是公開申請，這次沒有看到對應的美國核准號。JP2021045054A 的內文也寫到同一寄存編號。兩件都不是登盛頁上的句子。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Heat-killed Lactobacillus helveticus improves mood states",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37026368/",
+        "note": "Benef Microbes，2023。58 人、4 週。摘要沒有細胞數。登錄 UMIN000043697。"
+      },
+      {
+        "title": "Heat-Killed L. helveticus Enhances Positive Mood States",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37371451/",
+        "note": "Brain Sciences，2023。46 人、每日 50 億、4 週。PANAS Positive Affect。"
+      }
+    ],
+    "note": "PubMed 另有 2026 年 BMC Nutrition 的 12 週安全性試驗（PMID 42231513）。這次只讀到檢索摘要的開頭，沒有把劑量抄進來。小鼠社交挫敗那篇沒有當成這張卡的證據等級。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://morinagamilk-ingredients.com/postbiotics/upliving/img/index_im01.png",
+      "localPath": "",
+      "caption": "森永 LAC-Living+ 產品頁的圖片。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Maypro at SupplySide Global 2026",
+      "url": "https://www.maypro.com/blogs/news/discover-whats-next-supplyside-global-2026",
+      "publisher": "Maypro",
+      "channel": "exhibition",
+      "accessed": "2026-12-04",
+      "whatItContributes": "2026-09-03：SupplySide 攤位 5836 將推出 LAC-Living+，寫熱處理 L. helveticus。"
+    },
+    {
+      "title": "LAC-Living+ postbiotics",
+      "url": "https://morinagamilk-ingredients.com/postbiotics/upliving/",
+      "publisher": "Morinaga Milk Industry",
+      "channel": "supplier_site",
+      "accessed": "2026-12-04",
+      "whatItContributes": "原廠頁：菌株 MCC1848，定位腸腦軸。頁上沒有每日細胞數。"
+    },
+    {
+      "title": "はぴねす乳酸菌を LAC-Living+ として海外販売",
+      "url": "https://www.morinagamilk.co.jp/release/newsentry-4615.html",
+      "publisher": "森永乳業",
+      "channel": "news",
+      "accessed": "2026-12-04",
+      "whatItContributes": "2025-10-14：海外商品名、福井工廠、熱處理菌體、Halal 與 Kosher。"
+    },
+    {
+      "title": "Heat-Killed L. helveticus Enhances Positive Mood States",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37371451/",
+      "publisher": "Brain Sciences",
+      "channel": "paper",
+      "accessed": "2026-12-04",
+      "whatItContributes": "每日 50 億、4 週的 PANAS 結果。"
+    },
+    {
+      "title": "登盛參展：森永後生元系列",
+      "url": "https://www.chanchao.com.tw/healthcos/visitorProductDetail.asp?no=209194",
+      "publisher": "展昭／登盛企業",
+      "channel": "exhibition",
+      "accessed": "2026-12-04",
+      "whatItContributes": "登盛名義的參展介紹列出 LAC-Living+，沒有寫代理。"
+    },
+    {
+      "title": "登盛企業－日本森永健康原料",
+      "url": "https://www.masterasia.com.tw/content.php?id=6014",
+      "publisher": "登盛企業",
+      "channel": "other",
+      "accessed": "2026-12-04",
+      "whatItContributes": "官網森永名單有 LAC-Shield，沒有 LAC-Living。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-04",
+    "notes": "從 Maypro 的 SupplySide Global 2026 預告進到森永產品頁、2025-10-14 新聞與兩篇人體試驗，再對登盛官網與展昭參展頁。同一頁的 Aspurūs 是總序天冬、AKK PROBIO 是嗜粘蛋白阿克曼菌，兩筆都是未確認，沒有收。LAC-Shield 的 MCC1849 不是這支。"
+  }
+}

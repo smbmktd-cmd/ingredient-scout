@@ -6,6 +6,857 @@
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-04",
+      "example": false,
+      "notes": "正式五筆。主管道：Benicaros、Sunfiber 為新聞；LAC-Living+、BPL1 為展覽；CognatiQ 為產業報導。未收未確認安全性項目：印度小檗（Novaberin，Berberis aristata，id 16080）、嗜粘蛋白阿克曼菌（AKKBG-001 與 AKK PROBIO，Akkermansia muciniphila，id 16441）、總序天冬（Aspurūs，Asparagus racemosus，id 16069）、石榴花葉與果皮（SPH-24 用的部位，Punica granatum，id 16513）、裸藻（Euglena gracilis，id 16426）。黑胡蘿蔔不是 Benicaros。β-胡蘿蔔素不是果渣多醣。LAC-Shield 的 MCC1849 不是 MCC1848。Esflorin1 不是 BPL1。Coffeeberry 不是 CognatiQ。綠咖啡種子不是咖啡果肉。關華豆膠不是部分水解瓜爾膠。瓜拿那不是瓜爾豆。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 Nutrition Insight 2026-06-08 的收購稿進到宜瑞安產品頁、2022 年試驗、US12415871B2，再對 NutriLeads 2024-12-03 的統園稿與統園產品頁。β-胡蘿蔔素與黑胡蘿蔔沒有併進來。統園 2026-04-10 自述獨家，與 2024 年原廠稿的用詞不同，都留下。",
+            "scoutDate": "2026-12-04"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "宜瑞安產品頁：寫每日有效劑量 300 mg，並寫它不被上消化道消化、到結腸後被特定菌發酵、產生短鏈脂肪酸，同時寫腸道與免疫。這是公司頁的機制句。",
+              "Nutrition Insight 2026-06-08：把免疫效益寫成極低劑量 1 克，並把 Benicaros F&B 寫成每日 1 克。與宜瑞安頁的 300 mg 不一致，都留下。",
+              "2022 年 Nutrients：177 名成人隨機分到 0、0.3 或 1.5 克／日，先補 8 週再以鼻腔 RV16 病毒挑戰。文中寫 cRG-I 加速局部先天免疫與抗病毒干擾素反應，並降低症狀嚴重度與天數。146 人實際接受病毒。這是一篇試驗，不是宜瑞安頁的整句。"
+            ],
+            "dosageNote": "300 mg 是現在供應商頁的有效劑量寫法，1 克是 2026-06-08 報導對 F&B 規格的寫法，0.3 與 1.5 克是那篇病毒挑戰試驗的兩組。都不是平台上限。平台沒有 RG-I 的列名或限量。",
+            "suggestedDosage": "宜瑞安頁與統園頁寫每日 300 mg。Nutrition Insight 把 F&B 規格寫成每日 1 克。2022 年試驗用的是每日 0.3 克與 1.5 克。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "benicaros",
+          "images": [
+            {
+              "caption": "宜瑞安 Benicaros 產品頁的圖片。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.ingredion.com/na/en-us/ingredients/ingredient-product-families/media_13b3214712229c157db23fe8ce16f57d66a9b0dea.jpg"
+            }
+          ],
+          "literature": {
+            "note": "NutriLeads 2024-04-23 新聞另寫 Jian 等 2024 年 Biomedicine & Pharmacotherapy 的菌相結果，每日 300 或 1500 mg、8 週。那篇這次沒有打開全文，不另標證據等級。",
+            "refs": [
+              {
+                "note": "Nutrients，2022。隨機雙盲，0、0.3、1.5 克／日。原料由 NutriLeads 提供，RG-I 約 80%。",
+                "title": "Effects of Dietary Supplementation with Carrot-Derived Rhamnogalacturonan-I (cRG-I)",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9607575/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "carrot pomace rhamnogalacturonan-I (cRG-I)",
+            "commonZh": "胡蘿蔔果渣來源的鼠李半乳糖醛酸聚糖-I",
+            "scientific": "Daucus carota。2022 年試驗寫 Daucus carota subsp. sativus 的果渣，水溶纖維裡 RG-I 結構約 80%。統園產品頁寫 cRG-I 高於 70%。兩處含量不同，都留下。不是黑胡蘿蔔那一筆。",
+            "trade": "Benicaros（原 NutriLeads 的商品名。2026-06 Ingredion 收購這支原料，商標一併轉入。食品飲料用規格頁上另寫 Benicaros F&B）"
+          },
+          "patent": {
+            "note": "EP3700350B1 是同一製程的歐洲核准件，2024-04-03 核准，申請人同樣是 NutriLeads。2026-06 的收購稿寫智財權轉給 Ingredion；這次打開的 Google Patents 頁還沒有改申請人。",
+            "refs": [
+              {
+                "note": "2025-09-16 核准。申請人仍列 Nutrileads BV。請求項是果渣等果膠原料經果膠酶部分水解，再用 5–100 kDa 超濾留下滯留液。實施例用 500 公斤乾燥胡蘿蔔果渣。作物範圍還寫了蘋果、甜菜等，不只有胡蘿蔔。",
+                "title": "US12415871B2",
+                "url": "https://patents.google.com/patent/US20200247912A1/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-04",
+              "channel": "news",
+              "publisher": "Nutrition Insight",
+              "title": "Ingredion acquires Benicaros upcycled prebiotic fiber from NutriLeads",
+              "url": "https://www.nutritioninsight.com/news/ingredion-acquisition-prebiotic-fiber-benicaros-nutrileads.html",
+              "whatItContributes": "2026-06-08：收購範圍含智財與臨床資料，並把 F&B 規格寫成每日 1 克。"
+            },
+            {
+              "accessed": "2026-12-04",
+              "channel": "supplier_site",
+              "publisher": "Ingredion",
+              "title": "Benicaros soluble carrot prebiotic fiber",
+              "url": "https://www.ingredion.com/na/en-us/ingredients/ingredient-product-families/benicaros",
+              "whatItContributes": "現在的供應商頁：cRG-I、果渣、每日 300 mg。"
+            },
+            {
+              "accessed": "2026-12-04",
+              "channel": "news",
+              "publisher": "NutriLeads",
+              "title": "NutriLeads expands Benicaros distribution in Taiwan",
+              "url": "https://nutrileads.com/news_events/news/nutrileads-expands-benicaros-distribution-in-taiwan-through-agreement-with-toong-yeuan-enterprise-co-ltd/",
+              "whatItContributes": "2024-12-03：與統園的 distribution partnership，沒有寫獨家。"
+            },
+            {
+              "accessed": "2026-12-04",
+              "channel": "other",
+              "publisher": "統園企業",
+              "title": "統園 Benicaros 胡蘿蔔萃取粉",
+              "url": "https://www.tyig.com.tw/web/product/product_in.jsp?dm_no=DM1585834353649&lang=tw&pdid=PD1775805436272&sub_no=DM1586313334056",
+              "whatItContributes": "台灣產品頁：cRG-I 高於 70%，每日 300 mg。"
+            },
+            {
+              "accessed": "2026-12-04",
+              "channel": "paper",
+              "publisher": "Nutrients",
+              "title": "Carrot-derived cRG-I rhinovirus trial",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9607575/",
+              "whatItContributes": "0.3 與 1.5 克的人體試驗，以及約 80% RG-I。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_distributor",
+            "relationshipNote": "2026-12-04 以 Benicaros、cRG-I、胡蘿蔔果渣、胡蘿蔔萃取、rhamnogalacturonan、NutriLeads、Ingredion、宜瑞安，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 NutriLeads 2024-12-03 新聞、統園產品頁與 2026-04-10 新聞、宜瑞安產品頁。NutriLeads 稿寫 strategic distribution partnership，並引統園總裁的話 represent Benicaros in the Taiwan market，沒有寫 exclusive。統園 2026-04-10 新聞自述「獨家代理」。收購後的宜瑞安產品頁沒有再點名統園。獨家只記成統園自述。查核日 2026-12-04。",
+            "supplierCountry": "NutriLeads 新聞寫公司在荷蘭瓦赫寧根。收購方 Ingredion 這次打開的頁沒有寫登記國，不另補。",
+            "supplierName": "Ingredion（2026-06 向 NutriLeads 買下這支原料、專利與臨床資料。開發與 2024 年對台稿仍是荷蘭 NutriLeads BV）",
+            "taiwanPartyName": "統園企業股份有限公司（Toong Yeuan）"
+          },
+          "tfda": {
+            "evidenceNotes": "原料「胡蘿蔔」2 筆，都是根、可供直接食用：id 17120 是 Daucus carota L.，備註空白；id 17121 是黑胡蘿蔔。商品名 Benicaros 與 cRG-I 都是 0 筆。添加物「胡蘿蔔」5 筆是 β-胡蘿蔔素及其衍生物，不是果渣多醣。平台沒有把果渣 RG-I 單獨列名。",
+            "lookupDate": "2026-12-04",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-04 連線原料詳細頁 id 17120 與添加物列表，TLS 握手都出現 UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-04 06:15。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Benicaros",
+                "matchedName": "",
+                "note": "商品名 0 筆。cRG-I 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "胡蘿蔔",
+                "matchedName": "胡蘿蔔；黑胡蘿蔔",
+                "note": "沒有未確認標記。果渣與 RG-I 都沒有出現在這兩筆。",
+                "restrictionNote": "id 17120：外文名 Carrot，學名 Daucus carota L.，部位根，次分類可供直接食用，備註空白。id 17121 是黑胡蘿蔔，學名寫到 subsp. sativus var. atrorubens。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Daucus",
+                "matchedName": "胡蘿蔔；黑胡蘿蔔",
+                "note": "carrot 同樣 2 筆。",
+                "restrictionNote": "與「胡蘿蔔」相同的兩筆。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "胡蘿蔔",
+                "matchedName": "β-胡蘿蔔素；β-胡蘿蔔素；4-4'-二酮-β-胡蘿蔔素；β-衍-8'-胡蘿蔔醛；β-衍-8'-胡蘿蔔酸乙酯",
+                "note": "這些是類胡蘿蔔素，不是 Benicaros。",
+                "restrictionNote": "id 306 是營養添加劑 β-胡蘿蔔素，膠囊錠狀每日維生素 A 總量不得高於 10000 I.U.。id 494 是著色劑，可於各類食品視實際需要適量使用，生鮮肉魚豆蔬果等不得使用。",
+                "resultCount": 5,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Daucus",
+                "matchedName": "",
+                "note": "Benicaros 在添加物也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "胡蘿蔔",
+                "matchedName": "",
+                "note": "更新歷程沒有胡蘿蔔或 Benicaros 的異動。資料時間戳 2026-12-04 06:15。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Maypro 的 SupplySide Global 2026 預告進到森永產品頁、2025-10-14 新聞與兩篇人體試驗，再對登盛官網與展昭參展頁。同一頁的 Aspurūs 是總序天冬、AKK PROBIO 是嗜粘蛋白阿克曼菌，兩筆都是未確認，沒有收。LAC-Shield 的 MCC1849 不是這支。",
+            "scoutDate": "2026-12-04"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Maypro 在 SupplySide Global 2026 的預告：寫 LAC-Living+ 是熱處理 Lactobacillus helveticus 的後生元，供情緒與心理健康配方。這是展商句子，沒有寫細胞數。",
+              "2023 年 Benef Microbes（PMID 37026368）：58 名健康年輕人、4 週、熱處理 MCC1848 粉末對安慰劑。縮短版 POMS 2 的 friendliness 與視覺量表的 relaxed 較安慰劑高。憤怒、緊張、困惑、焦慮、失眠與疲勞分數沒有顯著差。摘要沒有寫細胞數。",
+              "2023 年 Brain Sciences（PMID 37371451）：46 名日本護理學生，每日 50 億個熱處理菌、4 週。PANAS 的 Positive Affect 較安慰劑高。摘要只寫到這一個主要結果。"
+            ],
+            "dosageNote": "50 億是 2023 年第二篇試驗的寫法，不是平台上限。id 17513 只寫菌體可供食品使用，沒有每日菌數。",
+            "suggestedDosage": "Brain Sciences 這一篇寫每日 50 億個熱處理菌、4 週。Benef Microbes 摘要沒有寫細胞數。這次打開的森永英文產品頁也沒有寫每日細胞數。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "lac-living",
+          "images": [
+            {
+              "caption": "森永 LAC-Living+ 產品頁的圖片。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://morinagamilk-ingredients.com/postbiotics/upliving/img/index_im01.png"
+            }
+          ],
+          "literature": {
+            "note": "PubMed 另有 2026 年 BMC Nutrition 的 12 週安全性試驗（PMID 42231513）。這次只讀到檢索摘要的開頭，沒有把劑量抄進來。小鼠社交挫敗那篇沒有當成這張卡的證據等級。",
+            "refs": [
+              {
+                "note": "Benef Microbes，2023。58 人、4 週。摘要沒有細胞數。登錄 UMIN000043697。",
+                "title": "Heat-killed Lactobacillus helveticus improves mood states",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/37026368/"
+              },
+              {
+                "note": "Brain Sciences，2023。46 人、每日 50 億、4 週。PANAS Positive Affect。",
+                "title": "Heat-Killed L. helveticus Enhances Positive Mood States",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/37371451/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "heat-killed Lactobacillus helveticus MCC1848",
+            "commonZh": "瑞士乳桿菌 MCC1848（熱處理後生元）",
+            "scientific": "Lactobacillus helveticus MCC1848。US20210000894A1 寫寄存編號 NITE BP-01671，2013-07-29 寄存。不是 LAC-Shield 的副乾酪乳桿菌 MCC1849。",
+            "trade": "LAC-Living+（森永乳業的海外商品名。日本商業名是はぴねす乳酸菌。Maypro 頁寫 LAC-Living+）"
+          },
+          "patent": {
+            "note": "這是公開申請，這次沒有看到對應的美國核准號。JP2021045054A 的內文也寫到同一寄存編號。兩件都不是登盛頁上的句子。",
+            "refs": [
+              {
+                "note": "森永的抗壓組成物申請。請求項可寫 Lactobacillus helveticus NITE BP-01671。說明書寫 2013-07-29 以 MCC1848 寄存，實施例把菌體於 90°C 加熱 30 分鐘做成熱致死菌，用在小鼠社交挫敗試驗。",
+                "title": "US20210000894A1",
+                "url": "https://patents.google.com/patent/US20210000894A1/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-04",
+              "channel": "exhibition",
+              "publisher": "Maypro",
+              "title": "Maypro at SupplySide Global 2026",
+              "url": "https://www.maypro.com/blogs/news/discover-whats-next-supplyside-global-2026",
+              "whatItContributes": "2026-09-03：SupplySide 攤位 5836 將推出 LAC-Living+，寫熱處理 L. helveticus。"
+            },
+            {
+              "accessed": "2026-12-04",
+              "channel": "supplier_site",
+              "publisher": "Morinaga Milk Industry",
+              "title": "LAC-Living+ postbiotics",
+              "url": "https://morinagamilk-ingredients.com/postbiotics/upliving/",
+              "whatItContributes": "原廠頁：菌株 MCC1848，定位腸腦軸。頁上沒有每日細胞數。"
+            },
+            {
+              "accessed": "2026-12-04",
+              "channel": "news",
+              "publisher": "森永乳業",
+              "title": "はぴねす乳酸菌を LAC-Living+ として海外販売",
+              "url": "https://www.morinagamilk.co.jp/release/newsentry-4615.html",
+              "whatItContributes": "2025-10-14：海外商品名、福井工廠、熱處理菌體、Halal 與 Kosher。"
+            },
+            {
+              "accessed": "2026-12-04",
+              "channel": "paper",
+              "publisher": "Brain Sciences",
+              "title": "Heat-Killed L. helveticus Enhances Positive Mood States",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/37371451/",
+              "whatItContributes": "每日 50 億、4 週的 PANAS 結果。"
+            },
+            {
+              "accessed": "2026-12-04",
+              "channel": "exhibition",
+              "publisher": "展昭／登盛企業",
+              "title": "登盛參展：森永後生元系列",
+              "url": "https://www.chanchao.com.tw/healthcos/visitorProductDetail.asp?no=209194",
+              "whatItContributes": "登盛名義的參展介紹列出 LAC-Living+，沒有寫代理。"
+            },
+            {
+              "accessed": "2026-12-04",
+              "channel": "other",
+              "publisher": "登盛企業",
+              "title": "登盛企業－日本森永健康原料",
+              "url": "https://www.masterasia.com.tw/content.php?id=6014",
+              "whatItContributes": "官網森永名單有 LAC-Shield，沒有 LAC-Living。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-04 以 LAC-Living、LAC Living、MCC1848、はぴねす乳酸菌、瑞士乳桿菌、Lactobacillus helveticus，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。已打開登盛官網森永品牌頁（content.php?id=6014）：獨家名單寫 BB536、M-16V、M-63、B-3、LAC-Shield、乳酮糖、乳鐵蛋白，沒有 LAC-Living。展昭 2027 美容保養生技展的登盛參展頁把 LAC-Living+（L. helveticus MCC1848）寫在森永後生元系列，沒有寫代理或獨家。森永 2025-10-14 新聞沒有點名台灣公司。sapios.com.tw 的膠囊配方含 LAC-Living+，是成品採用，不是原料代理。Maypro 是 SupplySide 的美國展商，不是台灣公司。關係待確認。查核日 2026-12-04。發布前再以「LAC-Living 台灣」複查，仍是上述頁面。",
+            "supplierCountry": "日本（2025-10-14 新聞寫菌體在森永北陸乳業福井工廠製造）",
+            "supplierName": "森永乳業（Morinaga Milk Industry）",
+            "taiwanPartyName": "登盛企業股份有限公司（展昭參展頁有列出；官網森永品牌頁沒有這一支）"
+          },
+          "tfda": {
+            "evidenceNotes": "原料「Lactobacillus helveticus」1 筆，id 17513，中文名乳酸菌，部位菌體，備註寫可供為食品原料或食品加工使用，沒有未確認標記。商品名 LAC-Living 與菌株 MCC1848 都是 0 筆，平台沒有寫熱處理。添加物 helveticus 是 0 筆。",
+            "lookupDate": "2026-12-04",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-04 連線原料詳細頁與添加物列表，TLS 握手出現 UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。id 17513 依查詢助手，時間戳 2026-12-04 06:15。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Lactobacillus helveticus",
+                "matchedName": "乳酸菌",
+                "note": "helveticus 同樣 1 筆。沒有寫 MCC1848 或熱處理。",
+                "restrictionNote": "id 17513：外文名 Lactic acid bacteria，學名 Lactobacillus helveticus，部位菌體。備註「可供為食品原料或食品加工使用。」",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "LAC-Living",
+                "matchedName": "",
+                "note": "商品名 0 筆。MCC1848、瑞士乳桿菌同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "helveticus",
+                "matchedName": "",
+                "note": "LAC-Living 與瑞士乳在添加物也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "乳酸菌",
+                "matchedName": "",
+                "note": "更新歷程沒有乳酸菌或 LAC-Living 的異動。資料時間戳 2026-12-04 06:15。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Food Ingredients First 的 Fi Europe 2026 預告進到 ADM 產品頁與 2019 年論文。同一句裡的 Esflorin1 已另有收錄，是長雙歧桿菌 CECT 7347，不是這支。Fibersol 是難消化糊精，也沒有併進來。",
+            "scoutDate": "2026-12-04"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "ADM 產品頁：寫熱處理的整細胞後生元，並摘要 12 週試驗裡腰圍較安慰劑下降、內臟脂肪較基線下降。這是公司對 2019 年試驗的說法。",
+              "2019 年 International Journal of Obesity（PMID 30262813）：135 名腹圍偏高的成人，每日 1 粒、3 個月。三組是活菌 10^10 CFU、熱處理菌 10^10 CFU、麥芽糊精。相對安慰劑的腰圍、腰圍／身高與圓錐指數差，在熱處理組達到顯著。內臟脂肪面積只在熱處理組較基線顯著下降。依性別分開後，顯著差只留在女性。"
+            ],
+            "dosageNote": "10^10 是 2019 年論文的膠囊含量。摘要純文字把上標印成 1010，ADM 頁寫 10 的 10 次方。不是平台上限。id 17499 沒有每日菌數。",
+            "suggestedDosage": "這篇試驗的熱處理組是每日 10^10 個細胞、3 個月。ADM 產品頁寫粉末有每克 1000 億與 3000 億兩種濃度，並把每日 10^10 個細胞寫成試驗用量。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "bpl1",
+          "images": [
+            {
+              "caption": "ADM BPL1 Postbiotic 產品頁的主圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.adm.com/vf653e1dc/globalassets/products--services/human-nutrition/products/microbiome-solutions/postbiotics/bpl1-postbiotic--adm/postbiotic-detail-bpl1---hero-c30-image.png"
+            }
+          ],
+          "literature": {
+            "note": "證據等級只標這一篇已讀摘要的人體試驗。活菌組的結果沒有算進 BPL1。",
+            "refs": [
+              {
+                "note": "Int J Obes，2019。135 人、3 個月、活菌與熱處理各 10^10 CFU。熱處理組才在腰圍上對安慰劑顯著。",
+                "title": "Effects of daily consumption of Bifidobacterium animalis subsp. lactis CECT 8145",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/30262813/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "heat-treated Bifidobacterium animalis subsp. lactis CECT 8145",
+            "commonZh": "動物雙歧桿菌乳亞種 CECT 8145（熱處理後生元）",
+            "scientific": "Bifidobacterium animalis subsp. lactis CECT 8145。論文亦簡寫 Ba8145。不是已收錄的長雙歧桿菌 Esflorin1（CECT 7347）。",
+            "trade": "BPL1 Postbiotic（ADM 的商品名。2019 年論文寫 h-k Ba8145，是同一株的熱處理型。活菌規格不是這張卡）"
+          },
+          "patent": {
+            "note": "ADM 產品頁這次打開的段落沒有公開號。沒有對上申請人是 ADM 或 Biopolis、標題寫 CECT 8145 的公開號，不標成已有專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-04",
+              "channel": "exhibition",
+              "publisher": "Food Ingredients First",
+              "title": "Fi Europe 2026 preview",
+              "url": "https://www.foodingredientsfirst.com/news/fi-europe-2026-functional-nutrition-trends.html",
+              "whatItContributes": "2026-11-09：ADM 在 Fi Europe 的植物蛋白早餐飲概念同時用到 BPL1 與 Esflorin1。"
+            },
+            {
+              "accessed": "2026-12-04",
+              "channel": "supplier_site",
+              "publisher": "ADM",
+              "title": "BPL1 Postbiotic",
+              "url": "https://www.adm.com/en-us/products-services/human-nutrition/products/microbiome-solutions/postbiotics/bpl1-postbiotic/",
+              "whatItContributes": "菌株、熱處理、每克 1000 億與 3000 億，以及對 2019 年試驗的公司摘要。"
+            },
+            {
+              "accessed": "2026-12-04",
+              "channel": "paper",
+              "publisher": "International Journal of Obesity",
+              "title": "CECT 8145 anthropometric trial",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/30262813/",
+              "whatItContributes": "活菌與熱處理分組、10^10 CFU、腰圍只在熱處理組對安慰劑顯著。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-04 以 BPL1、BPL1 Postbiotic、HT-BPL1、h-k Ba8145、CECT 8145、Bifidobacterium animalis、動物雙歧桿菌，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各搜一輪。已打開 ADM 產品頁，內文沒有台灣公司。創百後生元目錄有 L-137、K-1 等，沒有 BPL1。發布前再以「BPL1 台灣」「CECT 8145 台灣」獨立複查，沒有打開寫明這個商品名的台灣產品頁或代理頁。查核日 2026-12-04。",
+            "supplierCountry": "ADM 產品頁沒有在這次打開的段落寫登記國。2019 年論文的熱處理材料由 ADM 的前身試驗供應，頁上寫西班牙團隊。不把國家寫死。",
+            "supplierName": "ADM",
+            "taiwanPartyName": "本次查無台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "原料「Bifidobacterium animalis」1 筆，id 17499，學名含 Bifidobacterium animalis subsp. lactis，部位菌體，備註寫可供為食品原料或食品加工使用。商品名 BPL1 與菌株 CECT 8145 是 0 筆，平台沒有寫熱處理。添加物是 0 筆。",
+            "lookupDate": "2026-12-04",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-04 連線原料詳細頁與添加物列表，TLS 握手出現 UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。id 17499 依查詢助手，時間戳 2026-12-04 06:15。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Bifidobacterium animalis",
+                "matchedName": "乳酸菌",
+                "note": "沒有寫 CECT 8145 或 BPL1。",
+                "restrictionNote": "id 17499：外文名 Lactic acid bacteria，學名 Bifidobacterium lactis, Bifidobacterium animalis subsp. lactis，部位菌體。備註「可供為食品原料或食品加工使用。」",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "BPL1",
+                "matchedName": "",
+                "note": "商品名 0 筆。CECT 8145、動物雙歧同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Bifidobacterium",
+                "matchedName": "",
+                "note": "BPL1 在添加物也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "乳酸菌",
+                "matchedName": "",
+                "note": "更新歷程沒有這支的異動。資料時間戳 2026-12-04 06:15。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Nutraceuticals World 2026-09-15 的供稿進到原廠頁、2024 年試驗、US7815959B2 與 2026-09-03 和解稿，再對利統品牌頁。Coffeeberry 沒有併成這個商品名。綠咖啡種子與咖啡因添加物也沒有併進來。",
+            "scoutDate": "2026-12-04"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Nutraceuticals World 2026-09-15 的 FutureCeuticals 供稿：寫全咖啡果實、非刺激性，並寫臨床有效劑量 200 mg、最快 60 分鐘。同頁把遺漏錯誤減少 80.7%、正確率提高 24.9%、衝動錯誤減少 41.1% 寫成研究結果；原廠產品頁把這三個百分點註明是相對基線，不是相對安慰劑。",
+              "2024 年 Nutrients（PMID 39064791）：遠端隨機雙盲，200 mg 全果實萃取或安慰劑、28 天。攝取後 1 小時，1-back 的遺漏次數與正確率較安慰劑有顯著差。文中寫咖啡因低於 2%、每劑低於 4 mg，製程對到美國專利 7,815,959。"
+            ],
+            "dosageNote": "200 mg 是這篇試驗與供應商頁的寫法，不是平台上限。id 17047 沒有萃取或咖啡因限量。綠咖啡種子那一筆的 400 mg 不能套到果實萃取。",
+            "suggestedDosage": "原廠頁、供稿與 2024 年試驗都寫 200 mg。2024 年試驗是每日 200 mg、28 天，另有第一天的單次測試。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "cognatiq",
+          "images": [
+            {
+              "caption": "FutureCeuticals CognatiQ 產品頁的主視覺。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://cdn.prod.website-files.com/6208a6d58bac4ee903536b57/68e81aaa3d67b08abbdfb7b0_fc-cognatiq-header-3-1440X480.webp"
+            }
+          ],
+          "literature": {
+            "note": "供稿寫一共 6 篇人體研究，並引 2013 年 BDNF 與 2021 年老年試點。這張卡的證據等級只標這篇已讀摘要的 2024 年試驗。80.7% 等百分點是原廠相對基線的說法，沒有寫進文獻等級。",
+            "refs": [
+              {
+                "note": "Nutrients，2024。遠端隨機雙盲，200 mg、28 天。登錄 NCT04986956。",
+                "title": "Whole Coffee Cherry Extract Improves Working Memory and Response Inhibition",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/39064791/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "whole coffee fruit extract",
+            "commonZh": "咖啡全果實萃取物",
+            "scientific": "Coffea arabica。2024 年試驗寫全果實萃取、咖啡因低於 2%、每劑低於 4 mg。平台另有咖啡葉與綠咖啡種子，都不是果實這一筆。",
+            "trade": "CognatiQ（FutureCeuticals 的商品名。同公司舊名 NeuroFactor。利統頁的 Coffeeberry 是另一支，不是這張卡）"
+          },
+          "patent": {
+            "note": "這件專利寫的是低黴菌毒素製程，不是認知功能的請求項。2024 年試驗寫產品依這件專利製造。",
+            "refs": [
+              {
+                "note": "2010-10-19 核准，申請人 VDF FutureCeuticals。請求項是低黴菌毒素的咖啡全果實萃取：黃麴毒素總量低於 20 ppb 等，並可再做層析。2026-09-03 新聞是另一件與 Aura 的 NeuroRush 訴訟和解，這次沒有另看到案號。",
+                "title": "US7815959B2",
+                "url": "https://patents.google.com/patent/US7815959B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-04",
+              "channel": "industry_report",
+              "publisher": "Nutraceuticals World",
+              "title": "The Future of Cognitive Performance",
+              "url": "https://www.nutraceuticalsworld.com/library/the-future-of-cognitive-performance-delivering-measurable-benefits-that-matter/",
+              "whatItContributes": "2026-09-15 供稿：200 mg、60 分鐘，以及原廠引用的百分點。"
+            },
+            {
+              "accessed": "2026-12-04",
+              "channel": "news",
+              "publisher": "PR Newswire",
+              "title": "FutureCeuticals and Aura resolve coffee fruit patent dispute",
+              "url": "https://www.prnewswire.com/news-releases/futureceuticals--inc-fc-and-aura-scientific-resolve-coffee-fruit-patent-dispute-recognize-fc-patent-rights-and-initiate-seamless-transition-to-cognatiq-302868235.html",
+              "whatItContributes": "2026-09-03：CognatiQ 與 NeuroFactor 同屬 FutureCeuticals，Aura 的 NeuroRush 停止。"
+            },
+            {
+              "accessed": "2026-12-04",
+              "channel": "supplier_site",
+              "publisher": "FutureCeuticals",
+              "title": "CognatiQ",
+              "url": "https://www.futureceuticals.com/cognatiq",
+              "whatItContributes": "200 mg，以及 80.7%、24.9%、41.1% 是相對基線。"
+            },
+            {
+              "accessed": "2026-12-04",
+              "channel": "paper",
+              "publisher": "Nutrients",
+              "title": "Whole coffee cherry extract remote trial",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/39064791/",
+              "whatItContributes": "200 mg、咖啡因低於 2%，以及對安慰劑的 1-back 結果。"
+            },
+            {
+              "accessed": "2026-12-04",
+              "channel": "other",
+              "publisher": "利統",
+              "title": "利統 FutureCeuticals 品牌頁",
+              "url": "https://www.lytone.com/functional-food/1/FutureCeuticals",
+              "whatItContributes": "台灣頁有 Coffeeberry，沒有 CognatiQ。"
+            },
+            {
+              "accessed": "2026-12-04",
+              "channel": "exhibition",
+              "publisher": "NXT Ingredients",
+              "title": "Seven ingredients at SupplySide Global 2026",
+              "url": "https://nxtingredients.com/seven-ingredients-that-caught-my-attention-at-supplyside-global-2026/",
+              "whatItContributes": "展後筆記：CognatiQ 是 NeuroFactor 的新名，劑量 200 mg，植物寫 Coffea arabica 全果實。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-04 以 CognatiQ、NeuroFactor、NeuroRush、咖啡果萃取、whole coffee fruit、FutureCeuticals，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開利統的 FutureCeuticals 品牌頁、FutureCeuticals 產品頁與 2026-09-04 中文新聞稿。利統頁列出 Coffeeberry、TransAct、Vitacran、S7、Spectra、Fruitex-B，沒有 CognatiQ 或 NeuroFactor。Coffeeberry 頁寫綠原酸 40%，與這支的低咖啡因全果實規格不同，不升成這個商品名的代理。原廠產品頁與中文新聞稿沒有點名台灣公司。發布前再以「CognatiQ 台灣」「NeuroFactor 台灣」複查，沒有新的產品頁。查核日 2026-12-04。",
+            "supplierCountry": "美國（2026-09-03 新聞稿寫伊利諾州 Momence）",
+            "supplierName": "FutureCeuticals（VDF FutureCeuticals）",
+            "taiwanPartyName": "本次查無台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "和果實最接近的是 id 17047 咖啡果肉粉末，學名 Coffea arabica，部位果實（含果皮），備註空白，沒有未確認標記。商品名 CognatiQ 是 0 筆。同一學名還有咖啡葉與綠咖啡種子，後者每日 400 mg、低咖啡因規格 1500 mg。添加物「咖啡」命中的是焦糖色素與咖啡因，不是果肉粉末。",
+            "lookupDate": "2026-12-04",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-04 連線原料詳細頁 id 17047 與添加物列表，TLS 握手出現 UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-04 06:15。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "咖啡果",
+                "matchedName": "咖啡果肉粉末",
+                "note": "沒有寫萃取、CognatiQ 或咖啡因上限。",
+                "restrictionNote": "id 17047：外文名 Coffee fruit powder，學名 Coffea arabica，部位果實(含果皮)，次分類可供直接食用，備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "CognatiQ",
+                "matchedName": "",
+                "note": "商品名 0 筆。NeuroFactor 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Coffea",
+                "matchedName": "咖啡葉；咖啡果肉粉末；綠咖啡萃取物",
+                "note": "三筆都沒有未確認標記。種子與葉不是果肉粉末。",
+                "restrictionNote": "id 16839 咖啡葉另有使用限制。id 17278 綠咖啡萃取物是未烘焙種子，每日 400 mg；咖啡因 0.05% 以下者每日 1500 mg，並要標十二歲以下、孕婦等不宜。",
+                "resultCount": 3,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "咖啡",
+                "matchedName": "焦糖色素；咖啡因",
+                "note": "CognatiQ、Coffea 在添加物是 0 筆。焦糖色素與調味用咖啡因不是這支萃取。",
+                "restrictionNote": "id 668 咖啡因可使用於飲料，以食品中咖啡因總量計 320 mg/kg 以下，限作調味劑。",
+                "resultCount": 2,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "咖啡果",
+                "matchedName": "",
+                "note": "更新歷程沒有咖啡果或 CognatiQ 的異動。資料時間戳 2026-12-04 06:15。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2025-02-04 的皮膚試驗報導進到 PubMed 摘要、3 克／6 克的微生物組試驗與 Taiyo GmbH 產品頁。關華豆膠添加物與瓜拿那沒有併進來。日本據點頁打不開，台灣關係維持待確認。",
+            "scoutDate": "2026-12-04"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "NutraIngredients 2025-02-04：寫每日 5 克 Sunfiber、12 週，並引太陽化學作者的話，說冬天可改善皮膚保水。文中 6 週時臉頰、上臂、上背的水分較基線增加 7.1%、7.6%、4.6%，經皮水分散失較基線下降。這是報導對論文的轉述。",
+              "2024 年 Journal of Clinical Biochemistry and Nutrition（PMID 39896159）：70 人、每日 5 克 PHGG 或麥芽糊精、12 週。6 週時經皮水分散失下降、黏彈性改善，與安慰劑組有差。沒有不良事件。材料寫 Taiyo Kagaku 的 Sunfiber，可溶纖維約 4 克。"
+            ],
+            "dosageNote": "5 克是皮膚試驗的劑量，3 克與 6 克是微生物組試驗的劑量，都不是平台上限。關華豆膠添加物只寫適量，沒有克數，也不能套到水解規格。",
+            "suggestedDosage": "這篇皮膚試驗是每日 5 克、12 週。Taiyo GmbH 產品頁沒有寫單一每日克數。另一項 2024 年微生物組交叉試驗用的是每日 3 克或 6 克、各 14 天。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "sunfiber",
+          "images": [
+            {
+              "caption": "Taiyo GmbH Sunfiber 產品頁的圖片。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://taiyogmbh.com/wp-content/uploads/2020/02/sunfiber_site.png"
+            }
+          ],
+          "literature": {
+            "note": "證據等級只標這兩篇已打開的人體資料。GmbH 頁寫的流感、SIBO 與五道腸道屏障沒有另附論文，不升成證據等級。",
+            "refs": [
+              {
+                "note": "J Clin Biochem Nutr，2024。70 人、每日 5 克、12 週。Sunfiber，可溶纖維約 4 克。",
+                "title": "PHGG and skin viscoelasticity, hydration, and TEWL",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/39896159/"
+              },
+              {
+                "note": "交叉試驗，33 名健康成人，每日 3 克或 6 克 Sunfiber、各 14 天。兩劑量都寫 Akkermansia 較安慰劑增加。",
+                "title": "Dose response of partially hydrolyzed guar gum on the gut microbiome",
+                "url": "https://www.mdpi.com/2673-8007/4/2/49"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "partially hydrolyzed guar gum (PHGG)",
+            "commonZh": "部分水解瓜爾膠",
+            "scientific": "Cyamopsis tetragonoloba (L.) Taub.。Taiyo GmbH 頁寫印度瓜爾豆種子經低溫酵素處理，取出水溶纖維，分子量 20,000–40,000 道爾頓。不是瓜拿那，也不是未水解的關華豆膠。",
+            "trade": "Sunfiber（太陽化學 Taiyo 的商品名。歐洲頁亦寫 Sunfiber。中國賣方寫的半乳甘露聚糖是同一商品的中文叫法，不是另一個原廠）"
+          },
+          "patent": {
+            "note": "Taiyo GmbH 產品頁與 2025-02-04 報導都沒有公開號。沒有對上太陽化學名下、標題寫 PHGG 或 Sunfiber 的專利，不標成已有專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-04",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "Sunfiber may help skin hydration and elasticity",
+              "url": "https://www.nutraingredients.com/Article/2025/02/04/partially-hydrolyzed-guar-gum-may-protect-skin-during-winter/",
+              "whatItContributes": "2025-02-04：每日 5 克、12 週，以及作者單位是 Taiyo Kagaku。"
+            },
+            {
+              "accessed": "2026-12-04",
+              "channel": "supplier_site",
+              "publisher": "Taiyo GmbH",
+              "title": "Sunfiber partially hydrolysed guar gum",
+              "url": "https://taiyogmbh.com/en/start-en/brands/sunfiber-en/",
+              "whatItContributes": "瓜爾豆種子、酵素處理、分子量 2 萬到 4 萬道爾頓、印度工廠。"
+            },
+            {
+              "accessed": "2026-12-04",
+              "channel": "paper",
+              "publisher": "Journal of Clinical Biochemistry and Nutrition",
+              "title": "PHGG skin trial",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/39896159/",
+              "whatItContributes": "70 人、5 克、與安慰劑比較的經皮水分散失。"
+            },
+            {
+              "accessed": "2026-12-04",
+              "channel": "paper",
+              "publisher": "Applied Microbiology",
+              "title": "PHGG microbiome dose response",
+              "url": "https://www.mdpi.com/2673-8007/4/2/49",
+              "whatItContributes": "3 克與 6 克的 14 天交叉試驗。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-04 以 Sunfiber、SUNFIBER、PHGG、部分水解瓜爾膠、瓜爾膠酶解物、半乳甘露聚糖、Taiyo、太陽化學，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。已打開 Taiyo GmbH 產品頁，聯絡資料在德國，沒有台灣公司。太陽化學英文據點頁回 HTTP 500，搜尋摘要曾出現台北銷售據點，頁面打不開，不能當成已證實。sunfiber.com 回 403。上海諾申與衡睿是中國頁，不是台灣。台灣商標 SUNFIBER 註冊號 01248332 的權人是日本太陽化學，代理人是商標代理人，不是經銷商；軒嘉實業的同名商標是第 24 類紡織、已到期，與這支纖維無關。仕琦、統園、登盛、利統、創百這次打開的相關頁沒有 Sunfiber。發布前再以「Sunfiber 台灣」複查，仍沒有打得開的台灣產品頁。缺的是據點頁與 sunfiber.com。不寫查無。查核日 2026-12-04。",
+            "supplierCountry": "日本（Taiyo GmbH 頁寫日本品質管理、印度工廠生產）",
+            "supplierName": "太陽化學（Taiyo Kagaku。歐洲頁由 Taiyo GmbH 說明；製造寫在印度奧蘭加巴德、由日本公司持有的工廠）",
+            "taiwanPartyName": "待確認"
+          },
+          "tfda": {
+            "evidenceNotes": "原料「Cyamopsis」1 筆，id 16909 關華豆，部位種子，可供直接食用，備註空白。商品名 Sunfiber 與部分水解是 0 筆。添加物「關華豆」2 筆都是關華豆膠，可於各類食品視實際需要適量使用。水解後的低黏度纖維對不上整顆種子，也對不上那兩筆黏性膠。",
+            "lookupDate": "2026-12-04",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-04 連線原料詳細頁 id 16909 與添加物列表，TLS 握手出現 UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-04 06:15。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Cyamopsis",
+                "matchedName": "關華豆",
+                "note": "沒有寫酶解或 Sunfiber。",
+                "restrictionNote": "id 16909：外文名 Guar bean, Cluster bean，學名 Cyamopsis tetragonoloba (L.) Taub.，部位種子，次分類可供直接食用，備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Sunfiber",
+                "matchedName": "",
+                "note": "商品名 0 筆。部分水解、PHGG、瓜爾同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "guar",
+                "matchedName": "關華豆；瑪黛茶；瓜拿那",
+                "note": "沒有把瑪黛或瓜拿那當成 Sunfiber。",
+                "restrictionNote": "三筆裡只有 id 16909 是瓜爾豆。瑪黛茶與瓜拿那是英文 guar 的字串命中。瓜拿那每日最高 2.4 克，與這支無關。",
+                "resultCount": 3,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "關華豆",
+                "matchedName": "關華豆膠；關華豆膠",
+                "note": "這是未水解的關華豆膠。英文 guar 在添加物同樣這 2 筆。",
+                "restrictionNote": "id 864 是粘稠劑，id 867 是乳化劑。兩筆都寫可於各類食品中視實際需要適量使用。",
+                "resultCount": 2,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Sunfiber",
+                "matchedName": "",
+                "note": "商品名 0 筆。PHGG、部分水解同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "關華豆",
+                "matchedName": "",
+                "note": "更新歷程沒有關華豆或 Sunfiber 的異動。資料時間戳 2026-12-04 06:15。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-04 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-03",
       "example": false,
       "notes": "正式五筆。主管道：Layn 羅漢果水煎為新聞；MOROSIL、GutGard、MyCondro 為展覽；NUTRIOSE 為產業報導。未收未確認安全性項目：印度小檗（Novaberin，Berberis aristata，id 16080）、總序天冬（SRI-81 等 Shatavari，Asparagus racemosus，id 16069）、槐樹花與果實（Elissara 含的 Sophora japonica，id 16519）、裸藻（BetaVia，Euglena gracilis，id 16426）、納豆激酶純化物（NSK-SD，id 16424）、橙皮苷純化物（DiosVein，id 16545）、菸醯胺單核苷酸（Layn 攤位另提的 NMN，id 16552）、芒果葉（Zynamite，id 16220）。羅漢果果實不是醣苷甜味劑。血橙果汁不是陳皮，也不是橙皮苷純化物。野甘草不是光果甘草。家禽畜軟骨素不是發酵軟骨素。玉米澱粉那一筆不能直接套小麥 FB06。Gutreset 不是 GutGard。",
@@ -28946,6 +29797,186 @@
     },
     {
       "discovery": {
+        "channel": "news",
+        "notes": "從 Nutrition Insight 2026-06-08 的收購稿進到宜瑞安產品頁、2022 年試驗、US12415871B2，再對 NutriLeads 2024-12-03 的統園稿與統園產品頁。β-胡蘿蔔素與黑胡蘿蔔沒有併進來。統園 2026-04-10 自述獨家，與 2024 年原廠稿的用詞不同，都留下。",
+        "scoutDate": "2026-12-04"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "宜瑞安產品頁：寫每日有效劑量 300 mg，並寫它不被上消化道消化、到結腸後被特定菌發酵、產生短鏈脂肪酸，同時寫腸道與免疫。這是公司頁的機制句。",
+          "Nutrition Insight 2026-06-08：把免疫效益寫成極低劑量 1 克，並把 Benicaros F&B 寫成每日 1 克。與宜瑞安頁的 300 mg 不一致，都留下。",
+          "2022 年 Nutrients：177 名成人隨機分到 0、0.3 或 1.5 克／日，先補 8 週再以鼻腔 RV16 病毒挑戰。文中寫 cRG-I 加速局部先天免疫與抗病毒干擾素反應，並降低症狀嚴重度與天數。146 人實際接受病毒。這是一篇試驗，不是宜瑞安頁的整句。"
+        ],
+        "dosageNote": "300 mg 是現在供應商頁的有效劑量寫法，1 克是 2026-06-08 報導對 F&B 規格的寫法，0.3 與 1.5 克是那篇病毒挑戰試驗的兩組。都不是平台上限。平台沒有 RG-I 的列名或限量。",
+        "suggestedDosage": "宜瑞安頁與統園頁寫每日 300 mg。Nutrition Insight 把 F&B 規格寫成每日 1 克。2022 年試驗用的是每日 0.3 克與 1.5 克。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "benicaros",
+      "images": [
+        {
+          "caption": "宜瑞安 Benicaros 產品頁的圖片。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.ingredion.com/na/en-us/ingredients/ingredient-product-families/media_13b3214712229c157db23fe8ce16f57d66a9b0dea.jpg"
+        }
+      ],
+      "literature": {
+        "note": "NutriLeads 2024-04-23 新聞另寫 Jian 等 2024 年 Biomedicine & Pharmacotherapy 的菌相結果，每日 300 或 1500 mg、8 週。那篇這次沒有打開全文，不另標證據等級。",
+        "refs": [
+          {
+            "note": "Nutrients，2022。隨機雙盲，0、0.3、1.5 克／日。原料由 NutriLeads 提供，RG-I 約 80%。",
+            "title": "Effects of Dietary Supplementation with Carrot-Derived Rhamnogalacturonan-I (cRG-I)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9607575/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "carrot pomace rhamnogalacturonan-I (cRG-I)",
+        "commonZh": "胡蘿蔔果渣來源的鼠李半乳糖醛酸聚糖-I",
+        "scientific": "Daucus carota。2022 年試驗寫 Daucus carota subsp. sativus 的果渣，水溶纖維裡 RG-I 結構約 80%。統園產品頁寫 cRG-I 高於 70%。兩處含量不同，都留下。不是黑胡蘿蔔那一筆。",
+        "trade": "Benicaros（原 NutriLeads 的商品名。2026-06 Ingredion 收購這支原料，商標一併轉入。食品飲料用規格頁上另寫 Benicaros F&B）"
+      },
+      "patent": {
+        "note": "EP3700350B1 是同一製程的歐洲核准件，2024-04-03 核准，申請人同樣是 NutriLeads。2026-06 的收購稿寫智財權轉給 Ingredion；這次打開的 Google Patents 頁還沒有改申請人。",
+        "refs": [
+          {
+            "note": "2025-09-16 核准。申請人仍列 Nutrileads BV。請求項是果渣等果膠原料經果膠酶部分水解，再用 5–100 kDa 超濾留下滯留液。實施例用 500 公斤乾燥胡蘿蔔果渣。作物範圍還寫了蘋果、甜菜等，不只有胡蘿蔔。",
+            "title": "US12415871B2",
+            "url": "https://patents.google.com/patent/US20200247912A1/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-04",
+          "channel": "news",
+          "publisher": "Nutrition Insight",
+          "title": "Ingredion acquires Benicaros upcycled prebiotic fiber from NutriLeads",
+          "url": "https://www.nutritioninsight.com/news/ingredion-acquisition-prebiotic-fiber-benicaros-nutrileads.html",
+          "whatItContributes": "2026-06-08：收購範圍含智財與臨床資料，並把 F&B 規格寫成每日 1 克。"
+        },
+        {
+          "accessed": "2026-12-04",
+          "channel": "supplier_site",
+          "publisher": "Ingredion",
+          "title": "Benicaros soluble carrot prebiotic fiber",
+          "url": "https://www.ingredion.com/na/en-us/ingredients/ingredient-product-families/benicaros",
+          "whatItContributes": "現在的供應商頁：cRG-I、果渣、每日 300 mg。"
+        },
+        {
+          "accessed": "2026-12-04",
+          "channel": "news",
+          "publisher": "NutriLeads",
+          "title": "NutriLeads expands Benicaros distribution in Taiwan",
+          "url": "https://nutrileads.com/news_events/news/nutrileads-expands-benicaros-distribution-in-taiwan-through-agreement-with-toong-yeuan-enterprise-co-ltd/",
+          "whatItContributes": "2024-12-03：與統園的 distribution partnership，沒有寫獨家。"
+        },
+        {
+          "accessed": "2026-12-04",
+          "channel": "other",
+          "publisher": "統園企業",
+          "title": "統園 Benicaros 胡蘿蔔萃取粉",
+          "url": "https://www.tyig.com.tw/web/product/product_in.jsp?dm_no=DM1585834353649&lang=tw&pdid=PD1775805436272&sub_no=DM1586313334056",
+          "whatItContributes": "台灣產品頁：cRG-I 高於 70%，每日 300 mg。"
+        },
+        {
+          "accessed": "2026-12-04",
+          "channel": "paper",
+          "publisher": "Nutrients",
+          "title": "Carrot-derived cRG-I rhinovirus trial",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9607575/",
+          "whatItContributes": "0.3 與 1.5 克的人體試驗，以及約 80% RG-I。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_distributor",
+        "relationshipNote": "2026-12-04 以 Benicaros、cRG-I、胡蘿蔔果渣、胡蘿蔔萃取、rhamnogalacturonan、NutriLeads、Ingredion、宜瑞安，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 NutriLeads 2024-12-03 新聞、統園產品頁與 2026-04-10 新聞、宜瑞安產品頁。NutriLeads 稿寫 strategic distribution partnership，並引統園總裁的話 represent Benicaros in the Taiwan market，沒有寫 exclusive。統園 2026-04-10 新聞自述「獨家代理」。收購後的宜瑞安產品頁沒有再點名統園。獨家只記成統園自述。查核日 2026-12-04。",
+        "supplierCountry": "NutriLeads 新聞寫公司在荷蘭瓦赫寧根。收購方 Ingredion 這次打開的頁沒有寫登記國，不另補。",
+        "supplierName": "Ingredion（2026-06 向 NutriLeads 買下這支原料、專利與臨床資料。開發與 2024 年對台稿仍是荷蘭 NutriLeads BV）",
+        "taiwanPartyName": "統園企業股份有限公司（Toong Yeuan）"
+      },
+      "tfda": {
+        "evidenceNotes": "原料「胡蘿蔔」2 筆，都是根、可供直接食用：id 17120 是 Daucus carota L.，備註空白；id 17121 是黑胡蘿蔔。商品名 Benicaros 與 cRG-I 都是 0 筆。添加物「胡蘿蔔」5 筆是 β-胡蘿蔔素及其衍生物，不是果渣多醣。平台沒有把果渣 RG-I 單獨列名。",
+        "lookupDate": "2026-12-04",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-04 連線原料詳細頁 id 17120 與添加物列表，TLS 握手都出現 UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-04 06:15。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Benicaros",
+            "matchedName": "",
+            "note": "商品名 0 筆。cRG-I 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "胡蘿蔔",
+            "matchedName": "胡蘿蔔；黑胡蘿蔔",
+            "note": "沒有未確認標記。果渣與 RG-I 都沒有出現在這兩筆。",
+            "restrictionNote": "id 17120：外文名 Carrot，學名 Daucus carota L.，部位根，次分類可供直接食用，備註空白。id 17121 是黑胡蘿蔔，學名寫到 subsp. sativus var. atrorubens。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Daucus",
+            "matchedName": "胡蘿蔔；黑胡蘿蔔",
+            "note": "carrot 同樣 2 筆。",
+            "restrictionNote": "與「胡蘿蔔」相同的兩筆。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "胡蘿蔔",
+            "matchedName": "β-胡蘿蔔素；β-胡蘿蔔素；4-4'-二酮-β-胡蘿蔔素；β-衍-8'-胡蘿蔔醛；β-衍-8'-胡蘿蔔酸乙酯",
+            "note": "這些是類胡蘿蔔素，不是 Benicaros。",
+            "restrictionNote": "id 306 是營養添加劑 β-胡蘿蔔素，膠囊錠狀每日維生素 A 總量不得高於 10000 I.U.。id 494 是著色劑，可於各類食品視實際需要適量使用，生鮮肉魚豆蔬果等不得使用。",
+            "resultCount": 5,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Daucus",
+            "matchedName": "",
+            "note": "Benicaros 在添加物也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "胡蘿蔔",
+            "matchedName": "",
+            "note": "更新歷程沒有胡蘿蔔或 Benicaros 的異動。資料時間戳 2026-12-04 06:15。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
         "channel": "exhibition",
         "notes": "從 2026 亞洲美容保養生技保健大展的和聚香檸檬頁進入，再對 Bionap 產品頁、和聚產品頁與 Foods 2024。專利欄兩處不一致，都留下。",
         "scoutDate": "2026-11-15"
@@ -29826,6 +30857,143 @@
           }
         ],
         "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Food Ingredients First 的 Fi Europe 2026 預告進到 ADM 產品頁與 2019 年論文。同一句裡的 Esflorin1 已另有收錄，是長雙歧桿菌 CECT 7347，不是這支。Fibersol 是難消化糊精，也沒有併進來。",
+        "scoutDate": "2026-12-04"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "ADM 產品頁：寫熱處理的整細胞後生元，並摘要 12 週試驗裡腰圍較安慰劑下降、內臟脂肪較基線下降。這是公司對 2019 年試驗的說法。",
+          "2019 年 International Journal of Obesity（PMID 30262813）：135 名腹圍偏高的成人，每日 1 粒、3 個月。三組是活菌 10^10 CFU、熱處理菌 10^10 CFU、麥芽糊精。相對安慰劑的腰圍、腰圍／身高與圓錐指數差，在熱處理組達到顯著。內臟脂肪面積只在熱處理組較基線顯著下降。依性別分開後，顯著差只留在女性。"
+        ],
+        "dosageNote": "10^10 是 2019 年論文的膠囊含量。摘要純文字把上標印成 1010，ADM 頁寫 10 的 10 次方。不是平台上限。id 17499 沒有每日菌數。",
+        "suggestedDosage": "這篇試驗的熱處理組是每日 10^10 個細胞、3 個月。ADM 產品頁寫粉末有每克 1000 億與 3000 億兩種濃度，並把每日 10^10 個細胞寫成試驗用量。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "bpl1",
+      "images": [
+        {
+          "caption": "ADM BPL1 Postbiotic 產品頁的主圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.adm.com/vf653e1dc/globalassets/products--services/human-nutrition/products/microbiome-solutions/postbiotics/bpl1-postbiotic--adm/postbiotic-detail-bpl1---hero-c30-image.png"
+        }
+      ],
+      "literature": {
+        "note": "證據等級只標這一篇已讀摘要的人體試驗。活菌組的結果沒有算進 BPL1。",
+        "refs": [
+          {
+            "note": "Int J Obes，2019。135 人、3 個月、活菌與熱處理各 10^10 CFU。熱處理組才在腰圍上對安慰劑顯著。",
+            "title": "Effects of daily consumption of Bifidobacterium animalis subsp. lactis CECT 8145",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30262813/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "heat-treated Bifidobacterium animalis subsp. lactis CECT 8145",
+        "commonZh": "動物雙歧桿菌乳亞種 CECT 8145（熱處理後生元）",
+        "scientific": "Bifidobacterium animalis subsp. lactis CECT 8145。論文亦簡寫 Ba8145。不是已收錄的長雙歧桿菌 Esflorin1（CECT 7347）。",
+        "trade": "BPL1 Postbiotic（ADM 的商品名。2019 年論文寫 h-k Ba8145，是同一株的熱處理型。活菌規格不是這張卡）"
+      },
+      "patent": {
+        "note": "ADM 產品頁這次打開的段落沒有公開號。沒有對上申請人是 ADM 或 Biopolis、標題寫 CECT 8145 的公開號，不標成已有專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-04",
+          "channel": "exhibition",
+          "publisher": "Food Ingredients First",
+          "title": "Fi Europe 2026 preview",
+          "url": "https://www.foodingredientsfirst.com/news/fi-europe-2026-functional-nutrition-trends.html",
+          "whatItContributes": "2026-11-09：ADM 在 Fi Europe 的植物蛋白早餐飲概念同時用到 BPL1 與 Esflorin1。"
+        },
+        {
+          "accessed": "2026-12-04",
+          "channel": "supplier_site",
+          "publisher": "ADM",
+          "title": "BPL1 Postbiotic",
+          "url": "https://www.adm.com/en-us/products-services/human-nutrition/products/microbiome-solutions/postbiotics/bpl1-postbiotic/",
+          "whatItContributes": "菌株、熱處理、每克 1000 億與 3000 億，以及對 2019 年試驗的公司摘要。"
+        },
+        {
+          "accessed": "2026-12-04",
+          "channel": "paper",
+          "publisher": "International Journal of Obesity",
+          "title": "CECT 8145 anthropometric trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30262813/",
+          "whatItContributes": "活菌與熱處理分組、10^10 CFU、腰圍只在熱處理組對安慰劑顯著。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-04 以 BPL1、BPL1 Postbiotic、HT-BPL1、h-k Ba8145、CECT 8145、Bifidobacterium animalis、動物雙歧桿菌，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各搜一輪。已打開 ADM 產品頁，內文沒有台灣公司。創百後生元目錄有 L-137、K-1 等，沒有 BPL1。發布前再以「BPL1 台灣」「CECT 8145 台灣」獨立複查，沒有打開寫明這個商品名的台灣產品頁或代理頁。查核日 2026-12-04。",
+        "supplierCountry": "ADM 產品頁沒有在這次打開的段落寫登記國。2019 年論文的熱處理材料由 ADM 的前身試驗供應，頁上寫西班牙團隊。不把國家寫死。",
+        "supplierName": "ADM",
+        "taiwanPartyName": "本次查無台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "原料「Bifidobacterium animalis」1 筆，id 17499，學名含 Bifidobacterium animalis subsp. lactis，部位菌體，備註寫可供為食品原料或食品加工使用。商品名 BPL1 與菌株 CECT 8145 是 0 筆，平台沒有寫熱處理。添加物是 0 筆。",
+        "lookupDate": "2026-12-04",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-04 連線原料詳細頁與添加物列表，TLS 握手出現 UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。id 17499 依查詢助手，時間戳 2026-12-04 06:15。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Bifidobacterium animalis",
+            "matchedName": "乳酸菌",
+            "note": "沒有寫 CECT 8145 或 BPL1。",
+            "restrictionNote": "id 17499：外文名 Lactic acid bacteria，學名 Bifidobacterium lactis, Bifidobacterium animalis subsp. lactis，部位菌體。備註「可供為食品原料或食品加工使用。」",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "BPL1",
+            "matchedName": "",
+            "note": "商品名 0 筆。CECT 8145、動物雙歧同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Bifidobacterium",
+            "matchedName": "",
+            "note": "BPL1 在添加物也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "乳酸菌",
+            "matchedName": "",
+            "note": "更新歷程沒有這支的異動。資料時間戳 2026-12-04 06:15。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
       }
     },
     {
@@ -31443,6 +32611,183 @@
           }
         ],
         "usable": "listed_food_additive"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 Nutraceuticals World 2026-09-15 的供稿進到原廠頁、2024 年試驗、US7815959B2 與 2026-09-03 和解稿，再對利統品牌頁。Coffeeberry 沒有併成這個商品名。綠咖啡種子與咖啡因添加物也沒有併進來。",
+        "scoutDate": "2026-12-04"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Nutraceuticals World 2026-09-15 的 FutureCeuticals 供稿：寫全咖啡果實、非刺激性，並寫臨床有效劑量 200 mg、最快 60 分鐘。同頁把遺漏錯誤減少 80.7%、正確率提高 24.9%、衝動錯誤減少 41.1% 寫成研究結果；原廠產品頁把這三個百分點註明是相對基線，不是相對安慰劑。",
+          "2024 年 Nutrients（PMID 39064791）：遠端隨機雙盲，200 mg 全果實萃取或安慰劑、28 天。攝取後 1 小時，1-back 的遺漏次數與正確率較安慰劑有顯著差。文中寫咖啡因低於 2%、每劑低於 4 mg，製程對到美國專利 7,815,959。"
+        ],
+        "dosageNote": "200 mg 是這篇試驗與供應商頁的寫法，不是平台上限。id 17047 沒有萃取或咖啡因限量。綠咖啡種子那一筆的 400 mg 不能套到果實萃取。",
+        "suggestedDosage": "原廠頁、供稿與 2024 年試驗都寫 200 mg。2024 年試驗是每日 200 mg、28 天，另有第一天的單次測試。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "cognatiq",
+      "images": [
+        {
+          "caption": "FutureCeuticals CognatiQ 產品頁的主視覺。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://cdn.prod.website-files.com/6208a6d58bac4ee903536b57/68e81aaa3d67b08abbdfb7b0_fc-cognatiq-header-3-1440X480.webp"
+        }
+      ],
+      "literature": {
+        "note": "供稿寫一共 6 篇人體研究，並引 2013 年 BDNF 與 2021 年老年試點。這張卡的證據等級只標這篇已讀摘要的 2024 年試驗。80.7% 等百分點是原廠相對基線的說法，沒有寫進文獻等級。",
+        "refs": [
+          {
+            "note": "Nutrients，2024。遠端隨機雙盲，200 mg、28 天。登錄 NCT04986956。",
+            "title": "Whole Coffee Cherry Extract Improves Working Memory and Response Inhibition",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39064791/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "whole coffee fruit extract",
+        "commonZh": "咖啡全果實萃取物",
+        "scientific": "Coffea arabica。2024 年試驗寫全果實萃取、咖啡因低於 2%、每劑低於 4 mg。平台另有咖啡葉與綠咖啡種子，都不是果實這一筆。",
+        "trade": "CognatiQ（FutureCeuticals 的商品名。同公司舊名 NeuroFactor。利統頁的 Coffeeberry 是另一支，不是這張卡）"
+      },
+      "patent": {
+        "note": "這件專利寫的是低黴菌毒素製程，不是認知功能的請求項。2024 年試驗寫產品依這件專利製造。",
+        "refs": [
+          {
+            "note": "2010-10-19 核准，申請人 VDF FutureCeuticals。請求項是低黴菌毒素的咖啡全果實萃取：黃麴毒素總量低於 20 ppb 等，並可再做層析。2026-09-03 新聞是另一件與 Aura 的 NeuroRush 訴訟和解，這次沒有另看到案號。",
+            "title": "US7815959B2",
+            "url": "https://patents.google.com/patent/US7815959B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-04",
+          "channel": "industry_report",
+          "publisher": "Nutraceuticals World",
+          "title": "The Future of Cognitive Performance",
+          "url": "https://www.nutraceuticalsworld.com/library/the-future-of-cognitive-performance-delivering-measurable-benefits-that-matter/",
+          "whatItContributes": "2026-09-15 供稿：200 mg、60 分鐘，以及原廠引用的百分點。"
+        },
+        {
+          "accessed": "2026-12-04",
+          "channel": "news",
+          "publisher": "PR Newswire",
+          "title": "FutureCeuticals and Aura resolve coffee fruit patent dispute",
+          "url": "https://www.prnewswire.com/news-releases/futureceuticals--inc-fc-and-aura-scientific-resolve-coffee-fruit-patent-dispute-recognize-fc-patent-rights-and-initiate-seamless-transition-to-cognatiq-302868235.html",
+          "whatItContributes": "2026-09-03：CognatiQ 與 NeuroFactor 同屬 FutureCeuticals，Aura 的 NeuroRush 停止。"
+        },
+        {
+          "accessed": "2026-12-04",
+          "channel": "supplier_site",
+          "publisher": "FutureCeuticals",
+          "title": "CognatiQ",
+          "url": "https://www.futureceuticals.com/cognatiq",
+          "whatItContributes": "200 mg，以及 80.7%、24.9%、41.1% 是相對基線。"
+        },
+        {
+          "accessed": "2026-12-04",
+          "channel": "paper",
+          "publisher": "Nutrients",
+          "title": "Whole coffee cherry extract remote trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39064791/",
+          "whatItContributes": "200 mg、咖啡因低於 2%，以及對安慰劑的 1-back 結果。"
+        },
+        {
+          "accessed": "2026-12-04",
+          "channel": "other",
+          "publisher": "利統",
+          "title": "利統 FutureCeuticals 品牌頁",
+          "url": "https://www.lytone.com/functional-food/1/FutureCeuticals",
+          "whatItContributes": "台灣頁有 Coffeeberry，沒有 CognatiQ。"
+        },
+        {
+          "accessed": "2026-12-04",
+          "channel": "exhibition",
+          "publisher": "NXT Ingredients",
+          "title": "Seven ingredients at SupplySide Global 2026",
+          "url": "https://nxtingredients.com/seven-ingredients-that-caught-my-attention-at-supplyside-global-2026/",
+          "whatItContributes": "展後筆記：CognatiQ 是 NeuroFactor 的新名，劑量 200 mg，植物寫 Coffea arabica 全果實。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-04 以 CognatiQ、NeuroFactor、NeuroRush、咖啡果萃取、whole coffee fruit、FutureCeuticals，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開利統的 FutureCeuticals 品牌頁、FutureCeuticals 產品頁與 2026-09-04 中文新聞稿。利統頁列出 Coffeeberry、TransAct、Vitacran、S7、Spectra、Fruitex-B，沒有 CognatiQ 或 NeuroFactor。Coffeeberry 頁寫綠原酸 40%，與這支的低咖啡因全果實規格不同，不升成這個商品名的代理。原廠產品頁與中文新聞稿沒有點名台灣公司。發布前再以「CognatiQ 台灣」「NeuroFactor 台灣」複查，沒有新的產品頁。查核日 2026-12-04。",
+        "supplierCountry": "美國（2026-09-03 新聞稿寫伊利諾州 Momence）",
+        "supplierName": "FutureCeuticals（VDF FutureCeuticals）",
+        "taiwanPartyName": "本次查無台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "和果實最接近的是 id 17047 咖啡果肉粉末，學名 Coffea arabica，部位果實（含果皮），備註空白，沒有未確認標記。商品名 CognatiQ 是 0 筆。同一學名還有咖啡葉與綠咖啡種子，後者每日 400 mg、低咖啡因規格 1500 mg。添加物「咖啡」命中的是焦糖色素與咖啡因，不是果肉粉末。",
+        "lookupDate": "2026-12-04",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-04 連線原料詳細頁 id 17047 與添加物列表，TLS 握手出現 UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-04 06:15。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "咖啡果",
+            "matchedName": "咖啡果肉粉末",
+            "note": "沒有寫萃取、CognatiQ 或咖啡因上限。",
+            "restrictionNote": "id 17047：外文名 Coffee fruit powder，學名 Coffea arabica，部位果實(含果皮)，次分類可供直接食用，備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "CognatiQ",
+            "matchedName": "",
+            "note": "商品名 0 筆。NeuroFactor 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Coffea",
+            "matchedName": "咖啡葉；咖啡果肉粉末；綠咖啡萃取物",
+            "note": "三筆都沒有未確認標記。種子與葉不是果肉粉末。",
+            "restrictionNote": "id 16839 咖啡葉另有使用限制。id 17278 綠咖啡萃取物是未烘焙種子，每日 400 mg；咖啡因 0.05% 以下者每日 1500 mg，並要標十二歲以下、孕婦等不宜。",
+            "resultCount": 3,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "咖啡",
+            "matchedName": "焦糖色素；咖啡因",
+            "note": "CognatiQ、Coffea 在添加物是 0 筆。焦糖色素與調味用咖啡因不是這支萃取。",
+            "restrictionNote": "id 668 咖啡因可使用於飲料，以食品中咖啡因總量計 320 mg/kg 以下，限作調味劑。",
+            "resultCount": 2,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "咖啡果",
+            "matchedName": "",
+            "note": "更新歷程沒有咖啡果或 CognatiQ 的異動。資料時間戳 2026-12-04 06:15。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
       }
     },
     {
@@ -38320,6 +39665,179 @@
             "keyword": "南非醉茄",
             "matchedName": "",
             "note": "未改列未確認安全性。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Maypro 的 SupplySide Global 2026 預告進到森永產品頁、2025-10-14 新聞與兩篇人體試驗，再對登盛官網與展昭參展頁。同一頁的 Aspurūs 是總序天冬、AKK PROBIO 是嗜粘蛋白阿克曼菌，兩筆都是未確認，沒有收。LAC-Shield 的 MCC1849 不是這支。",
+        "scoutDate": "2026-12-04"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Maypro 在 SupplySide Global 2026 的預告：寫 LAC-Living+ 是熱處理 Lactobacillus helveticus 的後生元，供情緒與心理健康配方。這是展商句子，沒有寫細胞數。",
+          "2023 年 Benef Microbes（PMID 37026368）：58 名健康年輕人、4 週、熱處理 MCC1848 粉末對安慰劑。縮短版 POMS 2 的 friendliness 與視覺量表的 relaxed 較安慰劑高。憤怒、緊張、困惑、焦慮、失眠與疲勞分數沒有顯著差。摘要沒有寫細胞數。",
+          "2023 年 Brain Sciences（PMID 37371451）：46 名日本護理學生，每日 50 億個熱處理菌、4 週。PANAS 的 Positive Affect 較安慰劑高。摘要只寫到這一個主要結果。"
+        ],
+        "dosageNote": "50 億是 2023 年第二篇試驗的寫法，不是平台上限。id 17513 只寫菌體可供食品使用，沒有每日菌數。",
+        "suggestedDosage": "Brain Sciences 這一篇寫每日 50 億個熱處理菌、4 週。Benef Microbes 摘要沒有寫細胞數。這次打開的森永英文產品頁也沒有寫每日細胞數。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "lac-living",
+      "images": [
+        {
+          "caption": "森永 LAC-Living+ 產品頁的圖片。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://morinagamilk-ingredients.com/postbiotics/upliving/img/index_im01.png"
+        }
+      ],
+      "literature": {
+        "note": "PubMed 另有 2026 年 BMC Nutrition 的 12 週安全性試驗（PMID 42231513）。這次只讀到檢索摘要的開頭，沒有把劑量抄進來。小鼠社交挫敗那篇沒有當成這張卡的證據等級。",
+        "refs": [
+          {
+            "note": "Benef Microbes，2023。58 人、4 週。摘要沒有細胞數。登錄 UMIN000043697。",
+            "title": "Heat-killed Lactobacillus helveticus improves mood states",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37026368/"
+          },
+          {
+            "note": "Brain Sciences，2023。46 人、每日 50 億、4 週。PANAS Positive Affect。",
+            "title": "Heat-Killed L. helveticus Enhances Positive Mood States",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37371451/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "heat-killed Lactobacillus helveticus MCC1848",
+        "commonZh": "瑞士乳桿菌 MCC1848（熱處理後生元）",
+        "scientific": "Lactobacillus helveticus MCC1848。US20210000894A1 寫寄存編號 NITE BP-01671，2013-07-29 寄存。不是 LAC-Shield 的副乾酪乳桿菌 MCC1849。",
+        "trade": "LAC-Living+（森永乳業的海外商品名。日本商業名是はぴねす乳酸菌。Maypro 頁寫 LAC-Living+）"
+      },
+      "patent": {
+        "note": "這是公開申請，這次沒有看到對應的美國核准號。JP2021045054A 的內文也寫到同一寄存編號。兩件都不是登盛頁上的句子。",
+        "refs": [
+          {
+            "note": "森永的抗壓組成物申請。請求項可寫 Lactobacillus helveticus NITE BP-01671。說明書寫 2013-07-29 以 MCC1848 寄存，實施例把菌體於 90°C 加熱 30 分鐘做成熱致死菌，用在小鼠社交挫敗試驗。",
+            "title": "US20210000894A1",
+            "url": "https://patents.google.com/patent/US20210000894A1/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-04",
+          "channel": "exhibition",
+          "publisher": "Maypro",
+          "title": "Maypro at SupplySide Global 2026",
+          "url": "https://www.maypro.com/blogs/news/discover-whats-next-supplyside-global-2026",
+          "whatItContributes": "2026-09-03：SupplySide 攤位 5836 將推出 LAC-Living+，寫熱處理 L. helveticus。"
+        },
+        {
+          "accessed": "2026-12-04",
+          "channel": "supplier_site",
+          "publisher": "Morinaga Milk Industry",
+          "title": "LAC-Living+ postbiotics",
+          "url": "https://morinagamilk-ingredients.com/postbiotics/upliving/",
+          "whatItContributes": "原廠頁：菌株 MCC1848，定位腸腦軸。頁上沒有每日細胞數。"
+        },
+        {
+          "accessed": "2026-12-04",
+          "channel": "news",
+          "publisher": "森永乳業",
+          "title": "はぴねす乳酸菌を LAC-Living+ として海外販売",
+          "url": "https://www.morinagamilk.co.jp/release/newsentry-4615.html",
+          "whatItContributes": "2025-10-14：海外商品名、福井工廠、熱處理菌體、Halal 與 Kosher。"
+        },
+        {
+          "accessed": "2026-12-04",
+          "channel": "paper",
+          "publisher": "Brain Sciences",
+          "title": "Heat-Killed L. helveticus Enhances Positive Mood States",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37371451/",
+          "whatItContributes": "每日 50 億、4 週的 PANAS 結果。"
+        },
+        {
+          "accessed": "2026-12-04",
+          "channel": "exhibition",
+          "publisher": "展昭／登盛企業",
+          "title": "登盛參展：森永後生元系列",
+          "url": "https://www.chanchao.com.tw/healthcos/visitorProductDetail.asp?no=209194",
+          "whatItContributes": "登盛名義的參展介紹列出 LAC-Living+，沒有寫代理。"
+        },
+        {
+          "accessed": "2026-12-04",
+          "channel": "other",
+          "publisher": "登盛企業",
+          "title": "登盛企業－日本森永健康原料",
+          "url": "https://www.masterasia.com.tw/content.php?id=6014",
+          "whatItContributes": "官網森永名單有 LAC-Shield，沒有 LAC-Living。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-04 以 LAC-Living、LAC Living、MCC1848、はぴねす乳酸菌、瑞士乳桿菌、Lactobacillus helveticus，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。已打開登盛官網森永品牌頁（content.php?id=6014）：獨家名單寫 BB536、M-16V、M-63、B-3、LAC-Shield、乳酮糖、乳鐵蛋白，沒有 LAC-Living。展昭 2027 美容保養生技展的登盛參展頁把 LAC-Living+（L. helveticus MCC1848）寫在森永後生元系列，沒有寫代理或獨家。森永 2025-10-14 新聞沒有點名台灣公司。sapios.com.tw 的膠囊配方含 LAC-Living+，是成品採用，不是原料代理。Maypro 是 SupplySide 的美國展商，不是台灣公司。關係待確認。查核日 2026-12-04。發布前再以「LAC-Living 台灣」複查，仍是上述頁面。",
+        "supplierCountry": "日本（2025-10-14 新聞寫菌體在森永北陸乳業福井工廠製造）",
+        "supplierName": "森永乳業（Morinaga Milk Industry）",
+        "taiwanPartyName": "登盛企業股份有限公司（展昭參展頁有列出；官網森永品牌頁沒有這一支）"
+      },
+      "tfda": {
+        "evidenceNotes": "原料「Lactobacillus helveticus」1 筆，id 17513，中文名乳酸菌，部位菌體，備註寫可供為食品原料或食品加工使用，沒有未確認標記。商品名 LAC-Living 與菌株 MCC1848 都是 0 筆，平台沒有寫熱處理。添加物 helveticus 是 0 筆。",
+        "lookupDate": "2026-12-04",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-04 連線原料詳細頁與添加物列表，TLS 握手出現 UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。id 17513 依查詢助手，時間戳 2026-12-04 06:15。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Lactobacillus helveticus",
+            "matchedName": "乳酸菌",
+            "note": "helveticus 同樣 1 筆。沒有寫 MCC1848 或熱處理。",
+            "restrictionNote": "id 17513：外文名 Lactic acid bacteria，學名 Lactobacillus helveticus，部位菌體。備註「可供為食品原料或食品加工使用。」",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "LAC-Living",
+            "matchedName": "",
+            "note": "商品名 0 筆。MCC1848、瑞士乳桿菌同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "helveticus",
+            "matchedName": "",
+            "note": "LAC-Living 與瑞士乳在添加物也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "乳酸菌",
+            "matchedName": "",
+            "note": "更新歷程沒有乳酸菌或 LAC-Living 的異動。資料時間戳 2026-12-04 06:15。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -49093,6 +50611,176 @@
           }
         ],
         "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2025-02-04 的皮膚試驗報導進到 PubMed 摘要、3 克／6 克的微生物組試驗與 Taiyo GmbH 產品頁。關華豆膠添加物與瓜拿那沒有併進來。日本據點頁打不開，台灣關係維持待確認。",
+        "scoutDate": "2026-12-04"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "NutraIngredients 2025-02-04：寫每日 5 克 Sunfiber、12 週，並引太陽化學作者的話，說冬天可改善皮膚保水。文中 6 週時臉頰、上臂、上背的水分較基線增加 7.1%、7.6%、4.6%，經皮水分散失較基線下降。這是報導對論文的轉述。",
+          "2024 年 Journal of Clinical Biochemistry and Nutrition（PMID 39896159）：70 人、每日 5 克 PHGG 或麥芽糊精、12 週。6 週時經皮水分散失下降、黏彈性改善，與安慰劑組有差。沒有不良事件。材料寫 Taiyo Kagaku 的 Sunfiber，可溶纖維約 4 克。"
+        ],
+        "dosageNote": "5 克是皮膚試驗的劑量，3 克與 6 克是微生物組試驗的劑量，都不是平台上限。關華豆膠添加物只寫適量，沒有克數，也不能套到水解規格。",
+        "suggestedDosage": "這篇皮膚試驗是每日 5 克、12 週。Taiyo GmbH 產品頁沒有寫單一每日克數。另一項 2024 年微生物組交叉試驗用的是每日 3 克或 6 克、各 14 天。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "sunfiber",
+      "images": [
+        {
+          "caption": "Taiyo GmbH Sunfiber 產品頁的圖片。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://taiyogmbh.com/wp-content/uploads/2020/02/sunfiber_site.png"
+        }
+      ],
+      "literature": {
+        "note": "證據等級只標這兩篇已打開的人體資料。GmbH 頁寫的流感、SIBO 與五道腸道屏障沒有另附論文，不升成證據等級。",
+        "refs": [
+          {
+            "note": "J Clin Biochem Nutr，2024。70 人、每日 5 克、12 週。Sunfiber，可溶纖維約 4 克。",
+            "title": "PHGG and skin viscoelasticity, hydration, and TEWL",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39896159/"
+          },
+          {
+            "note": "交叉試驗，33 名健康成人，每日 3 克或 6 克 Sunfiber、各 14 天。兩劑量都寫 Akkermansia 較安慰劑增加。",
+            "title": "Dose response of partially hydrolyzed guar gum on the gut microbiome",
+            "url": "https://www.mdpi.com/2673-8007/4/2/49"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "partially hydrolyzed guar gum (PHGG)",
+        "commonZh": "部分水解瓜爾膠",
+        "scientific": "Cyamopsis tetragonoloba (L.) Taub.。Taiyo GmbH 頁寫印度瓜爾豆種子經低溫酵素處理，取出水溶纖維，分子量 20,000–40,000 道爾頓。不是瓜拿那，也不是未水解的關華豆膠。",
+        "trade": "Sunfiber（太陽化學 Taiyo 的商品名。歐洲頁亦寫 Sunfiber。中國賣方寫的半乳甘露聚糖是同一商品的中文叫法，不是另一個原廠）"
+      },
+      "patent": {
+        "note": "Taiyo GmbH 產品頁與 2025-02-04 報導都沒有公開號。沒有對上太陽化學名下、標題寫 PHGG 或 Sunfiber 的專利，不標成已有專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-04",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "Sunfiber may help skin hydration and elasticity",
+          "url": "https://www.nutraingredients.com/Article/2025/02/04/partially-hydrolyzed-guar-gum-may-protect-skin-during-winter/",
+          "whatItContributes": "2025-02-04：每日 5 克、12 週，以及作者單位是 Taiyo Kagaku。"
+        },
+        {
+          "accessed": "2026-12-04",
+          "channel": "supplier_site",
+          "publisher": "Taiyo GmbH",
+          "title": "Sunfiber partially hydrolysed guar gum",
+          "url": "https://taiyogmbh.com/en/start-en/brands/sunfiber-en/",
+          "whatItContributes": "瓜爾豆種子、酵素處理、分子量 2 萬到 4 萬道爾頓、印度工廠。"
+        },
+        {
+          "accessed": "2026-12-04",
+          "channel": "paper",
+          "publisher": "Journal of Clinical Biochemistry and Nutrition",
+          "title": "PHGG skin trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39896159/",
+          "whatItContributes": "70 人、5 克、與安慰劑比較的經皮水分散失。"
+        },
+        {
+          "accessed": "2026-12-04",
+          "channel": "paper",
+          "publisher": "Applied Microbiology",
+          "title": "PHGG microbiome dose response",
+          "url": "https://www.mdpi.com/2673-8007/4/2/49",
+          "whatItContributes": "3 克與 6 克的 14 天交叉試驗。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-04 以 Sunfiber、SUNFIBER、PHGG、部分水解瓜爾膠、瓜爾膠酶解物、半乳甘露聚糖、Taiyo、太陽化學，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。已打開 Taiyo GmbH 產品頁，聯絡資料在德國，沒有台灣公司。太陽化學英文據點頁回 HTTP 500，搜尋摘要曾出現台北銷售據點，頁面打不開，不能當成已證實。sunfiber.com 回 403。上海諾申與衡睿是中國頁，不是台灣。台灣商標 SUNFIBER 註冊號 01248332 的權人是日本太陽化學，代理人是商標代理人，不是經銷商；軒嘉實業的同名商標是第 24 類紡織、已到期，與這支纖維無關。仕琦、統園、登盛、利統、創百這次打開的相關頁沒有 Sunfiber。發布前再以「Sunfiber 台灣」複查，仍沒有打得開的台灣產品頁。缺的是據點頁與 sunfiber.com。不寫查無。查核日 2026-12-04。",
+        "supplierCountry": "日本（Taiyo GmbH 頁寫日本品質管理、印度工廠生產）",
+        "supplierName": "太陽化學（Taiyo Kagaku。歐洲頁由 Taiyo GmbH 說明；製造寫在印度奧蘭加巴德、由日本公司持有的工廠）",
+        "taiwanPartyName": "待確認"
+      },
+      "tfda": {
+        "evidenceNotes": "原料「Cyamopsis」1 筆，id 16909 關華豆，部位種子，可供直接食用，備註空白。商品名 Sunfiber 與部分水解是 0 筆。添加物「關華豆」2 筆都是關華豆膠，可於各類食品視實際需要適量使用。水解後的低黏度纖維對不上整顆種子，也對不上那兩筆黏性膠。",
+        "lookupDate": "2026-12-04",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-04 連線原料詳細頁 id 16909 與添加物列表，TLS 握手出現 UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-04 06:15。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Cyamopsis",
+            "matchedName": "關華豆",
+            "note": "沒有寫酶解或 Sunfiber。",
+            "restrictionNote": "id 16909：外文名 Guar bean, Cluster bean，學名 Cyamopsis tetragonoloba (L.) Taub.，部位種子，次分類可供直接食用，備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Sunfiber",
+            "matchedName": "",
+            "note": "商品名 0 筆。部分水解、PHGG、瓜爾同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "guar",
+            "matchedName": "關華豆；瑪黛茶；瓜拿那",
+            "note": "沒有把瑪黛或瓜拿那當成 Sunfiber。",
+            "restrictionNote": "三筆裡只有 id 16909 是瓜爾豆。瑪黛茶與瓜拿那是英文 guar 的字串命中。瓜拿那每日最高 2.4 克，與這支無關。",
+            "resultCount": 3,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "關華豆",
+            "matchedName": "關華豆膠；關華豆膠",
+            "note": "這是未水解的關華豆膠。英文 guar 在添加物同樣這 2 筆。",
+            "restrictionNote": "id 864 是粘稠劑，id 867 是乳化劑。兩筆都寫可於各類食品中視實際需要適量使用。",
+            "resultCount": 2,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Sunfiber",
+            "matchedName": "",
+            "note": "商品名 0 筆。PHGG、部分水解同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "關華豆",
+            "matchedName": "",
+            "note": "更新歷程沒有關華豆或 Sunfiber 的異動。資料時間戳 2026-12-04 06:15。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
       }
     },
     {

@@ -1,0 +1,170 @@
+{
+  "id": "sunfiber",
+  "example": false,
+  "names": {
+    "commonZh": "部分水解瓜爾膠",
+    "commonEn": "partially hydrolyzed guar gum (PHGG)",
+    "trade": "Sunfiber（太陽化學 Taiyo 的商品名。歐洲頁亦寫 Sunfiber。中國賣方寫的半乳甘露聚糖是同一商品的中文叫法，不是另一個原廠）",
+    "scientific": "Cyamopsis tetragonoloba (L.) Taub.。Taiyo GmbH 頁寫印度瓜爾豆種子經低溫酵素處理，取出水溶纖維，分子量 20,000–40,000 道爾頓。不是瓜拿那，也不是未水解的關華豆膠。"
+  },
+  "supply": {
+    "supplierName": "太陽化學（Taiyo Kagaku。歐洲頁由 Taiyo GmbH 說明；製造寫在印度奧蘭加巴德、由日本公司持有的工廠）",
+    "supplierCountry": "日本（Taiyo GmbH 頁寫日本品質管理、印度工廠生產）",
+    "relationship": "unknown",
+    "taiwanPartyName": "待確認",
+    "relationshipNote": "2026-12-04 以 Sunfiber、SUNFIBER、PHGG、部分水解瓜爾膠、瓜爾膠酶解物、半乳甘露聚糖、Taiyo、太陽化學，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。已打開 Taiyo GmbH 產品頁，聯絡資料在德國，沒有台灣公司。太陽化學英文據點頁回 HTTP 500，搜尋摘要曾出現台北銷售據點，頁面打不開，不能當成已證實。sunfiber.com 回 403。上海諾申與衡睿是中國頁，不是台灣。台灣商標 SUNFIBER 註冊號 01248332 的權人是日本太陽化學，代理人是商標代理人，不是經銷商；軒嘉實業的同名商標是第 24 類紡織、已到期，與這支纖維無關。仕琦、統園、登盛、利統、創百這次打開的相關頁沒有 Sunfiber。發布前再以「Sunfiber 台灣」複查，仍沒有打得開的台灣產品頁。缺的是據點頁與 sunfiber.com。不寫查無。查核日 2026-12-04。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "原料「Cyamopsis」1 筆，id 16909 關華豆，部位種子，可供直接食用，備註空白。商品名 Sunfiber 與部分水解是 0 筆。添加物「關華豆」2 筆都是關華豆膠，可於各類食品視實際需要適量使用。水解後的低黏度纖維對不上整顆種子，也對不上那兩筆黏性膠。",
+    "lookupDate": "2026-12-04",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Cyamopsis",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "關華豆",
+        "restrictionNote": "id 16909：外文名 Guar bean, Cluster bean，學名 Cyamopsis tetragonoloba (L.) Taub.，部位種子，次分類可供直接食用，備註空白。",
+        "unconfirmedSafety": false,
+        "note": "沒有寫酶解或 Sunfiber。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Sunfiber",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。部分水解、PHGG、瓜爾同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "guar",
+        "category": "",
+        "resultCount": 3,
+        "matchedName": "關華豆；瑪黛茶；瓜拿那",
+        "restrictionNote": "三筆裡只有 id 16909 是瓜爾豆。瑪黛茶與瓜拿那是英文 guar 的字串命中。瓜拿那每日最高 2.4 克，與這支無關。",
+        "unconfirmedSafety": false,
+        "note": "沒有把瑪黛或瓜拿那當成 Sunfiber。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "關華豆",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "關華豆膠；關華豆膠",
+        "restrictionNote": "id 864 是粘稠劑，id 867 是乳化劑。兩筆都寫可於各類食品中視實際需要適量使用。",
+        "unconfirmedSafety": false,
+        "note": "這是未水解的關華豆膠。英文 guar 在添加物同樣這 2 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Sunfiber",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。PHGG、部分水解同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "關華豆",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有關華豆或 Sunfiber 的異動。資料時間戳 2026-12-04 06:15。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-04 連線原料詳細頁 id 16909 與添加物列表，TLS 握手出現 UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-04 06:15。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "NutraIngredients 2025-02-04：寫每日 5 克 Sunfiber、12 週，並引太陽化學作者的話，說冬天可改善皮膚保水。文中 6 週時臉頰、上臂、上背的水分較基線增加 7.1%、7.6%、4.6%，經皮水分散失較基線下降。這是報導對論文的轉述。",
+      "2024 年 Journal of Clinical Biochemistry and Nutrition（PMID 39896159）：70 人、每日 5 克 PHGG 或麥芽糊精、12 週。6 週時經皮水分散失下降、黏彈性改善，與安慰劑組有差。沒有不良事件。材料寫 Taiyo Kagaku 的 Sunfiber，可溶纖維約 4 克。"
+    ],
+    "suggestedDosage": "這篇皮膚試驗是每日 5 克、12 週。Taiyo GmbH 產品頁沒有寫單一每日克數。另一項 2024 年微生物組交叉試驗用的是每日 3 克或 6 克、各 14 天。",
+    "dosageNote": "5 克是皮膚試驗的劑量，3 克與 6 克是微生物組試驗的劑量，都不是平台上限。關華豆膠添加物只寫適量，沒有克數，也不能套到水解規格。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "Taiyo GmbH 產品頁與 2025-02-04 報導都沒有公開號。沒有對上太陽化學名下、標題寫 PHGG 或 Sunfiber 的專利，不標成已有專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "PHGG and skin viscoelasticity, hydration, and TEWL",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39896159/",
+        "note": "J Clin Biochem Nutr，2024。70 人、每日 5 克、12 週。Sunfiber，可溶纖維約 4 克。"
+      },
+      {
+        "title": "Dose response of partially hydrolyzed guar gum on the gut microbiome",
+        "url": "https://www.mdpi.com/2673-8007/4/2/49",
+        "note": "交叉試驗，33 名健康成人，每日 3 克或 6 克 Sunfiber、各 14 天。兩劑量都寫 Akkermansia 較安慰劑增加。"
+      }
+    ],
+    "note": "證據等級只標這兩篇已打開的人體資料。GmbH 頁寫的流感、SIBO 與五道腸道屏障沒有另附論文，不升成證據等級。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://taiyogmbh.com/wp-content/uploads/2020/02/sunfiber_site.png",
+      "localPath": "",
+      "caption": "Taiyo GmbH Sunfiber 產品頁的圖片。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sunfiber may help skin hydration and elasticity",
+      "url": "https://www.nutraingredients.com/Article/2025/02/04/partially-hydrolyzed-guar-gum-may-protect-skin-during-winter/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-04",
+      "whatItContributes": "2025-02-04：每日 5 克、12 週，以及作者單位是 Taiyo Kagaku。"
+    },
+    {
+      "title": "Sunfiber partially hydrolysed guar gum",
+      "url": "https://taiyogmbh.com/en/start-en/brands/sunfiber-en/",
+      "publisher": "Taiyo GmbH",
+      "channel": "supplier_site",
+      "accessed": "2026-12-04",
+      "whatItContributes": "瓜爾豆種子、酵素處理、分子量 2 萬到 4 萬道爾頓、印度工廠。"
+    },
+    {
+      "title": "PHGG skin trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39896159/",
+      "publisher": "Journal of Clinical Biochemistry and Nutrition",
+      "channel": "paper",
+      "accessed": "2026-12-04",
+      "whatItContributes": "70 人、5 克、與安慰劑比較的經皮水分散失。"
+    },
+    {
+      "title": "PHGG microbiome dose response",
+      "url": "https://www.mdpi.com/2673-8007/4/2/49",
+      "publisher": "Applied Microbiology",
+      "channel": "paper",
+      "accessed": "2026-12-04",
+      "whatItContributes": "3 克與 6 克的 14 天交叉試驗。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-04",
+    "notes": "從 NutraIngredients 2025-02-04 的皮膚試驗報導進到 PubMed 摘要、3 克／6 克的微生物組試驗與 Taiyo GmbH 產品頁。關華豆膠添加物與瓜拿那沒有併進來。日本據點頁打不開，台灣關係維持待確認。"
+  }
+}

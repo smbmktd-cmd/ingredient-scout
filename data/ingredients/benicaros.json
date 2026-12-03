@@ -1,0 +1,180 @@
+{
+  "id": "benicaros",
+  "example": false,
+  "names": {
+    "commonZh": "胡蘿蔔果渣來源的鼠李半乳糖醛酸聚糖-I",
+    "commonEn": "carrot pomace rhamnogalacturonan-I (cRG-I)",
+    "trade": "Benicaros（原 NutriLeads 的商品名。2026-06 Ingredion 收購這支原料，商標一併轉入。食品飲料用規格頁上另寫 Benicaros F&B）",
+    "scientific": "Daucus carota。2022 年試驗寫 Daucus carota subsp. sativus 的果渣，水溶纖維裡 RG-I 結構約 80%。統園產品頁寫 cRG-I 高於 70%。兩處含量不同，都留下。不是黑胡蘿蔔那一筆。"
+  },
+  "supply": {
+    "supplierName": "Ingredion（2026-06 向 NutriLeads 買下這支原料、專利與臨床資料。開發與 2024 年對台稿仍是荷蘭 NutriLeads BV）",
+    "supplierCountry": "NutriLeads 新聞寫公司在荷蘭瓦赫寧根。收購方 Ingredion 這次打開的頁沒有寫登記國，不另補。",
+    "relationship": "taiwan_distributor",
+    "taiwanPartyName": "統園企業股份有限公司（Toong Yeuan）",
+    "relationshipNote": "2026-12-04 以 Benicaros、cRG-I、胡蘿蔔果渣、胡蘿蔔萃取、rhamnogalacturonan、NutriLeads、Ingredion、宜瑞安，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 NutriLeads 2024-12-03 新聞、統園產品頁與 2026-04-10 新聞、宜瑞安產品頁。NutriLeads 稿寫 strategic distribution partnership，並引統園總裁的話 represent Benicaros in the Taiwan market，沒有寫 exclusive。統園 2026-04-10 新聞自述「獨家代理」。收購後的宜瑞安產品頁沒有再點名統園。獨家只記成統園自述。查核日 2026-12-04。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "原料「胡蘿蔔」2 筆，都是根、可供直接食用：id 17120 是 Daucus carota L.，備註空白；id 17121 是黑胡蘿蔔。商品名 Benicaros 與 cRG-I 都是 0 筆。添加物「胡蘿蔔」5 筆是 β-胡蘿蔔素及其衍生物，不是果渣多醣。平台沒有把果渣 RG-I 單獨列名。",
+    "lookupDate": "2026-12-04",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Benicaros",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。cRG-I 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "胡蘿蔔",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "胡蘿蔔；黑胡蘿蔔",
+        "restrictionNote": "id 17120：外文名 Carrot，學名 Daucus carota L.，部位根，次分類可供直接食用，備註空白。id 17121 是黑胡蘿蔔，學名寫到 subsp. sativus var. atrorubens。",
+        "unconfirmedSafety": false,
+        "note": "沒有未確認標記。果渣與 RG-I 都沒有出現在這兩筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Daucus",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "胡蘿蔔；黑胡蘿蔔",
+        "restrictionNote": "與「胡蘿蔔」相同的兩筆。",
+        "unconfirmedSafety": false,
+        "note": "carrot 同樣 2 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "胡蘿蔔",
+        "category": "",
+        "resultCount": 5,
+        "matchedName": "β-胡蘿蔔素；β-胡蘿蔔素；4-4'-二酮-β-胡蘿蔔素；β-衍-8'-胡蘿蔔醛；β-衍-8'-胡蘿蔔酸乙酯",
+        "restrictionNote": "id 306 是營養添加劑 β-胡蘿蔔素，膠囊錠狀每日維生素 A 總量不得高於 10000 I.U.。id 494 是著色劑，可於各類食品視實際需要適量使用，生鮮肉魚豆蔬果等不得使用。",
+        "unconfirmedSafety": false,
+        "note": "這些是類胡蘿蔔素，不是 Benicaros。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Daucus",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Benicaros 在添加物也是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "胡蘿蔔",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有胡蘿蔔或 Benicaros 的異動。資料時間戳 2026-12-04 06:15。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-04 連線原料詳細頁 id 17120 與添加物列表，TLS 握手都出現 UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-04 06:15。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "宜瑞安產品頁：寫每日有效劑量 300 mg，並寫它不被上消化道消化、到結腸後被特定菌發酵、產生短鏈脂肪酸，同時寫腸道與免疫。這是公司頁的機制句。",
+      "Nutrition Insight 2026-06-08：把免疫效益寫成極低劑量 1 克，並把 Benicaros F&B 寫成每日 1 克。與宜瑞安頁的 300 mg 不一致，都留下。",
+      "2022 年 Nutrients：177 名成人隨機分到 0、0.3 或 1.5 克／日，先補 8 週再以鼻腔 RV16 病毒挑戰。文中寫 cRG-I 加速局部先天免疫與抗病毒干擾素反應，並降低症狀嚴重度與天數。146 人實際接受病毒。這是一篇試驗，不是宜瑞安頁的整句。"
+    ],
+    "suggestedDosage": "宜瑞安頁與統園頁寫每日 300 mg。Nutrition Insight 把 F&B 規格寫成每日 1 克。2022 年試驗用的是每日 0.3 克與 1.5 克。",
+    "dosageNote": "300 mg 是現在供應商頁的有效劑量寫法，1 克是 2026-06-08 報導對 F&B 規格的寫法，0.3 與 1.5 克是那篇病毒挑戰試驗的兩組。都不是平台上限。平台沒有 RG-I 的列名或限量。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US12415871B2",
+        "url": "https://patents.google.com/patent/US20200247912A1/en",
+        "note": "2025-09-16 核准。申請人仍列 Nutrileads BV。請求項是果渣等果膠原料經果膠酶部分水解，再用 5–100 kDa 超濾留下滯留液。實施例用 500 公斤乾燥胡蘿蔔果渣。作物範圍還寫了蘋果、甜菜等，不只有胡蘿蔔。"
+      }
+    ],
+    "note": "EP3700350B1 是同一製程的歐洲核准件，2024-04-03 核准，申請人同樣是 NutriLeads。2026-06 的收購稿寫智財權轉給 Ingredion；這次打開的 Google Patents 頁還沒有改申請人。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effects of Dietary Supplementation with Carrot-Derived Rhamnogalacturonan-I (cRG-I)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9607575/",
+        "note": "Nutrients，2022。隨機雙盲，0、0.3、1.5 克／日。原料由 NutriLeads 提供，RG-I 約 80%。"
+      }
+    ],
+    "note": "NutriLeads 2024-04-23 新聞另寫 Jian 等 2024 年 Biomedicine & Pharmacotherapy 的菌相結果，每日 300 或 1500 mg、8 週。那篇這次沒有打開全文，不另標證據等級。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.ingredion.com/na/en-us/ingredients/ingredient-product-families/media_13b3214712229c157db23fe8ce16f57d66a9b0dea.jpg",
+      "localPath": "",
+      "caption": "宜瑞安 Benicaros 產品頁的圖片。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ingredion acquires Benicaros upcycled prebiotic fiber from NutriLeads",
+      "url": "https://www.nutritioninsight.com/news/ingredion-acquisition-prebiotic-fiber-benicaros-nutrileads.html",
+      "publisher": "Nutrition Insight",
+      "channel": "news",
+      "accessed": "2026-12-04",
+      "whatItContributes": "2026-06-08：收購範圍含智財與臨床資料，並把 F&B 規格寫成每日 1 克。"
+    },
+    {
+      "title": "Benicaros soluble carrot prebiotic fiber",
+      "url": "https://www.ingredion.com/na/en-us/ingredients/ingredient-product-families/benicaros",
+      "publisher": "Ingredion",
+      "channel": "supplier_site",
+      "accessed": "2026-12-04",
+      "whatItContributes": "現在的供應商頁：cRG-I、果渣、每日 300 mg。"
+    },
+    {
+      "title": "NutriLeads expands Benicaros distribution in Taiwan",
+      "url": "https://nutrileads.com/news_events/news/nutrileads-expands-benicaros-distribution-in-taiwan-through-agreement-with-toong-yeuan-enterprise-co-ltd/",
+      "publisher": "NutriLeads",
+      "channel": "news",
+      "accessed": "2026-12-04",
+      "whatItContributes": "2024-12-03：與統園的 distribution partnership，沒有寫獨家。"
+    },
+    {
+      "title": "統園 Benicaros 胡蘿蔔萃取粉",
+      "url": "https://www.tyig.com.tw/web/product/product_in.jsp?dm_no=DM1585834353649&lang=tw&pdid=PD1775805436272&sub_no=DM1586313334056",
+      "publisher": "統園企業",
+      "channel": "other",
+      "accessed": "2026-12-04",
+      "whatItContributes": "台灣產品頁：cRG-I 高於 70%，每日 300 mg。"
+    },
+    {
+      "title": "Carrot-derived cRG-I rhinovirus trial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9607575/",
+      "publisher": "Nutrients",
+      "channel": "paper",
+      "accessed": "2026-12-04",
+      "whatItContributes": "0.3 與 1.5 克的人體試驗，以及約 80% RG-I。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-04",
+    "notes": "從 Nutrition Insight 2026-06-08 的收購稿進到宜瑞安產品頁、2022 年試驗、US12415871B2，再對 NutriLeads 2024-12-03 的統園稿與統園產品頁。β-胡蘿蔔素與黑胡蘿蔔沒有併進來。統園 2026-04-10 自述獨家，與 2024 年原廠稿的用詞不同，都留下。"
+  }
+}

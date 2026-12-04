@@ -1,0 +1,138 @@
+{
+  "id": "morimin",
+  "example": false,
+  "names": {
+    "commonZh": "辣木葉粉與葉萃取的混合物",
+    "commonEn": "moringa leaf powder and leaf extract blend",
+    "trade": "Morimin（Greenspace Herbs 的商品名。頁上寫 Morimin，不是該公司 EASI 系列的另一支）",
+    "scientific": "Moringa oleifera。公司頁寫葉粉加上葉萃取。平台葉與種子列在同一筆，莖是另一筆。不是莖。"
+  },
+  "supply": {
+    "supplierName": "Greenspace Herbs",
+    "supplierCountry": "印度（登記辦公室在班加羅爾；工廠頁寫卡納塔克邦 Magadi。美國聯絡點寫新澤西的 HNS Nutra，不是製造地）",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 Morimin 的台灣關聯廠商",
+    "relationshipNote": "2026-12-05 以 Morimin、Greenspace、Greenspace Herbs、辣木、辣木葉、moringa、Moringa oleifera，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Greenspace 的 Morimin 頁、公司頁，以及和司特的辣木葉萃取頁。和司特頁寫自己供應辣木葉萃取，學名寫到 Moringa oleifera，沒有寫 Morimin 或 Greenspace。同植物不等於這個商品名的代理。原廠頁的聯絡點是印度與美國，沒有點名台灣公司。發布前再以「Morimin 台灣」「Greenspace 辣木 代理」複查，沒有新的產品頁或代理頁。查核日 2026-12-05。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "「辣木」2 筆。id 16961 是葉與種子，學名 Moringa oleifera Lam. 與 Moringa pterygosperma，次分類可供直接食用，備註空白，沒有未確認標記。id 16232 是同一中文名的莖，分類是未確認安全性，尚不得使用。Morimin 頁寫的是葉粉與葉萃取，不是莖。商品名 Morimin 是 0 筆。添加物「辣木」是 0 筆。",
+    "lookupDate": "2026-12-05",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "辣木",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "辣木；辣木",
+        "restrictionNote": "id 16961：部位葉、種子，可供直接食用，備註空白。id 16232：部位莖，備註寫未經確認其食用安全性前，不得供為食品原料使用。",
+        "unconfirmedSafety": true,
+        "note": "未確認的是莖那一筆。葉那一筆沒有這個標記。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Morimin",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。Moringa 同樣 2 筆，與「辣木」相同。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "辣木",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Moringa、Morimin 在添加物都是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "辣木",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有辣木或 Morimin 的異動。資料時間戳 2026-12-05 06:18。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-05 連線原料詳細頁 id 16961，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-05 06:18。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Express Nutra 2026-10-14：公司說葉粉保留纖維、蛋白質與礦物質，葉萃取把多酚與類黃酮濃縮。同稿寫每 100 克約鈣 2,218 mg、鉀 2,905 mg、鎂 1,483 mg、鐵 13.3 mg、蛋白質 18 克、膳食纖維 18 克。",
+      "Greenspace 的 Morimin 頁把每 100 克寫成區間：鈣 1,300–2,500 mg、鉀 1,500–3,000 mg、鎂 900–1,800 mg，並另寫鐵 13.32 mg、蛋白質 18.05 克、膳食纖維 18.31 克。與新聞稿的單點數字不同，都留下。",
+      "同一頁寫 10 名 25–60 歲成人每日 300 mg、30 天，血清礦物質仍在正常範圍，並寫自述疲勞減少。稿中寫營養與急性口服毒性已投 Current Nutrition & Food Science，尚在審查。這不是已刊出的對照試驗。"
+    ],
+    "suggestedDosage": "這次讀到的人體觀察是每日 300 mg、30 天。公司頁寫 one daily serving，沒有另給成品公克數。American Bazaar 2026-10-14 寫公司沒有公布成品劑量。",
+    "dosageNote": "300 mg 是公司描述的 10 人觀察劑量，不是平台上限。id 16961 沒有寫每日限量。新聞稿的每 100 克成分與公司頁的區間沒有併成一個數字。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "Morimin 頁、公司頁與 2026-10-14 的兩則新聞都沒有寫專利號碼。這次沒有另做專利資料庫檢索，不填成無。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "公司寫有 OECD 423 急性口服毒性、安定性，以及 10 人、30 天的觀察，稿件在審。這次沒有打開已刊出的論文，不把一般辣木文獻算成這個商品名的試驗，也不標臨床。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://www.greenspaceherbs.com/gs/og-greenspace-herbs.jpg",
+      "localPath": "",
+      "caption": "Greenspace Herbs 的 Morimin 產品頁分享圖。不是粉末特寫。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Greenspace Herbs launches Morimin Moringa leaf blend in India and US",
+      "url": "https://www.expressnutra.in/news/greenspace-herbs-launches-morimin-moringa-leaf-blend-in-india-and-us/453378",
+      "publisher": "Express Nutra",
+      "channel": "news",
+      "accessed": "2026-12-05",
+      "whatItContributes": "2026-10-14：葉粉加葉萃取、印度與美國供貨，以及每 100 克的單點成分。"
+    },
+    {
+      "title": "Morimin",
+      "url": "https://www.greenspaceherbs.com/morimin/",
+      "publisher": "Greenspace Herbs",
+      "channel": "supplier_site",
+      "accessed": "2026-12-05",
+      "whatItContributes": "葉粉與葉萃取、每 100 克的區間，以及 300 mg、10 人、30 天的公司描述。"
+    },
+    {
+      "title": "Could Moringa be the next big ingredient in America's market?",
+      "url": "https://americanbazaaronline.com/2026/10/14/could-moringa-be-the-next-big-ingredient-in-americas-market-490023/",
+      "publisher": "The American Bazaar",
+      "channel": "news",
+      "accessed": "2026-12-05",
+      "whatItContributes": "同日另一則：公司沒有公布成品劑量，稿件仍在審查。"
+    },
+    {
+      "title": "和司特辣木葉萃取物",
+      "url": "https://healthtake.com.tw/catalog/weight-mgmt/moringa-extract/",
+      "publisher": "和司特",
+      "channel": "other",
+      "accessed": "2026-12-05",
+      "whatItContributes": "台灣頁有辣木葉萃取，沒有 Morimin。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-05",
+    "notes": "從 Express Nutra 2026-10-14 的上市稿進到 Greenspace 的 Morimin 頁與 American Bazaar 同日稿，再對和司特的辣木葉頁。莖那一筆沒有併進來。10 人觀察還沒有刊出，不標成臨床文獻。"
+  }
+}

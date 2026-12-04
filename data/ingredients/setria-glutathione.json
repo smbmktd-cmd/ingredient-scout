@@ -1,0 +1,168 @@
+{
+  "id": "setria-glutathione",
+  "example": false,
+  "names": {
+    "commonZh": "穀胱甘肽（還原型，發酵製程）",
+    "commonEn": "L-glutathione (reduced, fermentation-derived)",
+    "trade": "Setria Glutathione（Kyowa Hakko Bio 的穀胱甘肽商品名。亦寫 Setria）",
+    "scientific": "不適用植物學名。三肽。US4582801 的製程菌株是釀酒酵母 Saccharomyces cerevisiae。平台穀胱甘肽那一筆寫的是圓酵母 Torula yeast，不是這件專利上的菌株。"
+  },
+  "supply": {
+    "supplierName": "Kyowa Hakko Bio（協和發酵生化。美國銷售頁是 Kyowa Hakko USA）",
+    "supplierCountry": "日本（Setria 亞太頁寫山口縣防府市 Kyowa Hakko Bio。原料藥許可證的製造廠也是防府工廠）",
+    "relationship": "unknown",
+    "taiwanPartyName": "未見這個食品原料的經銷頁。成品販售見 vitamins.com.tw 的 Healthy Origins；原料藥許可證在裕元興業股份有限公司",
+    "relationshipNote": "2026-12-05 以 Setria、穀胱甘肽、谷胱甘肽、glutathione、Kyowa、協和發酵，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Setria 東南亞頁、台灣商標資料、裕元興業的原料藥許可證頁，以及 vitamins.com.tw 的 Healthy Origins 成品頁。東南亞頁寫新加坡公司，沒有點名台灣經銷。商標權人是協和發酵生化，代理人是商標事務所，不是經銷商。裕元興業持有衛署藥輸字第012549號，品名「協和」麩胱甘肽，類別是原料藥，製造商 Kyowa Hakko Bio 防府廠；這是藥證，不是食品原料 Setria 的經銷頁。vitamins.com.tw 的成品頁寫含 Setria 250 mg，店鋪地址欄寫 USA，只記成成品販售。發布前再以「Setria 台灣 代理」複查，沒有新的食品原料經銷頁。查核日 2026-12-05。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "穀胱甘肽 id 17554 有列名，限由圓酵母（Torula yeast）發酵製成者，每日 250 mg，並要標「對穀胱甘肽過敏者、孕婦、哺乳婦女及嬰幼兒應避免食用」。Setria 品牌頁只寫專利發酵，沒有寫圓酵母。US4582801 的菌株是釀酒酵母。商品名 Setria 是 0 筆。添加物「穀胱甘肽」是 0 筆。圓酵母那一筆的 250 mg 不能直接套成這個商品名的上限。",
+    "lookupDate": "2026-12-05",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "穀胱甘肽",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "穀胱甘肽",
+        "restrictionNote": "id 17554：外文名 Glutathione，次分類微生物及其來源製取之原料。每日食用限量 250 mg，限圓酵母發酵製成，並要標過敏者、孕婦、哺乳婦女及嬰幼兒應避免食用。",
+        "unconfirmedSafety": false,
+        "note": "沒有未確認標記。限制寫明圓酵母。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Setria",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。glutathione 命中的是 id 17554。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "穀胱甘肽",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Setria、glutathione 在添加物都是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "穀胱甘肽",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有穀胱甘肽或 Setria 的異動。資料時間戳 2026-12-05 06:18。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-05 連線原料詳細頁 id 17554，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-05 06:18。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Kyowa Hakko USA 2014-06-04：轉述 European Journal of Nutrition 的 6 個月隨機雙盲試驗，54 名成人，每日 250 mg 或 1,000 mg。高劑量組 6 個月時紅血球、血漿與淋巴球的穀胱甘肽約增 30–35%，頰黏膜細胞約增 260%。高劑量組 3 個月時自然殺手細胞毒性約為安慰劑的兩倍。這是公司稿的數字。",
+      "同一公司 2018-02-07 的 GRAS 稿：食品用途寫每份 5–400 mg，範圍含烘焙、乳品、餐飲與蛋白棒。同頁把泰國皮膚研究寫成每日 250 mg 可能降低黑色素。那篇皮膚研究這次沒有打開。",
+      "Setria 品牌頁寫專利發酵、高純度，以及口服後循環中的穀胱甘肽上升。頁上沒有寫圓酵母，也沒有寫 250 mg 或 1,000 mg。"
+    ],
+    "suggestedDosage": "2014 年試驗是每日 250 mg 或 1,000 mg、6 個月。2018 年 GRAS 稿的食品用途是每份 5–400 mg，不是每日總量。",
+    "dosageNote": "250 mg 與 1,000 mg 是那篇試驗的兩組。每份 5–400 mg 是公司的美國食品用途寫法。平台 250 mg 只寫在圓酵母發酵的那一筆，不能直接當成 Setria 的上限。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US4582801",
+        "url": "https://www.freepatentsonline.com/4582801.html",
+        "note": "Kyowa Hakko Kogyo 的穀胱甘肽製程。請求項是培養釀酒酵母 Saccharomyces cerevisiae，例如 TRZ-6（FERM BP-194）、N-33、TRZN-10，從菌體回收穀胱甘肽。實施例寫乾菌體穀胱甘肽含量 3.5%。"
+      }
+    ],
+    "note": "品牌頁只寫 patented fermentation，沒有印這個號碼。這件專利的菌株是釀酒酵母，與平台寫的圓酵母不同。沒有把專利申請人改成現在的品牌公司。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Randomized controlled trial of oral glutathione supplementation on body stores of glutathione",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24791752/",
+        "note": "Eur J Nutr。Richie 等，2014。PMID 24791752。Kyowa 2014-06-04 稿寫 250 mg 與 1,000 mg、6 個月、54 人。這次打開的是題名與公司稿，沒有另核對全文每一個百分點。"
+      }
+    ],
+    "note": "2018 年稿提到的泰國皮膚研究沒有打開，不另標。證據等級只對這篇公司稿指到的 2014 年試驗。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.setriaglutathione.com/storage/app/media/_resized/7c7/header-master-about-7c792fb40ae160d7c02e61d25956ae04.jpg",
+      "localPath": "",
+      "caption": "Setria 官網 About 頁的主視覺。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SupplySide Global 2026: What’s happening on the show floor",
+      "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-12-05",
+      "whatItContributes": "2026-10-14：Kyowa Hakko 攤位寫女性健康主題，並點名 Setria Glutathione。"
+    },
+    {
+      "title": "About Setria Glutathione",
+      "url": "https://www.setriaglutathione.com/en/about-setria-glutathione",
+      "publisher": "Setria / Kyowa Hakko",
+      "channel": "supplier_site",
+      "accessed": "2026-12-05",
+      "whatItContributes": "專利發酵與口服後循環穀胱甘肽上升的品牌句。沒有寫圓酵母。"
+    },
+    {
+      "title": "Oral Setria glutathione trial announcement",
+      "url": "https://kyowa-usa.com/news/post/06-04",
+      "publisher": "Kyowa Hakko USA",
+      "channel": "news",
+      "accessed": "2026-12-05",
+      "whatItContributes": "2014-06-04：250 mg 與 1,000 mg、6 個月，以及公司稿裡的上升幅度。"
+    },
+    {
+      "title": "Setria GRAS self-affirmation",
+      "url": "https://kyowa-usa.com/news/post/kyowa-hakko-usa-announces-gras-self-affirmation-for-setria-glutathione",
+      "publisher": "Kyowa Hakko USA",
+      "channel": "supplier_site",
+      "accessed": "2026-12-05",
+      "whatItContributes": "2018-02-07：食品每份 5–400 mg，以及 250 mg 皮膚句。"
+    },
+    {
+      "title": "Process for producing glutathione",
+      "url": "https://www.freepatentsonline.com/4582801.html",
+      "publisher": "FreePatentsOnline",
+      "channel": "patent",
+      "accessed": "2026-12-05",
+      "whatItContributes": "US4582801：釀酒酵母製程，不是圓酵母。"
+    },
+    {
+      "title": "Healthy Origins Setria 成品頁",
+      "url": "https://vitamins.com.tw/601%E7%BE%8E%E5%9C%8B%E4%BB%A3%E8%B2%B7",
+      "publisher": "vitamins.com.tw",
+      "channel": "other",
+      "accessed": "2026-12-05",
+      "whatItContributes": "成品頁寫含 Setria 250 mg。店鋪地址欄寫 USA。不是原料經銷頁。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-05",
+    "notes": "從 NutraIngredients 2026-10-14 的 SupplySide Global 攤位預告進到 Setria 品牌頁、2014 年試驗稿、2018 年 GRAS 稿與 US4582801，再對商標、裕元興業藥證與 vitamins.com.tw 成品頁。圓酵母的 250 mg 沒有套成這個商品名的上限。藥證與成品販售沒有寫成食品原料代理。"
+  }
+}

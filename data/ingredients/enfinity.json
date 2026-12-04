@@ -1,0 +1,172 @@
+{
+  "id": "enfinity",
+  "example": false,
+  "names": {
+    "commonZh": "副黃嘌呤（1,7-二甲基黃嘌呤）",
+    "commonEn": "paraxanthine (1,7-dimethylxanthine)",
+    "trade": "enfinity（TSI Group 經銷的商品名。2021 年試驗寫 ENFINITY，供應商是 Ingenious Ingredients。亦寫 enfinity energy）",
+    "scientific": "不適用植物學名。化合物是咖啡因的主要代謝物副黃嘌呤。不是咖啡因，也不是茶鹼或可可鹼。"
+  },
+  "supply": {
+    "supplierName": "TSI Group（2023-09-01 稿寫全球獨家經銷）。開發方稿中寫 enfinity energy, LLC。2021 年試驗把原料寫成 Ingenious Ingredients, L.P.（德州 Lewisville）",
+    "supplierCountry": "經銷稿沒有寫 TSI 的登記國。試驗把 Ingenious Ingredients 寫在美國德州 Lewisville。中文稿另寫 NNB Nutrition 是獨家生產合作方，沒有寫該公司的登記國。",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無台灣關聯廠商",
+    "relationshipNote": "2026-12-05 以 enfinity、ENFINITY、paraxanthine、副黃嘌呤、1,7-二甲基黃嘌呤、TSI、技源，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 TSI 的 enfinity 頁、2023-09-01 經銷稿與恒宜的 myHMB 頁。恒宜頁寫的是 myHMB，沒有 enfinity。同一供應商的另一支原料不是這個商品名的代理。TSI 英文頁與中文經銷稿沒有點名台灣公司。發布前再以「enfinity 台灣」「副黃嘌呤 代理」複查，沒有新的產品頁或代理頁。查核日 2026-12-05。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "原料「副黃嘌呤」「paraxanthine」「1,7-二甲基黃嘌呤」與商品名 enfinity 都是 0 筆。添加物這些詞也是 0 筆。添加物「咖啡因」1 筆是調味用咖啡因，飲料中總量 320 mg/kg 以下，不是副黃嘌呤。這次沒查到不等於准用或禁用。",
+    "lookupDate": "2026-12-05",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "副黃嘌呤",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "paraxanthine、1,7-二甲基黃嘌呤、enfinity 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "enfinity",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "副黃嘌呤",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "paraxanthine、enfinity 在添加物都是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "咖啡因",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "咖啡因",
+        "restrictionNote": "id 668：可使用於飲料，以食品中咖啡因總量計 320 mg/kg 以下，限作調味劑。",
+        "unconfirmedSafety": false,
+        "note": "這是咖啡因，不是副黃嘌呤。"
+      },
+      {
+        "tab": "history",
+        "keyword": "副黃嘌呤",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有副黃嘌呤或 enfinity 的異動。資料時間戳 2026-12-05 06:18。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-05 連線原料平台，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查無依查詢助手的原料與添加物資料，時間戳 2026-12-05 06:18。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "WholeFoods Magazine 2026-09-25：TSI 把 enfinity 寫成專利型副黃嘌呤，是咖啡因的主要代謝物，並寫能量、專注、反應與認知。這是產業報導裡的公司說法。",
+      "TSI 產品頁：寫 patent-pending 的純副黃嘌呤，以及 23 件已申請專利、自評 GRAS。頁上沒有寫日常毫克。2023-09-01 經銷稿引 Shawn Wells，把有效劑量寫成 100–300 mg。",
+      "2021 年 Nutrients：交叉試驗，12 名成人，單次後再每日 7 天，劑量 50、100 或 200 mg，原料寫 ENFINITY。文中寫 100 mg 與 200 mg 的認知、記憶與反應時間結果較一致，各組臨床化學與副作用沒有顯著差。樣本是 12 人。"
+    ],
+    "suggestedDosage": "2023 年經銷稿寫 100–300 mg。2021 年試驗用的是 50、100 與 200 mg。TSI 現行產品頁沒有另寫一個公克數。",
+    "dosageNote": "100–300 mg 是經銷稿引述的配方區間，50–200 mg 是那篇試驗的三組。都不是平台上限。平台沒有副黃嘌呤的列名。咖啡因添加物的 320 mg/kg 不能套到這個化合物。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "TSI 頁寫 patent-pending，以及 23 filed patents，沒有列號碼。2023 年稿也沒有給專利號。這次沒有打開專利全文，不把「已申請」填成有核准專利，也不填成無。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Dose-Response of Paraxanthine on Cognitive Function",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8708375/",
+        "note": "Nutrients，2021。DOI 10.3390/nu13124478。交叉、12 人，50／100／200 mg，原料寫 ENFINITY、Ingenious Ingredients。登錄 ISRCTN68592648 寫的人數是 15，論文分析寫 12。兩處都留下。"
+      }
+    ],
+    "note": "enfinity 臨床頁還寫 2024 與 2025 年的能量消耗與餐後專注試驗。那些頁是供應商摘要，這次沒有打開期刊全文，不另標證據等級。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://tsigroupltd.com/wp-content/uploads/Enfinity_Logo_Color_Black-scaled.png",
+      "localPath": "",
+      "caption": "TSI 的 enfinity 產品頁標誌。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "65+ Innovative & In-Demand Ingredients",
+      "url": "https://www.wholefoodsmagazine.com/articles/18138-65-innovative-and-in-demand-ingredients",
+      "publisher": "WholeFoods Magazine",
+      "channel": "industry_report",
+      "accessed": "2026-12-05",
+      "whatItContributes": "2026-09-25：TSI 把 enfinity 寫成副黃嘌呤，用於能量與認知。"
+    },
+    {
+      "title": "enfinity",
+      "url": "https://tsigroupltd.com/enfinity/",
+      "publisher": "TSI Group",
+      "channel": "supplier_site",
+      "accessed": "2026-12-05",
+      "whatItContributes": "patent-pending、23 件申請，以及自評 GRAS。沒有寫毫克。"
+    },
+    {
+      "title": "TSI becomes the exclusive global distributor of enfinity",
+      "url": "https://tsigroupltd.com/tsi-becomes-the-exclusive-global-distributor-of-enfinity-paraxanthine/",
+      "publisher": "TSI Group",
+      "channel": "news",
+      "accessed": "2026-12-05",
+      "whatItContributes": "2023-09-01：全球獨家經銷，以及 100–300 mg。"
+    },
+    {
+      "title": "Dose-response of paraxanthine on cognitive function",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8708375/",
+      "publisher": "Nutrients",
+      "channel": "paper",
+      "accessed": "2026-12-05",
+      "whatItContributes": "2021 年：ENFINITY、50–200 mg、12 人。"
+    },
+    {
+      "title": "enfinity at SupplySide Global 2026",
+      "url": "https://attendees.supplysideshow.com/event/supplyside-global-2026-1/product/UHJvZHVjdF8xNDkzOTQw",
+      "publisher": "SupplySide Global",
+      "channel": "exhibition",
+      "accessed": "2026-12-05",
+      "whatItContributes": "展會產品頁：TSI 攤位列出 enfinity，寫副黃嘌呤。"
+    },
+    {
+      "title": "恒宜 myHMB",
+      "url": "https://www.hengyi-bio.com.tw/products-detail/106/",
+      "publisher": "恒宜生技",
+      "channel": "other",
+      "accessed": "2026-12-05",
+      "whatItContributes": "台灣頁寫專利 myHMB、HMB-Ca，影片來源寫 TSI Group。頁上沒有 enfinity 或副黃嘌呤。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-05",
+    "notes": "從 WholeFoods Magazine 2026-09-25 的原料綜述進到 TSI 產品頁、2023-09-01 經銷稿、2021 年試驗與 SupplySide Global 2026 的產品頁，再對恒宜的 myHMB 頁。咖啡因添加物沒有併進來。專利頁只寫已申請，沒有填成核准。"
+  }
+}

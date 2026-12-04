@@ -1,0 +1,148 @@
+{
+  "id": "cordycepsprime",
+  "example": false,
+  "names": {
+    "commonZh": "液態發酵冬蟲夏草菌絲體",
+    "commonEn": "liquid-fermented Cordyceps sinensis mycelium",
+    "trade": "CordycepsPrime（NuLiv Science 的商品名。2026-10-20 新聞是飲料用細粉規格，與標準粉是同一支的不同粒徑）",
+    "scientific": "公司產品頁寫 Cordyceps sinensis 的發酵菌絲體。2026-07-31 文章把菌株寫成 Paecilomyces hepiali。TraceGains 證明寫 Paecilomyces hepiali Chen & Dai。不是蛹蟲草 Cordyceps militaris。平台要求的中華被毛孢是 Hirsutella sinensis，頁上沒有寫這個名字。"
+  },
+  "supply": {
+    "supplierName": "NuLiv Science（NuLiv Science USA, Inc.）",
+    "supplierCountry": "美國（產品與公司頁寫加州 Brea）。2026-07-31 文章另寫中國製造夥伴持有發酵許可；Keygredient 寫原料來源中國。兩處都留下。",
+    "relationship": "unknown",
+    "taiwanPartyName": "仲華國際股份有限公司（NULIV HOLDING INC.，NuLiv 商標權人）",
+    "relationshipNote": "2026-12-05 以 CordycepsPrime、NuLiv、冬蟲夏草菌絲體、Cordyceps sinensis、Paecilomyces hepiali，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 NuLiv 產品頁、2026-07-31 文章，以及仲華國際的公司登記。登記寫商標 NuLiv、權人仲華國際，地址臺北市中山區龍江路152號地下一層之1，並有進出資格。這次沒有打開寫著 CordycepsPrime 的台灣原料銷售頁。先前 JointIQ 卡寫商標頁地址信義區松仁路89號16樓，這次沒有重開那一頁，兩處都留下。商標權人不是經銷自述，也不升成獨家代理。查核日 2026-12-05。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "冬蟲夏草菌絲體 id 17439 有列名，但限定菌株須為中華被毛孢（Hirsutella sinensis），或其他分離自冬蟲夏草的菌株並經衛生福利部備查；包裝要標「本產品非中藥材冬蟲夏草之製品」，且不得只寫「冬蟲夏草」。NuLiv 頁寫的菌株是 Paecilomyces hepiali，這次沒有看到備查文件。蟲體與子實體複合物 id 17437 另寫不得單一原料使用。商品名是 0 筆。添加物「蟲草」是 0 筆。",
+    "lookupDate": "2026-12-05",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "冬蟲夏草菌絲體",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "冬蟲夏草菌絲體",
+        "restrictionNote": "id 17439：部位菌絲體。備註要求標示非中藥材冬蟲夏草、菌株中文名與拉丁學名，並完整寫出「冬蟲夏草菌絲體」。菌株須為中華被毛孢，或其他分離自冬蟲夏草之菌株且經衛生福利部備查。",
+        "unconfirmedSafety": false,
+        "note": "沒有未確認標記。條件在備註裡。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Cordyceps",
+        "category": "",
+        "resultCount": 3,
+        "matchedName": "蛹蟲草；冬蟲夏草；冬蟲夏草子實體",
+        "restrictionNote": "id 17436 蛹蟲草是 Cordyceps militaris，子實體乾品每日 600 mg 以下，菌絲體乾品每日 2 公克以下；萃取物的蟲草素與腺核苷分別不得超過 3.6 mg 與 0.5 mg。id 17437 冬蟲夏草不得單一原料使用。",
+        "unconfirmedSafety": false,
+        "note": "菌絲體那一筆的外文名是空的，所以 Cordyceps 沒有直接命中 id 17439。蛹蟲草不是這支。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "CordycepsPrime",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。Paecilomyces、Hirsutella 這次用中文「中華被毛孢」才在 id 17439 的備註裡看到。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "蟲草",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Cordyceps、CordycepsPrime 在添加物都是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "冬蟲夏草",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有冬蟲夏草或 CordycepsPrime 的異動。資料時間戳 2026-12-05 06:18。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-05 連線原料詳細頁，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-05 06:18。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "NuLiv 產品頁：寫液態發酵、沒有穀物或木材基質，標準化冬蟲夏草酸 8%、腺苷 0.28%，並寫 5,000 公斤培養基做成 1,000 公斤。劑量寫 500 mg。功效句是能量、耐力與適應，並把氧氣利用寫成冬蟲夏草既有研究，沒有指出哪一篇用的是這個商品名。",
+      "2026-07-31 的 NuLiv 文章有一處把冬蟲夏草酸寫成 10%，同一篇後段又寫 8%。與產品頁的 8% 不一致，都留下。菌株寫 Paecilomyces hepiali，並寫以 DNA 指紋確認。",
+      "PR Newswire 2026-10-20：飲料規格平均粒徑 20 微米，標準化仍寫 8% 冬蟲夏草酸。稿中沒有重寫 500 mg 或 0.28% 腺苷。"
+    ],
+    "suggestedDosage": "產品頁與 Keygredient 寫每份 500 mg。2026-10-20 的飲料規格稿沒有另寫毫克。",
+    "dosageNote": "500 mg 是供應商頁的寫法，不是平台上限。id 17439 沒有寫每日毫克，寫的是菌株與標示。蛹蟲草那一筆的 600 mg 與 2 公克不能套到這支。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "公司沿革頁寫 1997 年前後有液態發酵冬蟲夏草的早期專利，這次打開的頁沒有給號碼。仲華國際公開的台灣專利是人參皂苷與護膚組合物，不是這支菌絲體。沒有打開專利全文，不填成有，也不填成無。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "產品頁把氧氣利用寫成冬蟲夏草的既有研究，沒有指向用 CordycepsPrime 做成的試驗。Keygredient 寫沒有找到以這個商品名命名的人體試驗。其他公司的 Cs-4 或蛹蟲草試驗不併進來，也不標臨床。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://cdn.prod.website-files.com/6a2b019583423f86f9858698/6a2f507c77bd8c93f628d38d_Nuliv%20Logo.png",
+      "localPath": "",
+      "caption": "NuLiv Science 的 CordycepsPrime 產品頁頁首標誌。不是菌絲體粉末照片。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NuLiv Science Launches CordycepsPrime Beverage Grade",
+      "url": "https://www.prnewswire.com/news-releases/nuliv-science-launches-cordycepsprime-beverage-grade-a-cordyceps-ingredient-built-for-liquid-applications-302910847.html",
+      "publisher": "PR Newswire",
+      "channel": "news",
+      "accessed": "2026-12-05",
+      "whatItContributes": "2026-10-20：飲料用 20 微米規格、8% 冬蟲夏草酸、液態發酵菌絲體。"
+    },
+    {
+      "title": "CordycepsPrime",
+      "url": "https://nulivscience.com/ingredients/cordycepsprime",
+      "publisher": "NuLiv Science",
+      "channel": "supplier_site",
+      "accessed": "2026-12-05",
+      "whatItContributes": "500 mg、8% 冬蟲夏草酸、0.28% 腺苷，以及 5,000 公斤對 1,000 公斤。"
+    },
+    {
+      "title": "CordycepsPrime: The Ingredient That Started NuLiv",
+      "url": "https://nulivscience.com/blog/cordycepsprime-the-ingredient-that-started-nuliv-science-and-why-it-still-matters",
+      "publisher": "NuLiv Science",
+      "channel": "supplier_site",
+      "accessed": "2026-12-05",
+      "whatItContributes": "2026-07-31：菌株 Paecilomyces hepiali，以及 10% 與 8% 兩種寫法。"
+    },
+    {
+      "title": "仲華國際股份有限公司",
+      "url": "https://alltwcompany.com/nd-C-86283506-%e4%bb%b2%e8%8f%af%e5%9c%8b%e9%9a%9b%e8%82%a1%e4%bb%bd%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8.html",
+      "publisher": "台灣公司資料",
+      "channel": "other",
+      "accessed": "2026-12-05",
+      "whatItContributes": "NuLiv 商標權人是仲華國際，地址龍江路，沒有 CordycepsPrime 銷售頁。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-05",
+    "notes": "從 PR Newswire 2026-10-20 的飲料規格稿進到 NuLiv 產品頁與 2026-07-31 文章，再對仲華國際的登記。蛹蟲草的限量沒有套過來。8% 與 10% 都留下。沒有看到以這個商品名發表的人體試驗。"
+  }
+}

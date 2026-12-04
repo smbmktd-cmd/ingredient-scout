@@ -6,6 +6,816 @@
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-05",
+      "example": false,
+      "notes": "正式五筆。主管道：Morimin、CordycepsPrime 為新聞；Setria 為展覽；Florabella、enfinity 為產業報導。未收未確認安全性項目：假馬齒莧（BacoMind，Bacopa monnieri，id 16074）、絨毛戴星草（TestFactor 含的 Sphaeranthus indicus，id 16344）、周氏扁藻（TetraSOD，Tetraselmis chuii，id 16430）、香青蘭（DracoBelle Nu，id 16136）、東革阿里（LJ100，Eurycoma longifolia，id 16155）。辣木莖不是 Morimin 的葉。圓酵母穀胱甘肽不是 Setria 這次讀到的釀酒酵母製程。咖啡因不是副黃嘌呤。蛹蟲草不是 CordycepsPrime。中華被毛孢不是頁上寫的 Paecilomyces hepiali。酸櫻桃與甜櫻桃不是櫻花。和司特的辣木葉萃取沒有寫 Morimin。恒宜的 myHMB 不是 enfinity。林鼎頁的關山不是 2025 年原廠稿的日本晚櫻。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 Express Nutra 2026-10-14 的上市稿進到 Greenspace 的 Morimin 頁與 American Bazaar 同日稿，再對和司特的辣木葉頁。莖那一筆沒有併進來。10 人觀察還沒有刊出，不標成臨床文獻。",
+            "scoutDate": "2026-12-05"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Express Nutra 2026-10-14：公司說葉粉保留纖維、蛋白質與礦物質，葉萃取把多酚與類黃酮濃縮。同稿寫每 100 克約鈣 2,218 mg、鉀 2,905 mg、鎂 1,483 mg、鐵 13.3 mg、蛋白質 18 克、膳食纖維 18 克。",
+              "Greenspace 的 Morimin 頁把每 100 克寫成區間：鈣 1,300–2,500 mg、鉀 1,500–3,000 mg、鎂 900–1,800 mg，並另寫鐵 13.32 mg、蛋白質 18.05 克、膳食纖維 18.31 克。與新聞稿的單點數字不同，都留下。",
+              "同一頁寫 10 名 25–60 歲成人每日 300 mg、30 天，血清礦物質仍在正常範圍，並寫自述疲勞減少。稿中寫營養與急性口服毒性已投 Current Nutrition & Food Science，尚在審查。這不是已刊出的對照試驗。"
+            ],
+            "dosageNote": "300 mg 是公司描述的 10 人觀察劑量，不是平台上限。id 16961 沒有寫每日限量。新聞稿的每 100 克成分與公司頁的區間沒有併成一個數字。",
+            "suggestedDosage": "這次讀到的人體觀察是每日 300 mg、30 天。公司頁寫 one daily serving，沒有另給成品公克數。American Bazaar 2026-10-14 寫公司沒有公布成品劑量。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "morimin",
+          "images": [
+            {
+              "caption": "Greenspace Herbs 的 Morimin 產品頁分享圖。不是粉末特寫。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.greenspaceherbs.com/gs/og-greenspace-herbs.jpg"
+            }
+          ],
+          "literature": {
+            "note": "公司寫有 OECD 423 急性口服毒性、安定性，以及 10 人、30 天的觀察，稿件在審。這次沒有打開已刊出的論文，不把一般辣木文獻算成這個商品名的試驗，也不標臨床。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "moringa leaf powder and leaf extract blend",
+            "commonZh": "辣木葉粉與葉萃取的混合物",
+            "scientific": "Moringa oleifera。公司頁寫葉粉加上葉萃取。平台葉與種子列在同一筆，莖是另一筆。不是莖。",
+            "trade": "Morimin（Greenspace Herbs 的商品名。頁上寫 Morimin，不是該公司 EASI 系列的另一支）"
+          },
+          "patent": {
+            "note": "Morimin 頁、公司頁與 2026-10-14 的兩則新聞都沒有寫專利號碼。這次沒有另做專利資料庫檢索，不填成無。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-05",
+              "channel": "news",
+              "publisher": "Express Nutra",
+              "title": "Greenspace Herbs launches Morimin Moringa leaf blend in India and US",
+              "url": "https://www.expressnutra.in/news/greenspace-herbs-launches-morimin-moringa-leaf-blend-in-india-and-us/453378",
+              "whatItContributes": "2026-10-14：葉粉加葉萃取、印度與美國供貨，以及每 100 克的單點成分。"
+            },
+            {
+              "accessed": "2026-12-05",
+              "channel": "supplier_site",
+              "publisher": "Greenspace Herbs",
+              "title": "Morimin",
+              "url": "https://www.greenspaceherbs.com/morimin/",
+              "whatItContributes": "葉粉與葉萃取、每 100 克的區間，以及 300 mg、10 人、30 天的公司描述。"
+            },
+            {
+              "accessed": "2026-12-05",
+              "channel": "news",
+              "publisher": "The American Bazaar",
+              "title": "Could Moringa be the next big ingredient in America's market?",
+              "url": "https://americanbazaaronline.com/2026/10/14/could-moringa-be-the-next-big-ingredient-in-americas-market-490023/",
+              "whatItContributes": "同日另一則：公司沒有公布成品劑量，稿件仍在審查。"
+            },
+            {
+              "accessed": "2026-12-05",
+              "channel": "other",
+              "publisher": "和司特",
+              "title": "和司特辣木葉萃取物",
+              "url": "https://healthtake.com.tw/catalog/weight-mgmt/moringa-extract/",
+              "whatItContributes": "台灣頁有辣木葉萃取，沒有 Morimin。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-05 以 Morimin、Greenspace、Greenspace Herbs、辣木、辣木葉、moringa、Moringa oleifera，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Greenspace 的 Morimin 頁、公司頁，以及和司特的辣木葉萃取頁。和司特頁寫自己供應辣木葉萃取，學名寫到 Moringa oleifera，沒有寫 Morimin 或 Greenspace。同植物不等於這個商品名的代理。原廠頁的聯絡點是印度與美國，沒有點名台灣公司。發布前再以「Morimin 台灣」「Greenspace 辣木 代理」複查，沒有新的產品頁或代理頁。查核日 2026-12-05。",
+            "supplierCountry": "印度（登記辦公室在班加羅爾；工廠頁寫卡納塔克邦 Magadi。美國聯絡點寫新澤西的 HNS Nutra，不是製造地）",
+            "supplierName": "Greenspace Herbs",
+            "taiwanPartyName": "本次查無 Morimin 的台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "「辣木」2 筆。id 16961 是葉與種子，學名 Moringa oleifera Lam. 與 Moringa pterygosperma，次分類可供直接食用，備註空白，沒有未確認標記。id 16232 是同一中文名的莖，分類是未確認安全性，尚不得使用。Morimin 頁寫的是葉粉與葉萃取，不是莖。商品名 Morimin 是 0 筆。添加物「辣木」是 0 筆。",
+            "lookupDate": "2026-12-05",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-05 連線原料詳細頁 id 16961，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-05 06:18。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "辣木",
+                "matchedName": "辣木；辣木",
+                "note": "未確認的是莖那一筆。葉那一筆沒有這個標記。",
+                "restrictionNote": "id 16961：部位葉、種子，可供直接食用，備註空白。id 16232：部位莖，備註寫未經確認其食用安全性前，不得供為食品原料使用。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "Morimin",
+                "matchedName": "",
+                "note": "商品名 0 筆。Moringa 同樣 2 筆，與「辣木」相同。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "辣木",
+                "matchedName": "",
+                "note": "Moringa、Morimin 在添加物都是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "辣木",
+                "matchedName": "",
+                "note": "更新歷程沒有辣木或 Morimin 的異動。資料時間戳 2026-12-05 06:18。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 PR Newswire 2026-10-20 的飲料規格稿進到 NuLiv 產品頁與 2026-07-31 文章，再對仲華國際的登記。蛹蟲草的限量沒有套過來。8% 與 10% 都留下。沒有看到以這個商品名發表的人體試驗。",
+            "scoutDate": "2026-12-05"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "NuLiv 產品頁：寫液態發酵、沒有穀物或木材基質，標準化冬蟲夏草酸 8%、腺苷 0.28%，並寫 5,000 公斤培養基做成 1,000 公斤。劑量寫 500 mg。功效句是能量、耐力與適應，並把氧氣利用寫成冬蟲夏草既有研究，沒有指出哪一篇用的是這個商品名。",
+              "2026-07-31 的 NuLiv 文章有一處把冬蟲夏草酸寫成 10%，同一篇後段又寫 8%。與產品頁的 8% 不一致，都留下。菌株寫 Paecilomyces hepiali，並寫以 DNA 指紋確認。",
+              "PR Newswire 2026-10-20：飲料規格平均粒徑 20 微米，標準化仍寫 8% 冬蟲夏草酸。稿中沒有重寫 500 mg 或 0.28% 腺苷。"
+            ],
+            "dosageNote": "500 mg 是供應商頁的寫法，不是平台上限。id 17439 沒有寫每日毫克，寫的是菌株與標示。蛹蟲草那一筆的 600 mg 與 2 公克不能套到這支。",
+            "suggestedDosage": "產品頁與 Keygredient 寫每份 500 mg。2026-10-20 的飲料規格稿沒有另寫毫克。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "cordycepsprime",
+          "images": [
+            {
+              "caption": "NuLiv Science 的 CordycepsPrime 產品頁頁首標誌。不是菌絲體粉末照片。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://cdn.prod.website-files.com/6a2b019583423f86f9858698/6a2f507c77bd8c93f628d38d_Nuliv%20Logo.png"
+            }
+          ],
+          "literature": {
+            "note": "產品頁把氧氣利用寫成冬蟲夏草的既有研究，沒有指向用 CordycepsPrime 做成的試驗。Keygredient 寫沒有找到以這個商品名命名的人體試驗。其他公司的 Cs-4 或蛹蟲草試驗不併進來，也不標臨床。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "liquid-fermented Cordyceps sinensis mycelium",
+            "commonZh": "液態發酵冬蟲夏草菌絲體",
+            "scientific": "公司產品頁寫 Cordyceps sinensis 的發酵菌絲體。2026-07-31 文章把菌株寫成 Paecilomyces hepiali。TraceGains 證明寫 Paecilomyces hepiali Chen & Dai。不是蛹蟲草 Cordyceps militaris。平台要求的中華被毛孢是 Hirsutella sinensis，頁上沒有寫這個名字。",
+            "trade": "CordycepsPrime（NuLiv Science 的商品名。2026-10-20 新聞是飲料用細粉規格，與標準粉是同一支的不同粒徑）"
+          },
+          "patent": {
+            "note": "公司沿革頁寫 1997 年前後有液態發酵冬蟲夏草的早期專利，這次打開的頁沒有給號碼。仲華國際公開的台灣專利是人參皂苷與護膚組合物，不是這支菌絲體。沒有打開專利全文，不填成有，也不填成無。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-05",
+              "channel": "news",
+              "publisher": "PR Newswire",
+              "title": "NuLiv Science Launches CordycepsPrime Beverage Grade",
+              "url": "https://www.prnewswire.com/news-releases/nuliv-science-launches-cordycepsprime-beverage-grade-a-cordyceps-ingredient-built-for-liquid-applications-302910847.html",
+              "whatItContributes": "2026-10-20：飲料用 20 微米規格、8% 冬蟲夏草酸、液態發酵菌絲體。"
+            },
+            {
+              "accessed": "2026-12-05",
+              "channel": "supplier_site",
+              "publisher": "NuLiv Science",
+              "title": "CordycepsPrime",
+              "url": "https://nulivscience.com/ingredients/cordycepsprime",
+              "whatItContributes": "500 mg、8% 冬蟲夏草酸、0.28% 腺苷，以及 5,000 公斤對 1,000 公斤。"
+            },
+            {
+              "accessed": "2026-12-05",
+              "channel": "supplier_site",
+              "publisher": "NuLiv Science",
+              "title": "CordycepsPrime: The Ingredient That Started NuLiv",
+              "url": "https://nulivscience.com/blog/cordycepsprime-the-ingredient-that-started-nuliv-science-and-why-it-still-matters",
+              "whatItContributes": "2026-07-31：菌株 Paecilomyces hepiali，以及 10% 與 8% 兩種寫法。"
+            },
+            {
+              "accessed": "2026-12-05",
+              "channel": "other",
+              "publisher": "台灣公司資料",
+              "title": "仲華國際股份有限公司",
+              "url": "https://alltwcompany.com/nd-C-86283506-%e4%bb%b2%e8%8f%af%e5%9c%8b%e9%9a%9b%e8%82%a1%e4%bb%bd%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8.html",
+              "whatItContributes": "NuLiv 商標權人是仲華國際，地址龍江路，沒有 CordycepsPrime 銷售頁。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-05 以 CordycepsPrime、NuLiv、冬蟲夏草菌絲體、Cordyceps sinensis、Paecilomyces hepiali，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 NuLiv 產品頁、2026-07-31 文章，以及仲華國際的公司登記。登記寫商標 NuLiv、權人仲華國際，地址臺北市中山區龍江路152號地下一層之1，並有進出資格。這次沒有打開寫著 CordycepsPrime 的台灣原料銷售頁。先前 JointIQ 卡寫商標頁地址信義區松仁路89號16樓，這次沒有重開那一頁，兩處都留下。商標權人不是經銷自述，也不升成獨家代理。查核日 2026-12-05。",
+            "supplierCountry": "美國（產品與公司頁寫加州 Brea）。2026-07-31 文章另寫中國製造夥伴持有發酵許可；Keygredient 寫原料來源中國。兩處都留下。",
+            "supplierName": "NuLiv Science（NuLiv Science USA, Inc.）",
+            "taiwanPartyName": "仲華國際股份有限公司（NULIV HOLDING INC.，NuLiv 商標權人）"
+          },
+          "tfda": {
+            "evidenceNotes": "冬蟲夏草菌絲體 id 17439 有列名，但限定菌株須為中華被毛孢（Hirsutella sinensis），或其他分離自冬蟲夏草的菌株並經衛生福利部備查；包裝要標「本產品非中藥材冬蟲夏草之製品」，且不得只寫「冬蟲夏草」。NuLiv 頁寫的菌株是 Paecilomyces hepiali，這次沒有看到備查文件。蟲體與子實體複合物 id 17437 另寫不得單一原料使用。商品名是 0 筆。添加物「蟲草」是 0 筆。",
+            "lookupDate": "2026-12-05",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-05 連線原料詳細頁，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-05 06:18。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "冬蟲夏草菌絲體",
+                "matchedName": "冬蟲夏草菌絲體",
+                "note": "沒有未確認標記。條件在備註裡。",
+                "restrictionNote": "id 17439：部位菌絲體。備註要求標示非中藥材冬蟲夏草、菌株中文名與拉丁學名，並完整寫出「冬蟲夏草菌絲體」。菌株須為中華被毛孢，或其他分離自冬蟲夏草之菌株且經衛生福利部備查。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Cordyceps",
+                "matchedName": "蛹蟲草；冬蟲夏草；冬蟲夏草子實體",
+                "note": "菌絲體那一筆的外文名是空的，所以 Cordyceps 沒有直接命中 id 17439。蛹蟲草不是這支。",
+                "restrictionNote": "id 17436 蛹蟲草是 Cordyceps militaris，子實體乾品每日 600 mg 以下，菌絲體乾品每日 2 公克以下；萃取物的蟲草素與腺核苷分別不得超過 3.6 mg 與 0.5 mg。id 17437 冬蟲夏草不得單一原料使用。",
+                "resultCount": 3,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "CordycepsPrime",
+                "matchedName": "",
+                "note": "商品名 0 筆。Paecilomyces、Hirsutella 這次用中文「中華被毛孢」才在 id 17439 的備註裡看到。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "蟲草",
+                "matchedName": "",
+                "note": "Cordyceps、CordycepsPrime 在添加物都是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "冬蟲夏草",
+                "matchedName": "",
+                "note": "更新歷程沒有冬蟲夏草或 CordycepsPrime 的異動。資料時間戳 2026-12-05 06:18。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 NutraIngredients 2026-10-14 的 SupplySide Global 攤位預告進到 Setria 品牌頁、2014 年試驗稿、2018 年 GRAS 稿與 US4582801，再對商標、裕元興業藥證與 vitamins.com.tw 成品頁。圓酵母的 250 mg 沒有套成這個商品名的上限。藥證與成品販售沒有寫成食品原料代理。",
+            "scoutDate": "2026-12-05"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Kyowa Hakko USA 2014-06-04：轉述 European Journal of Nutrition 的 6 個月隨機雙盲試驗，54 名成人，每日 250 mg 或 1,000 mg。高劑量組 6 個月時紅血球、血漿與淋巴球的穀胱甘肽約增 30–35%，頰黏膜細胞約增 260%。高劑量組 3 個月時自然殺手細胞毒性約為安慰劑的兩倍。這是公司稿的數字。",
+              "同一公司 2018-02-07 的 GRAS 稿：食品用途寫每份 5–400 mg，範圍含烘焙、乳品、餐飲與蛋白棒。同頁把泰國皮膚研究寫成每日 250 mg 可能降低黑色素。那篇皮膚研究這次沒有打開。",
+              "Setria 品牌頁寫專利發酵、高純度，以及口服後循環中的穀胱甘肽上升。頁上沒有寫圓酵母，也沒有寫 250 mg 或 1,000 mg。"
+            ],
+            "dosageNote": "250 mg 與 1,000 mg 是那篇試驗的兩組。每份 5–400 mg 是公司的美國食品用途寫法。平台 250 mg 只寫在圓酵母發酵的那一筆，不能直接當成 Setria 的上限。",
+            "suggestedDosage": "2014 年試驗是每日 250 mg 或 1,000 mg、6 個月。2018 年 GRAS 稿的食品用途是每份 5–400 mg，不是每日總量。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "setria-glutathione",
+          "images": [
+            {
+              "caption": "Setria 官網 About 頁的主視覺。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.setriaglutathione.com/storage/app/media/_resized/7c7/header-master-about-7c792fb40ae160d7c02e61d25956ae04.jpg"
+            }
+          ],
+          "literature": {
+            "note": "2018 年稿提到的泰國皮膚研究沒有打開，不另標。證據等級只對這篇公司稿指到的 2014 年試驗。",
+            "refs": [
+              {
+                "note": "Eur J Nutr。Richie 等，2014。PMID 24791752。Kyowa 2014-06-04 稿寫 250 mg 與 1,000 mg、6 個月、54 人。這次打開的是題名與公司稿，沒有另核對全文每一個百分點。",
+                "title": "Randomized controlled trial of oral glutathione supplementation on body stores of glutathione",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/24791752/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "L-glutathione (reduced, fermentation-derived)",
+            "commonZh": "穀胱甘肽（還原型，發酵製程）",
+            "scientific": "不適用植物學名。三肽。US4582801 的製程菌株是釀酒酵母 Saccharomyces cerevisiae。平台穀胱甘肽那一筆寫的是圓酵母 Torula yeast，不是這件專利上的菌株。",
+            "trade": "Setria Glutathione（Kyowa Hakko Bio 的穀胱甘肽商品名。亦寫 Setria）"
+          },
+          "patent": {
+            "note": "品牌頁只寫 patented fermentation，沒有印這個號碼。這件專利的菌株是釀酒酵母，與平台寫的圓酵母不同。沒有把專利申請人改成現在的品牌公司。",
+            "refs": [
+              {
+                "note": "Kyowa Hakko Kogyo 的穀胱甘肽製程。請求項是培養釀酒酵母 Saccharomyces cerevisiae，例如 TRZ-6（FERM BP-194）、N-33、TRZN-10，從菌體回收穀胱甘肽。實施例寫乾菌體穀胱甘肽含量 3.5%。",
+                "title": "US4582801",
+                "url": "https://www.freepatentsonline.com/4582801.html"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-05",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "SupplySide Global 2026: What’s happening on the show floor",
+              "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+              "whatItContributes": "2026-10-14：Kyowa Hakko 攤位寫女性健康主題，並點名 Setria Glutathione。"
+            },
+            {
+              "accessed": "2026-12-05",
+              "channel": "supplier_site",
+              "publisher": "Setria / Kyowa Hakko",
+              "title": "About Setria Glutathione",
+              "url": "https://www.setriaglutathione.com/en/about-setria-glutathione",
+              "whatItContributes": "專利發酵與口服後循環穀胱甘肽上升的品牌句。沒有寫圓酵母。"
+            },
+            {
+              "accessed": "2026-12-05",
+              "channel": "news",
+              "publisher": "Kyowa Hakko USA",
+              "title": "Oral Setria glutathione trial announcement",
+              "url": "https://kyowa-usa.com/news/post/06-04",
+              "whatItContributes": "2014-06-04：250 mg 與 1,000 mg、6 個月，以及公司稿裡的上升幅度。"
+            },
+            {
+              "accessed": "2026-12-05",
+              "channel": "supplier_site",
+              "publisher": "Kyowa Hakko USA",
+              "title": "Setria GRAS self-affirmation",
+              "url": "https://kyowa-usa.com/news/post/kyowa-hakko-usa-announces-gras-self-affirmation-for-setria-glutathione",
+              "whatItContributes": "2018-02-07：食品每份 5–400 mg，以及 250 mg 皮膚句。"
+            },
+            {
+              "accessed": "2026-12-05",
+              "channel": "patent",
+              "publisher": "FreePatentsOnline",
+              "title": "Process for producing glutathione",
+              "url": "https://www.freepatentsonline.com/4582801.html",
+              "whatItContributes": "US4582801：釀酒酵母製程，不是圓酵母。"
+            },
+            {
+              "accessed": "2026-12-05",
+              "channel": "other",
+              "publisher": "vitamins.com.tw",
+              "title": "Healthy Origins Setria 成品頁",
+              "url": "https://vitamins.com.tw/601%E7%BE%8E%E5%9C%8B%E4%BB%A3%E8%B2%B7",
+              "whatItContributes": "成品頁寫含 Setria 250 mg。店鋪地址欄寫 USA。不是原料經銷頁。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-05 以 Setria、穀胱甘肽、谷胱甘肽、glutathione、Kyowa、協和發酵，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Setria 東南亞頁、台灣商標資料、裕元興業的原料藥許可證頁，以及 vitamins.com.tw 的 Healthy Origins 成品頁。東南亞頁寫新加坡公司，沒有點名台灣經銷。商標權人是協和發酵生化，代理人是商標事務所，不是經銷商。裕元興業持有衛署藥輸字第012549號，品名「協和」麩胱甘肽，類別是原料藥，製造商 Kyowa Hakko Bio 防府廠；這是藥證，不是食品原料 Setria 的經銷頁。vitamins.com.tw 的成品頁寫含 Setria 250 mg，店鋪地址欄寫 USA，只記成成品販售。發布前再以「Setria 台灣 代理」複查，沒有新的食品原料經銷頁。查核日 2026-12-05。",
+            "supplierCountry": "日本（Setria 亞太頁寫山口縣防府市 Kyowa Hakko Bio。原料藥許可證的製造廠也是防府工廠）",
+            "supplierName": "Kyowa Hakko Bio（協和發酵生化。美國銷售頁是 Kyowa Hakko USA）",
+            "taiwanPartyName": "未見這個食品原料的經銷頁。成品販售見 vitamins.com.tw 的 Healthy Origins；原料藥許可證在裕元興業股份有限公司"
+          },
+          "tfda": {
+            "evidenceNotes": "穀胱甘肽 id 17554 有列名，限由圓酵母（Torula yeast）發酵製成者，每日 250 mg，並要標「對穀胱甘肽過敏者、孕婦、哺乳婦女及嬰幼兒應避免食用」。Setria 品牌頁只寫專利發酵，沒有寫圓酵母。US4582801 的菌株是釀酒酵母。商品名 Setria 是 0 筆。添加物「穀胱甘肽」是 0 筆。圓酵母那一筆的 250 mg 不能直接套成這個商品名的上限。",
+            "lookupDate": "2026-12-05",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-05 連線原料詳細頁 id 17554，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-05 06:18。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "穀胱甘肽",
+                "matchedName": "穀胱甘肽",
+                "note": "沒有未確認標記。限制寫明圓酵母。",
+                "restrictionNote": "id 17554：外文名 Glutathione，次分類微生物及其來源製取之原料。每日食用限量 250 mg，限圓酵母發酵製成，並要標過敏者、孕婦、哺乳婦女及嬰幼兒應避免食用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Setria",
+                "matchedName": "",
+                "note": "商品名 0 筆。glutathione 命中的是 id 17554。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "穀胱甘肽",
+                "matchedName": "",
+                "note": "Setria、glutathione 在添加物都是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "穀胱甘肽",
+                "matchedName": "",
+                "note": "更新歷程沒有穀胱甘肽或 Setria 的異動。資料時間戳 2026-12-05 06:18。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Nutritional Outlook 2026-11-09 的抗糖化報導進到 Oryza 產品頁、2018 年試驗與 2025-05-10 的 Florabella 稿，再對菘珊目錄與林鼎開發頁。酸櫻桃沒有併進來。Maypro 頁的「顯著」與論文的組間結果不同，都留下。ENZAMIN 的總代理沒有套到這支。",
+            "scoutDate": "2026-12-05"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Nutritional Outlook 2026-11-09：Florabella 標準化咖啡醯葡萄糖至少 2%、槲皮素葡萄糖苷至少 0.05%。體外無細胞模式寫 100 mcg/mL 抑制 AGE 15.1%、300 mcg/mL 抑制 42.6%。纖維母細胞寫 10 mcg/mL 減少糖化相關損傷 62%、100 mcg/mL 減少 77%。",
+              "同一篇轉述 20 名 35–59 歲女性、每日 150 mg、8 週。Florabella 組皮膚 AGE 較基線降 6.6%，安慰劑降 2.5% 且不顯著；組間差不顯著。色斑與紅區較基線下降，相對安慰劑也不顯著。",
+              "2018 年 International Journal of Biomedical Science：每日 150 mg Sakura Extract-P、8 週、兩組各 10 人。文中寫 AGE 約降 7% 達顯著，安慰劑約降 3% 不顯著；安慰劑組彈性顯著下降 13%，萃取組沒有顯著下降。Maypro 產品頁把 AGE、彈性與色斑寫成顯著改善，沒有寫組間未達顯著。與論文和 2026 年報導不一致，都留下。"
+            ],
+            "dosageNote": "50–150 mg 是供應商規格頁的建議區間，150 mg 是那篇試驗的劑量。都不是平台上限。id 17039 沒有寫萃取或每日限量。",
+            "suggestedDosage": "Oryza 規格 PDF 寫 Sakura Extract-P 每日 50–150 mg。2018 年試驗與 Nutritional Outlook 轉述的人體劑量都是每日 150 mg、8 週。"
+          },
+          "evidenceLevels": [
+            "in_vitro",
+            "cell",
+            "clinical"
+          ],
+          "example": false,
+          "id": "florabella",
+          "images": [
+            {
+              "caption": "Oryza 櫻花萃取產品頁列出的 AGE 抑制專利圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://oryza.co.jp/wp-content/uploads/2024/11/AGE-production-inhibitor.jpg"
+            }
+          ],
+          "literature": {
+            "note": "體外 AGE 與纖維母細胞的百分點來自 Nutritional Outlook 2026-11-09 對供應商資料的轉述，以及 Oryza 規格 PDF。證據等級把這兩層和 2018 年人體試驗分開記。Maypro 頁的「顯著」沒有覆寫論文裡組間未達顯著的寫法。",
+            "refs": [
+              {
+                "note": "Int J Biomed Sci，2018，14(1):12–19。每日 150 mg、8 週。膠囊含 150 mg Sakura Extract-P，其中萃取物 37.5 mg、咖啡醯葡萄糖 3 mg。Oryza 提供試用品。",
+                "title": "Effect on Skin Condition by 8-week Ingestion of Standardized Cherry Blossom Flower Extract (Sakura Extract-P)",
+                "url": "https://www.ijbs.org/User/ContentFullText.aspx?StartPage=12&Type=pdf%3Fuid%3Dfeb4aa73s16&VolumeNO=14"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "cherry blossom extract",
+            "commonZh": "櫻花萃取物",
+            "scientific": "平台櫻花 id 17039 的學名是 Prunus lannesiana，部位花。Oryza 2025-05-10 的中國新食品原料稿寫日本晚櫻 Prunus serrulata var. lannesiana 的花。林鼎開發頁寫關山。三處都留下。不是酸櫻桃 Prunus cerasus，也不是甜櫻桃 Prunus avium。",
+            "trade": "Florabella（Oryza 2025-05-10 稿寫的美國商標，用來和櫻花萃取粉末對上。日本商品名是 Sakura Extract。規格頁另寫食品級粉末 Sakura Extract-P）"
+          },
+          "patent": {
+            "note": "Oryza 2025 年產品目錄另寫泰國專利 117646，主題是抑制 AGE。這次沒有打開泰國專利頁。",
+            "refs": [
+              {
+                "note": "Oryza 產品頁列出的美國件，2011-02-10 申請、2016-07-05 核准。頁上摘要是用櫻花或櫻葉萃取抑制 AGE、抑制纖維母細胞凋亡。同頁還列日本 5783784、5792844、5878023，馬來西亞 MY-173496-A，中國 CN102883733。這次沒有另開 USPTO 全文。",
+                "title": "US9381223",
+                "url": "https://oryza.co.jp/english/product/sakura-extract/"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-05",
+              "channel": "industry_report",
+              "publisher": "Nutritional Outlook",
+              "title": "Beyond Collagen: Why Beauty Formulas Need Anti-Glycation Support",
+              "url": "https://www.nutritionaloutlook.com/view/beyond-collagen-why-beauty-formulas-need-anti-glycation-support",
+              "whatItContributes": "2026-11-09：2% 與 0.05% 的規格、體外與細胞百分點，以及 150 mg 試驗的組間未達顯著。"
+            },
+            {
+              "accessed": "2026-12-05",
+              "channel": "supplier_site",
+              "publisher": "Oryza Oil & Fat Chemical",
+              "title": "Sakura Extract",
+              "url": "https://oryza.co.jp/english/product/sakura-extract/",
+              "whatItContributes": "專利號碼，含 US9381223 與三件日本專利。"
+            },
+            {
+              "accessed": "2026-12-05",
+              "channel": "paper",
+              "publisher": "International Journal of Biomedical Science",
+              "title": "Sakura Extract-P 8-week trial",
+              "url": "https://www.ijbs.org/User/ContentFullText.aspx?StartPage=12&Type=pdf%3Fuid%3Dfeb4aa73s16&VolumeNO=14",
+              "whatItContributes": "2018 年：150 mg、8 週，AGE 約降 7%，組間彈性比較的寫法。"
+            },
+            {
+              "accessed": "2026-12-05",
+              "channel": "supplier_site",
+              "publisher": "Oryza Oil & Fat Chemical",
+              "title": "SAKURA EXTRACT receives China new food ingredient approval",
+              "url": "https://oryza.co.jp/wp-content/uploads/2025/05/e3af3b9f58f20c584f52707557e6f3a9.pdf",
+              "whatItContributes": "2025-05-10：Florabella 商標，以及日本晚櫻的學名寫法。"
+            },
+            {
+              "accessed": "2026-12-05",
+              "channel": "other",
+              "publisher": "菘珊企業",
+              "title": "菘珊 ORYZA 品牌原料",
+              "url": "https://www.unique-tech.com.tw/product/main.php",
+              "whatItContributes": "台灣目錄有櫻花萃取物，列在 ORYZA 品牌原料下，沒有寫獨家。"
+            },
+            {
+              "accessed": "2026-12-05",
+              "channel": "other",
+              "publisher": "林鼎生技",
+              "title": "林鼎櫻花萃取物",
+              "url": "https://lindin168.com/develop/dull-skin",
+              "whatItContributes": "開發頁寫關山，沒有寫代理。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_distributor",
+            "relationshipNote": "2026-12-05 以 Florabella、Sakura Extract、櫻花萃取、櫻花多酚、Oryza、オリザ，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開菘珊的 ORYZA 原料目錄、菘珊公司頁與林鼎的開發頁。目錄把櫻花萃取物列在「ORYZA品牌原料」下，寫淡桃褐色水溶性粉末與兩種多酚，沒有寫獨家。公司頁的「總代理」句子是 ENZAMIN，不是這支。林鼎頁描述櫻花萃取並寫關山，沒有寫代理；品種寫法與 2025 年原廠稿的日本晚櫻不同，都留下。不把林鼎升成代理，也不把 ENZAMIN 的總代理套到櫻花。查核日 2026-12-05。",
+            "supplierCountry": "日本（菘珊公司頁寫愛知縣。Oryza 產品頁的總機是 +81-586）",
+            "supplierName": "Oryza Oil & Fat Chemical（オリザ油化）",
+            "taiwanPartyName": "菘珊企業股份有限公司"
+          },
+          "tfda": {
+            "evidenceNotes": "櫻花 id 17039 有列名，學名 Prunus lannesiana，部位花，次分類可供直接食用，備註空白，沒有未確認標記。同一學名的葉是另一筆 id 17219，也是可供直接食用，不是這支花的萃取。商品名 Florabella 是 0 筆。添加物「櫻花」是 0 筆。酸櫻桃與甜櫻桃是別的列，沒有併進來。",
+            "lookupDate": "2026-12-05",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-05 連線原料詳細頁 id 17039，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-05 06:18。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "櫻花",
+                "matchedName": "櫻花；櫻花葉",
+                "note": "兩筆都沒有未確認標記。花那一筆對這支萃取。",
+                "restrictionNote": "id 17039：外文名 Cherry blossom flower（Sakura），學名 Prunus lannesiana，部位花，可供直接食用，備註空白。id 17219：部位葉，學名還列了 Cerasus speciosa 與 Prunus jamasakura，備註空白。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Florabella",
+                "matchedName": "",
+                "note": "商品名 0 筆。Prunus lannesiana 同樣 2 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "櫻花",
+                "matchedName": "",
+                "note": "Florabella、Prunus lannesiana 在添加物都是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "櫻花",
+                "matchedName": "",
+                "note": "更新歷程沒有櫻花或 Florabella 的異動。資料時間戳 2026-12-05 06:18。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 WholeFoods Magazine 2026-09-25 的原料綜述進到 TSI 產品頁、2023-09-01 經銷稿、2021 年試驗與 SupplySide Global 2026 的產品頁，再對恒宜的 myHMB 頁。咖啡因添加物沒有併進來。專利頁只寫已申請，沒有填成核准。",
+            "scoutDate": "2026-12-05"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "WholeFoods Magazine 2026-09-25：TSI 把 enfinity 寫成專利型副黃嘌呤，是咖啡因的主要代謝物，並寫能量、專注、反應與認知。這是產業報導裡的公司說法。",
+              "TSI 產品頁：寫 patent-pending 的純副黃嘌呤，以及 23 件已申請專利、自評 GRAS。頁上沒有寫日常毫克。2023-09-01 經銷稿引 Shawn Wells，把有效劑量寫成 100–300 mg。",
+              "2021 年 Nutrients：交叉試驗，12 名成人，單次後再每日 7 天，劑量 50、100 或 200 mg，原料寫 ENFINITY。文中寫 100 mg 與 200 mg 的認知、記憶與反應時間結果較一致，各組臨床化學與副作用沒有顯著差。樣本是 12 人。"
+            ],
+            "dosageNote": "100–300 mg 是經銷稿引述的配方區間，50–200 mg 是那篇試驗的三組。都不是平台上限。平台沒有副黃嘌呤的列名。咖啡因添加物的 320 mg/kg 不能套到這個化合物。",
+            "suggestedDosage": "2023 年經銷稿寫 100–300 mg。2021 年試驗用的是 50、100 與 200 mg。TSI 現行產品頁沒有另寫一個公克數。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "enfinity",
+          "images": [
+            {
+              "caption": "TSI 的 enfinity 產品頁標誌。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://tsigroupltd.com/wp-content/uploads/Enfinity_Logo_Color_Black-scaled.png"
+            }
+          ],
+          "literature": {
+            "note": "enfinity 臨床頁還寫 2024 與 2025 年的能量消耗與餐後專注試驗。那些頁是供應商摘要，這次沒有打開期刊全文，不另標證據等級。",
+            "refs": [
+              {
+                "note": "Nutrients，2021。DOI 10.3390/nu13124478。交叉、12 人，50／100／200 mg，原料寫 ENFINITY、Ingenious Ingredients。登錄 ISRCTN68592648 寫的人數是 15，論文分析寫 12。兩處都留下。",
+                "title": "Dose-Response of Paraxanthine on Cognitive Function",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8708375/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "paraxanthine (1,7-dimethylxanthine)",
+            "commonZh": "副黃嘌呤（1,7-二甲基黃嘌呤）",
+            "scientific": "不適用植物學名。化合物是咖啡因的主要代謝物副黃嘌呤。不是咖啡因，也不是茶鹼或可可鹼。",
+            "trade": "enfinity（TSI Group 經銷的商品名。2021 年試驗寫 ENFINITY，供應商是 Ingenious Ingredients。亦寫 enfinity energy）"
+          },
+          "patent": {
+            "note": "TSI 頁寫 patent-pending，以及 23 filed patents，沒有列號碼。2023 年稿也沒有給專利號。這次沒有打開專利全文，不把「已申請」填成有核准專利，也不填成無。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-05",
+              "channel": "industry_report",
+              "publisher": "WholeFoods Magazine",
+              "title": "65+ Innovative & In-Demand Ingredients",
+              "url": "https://www.wholefoodsmagazine.com/articles/18138-65-innovative-and-in-demand-ingredients",
+              "whatItContributes": "2026-09-25：TSI 把 enfinity 寫成副黃嘌呤，用於能量與認知。"
+            },
+            {
+              "accessed": "2026-12-05",
+              "channel": "supplier_site",
+              "publisher": "TSI Group",
+              "title": "enfinity",
+              "url": "https://tsigroupltd.com/enfinity/",
+              "whatItContributes": "patent-pending、23 件申請，以及自評 GRAS。沒有寫毫克。"
+            },
+            {
+              "accessed": "2026-12-05",
+              "channel": "news",
+              "publisher": "TSI Group",
+              "title": "TSI becomes the exclusive global distributor of enfinity",
+              "url": "https://tsigroupltd.com/tsi-becomes-the-exclusive-global-distributor-of-enfinity-paraxanthine/",
+              "whatItContributes": "2023-09-01：全球獨家經銷，以及 100–300 mg。"
+            },
+            {
+              "accessed": "2026-12-05",
+              "channel": "paper",
+              "publisher": "Nutrients",
+              "title": "Dose-response of paraxanthine on cognitive function",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8708375/",
+              "whatItContributes": "2021 年：ENFINITY、50–200 mg、12 人。"
+            },
+            {
+              "accessed": "2026-12-05",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global",
+              "title": "enfinity at SupplySide Global 2026",
+              "url": "https://attendees.supplysideshow.com/event/supplyside-global-2026-1/product/UHJvZHVjdF8xNDkzOTQw",
+              "whatItContributes": "展會產品頁：TSI 攤位列出 enfinity，寫副黃嘌呤。"
+            },
+            {
+              "accessed": "2026-12-05",
+              "channel": "other",
+              "publisher": "恒宜生技",
+              "title": "恒宜 myHMB",
+              "url": "https://www.hengyi-bio.com.tw/products-detail/106/",
+              "whatItContributes": "台灣頁寫專利 myHMB、HMB-Ca，影片來源寫 TSI Group。頁上沒有 enfinity 或副黃嘌呤。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-05 以 enfinity、ENFINITY、paraxanthine、副黃嘌呤、1,7-二甲基黃嘌呤、TSI、技源，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 TSI 的 enfinity 頁、2023-09-01 經銷稿與恒宜的 myHMB 頁。恒宜頁寫的是 myHMB，沒有 enfinity。同一供應商的另一支原料不是這個商品名的代理。TSI 英文頁與中文經銷稿沒有點名台灣公司。發布前再以「enfinity 台灣」「副黃嘌呤 代理」複查，沒有新的產品頁或代理頁。查核日 2026-12-05。",
+            "supplierCountry": "經銷稿沒有寫 TSI 的登記國。試驗把 Ingenious Ingredients 寫在美國德州 Lewisville。中文稿另寫 NNB Nutrition 是獨家生產合作方，沒有寫該公司的登記國。",
+            "supplierName": "TSI Group（2023-09-01 稿寫全球獨家經銷）。開發方稿中寫 enfinity energy, LLC。2021 年試驗把原料寫成 Ingenious Ingredients, L.P.（德州 Lewisville）",
+            "taiwanPartyName": "本次查無台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "原料「副黃嘌呤」「paraxanthine」「1,7-二甲基黃嘌呤」與商品名 enfinity 都是 0 筆。添加物這些詞也是 0 筆。添加物「咖啡因」1 筆是調味用咖啡因，飲料中總量 320 mg/kg 以下，不是副黃嘌呤。這次沒查到不等於准用或禁用。",
+            "lookupDate": "2026-12-05",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-05 連線原料平台，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查無依查詢助手的原料與添加物資料，時間戳 2026-12-05 06:18。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "副黃嘌呤",
+                "matchedName": "",
+                "note": "paraxanthine、1,7-二甲基黃嘌呤、enfinity 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "enfinity",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "副黃嘌呤",
+                "matchedName": "",
+                "note": "paraxanthine、enfinity 在添加物都是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "咖啡因",
+                "matchedName": "咖啡因",
+                "note": "這是咖啡因，不是副黃嘌呤。",
+                "restrictionNote": "id 668：可使用於飲料，以食品中咖啡因總量計 320 mg/kg 以下，限作調味劑。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "副黃嘌呤",
+                "matchedName": "",
+                "note": "更新歷程沒有副黃嘌呤或 enfinity 的異動。資料時間戳 2026-12-05 06:18。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-05 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-04",
       "example": false,
       "notes": "正式五筆。主管道：Benicaros、Sunfiber 為新聞；LAC-Living+、BPL1 為展覽；CognatiQ 為產業報導。未收未確認安全性項目：印度小檗（Novaberin，Berberis aristata，id 16080）、嗜粘蛋白阿克曼菌（AKKBG-001 與 AKK PROBIO，Akkermansia muciniphila，id 16441）、總序天冬（Aspurūs，Asparagus racemosus，id 16069）、石榴花葉與果皮（SPH-24 用的部位，Punica granatum，id 16513）、裸藻（Euglena gracilis，id 16426）。黑胡蘿蔔不是 Benicaros。β-胡蘿蔔素不是果渣多醣。LAC-Shield 的 MCC1849 不是 MCC1848。Esflorin1 不是 BPL1。Coffeeberry 不是 CognatiQ。綠咖啡種子不是咖啡果肉。關華豆膠不是部分水解瓜爾膠。瓜拿那不是瓜爾豆。",
@@ -33159,6 +33969,154 @@
     },
     {
       "discovery": {
+        "channel": "news",
+        "notes": "從 PR Newswire 2026-10-20 的飲料規格稿進到 NuLiv 產品頁與 2026-07-31 文章，再對仲華國際的登記。蛹蟲草的限量沒有套過來。8% 與 10% 都留下。沒有看到以這個商品名發表的人體試驗。",
+        "scoutDate": "2026-12-05"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "NuLiv 產品頁：寫液態發酵、沒有穀物或木材基質，標準化冬蟲夏草酸 8%、腺苷 0.28%，並寫 5,000 公斤培養基做成 1,000 公斤。劑量寫 500 mg。功效句是能量、耐力與適應，並把氧氣利用寫成冬蟲夏草既有研究，沒有指出哪一篇用的是這個商品名。",
+          "2026-07-31 的 NuLiv 文章有一處把冬蟲夏草酸寫成 10%，同一篇後段又寫 8%。與產品頁的 8% 不一致，都留下。菌株寫 Paecilomyces hepiali，並寫以 DNA 指紋確認。",
+          "PR Newswire 2026-10-20：飲料規格平均粒徑 20 微米，標準化仍寫 8% 冬蟲夏草酸。稿中沒有重寫 500 mg 或 0.28% 腺苷。"
+        ],
+        "dosageNote": "500 mg 是供應商頁的寫法，不是平台上限。id 17439 沒有寫每日毫克，寫的是菌株與標示。蛹蟲草那一筆的 600 mg 與 2 公克不能套到這支。",
+        "suggestedDosage": "產品頁與 Keygredient 寫每份 500 mg。2026-10-20 的飲料規格稿沒有另寫毫克。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "cordycepsprime",
+      "images": [
+        {
+          "caption": "NuLiv Science 的 CordycepsPrime 產品頁頁首標誌。不是菌絲體粉末照片。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://cdn.prod.website-files.com/6a2b019583423f86f9858698/6a2f507c77bd8c93f628d38d_Nuliv%20Logo.png"
+        }
+      ],
+      "literature": {
+        "note": "產品頁把氧氣利用寫成冬蟲夏草的既有研究，沒有指向用 CordycepsPrime 做成的試驗。Keygredient 寫沒有找到以這個商品名命名的人體試驗。其他公司的 Cs-4 或蛹蟲草試驗不併進來，也不標臨床。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "liquid-fermented Cordyceps sinensis mycelium",
+        "commonZh": "液態發酵冬蟲夏草菌絲體",
+        "scientific": "公司產品頁寫 Cordyceps sinensis 的發酵菌絲體。2026-07-31 文章把菌株寫成 Paecilomyces hepiali。TraceGains 證明寫 Paecilomyces hepiali Chen & Dai。不是蛹蟲草 Cordyceps militaris。平台要求的中華被毛孢是 Hirsutella sinensis，頁上沒有寫這個名字。",
+        "trade": "CordycepsPrime（NuLiv Science 的商品名。2026-10-20 新聞是飲料用細粉規格，與標準粉是同一支的不同粒徑）"
+      },
+      "patent": {
+        "note": "公司沿革頁寫 1997 年前後有液態發酵冬蟲夏草的早期專利，這次打開的頁沒有給號碼。仲華國際公開的台灣專利是人參皂苷與護膚組合物，不是這支菌絲體。沒有打開專利全文，不填成有，也不填成無。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-05",
+          "channel": "news",
+          "publisher": "PR Newswire",
+          "title": "NuLiv Science Launches CordycepsPrime Beverage Grade",
+          "url": "https://www.prnewswire.com/news-releases/nuliv-science-launches-cordycepsprime-beverage-grade-a-cordyceps-ingredient-built-for-liquid-applications-302910847.html",
+          "whatItContributes": "2026-10-20：飲料用 20 微米規格、8% 冬蟲夏草酸、液態發酵菌絲體。"
+        },
+        {
+          "accessed": "2026-12-05",
+          "channel": "supplier_site",
+          "publisher": "NuLiv Science",
+          "title": "CordycepsPrime",
+          "url": "https://nulivscience.com/ingredients/cordycepsprime",
+          "whatItContributes": "500 mg、8% 冬蟲夏草酸、0.28% 腺苷，以及 5,000 公斤對 1,000 公斤。"
+        },
+        {
+          "accessed": "2026-12-05",
+          "channel": "supplier_site",
+          "publisher": "NuLiv Science",
+          "title": "CordycepsPrime: The Ingredient That Started NuLiv",
+          "url": "https://nulivscience.com/blog/cordycepsprime-the-ingredient-that-started-nuliv-science-and-why-it-still-matters",
+          "whatItContributes": "2026-07-31：菌株 Paecilomyces hepiali，以及 10% 與 8% 兩種寫法。"
+        },
+        {
+          "accessed": "2026-12-05",
+          "channel": "other",
+          "publisher": "台灣公司資料",
+          "title": "仲華國際股份有限公司",
+          "url": "https://alltwcompany.com/nd-C-86283506-%e4%bb%b2%e8%8f%af%e5%9c%8b%e9%9a%9b%e8%82%a1%e4%bb%bd%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8.html",
+          "whatItContributes": "NuLiv 商標權人是仲華國際，地址龍江路，沒有 CordycepsPrime 銷售頁。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-05 以 CordycepsPrime、NuLiv、冬蟲夏草菌絲體、Cordyceps sinensis、Paecilomyces hepiali，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 NuLiv 產品頁、2026-07-31 文章，以及仲華國際的公司登記。登記寫商標 NuLiv、權人仲華國際，地址臺北市中山區龍江路152號地下一層之1，並有進出資格。這次沒有打開寫著 CordycepsPrime 的台灣原料銷售頁。先前 JointIQ 卡寫商標頁地址信義區松仁路89號16樓，這次沒有重開那一頁，兩處都留下。商標權人不是經銷自述，也不升成獨家代理。查核日 2026-12-05。",
+        "supplierCountry": "美國（產品與公司頁寫加州 Brea）。2026-07-31 文章另寫中國製造夥伴持有發酵許可；Keygredient 寫原料來源中國。兩處都留下。",
+        "supplierName": "NuLiv Science（NuLiv Science USA, Inc.）",
+        "taiwanPartyName": "仲華國際股份有限公司（NULIV HOLDING INC.，NuLiv 商標權人）"
+      },
+      "tfda": {
+        "evidenceNotes": "冬蟲夏草菌絲體 id 17439 有列名，但限定菌株須為中華被毛孢（Hirsutella sinensis），或其他分離自冬蟲夏草的菌株並經衛生福利部備查；包裝要標「本產品非中藥材冬蟲夏草之製品」，且不得只寫「冬蟲夏草」。NuLiv 頁寫的菌株是 Paecilomyces hepiali，這次沒有看到備查文件。蟲體與子實體複合物 id 17437 另寫不得單一原料使用。商品名是 0 筆。添加物「蟲草」是 0 筆。",
+        "lookupDate": "2026-12-05",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-05 連線原料詳細頁，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-05 06:18。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "冬蟲夏草菌絲體",
+            "matchedName": "冬蟲夏草菌絲體",
+            "note": "沒有未確認標記。條件在備註裡。",
+            "restrictionNote": "id 17439：部位菌絲體。備註要求標示非中藥材冬蟲夏草、菌株中文名與拉丁學名，並完整寫出「冬蟲夏草菌絲體」。菌株須為中華被毛孢，或其他分離自冬蟲夏草之菌株且經衛生福利部備查。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Cordyceps",
+            "matchedName": "蛹蟲草；冬蟲夏草；冬蟲夏草子實體",
+            "note": "菌絲體那一筆的外文名是空的，所以 Cordyceps 沒有直接命中 id 17439。蛹蟲草不是這支。",
+            "restrictionNote": "id 17436 蛹蟲草是 Cordyceps militaris，子實體乾品每日 600 mg 以下，菌絲體乾品每日 2 公克以下；萃取物的蟲草素與腺核苷分別不得超過 3.6 mg 與 0.5 mg。id 17437 冬蟲夏草不得單一原料使用。",
+            "resultCount": 3,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "CordycepsPrime",
+            "matchedName": "",
+            "note": "商品名 0 筆。Paecilomyces、Hirsutella 這次用中文「中華被毛孢」才在 id 17439 的備註裡看到。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "蟲草",
+            "matchedName": "",
+            "note": "Cordyceps、CordycepsPrime 在添加物都是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "冬蟲夏草",
+            "matchedName": "",
+            "note": "更新歷程沒有冬蟲夏草或 CordycepsPrime 的異動。資料時間戳 2026-12-05 06:18。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
         "channel": "industry_report",
         "notes": "從 Food Ingredients First 2026-10-19 的 Fi Europe 獎項預告進入官網、印度專利書目與韋鎮產品頁。苞葉與葉的未確認列沒有併進花柱這一筆。公司頁說的活體資料這次沒有對到論文。",
         "scoutDate": "2026-11-26"
@@ -34562,6 +35520,178 @@
     },
     {
       "discovery": {
+        "channel": "industry_report",
+        "notes": "從 WholeFoods Magazine 2026-09-25 的原料綜述進到 TSI 產品頁、2023-09-01 經銷稿、2021 年試驗與 SupplySide Global 2026 的產品頁，再對恒宜的 myHMB 頁。咖啡因添加物沒有併進來。專利頁只寫已申請，沒有填成核准。",
+        "scoutDate": "2026-12-05"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "WholeFoods Magazine 2026-09-25：TSI 把 enfinity 寫成專利型副黃嘌呤，是咖啡因的主要代謝物，並寫能量、專注、反應與認知。這是產業報導裡的公司說法。",
+          "TSI 產品頁：寫 patent-pending 的純副黃嘌呤，以及 23 件已申請專利、自評 GRAS。頁上沒有寫日常毫克。2023-09-01 經銷稿引 Shawn Wells，把有效劑量寫成 100–300 mg。",
+          "2021 年 Nutrients：交叉試驗，12 名成人，單次後再每日 7 天，劑量 50、100 或 200 mg，原料寫 ENFINITY。文中寫 100 mg 與 200 mg 的認知、記憶與反應時間結果較一致，各組臨床化學與副作用沒有顯著差。樣本是 12 人。"
+        ],
+        "dosageNote": "100–300 mg 是經銷稿引述的配方區間，50–200 mg 是那篇試驗的三組。都不是平台上限。平台沒有副黃嘌呤的列名。咖啡因添加物的 320 mg/kg 不能套到這個化合物。",
+        "suggestedDosage": "2023 年經銷稿寫 100–300 mg。2021 年試驗用的是 50、100 與 200 mg。TSI 現行產品頁沒有另寫一個公克數。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "enfinity",
+      "images": [
+        {
+          "caption": "TSI 的 enfinity 產品頁標誌。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://tsigroupltd.com/wp-content/uploads/Enfinity_Logo_Color_Black-scaled.png"
+        }
+      ],
+      "literature": {
+        "note": "enfinity 臨床頁還寫 2024 與 2025 年的能量消耗與餐後專注試驗。那些頁是供應商摘要，這次沒有打開期刊全文，不另標證據等級。",
+        "refs": [
+          {
+            "note": "Nutrients，2021。DOI 10.3390/nu13124478。交叉、12 人，50／100／200 mg，原料寫 ENFINITY、Ingenious Ingredients。登錄 ISRCTN68592648 寫的人數是 15，論文分析寫 12。兩處都留下。",
+            "title": "Dose-Response of Paraxanthine on Cognitive Function",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8708375/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "paraxanthine (1,7-dimethylxanthine)",
+        "commonZh": "副黃嘌呤（1,7-二甲基黃嘌呤）",
+        "scientific": "不適用植物學名。化合物是咖啡因的主要代謝物副黃嘌呤。不是咖啡因，也不是茶鹼或可可鹼。",
+        "trade": "enfinity（TSI Group 經銷的商品名。2021 年試驗寫 ENFINITY，供應商是 Ingenious Ingredients。亦寫 enfinity energy）"
+      },
+      "patent": {
+        "note": "TSI 頁寫 patent-pending，以及 23 filed patents，沒有列號碼。2023 年稿也沒有給專利號。這次沒有打開專利全文，不把「已申請」填成有核准專利，也不填成無。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-05",
+          "channel": "industry_report",
+          "publisher": "WholeFoods Magazine",
+          "title": "65+ Innovative & In-Demand Ingredients",
+          "url": "https://www.wholefoodsmagazine.com/articles/18138-65-innovative-and-in-demand-ingredients",
+          "whatItContributes": "2026-09-25：TSI 把 enfinity 寫成副黃嘌呤，用於能量與認知。"
+        },
+        {
+          "accessed": "2026-12-05",
+          "channel": "supplier_site",
+          "publisher": "TSI Group",
+          "title": "enfinity",
+          "url": "https://tsigroupltd.com/enfinity/",
+          "whatItContributes": "patent-pending、23 件申請，以及自評 GRAS。沒有寫毫克。"
+        },
+        {
+          "accessed": "2026-12-05",
+          "channel": "news",
+          "publisher": "TSI Group",
+          "title": "TSI becomes the exclusive global distributor of enfinity",
+          "url": "https://tsigroupltd.com/tsi-becomes-the-exclusive-global-distributor-of-enfinity-paraxanthine/",
+          "whatItContributes": "2023-09-01：全球獨家經銷，以及 100–300 mg。"
+        },
+        {
+          "accessed": "2026-12-05",
+          "channel": "paper",
+          "publisher": "Nutrients",
+          "title": "Dose-response of paraxanthine on cognitive function",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8708375/",
+          "whatItContributes": "2021 年：ENFINITY、50–200 mg、12 人。"
+        },
+        {
+          "accessed": "2026-12-05",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global",
+          "title": "enfinity at SupplySide Global 2026",
+          "url": "https://attendees.supplysideshow.com/event/supplyside-global-2026-1/product/UHJvZHVjdF8xNDkzOTQw",
+          "whatItContributes": "展會產品頁：TSI 攤位列出 enfinity，寫副黃嘌呤。"
+        },
+        {
+          "accessed": "2026-12-05",
+          "channel": "other",
+          "publisher": "恒宜生技",
+          "title": "恒宜 myHMB",
+          "url": "https://www.hengyi-bio.com.tw/products-detail/106/",
+          "whatItContributes": "台灣頁寫專利 myHMB、HMB-Ca，影片來源寫 TSI Group。頁上沒有 enfinity 或副黃嘌呤。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-05 以 enfinity、ENFINITY、paraxanthine、副黃嘌呤、1,7-二甲基黃嘌呤、TSI、技源，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 TSI 的 enfinity 頁、2023-09-01 經銷稿與恒宜的 myHMB 頁。恒宜頁寫的是 myHMB，沒有 enfinity。同一供應商的另一支原料不是這個商品名的代理。TSI 英文頁與中文經銷稿沒有點名台灣公司。發布前再以「enfinity 台灣」「副黃嘌呤 代理」複查，沒有新的產品頁或代理頁。查核日 2026-12-05。",
+        "supplierCountry": "經銷稿沒有寫 TSI 的登記國。試驗把 Ingenious Ingredients 寫在美國德州 Lewisville。中文稿另寫 NNB Nutrition 是獨家生產合作方，沒有寫該公司的登記國。",
+        "supplierName": "TSI Group（2023-09-01 稿寫全球獨家經銷）。開發方稿中寫 enfinity energy, LLC。2021 年試驗把原料寫成 Ingenious Ingredients, L.P.（德州 Lewisville）",
+        "taiwanPartyName": "本次查無台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "原料「副黃嘌呤」「paraxanthine」「1,7-二甲基黃嘌呤」與商品名 enfinity 都是 0 筆。添加物這些詞也是 0 筆。添加物「咖啡因」1 筆是調味用咖啡因，飲料中總量 320 mg/kg 以下，不是副黃嘌呤。這次沒查到不等於准用或禁用。",
+        "lookupDate": "2026-12-05",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-05 連線原料平台，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查無依查詢助手的原料與添加物資料，時間戳 2026-12-05 06:18。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "副黃嘌呤",
+            "matchedName": "",
+            "note": "paraxanthine、1,7-二甲基黃嘌呤、enfinity 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "enfinity",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "副黃嘌呤",
+            "matchedName": "",
+            "note": "paraxanthine、enfinity 在添加物都是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "咖啡因",
+            "matchedName": "咖啡因",
+            "note": "這是咖啡因，不是副黃嘌呤。",
+            "restrictionNote": "id 668：可使用於飲料，以食品中咖啡因總量計 320 mg/kg 以下，限作調味劑。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "副黃嘌呤",
+            "matchedName": "",
+            "note": "更新歷程沒有副黃嘌呤或 enfinity 的異動。資料時間戳 2026-12-05 06:18。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
         "channel": "news",
         "notes": "從 NutraIngredients 2026-10-09 的代謝科學彙整進入 Epax NovusLipid 頁、British Journal of Nutrition 與挪威專利 NO348700，再對原廠經銷名單、韋鎮、綠茵、會昌與誠鴻。誠鴻的 CETO3 是 Grøntvedt，沒有併成這支。黍鯡沒有拿來當成鯡魚。",
         "scoutDate": "2026-11-22"
@@ -35701,6 +36831,176 @@
             "keyword": "阿拉伯膠",
             "matchedName": "",
             "note": "助手更新歷程（2026-11-01 至 2026-11-30）沒有阿拉伯膠或 Fibregum 的異動。資料時間戳 2026-11-30 06:17。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 Nutritional Outlook 2026-11-09 的抗糖化報導進到 Oryza 產品頁、2018 年試驗與 2025-05-10 的 Florabella 稿，再對菘珊目錄與林鼎開發頁。酸櫻桃沒有併進來。Maypro 頁的「顯著」與論文的組間結果不同，都留下。ENZAMIN 的總代理沒有套到這支。",
+        "scoutDate": "2026-12-05"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Nutritional Outlook 2026-11-09：Florabella 標準化咖啡醯葡萄糖至少 2%、槲皮素葡萄糖苷至少 0.05%。體外無細胞模式寫 100 mcg/mL 抑制 AGE 15.1%、300 mcg/mL 抑制 42.6%。纖維母細胞寫 10 mcg/mL 減少糖化相關損傷 62%、100 mcg/mL 減少 77%。",
+          "同一篇轉述 20 名 35–59 歲女性、每日 150 mg、8 週。Florabella 組皮膚 AGE 較基線降 6.6%，安慰劑降 2.5% 且不顯著；組間差不顯著。色斑與紅區較基線下降，相對安慰劑也不顯著。",
+          "2018 年 International Journal of Biomedical Science：每日 150 mg Sakura Extract-P、8 週、兩組各 10 人。文中寫 AGE 約降 7% 達顯著，安慰劑約降 3% 不顯著；安慰劑組彈性顯著下降 13%，萃取組沒有顯著下降。Maypro 產品頁把 AGE、彈性與色斑寫成顯著改善，沒有寫組間未達顯著。與論文和 2026 年報導不一致，都留下。"
+        ],
+        "dosageNote": "50–150 mg 是供應商規格頁的建議區間，150 mg 是那篇試驗的劑量。都不是平台上限。id 17039 沒有寫萃取或每日限量。",
+        "suggestedDosage": "Oryza 規格 PDF 寫 Sakura Extract-P 每日 50–150 mg。2018 年試驗與 Nutritional Outlook 轉述的人體劑量都是每日 150 mg、8 週。"
+      },
+      "evidenceLevels": [
+        "in_vitro",
+        "cell",
+        "clinical"
+      ],
+      "example": false,
+      "id": "florabella",
+      "images": [
+        {
+          "caption": "Oryza 櫻花萃取產品頁列出的 AGE 抑制專利圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://oryza.co.jp/wp-content/uploads/2024/11/AGE-production-inhibitor.jpg"
+        }
+      ],
+      "literature": {
+        "note": "體外 AGE 與纖維母細胞的百分點來自 Nutritional Outlook 2026-11-09 對供應商資料的轉述，以及 Oryza 規格 PDF。證據等級把這兩層和 2018 年人體試驗分開記。Maypro 頁的「顯著」沒有覆寫論文裡組間未達顯著的寫法。",
+        "refs": [
+          {
+            "note": "Int J Biomed Sci，2018，14(1):12–19。每日 150 mg、8 週。膠囊含 150 mg Sakura Extract-P，其中萃取物 37.5 mg、咖啡醯葡萄糖 3 mg。Oryza 提供試用品。",
+            "title": "Effect on Skin Condition by 8-week Ingestion of Standardized Cherry Blossom Flower Extract (Sakura Extract-P)",
+            "url": "https://www.ijbs.org/User/ContentFullText.aspx?StartPage=12&Type=pdf%3Fuid%3Dfeb4aa73s16&VolumeNO=14"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "cherry blossom extract",
+        "commonZh": "櫻花萃取物",
+        "scientific": "平台櫻花 id 17039 的學名是 Prunus lannesiana，部位花。Oryza 2025-05-10 的中國新食品原料稿寫日本晚櫻 Prunus serrulata var. lannesiana 的花。林鼎開發頁寫關山。三處都留下。不是酸櫻桃 Prunus cerasus，也不是甜櫻桃 Prunus avium。",
+        "trade": "Florabella（Oryza 2025-05-10 稿寫的美國商標，用來和櫻花萃取粉末對上。日本商品名是 Sakura Extract。規格頁另寫食品級粉末 Sakura Extract-P）"
+      },
+      "patent": {
+        "note": "Oryza 2025 年產品目錄另寫泰國專利 117646，主題是抑制 AGE。這次沒有打開泰國專利頁。",
+        "refs": [
+          {
+            "note": "Oryza 產品頁列出的美國件，2011-02-10 申請、2016-07-05 核准。頁上摘要是用櫻花或櫻葉萃取抑制 AGE、抑制纖維母細胞凋亡。同頁還列日本 5783784、5792844、5878023，馬來西亞 MY-173496-A，中國 CN102883733。這次沒有另開 USPTO 全文。",
+            "title": "US9381223",
+            "url": "https://oryza.co.jp/english/product/sakura-extract/"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-05",
+          "channel": "industry_report",
+          "publisher": "Nutritional Outlook",
+          "title": "Beyond Collagen: Why Beauty Formulas Need Anti-Glycation Support",
+          "url": "https://www.nutritionaloutlook.com/view/beyond-collagen-why-beauty-formulas-need-anti-glycation-support",
+          "whatItContributes": "2026-11-09：2% 與 0.05% 的規格、體外與細胞百分點，以及 150 mg 試驗的組間未達顯著。"
+        },
+        {
+          "accessed": "2026-12-05",
+          "channel": "supplier_site",
+          "publisher": "Oryza Oil & Fat Chemical",
+          "title": "Sakura Extract",
+          "url": "https://oryza.co.jp/english/product/sakura-extract/",
+          "whatItContributes": "專利號碼，含 US9381223 與三件日本專利。"
+        },
+        {
+          "accessed": "2026-12-05",
+          "channel": "paper",
+          "publisher": "International Journal of Biomedical Science",
+          "title": "Sakura Extract-P 8-week trial",
+          "url": "https://www.ijbs.org/User/ContentFullText.aspx?StartPage=12&Type=pdf%3Fuid%3Dfeb4aa73s16&VolumeNO=14",
+          "whatItContributes": "2018 年：150 mg、8 週，AGE 約降 7%，組間彈性比較的寫法。"
+        },
+        {
+          "accessed": "2026-12-05",
+          "channel": "supplier_site",
+          "publisher": "Oryza Oil & Fat Chemical",
+          "title": "SAKURA EXTRACT receives China new food ingredient approval",
+          "url": "https://oryza.co.jp/wp-content/uploads/2025/05/e3af3b9f58f20c584f52707557e6f3a9.pdf",
+          "whatItContributes": "2025-05-10：Florabella 商標，以及日本晚櫻的學名寫法。"
+        },
+        {
+          "accessed": "2026-12-05",
+          "channel": "other",
+          "publisher": "菘珊企業",
+          "title": "菘珊 ORYZA 品牌原料",
+          "url": "https://www.unique-tech.com.tw/product/main.php",
+          "whatItContributes": "台灣目錄有櫻花萃取物，列在 ORYZA 品牌原料下，沒有寫獨家。"
+        },
+        {
+          "accessed": "2026-12-05",
+          "channel": "other",
+          "publisher": "林鼎生技",
+          "title": "林鼎櫻花萃取物",
+          "url": "https://lindin168.com/develop/dull-skin",
+          "whatItContributes": "開發頁寫關山，沒有寫代理。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_distributor",
+        "relationshipNote": "2026-12-05 以 Florabella、Sakura Extract、櫻花萃取、櫻花多酚、Oryza、オリザ，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開菘珊的 ORYZA 原料目錄、菘珊公司頁與林鼎的開發頁。目錄把櫻花萃取物列在「ORYZA品牌原料」下，寫淡桃褐色水溶性粉末與兩種多酚，沒有寫獨家。公司頁的「總代理」句子是 ENZAMIN，不是這支。林鼎頁描述櫻花萃取並寫關山，沒有寫代理；品種寫法與 2025 年原廠稿的日本晚櫻不同，都留下。不把林鼎升成代理，也不把 ENZAMIN 的總代理套到櫻花。查核日 2026-12-05。",
+        "supplierCountry": "日本（菘珊公司頁寫愛知縣。Oryza 產品頁的總機是 +81-586）",
+        "supplierName": "Oryza Oil & Fat Chemical（オリザ油化）",
+        "taiwanPartyName": "菘珊企業股份有限公司"
+      },
+      "tfda": {
+        "evidenceNotes": "櫻花 id 17039 有列名，學名 Prunus lannesiana，部位花，次分類可供直接食用，備註空白，沒有未確認標記。同一學名的葉是另一筆 id 17219，也是可供直接食用，不是這支花的萃取。商品名 Florabella 是 0 筆。添加物「櫻花」是 0 筆。酸櫻桃與甜櫻桃是別的列，沒有併進來。",
+        "lookupDate": "2026-12-05",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-05 連線原料詳細頁 id 17039，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-05 06:18。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "櫻花",
+            "matchedName": "櫻花；櫻花葉",
+            "note": "兩筆都沒有未確認標記。花那一筆對這支萃取。",
+            "restrictionNote": "id 17039：外文名 Cherry blossom flower（Sakura），學名 Prunus lannesiana，部位花，可供直接食用，備註空白。id 17219：部位葉，學名還列了 Cerasus speciosa 與 Prunus jamasakura，備註空白。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Florabella",
+            "matchedName": "",
+            "note": "商品名 0 筆。Prunus lannesiana 同樣 2 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "櫻花",
+            "matchedName": "",
+            "note": "Florabella、Prunus lannesiana 在添加物都是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "櫻花",
+            "matchedName": "",
+            "note": "更新歷程沒有櫻花或 Florabella 的異動。資料時間戳 2026-12-05 06:18。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -43599,6 +44899,144 @@
     },
     {
       "discovery": {
+        "channel": "news",
+        "notes": "從 Express Nutra 2026-10-14 的上市稿進到 Greenspace 的 Morimin 頁與 American Bazaar 同日稿，再對和司特的辣木葉頁。莖那一筆沒有併進來。10 人觀察還沒有刊出，不標成臨床文獻。",
+        "scoutDate": "2026-12-05"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Express Nutra 2026-10-14：公司說葉粉保留纖維、蛋白質與礦物質，葉萃取把多酚與類黃酮濃縮。同稿寫每 100 克約鈣 2,218 mg、鉀 2,905 mg、鎂 1,483 mg、鐵 13.3 mg、蛋白質 18 克、膳食纖維 18 克。",
+          "Greenspace 的 Morimin 頁把每 100 克寫成區間：鈣 1,300–2,500 mg、鉀 1,500–3,000 mg、鎂 900–1,800 mg，並另寫鐵 13.32 mg、蛋白質 18.05 克、膳食纖維 18.31 克。與新聞稿的單點數字不同，都留下。",
+          "同一頁寫 10 名 25–60 歲成人每日 300 mg、30 天，血清礦物質仍在正常範圍，並寫自述疲勞減少。稿中寫營養與急性口服毒性已投 Current Nutrition & Food Science，尚在審查。這不是已刊出的對照試驗。"
+        ],
+        "dosageNote": "300 mg 是公司描述的 10 人觀察劑量，不是平台上限。id 16961 沒有寫每日限量。新聞稿的每 100 克成分與公司頁的區間沒有併成一個數字。",
+        "suggestedDosage": "這次讀到的人體觀察是每日 300 mg、30 天。公司頁寫 one daily serving，沒有另給成品公克數。American Bazaar 2026-10-14 寫公司沒有公布成品劑量。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "morimin",
+      "images": [
+        {
+          "caption": "Greenspace Herbs 的 Morimin 產品頁分享圖。不是粉末特寫。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.greenspaceherbs.com/gs/og-greenspace-herbs.jpg"
+        }
+      ],
+      "literature": {
+        "note": "公司寫有 OECD 423 急性口服毒性、安定性，以及 10 人、30 天的觀察，稿件在審。這次沒有打開已刊出的論文，不把一般辣木文獻算成這個商品名的試驗，也不標臨床。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "moringa leaf powder and leaf extract blend",
+        "commonZh": "辣木葉粉與葉萃取的混合物",
+        "scientific": "Moringa oleifera。公司頁寫葉粉加上葉萃取。平台葉與種子列在同一筆，莖是另一筆。不是莖。",
+        "trade": "Morimin（Greenspace Herbs 的商品名。頁上寫 Morimin，不是該公司 EASI 系列的另一支）"
+      },
+      "patent": {
+        "note": "Morimin 頁、公司頁與 2026-10-14 的兩則新聞都沒有寫專利號碼。這次沒有另做專利資料庫檢索，不填成無。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-05",
+          "channel": "news",
+          "publisher": "Express Nutra",
+          "title": "Greenspace Herbs launches Morimin Moringa leaf blend in India and US",
+          "url": "https://www.expressnutra.in/news/greenspace-herbs-launches-morimin-moringa-leaf-blend-in-india-and-us/453378",
+          "whatItContributes": "2026-10-14：葉粉加葉萃取、印度與美國供貨，以及每 100 克的單點成分。"
+        },
+        {
+          "accessed": "2026-12-05",
+          "channel": "supplier_site",
+          "publisher": "Greenspace Herbs",
+          "title": "Morimin",
+          "url": "https://www.greenspaceherbs.com/morimin/",
+          "whatItContributes": "葉粉與葉萃取、每 100 克的區間，以及 300 mg、10 人、30 天的公司描述。"
+        },
+        {
+          "accessed": "2026-12-05",
+          "channel": "news",
+          "publisher": "The American Bazaar",
+          "title": "Could Moringa be the next big ingredient in America's market?",
+          "url": "https://americanbazaaronline.com/2026/10/14/could-moringa-be-the-next-big-ingredient-in-americas-market-490023/",
+          "whatItContributes": "同日另一則：公司沒有公布成品劑量，稿件仍在審查。"
+        },
+        {
+          "accessed": "2026-12-05",
+          "channel": "other",
+          "publisher": "和司特",
+          "title": "和司特辣木葉萃取物",
+          "url": "https://healthtake.com.tw/catalog/weight-mgmt/moringa-extract/",
+          "whatItContributes": "台灣頁有辣木葉萃取，沒有 Morimin。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-05 以 Morimin、Greenspace、Greenspace Herbs、辣木、辣木葉、moringa、Moringa oleifera，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Greenspace 的 Morimin 頁、公司頁，以及和司特的辣木葉萃取頁。和司特頁寫自己供應辣木葉萃取，學名寫到 Moringa oleifera，沒有寫 Morimin 或 Greenspace。同植物不等於這個商品名的代理。原廠頁的聯絡點是印度與美國，沒有點名台灣公司。發布前再以「Morimin 台灣」「Greenspace 辣木 代理」複查，沒有新的產品頁或代理頁。查核日 2026-12-05。",
+        "supplierCountry": "印度（登記辦公室在班加羅爾；工廠頁寫卡納塔克邦 Magadi。美國聯絡點寫新澤西的 HNS Nutra，不是製造地）",
+        "supplierName": "Greenspace Herbs",
+        "taiwanPartyName": "本次查無 Morimin 的台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "「辣木」2 筆。id 16961 是葉與種子，學名 Moringa oleifera Lam. 與 Moringa pterygosperma，次分類可供直接食用，備註空白，沒有未確認標記。id 16232 是同一中文名的莖，分類是未確認安全性，尚不得使用。Morimin 頁寫的是葉粉與葉萃取，不是莖。商品名 Morimin 是 0 筆。添加物「辣木」是 0 筆。",
+        "lookupDate": "2026-12-05",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-05 連線原料詳細頁 id 16961，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-05 06:18。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "辣木",
+            "matchedName": "辣木；辣木",
+            "note": "未確認的是莖那一筆。葉那一筆沒有這個標記。",
+            "restrictionNote": "id 16961：部位葉、種子，可供直接食用，備註空白。id 16232：部位莖，備註寫未經確認其食用安全性前，不得供為食品原料使用。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "Morimin",
+            "matchedName": "",
+            "note": "商品名 0 筆。Moringa 同樣 2 筆，與「辣木」相同。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "辣木",
+            "matchedName": "",
+            "note": "Moringa、Morimin 在添加物都是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "辣木",
+            "matchedName": "",
+            "note": "更新歷程沒有辣木或 Morimin 的異動。資料時間戳 2026-12-05 06:18。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
         "channel": "industry_report",
         "notes": "從 Mordor Intelligence 2026 乳鐵蛋白市場報告進入，再對森永研發頁、兩篇森永 RCT、Google Patents 與登盛台灣頁。",
         "scoutDate": "2026-11-09"
@@ -50228,6 +51666,174 @@
             "keyword": "鼠尾草",
             "matchedName": "",
             "note": "助手更新歷程（11/01–11/12）沒有這筆異動。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 NutraIngredients 2026-10-14 的 SupplySide Global 攤位預告進到 Setria 品牌頁、2014 年試驗稿、2018 年 GRAS 稿與 US4582801，再對商標、裕元興業藥證與 vitamins.com.tw 成品頁。圓酵母的 250 mg 沒有套成這個商品名的上限。藥證與成品販售沒有寫成食品原料代理。",
+        "scoutDate": "2026-12-05"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Kyowa Hakko USA 2014-06-04：轉述 European Journal of Nutrition 的 6 個月隨機雙盲試驗，54 名成人，每日 250 mg 或 1,000 mg。高劑量組 6 個月時紅血球、血漿與淋巴球的穀胱甘肽約增 30–35%，頰黏膜細胞約增 260%。高劑量組 3 個月時自然殺手細胞毒性約為安慰劑的兩倍。這是公司稿的數字。",
+          "同一公司 2018-02-07 的 GRAS 稿：食品用途寫每份 5–400 mg，範圍含烘焙、乳品、餐飲與蛋白棒。同頁把泰國皮膚研究寫成每日 250 mg 可能降低黑色素。那篇皮膚研究這次沒有打開。",
+          "Setria 品牌頁寫專利發酵、高純度，以及口服後循環中的穀胱甘肽上升。頁上沒有寫圓酵母，也沒有寫 250 mg 或 1,000 mg。"
+        ],
+        "dosageNote": "250 mg 與 1,000 mg 是那篇試驗的兩組。每份 5–400 mg 是公司的美國食品用途寫法。平台 250 mg 只寫在圓酵母發酵的那一筆，不能直接當成 Setria 的上限。",
+        "suggestedDosage": "2014 年試驗是每日 250 mg 或 1,000 mg、6 個月。2018 年 GRAS 稿的食品用途是每份 5–400 mg，不是每日總量。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "setria-glutathione",
+      "images": [
+        {
+          "caption": "Setria 官網 About 頁的主視覺。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.setriaglutathione.com/storage/app/media/_resized/7c7/header-master-about-7c792fb40ae160d7c02e61d25956ae04.jpg"
+        }
+      ],
+      "literature": {
+        "note": "2018 年稿提到的泰國皮膚研究沒有打開，不另標。證據等級只對這篇公司稿指到的 2014 年試驗。",
+        "refs": [
+          {
+            "note": "Eur J Nutr。Richie 等，2014。PMID 24791752。Kyowa 2014-06-04 稿寫 250 mg 與 1,000 mg、6 個月、54 人。這次打開的是題名與公司稿，沒有另核對全文每一個百分點。",
+            "title": "Randomized controlled trial of oral glutathione supplementation on body stores of glutathione",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/24791752/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "L-glutathione (reduced, fermentation-derived)",
+        "commonZh": "穀胱甘肽（還原型，發酵製程）",
+        "scientific": "不適用植物學名。三肽。US4582801 的製程菌株是釀酒酵母 Saccharomyces cerevisiae。平台穀胱甘肽那一筆寫的是圓酵母 Torula yeast，不是這件專利上的菌株。",
+        "trade": "Setria Glutathione（Kyowa Hakko Bio 的穀胱甘肽商品名。亦寫 Setria）"
+      },
+      "patent": {
+        "note": "品牌頁只寫 patented fermentation，沒有印這個號碼。這件專利的菌株是釀酒酵母，與平台寫的圓酵母不同。沒有把專利申請人改成現在的品牌公司。",
+        "refs": [
+          {
+            "note": "Kyowa Hakko Kogyo 的穀胱甘肽製程。請求項是培養釀酒酵母 Saccharomyces cerevisiae，例如 TRZ-6（FERM BP-194）、N-33、TRZN-10，從菌體回收穀胱甘肽。實施例寫乾菌體穀胱甘肽含量 3.5%。",
+            "title": "US4582801",
+            "url": "https://www.freepatentsonline.com/4582801.html"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-05",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "SupplySide Global 2026: What’s happening on the show floor",
+          "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+          "whatItContributes": "2026-10-14：Kyowa Hakko 攤位寫女性健康主題，並點名 Setria Glutathione。"
+        },
+        {
+          "accessed": "2026-12-05",
+          "channel": "supplier_site",
+          "publisher": "Setria / Kyowa Hakko",
+          "title": "About Setria Glutathione",
+          "url": "https://www.setriaglutathione.com/en/about-setria-glutathione",
+          "whatItContributes": "專利發酵與口服後循環穀胱甘肽上升的品牌句。沒有寫圓酵母。"
+        },
+        {
+          "accessed": "2026-12-05",
+          "channel": "news",
+          "publisher": "Kyowa Hakko USA",
+          "title": "Oral Setria glutathione trial announcement",
+          "url": "https://kyowa-usa.com/news/post/06-04",
+          "whatItContributes": "2014-06-04：250 mg 與 1,000 mg、6 個月，以及公司稿裡的上升幅度。"
+        },
+        {
+          "accessed": "2026-12-05",
+          "channel": "supplier_site",
+          "publisher": "Kyowa Hakko USA",
+          "title": "Setria GRAS self-affirmation",
+          "url": "https://kyowa-usa.com/news/post/kyowa-hakko-usa-announces-gras-self-affirmation-for-setria-glutathione",
+          "whatItContributes": "2018-02-07：食品每份 5–400 mg，以及 250 mg 皮膚句。"
+        },
+        {
+          "accessed": "2026-12-05",
+          "channel": "patent",
+          "publisher": "FreePatentsOnline",
+          "title": "Process for producing glutathione",
+          "url": "https://www.freepatentsonline.com/4582801.html",
+          "whatItContributes": "US4582801：釀酒酵母製程，不是圓酵母。"
+        },
+        {
+          "accessed": "2026-12-05",
+          "channel": "other",
+          "publisher": "vitamins.com.tw",
+          "title": "Healthy Origins Setria 成品頁",
+          "url": "https://vitamins.com.tw/601%E7%BE%8E%E5%9C%8B%E4%BB%A3%E8%B2%B7",
+          "whatItContributes": "成品頁寫含 Setria 250 mg。店鋪地址欄寫 USA。不是原料經銷頁。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-05 以 Setria、穀胱甘肽、谷胱甘肽、glutathione、Kyowa、協和發酵，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Setria 東南亞頁、台灣商標資料、裕元興業的原料藥許可證頁，以及 vitamins.com.tw 的 Healthy Origins 成品頁。東南亞頁寫新加坡公司，沒有點名台灣經銷。商標權人是協和發酵生化，代理人是商標事務所，不是經銷商。裕元興業持有衛署藥輸字第012549號，品名「協和」麩胱甘肽，類別是原料藥，製造商 Kyowa Hakko Bio 防府廠；這是藥證，不是食品原料 Setria 的經銷頁。vitamins.com.tw 的成品頁寫含 Setria 250 mg，店鋪地址欄寫 USA，只記成成品販售。發布前再以「Setria 台灣 代理」複查，沒有新的食品原料經銷頁。查核日 2026-12-05。",
+        "supplierCountry": "日本（Setria 亞太頁寫山口縣防府市 Kyowa Hakko Bio。原料藥許可證的製造廠也是防府工廠）",
+        "supplierName": "Kyowa Hakko Bio（協和發酵生化。美國銷售頁是 Kyowa Hakko USA）",
+        "taiwanPartyName": "未見這個食品原料的經銷頁。成品販售見 vitamins.com.tw 的 Healthy Origins；原料藥許可證在裕元興業股份有限公司"
+      },
+      "tfda": {
+        "evidenceNotes": "穀胱甘肽 id 17554 有列名，限由圓酵母（Torula yeast）發酵製成者，每日 250 mg，並要標「對穀胱甘肽過敏者、孕婦、哺乳婦女及嬰幼兒應避免食用」。Setria 品牌頁只寫專利發酵，沒有寫圓酵母。US4582801 的菌株是釀酒酵母。商品名 Setria 是 0 筆。添加物「穀胱甘肽」是 0 筆。圓酵母那一筆的 250 mg 不能直接套成這個商品名的上限。",
+        "lookupDate": "2026-12-05",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-05 連線原料詳細頁 id 17554，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-05 06:18。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "穀胱甘肽",
+            "matchedName": "穀胱甘肽",
+            "note": "沒有未確認標記。限制寫明圓酵母。",
+            "restrictionNote": "id 17554：外文名 Glutathione，次分類微生物及其來源製取之原料。每日食用限量 250 mg，限圓酵母發酵製成，並要標過敏者、孕婦、哺乳婦女及嬰幼兒應避免食用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Setria",
+            "matchedName": "",
+            "note": "商品名 0 筆。glutathione 命中的是 id 17554。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "穀胱甘肽",
+            "matchedName": "",
+            "note": "Setria、glutathione 在添加物都是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "穀胱甘肽",
+            "matchedName": "",
+            "note": "更新歷程沒有穀胱甘肽或 Setria 的異動。資料時間戳 2026-12-05 06:18。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",

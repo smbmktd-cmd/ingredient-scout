@@ -1,0 +1,170 @@
+{
+  "id": "florabella",
+  "example": false,
+  "names": {
+    "commonZh": "櫻花萃取物",
+    "commonEn": "cherry blossom extract",
+    "trade": "Florabella（Oryza 2025-05-10 稿寫的美國商標，用來和櫻花萃取粉末對上。日本商品名是 Sakura Extract。規格頁另寫食品級粉末 Sakura Extract-P）",
+    "scientific": "平台櫻花 id 17039 的學名是 Prunus lannesiana，部位花。Oryza 2025-05-10 的中國新食品原料稿寫日本晚櫻 Prunus serrulata var. lannesiana 的花。林鼎開發頁寫關山。三處都留下。不是酸櫻桃 Prunus cerasus，也不是甜櫻桃 Prunus avium。"
+  },
+  "supply": {
+    "supplierName": "Oryza Oil & Fat Chemical（オリザ油化）",
+    "supplierCountry": "日本（菘珊公司頁寫愛知縣。Oryza 產品頁的總機是 +81-586）",
+    "relationship": "taiwan_distributor",
+    "taiwanPartyName": "菘珊企業股份有限公司",
+    "relationshipNote": "2026-12-05 以 Florabella、Sakura Extract、櫻花萃取、櫻花多酚、Oryza、オリザ，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開菘珊的 ORYZA 原料目錄、菘珊公司頁與林鼎的開發頁。目錄把櫻花萃取物列在「ORYZA品牌原料」下，寫淡桃褐色水溶性粉末與兩種多酚，沒有寫獨家。公司頁的「總代理」句子是 ENZAMIN，不是這支。林鼎頁描述櫻花萃取並寫關山，沒有寫代理；品種寫法與 2025 年原廠稿的日本晚櫻不同，都留下。不把林鼎升成代理，也不把 ENZAMIN 的總代理套到櫻花。查核日 2026-12-05。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "櫻花 id 17039 有列名，學名 Prunus lannesiana，部位花，次分類可供直接食用，備註空白，沒有未確認標記。同一學名的葉是另一筆 id 17219，也是可供直接食用，不是這支花的萃取。商品名 Florabella 是 0 筆。添加物「櫻花」是 0 筆。酸櫻桃與甜櫻桃是別的列，沒有併進來。",
+    "lookupDate": "2026-12-05",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "櫻花",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "櫻花；櫻花葉",
+        "restrictionNote": "id 17039：外文名 Cherry blossom flower（Sakura），學名 Prunus lannesiana，部位花，可供直接食用，備註空白。id 17219：部位葉，學名還列了 Cerasus speciosa 與 Prunus jamasakura，備註空白。",
+        "unconfirmedSafety": false,
+        "note": "兩筆都沒有未確認標記。花那一筆對這支萃取。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Florabella",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。Prunus lannesiana 同樣 2 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "櫻花",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Florabella、Prunus lannesiana 在添加物都是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "櫻花",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有櫻花或 Florabella 的異動。資料時間戳 2026-12-05 06:18。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-05 連線原料詳細頁 id 17039，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-05 06:18。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Nutritional Outlook 2026-11-09：Florabella 標準化咖啡醯葡萄糖至少 2%、槲皮素葡萄糖苷至少 0.05%。體外無細胞模式寫 100 mcg/mL 抑制 AGE 15.1%、300 mcg/mL 抑制 42.6%。纖維母細胞寫 10 mcg/mL 減少糖化相關損傷 62%、100 mcg/mL 減少 77%。",
+      "同一篇轉述 20 名 35–59 歲女性、每日 150 mg、8 週。Florabella 組皮膚 AGE 較基線降 6.6%，安慰劑降 2.5% 且不顯著；組間差不顯著。色斑與紅區較基線下降，相對安慰劑也不顯著。",
+      "2018 年 International Journal of Biomedical Science：每日 150 mg Sakura Extract-P、8 週、兩組各 10 人。文中寫 AGE 約降 7% 達顯著，安慰劑約降 3% 不顯著；安慰劑組彈性顯著下降 13%，萃取組沒有顯著下降。Maypro 產品頁把 AGE、彈性與色斑寫成顯著改善，沒有寫組間未達顯著。與論文和 2026 年報導不一致，都留下。"
+    ],
+    "suggestedDosage": "Oryza 規格 PDF 寫 Sakura Extract-P 每日 50–150 mg。2018 年試驗與 Nutritional Outlook 轉述的人體劑量都是每日 150 mg、8 週。",
+    "dosageNote": "50–150 mg 是供應商規格頁的建議區間，150 mg 是那篇試驗的劑量。都不是平台上限。id 17039 沒有寫萃取或每日限量。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US9381223",
+        "url": "https://oryza.co.jp/english/product/sakura-extract/",
+        "note": "Oryza 產品頁列出的美國件，2011-02-10 申請、2016-07-05 核准。頁上摘要是用櫻花或櫻葉萃取抑制 AGE、抑制纖維母細胞凋亡。同頁還列日本 5783784、5792844、5878023，馬來西亞 MY-173496-A，中國 CN102883733。這次沒有另開 USPTO 全文。"
+      }
+    ],
+    "note": "Oryza 2025 年產品目錄另寫泰國專利 117646，主題是抑制 AGE。這次沒有打開泰國專利頁。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effect on Skin Condition by 8-week Ingestion of Standardized Cherry Blossom Flower Extract (Sakura Extract-P)",
+        "url": "https://www.ijbs.org/User/ContentFullText.aspx?StartPage=12&Type=pdf%3Fuid%3Dfeb4aa73s16&VolumeNO=14",
+        "note": "Int J Biomed Sci，2018，14(1):12–19。每日 150 mg、8 週。膠囊含 150 mg Sakura Extract-P，其中萃取物 37.5 mg、咖啡醯葡萄糖 3 mg。Oryza 提供試用品。"
+      }
+    ],
+    "note": "體外 AGE 與纖維母細胞的百分點來自 Nutritional Outlook 2026-11-09 對供應商資料的轉述，以及 Oryza 規格 PDF。證據等級把這兩層和 2018 年人體試驗分開記。Maypro 頁的「顯著」沒有覆寫論文裡組間未達顯著的寫法。"
+  },
+  "evidenceLevels": [
+    "in_vitro",
+    "cell",
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://oryza.co.jp/wp-content/uploads/2024/11/AGE-production-inhibitor.jpg",
+      "localPath": "",
+      "caption": "Oryza 櫻花萃取產品頁列出的 AGE 抑制專利圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Beyond Collagen: Why Beauty Formulas Need Anti-Glycation Support",
+      "url": "https://www.nutritionaloutlook.com/view/beyond-collagen-why-beauty-formulas-need-anti-glycation-support",
+      "publisher": "Nutritional Outlook",
+      "channel": "industry_report",
+      "accessed": "2026-12-05",
+      "whatItContributes": "2026-11-09：2% 與 0.05% 的規格、體外與細胞百分點，以及 150 mg 試驗的組間未達顯著。"
+    },
+    {
+      "title": "Sakura Extract",
+      "url": "https://oryza.co.jp/english/product/sakura-extract/",
+      "publisher": "Oryza Oil & Fat Chemical",
+      "channel": "supplier_site",
+      "accessed": "2026-12-05",
+      "whatItContributes": "專利號碼，含 US9381223 與三件日本專利。"
+    },
+    {
+      "title": "Sakura Extract-P 8-week trial",
+      "url": "https://www.ijbs.org/User/ContentFullText.aspx?StartPage=12&Type=pdf%3Fuid%3Dfeb4aa73s16&VolumeNO=14",
+      "publisher": "International Journal of Biomedical Science",
+      "channel": "paper",
+      "accessed": "2026-12-05",
+      "whatItContributes": "2018 年：150 mg、8 週，AGE 約降 7%，組間彈性比較的寫法。"
+    },
+    {
+      "title": "SAKURA EXTRACT receives China new food ingredient approval",
+      "url": "https://oryza.co.jp/wp-content/uploads/2025/05/e3af3b9f58f20c584f52707557e6f3a9.pdf",
+      "publisher": "Oryza Oil & Fat Chemical",
+      "channel": "supplier_site",
+      "accessed": "2026-12-05",
+      "whatItContributes": "2025-05-10：Florabella 商標，以及日本晚櫻的學名寫法。"
+    },
+    {
+      "title": "菘珊 ORYZA 品牌原料",
+      "url": "https://www.unique-tech.com.tw/product/main.php",
+      "publisher": "菘珊企業",
+      "channel": "other",
+      "accessed": "2026-12-05",
+      "whatItContributes": "台灣目錄有櫻花萃取物，列在 ORYZA 品牌原料下，沒有寫獨家。"
+    },
+    {
+      "title": "林鼎櫻花萃取物",
+      "url": "https://lindin168.com/develop/dull-skin",
+      "publisher": "林鼎生技",
+      "channel": "other",
+      "accessed": "2026-12-05",
+      "whatItContributes": "開發頁寫關山，沒有寫代理。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-05",
+    "notes": "從 Nutritional Outlook 2026-11-09 的抗糖化報導進到 Oryza 產品頁、2018 年試驗與 2025-05-10 的 Florabella 稿，再對菘珊目錄與林鼎開發頁。酸櫻桃沒有併進來。Maypro 頁的「顯著」與論文的組間結果不同，都留下。ENZAMIN 的總代理沒有套到這支。"
+  }
+}

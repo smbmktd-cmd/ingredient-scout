@@ -1,0 +1,138 @@
+{
+  "id": "alphasize",
+  "example": false,
+  "names": {
+    "commonZh": "α-甘油磷酸膽鹼",
+    "commonEn": "alpha-glycerylphosphorylcholine (alpha-GPC)",
+    "trade": "AlphaSize（Chemi Nutra 的商品名。頁上亦寫 A-GPC）",
+    "scientific": "不適用植物學名。2022 年 NDI 通知把化學名寫成 L-alpha-glycerylphosphorylcholine，CAS 28319-77-9。不是磷脂醯膽鹼，也不是重酒石酸膽鹼、氯化膽鹼或胞磷膽鹼。"
+  },
+  "supply": {
+    "supplierName": "Chemi Nutra（美國業務單位。2016 年稿寫母公司是義大利米蘭的 Chemi S.p.A.。Univar 頁寫 Chemi Nutra 是 Italfarmaco 的關係企業）",
+    "supplierCountry": "產品頁的聯絡地址在美國德州 Austin。製造這次讀到的說法包括義大利，Univar 沒有把產地寫成台灣。",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 AlphaSize 的台灣關聯廠商",
+    "relationshipNote": "2026-12-06 以 AlphaSize、Alpha-GPC、A-GPC、甘油磷酸膽鹼、Chemi Nutra、技源，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Chemi 的 AlphaSize 頁、台灣卡爾迪克的 Chemi Nutra 頁，以及香港速動的 AlphaSize 目錄頁。卡爾迪克頁列出的是 SerinAid 磷脂醯絲胺酸 20%、50%、70%，沒有寫 AlphaSize。同一供應商的另一支原料不是這個商品名的代理。香港速動頁把 AlphaSize 放在原料目錄，地址在新界葵涌，不是台灣公司。Univar 的經銷頁沒有點名台灣。發布前再以「AlphaSize 台灣」「Alpha-GPC 台灣 原料」複查，沒有新的產品頁或代理頁點名這個商品名。查核日 2026-12-06。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "原料「Alpha-GPC」「甘油磷酸膽鹼」與商品名 AlphaSize 都是 0 筆。添加物這些詞也是 0 筆。原料「磷脂醯膽鹼」1 筆是未確認安全性、尚不得用於食品，那是另一個化合物。添加物「choline」2 筆是重酒石酸膽鹼與氯化膽鹼，可於各類食品適量使用、限補充營養素，不是 Alpha-GPC。這次沒查到不等於准用或禁用。",
+    "lookupDate": "2026-12-06",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Alpha-GPC",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "甘油磷酸膽鹼、AlphaSize、glycerylphosphorylcholine 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "磷脂醯膽鹼",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "磷脂醯膽鹼",
+        "restrictionNote": "id 16554：部位純化物，備註寫非屬准用之食品添加物或可供食品使用之原料，尚不得用於食品。",
+        "unconfirmedSafety": true,
+        "note": "這是磷脂醯膽鹼，不是 Alpha-GPC。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "choline",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "重酒石酸膽生僉；氯化膽生僉",
+        "restrictionNote": "id 229 外文 Choline Bitartrate、id 230 外文 Choline Chloride。兩筆都寫可於各類食品中視實際需要適量使用，限於補充食品中不足之營養素時使用。中文欄在這份資料寫成「膽生僉」。",
+        "unconfirmedSafety": false,
+        "note": "Alpha-GPC、AlphaSize、甘油磷酸膽鹼在添加物是 0 筆。這兩筆不是 Alpha-GPC。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Alpha-GPC",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 Alpha-GPC 或 AlphaSize 的異動。資料時間戳 2026-12-06 06:19。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-06 連線原料平台與添加物清單，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查無依查詢助手，時間戳 2026-12-06 06:19。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "NutraIngredients 2026-02-06：Chemi Nutra 談 AlphaSize 的液態平台，把 Alpha-GPC 放在認知產品，並寫粉末與膠囊以外的軟膠囊、即飲與軟糖。稿中沒有寫新的人體毫克。",
+      "Chemi 的 AlphaSize 頁：寫支持乙醯膽鹼、記憶、專注與神經肌肉反應，並寫 GRAS 無異議、NDI、USP 專論。頁上有 Purification Patent 的字，沒有號碼，也沒有寫日常毫克。",
+      "2022-10-25 的 NDI 通知把建議用途寫成膳食補充品每日最多 700 mg，不打算給 18 歲以下。同一份文件另寫 2012 年 GRAS（GRN 419）的一般食品情境是每日最多 196 mg。兩個數字都留下。"
+    ],
+    "suggestedDosage": "這次讀到的兩個文件數字不同：NDI 通知寫補充品每日最多 700 mg；同一份文件轉述的 GRN 419 是一般食品每日最多 196 mg。Chemi 現行產品頁沒有另寫一個公克數。",
+    "dosageNote": "700 mg 是那份 NDI 通知裡的補充品上限，196 mg 是文件轉述的 GRAS 一般食品情境。都不是台灣平台上限。平台沒有 Alpha-GPC 的列名。膽鹼鹽的「適量」不能套到這個化合物。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "產品頁寫 Purification Patent，沒有號碼。2016-08-12 的公司稿宣布一項申請，談取代或搭配咖啡因，也沒有給核准號。NDI 通知提到製備見 US 5315023，那是文件裡的製程引用，這次沒有打開那件專利，不把 AlphaSize 填成已核准。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "產品頁寫有臨床資料，2026-02-06 的新聞沒有點名一篇論文。這次沒有打開 AlphaSize 的人體試驗全文，不把一般 Alpha-GPC 文獻算成這個商品名的試驗，也不標臨床。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://cheminutra.com/wp-content/uploads/2019/04/logo.png",
+      "localPath": "",
+      "caption": "Chemi Nutra 的 AlphaSize 產品頁標誌。不是粉末特寫。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "US manufacturing access opens new Alpha-GPC format options",
+      "url": "https://www.nutraingredients.com/Article/2026/02/06/us-manufacturing-access-opens-new-alpha-gpc-format-options-as-cognitive-health-market-matures/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-06",
+      "whatItContributes": "2026-02-06：AlphaSize 液態平台、軟膠囊與即飲，以及 NDI 的公司說法。"
+    },
+    {
+      "title": "AlphaSize",
+      "url": "https://cheminutra.com/ingredients/alphasize/",
+      "publisher": "Chemi Nutra",
+      "channel": "supplier_site",
+      "accessed": "2026-12-06",
+      "whatItContributes": "乙醯膽鹼與神經肌肉的公司說法，以及 Purification Patent 的字樣。沒有毫克。"
+    },
+    {
+      "title": "AlphaSize NDI notification",
+      "url": "https://downloads.regulations.gov/FDA-2022-S-0023-0065/attachment_1.pdf",
+      "publisher": "Chemi Nutra／Regulations.gov",
+      "channel": "other",
+      "accessed": "2026-12-06",
+      "whatItContributes": "2022-10-25：化學名、CAS、補充品每日最多 700 mg，以及 GRN 419 的 196 mg。"
+    },
+    {
+      "title": "台灣卡爾迪克 Chemi Nutra 磷脂醯絲胺酸",
+      "url": "https://www.caldic.com.tw/raw/chemi-nutra-%E7%A3%B7%E8%84%82%E9%86%AF%E7%B5%B2%E6%B0%A8%E9%85%B8/",
+      "publisher": "台灣卡爾迪克",
+      "channel": "other",
+      "accessed": "2026-12-06",
+      "whatItContributes": "台灣頁有 Chemi Nutra 的 SerinAid。沒有 AlphaSize。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-06",
+    "notes": "從 NutraIngredients 2026-02-06 的液態平台稿進到 Chemi 產品頁與 2022 年 NDI 通知，再對卡爾迪克的 SerinAid 頁與香港速動目錄。磷脂醯膽鹼與兩種膽鹼鹽沒有併進來。產品頁只寫有專利字樣，沒有填成核准。"
+  }
+}

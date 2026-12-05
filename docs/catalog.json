@@ -6,6 +6,751 @@
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-06",
+      "example": false,
+      "notes": "正式五筆。主管道：AlphaSize、Vanizem 為新聞；Sepibright、Nuherbs 五味子為展覽；Feiolix 為產業報導。未收未確認安全性項目：麥角硫因（ErgoActive，id 17744）、神經醯胺純化物（Ceramosides，id 16538）、S-腺苷甲硫胺酸（Adonat，id 16558）、阿勃勒果實與葉（CaFi，Cassia fistula，id 16685）、白樺茸（Chagadvance，id 16436）、水飛薊（id 16028）、銀杏葉（id 16029）。草莓葉不是野草莓果實，也不是草莓種子萃取。Alpha-GPC 不是磷脂醯膽鹼，也不是重酒石酸膽鹼或氯化膽鹼。斐濟果不是番石榴。天堂椒不是黑豆蔻，也不是薑。卡爾迪克的 SerinAid 不是 AlphaSize。頂韻與富鉑的 Seppic 自述沒有點名 Sepibright。統園自述 Feiolix 獨家，Anagenix 英文頁沒有點名。若亞方舟的斐濟果粉頁沒有寫 Feiolix。勝昌與順天堂的五味子濃縮製劑不是 Nuherbs。香港速動不是台灣公司。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Vitafoods Europe 2026 的 Sepibright 產品頁進到 Nutrition Insight 同日展場稿、Seppic 產品頁與上市稿，再對頂韻與富鉑的 Seppic 頁。野草莓果實與草莓種子萃取沒有併成這個葉子。98 人試驗尚未看到期刊全文，不標臨床。",
+            "scoutDate": "2026-12-06"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Seppic 產品頁：寫 patent-pending，標準化多酚與鞣花單寧，建議量 300 mg/天，並寫長期記憶、學習與自覺壓力。同頁寫這些句子來自該公司的臨床試驗，主管機關沒有評估。",
+              "Seppic 2026-05-05 上市稿：98 名 60–80 歲、自述有認知困難的男女，每日 300 mg 或安慰劑、12 週。稿中寫 6 週視覺情節記憶錯誤減少 18%、分數增加 11%；60–69 歲在 12 週的語文情節記憶，回憶字數增加 25%、辨識正確率改善 5.5%；6 週自覺壓力下降。",
+              "Nutrition Insight 2026-05-05：產品經理說這項試驗當時尚未發表。NutraIngredients 2026-05-11 引行銷經理，把葉子寫成布列塔尼農民通常丟棄的部位，製程是水萃取。這次沒有打開期刊全文。"
+            ],
+            "dosageNote": "300 mg 是供應商建議，也是該公司描述的試驗劑量，不是平台上限。葉這次沒有列名，果實與種子的列名不能套到葉子。",
+            "suggestedDosage": "Seppic 產品頁與 2026-05-05 上市稿寫每日 300 mg 粉末。試驗描述也是這個劑量、12 週。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "sepibright",
+          "images": [
+            {
+              "caption": "Nutrition Insight 2026-05-05 稿的 Seppic 攤位圖。Seppic 產品頁是動態載入，這次沒有取得原廠產品特寫。",
+              "localPath": "",
+              "source": "other",
+              "url": "https://article-cns.cnsmedia.com/articleimgs/resized_rect_newsimages/900/639135661177085351Seppic_booth.webp"
+            }
+          ],
+          "literature": {
+            "note": "公司描述 98 人、300 mg、12 週的試驗。Nutrition Insight 2026-05-05 寫當時尚未發表。這次沒有打開期刊全文，不標成臨床文獻。產品頁引用的 Foods 2023 與 Molecular Aspects of Medicine 2023 是鞣花單寧與尿石素的一般文獻，不是這個商品名的試驗。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "strawberry leaf extract",
+            "commonZh": "草莓葉萃取物",
+            "scientific": "這次讀到的產品頁、上市稿與 Vitafoods 產品頁都寫草莓葉，沒有寫學名。產地寫法國布列塔尼 Plougastel。不是野草莓果實，也不是草莓種子萃取。",
+            "trade": "Sepibright（Seppic 的商品名。頁上寫 SEPIBRIGHT）"
+          },
+          "patent": {
+            "note": "產品頁與新聞都寫 patent-pending，沒有給號碼。這次沒有打開專利全文，不把申請中填成有核准專利，也不填成無。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-06",
+              "channel": "exhibition",
+              "publisher": "Vitafoods Europe",
+              "title": "SEPIBRIGHT at Vitafoods Europe 2026",
+              "url": "https://visitor.vitafoodsglobal.com/event/vitafoods-europe-2026/product/UHJvZHVjdF8xNDY3ODk4",
+              "whatItContributes": "展會產品頁：草莓葉萃取，認知與健康老化，膠囊與粉末。"
+            },
+            {
+              "accessed": "2026-12-06",
+              "channel": "news",
+              "publisher": "Nutrition Insight",
+              "title": "Vitafoods Europe 2026 live: Seppic enters brain health market with cognitive booster",
+              "url": "https://www.nutritioninsight.com/news/seppic-sepibright-cognition-vitafoods-europe-2026.html",
+              "whatItContributes": "2026-05-05：展場發布，以及試驗當時尚未發表。"
+            },
+            {
+              "accessed": "2026-12-06",
+              "channel": "supplier_site",
+              "publisher": "Seppic",
+              "title": "SEPIBRIGHT",
+              "url": "https://www.seppic.com/product/sepibright",
+              "whatItContributes": "300 mg/天、patent-pending，以及多酚與鞣花單寧。"
+            },
+            {
+              "accessed": "2026-12-06",
+              "channel": "supplier_site",
+              "publisher": "Seppic",
+              "title": "Seppic launches SEPIBRIGHT",
+              "url": "https://www.seppic.com/article/Seppic-launches-SEPIBRIGHT-an-upcycled-strawberry-leaf-nutraceutical-extract-for-cognition-and-healthy-aging",
+              "whatItContributes": "2026-05-05：98 人、300 mg、12 週，以及公司寫的百分比。"
+            },
+            {
+              "accessed": "2026-12-06",
+              "channel": "other",
+              "publisher": "頂韻實業",
+              "title": "關於頂韻",
+              "url": "https://toprhyme.com.tw/about.php",
+              "whatItContributes": "公司自述 2018 年 1 月取得 Seppic 活性成分臺灣區獨家代理權。沒有寫 Sepibright。"
+            },
+            {
+              "accessed": "2026-12-06",
+              "channel": "other",
+              "publisher": "富鉑實業",
+              "title": "富鉑供應商品牌",
+              "url": "https://www.elgin.com.tw/load_page/get_suppliers_page/2",
+              "whatItContributes": "頁上有 FRANCE SEPPIC，句子寫藥品、疫苗與保健食品。沒有寫 Sepibright。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-06 以 Sepibright、SEPIBRIGHT、Seppic、草莓葉、strawberry leaf、Fragaria，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開頂韻關於頁、頂韻品牌頁與富鉑供應商頁。頂韻關於頁自述 2018 年 1 月取得 Seppic 活性成分臺灣區獨家代理權。品牌頁對 SEPPIC 的說明是美白、除皺、保濕與積雪草，沒有寫 Sepibright。富鉑頁把 FRANCE SEPPIC 寫成鑽研藥品活性成分與賦型劑，擅長藥品、疫苗、保健食品，也沒有寫 Sepibright。Seppic 據點頁沒有台灣辦公室。兩家自述並存，這次沒有升格成 Sepibright 的原廠獨家代理。北歐經銷 Alsiano 的頁在丹麥，不是台灣。發布前再以「Sepibright 台灣」「Seppic 草莓葉 代理」複查，沒有新的產品頁點名這個商品名。查核日 2026-12-06。",
+            "supplierCountry": "法國（總部頁寫 La Garenne-Colombes。原料與製造這次讀到的說法是法國，葉來自布列塔尼 Plougastel）",
+            "supplierName": "Seppic",
+            "taiwanPartyName": "頂韻實業、富鉑實業（兩家都自述與 Seppic 有關，頁上沒有 Sepibright）"
+          },
+          "tfda": {
+            "evidenceNotes": "「草莓葉」與商品名 Sepibright 在原料分頁是 0 筆。關鍵字「草莓」3 筆都不是葉：野草莓果實可供直接食用，草莓種子萃取要標孩童過敏與葡萄柚汁用藥警語，另一筆是奇異果種子萃取的警語提到草莓種子。添加物這些詞是 0 筆。葉沒有被列成未確認安全性。",
+            "lookupDate": "2026-12-06",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-06 連線原料平台與添加物清單，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。筆數依查詢助手，時間戳 2026-12-06 06:19。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "草莓葉",
+                "matchedName": "",
+                "note": "Sepibright、SEPIBRIGHT 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "草莓",
+                "matchedName": "野草莓；蛇菓；森林草莓；奇異果種子萃取物；草莓種子萃取物",
+                "note": "三筆都不是葉。Fragaria 同樣是這 3 筆。",
+                "restrictionNote": "id 17133：部位果實，學名 Fragaria vesca，可供直接食用，備註空白。id 17364：部位種子，學名 Fragaria x ananassa Duch，須標示「本產品可能引起孩童過敏」及「不能飲用葡萄柚原汁之用藥者應特別注意」。id 17363 是奇異果種子，警語正文提到草莓種子萃取物。",
+                "resultCount": 3,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "草莓",
+                "matchedName": "",
+                "note": "草莓葉、Sepibright、Fragaria 在添加物都是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "草莓葉",
+                "matchedName": "",
+                "note": "更新歷程沒有草莓葉或 Sepibright 的異動。資料時間戳 2026-12-06 06:19。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2026-02-06 的液態平台稿進到 Chemi 產品頁與 2022 年 NDI 通知，再對卡爾迪克的 SerinAid 頁與香港速動目錄。磷脂醯膽鹼與兩種膽鹼鹽沒有併進來。產品頁只寫有專利字樣，沒有填成核准。",
+            "scoutDate": "2026-12-06"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "NutraIngredients 2026-02-06：Chemi Nutra 談 AlphaSize 的液態平台，把 Alpha-GPC 放在認知產品，並寫粉末與膠囊以外的軟膠囊、即飲與軟糖。稿中沒有寫新的人體毫克。",
+              "Chemi 的 AlphaSize 頁：寫支持乙醯膽鹼、記憶、專注與神經肌肉反應，並寫 GRAS 無異議、NDI、USP 專論。頁上有 Purification Patent 的字，沒有號碼，也沒有寫日常毫克。",
+              "2022-10-25 的 NDI 通知把建議用途寫成膳食補充品每日最多 700 mg，不打算給 18 歲以下。同一份文件另寫 2012 年 GRAS（GRN 419）的一般食品情境是每日最多 196 mg。兩個數字都留下。"
+            ],
+            "dosageNote": "700 mg 是那份 NDI 通知裡的補充品上限，196 mg 是文件轉述的 GRAS 一般食品情境。都不是台灣平台上限。平台沒有 Alpha-GPC 的列名。膽鹼鹽的「適量」不能套到這個化合物。",
+            "suggestedDosage": "這次讀到的兩個文件數字不同：NDI 通知寫補充品每日最多 700 mg；同一份文件轉述的 GRN 419 是一般食品每日最多 196 mg。Chemi 現行產品頁沒有另寫一個公克數。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "alphasize",
+          "images": [
+            {
+              "caption": "Chemi Nutra 的 AlphaSize 產品頁標誌。不是粉末特寫。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://cheminutra.com/wp-content/uploads/2019/04/logo.png"
+            }
+          ],
+          "literature": {
+            "note": "產品頁寫有臨床資料，2026-02-06 的新聞沒有點名一篇論文。這次沒有打開 AlphaSize 的人體試驗全文，不把一般 Alpha-GPC 文獻算成這個商品名的試驗，也不標臨床。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "alpha-glycerylphosphorylcholine (alpha-GPC)",
+            "commonZh": "α-甘油磷酸膽鹼",
+            "scientific": "不適用植物學名。2022 年 NDI 通知把化學名寫成 L-alpha-glycerylphosphorylcholine，CAS 28319-77-9。不是磷脂醯膽鹼，也不是重酒石酸膽鹼、氯化膽鹼或胞磷膽鹼。",
+            "trade": "AlphaSize（Chemi Nutra 的商品名。頁上亦寫 A-GPC）"
+          },
+          "patent": {
+            "note": "產品頁寫 Purification Patent，沒有號碼。2016-08-12 的公司稿宣布一項申請，談取代或搭配咖啡因，也沒有給核准號。NDI 通知提到製備見 US 5315023，那是文件裡的製程引用，這次沒有打開那件專利，不把 AlphaSize 填成已核准。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-06",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "US manufacturing access opens new Alpha-GPC format options",
+              "url": "https://www.nutraingredients.com/Article/2026/02/06/us-manufacturing-access-opens-new-alpha-gpc-format-options-as-cognitive-health-market-matures/",
+              "whatItContributes": "2026-02-06：AlphaSize 液態平台、軟膠囊與即飲，以及 NDI 的公司說法。"
+            },
+            {
+              "accessed": "2026-12-06",
+              "channel": "supplier_site",
+              "publisher": "Chemi Nutra",
+              "title": "AlphaSize",
+              "url": "https://cheminutra.com/ingredients/alphasize/",
+              "whatItContributes": "乙醯膽鹼與神經肌肉的公司說法，以及 Purification Patent 的字樣。沒有毫克。"
+            },
+            {
+              "accessed": "2026-12-06",
+              "channel": "other",
+              "publisher": "Chemi Nutra／Regulations.gov",
+              "title": "AlphaSize NDI notification",
+              "url": "https://downloads.regulations.gov/FDA-2022-S-0023-0065/attachment_1.pdf",
+              "whatItContributes": "2022-10-25：化學名、CAS、補充品每日最多 700 mg，以及 GRN 419 的 196 mg。"
+            },
+            {
+              "accessed": "2026-12-06",
+              "channel": "other",
+              "publisher": "台灣卡爾迪克",
+              "title": "台灣卡爾迪克 Chemi Nutra 磷脂醯絲胺酸",
+              "url": "https://www.caldic.com.tw/raw/chemi-nutra-%E7%A3%B7%E8%84%82%E9%86%AF%E7%B5%B2%E6%B0%A8%E9%85%B8/",
+              "whatItContributes": "台灣頁有 Chemi Nutra 的 SerinAid。沒有 AlphaSize。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-06 以 AlphaSize、Alpha-GPC、A-GPC、甘油磷酸膽鹼、Chemi Nutra、技源，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Chemi 的 AlphaSize 頁、台灣卡爾迪克的 Chemi Nutra 頁，以及香港速動的 AlphaSize 目錄頁。卡爾迪克頁列出的是 SerinAid 磷脂醯絲胺酸 20%、50%、70%，沒有寫 AlphaSize。同一供應商的另一支原料不是這個商品名的代理。香港速動頁把 AlphaSize 放在原料目錄，地址在新界葵涌，不是台灣公司。Univar 的經銷頁沒有點名台灣。發布前再以「AlphaSize 台灣」「Alpha-GPC 台灣 原料」複查，沒有新的產品頁或代理頁點名這個商品名。查核日 2026-12-06。",
+            "supplierCountry": "產品頁的聯絡地址在美國德州 Austin。製造這次讀到的說法包括義大利，Univar 沒有把產地寫成台灣。",
+            "supplierName": "Chemi Nutra（美國業務單位。2016 年稿寫母公司是義大利米蘭的 Chemi S.p.A.。Univar 頁寫 Chemi Nutra 是 Italfarmaco 的關係企業）",
+            "taiwanPartyName": "本次查無 AlphaSize 的台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "原料「Alpha-GPC」「甘油磷酸膽鹼」與商品名 AlphaSize 都是 0 筆。添加物這些詞也是 0 筆。原料「磷脂醯膽鹼」1 筆是未確認安全性、尚不得用於食品，那是另一個化合物。添加物「choline」2 筆是重酒石酸膽鹼與氯化膽鹼，可於各類食品適量使用、限補充營養素，不是 Alpha-GPC。這次沒查到不等於准用或禁用。",
+            "lookupDate": "2026-12-06",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-06 連線原料平台與添加物清單，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查無依查詢助手，時間戳 2026-12-06 06:19。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Alpha-GPC",
+                "matchedName": "",
+                "note": "甘油磷酸膽鹼、AlphaSize、glycerylphosphorylcholine 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "磷脂醯膽鹼",
+                "matchedName": "磷脂醯膽鹼",
+                "note": "這是磷脂醯膽鹼，不是 Alpha-GPC。",
+                "restrictionNote": "id 16554：部位純化物，備註寫非屬准用之食品添加物或可供食品使用之原料，尚不得用於食品。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "choline",
+                "matchedName": "重酒石酸膽生僉；氯化膽生僉",
+                "note": "Alpha-GPC、AlphaSize、甘油磷酸膽鹼在添加物是 0 筆。這兩筆不是 Alpha-GPC。",
+                "restrictionNote": "id 229 外文 Choline Bitartrate、id 230 外文 Choline Chloride。兩筆都寫可於各類食品中視實際需要適量使用，限於補充食品中不足之營養素時使用。中文欄在這份資料寫成「膽生僉」。",
+                "resultCount": 2,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Alpha-GPC",
+                "matchedName": "",
+                "note": "更新歷程沒有 Alpha-GPC 或 AlphaSize 的異動。資料時間戳 2026-12-06 06:19。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 WholeFoods Magazine 2025-09-26 的原料綜述進到 Feiolix 科學頁、2026 年 FERDINAND 論文與 US10149880B2，再對統園、生動力與若亞方舟。番石榴葉不是這個果實。論文的體重與空腹血糖結果沒有改成供應商頁的說法。",
+            "scoutDate": "2026-12-06"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "WholeFoods Magazine 2025-09-26 引 AIDP 的 Zak Benmerzouga：全果、非基改紐西蘭斐濟果粉，並寫離層酸、發炎、記憶、能量，以及 300 mg 與 2,300 mg 的公司說法。同段把離層酸寫成降低 HbA1c 的效果可與 metformin 相比。這是產業報導裡的轉述，不是這次讀到的論文結論。",
+              "Diabetes, Obesity & Metabolism 2026：FERDINAND，97 名過重或肥胖且屬於糖尿病前期的成人，每日 1,150 mg Feiolix 或安慰劑、6 個月，同時有 2 個月低能量飲食。意圖治療分析裡，體重組間交互 p=0.74，空腹血糖 p=0.09；收縮壓的組間交互 p=0.01，第 4 與第 6 個月 Feiolix 較低。論文寫 Anagenix 沒有參與設計、收集、分析或撰稿。",
+              "Feiolix 科學頁還描述 12 週、39 人、300 mg 與 1,150 mg 的試驗，以及 150 mg 萃取約當 2,300 mg 果粉。那些敘述這次沒有對到另一篇已刊出的期刊全文。供應商頁把空腹血糖寫得比 2026 年論文的組間結果更明確，兩處都留下。"
+            ],
+            "dosageNote": "1,150 mg 是 2026 年論文的每日劑量。300 mg 與 2,300 mg 是供應商與 WholeFoods 轉述的其他劑量。都不是平台上限。id 17060 沒有寫每日限量。",
+            "suggestedDosage": "已刊出的 FERDINAND 用每日 1,150 mg。供應商科學頁另外描述 300 mg 與 1,150 mg，以及約 2,300 mg 果粉的萃取試驗。Anagenix 產品頁沒有另寫一個日常公克數。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "feiolix",
+          "images": [
+            {
+              "caption": "Feiolix 科學頁的標誌。不是果粉特寫。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://feiolix.com/wp-content/uploads/2026/04/Feiolix-logo-white-600x192.png"
+            }
+          ],
+          "literature": {
+            "note": "供應商寫另有同儕論文。這次只打開這一篇期刊全文的摘要與方法段，不把科學頁上的 12 週試驗另算成已刊出文獻。",
+            "refs": [
+              {
+                "note": "Diabetes, Obesity & Metabolism，2026-09-01。DOI 10.1111/dom.71270。粉末寫 Feiolix、Anagenix Ltd.。登錄 ACTRN12622000210774。97 人，每日 1,150 mg。",
+                "title": "Evaluating Whole Fruit Feijoa Powder for Type 2 Diabetes Risk Prevention",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13646332/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "feijoa whole-fruit powder (pineapple guava)",
+            "commonZh": "斐濟果全果粉（鳳梨番石榴）",
+            "scientific": "Acca sellowiana，亦寫 Feijoa sellowiana。部位是果實，論文寫含果皮的凍乾粉。不是番石榴 Psidium guajava。",
+            "trade": "Feiolix（Anagenix 的商品名。頁上寫 Feiolix）"
+          },
+          "patent": {
+            "note": "打開的是美國同族，不是 Anagenix 名下的新申請。白皮書的 WO 號與這件美國專利是同一 PCT 家族。",
+            "refs": [
+              {
+                "note": "2018-12-11 核准。著錄申請人是 Callaghan Innovation 與 Southwest Scientific Editing & Consulting，發明人 Lai Yeap Foo、Ronald Ross Watson。權利要求寫斐濟果萃取用於高血糖。實施例有 150 mg 萃取、12 週。Anagenix 白皮書把同族 WO2013/186680A1 寫成 Feiolix 專利。申請人與商品名的對應，兩處不一致，都留下。",
+                "title": "US10149880B2 Feijoa fruit extract",
+                "url": "https://patents.google.com/patent/US10149880B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-06",
+              "channel": "industry_report",
+              "publisher": "WholeFoods Magazine",
+              "title": "Raw Materials Update: 50+ to Know Now",
+              "url": "https://www.wholefoodsmagazine.com/articles/17726-raw-materials-update-50-to-know-now",
+              "whatItContributes": "2025-09-26：AIDP 主管談 Feiolix、300 mg 與 2,300 mg。"
+            },
+            {
+              "accessed": "2026-12-06",
+              "channel": "supplier_site",
+              "publisher": "Feiolix／Anagenix",
+              "title": "The Science Behind Feiolix",
+              "url": "https://feiolix.com/the-science-behind-feiolix/",
+              "whatItContributes": "全果凍乾粉、Anagenix 奧克蘭地址，以及供應商對各試驗的描述。"
+            },
+            {
+              "accessed": "2026-12-06",
+              "channel": "paper",
+              "publisher": "Diabetes, Obesity & Metabolism",
+              "title": "Evaluating Whole Fruit Feijoa Powder for Type 2 Diabetes Risk Prevention",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13646332/",
+              "whatItContributes": "2026 年：1,150 mg、97 人，體重與空腹血糖沒有組間顯著差，收縮壓較低。"
+            },
+            {
+              "accessed": "2026-12-06",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US10149880B2 Feijoa fruit extract",
+              "url": "https://patents.google.com/patent/US10149880B2/en",
+              "whatItContributes": "斐濟果萃取與高血糖的權利要求。申請人不是 Anagenix。"
+            },
+            {
+              "accessed": "2026-12-06",
+              "channel": "other",
+              "publisher": "統園企業",
+              "title": "統園 Feiolix 斐濟果粉",
+              "url": "https://www.tyig.com.tw/web/product/product_in.jsp?dm_no=DM1585834353649&lang=tw&pdid=PD1745994528025&sub_no=DM1713921955294",
+              "whatItContributes": "該公司自述獨家代理 Anagenix 的 Feiolix。沒有寫毫克。"
+            },
+            {
+              "accessed": "2026-12-06",
+              "channel": "other",
+              "publisher": "生動力 VITAMOVE",
+              "title": "生動力雙纖維 EX",
+              "url": "https://www.vitamove.com.tw/products/fiber-supplement",
+              "whatItContributes": "台灣成品標題寫採用 Feiolix。沒有寫每包的 Feiolix 毫克。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-06 以 Feiolix、Anagenix、斐濟果、鳳梨番石榴、feijoa，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開統園的 Feiolix 頁、生動力的雙纖維 EX 頁、若亞方舟的斐濟果粉 NZ 頁，以及 Anagenix 英文頁。統園頁寫「Feiolix 斐濟果粉是由統園企業獨家代理之品牌原料」，並點名 Anagenix Ltd.。這是該公司自述，Anagenix 這次讀到的英文頁與 Denk 的德國經銷頁沒有點名統園，不升格成原廠證實的獨家。生動力標題寫「紐西蘭專利 Feiolix 斐濟果萃取物」，是成品採用；頁上沒有寫每包幾毫克。若亞方舟賣的是「斐濟果粉 NZ」，成分欄只寫斐濟果，沒有寫 Feiolix 或 Anagenix。同果實的粉不等於這個商品名的代理。WholeFoods 2025-09-26 的引言放在 AIDP 的 branded ingredients 主管名下；這次沒有打開一份寫明 AIDP 是經銷的原廠名單。查核日 2026-12-06。",
+            "supplierCountry": "紐西蘭（奧克蘭 Parnell。論文與官網都這樣寫）",
+            "supplierName": "Anagenix Ltd.",
+            "taiwanPartyName": "統園企業股份有限公司（該公司產品頁自述獨家代理）。生動力 VITAMOVE 的成品頁寫採用 Feiolix。"
+          },
+          "tfda": {
+            "evidenceNotes": "「斐濟果」1 筆，id 17060，中文亦寫鳳梨番石榴，學名 Acca sellowiana、Feijoa sellowiana，部位果實，次分類可供直接食用，備註空白，沒有未確認標記。商品名 Feiolix 是 0 筆。添加物「斐濟果」「Feiolix」是 0 筆。列名沒有寫每日毫克上限。",
+            "lookupDate": "2026-12-06",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-06 連線原料詳細頁 id 17060，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-06 06:19。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "斐濟果",
+                "matchedName": "斐濟果；鳳梨番石榴",
+                "note": "feijoa、鳳梨番石榴、pineapple-guava 都是這 1 筆。Feiolix 是 0 筆。",
+                "restrictionNote": "id 17060：部位果實，外文 pineapple-guava，學名 Acca sellowiana, Feijoa sellowiana，可供直接食用，備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "斐濟果",
+                "matchedName": "",
+                "note": "Feiolix、feijoa 在添加物都是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "斐濟果",
+                "matchedName": "",
+                "note": "更新歷程沒有斐濟果或 Feiolix 的異動。資料時間戳 2026-12-06 06:19。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2024-07-22 的上市稿進到 PLT 產品頁、2025 年 Pharmaceuticals 論文與 Nektium 夥伴頁。黑豆蔻與薑沒有併進來。專利徽章沒有號碼，維持未知。",
+            "scoutDate": "2026-12-06"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "NutraIngredients 2024-07-22：PLT 把 Vanizem 寫成降低壓力、情緒與睡眠，標準化總香草素類 10%、其中 6-paradol 1.5%，並預告當時尚未發表的 30 人、100–150 mg、三天試驗。",
+              "PLT 產品頁：寫 100–150 mg/天，48–72 小時，並寫 anandamide。同頁徽章寫 PATENTED，製造段又寫微膠囊是 patent-pending。兩種寫法都留下。",
+              "Pharmaceuticals 2025：作者含 Nektium。萃取標準化總香草素類 10%（主要是 6-gingerol、6-shogaol、6-paradol）。50、100 或 150 mg，三天；納入 37 人、完成 30 人，40–50 歲。文中寫 48 小時後焦慮、壓力相關緊繃、情緒與睡眠有改善，並寫體外試驗抑制 FAAH、作用在 TRPV1、CB2 與 5-HT1A。標題沒有 Vanizem。"
+            ],
+            "dosageNote": "100–150 mg 是供應商現在寫的區間。50 mg 出現在論文，不在 PLT 頁的建議句裡。都不是平台上限。id 17727 沒有寫每日限量。",
+            "suggestedDosage": "PLT 頁與 2024 年新聞寫 100–150 mg/天。2025 年論文的三組是 50、100 與 150 mg，各三天。"
+          },
+          "evidenceLevels": [
+            "in_vitro",
+            "clinical"
+          ],
+          "example": false,
+          "id": "vanizem",
+          "images": [
+            {
+              "caption": "PLT 的 Vanizem 產品頁分享圖。檔名是 iStock，不是粉末特寫。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.plthealth.com/hubfs/PLT%20Health/Product%20Images/Vanizem/iStock-1266167947.jpg"
+            }
+          ],
+          "literature": {
+            "note": "同一篇含受體與 FAAH 的體外試驗，所以證據等級同時有體外與臨床。引言引用的嚙齒動物論文這次沒有打開，不另標動物。",
+            "refs": [
+              {
+                "note": "Pharmaceuticals，2025-02-19。作者含 Nektium Pharma。完成 30 人，50／100／150 mg，三天。ClinicalTrials.gov NCT06463145 的介入名稱是 Vanizem。論文標題沒有商品名。",
+                "title": "Aframomum melegueta Seed Extract’s Effects on Anxiety, Stress, Mood, and Sleep",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/40006090/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "grains of paradise seed extract",
+            "commonZh": "天堂椒種子萃取",
+            "scientific": "Aframomum melegueta。部位是種子。薑科，不是薑 Zingiber officinale，也不是已收錄的黑豆蔻 Amomum subulatum。",
+            "trade": "Vanizem（Nektium 製造、PLT Health Solutions 在北美銷售的商品名）"
+          },
+          "patent": {
+            "note": "PLT 頁同時寫 PATENTED 與 patent-pending 的微膠囊，沒有給號碼。這次沒有打開一件寫明 Vanizem 或這個萃取的專利全文，不把徽章填成有核准專利，也不填成無。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-06",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "PLT adds Vanizem to cognitive health portfolio",
+              "url": "https://www.nutraingredients.com/Article/2024/07/22/PLT-adds-Vanizem-to-cognitive-health-portfolio/",
+              "whatItContributes": "2024-07-22：Nektium 製造、PLT 北美獨家，10% 香草素類與 100–150 mg。"
+            },
+            {
+              "accessed": "2026-12-06",
+              "channel": "supplier_site",
+              "publisher": "PLT Health Solutions",
+              "title": "Vanizem",
+              "url": "https://www.plthealth.com/product-catalog/vanizem",
+              "whatItContributes": "100–150 mg、48–72 小時，以及 PATENTED 與 patent-pending 並存。"
+            },
+            {
+              "accessed": "2026-12-06",
+              "channel": "paper",
+              "publisher": "Pharmaceuticals",
+              "title": "Aframomum melegueta seed extract pilot trial",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40006090/",
+              "whatItContributes": "2025 年：30 人完成、50–150 mg、三天，以及 FAAH 與受體試驗。"
+            },
+            {
+              "accessed": "2026-12-06",
+              "channel": "supplier_site",
+              "publisher": "Nektium",
+              "title": "Nektium market focus",
+              "url": "https://nektium.com/market-focus/",
+              "whatItContributes": "亞洲夥伴寫到韓國、日本與印度。沒有台灣。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-06 以 Vanizem、天堂椒、grains of paradise、Aframomum melegueta、Nektium、PLT Health，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 PLT 的 Vanizem 頁、Nektium 的市場夥伴頁與 2024-07-22 的 NutraIngredients 稿。Nektium 夥伴頁寫的亞洲合作是韓國 Jupiter、Ju Yeong，日本 Ryusendo、Ask Intercity，以及印度 GCV Life，沒有台灣。PLT 稿把北美獨家寫給自己，沒有點名台灣公司。發布前再以「Vanizem 台灣」「天堂椒 萃取 代理」複查，沒有新的產品頁或代理頁。查核日 2026-12-06。",
+            "supplierCountry": "西班牙（Nektium 在拉斯帕爾馬斯。PLT 稿的公司地址在美國紐澤西 Morristown）",
+            "supplierName": "Nektium Pharma（製造）。PLT Health Solutions 的 2024-07-22 稿寫自己是北美獨家銷售與行銷夥伴。",
+            "taiwanPartyName": "本次查無 Vanizem 的台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "「天堂椒」1 筆，id 17727，外文 melegueta pepper，學名 Aframomum melegueta，部位種子，次分類可供直接食用，備註空白，沒有未確認標記。商品名 Vanizem 是 0 筆。添加物「天堂椒」「Aframomum」是 0 筆。這不是黑豆蔻，也不是薑。列名沒有寫每日毫克上限。",
+            "lookupDate": "2026-12-06",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-06 連線原料詳細頁 id 17727，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-06 06:19。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "天堂椒",
+                "matchedName": "天堂椒",
+                "note": "melegueta、Aframomum 都是這 1 筆。Vanizem 是 0 筆。",
+                "restrictionNote": "id 17727：部位種子，外文 melegueta pepper，學名 Aframomum melegueta，可供直接食用，備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "天堂椒",
+                "matchedName": "",
+                "note": "Vanizem、Aframomum、melegueta 在添加物都是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "天堂椒",
+                "matchedName": "",
+                "note": "更新歷程沒有天堂椒或 Vanizem 的異動。資料時間戳 2026-12-06 06:19。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Nutraceuticals World 2025-10-16 的 SupplySide 預告進到 2025-08-06 認證稿、Nuherbs 商品頁與 FairWild 頁，再對勝昌與順天堂的許可證。華中五味子列在同一筆平台資料，但 FairWild 寫的是北五味子。藥典的 1.5–7.5 g 沒有寫成食品建議。",
+            "scoutDate": "2026-12-06"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Nutraceuticals World 2025-08-06：Nuherbs 宣布北五味子取得 FairWild，並寫果實在中醫裡被當作補養用的 tonic。這是認證新聞，不是一項新的人體試驗。",
+              "Nutraceuticals World 2025-10-16：SupplySide 攤位預告展出 FairWild 五味子的乾燥品、粉末與液態萃取，並寫 2026 年產季另有有機認證。沒有寫毫克。",
+              "臺灣中藥典第五版北五味子條寫功能為斂肺止咳、補腎澀精、止瀉、寧心安神、益氣生津、斂汗，用法與用量 1.5–7.5 g。那是藥材條文，不是 Nuherbs 的食品建議，也不是這次 FairWild 批次的試驗。"
+            ],
+            "dosageNote": "1.5–7.5 g 是藥典的藥材用量，不是平台上限，也不是 Nuherbs 建議的食品劑量。id 16805 沒有寫每日限量。食品用途這次讀到的次分類是茶包、膳食調理包或萃取後作為原料。",
+            "suggestedDosage": "Nuherbs 商品頁、FairWild 頁與兩則 Nutraceuticals World 稿都沒有寫食品用的每日毫克。臺灣中藥典第五版對北五味子寫 1.5–7.5 g，對象是藥材。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "nuherbs-schisandra",
+          "images": [
+            {
+              "caption": "Nuherbs 有機五味子商品頁的分類預設圖。不是果實特寫。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://d2e41pmcinvldp.cloudfront.net/spree/taxons/default_product_images/000/000/155/normal/smallproducts-organics1.jpg?1556100555"
+            }
+          ],
+          "literature": {
+            "note": "認證新聞與商品頁沒有點名一篇使用這批 FairWild 果實的人體試驗。一般五味子論文不拿來標這個供貨的臨床證據。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "northern schisandra fruit",
+            "commonZh": "北五味子果實",
+            "scientific": "Schisandra chinensis。FairWild 與 Nuherbs 寫的是果實，習稱北五味子。平台同一筆也列了 Schisandra sphenanthera，那是華中五味子，不是這次的貨。",
+            "trade": "無獨立商品名。Nuherbs 以 FairWild 認證的北五味子果實供貨，商品頁標題是 You Ji Wu Wei Zi（有機五味子），不是另一個萃取品牌名。"
+          },
+          "patent": {
+            "note": "FairWild 是野生採集認證，不是專利。這次沒有另做 Nuherbs 五味子的專利檢索，不填成無。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-06",
+              "channel": "exhibition",
+              "publisher": "Nutraceuticals World",
+              "title": "Nuherbs to Showcase FairWild Certified Schisandra",
+              "url": "https://www.nutraceuticalsworld.com/live_from_shows/nuherbs-to-showcase-fairwild-certified-schisandra/",
+              "whatItContributes": "2025-10-16：SupplySide 攤位 7301，乾燥、粉末與液態萃取，以及 2026 年有機。"
+            },
+            {
+              "accessed": "2026-12-06",
+              "channel": "news",
+              "publisher": "Nutraceuticals World",
+              "title": "Nuherbs Celebrates 45th Anniversary with Schisandra FairWild Certification",
+              "url": "https://www.nutraceuticalsworld.com/breaking-news/nuherbs-celebrates-45th-anniversary-with-schisandra-fairwild-certification/",
+              "whatItContributes": "2025-08-06：FairWild 涵蓋乾燥品與萃取，產地敘述是中國北方。"
+            },
+            {
+              "accessed": "2026-12-06",
+              "channel": "supplier_site",
+              "publisher": "Nuherbs",
+              "title": "You Ji Wu Wei Zi",
+              "url": "https://nuherbs.com/products/100-organic-schisandra-fruit",
+              "whatItContributes": "有機五味子果實，學名 Schisandra chinensis。沒有毫克。"
+            },
+            {
+              "accessed": "2026-12-06",
+              "channel": "other",
+              "publisher": "FairWild Foundation",
+              "title": "Nuherbs on FairWild",
+              "url": "https://www.fairwild.org/all-fairwild-participants/nuherbs",
+              "whatItContributes": "認證物種是 Northern Schisandra，學名 Schisandra chinensis，部位果實。"
+            },
+            {
+              "accessed": "2026-12-06",
+              "channel": "other",
+              "publisher": "衛生福利部",
+              "title": "勝昌五味子濃縮散許可證",
+              "url": "https://service.mohw.gov.tw/DOCMAP/CusSite/TCMLResultDetail.aspx?LICENUM=016569&LICEWORDID=01",
+              "whatItContributes": "衛署藥製 016569，調劑專用。每公克含五味子 2.14 g 製成浸膏。不是 Nuherbs。"
+            },
+            {
+              "accessed": "2026-12-06",
+              "channel": "other",
+              "publisher": "衛生福利部",
+              "title": "順天堂五味子濃縮顆粒許可證",
+              "url": "https://service.mohw.gov.tw/DOCMAP/CusSite/TCMLResultDetail.aspx?LICENUM=046923&LICEWORDID=01",
+              "whatItContributes": "衛署藥製 046923，調劑專用。處方含五味子。不是 Nuherbs。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-06 以 Nuherbs、FairWild、五味子、北五味子、Schisandra chinensis、You Ji Wu Wei Zi，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Nuherbs 商品頁、FairWild 參與者頁、勝昌許可證頁與順天堂許可證頁。沒有看到 Nuherbs 或 FairWild 五味子的台灣代理頁。勝昌「五味子濃縮散」衛署藥製 016569、順天堂「五味子濃縮顆粒」衛署藥製 046923，都是調劑專用藥品，處方寫五味子。同植物的藥品製劑不是這個供貨的原料代理。發布前再以「Nuherbs 台灣」「FairWild 五味子 代理」複查，沒有新的代理頁。查核日 2026-12-06。",
+            "supplierCountry": "美國（FairWild 參與者頁寫美國。認證果實的供應者頁寫中國吉林）",
+            "supplierName": "Nuherbs",
+            "taiwanPartyName": "勝昌製藥廠、順天堂藥廠（藥品濃縮製劑採用五味子，不是 Nuherbs 的代理）"
+          },
+          "tfda": {
+            "evidenceNotes": "「五味子」1 筆，id 16805，學名同時寫 Schisandra chinensis 與 Schisandra sphenanthera，部位果實，次分類供茶包、膳食調理包或萃取後作為原料，備註空白，沒有未確認標記。Nuherbs 這次寫的是北五味子果實。商品名沒有獨立品牌可查，FairWild 是 0 筆。添加物「五味子」是 0 筆。列名沒有寫每日毫克上限。",
+            "lookupDate": "2026-12-06",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-06 連線原料詳細頁 id 16805，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-06 06:19。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "五味子",
+                "matchedName": "五味子",
+                "note": "Schisandra 同樣是這 1 筆。FairWild、Nuherbs 是 0 筆。",
+                "restrictionNote": "id 16805：部位果實，外文 Fructus Schisandrae，學名 Schisandra chinensis（Turcz.）Baillon 與 Schisandra sphenanthera Rehd.et Wils.，供茶包、膳食調理包或萃取後作為原料，備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "五味子",
+                "matchedName": "",
+                "note": "Schisandra、FairWild 在添加物都是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "五味子",
+                "matchedName": "",
+                "note": "更新歷程沒有五味子或 Nuherbs 的異動。資料時間戳 2026-12-06 06:19。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-06 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-05",
       "example": false,
       "notes": "正式五筆。主管道：Morimin、CordycepsPrime 為新聞；Setria 為展覽；Florabella、enfinity 為產業報導。未收未確認安全性項目：假馬齒莧（BacoMind，Bacopa monnieri，id 16074）、絨毛戴星草（TestFactor 含的 Sphaeranthus indicus，id 16344）、周氏扁藻（TetraSOD，Tetraselmis chuii，id 16430）、香青蘭（DracoBelle Nu，id 16136）、東革阿里（LJ100，Eurycoma longifolia，id 16155）。辣木莖不是 Morimin 的葉。圓酵母穀胱甘肽不是 Setria 這次讀到的釀酒酵母製程。咖啡因不是副黃嘌呤。蛹蟲草不是 CordycepsPrime。中華被毛孢不是頁上寫的 Paecilomyces hepiali。酸櫻桃與甜櫻桃不是櫻花。和司特的辣木葉萃取沒有寫 Morimin。恒宜的 myHMB 不是 enfinity。林鼎頁的關山不是 2025 年原廠稿的日本晚櫻。",
@@ -28795,6 +29540,144 @@
     },
     {
       "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2026-02-06 的液態平台稿進到 Chemi 產品頁與 2022 年 NDI 通知，再對卡爾迪克的 SerinAid 頁與香港速動目錄。磷脂醯膽鹼與兩種膽鹼鹽沒有併進來。產品頁只寫有專利字樣，沒有填成核准。",
+        "scoutDate": "2026-12-06"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "NutraIngredients 2026-02-06：Chemi Nutra 談 AlphaSize 的液態平台，把 Alpha-GPC 放在認知產品，並寫粉末與膠囊以外的軟膠囊、即飲與軟糖。稿中沒有寫新的人體毫克。",
+          "Chemi 的 AlphaSize 頁：寫支持乙醯膽鹼、記憶、專注與神經肌肉反應，並寫 GRAS 無異議、NDI、USP 專論。頁上有 Purification Patent 的字，沒有號碼，也沒有寫日常毫克。",
+          "2022-10-25 的 NDI 通知把建議用途寫成膳食補充品每日最多 700 mg，不打算給 18 歲以下。同一份文件另寫 2012 年 GRAS（GRN 419）的一般食品情境是每日最多 196 mg。兩個數字都留下。"
+        ],
+        "dosageNote": "700 mg 是那份 NDI 通知裡的補充品上限，196 mg 是文件轉述的 GRAS 一般食品情境。都不是台灣平台上限。平台沒有 Alpha-GPC 的列名。膽鹼鹽的「適量」不能套到這個化合物。",
+        "suggestedDosage": "這次讀到的兩個文件數字不同：NDI 通知寫補充品每日最多 700 mg；同一份文件轉述的 GRN 419 是一般食品每日最多 196 mg。Chemi 現行產品頁沒有另寫一個公克數。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "alphasize",
+      "images": [
+        {
+          "caption": "Chemi Nutra 的 AlphaSize 產品頁標誌。不是粉末特寫。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://cheminutra.com/wp-content/uploads/2019/04/logo.png"
+        }
+      ],
+      "literature": {
+        "note": "產品頁寫有臨床資料，2026-02-06 的新聞沒有點名一篇論文。這次沒有打開 AlphaSize 的人體試驗全文，不把一般 Alpha-GPC 文獻算成這個商品名的試驗，也不標臨床。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "alpha-glycerylphosphorylcholine (alpha-GPC)",
+        "commonZh": "α-甘油磷酸膽鹼",
+        "scientific": "不適用植物學名。2022 年 NDI 通知把化學名寫成 L-alpha-glycerylphosphorylcholine，CAS 28319-77-9。不是磷脂醯膽鹼，也不是重酒石酸膽鹼、氯化膽鹼或胞磷膽鹼。",
+        "trade": "AlphaSize（Chemi Nutra 的商品名。頁上亦寫 A-GPC）"
+      },
+      "patent": {
+        "note": "產品頁寫 Purification Patent，沒有號碼。2016-08-12 的公司稿宣布一項申請，談取代或搭配咖啡因，也沒有給核准號。NDI 通知提到製備見 US 5315023，那是文件裡的製程引用，這次沒有打開那件專利，不把 AlphaSize 填成已核准。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-06",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "US manufacturing access opens new Alpha-GPC format options",
+          "url": "https://www.nutraingredients.com/Article/2026/02/06/us-manufacturing-access-opens-new-alpha-gpc-format-options-as-cognitive-health-market-matures/",
+          "whatItContributes": "2026-02-06：AlphaSize 液態平台、軟膠囊與即飲，以及 NDI 的公司說法。"
+        },
+        {
+          "accessed": "2026-12-06",
+          "channel": "supplier_site",
+          "publisher": "Chemi Nutra",
+          "title": "AlphaSize",
+          "url": "https://cheminutra.com/ingredients/alphasize/",
+          "whatItContributes": "乙醯膽鹼與神經肌肉的公司說法，以及 Purification Patent 的字樣。沒有毫克。"
+        },
+        {
+          "accessed": "2026-12-06",
+          "channel": "other",
+          "publisher": "Chemi Nutra／Regulations.gov",
+          "title": "AlphaSize NDI notification",
+          "url": "https://downloads.regulations.gov/FDA-2022-S-0023-0065/attachment_1.pdf",
+          "whatItContributes": "2022-10-25：化學名、CAS、補充品每日最多 700 mg，以及 GRN 419 的 196 mg。"
+        },
+        {
+          "accessed": "2026-12-06",
+          "channel": "other",
+          "publisher": "台灣卡爾迪克",
+          "title": "台灣卡爾迪克 Chemi Nutra 磷脂醯絲胺酸",
+          "url": "https://www.caldic.com.tw/raw/chemi-nutra-%E7%A3%B7%E8%84%82%E9%86%AF%E7%B5%B2%E6%B0%A8%E9%85%B8/",
+          "whatItContributes": "台灣頁有 Chemi Nutra 的 SerinAid。沒有 AlphaSize。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-06 以 AlphaSize、Alpha-GPC、A-GPC、甘油磷酸膽鹼、Chemi Nutra、技源，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Chemi 的 AlphaSize 頁、台灣卡爾迪克的 Chemi Nutra 頁，以及香港速動的 AlphaSize 目錄頁。卡爾迪克頁列出的是 SerinAid 磷脂醯絲胺酸 20%、50%、70%，沒有寫 AlphaSize。同一供應商的另一支原料不是這個商品名的代理。香港速動頁把 AlphaSize 放在原料目錄，地址在新界葵涌，不是台灣公司。Univar 的經銷頁沒有點名台灣。發布前再以「AlphaSize 台灣」「Alpha-GPC 台灣 原料」複查，沒有新的產品頁或代理頁點名這個商品名。查核日 2026-12-06。",
+        "supplierCountry": "產品頁的聯絡地址在美國德州 Austin。製造這次讀到的說法包括義大利，Univar 沒有把產地寫成台灣。",
+        "supplierName": "Chemi Nutra（美國業務單位。2016 年稿寫母公司是義大利米蘭的 Chemi S.p.A.。Univar 頁寫 Chemi Nutra 是 Italfarmaco 的關係企業）",
+        "taiwanPartyName": "本次查無 AlphaSize 的台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "原料「Alpha-GPC」「甘油磷酸膽鹼」與商品名 AlphaSize 都是 0 筆。添加物這些詞也是 0 筆。原料「磷脂醯膽鹼」1 筆是未確認安全性、尚不得用於食品，那是另一個化合物。添加物「choline」2 筆是重酒石酸膽鹼與氯化膽鹼，可於各類食品適量使用、限補充營養素，不是 Alpha-GPC。這次沒查到不等於准用或禁用。",
+        "lookupDate": "2026-12-06",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-06 連線原料平台與添加物清單，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查無依查詢助手，時間戳 2026-12-06 06:19。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Alpha-GPC",
+            "matchedName": "",
+            "note": "甘油磷酸膽鹼、AlphaSize、glycerylphosphorylcholine 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "磷脂醯膽鹼",
+            "matchedName": "磷脂醯膽鹼",
+            "note": "這是磷脂醯膽鹼，不是 Alpha-GPC。",
+            "restrictionNote": "id 16554：部位純化物，備註寫非屬准用之食品添加物或可供食品使用之原料，尚不得用於食品。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "choline",
+            "matchedName": "重酒石酸膽生僉；氯化膽生僉",
+            "note": "Alpha-GPC、AlphaSize、甘油磷酸膽鹼在添加物是 0 筆。這兩筆不是 Alpha-GPC。",
+            "restrictionNote": "id 229 外文 Choline Bitartrate、id 230 外文 Choline Chloride。兩筆都寫可於各類食品中視實際需要適量使用，限於補充食品中不足之營養素時使用。中文欄在這份資料寫成「膽生僉」。",
+            "resultCount": 2,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Alpha-GPC",
+            "matchedName": "",
+            "note": "更新歷程沒有 Alpha-GPC 或 AlphaSize 的異動。資料時間戳 2026-12-06 06:19。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
         "channel": "exhibition",
         "notes": "從 Vitafoods Asia 2026 的 Altilix 展品頁進入 Bionap 產品頁，再對 PubMed 31731527。學名在產品頁與論文不一致，TFDA 只列 Cynara scolymus，因此狀態留待覆核。台灣關聯打開統園 2021 新聞、pakku 與智慧三寶成品頁，以及和聚的 Bionap 頁。和聚頁上看到的是 Bergavit，不是 Altilix。統園的獨家是該公司舊聞自述。",
         "scoutDate": "2026-11-18"
@@ -36466,6 +37349,164 @@
             "keyword": "Bifidobacterium longum",
             "matchedName": "",
             "note": "助手更新歷程（2026-11-01 至 2026-11-23）沒有這筆異動。資料時間戳 2026-11-23 06:18。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 WholeFoods Magazine 2025-09-26 的原料綜述進到 Feiolix 科學頁、2026 年 FERDINAND 論文與 US10149880B2，再對統園、生動力與若亞方舟。番石榴葉不是這個果實。論文的體重與空腹血糖結果沒有改成供應商頁的說法。",
+        "scoutDate": "2026-12-06"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "WholeFoods Magazine 2025-09-26 引 AIDP 的 Zak Benmerzouga：全果、非基改紐西蘭斐濟果粉，並寫離層酸、發炎、記憶、能量，以及 300 mg 與 2,300 mg 的公司說法。同段把離層酸寫成降低 HbA1c 的效果可與 metformin 相比。這是產業報導裡的轉述，不是這次讀到的論文結論。",
+          "Diabetes, Obesity & Metabolism 2026：FERDINAND，97 名過重或肥胖且屬於糖尿病前期的成人，每日 1,150 mg Feiolix 或安慰劑、6 個月，同時有 2 個月低能量飲食。意圖治療分析裡，體重組間交互 p=0.74，空腹血糖 p=0.09；收縮壓的組間交互 p=0.01，第 4 與第 6 個月 Feiolix 較低。論文寫 Anagenix 沒有參與設計、收集、分析或撰稿。",
+          "Feiolix 科學頁還描述 12 週、39 人、300 mg 與 1,150 mg 的試驗，以及 150 mg 萃取約當 2,300 mg 果粉。那些敘述這次沒有對到另一篇已刊出的期刊全文。供應商頁把空腹血糖寫得比 2026 年論文的組間結果更明確，兩處都留下。"
+        ],
+        "dosageNote": "1,150 mg 是 2026 年論文的每日劑量。300 mg 與 2,300 mg 是供應商與 WholeFoods 轉述的其他劑量。都不是平台上限。id 17060 沒有寫每日限量。",
+        "suggestedDosage": "已刊出的 FERDINAND 用每日 1,150 mg。供應商科學頁另外描述 300 mg 與 1,150 mg，以及約 2,300 mg 果粉的萃取試驗。Anagenix 產品頁沒有另寫一個日常公克數。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "feiolix",
+      "images": [
+        {
+          "caption": "Feiolix 科學頁的標誌。不是果粉特寫。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://feiolix.com/wp-content/uploads/2026/04/Feiolix-logo-white-600x192.png"
+        }
+      ],
+      "literature": {
+        "note": "供應商寫另有同儕論文。這次只打開這一篇期刊全文的摘要與方法段，不把科學頁上的 12 週試驗另算成已刊出文獻。",
+        "refs": [
+          {
+            "note": "Diabetes, Obesity & Metabolism，2026-09-01。DOI 10.1111/dom.71270。粉末寫 Feiolix、Anagenix Ltd.。登錄 ACTRN12622000210774。97 人，每日 1,150 mg。",
+            "title": "Evaluating Whole Fruit Feijoa Powder for Type 2 Diabetes Risk Prevention",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13646332/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "feijoa whole-fruit powder (pineapple guava)",
+        "commonZh": "斐濟果全果粉（鳳梨番石榴）",
+        "scientific": "Acca sellowiana，亦寫 Feijoa sellowiana。部位是果實，論文寫含果皮的凍乾粉。不是番石榴 Psidium guajava。",
+        "trade": "Feiolix（Anagenix 的商品名。頁上寫 Feiolix）"
+      },
+      "patent": {
+        "note": "打開的是美國同族，不是 Anagenix 名下的新申請。白皮書的 WO 號與這件美國專利是同一 PCT 家族。",
+        "refs": [
+          {
+            "note": "2018-12-11 核准。著錄申請人是 Callaghan Innovation 與 Southwest Scientific Editing & Consulting，發明人 Lai Yeap Foo、Ronald Ross Watson。權利要求寫斐濟果萃取用於高血糖。實施例有 150 mg 萃取、12 週。Anagenix 白皮書把同族 WO2013/186680A1 寫成 Feiolix 專利。申請人與商品名的對應，兩處不一致，都留下。",
+            "title": "US10149880B2 Feijoa fruit extract",
+            "url": "https://patents.google.com/patent/US10149880B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-06",
+          "channel": "industry_report",
+          "publisher": "WholeFoods Magazine",
+          "title": "Raw Materials Update: 50+ to Know Now",
+          "url": "https://www.wholefoodsmagazine.com/articles/17726-raw-materials-update-50-to-know-now",
+          "whatItContributes": "2025-09-26：AIDP 主管談 Feiolix、300 mg 與 2,300 mg。"
+        },
+        {
+          "accessed": "2026-12-06",
+          "channel": "supplier_site",
+          "publisher": "Feiolix／Anagenix",
+          "title": "The Science Behind Feiolix",
+          "url": "https://feiolix.com/the-science-behind-feiolix/",
+          "whatItContributes": "全果凍乾粉、Anagenix 奧克蘭地址，以及供應商對各試驗的描述。"
+        },
+        {
+          "accessed": "2026-12-06",
+          "channel": "paper",
+          "publisher": "Diabetes, Obesity & Metabolism",
+          "title": "Evaluating Whole Fruit Feijoa Powder for Type 2 Diabetes Risk Prevention",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13646332/",
+          "whatItContributes": "2026 年：1,150 mg、97 人，體重與空腹血糖沒有組間顯著差，收縮壓較低。"
+        },
+        {
+          "accessed": "2026-12-06",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US10149880B2 Feijoa fruit extract",
+          "url": "https://patents.google.com/patent/US10149880B2/en",
+          "whatItContributes": "斐濟果萃取與高血糖的權利要求。申請人不是 Anagenix。"
+        },
+        {
+          "accessed": "2026-12-06",
+          "channel": "other",
+          "publisher": "統園企業",
+          "title": "統園 Feiolix 斐濟果粉",
+          "url": "https://www.tyig.com.tw/web/product/product_in.jsp?dm_no=DM1585834353649&lang=tw&pdid=PD1745994528025&sub_no=DM1713921955294",
+          "whatItContributes": "該公司自述獨家代理 Anagenix 的 Feiolix。沒有寫毫克。"
+        },
+        {
+          "accessed": "2026-12-06",
+          "channel": "other",
+          "publisher": "生動力 VITAMOVE",
+          "title": "生動力雙纖維 EX",
+          "url": "https://www.vitamove.com.tw/products/fiber-supplement",
+          "whatItContributes": "台灣成品標題寫採用 Feiolix。沒有寫每包的 Feiolix 毫克。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-06 以 Feiolix、Anagenix、斐濟果、鳳梨番石榴、feijoa，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開統園的 Feiolix 頁、生動力的雙纖維 EX 頁、若亞方舟的斐濟果粉 NZ 頁，以及 Anagenix 英文頁。統園頁寫「Feiolix 斐濟果粉是由統園企業獨家代理之品牌原料」，並點名 Anagenix Ltd.。這是該公司自述，Anagenix 這次讀到的英文頁與 Denk 的德國經銷頁沒有點名統園，不升格成原廠證實的獨家。生動力標題寫「紐西蘭專利 Feiolix 斐濟果萃取物」，是成品採用；頁上沒有寫每包幾毫克。若亞方舟賣的是「斐濟果粉 NZ」，成分欄只寫斐濟果，沒有寫 Feiolix 或 Anagenix。同果實的粉不等於這個商品名的代理。WholeFoods 2025-09-26 的引言放在 AIDP 的 branded ingredients 主管名下；這次沒有打開一份寫明 AIDP 是經銷的原廠名單。查核日 2026-12-06。",
+        "supplierCountry": "紐西蘭（奧克蘭 Parnell。論文與官網都這樣寫）",
+        "supplierName": "Anagenix Ltd.",
+        "taiwanPartyName": "統園企業股份有限公司（該公司產品頁自述獨家代理）。生動力 VITAMOVE 的成品頁寫採用 Feiolix。"
+      },
+      "tfda": {
+        "evidenceNotes": "「斐濟果」1 筆，id 17060，中文亦寫鳳梨番石榴，學名 Acca sellowiana、Feijoa sellowiana，部位果實，次分類可供直接食用，備註空白，沒有未確認標記。商品名 Feiolix 是 0 筆。添加物「斐濟果」「Feiolix」是 0 筆。列名沒有寫每日毫克上限。",
+        "lookupDate": "2026-12-06",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-06 連線原料詳細頁 id 17060，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-06 06:19。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "斐濟果",
+            "matchedName": "斐濟果；鳳梨番石榴",
+            "note": "feijoa、鳳梨番石榴、pineapple-guava 都是這 1 筆。Feiolix 是 0 筆。",
+            "restrictionNote": "id 17060：部位果實，外文 pineapple-guava，學名 Acca sellowiana, Feijoa sellowiana，可供直接食用，備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "斐濟果",
+            "matchedName": "",
+            "note": "Feiolix、feijoa 在添加物都是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "斐濟果",
+            "matchedName": "",
+            "note": "更新歷程沒有斐濟果或 Feiolix 的異動。資料時間戳 2026-12-06 06:19。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -46548,6 +47589,150 @@
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Nutraceuticals World 2025-10-16 的 SupplySide 預告進到 2025-08-06 認證稿、Nuherbs 商品頁與 FairWild 頁，再對勝昌與順天堂的許可證。華中五味子列在同一筆平台資料，但 FairWild 寫的是北五味子。藥典的 1.5–7.5 g 沒有寫成食品建議。",
+        "scoutDate": "2026-12-06"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Nutraceuticals World 2025-08-06：Nuherbs 宣布北五味子取得 FairWild，並寫果實在中醫裡被當作補養用的 tonic。這是認證新聞，不是一項新的人體試驗。",
+          "Nutraceuticals World 2025-10-16：SupplySide 攤位預告展出 FairWild 五味子的乾燥品、粉末與液態萃取，並寫 2026 年產季另有有機認證。沒有寫毫克。",
+          "臺灣中藥典第五版北五味子條寫功能為斂肺止咳、補腎澀精、止瀉、寧心安神、益氣生津、斂汗，用法與用量 1.5–7.5 g。那是藥材條文，不是 Nuherbs 的食品建議，也不是這次 FairWild 批次的試驗。"
+        ],
+        "dosageNote": "1.5–7.5 g 是藥典的藥材用量，不是平台上限，也不是 Nuherbs 建議的食品劑量。id 16805 沒有寫每日限量。食品用途這次讀到的次分類是茶包、膳食調理包或萃取後作為原料。",
+        "suggestedDosage": "Nuherbs 商品頁、FairWild 頁與兩則 Nutraceuticals World 稿都沒有寫食品用的每日毫克。臺灣中藥典第五版對北五味子寫 1.5–7.5 g，對象是藥材。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "nuherbs-schisandra",
+      "images": [
+        {
+          "caption": "Nuherbs 有機五味子商品頁的分類預設圖。不是果實特寫。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://d2e41pmcinvldp.cloudfront.net/spree/taxons/default_product_images/000/000/155/normal/smallproducts-organics1.jpg?1556100555"
+        }
+      ],
+      "literature": {
+        "note": "認證新聞與商品頁沒有點名一篇使用這批 FairWild 果實的人體試驗。一般五味子論文不拿來標這個供貨的臨床證據。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "northern schisandra fruit",
+        "commonZh": "北五味子果實",
+        "scientific": "Schisandra chinensis。FairWild 與 Nuherbs 寫的是果實，習稱北五味子。平台同一筆也列了 Schisandra sphenanthera，那是華中五味子，不是這次的貨。",
+        "trade": "無獨立商品名。Nuherbs 以 FairWild 認證的北五味子果實供貨，商品頁標題是 You Ji Wu Wei Zi（有機五味子），不是另一個萃取品牌名。"
+      },
+      "patent": {
+        "note": "FairWild 是野生採集認證，不是專利。這次沒有另做 Nuherbs 五味子的專利檢索，不填成無。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-06",
+          "channel": "exhibition",
+          "publisher": "Nutraceuticals World",
+          "title": "Nuherbs to Showcase FairWild Certified Schisandra",
+          "url": "https://www.nutraceuticalsworld.com/live_from_shows/nuherbs-to-showcase-fairwild-certified-schisandra/",
+          "whatItContributes": "2025-10-16：SupplySide 攤位 7301，乾燥、粉末與液態萃取，以及 2026 年有機。"
+        },
+        {
+          "accessed": "2026-12-06",
+          "channel": "news",
+          "publisher": "Nutraceuticals World",
+          "title": "Nuherbs Celebrates 45th Anniversary with Schisandra FairWild Certification",
+          "url": "https://www.nutraceuticalsworld.com/breaking-news/nuherbs-celebrates-45th-anniversary-with-schisandra-fairwild-certification/",
+          "whatItContributes": "2025-08-06：FairWild 涵蓋乾燥品與萃取，產地敘述是中國北方。"
+        },
+        {
+          "accessed": "2026-12-06",
+          "channel": "supplier_site",
+          "publisher": "Nuherbs",
+          "title": "You Ji Wu Wei Zi",
+          "url": "https://nuherbs.com/products/100-organic-schisandra-fruit",
+          "whatItContributes": "有機五味子果實，學名 Schisandra chinensis。沒有毫克。"
+        },
+        {
+          "accessed": "2026-12-06",
+          "channel": "other",
+          "publisher": "FairWild Foundation",
+          "title": "Nuherbs on FairWild",
+          "url": "https://www.fairwild.org/all-fairwild-participants/nuherbs",
+          "whatItContributes": "認證物種是 Northern Schisandra，學名 Schisandra chinensis，部位果實。"
+        },
+        {
+          "accessed": "2026-12-06",
+          "channel": "other",
+          "publisher": "衛生福利部",
+          "title": "勝昌五味子濃縮散許可證",
+          "url": "https://service.mohw.gov.tw/DOCMAP/CusSite/TCMLResultDetail.aspx?LICENUM=016569&LICEWORDID=01",
+          "whatItContributes": "衛署藥製 016569，調劑專用。每公克含五味子 2.14 g 製成浸膏。不是 Nuherbs。"
+        },
+        {
+          "accessed": "2026-12-06",
+          "channel": "other",
+          "publisher": "衛生福利部",
+          "title": "順天堂五味子濃縮顆粒許可證",
+          "url": "https://service.mohw.gov.tw/DOCMAP/CusSite/TCMLResultDetail.aspx?LICENUM=046923&LICEWORDID=01",
+          "whatItContributes": "衛署藥製 046923，調劑專用。處方含五味子。不是 Nuherbs。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-06 以 Nuherbs、FairWild、五味子、北五味子、Schisandra chinensis、You Ji Wu Wei Zi，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Nuherbs 商品頁、FairWild 參與者頁、勝昌許可證頁與順天堂許可證頁。沒有看到 Nuherbs 或 FairWild 五味子的台灣代理頁。勝昌「五味子濃縮散」衛署藥製 016569、順天堂「五味子濃縮顆粒」衛署藥製 046923，都是調劑專用藥品，處方寫五味子。同植物的藥品製劑不是這個供貨的原料代理。發布前再以「Nuherbs 台灣」「FairWild 五味子 代理」複查，沒有新的代理頁。查核日 2026-12-06。",
+        "supplierCountry": "美國（FairWild 參與者頁寫美國。認證果實的供應者頁寫中國吉林）",
+        "supplierName": "Nuherbs",
+        "taiwanPartyName": "勝昌製藥廠、順天堂藥廠（藥品濃縮製劑採用五味子，不是 Nuherbs 的代理）"
+      },
+      "tfda": {
+        "evidenceNotes": "「五味子」1 筆，id 16805，學名同時寫 Schisandra chinensis 與 Schisandra sphenanthera，部位果實，次分類供茶包、膳食調理包或萃取後作為原料，備註空白，沒有未確認標記。Nuherbs 這次寫的是北五味子果實。商品名沒有獨立品牌可查，FairWild 是 0 筆。添加物「五味子」是 0 筆。列名沒有寫每日毫克上限。",
+        "lookupDate": "2026-12-06",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-06 連線原料詳細頁 id 16805，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-06 06:19。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "五味子",
+            "matchedName": "五味子",
+            "note": "Schisandra 同樣是這 1 筆。FairWild、Nuherbs 是 0 筆。",
+            "restrictionNote": "id 16805：部位果實，外文 Fructus Schisandrae，學名 Schisandra chinensis（Turcz.）Baillon 與 Schisandra sphenanthera Rehd.et Wils.，供茶包、膳食調理包或萃取後作為原料，備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "五味子",
+            "matchedName": "",
+            "note": "Schisandra、FairWild 在添加物都是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "五味子",
+            "matchedName": "",
+            "note": "更新歷程沒有五味子或 Nuherbs 的異動。資料時間戳 2026-12-06 06:19。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "news",
         "notes": "從 Nutrition Insight 2026-11-17 的 Fi Europe 報導進入公司 2026-10-26 新聞稿、分離乳清目錄，再打開和聚的 ProHeat 頁與關於我們頁。帶 PA 的新品沒有併進沒有 PA 的 92.5% 規格，也沒有併進 ProHeat。",
         "scoutDate": "2026-11-26"
@@ -51678,6 +52863,160 @@
     {
       "discovery": {
         "channel": "exhibition",
+        "notes": "從 Vitafoods Europe 2026 的 Sepibright 產品頁進到 Nutrition Insight 同日展場稿、Seppic 產品頁與上市稿，再對頂韻與富鉑的 Seppic 頁。野草莓果實與草莓種子萃取沒有併成這個葉子。98 人試驗尚未看到期刊全文，不標臨床。",
+        "scoutDate": "2026-12-06"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Seppic 產品頁：寫 patent-pending，標準化多酚與鞣花單寧，建議量 300 mg/天，並寫長期記憶、學習與自覺壓力。同頁寫這些句子來自該公司的臨床試驗，主管機關沒有評估。",
+          "Seppic 2026-05-05 上市稿：98 名 60–80 歲、自述有認知困難的男女，每日 300 mg 或安慰劑、12 週。稿中寫 6 週視覺情節記憶錯誤減少 18%、分數增加 11%；60–69 歲在 12 週的語文情節記憶，回憶字數增加 25%、辨識正確率改善 5.5%；6 週自覺壓力下降。",
+          "Nutrition Insight 2026-05-05：產品經理說這項試驗當時尚未發表。NutraIngredients 2026-05-11 引行銷經理，把葉子寫成布列塔尼農民通常丟棄的部位，製程是水萃取。這次沒有打開期刊全文。"
+        ],
+        "dosageNote": "300 mg 是供應商建議，也是該公司描述的試驗劑量，不是平台上限。葉這次沒有列名，果實與種子的列名不能套到葉子。",
+        "suggestedDosage": "Seppic 產品頁與 2026-05-05 上市稿寫每日 300 mg 粉末。試驗描述也是這個劑量、12 週。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "sepibright",
+      "images": [
+        {
+          "caption": "Nutrition Insight 2026-05-05 稿的 Seppic 攤位圖。Seppic 產品頁是動態載入，這次沒有取得原廠產品特寫。",
+          "localPath": "",
+          "source": "other",
+          "url": "https://article-cns.cnsmedia.com/articleimgs/resized_rect_newsimages/900/639135661177085351Seppic_booth.webp"
+        }
+      ],
+      "literature": {
+        "note": "公司描述 98 人、300 mg、12 週的試驗。Nutrition Insight 2026-05-05 寫當時尚未發表。這次沒有打開期刊全文，不標成臨床文獻。產品頁引用的 Foods 2023 與 Molecular Aspects of Medicine 2023 是鞣花單寧與尿石素的一般文獻，不是這個商品名的試驗。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "strawberry leaf extract",
+        "commonZh": "草莓葉萃取物",
+        "scientific": "這次讀到的產品頁、上市稿與 Vitafoods 產品頁都寫草莓葉，沒有寫學名。產地寫法國布列塔尼 Plougastel。不是野草莓果實，也不是草莓種子萃取。",
+        "trade": "Sepibright（Seppic 的商品名。頁上寫 SEPIBRIGHT）"
+      },
+      "patent": {
+        "note": "產品頁與新聞都寫 patent-pending，沒有給號碼。這次沒有打開專利全文，不把申請中填成有核准專利，也不填成無。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-06",
+          "channel": "exhibition",
+          "publisher": "Vitafoods Europe",
+          "title": "SEPIBRIGHT at Vitafoods Europe 2026",
+          "url": "https://visitor.vitafoodsglobal.com/event/vitafoods-europe-2026/product/UHJvZHVjdF8xNDY3ODk4",
+          "whatItContributes": "展會產品頁：草莓葉萃取，認知與健康老化，膠囊與粉末。"
+        },
+        {
+          "accessed": "2026-12-06",
+          "channel": "news",
+          "publisher": "Nutrition Insight",
+          "title": "Vitafoods Europe 2026 live: Seppic enters brain health market with cognitive booster",
+          "url": "https://www.nutritioninsight.com/news/seppic-sepibright-cognition-vitafoods-europe-2026.html",
+          "whatItContributes": "2026-05-05：展場發布，以及試驗當時尚未發表。"
+        },
+        {
+          "accessed": "2026-12-06",
+          "channel": "supplier_site",
+          "publisher": "Seppic",
+          "title": "SEPIBRIGHT",
+          "url": "https://www.seppic.com/product/sepibright",
+          "whatItContributes": "300 mg/天、patent-pending，以及多酚與鞣花單寧。"
+        },
+        {
+          "accessed": "2026-12-06",
+          "channel": "supplier_site",
+          "publisher": "Seppic",
+          "title": "Seppic launches SEPIBRIGHT",
+          "url": "https://www.seppic.com/article/Seppic-launches-SEPIBRIGHT-an-upcycled-strawberry-leaf-nutraceutical-extract-for-cognition-and-healthy-aging",
+          "whatItContributes": "2026-05-05：98 人、300 mg、12 週，以及公司寫的百分比。"
+        },
+        {
+          "accessed": "2026-12-06",
+          "channel": "other",
+          "publisher": "頂韻實業",
+          "title": "關於頂韻",
+          "url": "https://toprhyme.com.tw/about.php",
+          "whatItContributes": "公司自述 2018 年 1 月取得 Seppic 活性成分臺灣區獨家代理權。沒有寫 Sepibright。"
+        },
+        {
+          "accessed": "2026-12-06",
+          "channel": "other",
+          "publisher": "富鉑實業",
+          "title": "富鉑供應商品牌",
+          "url": "https://www.elgin.com.tw/load_page/get_suppliers_page/2",
+          "whatItContributes": "頁上有 FRANCE SEPPIC，句子寫藥品、疫苗與保健食品。沒有寫 Sepibright。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-06 以 Sepibright、SEPIBRIGHT、Seppic、草莓葉、strawberry leaf、Fragaria，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開頂韻關於頁、頂韻品牌頁與富鉑供應商頁。頂韻關於頁自述 2018 年 1 月取得 Seppic 活性成分臺灣區獨家代理權。品牌頁對 SEPPIC 的說明是美白、除皺、保濕與積雪草，沒有寫 Sepibright。富鉑頁把 FRANCE SEPPIC 寫成鑽研藥品活性成分與賦型劑，擅長藥品、疫苗、保健食品，也沒有寫 Sepibright。Seppic 據點頁沒有台灣辦公室。兩家自述並存，這次沒有升格成 Sepibright 的原廠獨家代理。北歐經銷 Alsiano 的頁在丹麥，不是台灣。發布前再以「Sepibright 台灣」「Seppic 草莓葉 代理」複查，沒有新的產品頁點名這個商品名。查核日 2026-12-06。",
+        "supplierCountry": "法國（總部頁寫 La Garenne-Colombes。原料與製造這次讀到的說法是法國，葉來自布列塔尼 Plougastel）",
+        "supplierName": "Seppic",
+        "taiwanPartyName": "頂韻實業、富鉑實業（兩家都自述與 Seppic 有關，頁上沒有 Sepibright）"
+      },
+      "tfda": {
+        "evidenceNotes": "「草莓葉」與商品名 Sepibright 在原料分頁是 0 筆。關鍵字「草莓」3 筆都不是葉：野草莓果實可供直接食用，草莓種子萃取要標孩童過敏與葡萄柚汁用藥警語，另一筆是奇異果種子萃取的警語提到草莓種子。添加物這些詞是 0 筆。葉沒有被列成未確認安全性。",
+        "lookupDate": "2026-12-06",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-06 連線原料平台與添加物清單，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。筆數依查詢助手，時間戳 2026-12-06 06:19。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "草莓葉",
+            "matchedName": "",
+            "note": "Sepibright、SEPIBRIGHT 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "草莓",
+            "matchedName": "野草莓；蛇菓；森林草莓；奇異果種子萃取物；草莓種子萃取物",
+            "note": "三筆都不是葉。Fragaria 同樣是這 3 筆。",
+            "restrictionNote": "id 17133：部位果實，學名 Fragaria vesca，可供直接食用，備註空白。id 17364：部位種子，學名 Fragaria x ananassa Duch，須標示「本產品可能引起孩童過敏」及「不能飲用葡萄柚原汁之用藥者應特別注意」。id 17363 是奇異果種子，警語正文提到草莓種子萃取物。",
+            "resultCount": 3,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "草莓",
+            "matchedName": "",
+            "note": "草莓葉、Sepibright、Fragaria 在添加物都是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "草莓葉",
+            "matchedName": "",
+            "note": "更新歷程沒有草莓葉或 Sepibright 的異動。資料時間戳 2026-12-06 06:19。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
         "notes": "從 NutraIngredients 2026-10-14 的 SupplySide Global 攤位預告進到 Setria 品牌頁、2014 年試驗稿、2018 年 GRAS 稿與 US4582801，再對商標、裕元興業藥證與 vitamins.com.tw 成品頁。圓酵母的 250 mg 沒有套成這個商品名的上限。藥證與成品販售沒有寫成食品原料代理。",
         "scoutDate": "2026-12-05"
       },
@@ -54769,6 +56108,143 @@
             "keyword": "rhamnosus",
             "matchedName": "",
             "note": "助手更新歷程（2026-11-01 至 2026-11-26）沒有 rhamnosus、reuteri 或 UREX。資料時間戳 2026-11-26 06:15。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2024-07-22 的上市稿進到 PLT 產品頁、2025 年 Pharmaceuticals 論文與 Nektium 夥伴頁。黑豆蔻與薑沒有併進來。專利徽章沒有號碼，維持未知。",
+        "scoutDate": "2026-12-06"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "NutraIngredients 2024-07-22：PLT 把 Vanizem 寫成降低壓力、情緒與睡眠，標準化總香草素類 10%、其中 6-paradol 1.5%，並預告當時尚未發表的 30 人、100–150 mg、三天試驗。",
+          "PLT 產品頁：寫 100–150 mg/天，48–72 小時，並寫 anandamide。同頁徽章寫 PATENTED，製造段又寫微膠囊是 patent-pending。兩種寫法都留下。",
+          "Pharmaceuticals 2025：作者含 Nektium。萃取標準化總香草素類 10%（主要是 6-gingerol、6-shogaol、6-paradol）。50、100 或 150 mg，三天；納入 37 人、完成 30 人，40–50 歲。文中寫 48 小時後焦慮、壓力相關緊繃、情緒與睡眠有改善，並寫體外試驗抑制 FAAH、作用在 TRPV1、CB2 與 5-HT1A。標題沒有 Vanizem。"
+        ],
+        "dosageNote": "100–150 mg 是供應商現在寫的區間。50 mg 出現在論文，不在 PLT 頁的建議句裡。都不是平台上限。id 17727 沒有寫每日限量。",
+        "suggestedDosage": "PLT 頁與 2024 年新聞寫 100–150 mg/天。2025 年論文的三組是 50、100 與 150 mg，各三天。"
+      },
+      "evidenceLevels": [
+        "in_vitro",
+        "clinical"
+      ],
+      "example": false,
+      "id": "vanizem",
+      "images": [
+        {
+          "caption": "PLT 的 Vanizem 產品頁分享圖。檔名是 iStock，不是粉末特寫。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.plthealth.com/hubfs/PLT%20Health/Product%20Images/Vanizem/iStock-1266167947.jpg"
+        }
+      ],
+      "literature": {
+        "note": "同一篇含受體與 FAAH 的體外試驗，所以證據等級同時有體外與臨床。引言引用的嚙齒動物論文這次沒有打開，不另標動物。",
+        "refs": [
+          {
+            "note": "Pharmaceuticals，2025-02-19。作者含 Nektium Pharma。完成 30 人，50／100／150 mg，三天。ClinicalTrials.gov NCT06463145 的介入名稱是 Vanizem。論文標題沒有商品名。",
+            "title": "Aframomum melegueta Seed Extract’s Effects on Anxiety, Stress, Mood, and Sleep",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40006090/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "grains of paradise seed extract",
+        "commonZh": "天堂椒種子萃取",
+        "scientific": "Aframomum melegueta。部位是種子。薑科，不是薑 Zingiber officinale，也不是已收錄的黑豆蔻 Amomum subulatum。",
+        "trade": "Vanizem（Nektium 製造、PLT Health Solutions 在北美銷售的商品名）"
+      },
+      "patent": {
+        "note": "PLT 頁同時寫 PATENTED 與 patent-pending 的微膠囊，沒有給號碼。這次沒有打開一件寫明 Vanizem 或這個萃取的專利全文，不把徽章填成有核准專利，也不填成無。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-06",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "PLT adds Vanizem to cognitive health portfolio",
+          "url": "https://www.nutraingredients.com/Article/2024/07/22/PLT-adds-Vanizem-to-cognitive-health-portfolio/",
+          "whatItContributes": "2024-07-22：Nektium 製造、PLT 北美獨家，10% 香草素類與 100–150 mg。"
+        },
+        {
+          "accessed": "2026-12-06",
+          "channel": "supplier_site",
+          "publisher": "PLT Health Solutions",
+          "title": "Vanizem",
+          "url": "https://www.plthealth.com/product-catalog/vanizem",
+          "whatItContributes": "100–150 mg、48–72 小時，以及 PATENTED 與 patent-pending 並存。"
+        },
+        {
+          "accessed": "2026-12-06",
+          "channel": "paper",
+          "publisher": "Pharmaceuticals",
+          "title": "Aframomum melegueta seed extract pilot trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40006090/",
+          "whatItContributes": "2025 年：30 人完成、50–150 mg、三天，以及 FAAH 與受體試驗。"
+        },
+        {
+          "accessed": "2026-12-06",
+          "channel": "supplier_site",
+          "publisher": "Nektium",
+          "title": "Nektium market focus",
+          "url": "https://nektium.com/market-focus/",
+          "whatItContributes": "亞洲夥伴寫到韓國、日本與印度。沒有台灣。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-06 以 Vanizem、天堂椒、grains of paradise、Aframomum melegueta、Nektium、PLT Health，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 PLT 的 Vanizem 頁、Nektium 的市場夥伴頁與 2024-07-22 的 NutraIngredients 稿。Nektium 夥伴頁寫的亞洲合作是韓國 Jupiter、Ju Yeong，日本 Ryusendo、Ask Intercity，以及印度 GCV Life，沒有台灣。PLT 稿把北美獨家寫給自己，沒有點名台灣公司。發布前再以「Vanizem 台灣」「天堂椒 萃取 代理」複查，沒有新的產品頁或代理頁。查核日 2026-12-06。",
+        "supplierCountry": "西班牙（Nektium 在拉斯帕爾馬斯。PLT 稿的公司地址在美國紐澤西 Morristown）",
+        "supplierName": "Nektium Pharma（製造）。PLT Health Solutions 的 2024-07-22 稿寫自己是北美獨家銷售與行銷夥伴。",
+        "taiwanPartyName": "本次查無 Vanizem 的台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "「天堂椒」1 筆，id 17727，外文 melegueta pepper，學名 Aframomum melegueta，部位種子，次分類可供直接食用，備註空白，沒有未確認標記。商品名 Vanizem 是 0 筆。添加物「天堂椒」「Aframomum」是 0 筆。這不是黑豆蔻，也不是薑。列名沒有寫每日毫克上限。",
+        "lookupDate": "2026-12-06",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-06 連線原料詳細頁 id 17727，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-06 06:19。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "天堂椒",
+            "matchedName": "天堂椒",
+            "note": "melegueta、Aframomum 都是這 1 筆。Vanizem 是 0 筆。",
+            "restrictionNote": "id 17727：部位種子，外文 melegueta pepper，學名 Aframomum melegueta，可供直接食用，備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "天堂椒",
+            "matchedName": "",
+            "note": "Vanizem、Aframomum、melegueta 在添加物都是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "天堂椒",
+            "matchedName": "",
+            "note": "更新歷程沒有天堂椒或 Vanizem 的異動。資料時間戳 2026-12-06 06:19。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",

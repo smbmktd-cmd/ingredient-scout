@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-06",
+  "example": false,
+  "title": "2026-12-06 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：AlphaSize、Vanizem 為新聞；Sepibright、Nuherbs 五味子為展覽；Feiolix 為產業報導。未收未確認安全性項目：麥角硫因（ErgoActive，id 17744）、神經醯胺純化物（Ceramosides，id 16538）、S-腺苷甲硫胺酸（Adonat，id 16558）、阿勃勒果實與葉（CaFi，Cassia fistula，id 16685）、白樺茸（Chagadvance，id 16436）、水飛薊（id 16028）、銀杏葉（id 16029）。草莓葉不是野草莓果實，也不是草莓種子萃取。Alpha-GPC 不是磷脂醯膽鹼，也不是重酒石酸膽鹼或氯化膽鹼。斐濟果不是番石榴。天堂椒不是黑豆蔻，也不是薑。卡爾迪克的 SerinAid 不是 AlphaSize。頂韻與富鉑的 Seppic 自述沒有點名 Sepibright。統園自述 Feiolix 獨家，Anagenix 英文頁沒有點名。若亞方舟的斐濟果粉頁沒有寫 Feiolix。勝昌與順天堂的五味子濃縮製劑不是 Nuherbs。香港速動不是台灣公司。",
+  "picks": [
+    "sepibright",
+    "alphasize",
+    "feiolix",
+    "vanizem",
+    "nuherbs-schisandra"
+  ]
+}

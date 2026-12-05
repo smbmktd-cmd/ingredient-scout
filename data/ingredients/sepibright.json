@@ -1,0 +1,154 @@
+{
+  "id": "sepibright",
+  "example": false,
+  "names": {
+    "commonZh": "草莓葉萃取物",
+    "commonEn": "strawberry leaf extract",
+    "trade": "Sepibright（Seppic 的商品名。頁上寫 SEPIBRIGHT）",
+    "scientific": "這次讀到的產品頁、上市稿與 Vitafoods 產品頁都寫草莓葉，沒有寫學名。產地寫法國布列塔尼 Plougastel。不是野草莓果實，也不是草莓種子萃取。"
+  },
+  "supply": {
+    "supplierName": "Seppic",
+    "supplierCountry": "法國（總部頁寫 La Garenne-Colombes。原料與製造這次讀到的說法是法國，葉來自布列塔尼 Plougastel）",
+    "relationship": "unknown",
+    "taiwanPartyName": "頂韻實業、富鉑實業（兩家都自述與 Seppic 有關，頁上沒有 Sepibright）",
+    "relationshipNote": "2026-12-06 以 Sepibright、SEPIBRIGHT、Seppic、草莓葉、strawberry leaf、Fragaria，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開頂韻關於頁、頂韻品牌頁與富鉑供應商頁。頂韻關於頁自述 2018 年 1 月取得 Seppic 活性成分臺灣區獨家代理權。品牌頁對 SEPPIC 的說明是美白、除皺、保濕與積雪草，沒有寫 Sepibright。富鉑頁把 FRANCE SEPPIC 寫成鑽研藥品活性成分與賦型劑，擅長藥品、疫苗、保健食品，也沒有寫 Sepibright。Seppic 據點頁沒有台灣辦公室。兩家自述並存，這次沒有升格成 Sepibright 的原廠獨家代理。北歐經銷 Alsiano 的頁在丹麥，不是台灣。發布前再以「Sepibright 台灣」「Seppic 草莓葉 代理」複查，沒有新的產品頁點名這個商品名。查核日 2026-12-06。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "「草莓葉」與商品名 Sepibright 在原料分頁是 0 筆。關鍵字「草莓」3 筆都不是葉：野草莓果實可供直接食用，草莓種子萃取要標孩童過敏與葡萄柚汁用藥警語，另一筆是奇異果種子萃取的警語提到草莓種子。添加物這些詞是 0 筆。葉沒有被列成未確認安全性。",
+    "lookupDate": "2026-12-06",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "草莓葉",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Sepibright、SEPIBRIGHT 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "草莓",
+        "category": "",
+        "resultCount": 3,
+        "matchedName": "野草莓；蛇菓；森林草莓；奇異果種子萃取物；草莓種子萃取物",
+        "restrictionNote": "id 17133：部位果實，學名 Fragaria vesca，可供直接食用，備註空白。id 17364：部位種子，學名 Fragaria x ananassa Duch，須標示「本產品可能引起孩童過敏」及「不能飲用葡萄柚原汁之用藥者應特別注意」。id 17363 是奇異果種子，警語正文提到草莓種子萃取物。",
+        "unconfirmedSafety": false,
+        "note": "三筆都不是葉。Fragaria 同樣是這 3 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "草莓",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "草莓葉、Sepibright、Fragaria 在添加物都是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "草莓葉",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有草莓葉或 Sepibright 的異動。資料時間戳 2026-12-06 06:19。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-06 連線原料平台與添加物清單，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。筆數依查詢助手，時間戳 2026-12-06 06:19。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Seppic 產品頁：寫 patent-pending，標準化多酚與鞣花單寧，建議量 300 mg/天，並寫長期記憶、學習與自覺壓力。同頁寫這些句子來自該公司的臨床試驗，主管機關沒有評估。",
+      "Seppic 2026-05-05 上市稿：98 名 60–80 歲、自述有認知困難的男女，每日 300 mg 或安慰劑、12 週。稿中寫 6 週視覺情節記憶錯誤減少 18%、分數增加 11%；60–69 歲在 12 週的語文情節記憶，回憶字數增加 25%、辨識正確率改善 5.5%；6 週自覺壓力下降。",
+      "Nutrition Insight 2026-05-05：產品經理說這項試驗當時尚未發表。NutraIngredients 2026-05-11 引行銷經理，把葉子寫成布列塔尼農民通常丟棄的部位，製程是水萃取。這次沒有打開期刊全文。"
+    ],
+    "suggestedDosage": "Seppic 產品頁與 2026-05-05 上市稿寫每日 300 mg 粉末。試驗描述也是這個劑量、12 週。",
+    "dosageNote": "300 mg 是供應商建議，也是該公司描述的試驗劑量，不是平台上限。葉這次沒有列名，果實與種子的列名不能套到葉子。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "產品頁與新聞都寫 patent-pending，沒有給號碼。這次沒有打開專利全文，不把申請中填成有核准專利，也不填成無。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "公司描述 98 人、300 mg、12 週的試驗。Nutrition Insight 2026-05-05 寫當時尚未發表。這次沒有打開期刊全文，不標成臨床文獻。產品頁引用的 Foods 2023 與 Molecular Aspects of Medicine 2023 是鞣花單寧與尿石素的一般文獻，不是這個商品名的試驗。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://article-cns.cnsmedia.com/articleimgs/resized_rect_newsimages/900/639135661177085351Seppic_booth.webp",
+      "localPath": "",
+      "caption": "Nutrition Insight 2026-05-05 稿的 Seppic 攤位圖。Seppic 產品頁是動態載入，這次沒有取得原廠產品特寫。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SEPIBRIGHT at Vitafoods Europe 2026",
+      "url": "https://visitor.vitafoodsglobal.com/event/vitafoods-europe-2026/product/UHJvZHVjdF8xNDY3ODk4",
+      "publisher": "Vitafoods Europe",
+      "channel": "exhibition",
+      "accessed": "2026-12-06",
+      "whatItContributes": "展會產品頁：草莓葉萃取，認知與健康老化，膠囊與粉末。"
+    },
+    {
+      "title": "Vitafoods Europe 2026 live: Seppic enters brain health market with cognitive booster",
+      "url": "https://www.nutritioninsight.com/news/seppic-sepibright-cognition-vitafoods-europe-2026.html",
+      "publisher": "Nutrition Insight",
+      "channel": "news",
+      "accessed": "2026-12-06",
+      "whatItContributes": "2026-05-05：展場發布，以及試驗當時尚未發表。"
+    },
+    {
+      "title": "SEPIBRIGHT",
+      "url": "https://www.seppic.com/product/sepibright",
+      "publisher": "Seppic",
+      "channel": "supplier_site",
+      "accessed": "2026-12-06",
+      "whatItContributes": "300 mg/天、patent-pending，以及多酚與鞣花單寧。"
+    },
+    {
+      "title": "Seppic launches SEPIBRIGHT",
+      "url": "https://www.seppic.com/article/Seppic-launches-SEPIBRIGHT-an-upcycled-strawberry-leaf-nutraceutical-extract-for-cognition-and-healthy-aging",
+      "publisher": "Seppic",
+      "channel": "supplier_site",
+      "accessed": "2026-12-06",
+      "whatItContributes": "2026-05-05：98 人、300 mg、12 週，以及公司寫的百分比。"
+    },
+    {
+      "title": "關於頂韻",
+      "url": "https://toprhyme.com.tw/about.php",
+      "publisher": "頂韻實業",
+      "channel": "other",
+      "accessed": "2026-12-06",
+      "whatItContributes": "公司自述 2018 年 1 月取得 Seppic 活性成分臺灣區獨家代理權。沒有寫 Sepibright。"
+    },
+    {
+      "title": "富鉑供應商品牌",
+      "url": "https://www.elgin.com.tw/load_page/get_suppliers_page/2",
+      "publisher": "富鉑實業",
+      "channel": "other",
+      "accessed": "2026-12-06",
+      "whatItContributes": "頁上有 FRANCE SEPPIC，句子寫藥品、疫苗與保健食品。沒有寫 Sepibright。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-06",
+    "notes": "從 Vitafoods Europe 2026 的 Sepibright 產品頁進到 Nutrition Insight 同日展場稿、Seppic 產品頁與上市稿，再對頂韻與富鉑的 Seppic 頁。野草莓果實與草莓種子萃取沒有併成這個葉子。98 人試驗尚未看到期刊全文，不標臨床。"
+  }
+}

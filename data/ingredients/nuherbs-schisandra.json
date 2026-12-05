@@ -1,0 +1,144 @@
+{
+  "id": "nuherbs-schisandra",
+  "example": false,
+  "names": {
+    "commonZh": "北五味子果實",
+    "commonEn": "northern schisandra fruit",
+    "trade": "無獨立商品名。Nuherbs 以 FairWild 認證的北五味子果實供貨，商品頁標題是 You Ji Wu Wei Zi（有機五味子），不是另一個萃取品牌名。",
+    "scientific": "Schisandra chinensis。FairWild 與 Nuherbs 寫的是果實，習稱北五味子。平台同一筆也列了 Schisandra sphenanthera，那是華中五味子，不是這次的貨。"
+  },
+  "supply": {
+    "supplierName": "Nuherbs",
+    "supplierCountry": "美國（FairWild 參與者頁寫美國。認證果實的供應者頁寫中國吉林）",
+    "relationship": "unknown",
+    "taiwanPartyName": "勝昌製藥廠、順天堂藥廠（藥品濃縮製劑採用五味子，不是 Nuherbs 的代理）",
+    "relationshipNote": "2026-12-06 以 Nuherbs、FairWild、五味子、北五味子、Schisandra chinensis、You Ji Wu Wei Zi，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Nuherbs 商品頁、FairWild 參與者頁、勝昌許可證頁與順天堂許可證頁。沒有看到 Nuherbs 或 FairWild 五味子的台灣代理頁。勝昌「五味子濃縮散」衛署藥製 016569、順天堂「五味子濃縮顆粒」衛署藥製 046923，都是調劑專用藥品，處方寫五味子。同植物的藥品製劑不是這個供貨的原料代理。發布前再以「Nuherbs 台灣」「FairWild 五味子 代理」複查，沒有新的代理頁。查核日 2026-12-06。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "「五味子」1 筆，id 16805，學名同時寫 Schisandra chinensis 與 Schisandra sphenanthera，部位果實，次分類供茶包、膳食調理包或萃取後作為原料，備註空白，沒有未確認標記。Nuherbs 這次寫的是北五味子果實。商品名沒有獨立品牌可查，FairWild 是 0 筆。添加物「五味子」是 0 筆。列名沒有寫每日毫克上限。",
+    "lookupDate": "2026-12-06",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "五味子",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "五味子",
+        "restrictionNote": "id 16805：部位果實，外文 Fructus Schisandrae，學名 Schisandra chinensis（Turcz.）Baillon 與 Schisandra sphenanthera Rehd.et Wils.，供茶包、膳食調理包或萃取後作為原料，備註空白。",
+        "unconfirmedSafety": false,
+        "note": "Schisandra 同樣是這 1 筆。FairWild、Nuherbs 是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "五味子",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Schisandra、FairWild 在添加物都是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "五味子",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有五味子或 Nuherbs 的異動。資料時間戳 2026-12-06 06:19。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-06 連線原料詳細頁 id 16805，TCP 已接上，TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-06 06:19。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Nutraceuticals World 2025-08-06：Nuherbs 宣布北五味子取得 FairWild，並寫果實在中醫裡被當作補養用的 tonic。這是認證新聞，不是一項新的人體試驗。",
+      "Nutraceuticals World 2025-10-16：SupplySide 攤位預告展出 FairWild 五味子的乾燥品、粉末與液態萃取，並寫 2026 年產季另有有機認證。沒有寫毫克。",
+      "臺灣中藥典第五版北五味子條寫功能為斂肺止咳、補腎澀精、止瀉、寧心安神、益氣生津、斂汗，用法與用量 1.5–7.5 g。那是藥材條文，不是 Nuherbs 的食品建議，也不是這次 FairWild 批次的試驗。"
+    ],
+    "suggestedDosage": "Nuherbs 商品頁、FairWild 頁與兩則 Nutraceuticals World 稿都沒有寫食品用的每日毫克。臺灣中藥典第五版對北五味子寫 1.5–7.5 g，對象是藥材。",
+    "dosageNote": "1.5–7.5 g 是藥典的藥材用量，不是平台上限，也不是 Nuherbs 建議的食品劑量。id 16805 沒有寫每日限量。食品用途這次讀到的次分類是茶包、膳食調理包或萃取後作為原料。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "FairWild 是野生採集認證，不是專利。這次沒有另做 Nuherbs 五味子的專利檢索，不填成無。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "認證新聞與商品頁沒有點名一篇使用這批 FairWild 果實的人體試驗。一般五味子論文不拿來標這個供貨的臨床證據。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://d2e41pmcinvldp.cloudfront.net/spree/taxons/default_product_images/000/000/155/normal/smallproducts-organics1.jpg?1556100555",
+      "localPath": "",
+      "caption": "Nuherbs 有機五味子商品頁的分類預設圖。不是果實特寫。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nuherbs to Showcase FairWild Certified Schisandra",
+      "url": "https://www.nutraceuticalsworld.com/live_from_shows/nuherbs-to-showcase-fairwild-certified-schisandra/",
+      "publisher": "Nutraceuticals World",
+      "channel": "exhibition",
+      "accessed": "2026-12-06",
+      "whatItContributes": "2025-10-16：SupplySide 攤位 7301，乾燥、粉末與液態萃取，以及 2026 年有機。"
+    },
+    {
+      "title": "Nuherbs Celebrates 45th Anniversary with Schisandra FairWild Certification",
+      "url": "https://www.nutraceuticalsworld.com/breaking-news/nuherbs-celebrates-45th-anniversary-with-schisandra-fairwild-certification/",
+      "publisher": "Nutraceuticals World",
+      "channel": "news",
+      "accessed": "2026-12-06",
+      "whatItContributes": "2025-08-06：FairWild 涵蓋乾燥品與萃取，產地敘述是中國北方。"
+    },
+    {
+      "title": "You Ji Wu Wei Zi",
+      "url": "https://nuherbs.com/products/100-organic-schisandra-fruit",
+      "publisher": "Nuherbs",
+      "channel": "supplier_site",
+      "accessed": "2026-12-06",
+      "whatItContributes": "有機五味子果實，學名 Schisandra chinensis。沒有毫克。"
+    },
+    {
+      "title": "Nuherbs on FairWild",
+      "url": "https://www.fairwild.org/all-fairwild-participants/nuherbs",
+      "publisher": "FairWild Foundation",
+      "channel": "other",
+      "accessed": "2026-12-06",
+      "whatItContributes": "認證物種是 Northern Schisandra，學名 Schisandra chinensis，部位果實。"
+    },
+    {
+      "title": "勝昌五味子濃縮散許可證",
+      "url": "https://service.mohw.gov.tw/DOCMAP/CusSite/TCMLResultDetail.aspx?LICENUM=016569&LICEWORDID=01",
+      "publisher": "衛生福利部",
+      "channel": "other",
+      "accessed": "2026-12-06",
+      "whatItContributes": "衛署藥製 016569，調劑專用。每公克含五味子 2.14 g 製成浸膏。不是 Nuherbs。"
+    },
+    {
+      "title": "順天堂五味子濃縮顆粒許可證",
+      "url": "https://service.mohw.gov.tw/DOCMAP/CusSite/TCMLResultDetail.aspx?LICENUM=046923&LICEWORDID=01",
+      "publisher": "衛生福利部",
+      "channel": "other",
+      "accessed": "2026-12-06",
+      "whatItContributes": "衛署藥製 046923，調劑專用。處方含五味子。不是 Nuherbs。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-06",
+    "notes": "從 Nutraceuticals World 2025-10-16 的 SupplySide 預告進到 2025-08-06 認證稿、Nuherbs 商品頁與 FairWild 頁，再對勝昌與順天堂的許可證。華中五味子列在同一筆平台資料，但 FairWild 寫的是北五味子。藥典的 1.5–7.5 g 沒有寫成食品建議。"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": "kyoh",
+  "example": false,
+  "names": {
+    "commonZh": "芝麻菜葉萃取物（火箭菜）",
+    "commonEn": "rocket leaf extract (arugula, salad rocket)",
+    "trade": "Kyoh（Pharmactive 的商品名。頁上寫 Kyoh。標準化指標寫 Erucosides）",
+    "scientific": "Eruca sativa。2025 年 Molecules 寫乾葉的含水乙醇萃取。部位是葉。不是種子油。生資頁另寫萃取比例 2–3:1，原廠這次打開的頁沒有寫這個比例。"
+  },
+  "supply": {
+    "supplierName": "Pharmactive Biotech Products, S.L.U.",
+    "supplierCountry": "西班牙（論文寫馬德里自有工廠。官網地址在 Alcobendas。原料寫來自歐洲農戶）",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "生資有限公司（該公司原料列表自述。頁上亦寫 Nutrisense）",
+    "relationshipNote": "2026-12-07 以 Kyoh、Erucosides、芝麻菜、芝麻菜萃取、Eruca sativa、rocket leaf、arugula，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開生資的 Kyoh 頁、生資原料列表、綠茵代理搜尋，以及 Pharmactive 的 Kyoh 文。生資列表標題寫「精選代理保健食品原料」，其中有「芝麻菜萃取1.5% Kyoh®」。產品頁寫西班牙 Pharmactive、Eruca sativa 葉、Erucosides 至少 1.5%、用量 100/300 mg、水／乙醇萃取。個別產品頁沒有寫總代理或獨家。Pharmactive 這次讀到的英文頁沒有點名生資。這是該公司列表的自述，不升格成原廠證實或獨家。綠茵代理搜尋「Kyoh」這次沒有列出原料卡。發布前再以「Kyoh 台灣」「芝麻菜萃取 代理」複查，沒有第二家台灣產品頁點名這個商品名。查核日 2026-12-07。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "「芝麻菜」1 筆，id 17128，外文 rocket salad，學名 Eruca sativa，部位葉，次分類可供直接食用，備註空白，沒有未確認標記。商品名 Kyoh 是 0 筆。添加物「芝麻菜」「Eruca」是 0 筆。列名沒有寫每日毫克上限，也沒有另列葉萃取。",
+    "lookupDate": "2026-12-07",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "芝麻菜",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "芝麻菜",
+        "restrictionNote": "id 17128：部位葉，外文 rocket salad，學名 Eruca sativa，可供直接食用，備註空白。",
+        "unconfirmedSafety": false,
+        "note": "Eruca 是同一筆。Kyoh、Erucosides、火箭菜是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "芝麻菜",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Eruca、Kyoh 在添加物都是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "芝麻菜",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有芝麻菜或 Kyoh 的異動。資料時間戳 2026-12-07 06:16。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-07 連線原料詳細頁 id 17128，TLS 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-07 06:16。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Pharmactive 2026-04-21 新聞稿：芝麻菜葉萃取，標準化 Erucosides 高於 1.5%，類黃酮苷 1.5%–3.0%，主要是槲皮素、山奈酚與異鼠李素的苷。公司建議一開始每日 300 mg，其後維持 100 mg。稿中寫人體試驗預計在當年稍後發表。這是供應商說法。",
+      "Molecules 2025：Kyoh 乾粉，含水乙醇萃取，Erucosides 高於 1.5%（w/w），總類黃酮 2.1%。人體毛囊真皮乳頭細胞裡，0.0001% 與 0.00003% 增加增殖；0.001%、24 小時，VEGF 基因表現 +267.3%、FGF7 +244.3%；NRF2 +71.2%。較高的 0.03% 與 0.01% 因為顏色干擾沒有評估。這是細胞試驗的濃度，不是口服毫克。",
+      "Nutritional Outlook 2026-04-28 把同一則發布寫成 non-GMO and irradiated。公司新聞稿寫的是 non-GMO and non-irradiated。兩處相反，都留下。"
+    ],
+    "suggestedDosage": "公司新聞稿與 Nutritional Outlook 寫一開始每日 300 mg，其後 100 mg。生資頁的用量欄寫 100/300 mg。細胞試驗用的是培養基百分比，不是這個口服劑量。",
+    "dosageNote": "300 mg 與 100 mg 是供應商建議。id 17128 沒有寫每日限量。這次沒有打開已刊出的 Kyoh 人體論文。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "論文把製程寫成已註冊的 ActiveNature 專有技術。2026-12-07 以 Kyoh、Erucosides、Pharmactive、Eruca sativa leaf 在 Google Patents 檢索，沒有打開一件申請人是 Pharmactive、且權利要求點名 Kyoh 或芝麻菜葉萃取的專利。生資頁寫原廠有專利萃取技術，沒有給號碼。沒有號碼就不填有專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Kyoh Rocket Leaf Extract Regulates Proliferation and VEGF and FGF7 Expression in Human Dermal Follicle Papilla Cells",
+        "url": "https://www.mdpi.com/1420-3049/30/7/1489",
+        "note": "Molecules，2025-03-27。DOI 10.3390/molecules30071489。作者單位含 Pharmactive Biotech Products S.L.U.。樣本由該公司馬德里工廠提供。人體毛囊真皮乳頭細胞，不是受試者口服試驗。"
+      }
+    ],
+    "note": "2026-04-21 新聞稿寫人體試驗預計當年稍後發表。到 2026-12-07 這次沒有打開那篇已刊出的人體論文，不把新聞稿的預告算成臨床文獻。"
+  },
+  "evidenceLevels": [
+    "cell"
+  ],
+  "images": [
+    {
+      "url": "https://mma.prnewswire.com/media/2961601/Kyoh_for_Hair_Growth.jpg",
+      "localPath": "",
+      "caption": "Pharmactive 2026-04-21 新聞稿附的 Kyoh 照片。這次打開的 Pharmactive 文章頁沒有另放產品圖。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pharmactive Launches Kyoh for Hair Growth Support",
+      "url": "https://www.prnewswire.com/news-releases/pharmactive-launches-kyoh-for-hair-growth-support-302748384.html",
+      "publisher": "PR Newswire／Pharmactive",
+      "channel": "news",
+      "accessed": "2026-12-07",
+      "whatItContributes": "2026-04-21：葉萃取、Erucosides 高於 1.5%、300 mg 後 100 mg、Vitafoods Europe 攤位 5D28，以及 non-irradiated。"
+    },
+    {
+      "title": "Pharmactive to Launch Hair Health Ingredient, Kyoh, at Vitafoods Europe",
+      "url": "https://www.nutritionaloutlook.com/view/pharmactive-to-launch-hair-health-ingredient-kyoh-at-vitafoods-europe",
+      "publisher": "Nutritional Outlook",
+      "channel": "news",
+      "accessed": "2026-12-07",
+      "whatItContributes": "2026-04-28：轉述同一劑量與基因表現數字，並把輻照寫成 irradiated。"
+    },
+    {
+      "title": "Kyoh Rocket Leaf Extract Regulates Proliferation and VEGF and FGF7 Expression in Human Dermal Follicle Papilla Cells",
+      "url": "https://www.mdpi.com/1420-3049/30/7/1489",
+      "publisher": "Molecules",
+      "channel": "paper",
+      "accessed": "2026-12-07",
+      "whatItContributes": "細胞試驗的濃度、類黃酮 2.1%，以及馬德里工廠。"
+    },
+    {
+      "title": "芝麻菜萃取物 Kyoh",
+      "url": "https://www.nutrisense.com.tw/ingredients/arugula-extract-kyoh/",
+      "publisher": "生資有限公司",
+      "channel": "supplier_site",
+      "accessed": "2026-12-07",
+      "whatItContributes": "台灣頁自列 Kyoh、100/300 mg、水／乙醇與 2–3:1。列表把這支放在代理原料項下。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-07",
+    "notes": "從 2026-04-21 的 Pharmactive 新聞稿進到 Nutritional Outlook 的轉述、Molecules 論文，再到生資的台灣產品頁。Vitafoods Europe 是稿裡的發表場合。CPHI Milan 的 Nutrition Insight 2026-09-28 也點名 Kyoh，沒有另寫劑量。"
+  }
+}

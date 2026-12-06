@@ -1,0 +1,141 @@
+{
+  "id": "abg10",
+  "example": false,
+  "names": {
+    "commonZh": "熟成黑蒜萃取物",
+    "commonEn": "aged black garlic extract",
+    "trade": "Abg10+（Pharmactive 的商品名。美國站寫美國與中國亦稱 Garlace。生資頁寫 Abg10+）",
+    "scientific": "Allium sativum L.。官網寫西班牙種的蒜球，再經控制溫濕度熟成後萃取。不是其他蔥屬。"
+  },
+  "supply": {
+    "supplierName": "Pharmactive Biotech Products, S.L.U.",
+    "supplierCountry": "西班牙（官網寫 Castilla la Mancha 自有蒜田，公司地址在 Alcobendas。美國站另寫 Garlace）",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "生資有限公司（該公司原料列表自述。頁上亦寫 Nutrisense）",
+    "relationshipNote": "2026-12-07 以 Abg10、ABG10+、Garlace、黑蒜、黑大蒜、熟成黑蒜、aged black garlic、Allium sativum，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開生資的 Abg10+ 頁、生資原料列表、Pharmactive 英文產品頁、Vitafoods Asia 產品頁，以及 2020-01-29 的 NutraIngredients。生資列表標題寫「精選代理保健食品原料」，其中有「黑大蒜萃取物 Abg10+®」。產品頁寫西班牙 Pharmactive、SAC 至少 0.1%，製程名稱寫 ABG COOL-Tech。個別產品頁沒有寫總代理或獨家。Pharmactive 產品頁把製程寫成 ActiveNature，沒有點名生資，也沒有寫 COOL-Tech。兩種製程名稱都留下。NutraIngredients 2020-01-29 引公司說法，寫當時已在澳洲、台灣與新加坡銷售，沒有寫經銷公司。綠茵代理搜尋沒有列出 Abg10。這是生資列表的自述，不升格成原廠證實或獨家。查核日 2026-12-07。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "「蒜」1 筆，id 17730，學名 Allium sativum，部位球莖、嫩莖葉，次分類可供直接食用，備註空白，沒有未確認標記。「黑蒜」「黑大蒜」「ABG10」是 0 筆。添加物「蒜」是 0 筆。生資頁寫平台核准黑大蒜萃取物，這次查詢沒有那一列，不採用那個說法。",
+    "lookupDate": "2026-12-07",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "蒜",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "蒜",
+        "restrictionNote": "id 17730：部位球莖、嫩莖葉，學名 Allium sativum，可供直接食用，備註空白。",
+        "unconfirmedSafety": false,
+        "note": "Allium sativum 是這 1 筆。黑蒜、黑大蒜、熟成蒜、ABG10、Garlace 是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "蒜",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "黑蒜、ABG10 在添加物都是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "蒜",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有蒜或 Abg10 的異動。資料時間戳 2026-12-07 06:16。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-07 連線原料詳細頁 id 17730，TLS 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-07 06:16。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Pharmactive 產品頁：熟成黑蒜萃取，Agedgarlides 以 HPLC 至少 0.12%，其中 S-烯丙基-L-半胱胺酸至少 0.10%、S-1-丙烯基-L-半胱胺酸至少 0.10 mg/g、S-烯丙基巯基半胱胺酸至少 0.10 mg/g。頁上把抗氧化寫成可達一般白蒜的 10 倍，並寫血壓與氧化壓力。這是供應商頁的說法，星號註明依據可另索取。",
+      "Nutrients 2023：一級高血壓且已用藥的成人，每日 1 錠 250 mg Abg10+（0.25 mg SAC）或安慰劑、12 週。摘要寫收縮壓與舒張壓減少 1.8 與 1.5 mmHg，信賴區間仍含小幅上升。內文寫門診血壓的雙因子變異數分析沒有顯著治療效應。兩段都留下。",
+      "Frontiers in Nutrition 2026：同一 250 mg、12 週設計，75 名一級高血壓成人。傳統血脂（總膽固醇、LDL-C、HDL-C、三酸甘油酯）沒有統計上顯著變化。核磁共振脂蛋白亞分的差異寫成探索性、名義顯著，需要預先設定終點的試驗再確認。"
+    ],
+    "suggestedDosage": "已刊出的 2023 與 2026 年試驗都是每日 250 mg，提供 0.25 mg SAC。產品頁沒有另寫一個日常公克數。生資頁沒有寫毫克。",
+    "dosageNote": "250 mg 是這兩篇論文的每日劑量。id 17730 沒有寫每日限量。10 倍抗氧化是供應商頁的比較，這次沒有打開那份原始數據。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "產品頁與 2020 年 NutraIngredients 都把熟成製程寫成專利或專有技術。2026-12-07 以 Abg10、Pharmactive、aged black garlic、ActiveNature 在 Google Patents 檢索，打開的黑蒜製程專利申請人不是 Pharmactive。沒有對上號碼，不填有專利。生資頁的 COOL-Tech 也沒有給號碼。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Antihypertensive Effects of an Optimized Aged Garlic Extract in Subjects with Grade I Hypertension and Antihypertensive Drug Therapy",
+        "url": "https://www.mdpi.com/2072-6643/15/17/3691",
+        "note": "Nutrients，2023。DOI 10.3390/nu15173691。錠劑由 Pharmactive 製造，每錠 250 mg 萃取、0.25 mg SAC。蒜來自 Las Pedroñeras。"
+      },
+      {
+        "title": "Effects of aged black garlic (ABG10+) on lipoprotein subclass composition in Grade I hypertension",
+        "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1869617/full",
+        "note": "Frontiers in Nutrition，2026。DOI 10.3389/fnut.2026.1869617。登錄 NCT04915053。每日 250 mg。傳統血脂沒有顯著變化。"
+      }
+    ],
+    "note": "兩篇都是人體試驗，結論強度不同，卡片上分開寫。供應商另提 2022 年膽固醇試驗與 2024 年 Foods 指紋分析，這次沒有打開那兩篇全文，不另算文獻。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://pharmactive.eu/wp-content/uploads/2020/02/Bote-Abg10-nuevo-redimensionado.jpg",
+      "localPath": "",
+      "caption": "Pharmactive 心血管產品頁的 Abg10+ 瓶身圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Abg10+",
+      "url": "https://visitor.vitafoodsglobal.com/event/vitafoods-asia-2026/product/UHJvZHVjdF8xNDk4NzU2",
+      "publisher": "Vitafoods Asia 2026 產品頁",
+      "channel": "exhibition",
+      "accessed": "2026-12-07",
+      "whatItContributes": "展會產品頁：熟成黑蒜萃取、西班牙蒜、心血管與健康老化定位，攤位列 Pharmactive H5-E22。"
+    },
+    {
+      "title": "Cardiovascular health",
+      "url": "https://pharmactive.eu/ingredient/abg_r-protects-your-heart-health/",
+      "publisher": "Pharmactive",
+      "channel": "supplier_site",
+      "accessed": "2026-12-07",
+      "whatItContributes": "Agedgarlides 與 SAC 規格、Allium sativum、Castilla la Mancha，以及供應商的 10 倍抗氧化說法。"
+    },
+    {
+      "title": "Antihypertensive Effects of an Optimized Aged Garlic Extract",
+      "url": "https://www.mdpi.com/2072-6643/15/17/3691",
+      "publisher": "Nutrients",
+      "channel": "paper",
+      "accessed": "2026-12-07",
+      "whatItContributes": "250 mg、12 週，以及門診血壓與居家血壓兩套結果。"
+    },
+    {
+      "title": "黑大蒜萃取物 Abg10+",
+      "url": "https://www.nutrisense.com.tw/ingredients/aged-black-garlic-abg/",
+      "publisher": "生資有限公司",
+      "channel": "supplier_site",
+      "accessed": "2026-12-07",
+      "whatItContributes": "台灣頁自列 Abg10+、SAC 至少 0.1%，製程寫成 ABG COOL-Tech。列表放在代理原料項下。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-07",
+    "notes": "從 Vitafoods Asia 2026 的 Abg10+ 產品頁進到 Pharmactive 規格頁、2023 與 2026 年論文，再到生資的台灣頁。2020 年 NutraIngredients 只補到「當時寫已在台灣銷售」，沒有公司名。"
+  }
+}

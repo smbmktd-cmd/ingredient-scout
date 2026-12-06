@@ -7,6 +7,698 @@ window.INGREDIENT_CATALOG = {
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-07",
+      "example": false,
+      "notes": "正式五筆。主管道：Kyoh 為新聞；Abg10+、Lustriva、BilVora 為展覽；Cocoamind 為產業報導。未收未確認安全性項目：鋸棕櫚（VeriPalmetto，Serenoa repens，id 16336）、歐洲白蠟樹（Glucevia 文獻用的 Fraxinus excelsior，id 16159）、心葉青牛膽（AuraFen 含的 Tinospora cordifolia，id 16363）、印度小檗（Novaberin 含的 Berberis aristata，id 16080）、石榴花葉與果皮（Pomanox 全果萃取會用到的部位，id 16513）。可可鹼純化物（id 16425）不是 Cocoamind。芝麻菜葉不是種子油。蒜球莖的列名不是生資頁寫的黑大蒜萃取物核准。生資自述代理 Kyoh 與 Abg10+，原廠頁沒有點名，也沒有寫獨家。Cocoactiv 不是 Cocoamind。香港 Food For Life 不是台灣公司。Chromax 的台灣目錄不是 Lustriva。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 2026-04-21 的 Pharmactive 新聞稿進到 Nutritional Outlook 的轉述、Molecules 論文，再到生資的台灣產品頁。Vitafoods Europe 是稿裡的發表場合。CPHI Milan 的 Nutrition Insight 2026-09-28 也點名 Kyoh，沒有另寫劑量。",
+            "scoutDate": "2026-12-07"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Pharmactive 2026-04-21 新聞稿：芝麻菜葉萃取，標準化 Erucosides 高於 1.5%，類黃酮苷 1.5%–3.0%，主要是槲皮素、山奈酚與異鼠李素的苷。公司建議一開始每日 300 mg，其後維持 100 mg。稿中寫人體試驗預計在當年稍後發表。這是供應商說法。",
+              "Molecules 2025：Kyoh 乾粉，含水乙醇萃取，Erucosides 高於 1.5%（w/w），總類黃酮 2.1%。人體毛囊真皮乳頭細胞裡，0.0001% 與 0.00003% 增加增殖；0.001%、24 小時，VEGF 基因表現 +267.3%、FGF7 +244.3%；NRF2 +71.2%。較高的 0.03% 與 0.01% 因為顏色干擾沒有評估。這是細胞試驗的濃度，不是口服毫克。",
+              "Nutritional Outlook 2026-04-28 把同一則發布寫成 non-GMO and irradiated。公司新聞稿寫的是 non-GMO and non-irradiated。兩處相反，都留下。"
+            ],
+            "dosageNote": "300 mg 與 100 mg 是供應商建議。id 17128 沒有寫每日限量。這次沒有打開已刊出的 Kyoh 人體論文。",
+            "suggestedDosage": "公司新聞稿與 Nutritional Outlook 寫一開始每日 300 mg，其後 100 mg。生資頁的用量欄寫 100/300 mg。細胞試驗用的是培養基百分比，不是這個口服劑量。"
+          },
+          "evidenceLevels": [
+            "cell"
+          ],
+          "example": false,
+          "id": "kyoh",
+          "images": [
+            {
+              "caption": "Pharmactive 2026-04-21 新聞稿附的 Kyoh 照片。這次打開的 Pharmactive 文章頁沒有另放產品圖。",
+              "localPath": "",
+              "source": "other",
+              "url": "https://mma.prnewswire.com/media/2961601/Kyoh_for_Hair_Growth.jpg"
+            }
+          ],
+          "literature": {
+            "note": "2026-04-21 新聞稿寫人體試驗預計當年稍後發表。到 2026-12-07 這次沒有打開那篇已刊出的人體論文，不把新聞稿的預告算成臨床文獻。",
+            "refs": [
+              {
+                "note": "Molecules，2025-03-27。DOI 10.3390/molecules30071489。作者單位含 Pharmactive Biotech Products S.L.U.。樣本由該公司馬德里工廠提供。人體毛囊真皮乳頭細胞，不是受試者口服試驗。",
+                "title": "Kyoh Rocket Leaf Extract Regulates Proliferation and VEGF and FGF7 Expression in Human Dermal Follicle Papilla Cells",
+                "url": "https://www.mdpi.com/1420-3049/30/7/1489"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "rocket leaf extract (arugula, salad rocket)",
+            "commonZh": "芝麻菜葉萃取物（火箭菜）",
+            "scientific": "Eruca sativa。2025 年 Molecules 寫乾葉的含水乙醇萃取。部位是葉。不是種子油。生資頁另寫萃取比例 2–3:1，原廠這次打開的頁沒有寫這個比例。",
+            "trade": "Kyoh（Pharmactive 的商品名。頁上寫 Kyoh。標準化指標寫 Erucosides）"
+          },
+          "patent": {
+            "note": "論文把製程寫成已註冊的 ActiveNature 專有技術。2026-12-07 以 Kyoh、Erucosides、Pharmactive、Eruca sativa leaf 在 Google Patents 檢索，沒有打開一件申請人是 Pharmactive、且權利要求點名 Kyoh 或芝麻菜葉萃取的專利。生資頁寫原廠有專利萃取技術，沒有給號碼。沒有號碼就不填有專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-07",
+              "channel": "news",
+              "publisher": "PR Newswire／Pharmactive",
+              "title": "Pharmactive Launches Kyoh for Hair Growth Support",
+              "url": "https://www.prnewswire.com/news-releases/pharmactive-launches-kyoh-for-hair-growth-support-302748384.html",
+              "whatItContributes": "2026-04-21：葉萃取、Erucosides 高於 1.5%、300 mg 後 100 mg、Vitafoods Europe 攤位 5D28，以及 non-irradiated。"
+            },
+            {
+              "accessed": "2026-12-07",
+              "channel": "news",
+              "publisher": "Nutritional Outlook",
+              "title": "Pharmactive to Launch Hair Health Ingredient, Kyoh, at Vitafoods Europe",
+              "url": "https://www.nutritionaloutlook.com/view/pharmactive-to-launch-hair-health-ingredient-kyoh-at-vitafoods-europe",
+              "whatItContributes": "2026-04-28：轉述同一劑量與基因表現數字，並把輻照寫成 irradiated。"
+            },
+            {
+              "accessed": "2026-12-07",
+              "channel": "paper",
+              "publisher": "Molecules",
+              "title": "Kyoh Rocket Leaf Extract Regulates Proliferation and VEGF and FGF7 Expression in Human Dermal Follicle Papilla Cells",
+              "url": "https://www.mdpi.com/1420-3049/30/7/1489",
+              "whatItContributes": "細胞試驗的濃度、類黃酮 2.1%，以及馬德里工廠。"
+            },
+            {
+              "accessed": "2026-12-07",
+              "channel": "supplier_site",
+              "publisher": "生資有限公司",
+              "title": "芝麻菜萃取物 Kyoh",
+              "url": "https://www.nutrisense.com.tw/ingredients/arugula-extract-kyoh/",
+              "whatItContributes": "台灣頁自列 Kyoh、100/300 mg、水／乙醇與 2–3:1。列表把這支放在代理原料項下。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-07 以 Kyoh、Erucosides、芝麻菜、芝麻菜萃取、Eruca sativa、rocket leaf、arugula，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開生資的 Kyoh 頁、生資原料列表、綠茵代理搜尋，以及 Pharmactive 的 Kyoh 文。生資列表標題寫「精選代理保健食品原料」，其中有「芝麻菜萃取1.5% Kyoh®」。產品頁寫西班牙 Pharmactive、Eruca sativa 葉、Erucosides 至少 1.5%、用量 100/300 mg、水／乙醇萃取。個別產品頁沒有寫總代理或獨家。Pharmactive 這次讀到的英文頁沒有點名生資。這是該公司列表的自述，不升格成原廠證實或獨家。綠茵代理搜尋「Kyoh」這次沒有列出原料卡。發布前再以「Kyoh 台灣」「芝麻菜萃取 代理」複查，沒有第二家台灣產品頁點名這個商品名。查核日 2026-12-07。",
+            "supplierCountry": "西班牙（論文寫馬德里自有工廠。官網地址在 Alcobendas。原料寫來自歐洲農戶）",
+            "supplierName": "Pharmactive Biotech Products, S.L.U.",
+            "taiwanPartyName": "生資有限公司（該公司原料列表自述。頁上亦寫 Nutrisense）"
+          },
+          "tfda": {
+            "evidenceNotes": "「芝麻菜」1 筆，id 17128，外文 rocket salad，學名 Eruca sativa，部位葉，次分類可供直接食用，備註空白，沒有未確認標記。商品名 Kyoh 是 0 筆。添加物「芝麻菜」「Eruca」是 0 筆。列名沒有寫每日毫克上限，也沒有另列葉萃取。",
+            "lookupDate": "2026-12-07",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-07 連線原料詳細頁 id 17128，TLS 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-07 06:16。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "芝麻菜",
+                "matchedName": "芝麻菜",
+                "note": "Eruca 是同一筆。Kyoh、Erucosides、火箭菜是 0 筆。",
+                "restrictionNote": "id 17128：部位葉，外文 rocket salad，學名 Eruca sativa，可供直接食用，備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "芝麻菜",
+                "matchedName": "",
+                "note": "Eruca、Kyoh 在添加物都是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "芝麻菜",
+                "matchedName": "",
+                "note": "更新歷程沒有芝麻菜或 Kyoh 的異動。資料時間戳 2026-12-07 06:16。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Vitafoods Asia 2026 的 Abg10+ 產品頁進到 Pharmactive 規格頁、2023 與 2026 年論文，再到生資的台灣頁。2020 年 NutraIngredients 只補到「當時寫已在台灣銷售」，沒有公司名。",
+            "scoutDate": "2026-12-07"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Pharmactive 產品頁：熟成黑蒜萃取，Agedgarlides 以 HPLC 至少 0.12%，其中 S-烯丙基-L-半胱胺酸至少 0.10%、S-1-丙烯基-L-半胱胺酸至少 0.10 mg/g、S-烯丙基巯基半胱胺酸至少 0.10 mg/g。頁上把抗氧化寫成可達一般白蒜的 10 倍，並寫血壓與氧化壓力。這是供應商頁的說法，星號註明依據可另索取。",
+              "Nutrients 2023：一級高血壓且已用藥的成人，每日 1 錠 250 mg Abg10+（0.25 mg SAC）或安慰劑、12 週。摘要寫收縮壓與舒張壓減少 1.8 與 1.5 mmHg，信賴區間仍含小幅上升。內文寫門診血壓的雙因子變異數分析沒有顯著治療效應。兩段都留下。",
+              "Frontiers in Nutrition 2026：同一 250 mg、12 週設計，75 名一級高血壓成人。傳統血脂（總膽固醇、LDL-C、HDL-C、三酸甘油酯）沒有統計上顯著變化。核磁共振脂蛋白亞分的差異寫成探索性、名義顯著，需要預先設定終點的試驗再確認。"
+            ],
+            "dosageNote": "250 mg 是這兩篇論文的每日劑量。id 17730 沒有寫每日限量。10 倍抗氧化是供應商頁的比較，這次沒有打開那份原始數據。",
+            "suggestedDosage": "已刊出的 2023 與 2026 年試驗都是每日 250 mg，提供 0.25 mg SAC。產品頁沒有另寫一個日常公克數。生資頁沒有寫毫克。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "abg10",
+          "images": [
+            {
+              "caption": "Pharmactive 心血管產品頁的 Abg10+ 瓶身圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://pharmactive.eu/wp-content/uploads/2020/02/Bote-Abg10-nuevo-redimensionado.jpg"
+            }
+          ],
+          "literature": {
+            "note": "兩篇都是人體試驗，結論強度不同，卡片上分開寫。供應商另提 2022 年膽固醇試驗與 2024 年 Foods 指紋分析，這次沒有打開那兩篇全文，不另算文獻。",
+            "refs": [
+              {
+                "note": "Nutrients，2023。DOI 10.3390/nu15173691。錠劑由 Pharmactive 製造，每錠 250 mg 萃取、0.25 mg SAC。蒜來自 Las Pedroñeras。",
+                "title": "Antihypertensive Effects of an Optimized Aged Garlic Extract in Subjects with Grade I Hypertension and Antihypertensive Drug Therapy",
+                "url": "https://www.mdpi.com/2072-6643/15/17/3691"
+              },
+              {
+                "note": "Frontiers in Nutrition，2026。DOI 10.3389/fnut.2026.1869617。登錄 NCT04915053。每日 250 mg。傳統血脂沒有顯著變化。",
+                "title": "Effects of aged black garlic (ABG10+) on lipoprotein subclass composition in Grade I hypertension",
+                "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1869617/full"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "aged black garlic extract",
+            "commonZh": "熟成黑蒜萃取物",
+            "scientific": "Allium sativum L.。官網寫西班牙種的蒜球，再經控制溫濕度熟成後萃取。不是其他蔥屬。",
+            "trade": "Abg10+（Pharmactive 的商品名。美國站寫美國與中國亦稱 Garlace。生資頁寫 Abg10+）"
+          },
+          "patent": {
+            "note": "產品頁與 2020 年 NutraIngredients 都把熟成製程寫成專利或專有技術。2026-12-07 以 Abg10、Pharmactive、aged black garlic、ActiveNature 在 Google Patents 檢索，打開的黑蒜製程專利申請人不是 Pharmactive。沒有對上號碼，不填有專利。生資頁的 COOL-Tech 也沒有給號碼。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-07",
+              "channel": "exhibition",
+              "publisher": "Vitafoods Asia 2026 產品頁",
+              "title": "Abg10+",
+              "url": "https://visitor.vitafoodsglobal.com/event/vitafoods-asia-2026/product/UHJvZHVjdF8xNDk4NzU2",
+              "whatItContributes": "展會產品頁：熟成黑蒜萃取、西班牙蒜、心血管與健康老化定位，攤位列 Pharmactive H5-E22。"
+            },
+            {
+              "accessed": "2026-12-07",
+              "channel": "supplier_site",
+              "publisher": "Pharmactive",
+              "title": "Cardiovascular health",
+              "url": "https://pharmactive.eu/ingredient/abg_r-protects-your-heart-health/",
+              "whatItContributes": "Agedgarlides 與 SAC 規格、Allium sativum、Castilla la Mancha，以及供應商的 10 倍抗氧化說法。"
+            },
+            {
+              "accessed": "2026-12-07",
+              "channel": "paper",
+              "publisher": "Nutrients",
+              "title": "Antihypertensive Effects of an Optimized Aged Garlic Extract",
+              "url": "https://www.mdpi.com/2072-6643/15/17/3691",
+              "whatItContributes": "250 mg、12 週，以及門診血壓與居家血壓兩套結果。"
+            },
+            {
+              "accessed": "2026-12-07",
+              "channel": "supplier_site",
+              "publisher": "生資有限公司",
+              "title": "黑大蒜萃取物 Abg10+",
+              "url": "https://www.nutrisense.com.tw/ingredients/aged-black-garlic-abg/",
+              "whatItContributes": "台灣頁自列 Abg10+、SAC 至少 0.1%，製程寫成 ABG COOL-Tech。列表放在代理原料項下。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-07 以 Abg10、ABG10+、Garlace、黑蒜、黑大蒜、熟成黑蒜、aged black garlic、Allium sativum，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開生資的 Abg10+ 頁、生資原料列表、Pharmactive 英文產品頁、Vitafoods Asia 產品頁，以及 2020-01-29 的 NutraIngredients。生資列表標題寫「精選代理保健食品原料」，其中有「黑大蒜萃取物 Abg10+®」。產品頁寫西班牙 Pharmactive、SAC 至少 0.1%，製程名稱寫 ABG COOL-Tech。個別產品頁沒有寫總代理或獨家。Pharmactive 產品頁把製程寫成 ActiveNature，沒有點名生資，也沒有寫 COOL-Tech。兩種製程名稱都留下。NutraIngredients 2020-01-29 引公司說法，寫當時已在澳洲、台灣與新加坡銷售，沒有寫經銷公司。綠茵代理搜尋沒有列出 Abg10。這是生資列表的自述，不升格成原廠證實或獨家。查核日 2026-12-07。",
+            "supplierCountry": "西班牙（官網寫 Castilla la Mancha 自有蒜田，公司地址在 Alcobendas。美國站另寫 Garlace）",
+            "supplierName": "Pharmactive Biotech Products, S.L.U.",
+            "taiwanPartyName": "生資有限公司（該公司原料列表自述。頁上亦寫 Nutrisense）"
+          },
+          "tfda": {
+            "evidenceNotes": "「蒜」1 筆，id 17730，學名 Allium sativum，部位球莖、嫩莖葉，次分類可供直接食用，備註空白，沒有未確認標記。「黑蒜」「黑大蒜」「ABG10」是 0 筆。添加物「蒜」是 0 筆。生資頁寫平台核准黑大蒜萃取物，這次查詢沒有那一列，不採用那個說法。",
+            "lookupDate": "2026-12-07",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-07 連線原料詳細頁 id 17730，TLS 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-07 06:16。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "蒜",
+                "matchedName": "蒜",
+                "note": "Allium sativum 是這 1 筆。黑蒜、黑大蒜、熟成蒜、ABG10、Garlace 是 0 筆。",
+                "restrictionNote": "id 17730：部位球莖、嫩莖葉，學名 Allium sativum，可供直接食用，備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "蒜",
+                "matchedName": "",
+                "note": "黑蒜、ABG10 在添加物都是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "蒜",
+                "matchedName": "",
+                "note": "更新歷程沒有蒜或 Abg10 的異動。資料時間戳 2026-12-07 06:16。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 WholeFoods 2026-05-23 的 Vitafoods Europe 新品整理進到 Berkem 產品頁與 4 月公司新聞，再對綠茵的 Cocoactiv 頁，確認不是同一商品名。",
+            "scoutDate": "2026-12-07"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Groupe Berkem 產品頁：日曬、未發酵可可豆的乾萃取，總黃烷醇至少 30%、可可鹼至少 8%、表兒茶素至少 6%，製程寫含水乙醇萃取。建議每日 250–500 mg。頁上描述 105 人、每日 500 mg、兩個月的問卷試驗，一個月時記憶與專注、兩個月時活力與情緒；並寫一個月時 79% 滿意、70% 感到疲勞強度下降、70% 感到專注改善、74% 感到情緒改善。頁上沒有寫安慰劑對照。這是供應商說法。",
+              "WholeFoods Magazine 2026-05-23 的 Vitafoods Europe 新品整理：Cocoamind 來自未發酵、未焙炒的可可豆，公司把它放在認知與情緒。整理沒有寫毫克或人數。"
+            ],
+            "dosageNote": "250–500 mg 是供應商建議。若以頁上可可鹼至少 8% 換算，250 mg 至少約 20 mg 可可鹼，500 mg 至少約 40 mg。id 17373 的每日上限是可可鹼 25 mg。這是規格下限的算術，不是這支批次的檢驗值。批次若高於 8%，250 mg 也可能超過 25 mg。可可鹼純化物本身是另一筆未確認項目。",
+            "suggestedDosage": "產品頁建議每日 250–500 mg。頁上描述的人體問卷用的是每日 500 mg、兩個月。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "cocoamind",
+          "images": [
+            {
+              "caption": "Ingredients Network 產品頁上的 Cocoamind 標誌。原廠產品頁的豆照網址這次直接下載回 403。",
+              "localPath": "",
+              "source": "other",
+              "url": "https://www.ingredientsnetwork.com/47/product/131/75/18/logo-cocoamind-rvb.png"
+            }
+          ],
+          "literature": {
+            "note": "產品頁與 2026-04-27 新聞稿描述 105 人的問卷試驗，這次沒有找到對應的期刊全文。其他可可萃取的試驗（包括 COSMOS）用的不是 Cocoamind，不列進這張卡的文獻。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "cocoa bean extract (sun-dried, non-fermented)",
+            "commonZh": "可可豆萃取物（未發酵、日曬）",
+            "scientific": "Theobroma cacao L.。產品頁寫種子的乾萃取，原料是日曬、未發酵、未焙炒的可可豆。不是可可豆殼，也不是可可脂，更不是可可鹼純化物。",
+            "trade": "Cocoamind（Groupe Berkem 的商品名。頁上寫 Cocoamind）"
+          },
+          "patent": {
+            "note": "2026-12-07 以 Cocoamind、Groupe Berkem、cocoa bean extract、theobromine 檢索，沒有打開一件申請人是 Berkem、且權利要求點名 Cocoamind 的專利。不把其他可可黃烷醇專利算成這支。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-07",
+              "channel": "industry_report",
+              "publisher": "WholeFoods Magazine",
+              "title": "New Products: Vitafoods Europe 2026 Edition",
+              "url": "https://www.wholefoodsmagazine.com/articles/17995-new-products-vitafoods-europe-2026-edition",
+              "whatItContributes": "2026-05-23：Vitafoods Europe 新品整理裡的 Cocoamind，未發酵、未焙炒可可豆。"
+            },
+            {
+              "accessed": "2026-12-07",
+              "channel": "supplier_site",
+              "publisher": "Groupe Berkem",
+              "title": "Cocoamind",
+              "url": "https://health-beauty.groupeberkem.com/en/products/cocoamind/",
+              "whatItContributes": "規格、含水乙醇萃取、250–500 mg，以及 105 人問卷的公司描述。"
+            },
+            {
+              "accessed": "2026-12-07",
+              "channel": "news",
+              "publisher": "Groupe Berkem",
+              "title": "Groupe Berkem launches Cocoamind",
+              "url": "https://www.groupeberkem.com/en/news/launches-cocoamind-nutraceutical-active-ingredient/",
+              "whatItContributes": "2026-04-26：波爾多發布，Vitafoods Europe 攤位 6D118，以及 105 人、兩個月的公司描述。"
+            },
+            {
+              "accessed": "2026-12-07",
+              "channel": "other",
+              "publisher": "綠茵生技",
+              "title": "國際熱銷品牌保健食品原料代理",
+              "url": "https://www.greenynbio.com/product/agent/",
+              "whatItContributes": "台灣代理列表上的可可亞種子萃取物是 Cocoactiv，不是 Cocoamind。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-07 以 Cocoamind、Groupe Berkem、Berkem、可可豆萃取、未發酵可可、非發酵可可、Theobroma cacao extract，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Berkem 產品頁、2026-04-26 公司新聞、2026-08-05 Vitafoods Asia 新聞、綠茵代理列表與「Cocoamind」搜尋、生資原料列表，以及 Azelis 2023-06-01 新聞。綠茵列表有一筆可可亞種子萃取物，名稱是 Cocoactiv，頁上寫 Givaudan 與瑞士巧克力廠，沒有寫 Cocoamind 或 Berkem。同是可可種子萃取，不是這個商品名。生資列表沒有 Cocoamind。Azelis 稿寫自 2023 年起在泰國與韓國經銷 Berkem 的個人保養植物原料，不是台灣，也沒有點名 Cocoamind。發布前再以「Cocoamind 台灣」「可可萃取 Berkem 代理」複查，沒有台灣產品頁或代理頁點名這個商品名。頁面有打開，不是只看到搜尋摘要。查核日 2026-12-07。",
+            "supplierCountry": "法國（2026-04-27 新聞稿寫總部在 Blanquefort，靠近波爾多。生產據點寫法國四地與西班牙 Valencia。可可豆運到該公司設施後做含水乙醇萃取）",
+            "supplierName": "Groupe Berkem",
+            "taiwanPartyName": "本次查無 Cocoamind 的台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "「可可」11 筆裡，和這支有關的是種仁與果肉（id 17216）、可可脂、可可豆殼，以及可可亞種子萃取物（id 17373）。17373 寫由種子經酒精萃取製得，每日以可可鹼計 25 毫克。另有可可鹼純化物 id 16425，未確認安全性、尚不得作為食品原料；這支是含水乙醇的種子萃取，不是那個純化物。添加物「可可」2 筆是焦糖色素與磷脂酸銨的文字命中，不是可可原料。",
+            "lookupDate": "2026-12-07",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-07 連線原料詳細頁 id 17373 與 id 16425，TLS 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。多筆列名與未確認純化物都依查詢助手，時間戳 2026-12-07 06:16。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "可可",
+                "matchedName": "可可；可可亞種子萃取物；可可鹼",
+                "note": "11 筆含可可豆殼、可可脂，以及名稱裡沒有可可、但全文命中的其他油脂。Cocoamind 這個商品名是 0 筆。未確認的是純化物那一筆，不是種子萃取物那一筆。",
+                "restrictionNote": "id 17373：種子經酒精萃取，每日食用限量以可可鹼計 25 毫克。id 17216：部位種仁、果肉，備註空白。id 16425：可可鹼純化物，未確認安全性，尚不得供為食品原料。",
+                "resultCount": 11,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "可可",
+                "matchedName": "焦糖色素；磷脂酸銨",
+                "note": "可可亞、Cocoamind、theobromine 在添加物是 0 筆。",
+                "restrictionNote": "兩筆的使用範圍文字含可可相關詞，品名不是可可萃取。",
+                "resultCount": 2,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "可可",
+                "matchedName": "",
+                "note": "更新歷程沒有可可或 Cocoamind 的異動。資料時間戳 2026-12-07 06:16。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 NutraIngredients 的 SupplySide Global 2026 攤位預告進到 Everwell 產品頁、2021 年論文與兩件美國專利。香港成品頁與印度經銷頁用來核對，沒有把它們寫成台灣關聯。",
+            "scoutDate": "2026-12-07"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Everwell 產品頁：專利複方，每日 160 mg，寫 3 週支持既有頭髮生長、12 週改善膚質。頁上沒有拆兩邊的毫克。",
+              "Journal of Clinical & Experimental Dermatology Research 2021：90 名自述頭髮稀疏、醫師評 Savin/Ludwig I-2 到 II-1 的女性，12 週，三組各 30 人。高劑量是 146.5 mg 肌醇穩定精胺酸矽酸鹽加 11.7 mg 生物素鎂，提供 10 mg 矽與 10 mg 生物素。低劑量矽相同，生物素鎂 3.5 mg、生物素 3 mg。高劑量相對安慰劑，第 3 週毳毛與終毛比例的變化 p=0.029，並維持到試驗結束；第 12 週最大皺紋深度 p=0.031。皮膚彈性組間沒有變化。沒有不良事件。試驗品由 JDS Therapeutics 提供。",
+              "ClinicalTrials.gov NCT07974044：另一項 6 個月、160 mg 對安慰劑的試驗，頁上狀態是進行中、尚未招募後的追蹤未完成公開結果。登記說明把複方寫成約 90% 肌醇穩定精胺酸矽酸鹽與 10% 生物素鎂。這次不把尚未公布的結果寫成功效。"
+            ],
+            "dosageNote": "160 mg 是現在供應商頁的每日劑量。146.5 mg 加 11.7 mg 是 2021 年論文高劑量臂。都不是添加物條文本身。二氧化矽營養添加劑的每日矽上限是 84 mg；論文高劑量臂寫 10 mg 矽。那個上限規範的是二氧化矽這項添加物，不是這張卡已經核定的複方限量。",
+            "suggestedDosage": "Everwell 頁寫每日 160 mg。2021 年論文的高劑量臂是 146.5 mg 肌醇穩定精胺酸矽酸鹽加 11.7 mg 生物素鎂。兩處數字都留下，沒有收成同一個 160。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "lustriva",
+          "images": [
+            {
+              "caption": "Everwell Lustriva 頁的簡介圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://everwellhealth.com/wp-content/uploads/2026/01/Lustriva-Brochure.jpg"
+            }
+          ],
+          "literature": {
+            "note": "NCT07974044 到這次查詢仍是進行中，沒有把登記頁的背景說明再算成一篇新論文。",
+            "refs": [
+              {
+                "note": "Journal of Clinical & Experimental Dermatology Research，2021。DOI 10.35248/2155-9554.21.12.551。90 人、12 週。高劑量 146.5 mg 加 11.7 mg。",
+                "title": "A Randomized Double-Blind Evaluation of a Novel Biotin and Silicon Ingredient Complex on the Hair and Skin of Healthy Women",
+                "url": "https://www.longdom.org/open-access/a-randomized-doubleblind-evaluation-of-a-novel-biotin-and-silicon-ingredient-complex-on-the-hair-and-skin-of-healthy-women-61185.html"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "inositol-stabilized arginine silicate with magnesium biotinate",
+            "commonZh": "肌醇穩定精胺酸矽酸鹽與生物素鎂",
+            "scientific": "不適用植物學名。複方的兩邊是肌醇穩定的精胺酸矽酸鹽，以及生物素的鎂鹽。不是單獨的生物素、L-精胺酸、肌醇或二氧化矽。",
+            "trade": "Lustriva（Everwell Health 的商品名。2021 年論文與登錄寫 Lustriva。舊供應商名稱見 JDS Therapeutics 與 Nutrition21）"
+          },
+          "patent": {
+            "note": "兩件都在 Nutrition21 名下，對上複方的兩邊。2021 年論文的供應者寫 JDS Therapeutics，與現在的 Everwell 頁不是同一個公司名。",
+            "refs": [
+              {
+                "note": "2023-12-26 核准。受讓人 Nutrition21, LLC。請求項 1 寫口服肌醇穩定精胺酸矽酸鹽，每日約每公斤體重 1.0–5.0 mg。這次讀到的請求項沒有寫生物素鎂。權利範圍是複方的一邊，不是 Everwell 頁上的 160 mg 成品。",
+                "title": "US11850219B2 Inositol-stabilized arginine-silicate for hair growth and thickening",
+                "url": "https://patents.google.com/patent/US11850219B2/en"
+              },
+              {
+                "note": "PubChem 著錄 2024-03-26 核准，受讓人 Nutrition21 LLC，優先權 2016-09-01。標題是生物素鎂組成物。這次沒有讀完全部請求項。",
+                "title": "US11938117B2 Magnesium biotinate compositions and methods of use",
+                "url": "https://pubchem.ncbi.nlm.nih.gov/patent/US-11938117-B2"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-07",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "SupplySide Global 2026: What’s happening on the show floor",
+              "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+              "whatItContributes": "2026-10-14：Everwell 攤位 2765，冰沙吧日程把 Lustriva 放在由內而外的美容。"
+            },
+            {
+              "accessed": "2026-12-07",
+              "channel": "supplier_site",
+              "publisher": "Everwell Health",
+              "title": "Lustriva",
+              "url": "https://everwellhealth.com/lustriva/",
+              "whatItContributes": "複方組成、每日 160 mg，以及 Saddle Brook 地址。"
+            },
+            {
+              "accessed": "2026-12-07",
+              "channel": "paper",
+              "publisher": "Journal of Clinical & Experimental Dermatology Research",
+              "title": "A Randomized Double-Blind Evaluation of a Novel Biotin and Silicon Ingredient Complex",
+              "url": "https://www.longdom.org/open-access/a-randomized-doubleblind-evaluation-of-a-novel-biotin-and-silicon-ingredient-complex-on-the-hair-and-skin-of-healthy-women-61185.html",
+              "whatItContributes": "2021 年 90 人試驗的高低劑量組成與 p 值。"
+            },
+            {
+              "accessed": "2026-12-07",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US11850219B2",
+              "url": "https://patents.google.com/patent/US11850219B2/en",
+              "whatItContributes": "肌醇穩定精胺酸矽酸鹽的口服請求項與 Nutrition21 受讓人。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-07 以 Lustriva、露翠、精胺酸矽酸鹽、肌醇穩定精胺酸矽酸鹽、生物素鎂、magnesium biotinate、bonded arginine silicate、Everwell、Nutrition21，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Everwell 的 Lustriva 頁、綠茵代理搜尋、NXT Ingredients 的美國目錄頁、印度 S.A. Ingredients 的經銷頁，以及香港 Food For Life 的成品頁。綠茵搜尋「Lustriva」沒有列出原料卡。同集團的 Chromax 在台灣目錄出現，是吡啶甲酸鉻，不是這個複方。NXT 頁寫美國地址、狀態 COMING SOON，沒有台灣公司。S.A. Ingredients 地址在孟買。Food For Life 賣的是含 Lustriva 的成品，網址與客服都在香港，不是台灣原料代理。發布前再以「Lustriva 台灣」「生物素鎂 台灣 原料」複查，沒有台灣產品頁或代理頁點名這個商品名。頁面有打開。查核日 2026-12-07。",
+            "supplierCountry": "美國",
+            "supplierName": "Everwell Health（頁上地址在美國紐澤西 Saddle Brook。2021 年論文寫試驗品由紐約 Harrison 的 JDS Therapeutics 提供。專利受讓人寫 Nutrition21, LLC）",
+            "taiwanPartyName": "本次查無 Lustriva 的台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "原料「Lustriva」「精胺酸矽酸鹽」「生物素鎂」是 0 筆。添加物命中生物素、L-精胺酸、L-醋酸精胺酸、肌醇，以及兩筆二氧化矽。營養添加劑那筆二氧化矽寫，膠囊或錠狀且標示每日食用量的食品，每日矽總量不得高於 84 毫克。這些列名不是肌醇穩定精胺酸矽酸鹽或生物素鎂這個複方。",
+            "lookupDate": "2026-12-07",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-07 連線添加物官方頁，TLS 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。添加物列名依查詢助手，時間戳 2026-12-07 06:16。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Lustriva",
+                "matchedName": "",
+                "note": "精胺酸矽酸鹽、生物素鎂、arginine silicate、magnesium biotinate 在原料都是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "生物素",
+                "matchedName": "生物素",
+                "note": "L-精胺酸 id 253 與 L-醋酸精胺酸 id 254、肌醇 id 228 也是營養添加劑。二氧化矽有 id 131（加工必須，其他食品 2.0% 以下）與 id 458（每日矽不得高於 84 mg）。",
+                "restrictionNote": "id 223：各類食品視需要適量使用，限於補充食品中不足之營養素。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "生物素",
+                "matchedName": "",
+                "note": "更新歷程沒有 Lustriva、生物素鎂或精胺酸矽酸鹽的異動。資料時間戳 2026-12-07 06:16。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Nutritional Outlook 的 SupplySide Global 2026 展前記進到公司首頁，才看到 wood apple 與試驗時程。展前記沒有植物名，所以學名只作植物對照，不寫成原廠已載明。",
+            "scoutDate": "2026-12-07"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Logical Square 首頁：BilVora 來自 wood apple，寫腸道蠕動、持續補水與腸道屏障。臨床前研究寫已完成且結果正向。人體試驗寫進行中，預計 2027 年 1 月完成。頁上沒有寫每日毫克，也沒有寫指標成分百分比。",
+              "Nutritional Outlook 2026-10-22：SupplySide Global 攤位 4887 推出 BILVORA，寫可溶纖維與益生質，可混進水、果汁與機能飲料。這則沒有寫植物名、劑量或試驗數字。Nutraceuticals World 2026-10-07 同樣沒有寫植物名。"
+            ],
+            "dosageNote": "沒有讀到供應商建議劑量，也沒有讀到文獻劑量。平台沒有這筆，所以也沒有法規上限可抄。同頁的 AuraFen 寫 250 mg，那是另一支，不含在這張卡。",
+            "suggestedDosage": "這次打開的公司頁、Nutritional Outlook 與 Nutraceuticals World 都沒有寫 BilVora 的每日毫克。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "bilvora",
+          "images": [
+            {
+              "caption": "Logical Square 首頁的 BilVora 產品圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://logicalsquare.com/ls/p_bilvora.webp"
+            }
+          ],
+          "literature": {
+            "note": "公司頁說臨床前已完成、人體試驗進行到 2027 年 1 月。這次沒有打開 BilVora 的期刊論文或登錄頁。木蘋果的綜論不拿來當這支商品的證據。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "wood-apple soluble fiber",
+            "commonZh": "木蘋果來源的可溶纖維",
+            "scientific": "公司首頁寫來源是 wood apple，這次打開的頁沒有印拉丁學名。木蘋果的植物學名一般寫 Limonia acidissima，異名 Feronia limonia。學名是植物對照，不是原廠頁上的句子。Nutritional Outlook 與 Nutraceuticals World 的展前記也沒有寫植物名。",
+            "trade": "BilVora（Logical Square 的商品名。新聞稿亦寫 BILVORA、Bilvora。三種大小寫都留下）"
+          },
+          "patent": {
+            "note": "公司頁寫 BilVora、AuraFen 與 IMBE 的美國商標申請待審，IMBE 平台的專利正在申請。這次沒有打開已公開、且權利要求點名 BilVora 或木蘋果纖維的專利文件。商標申請中不填成已有專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-07",
+              "channel": "exhibition",
+              "publisher": "Nutritional Outlook",
+              "title": "Logical Square’s Portfolio Expands with Menopause, Prebiotic, and Extraction Introductions",
+              "url": "https://www.nutritionaloutlook.com/view/logical-squares-portfolio-expands-menopause-prebiotic-extraction-introductions",
+              "whatItContributes": "2026-10-22：SupplySide Global 攤位 4887 推出 BILVORA。稿中沒有植物名與劑量。"
+            },
+            {
+              "accessed": "2026-12-07",
+              "channel": "supplier_site",
+              "publisher": "Logical Square",
+              "title": "Logical Square",
+              "url": "https://logicalsquare.com/",
+              "whatItContributes": "wood apple、臨床前與 2027 年 1 月的人體試驗時程、Sugar Land 總部。"
+            },
+            {
+              "accessed": "2026-12-07",
+              "channel": "exhibition",
+              "publisher": "Nutraceuticals World",
+              "title": "Logical Square to Launch Three New Solutions at SupplySide Global",
+              "url": "https://www.nutraceuticalsworld.com/live_from_shows/logical-square-to-launch-three-new-solutions-at-supplyside-global/",
+              "whatItContributes": "2026-10-07：同一攤位的 Bilvora，仍沒有植物學名。"
+            },
+            {
+              "accessed": "2026-12-07",
+              "channel": "other",
+              "publisher": "行政院農業委員會特有生物研究保育中心植物資料",
+              "title": "木蘋果",
+              "url": "http://kplant.atfr.org.tw/%E6%9C%A8%E8%98%8B%E6%9E%9C/%E6%9C%A8%E8%98%8B%E6%9E%9C.htm",
+              "whatItContributes": "木蘋果的學名對照與台灣引種紀錄。不是 BilVora 的供應頁。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-07 以 BilVora、BILVORA、Bilvora、Logical Square、木蘋果、象橘、木頭蘋果、Limonia acidissima、Feronia limonia、wood apple，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Logical Square 首頁、Nutritional Outlook 與 Nutraceuticals World 的展前記、綠茵代理搜尋，以及行政院農業委員會特有生物研究保育中心的木蘋果植物頁。公司頁沒有經銷名單。綠茵搜尋「Bilvora」沒有列出原料卡。植物頁寫台灣於 1919 與 1935 年引進栽植，是植物介紹，不是這個商品名的原料供應商。發布前再以「木蘋果 原料 台灣」「BilVora 代理」複查，沒有台灣產品頁或代理頁點名 BilVora 或 Logical Square。頁面有打開。查核日 2026-12-07。",
+            "supplierCountry": "美國（公司頁寫總部在德州 Sugar Land，休士頓一帶。研發、製造與臨床寫印度合作方，沒有寫出 BilVora 的工廠地址）",
+            "supplierName": "Logical Square LLC",
+            "taiwanPartyName": "本次查無 BilVora 的台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "原料「木蘋果」「Limonia」「Feronia」「Bilvora」是 0 筆。添加物這些詞也是 0 筆。象橘、木頭蘋果同樣沒有列名。查無不是准用，也不是禁用。",
+            "lookupDate": "2026-12-07",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-07 連線原料官方頁，TLS 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查無依查詢助手，時間戳 2026-12-07 06:16。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "木蘋果",
+                "matchedName": "",
+                "note": "Limonia、Feronia、Bilvora、象橘、wood apple 都是 0 筆。沒有落到未確認分類。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "木蘋果",
+                "matchedName": "",
+                "note": "Limonia、Bilvora 在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "木蘋果",
+                "matchedName": "",
+                "note": "更新歷程沒有木蘋果或 BilVora 的異動。資料時間戳 2026-12-07 06:16。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-07 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-06",
       "example": false,
       "notes": "正式五筆。主管道：AlphaSize、Vanizem 為新聞；Sepibright、Nuherbs 五味子為展覽；Feiolix 為產業報導。未收未確認安全性項目：麥角硫因（ErgoActive，id 17744）、神經醯胺純化物（Ceramosides，id 16538）、S-腺苷甲硫胺酸（Adonat，id 16558）、阿勃勒果實與葉（CaFi，Cassia fistula，id 16685）、白樺茸（Chagadvance，id 16436）、水飛薊（id 16028）、銀杏葉（id 16029）。草莓葉不是野草莓果實，也不是草莓種子萃取。Alpha-GPC 不是磷脂醯膽鹼，也不是重酒石酸膽鹼或氯化膽鹼。斐濟果不是番石榴。天堂椒不是黑豆蔻，也不是薑。卡爾迪克的 SerinAid 不是 AlphaSize。頂韻與富鉑的 Seppic 自述沒有點名 Sepibright。統園自述 Feiolix 獨家，Anagenix 英文頁沒有點名。若亞方舟的斐濟果粉頁沒有寫 Feiolix。勝昌與順天堂的五味子濃縮製劑不是 Nuherbs。香港速動不是台灣公司。",
@@ -29017,6 +29709,147 @@ window.INGREDIENT_CATALOG = {
   "ingredients": [
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Vitafoods Asia 2026 的 Abg10+ 產品頁進到 Pharmactive 規格頁、2023 與 2026 年論文，再到生資的台灣頁。2020 年 NutraIngredients 只補到「當時寫已在台灣銷售」，沒有公司名。",
+        "scoutDate": "2026-12-07"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Pharmactive 產品頁：熟成黑蒜萃取，Agedgarlides 以 HPLC 至少 0.12%，其中 S-烯丙基-L-半胱胺酸至少 0.10%、S-1-丙烯基-L-半胱胺酸至少 0.10 mg/g、S-烯丙基巯基半胱胺酸至少 0.10 mg/g。頁上把抗氧化寫成可達一般白蒜的 10 倍，並寫血壓與氧化壓力。這是供應商頁的說法，星號註明依據可另索取。",
+          "Nutrients 2023：一級高血壓且已用藥的成人，每日 1 錠 250 mg Abg10+（0.25 mg SAC）或安慰劑、12 週。摘要寫收縮壓與舒張壓減少 1.8 與 1.5 mmHg，信賴區間仍含小幅上升。內文寫門診血壓的雙因子變異數分析沒有顯著治療效應。兩段都留下。",
+          "Frontiers in Nutrition 2026：同一 250 mg、12 週設計，75 名一級高血壓成人。傳統血脂（總膽固醇、LDL-C、HDL-C、三酸甘油酯）沒有統計上顯著變化。核磁共振脂蛋白亞分的差異寫成探索性、名義顯著，需要預先設定終點的試驗再確認。"
+        ],
+        "dosageNote": "250 mg 是這兩篇論文的每日劑量。id 17730 沒有寫每日限量。10 倍抗氧化是供應商頁的比較，這次沒有打開那份原始數據。",
+        "suggestedDosage": "已刊出的 2023 與 2026 年試驗都是每日 250 mg，提供 0.25 mg SAC。產品頁沒有另寫一個日常公克數。生資頁沒有寫毫克。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "abg10",
+      "images": [
+        {
+          "caption": "Pharmactive 心血管產品頁的 Abg10+ 瓶身圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://pharmactive.eu/wp-content/uploads/2020/02/Bote-Abg10-nuevo-redimensionado.jpg"
+        }
+      ],
+      "literature": {
+        "note": "兩篇都是人體試驗，結論強度不同，卡片上分開寫。供應商另提 2022 年膽固醇試驗與 2024 年 Foods 指紋分析，這次沒有打開那兩篇全文，不另算文獻。",
+        "refs": [
+          {
+            "note": "Nutrients，2023。DOI 10.3390/nu15173691。錠劑由 Pharmactive 製造，每錠 250 mg 萃取、0.25 mg SAC。蒜來自 Las Pedroñeras。",
+            "title": "Antihypertensive Effects of an Optimized Aged Garlic Extract in Subjects with Grade I Hypertension and Antihypertensive Drug Therapy",
+            "url": "https://www.mdpi.com/2072-6643/15/17/3691"
+          },
+          {
+            "note": "Frontiers in Nutrition，2026。DOI 10.3389/fnut.2026.1869617。登錄 NCT04915053。每日 250 mg。傳統血脂沒有顯著變化。",
+            "title": "Effects of aged black garlic (ABG10+) on lipoprotein subclass composition in Grade I hypertension",
+            "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1869617/full"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "aged black garlic extract",
+        "commonZh": "熟成黑蒜萃取物",
+        "scientific": "Allium sativum L.。官網寫西班牙種的蒜球，再經控制溫濕度熟成後萃取。不是其他蔥屬。",
+        "trade": "Abg10+（Pharmactive 的商品名。美國站寫美國與中國亦稱 Garlace。生資頁寫 Abg10+）"
+      },
+      "patent": {
+        "note": "產品頁與 2020 年 NutraIngredients 都把熟成製程寫成專利或專有技術。2026-12-07 以 Abg10、Pharmactive、aged black garlic、ActiveNature 在 Google Patents 檢索，打開的黑蒜製程專利申請人不是 Pharmactive。沒有對上號碼，不填有專利。生資頁的 COOL-Tech 也沒有給號碼。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-07",
+          "channel": "exhibition",
+          "publisher": "Vitafoods Asia 2026 產品頁",
+          "title": "Abg10+",
+          "url": "https://visitor.vitafoodsglobal.com/event/vitafoods-asia-2026/product/UHJvZHVjdF8xNDk4NzU2",
+          "whatItContributes": "展會產品頁：熟成黑蒜萃取、西班牙蒜、心血管與健康老化定位，攤位列 Pharmactive H5-E22。"
+        },
+        {
+          "accessed": "2026-12-07",
+          "channel": "supplier_site",
+          "publisher": "Pharmactive",
+          "title": "Cardiovascular health",
+          "url": "https://pharmactive.eu/ingredient/abg_r-protects-your-heart-health/",
+          "whatItContributes": "Agedgarlides 與 SAC 規格、Allium sativum、Castilla la Mancha，以及供應商的 10 倍抗氧化說法。"
+        },
+        {
+          "accessed": "2026-12-07",
+          "channel": "paper",
+          "publisher": "Nutrients",
+          "title": "Antihypertensive Effects of an Optimized Aged Garlic Extract",
+          "url": "https://www.mdpi.com/2072-6643/15/17/3691",
+          "whatItContributes": "250 mg、12 週，以及門診血壓與居家血壓兩套結果。"
+        },
+        {
+          "accessed": "2026-12-07",
+          "channel": "supplier_site",
+          "publisher": "生資有限公司",
+          "title": "黑大蒜萃取物 Abg10+",
+          "url": "https://www.nutrisense.com.tw/ingredients/aged-black-garlic-abg/",
+          "whatItContributes": "台灣頁自列 Abg10+、SAC 至少 0.1%，製程寫成 ABG COOL-Tech。列表放在代理原料項下。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-07 以 Abg10、ABG10+、Garlace、黑蒜、黑大蒜、熟成黑蒜、aged black garlic、Allium sativum，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開生資的 Abg10+ 頁、生資原料列表、Pharmactive 英文產品頁、Vitafoods Asia 產品頁，以及 2020-01-29 的 NutraIngredients。生資列表標題寫「精選代理保健食品原料」，其中有「黑大蒜萃取物 Abg10+®」。產品頁寫西班牙 Pharmactive、SAC 至少 0.1%，製程名稱寫 ABG COOL-Tech。個別產品頁沒有寫總代理或獨家。Pharmactive 產品頁把製程寫成 ActiveNature，沒有點名生資，也沒有寫 COOL-Tech。兩種製程名稱都留下。NutraIngredients 2020-01-29 引公司說法，寫當時已在澳洲、台灣與新加坡銷售，沒有寫經銷公司。綠茵代理搜尋沒有列出 Abg10。這是生資列表的自述，不升格成原廠證實或獨家。查核日 2026-12-07。",
+        "supplierCountry": "西班牙（官網寫 Castilla la Mancha 自有蒜田，公司地址在 Alcobendas。美國站另寫 Garlace）",
+        "supplierName": "Pharmactive Biotech Products, S.L.U.",
+        "taiwanPartyName": "生資有限公司（該公司原料列表自述。頁上亦寫 Nutrisense）"
+      },
+      "tfda": {
+        "evidenceNotes": "「蒜」1 筆，id 17730，學名 Allium sativum，部位球莖、嫩莖葉，次分類可供直接食用，備註空白，沒有未確認標記。「黑蒜」「黑大蒜」「ABG10」是 0 筆。添加物「蒜」是 0 筆。生資頁寫平台核准黑大蒜萃取物，這次查詢沒有那一列，不採用那個說法。",
+        "lookupDate": "2026-12-07",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-07 連線原料詳細頁 id 17730，TLS 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-07 06:16。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "蒜",
+            "matchedName": "蒜",
+            "note": "Allium sativum 是這 1 筆。黑蒜、黑大蒜、熟成蒜、ABG10、Garlace 是 0 筆。",
+            "restrictionNote": "id 17730：部位球莖、嫩莖葉，學名 Allium sativum，可供直接食用，備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "蒜",
+            "matchedName": "",
+            "note": "黑蒜、ABG10 在添加物都是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "蒜",
+            "matchedName": "",
+            "note": "更新歷程沒有蒜或 Abg10 的異動。資料時間戳 2026-12-07 06:16。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "news",
         "notes": "從 Nutrition Insight 2026-10-23 的 SupplySide 臨床預告進入 diana food 產品頁、NCT07229131，再打開仕琦與荃新的西印度櫻桃頁。抗壞血酸添加物沒有拿來當成這顆果實的限量。合成維生素 C 是另一個品項。",
         "scoutDate": "2026-11-24"
@@ -31847,6 +32680,133 @@ window.INGREDIENT_CATALOG = {
     {
       "discovery": {
         "channel": "exhibition",
+        "notes": "從 Nutritional Outlook 的 SupplySide Global 2026 展前記進到公司首頁，才看到 wood apple 與試驗時程。展前記沒有植物名，所以學名只作植物對照，不寫成原廠已載明。",
+        "scoutDate": "2026-12-07"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Logical Square 首頁：BilVora 來自 wood apple，寫腸道蠕動、持續補水與腸道屏障。臨床前研究寫已完成且結果正向。人體試驗寫進行中，預計 2027 年 1 月完成。頁上沒有寫每日毫克，也沒有寫指標成分百分比。",
+          "Nutritional Outlook 2026-10-22：SupplySide Global 攤位 4887 推出 BILVORA，寫可溶纖維與益生質，可混進水、果汁與機能飲料。這則沒有寫植物名、劑量或試驗數字。Nutraceuticals World 2026-10-07 同樣沒有寫植物名。"
+        ],
+        "dosageNote": "沒有讀到供應商建議劑量，也沒有讀到文獻劑量。平台沒有這筆，所以也沒有法規上限可抄。同頁的 AuraFen 寫 250 mg，那是另一支，不含在這張卡。",
+        "suggestedDosage": "這次打開的公司頁、Nutritional Outlook 與 Nutraceuticals World 都沒有寫 BilVora 的每日毫克。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "bilvora",
+      "images": [
+        {
+          "caption": "Logical Square 首頁的 BilVora 產品圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://logicalsquare.com/ls/p_bilvora.webp"
+        }
+      ],
+      "literature": {
+        "note": "公司頁說臨床前已完成、人體試驗進行到 2027 年 1 月。這次沒有打開 BilVora 的期刊論文或登錄頁。木蘋果的綜論不拿來當這支商品的證據。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "wood-apple soluble fiber",
+        "commonZh": "木蘋果來源的可溶纖維",
+        "scientific": "公司首頁寫來源是 wood apple，這次打開的頁沒有印拉丁學名。木蘋果的植物學名一般寫 Limonia acidissima，異名 Feronia limonia。學名是植物對照，不是原廠頁上的句子。Nutritional Outlook 與 Nutraceuticals World 的展前記也沒有寫植物名。",
+        "trade": "BilVora（Logical Square 的商品名。新聞稿亦寫 BILVORA、Bilvora。三種大小寫都留下）"
+      },
+      "patent": {
+        "note": "公司頁寫 BilVora、AuraFen 與 IMBE 的美國商標申請待審，IMBE 平台的專利正在申請。這次沒有打開已公開、且權利要求點名 BilVora 或木蘋果纖維的專利文件。商標申請中不填成已有專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-07",
+          "channel": "exhibition",
+          "publisher": "Nutritional Outlook",
+          "title": "Logical Square’s Portfolio Expands with Menopause, Prebiotic, and Extraction Introductions",
+          "url": "https://www.nutritionaloutlook.com/view/logical-squares-portfolio-expands-menopause-prebiotic-extraction-introductions",
+          "whatItContributes": "2026-10-22：SupplySide Global 攤位 4887 推出 BILVORA。稿中沒有植物名與劑量。"
+        },
+        {
+          "accessed": "2026-12-07",
+          "channel": "supplier_site",
+          "publisher": "Logical Square",
+          "title": "Logical Square",
+          "url": "https://logicalsquare.com/",
+          "whatItContributes": "wood apple、臨床前與 2027 年 1 月的人體試驗時程、Sugar Land 總部。"
+        },
+        {
+          "accessed": "2026-12-07",
+          "channel": "exhibition",
+          "publisher": "Nutraceuticals World",
+          "title": "Logical Square to Launch Three New Solutions at SupplySide Global",
+          "url": "https://www.nutraceuticalsworld.com/live_from_shows/logical-square-to-launch-three-new-solutions-at-supplyside-global/",
+          "whatItContributes": "2026-10-07：同一攤位的 Bilvora，仍沒有植物學名。"
+        },
+        {
+          "accessed": "2026-12-07",
+          "channel": "other",
+          "publisher": "行政院農業委員會特有生物研究保育中心植物資料",
+          "title": "木蘋果",
+          "url": "http://kplant.atfr.org.tw/%E6%9C%A8%E8%98%8B%E6%9E%9C/%E6%9C%A8%E8%98%8B%E6%9E%9C.htm",
+          "whatItContributes": "木蘋果的學名對照與台灣引種紀錄。不是 BilVora 的供應頁。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-07 以 BilVora、BILVORA、Bilvora、Logical Square、木蘋果、象橘、木頭蘋果、Limonia acidissima、Feronia limonia、wood apple，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Logical Square 首頁、Nutritional Outlook 與 Nutraceuticals World 的展前記、綠茵代理搜尋，以及行政院農業委員會特有生物研究保育中心的木蘋果植物頁。公司頁沒有經銷名單。綠茵搜尋「Bilvora」沒有列出原料卡。植物頁寫台灣於 1919 與 1935 年引進栽植，是植物介紹，不是這個商品名的原料供應商。發布前再以「木蘋果 原料 台灣」「BilVora 代理」複查，沒有台灣產品頁或代理頁點名 BilVora 或 Logical Square。頁面有打開。查核日 2026-12-07。",
+        "supplierCountry": "美國（公司頁寫總部在德州 Sugar Land，休士頓一帶。研發、製造與臨床寫印度合作方，沒有寫出 BilVora 的工廠地址）",
+        "supplierName": "Logical Square LLC",
+        "taiwanPartyName": "本次查無 BilVora 的台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "原料「木蘋果」「Limonia」「Feronia」「Bilvora」是 0 筆。添加物這些詞也是 0 筆。象橘、木頭蘋果同樣沒有列名。查無不是准用，也不是禁用。",
+        "lookupDate": "2026-12-07",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-07 連線原料官方頁，TLS 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查無依查詢助手，時間戳 2026-12-07 06:16。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "木蘋果",
+            "matchedName": "",
+            "note": "Limonia、Feronia、Bilvora、象橘、wood apple 都是 0 筆。沒有落到未確認分類。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "木蘋果",
+            "matchedName": "",
+            "note": "Limonia、Bilvora 在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "木蘋果",
+            "matchedName": "",
+            "note": "更新歷程沒有木蘋果或 BilVora 的異動。資料時間戳 2026-12-07 06:16。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
         "notes": "從 Nutrition Insight 2026-10-16 的 SupplySide 預告進入 Clasado FAQ、US7883874B2 與兩篇 PubMed 摘要，再打開仕琦、生資，以及 Clasado 點名泰國與中國夥伴的頁。蔗果三糖與菊糖是別的原料。",
         "scoutDate": "2026-11-24"
       },
@@ -34305,6 +35265,133 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "listed_food_additive"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 WholeFoods 2026-05-23 的 Vitafoods Europe 新品整理進到 Berkem 產品頁與 4 月公司新聞，再對綠茵的 Cocoactiv 頁，確認不是同一商品名。",
+        "scoutDate": "2026-12-07"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Groupe Berkem 產品頁：日曬、未發酵可可豆的乾萃取，總黃烷醇至少 30%、可可鹼至少 8%、表兒茶素至少 6%，製程寫含水乙醇萃取。建議每日 250–500 mg。頁上描述 105 人、每日 500 mg、兩個月的問卷試驗，一個月時記憶與專注、兩個月時活力與情緒；並寫一個月時 79% 滿意、70% 感到疲勞強度下降、70% 感到專注改善、74% 感到情緒改善。頁上沒有寫安慰劑對照。這是供應商說法。",
+          "WholeFoods Magazine 2026-05-23 的 Vitafoods Europe 新品整理：Cocoamind 來自未發酵、未焙炒的可可豆，公司把它放在認知與情緒。整理沒有寫毫克或人數。"
+        ],
+        "dosageNote": "250–500 mg 是供應商建議。若以頁上可可鹼至少 8% 換算，250 mg 至少約 20 mg 可可鹼，500 mg 至少約 40 mg。id 17373 的每日上限是可可鹼 25 mg。這是規格下限的算術，不是這支批次的檢驗值。批次若高於 8%，250 mg 也可能超過 25 mg。可可鹼純化物本身是另一筆未確認項目。",
+        "suggestedDosage": "產品頁建議每日 250–500 mg。頁上描述的人體問卷用的是每日 500 mg、兩個月。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "cocoamind",
+      "images": [
+        {
+          "caption": "Ingredients Network 產品頁上的 Cocoamind 標誌。原廠產品頁的豆照網址這次直接下載回 403。",
+          "localPath": "",
+          "source": "other",
+          "url": "https://www.ingredientsnetwork.com/47/product/131/75/18/logo-cocoamind-rvb.png"
+        }
+      ],
+      "literature": {
+        "note": "產品頁與 2026-04-27 新聞稿描述 105 人的問卷試驗，這次沒有找到對應的期刊全文。其他可可萃取的試驗（包括 COSMOS）用的不是 Cocoamind，不列進這張卡的文獻。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "cocoa bean extract (sun-dried, non-fermented)",
+        "commonZh": "可可豆萃取物（未發酵、日曬）",
+        "scientific": "Theobroma cacao L.。產品頁寫種子的乾萃取，原料是日曬、未發酵、未焙炒的可可豆。不是可可豆殼，也不是可可脂，更不是可可鹼純化物。",
+        "trade": "Cocoamind（Groupe Berkem 的商品名。頁上寫 Cocoamind）"
+      },
+      "patent": {
+        "note": "2026-12-07 以 Cocoamind、Groupe Berkem、cocoa bean extract、theobromine 檢索，沒有打開一件申請人是 Berkem、且權利要求點名 Cocoamind 的專利。不把其他可可黃烷醇專利算成這支。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-07",
+          "channel": "industry_report",
+          "publisher": "WholeFoods Magazine",
+          "title": "New Products: Vitafoods Europe 2026 Edition",
+          "url": "https://www.wholefoodsmagazine.com/articles/17995-new-products-vitafoods-europe-2026-edition",
+          "whatItContributes": "2026-05-23：Vitafoods Europe 新品整理裡的 Cocoamind，未發酵、未焙炒可可豆。"
+        },
+        {
+          "accessed": "2026-12-07",
+          "channel": "supplier_site",
+          "publisher": "Groupe Berkem",
+          "title": "Cocoamind",
+          "url": "https://health-beauty.groupeberkem.com/en/products/cocoamind/",
+          "whatItContributes": "規格、含水乙醇萃取、250–500 mg，以及 105 人問卷的公司描述。"
+        },
+        {
+          "accessed": "2026-12-07",
+          "channel": "news",
+          "publisher": "Groupe Berkem",
+          "title": "Groupe Berkem launches Cocoamind",
+          "url": "https://www.groupeberkem.com/en/news/launches-cocoamind-nutraceutical-active-ingredient/",
+          "whatItContributes": "2026-04-26：波爾多發布，Vitafoods Europe 攤位 6D118，以及 105 人、兩個月的公司描述。"
+        },
+        {
+          "accessed": "2026-12-07",
+          "channel": "other",
+          "publisher": "綠茵生技",
+          "title": "國際熱銷品牌保健食品原料代理",
+          "url": "https://www.greenynbio.com/product/agent/",
+          "whatItContributes": "台灣代理列表上的可可亞種子萃取物是 Cocoactiv，不是 Cocoamind。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-07 以 Cocoamind、Groupe Berkem、Berkem、可可豆萃取、未發酵可可、非發酵可可、Theobroma cacao extract，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Berkem 產品頁、2026-04-26 公司新聞、2026-08-05 Vitafoods Asia 新聞、綠茵代理列表與「Cocoamind」搜尋、生資原料列表，以及 Azelis 2023-06-01 新聞。綠茵列表有一筆可可亞種子萃取物，名稱是 Cocoactiv，頁上寫 Givaudan 與瑞士巧克力廠，沒有寫 Cocoamind 或 Berkem。同是可可種子萃取，不是這個商品名。生資列表沒有 Cocoamind。Azelis 稿寫自 2023 年起在泰國與韓國經銷 Berkem 的個人保養植物原料，不是台灣，也沒有點名 Cocoamind。發布前再以「Cocoamind 台灣」「可可萃取 Berkem 代理」複查，沒有台灣產品頁或代理頁點名這個商品名。頁面有打開，不是只看到搜尋摘要。查核日 2026-12-07。",
+        "supplierCountry": "法國（2026-04-27 新聞稿寫總部在 Blanquefort，靠近波爾多。生產據點寫法國四地與西班牙 Valencia。可可豆運到該公司設施後做含水乙醇萃取）",
+        "supplierName": "Groupe Berkem",
+        "taiwanPartyName": "本次查無 Cocoamind 的台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "「可可」11 筆裡，和這支有關的是種仁與果肉（id 17216）、可可脂、可可豆殼，以及可可亞種子萃取物（id 17373）。17373 寫由種子經酒精萃取製得，每日以可可鹼計 25 毫克。另有可可鹼純化物 id 16425，未確認安全性、尚不得作為食品原料；這支是含水乙醇的種子萃取，不是那個純化物。添加物「可可」2 筆是焦糖色素與磷脂酸銨的文字命中，不是可可原料。",
+        "lookupDate": "2026-12-07",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-07 連線原料詳細頁 id 17373 與 id 16425，TLS 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。多筆列名與未確認純化物都依查詢助手，時間戳 2026-12-07 06:16。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "可可",
+            "matchedName": "可可；可可亞種子萃取物；可可鹼",
+            "note": "11 筆含可可豆殼、可可脂，以及名稱裡沒有可可、但全文命中的其他油脂。Cocoamind 這個商品名是 0 筆。未確認的是純化物那一筆，不是種子萃取物那一筆。",
+            "restrictionNote": "id 17373：種子經酒精萃取，每日食用限量以可可鹼計 25 毫克。id 17216：部位種仁、果肉，備註空白。id 16425：可可鹼純化物，未確認安全性，尚不得供為食品原料。",
+            "resultCount": 11,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "可可",
+            "matchedName": "焦糖色素；磷脂酸銨",
+            "note": "可可亞、Cocoamind、theobromine 在添加物是 0 筆。",
+            "restrictionNote": "兩筆的使用範圍文字含可可相關詞，品名不是可可萃取。",
+            "resultCount": 2,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "可可",
+            "matchedName": "",
+            "note": "更新歷程沒有可可或 Cocoamind 的異動。資料時間戳 2026-12-07 06:16。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
       }
     },
     {
@@ -42018,6 +43105,142 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "news",
+        "notes": "從 2026-04-21 的 Pharmactive 新聞稿進到 Nutritional Outlook 的轉述、Molecules 論文，再到生資的台灣產品頁。Vitafoods Europe 是稿裡的發表場合。CPHI Milan 的 Nutrition Insight 2026-09-28 也點名 Kyoh，沒有另寫劑量。",
+        "scoutDate": "2026-12-07"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Pharmactive 2026-04-21 新聞稿：芝麻菜葉萃取，標準化 Erucosides 高於 1.5%，類黃酮苷 1.5%–3.0%，主要是槲皮素、山奈酚與異鼠李素的苷。公司建議一開始每日 300 mg，其後維持 100 mg。稿中寫人體試驗預計在當年稍後發表。這是供應商說法。",
+          "Molecules 2025：Kyoh 乾粉，含水乙醇萃取，Erucosides 高於 1.5%（w/w），總類黃酮 2.1%。人體毛囊真皮乳頭細胞裡，0.0001% 與 0.00003% 增加增殖；0.001%、24 小時，VEGF 基因表現 +267.3%、FGF7 +244.3%；NRF2 +71.2%。較高的 0.03% 與 0.01% 因為顏色干擾沒有評估。這是細胞試驗的濃度，不是口服毫克。",
+          "Nutritional Outlook 2026-04-28 把同一則發布寫成 non-GMO and irradiated。公司新聞稿寫的是 non-GMO and non-irradiated。兩處相反，都留下。"
+        ],
+        "dosageNote": "300 mg 與 100 mg 是供應商建議。id 17128 沒有寫每日限量。這次沒有打開已刊出的 Kyoh 人體論文。",
+        "suggestedDosage": "公司新聞稿與 Nutritional Outlook 寫一開始每日 300 mg，其後 100 mg。生資頁的用量欄寫 100/300 mg。細胞試驗用的是培養基百分比，不是這個口服劑量。"
+      },
+      "evidenceLevels": [
+        "cell"
+      ],
+      "example": false,
+      "id": "kyoh",
+      "images": [
+        {
+          "caption": "Pharmactive 2026-04-21 新聞稿附的 Kyoh 照片。這次打開的 Pharmactive 文章頁沒有另放產品圖。",
+          "localPath": "",
+          "source": "other",
+          "url": "https://mma.prnewswire.com/media/2961601/Kyoh_for_Hair_Growth.jpg"
+        }
+      ],
+      "literature": {
+        "note": "2026-04-21 新聞稿寫人體試驗預計當年稍後發表。到 2026-12-07 這次沒有打開那篇已刊出的人體論文，不把新聞稿的預告算成臨床文獻。",
+        "refs": [
+          {
+            "note": "Molecules，2025-03-27。DOI 10.3390/molecules30071489。作者單位含 Pharmactive Biotech Products S.L.U.。樣本由該公司馬德里工廠提供。人體毛囊真皮乳頭細胞，不是受試者口服試驗。",
+            "title": "Kyoh Rocket Leaf Extract Regulates Proliferation and VEGF and FGF7 Expression in Human Dermal Follicle Papilla Cells",
+            "url": "https://www.mdpi.com/1420-3049/30/7/1489"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "rocket leaf extract (arugula, salad rocket)",
+        "commonZh": "芝麻菜葉萃取物（火箭菜）",
+        "scientific": "Eruca sativa。2025 年 Molecules 寫乾葉的含水乙醇萃取。部位是葉。不是種子油。生資頁另寫萃取比例 2–3:1，原廠這次打開的頁沒有寫這個比例。",
+        "trade": "Kyoh（Pharmactive 的商品名。頁上寫 Kyoh。標準化指標寫 Erucosides）"
+      },
+      "patent": {
+        "note": "論文把製程寫成已註冊的 ActiveNature 專有技術。2026-12-07 以 Kyoh、Erucosides、Pharmactive、Eruca sativa leaf 在 Google Patents 檢索，沒有打開一件申請人是 Pharmactive、且權利要求點名 Kyoh 或芝麻菜葉萃取的專利。生資頁寫原廠有專利萃取技術，沒有給號碼。沒有號碼就不填有專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-07",
+          "channel": "news",
+          "publisher": "PR Newswire／Pharmactive",
+          "title": "Pharmactive Launches Kyoh for Hair Growth Support",
+          "url": "https://www.prnewswire.com/news-releases/pharmactive-launches-kyoh-for-hair-growth-support-302748384.html",
+          "whatItContributes": "2026-04-21：葉萃取、Erucosides 高於 1.5%、300 mg 後 100 mg、Vitafoods Europe 攤位 5D28，以及 non-irradiated。"
+        },
+        {
+          "accessed": "2026-12-07",
+          "channel": "news",
+          "publisher": "Nutritional Outlook",
+          "title": "Pharmactive to Launch Hair Health Ingredient, Kyoh, at Vitafoods Europe",
+          "url": "https://www.nutritionaloutlook.com/view/pharmactive-to-launch-hair-health-ingredient-kyoh-at-vitafoods-europe",
+          "whatItContributes": "2026-04-28：轉述同一劑量與基因表現數字，並把輻照寫成 irradiated。"
+        },
+        {
+          "accessed": "2026-12-07",
+          "channel": "paper",
+          "publisher": "Molecules",
+          "title": "Kyoh Rocket Leaf Extract Regulates Proliferation and VEGF and FGF7 Expression in Human Dermal Follicle Papilla Cells",
+          "url": "https://www.mdpi.com/1420-3049/30/7/1489",
+          "whatItContributes": "細胞試驗的濃度、類黃酮 2.1%，以及馬德里工廠。"
+        },
+        {
+          "accessed": "2026-12-07",
+          "channel": "supplier_site",
+          "publisher": "生資有限公司",
+          "title": "芝麻菜萃取物 Kyoh",
+          "url": "https://www.nutrisense.com.tw/ingredients/arugula-extract-kyoh/",
+          "whatItContributes": "台灣頁自列 Kyoh、100/300 mg、水／乙醇與 2–3:1。列表把這支放在代理原料項下。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-07 以 Kyoh、Erucosides、芝麻菜、芝麻菜萃取、Eruca sativa、rocket leaf、arugula，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開生資的 Kyoh 頁、生資原料列表、綠茵代理搜尋，以及 Pharmactive 的 Kyoh 文。生資列表標題寫「精選代理保健食品原料」，其中有「芝麻菜萃取1.5% Kyoh®」。產品頁寫西班牙 Pharmactive、Eruca sativa 葉、Erucosides 至少 1.5%、用量 100/300 mg、水／乙醇萃取。個別產品頁沒有寫總代理或獨家。Pharmactive 這次讀到的英文頁沒有點名生資。這是該公司列表的自述，不升格成原廠證實或獨家。綠茵代理搜尋「Kyoh」這次沒有列出原料卡。發布前再以「Kyoh 台灣」「芝麻菜萃取 代理」複查，沒有第二家台灣產品頁點名這個商品名。查核日 2026-12-07。",
+        "supplierCountry": "西班牙（論文寫馬德里自有工廠。官網地址在 Alcobendas。原料寫來自歐洲農戶）",
+        "supplierName": "Pharmactive Biotech Products, S.L.U.",
+        "taiwanPartyName": "生資有限公司（該公司原料列表自述。頁上亦寫 Nutrisense）"
+      },
+      "tfda": {
+        "evidenceNotes": "「芝麻菜」1 筆，id 17128，外文 rocket salad，學名 Eruca sativa，部位葉，次分類可供直接食用，備註空白，沒有未確認標記。商品名 Kyoh 是 0 筆。添加物「芝麻菜」「Eruca」是 0 筆。列名沒有寫每日毫克上限，也沒有另列葉萃取。",
+        "lookupDate": "2026-12-07",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-07 連線原料詳細頁 id 17128，TLS 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。列名依查詢助手，時間戳 2026-12-07 06:16。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "芝麻菜",
+            "matchedName": "芝麻菜",
+            "note": "Eruca 是同一筆。Kyoh、Erucosides、火箭菜是 0 筆。",
+            "restrictionNote": "id 17128：部位葉，外文 rocket salad，學名 Eruca sativa，可供直接食用，備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "芝麻菜",
+            "matchedName": "",
+            "note": "Eruca、Kyoh 在添加物都是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "芝麻菜",
+            "matchedName": "",
+            "note": "更新歷程沒有芝麻菜或 Kyoh 的異動。資料時間戳 2026-12-07 06:16。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "exhibition",
         "notes": "從 Maypro 的 SupplySide Global 2026 預告進到森永產品頁、2025-10-14 新聞與兩篇人體試驗，再對登盛官網與展昭參展頁。同一頁的 Aspurūs 是總序天冬、AKK PROBIO 是嗜粘蛋白阿克曼菌，兩筆都是未確認，沒有收。LAC-Shield 的 MCC1849 不是這支。",
         "scoutDate": "2026-12-04"
@@ -43606,6 +44829,153 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 NutraIngredients 的 SupplySide Global 2026 攤位預告進到 Everwell 產品頁、2021 年論文與兩件美國專利。香港成品頁與印度經銷頁用來核對，沒有把它們寫成台灣關聯。",
+        "scoutDate": "2026-12-07"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Everwell 產品頁：專利複方，每日 160 mg，寫 3 週支持既有頭髮生長、12 週改善膚質。頁上沒有拆兩邊的毫克。",
+          "Journal of Clinical & Experimental Dermatology Research 2021：90 名自述頭髮稀疏、醫師評 Savin/Ludwig I-2 到 II-1 的女性，12 週，三組各 30 人。高劑量是 146.5 mg 肌醇穩定精胺酸矽酸鹽加 11.7 mg 生物素鎂，提供 10 mg 矽與 10 mg 生物素。低劑量矽相同，生物素鎂 3.5 mg、生物素 3 mg。高劑量相對安慰劑，第 3 週毳毛與終毛比例的變化 p=0.029，並維持到試驗結束；第 12 週最大皺紋深度 p=0.031。皮膚彈性組間沒有變化。沒有不良事件。試驗品由 JDS Therapeutics 提供。",
+          "ClinicalTrials.gov NCT07974044：另一項 6 個月、160 mg 對安慰劑的試驗，頁上狀態是進行中、尚未招募後的追蹤未完成公開結果。登記說明把複方寫成約 90% 肌醇穩定精胺酸矽酸鹽與 10% 生物素鎂。這次不把尚未公布的結果寫成功效。"
+        ],
+        "dosageNote": "160 mg 是現在供應商頁的每日劑量。146.5 mg 加 11.7 mg 是 2021 年論文高劑量臂。都不是添加物條文本身。二氧化矽營養添加劑的每日矽上限是 84 mg；論文高劑量臂寫 10 mg 矽。那個上限規範的是二氧化矽這項添加物，不是這張卡已經核定的複方限量。",
+        "suggestedDosage": "Everwell 頁寫每日 160 mg。2021 年論文的高劑量臂是 146.5 mg 肌醇穩定精胺酸矽酸鹽加 11.7 mg 生物素鎂。兩處數字都留下，沒有收成同一個 160。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "lustriva",
+      "images": [
+        {
+          "caption": "Everwell Lustriva 頁的簡介圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://everwellhealth.com/wp-content/uploads/2026/01/Lustriva-Brochure.jpg"
+        }
+      ],
+      "literature": {
+        "note": "NCT07974044 到這次查詢仍是進行中，沒有把登記頁的背景說明再算成一篇新論文。",
+        "refs": [
+          {
+            "note": "Journal of Clinical & Experimental Dermatology Research，2021。DOI 10.35248/2155-9554.21.12.551。90 人、12 週。高劑量 146.5 mg 加 11.7 mg。",
+            "title": "A Randomized Double-Blind Evaluation of a Novel Biotin and Silicon Ingredient Complex on the Hair and Skin of Healthy Women",
+            "url": "https://www.longdom.org/open-access/a-randomized-doubleblind-evaluation-of-a-novel-biotin-and-silicon-ingredient-complex-on-the-hair-and-skin-of-healthy-women-61185.html"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "inositol-stabilized arginine silicate with magnesium biotinate",
+        "commonZh": "肌醇穩定精胺酸矽酸鹽與生物素鎂",
+        "scientific": "不適用植物學名。複方的兩邊是肌醇穩定的精胺酸矽酸鹽，以及生物素的鎂鹽。不是單獨的生物素、L-精胺酸、肌醇或二氧化矽。",
+        "trade": "Lustriva（Everwell Health 的商品名。2021 年論文與登錄寫 Lustriva。舊供應商名稱見 JDS Therapeutics 與 Nutrition21）"
+      },
+      "patent": {
+        "note": "兩件都在 Nutrition21 名下，對上複方的兩邊。2021 年論文的供應者寫 JDS Therapeutics，與現在的 Everwell 頁不是同一個公司名。",
+        "refs": [
+          {
+            "note": "2023-12-26 核准。受讓人 Nutrition21, LLC。請求項 1 寫口服肌醇穩定精胺酸矽酸鹽，每日約每公斤體重 1.0–5.0 mg。這次讀到的請求項沒有寫生物素鎂。權利範圍是複方的一邊，不是 Everwell 頁上的 160 mg 成品。",
+            "title": "US11850219B2 Inositol-stabilized arginine-silicate for hair growth and thickening",
+            "url": "https://patents.google.com/patent/US11850219B2/en"
+          },
+          {
+            "note": "PubChem 著錄 2024-03-26 核准，受讓人 Nutrition21 LLC，優先權 2016-09-01。標題是生物素鎂組成物。這次沒有讀完全部請求項。",
+            "title": "US11938117B2 Magnesium biotinate compositions and methods of use",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/patent/US-11938117-B2"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-07",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "SupplySide Global 2026: What’s happening on the show floor",
+          "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+          "whatItContributes": "2026-10-14：Everwell 攤位 2765，冰沙吧日程把 Lustriva 放在由內而外的美容。"
+        },
+        {
+          "accessed": "2026-12-07",
+          "channel": "supplier_site",
+          "publisher": "Everwell Health",
+          "title": "Lustriva",
+          "url": "https://everwellhealth.com/lustriva/",
+          "whatItContributes": "複方組成、每日 160 mg，以及 Saddle Brook 地址。"
+        },
+        {
+          "accessed": "2026-12-07",
+          "channel": "paper",
+          "publisher": "Journal of Clinical & Experimental Dermatology Research",
+          "title": "A Randomized Double-Blind Evaluation of a Novel Biotin and Silicon Ingredient Complex",
+          "url": "https://www.longdom.org/open-access/a-randomized-doubleblind-evaluation-of-a-novel-biotin-and-silicon-ingredient-complex-on-the-hair-and-skin-of-healthy-women-61185.html",
+          "whatItContributes": "2021 年 90 人試驗的高低劑量組成與 p 值。"
+        },
+        {
+          "accessed": "2026-12-07",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US11850219B2",
+          "url": "https://patents.google.com/patent/US11850219B2/en",
+          "whatItContributes": "肌醇穩定精胺酸矽酸鹽的口服請求項與 Nutrition21 受讓人。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-07 以 Lustriva、露翠、精胺酸矽酸鹽、肌醇穩定精胺酸矽酸鹽、生物素鎂、magnesium biotinate、bonded arginine silicate、Everwell、Nutrition21，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Everwell 的 Lustriva 頁、綠茵代理搜尋、NXT Ingredients 的美國目錄頁、印度 S.A. Ingredients 的經銷頁，以及香港 Food For Life 的成品頁。綠茵搜尋「Lustriva」沒有列出原料卡。同集團的 Chromax 在台灣目錄出現，是吡啶甲酸鉻，不是這個複方。NXT 頁寫美國地址、狀態 COMING SOON，沒有台灣公司。S.A. Ingredients 地址在孟買。Food For Life 賣的是含 Lustriva 的成品，網址與客服都在香港，不是台灣原料代理。發布前再以「Lustriva 台灣」「生物素鎂 台灣 原料」複查，沒有台灣產品頁或代理頁點名這個商品名。頁面有打開。查核日 2026-12-07。",
+        "supplierCountry": "美國",
+        "supplierName": "Everwell Health（頁上地址在美國紐澤西 Saddle Brook。2021 年論文寫試驗品由紐約 Harrison 的 JDS Therapeutics 提供。專利受讓人寫 Nutrition21, LLC）",
+        "taiwanPartyName": "本次查無 Lustriva 的台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "原料「Lustriva」「精胺酸矽酸鹽」「生物素鎂」是 0 筆。添加物命中生物素、L-精胺酸、L-醋酸精胺酸、肌醇，以及兩筆二氧化矽。營養添加劑那筆二氧化矽寫，膠囊或錠狀且標示每日食用量的食品，每日矽總量不得高於 84 毫克。這些列名不是肌醇穩定精胺酸矽酸鹽或生物素鎂這個複方。",
+        "lookupDate": "2026-12-07",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-07 連線添加物官方頁，TLS 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。添加物列名依查詢助手，時間戳 2026-12-07 06:16。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Lustriva",
+            "matchedName": "",
+            "note": "精胺酸矽酸鹽、生物素鎂、arginine silicate、magnesium biotinate 在原料都是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "生物素",
+            "matchedName": "生物素",
+            "note": "L-精胺酸 id 253 與 L-醋酸精胺酸 id 254、肌醇 id 228 也是營養添加劑。二氧化矽有 id 131（加工必須，其他食品 2.0% 以下）與 id 458（每日矽不得高於 84 mg）。",
+            "restrictionNote": "id 223：各類食品視需要適量使用，限於補充食品中不足之營養素。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "生物素",
+            "matchedName": "",
+            "note": "更新歷程沒有 Lustriva、生物素鎂或精胺酸矽酸鹽的異動。資料時間戳 2026-12-07 06:16。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
       }
     },
     {

@@ -1,0 +1,127 @@
+{
+  "id": "bilvora",
+  "example": false,
+  "names": {
+    "commonZh": "木蘋果來源的可溶纖維",
+    "commonEn": "wood-apple soluble fiber",
+    "trade": "BilVora（Logical Square 的商品名。新聞稿亦寫 BILVORA、Bilvora。三種大小寫都留下）",
+    "scientific": "公司首頁寫來源是 wood apple，這次打開的頁沒有印拉丁學名。木蘋果的植物學名一般寫 Limonia acidissima，異名 Feronia limonia。學名是植物對照，不是原廠頁上的句子。Nutritional Outlook 與 Nutraceuticals World 的展前記也沒有寫植物名。"
+  },
+  "supply": {
+    "supplierName": "Logical Square LLC",
+    "supplierCountry": "美國（公司頁寫總部在德州 Sugar Land，休士頓一帶。研發、製造與臨床寫印度合作方，沒有寫出 BilVora 的工廠地址）",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 BilVora 的台灣關聯廠商",
+    "relationshipNote": "2026-12-07 以 BilVora、BILVORA、Bilvora、Logical Square、木蘋果、象橘、木頭蘋果、Limonia acidissima、Feronia limonia、wood apple，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Logical Square 首頁、Nutritional Outlook 與 Nutraceuticals World 的展前記、綠茵代理搜尋，以及行政院農業委員會特有生物研究保育中心的木蘋果植物頁。公司頁沒有經銷名單。綠茵搜尋「Bilvora」沒有列出原料卡。植物頁寫台灣於 1919 與 1935 年引進栽植，是植物介紹，不是這個商品名的原料供應商。發布前再以「木蘋果 原料 台灣」「BilVora 代理」複查，沒有台灣產品頁或代理頁點名 BilVora 或 Logical Square。頁面有打開。查核日 2026-12-07。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "原料「木蘋果」「Limonia」「Feronia」「Bilvora」是 0 筆。添加物這些詞也是 0 筆。象橘、木頭蘋果同樣沒有列名。查無不是准用，也不是禁用。",
+    "lookupDate": "2026-12-07",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "木蘋果",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Limonia、Feronia、Bilvora、象橘、wood apple 都是 0 筆。沒有落到未確認分類。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "木蘋果",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Limonia、Bilvora 在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "木蘋果",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有木蘋果或 BilVora 的異動。資料時間戳 2026-12-07 06:16。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-07 連線原料官方頁，TLS 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查無依查詢助手，時間戳 2026-12-07 06:16。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Logical Square 首頁：BilVora 來自 wood apple，寫腸道蠕動、持續補水與腸道屏障。臨床前研究寫已完成且結果正向。人體試驗寫進行中，預計 2027 年 1 月完成。頁上沒有寫每日毫克，也沒有寫指標成分百分比。",
+      "Nutritional Outlook 2026-10-22：SupplySide Global 攤位 4887 推出 BILVORA，寫可溶纖維與益生質，可混進水、果汁與機能飲料。這則沒有寫植物名、劑量或試驗數字。Nutraceuticals World 2026-10-07 同樣沒有寫植物名。"
+    ],
+    "suggestedDosage": "這次打開的公司頁、Nutritional Outlook 與 Nutraceuticals World 都沒有寫 BilVora 的每日毫克。",
+    "dosageNote": "沒有讀到供應商建議劑量，也沒有讀到文獻劑量。平台沒有這筆，所以也沒有法規上限可抄。同頁的 AuraFen 寫 250 mg，那是另一支，不含在這張卡。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "公司頁寫 BilVora、AuraFen 與 IMBE 的美國商標申請待審，IMBE 平台的專利正在申請。這次沒有打開已公開、且權利要求點名 BilVora 或木蘋果纖維的專利文件。商標申請中不填成已有專利。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "公司頁說臨床前已完成、人體試驗進行到 2027 年 1 月。這次沒有打開 BilVora 的期刊論文或登錄頁。木蘋果的綜論不拿來當這支商品的證據。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://logicalsquare.com/ls/p_bilvora.webp",
+      "localPath": "",
+      "caption": "Logical Square 首頁的 BilVora 產品圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Logical Square’s Portfolio Expands with Menopause, Prebiotic, and Extraction Introductions",
+      "url": "https://www.nutritionaloutlook.com/view/logical-squares-portfolio-expands-menopause-prebiotic-extraction-introductions",
+      "publisher": "Nutritional Outlook",
+      "channel": "exhibition",
+      "accessed": "2026-12-07",
+      "whatItContributes": "2026-10-22：SupplySide Global 攤位 4887 推出 BILVORA。稿中沒有植物名與劑量。"
+    },
+    {
+      "title": "Logical Square",
+      "url": "https://logicalsquare.com/",
+      "publisher": "Logical Square",
+      "channel": "supplier_site",
+      "accessed": "2026-12-07",
+      "whatItContributes": "wood apple、臨床前與 2027 年 1 月的人體試驗時程、Sugar Land 總部。"
+    },
+    {
+      "title": "Logical Square to Launch Three New Solutions at SupplySide Global",
+      "url": "https://www.nutraceuticalsworld.com/live_from_shows/logical-square-to-launch-three-new-solutions-at-supplyside-global/",
+      "publisher": "Nutraceuticals World",
+      "channel": "exhibition",
+      "accessed": "2026-12-07",
+      "whatItContributes": "2026-10-07：同一攤位的 Bilvora，仍沒有植物學名。"
+    },
+    {
+      "title": "木蘋果",
+      "url": "http://kplant.atfr.org.tw/%E6%9C%A8%E8%98%8B%E6%9E%9C/%E6%9C%A8%E8%98%8B%E6%9E%9C.htm",
+      "publisher": "行政院農業委員會特有生物研究保育中心植物資料",
+      "channel": "other",
+      "accessed": "2026-12-07",
+      "whatItContributes": "木蘋果的學名對照與台灣引種紀錄。不是 BilVora 的供應頁。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-07",
+    "notes": "從 Nutritional Outlook 的 SupplySide Global 2026 展前記進到公司首頁，才看到 wood apple 與試驗時程。展前記沒有植物名，所以學名只作植物對照，不寫成原廠已載明。"
+  }
+}

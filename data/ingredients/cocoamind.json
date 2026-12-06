@@ -1,0 +1,127 @@
+{
+  "id": "cocoamind",
+  "example": false,
+  "names": {
+    "commonZh": "可可豆萃取物（未發酵、日曬）",
+    "commonEn": "cocoa bean extract (sun-dried, non-fermented)",
+    "trade": "Cocoamind（Groupe Berkem 的商品名。頁上寫 Cocoamind）",
+    "scientific": "Theobroma cacao L.。產品頁寫種子的乾萃取，原料是日曬、未發酵、未焙炒的可可豆。不是可可豆殼，也不是可可脂，更不是可可鹼純化物。"
+  },
+  "supply": {
+    "supplierName": "Groupe Berkem",
+    "supplierCountry": "法國（2026-04-27 新聞稿寫總部在 Blanquefort，靠近波爾多。生產據點寫法國四地與西班牙 Valencia。可可豆運到該公司設施後做含水乙醇萃取）",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 Cocoamind 的台灣關聯廠商",
+    "relationshipNote": "2026-12-07 以 Cocoamind、Groupe Berkem、Berkem、可可豆萃取、未發酵可可、非發酵可可、Theobroma cacao extract，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Berkem 產品頁、2026-04-26 公司新聞、2026-08-05 Vitafoods Asia 新聞、綠茵代理列表與「Cocoamind」搜尋、生資原料列表，以及 Azelis 2023-06-01 新聞。綠茵列表有一筆可可亞種子萃取物，名稱是 Cocoactiv，頁上寫 Givaudan 與瑞士巧克力廠，沒有寫 Cocoamind 或 Berkem。同是可可種子萃取，不是這個商品名。生資列表沒有 Cocoamind。Azelis 稿寫自 2023 年起在泰國與韓國經銷 Berkem 的個人保養植物原料，不是台灣，也沒有點名 Cocoamind。發布前再以「Cocoamind 台灣」「可可萃取 Berkem 代理」複查，沒有台灣產品頁或代理頁點名這個商品名。頁面有打開，不是只看到搜尋摘要。查核日 2026-12-07。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "「可可」11 筆裡，和這支有關的是種仁與果肉（id 17216）、可可脂、可可豆殼，以及可可亞種子萃取物（id 17373）。17373 寫由種子經酒精萃取製得，每日以可可鹼計 25 毫克。另有可可鹼純化物 id 16425，未確認安全性、尚不得作為食品原料；這支是含水乙醇的種子萃取，不是那個純化物。添加物「可可」2 筆是焦糖色素與磷脂酸銨的文字命中，不是可可原料。",
+    "lookupDate": "2026-12-07",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "可可",
+        "category": "",
+        "resultCount": 11,
+        "matchedName": "可可；可可亞種子萃取物；可可鹼",
+        "restrictionNote": "id 17373：種子經酒精萃取，每日食用限量以可可鹼計 25 毫克。id 17216：部位種仁、果肉，備註空白。id 16425：可可鹼純化物，未確認安全性，尚不得供為食品原料。",
+        "unconfirmedSafety": false,
+        "note": "11 筆含可可豆殼、可可脂，以及名稱裡沒有可可、但全文命中的其他油脂。Cocoamind 這個商品名是 0 筆。未確認的是純化物那一筆，不是種子萃取物那一筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "可可",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "焦糖色素；磷脂酸銨",
+        "restrictionNote": "兩筆的使用範圍文字含可可相關詞，品名不是可可萃取。",
+        "unconfirmedSafety": false,
+        "note": "可可亞、Cocoamind、theobromine 在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "可可",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有可可或 Cocoamind 的異動。資料時間戳 2026-12-07 06:16。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-07 連線原料詳細頁 id 17373 與 id 16425，TLS 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。多筆列名與未確認純化物都依查詢助手，時間戳 2026-12-07 06:16。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Groupe Berkem 產品頁：日曬、未發酵可可豆的乾萃取，總黃烷醇至少 30%、可可鹼至少 8%、表兒茶素至少 6%，製程寫含水乙醇萃取。建議每日 250–500 mg。頁上描述 105 人、每日 500 mg、兩個月的問卷試驗，一個月時記憶與專注、兩個月時活力與情緒；並寫一個月時 79% 滿意、70% 感到疲勞強度下降、70% 感到專注改善、74% 感到情緒改善。頁上沒有寫安慰劑對照。這是供應商說法。",
+      "WholeFoods Magazine 2026-05-23 的 Vitafoods Europe 新品整理：Cocoamind 來自未發酵、未焙炒的可可豆，公司把它放在認知與情緒。整理沒有寫毫克或人數。"
+    ],
+    "suggestedDosage": "產品頁建議每日 250–500 mg。頁上描述的人體問卷用的是每日 500 mg、兩個月。",
+    "dosageNote": "250–500 mg 是供應商建議。若以頁上可可鹼至少 8% 換算，250 mg 至少約 20 mg 可可鹼，500 mg 至少約 40 mg。id 17373 的每日上限是可可鹼 25 mg。這是規格下限的算術，不是這支批次的檢驗值。批次若高於 8%，250 mg 也可能超過 25 mg。可可鹼純化物本身是另一筆未確認項目。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-07 以 Cocoamind、Groupe Berkem、cocoa bean extract、theobromine 檢索，沒有打開一件申請人是 Berkem、且權利要求點名 Cocoamind 的專利。不把其他可可黃烷醇專利算成這支。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "產品頁與 2026-04-27 新聞稿描述 105 人的問卷試驗，這次沒有找到對應的期刊全文。其他可可萃取的試驗（包括 COSMOS）用的不是 Cocoamind，不列進這張卡的文獻。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://www.ingredientsnetwork.com/47/product/131/75/18/logo-cocoamind-rvb.png",
+      "localPath": "",
+      "caption": "Ingredients Network 產品頁上的 Cocoamind 標誌。原廠產品頁的豆照網址這次直接下載回 403。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "New Products: Vitafoods Europe 2026 Edition",
+      "url": "https://www.wholefoodsmagazine.com/articles/17995-new-products-vitafoods-europe-2026-edition",
+      "publisher": "WholeFoods Magazine",
+      "channel": "industry_report",
+      "accessed": "2026-12-07",
+      "whatItContributes": "2026-05-23：Vitafoods Europe 新品整理裡的 Cocoamind，未發酵、未焙炒可可豆。"
+    },
+    {
+      "title": "Cocoamind",
+      "url": "https://health-beauty.groupeberkem.com/en/products/cocoamind/",
+      "publisher": "Groupe Berkem",
+      "channel": "supplier_site",
+      "accessed": "2026-12-07",
+      "whatItContributes": "規格、含水乙醇萃取、250–500 mg，以及 105 人問卷的公司描述。"
+    },
+    {
+      "title": "Groupe Berkem launches Cocoamind",
+      "url": "https://www.groupeberkem.com/en/news/launches-cocoamind-nutraceutical-active-ingredient/",
+      "publisher": "Groupe Berkem",
+      "channel": "news",
+      "accessed": "2026-12-07",
+      "whatItContributes": "2026-04-26：波爾多發布，Vitafoods Europe 攤位 6D118，以及 105 人、兩個月的公司描述。"
+    },
+    {
+      "title": "國際熱銷品牌保健食品原料代理",
+      "url": "https://www.greenynbio.com/product/agent/",
+      "publisher": "綠茵生技",
+      "channel": "other",
+      "accessed": "2026-12-07",
+      "whatItContributes": "台灣代理列表上的可可亞種子萃取物是 Cocoactiv，不是 Cocoamind。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-07",
+    "notes": "從 WholeFoods 2026-05-23 的 Vitafoods Europe 新品整理進到 Berkem 產品頁與 4 月公司新聞，再對綠茵的 Cocoactiv 頁，確認不是同一商品名。"
+  }
+}

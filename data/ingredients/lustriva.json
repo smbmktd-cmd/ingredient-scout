@@ -1,0 +1,147 @@
+{
+  "id": "lustriva",
+  "example": false,
+  "names": {
+    "commonZh": "肌醇穩定精胺酸矽酸鹽與生物素鎂",
+    "commonEn": "inositol-stabilized arginine silicate with magnesium biotinate",
+    "trade": "Lustriva（Everwell Health 的商品名。2021 年論文與登錄寫 Lustriva。舊供應商名稱見 JDS Therapeutics 與 Nutrition21）",
+    "scientific": "不適用植物學名。複方的兩邊是肌醇穩定的精胺酸矽酸鹽，以及生物素的鎂鹽。不是單獨的生物素、L-精胺酸、肌醇或二氧化矽。"
+  },
+  "supply": {
+    "supplierName": "Everwell Health（頁上地址在美國紐澤西 Saddle Brook。2021 年論文寫試驗品由紐約 Harrison 的 JDS Therapeutics 提供。專利受讓人寫 Nutrition21, LLC）",
+    "supplierCountry": "美國",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 Lustriva 的台灣關聯廠商",
+    "relationshipNote": "2026-12-07 以 Lustriva、露翠、精胺酸矽酸鹽、肌醇穩定精胺酸矽酸鹽、生物素鎂、magnesium biotinate、bonded arginine silicate、Everwell、Nutrition21，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Everwell 的 Lustriva 頁、綠茵代理搜尋、NXT Ingredients 的美國目錄頁、印度 S.A. Ingredients 的經銷頁，以及香港 Food For Life 的成品頁。綠茵搜尋「Lustriva」沒有列出原料卡。同集團的 Chromax 在台灣目錄出現，是吡啶甲酸鉻，不是這個複方。NXT 頁寫美國地址、狀態 COMING SOON，沒有台灣公司。S.A. Ingredients 地址在孟買。Food For Life 賣的是含 Lustriva 的成品，網址與客服都在香港，不是台灣原料代理。發布前再以「Lustriva 台灣」「生物素鎂 台灣 原料」複查，沒有台灣產品頁或代理頁點名這個商品名。頁面有打開。查核日 2026-12-07。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "原料「Lustriva」「精胺酸矽酸鹽」「生物素鎂」是 0 筆。添加物命中生物素、L-精胺酸、L-醋酸精胺酸、肌醇，以及兩筆二氧化矽。營養添加劑那筆二氧化矽寫，膠囊或錠狀且標示每日食用量的食品，每日矽總量不得高於 84 毫克。這些列名不是肌醇穩定精胺酸矽酸鹽或生物素鎂這個複方。",
+    "lookupDate": "2026-12-07",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Lustriva",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "精胺酸矽酸鹽、生物素鎂、arginine silicate、magnesium biotinate 在原料都是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "生物素",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "生物素",
+        "restrictionNote": "id 223：各類食品視需要適量使用，限於補充食品中不足之營養素。",
+        "unconfirmedSafety": false,
+        "note": "L-精胺酸 id 253 與 L-醋酸精胺酸 id 254、肌醇 id 228 也是營養添加劑。二氧化矽有 id 131（加工必須，其他食品 2.0% 以下）與 id 458（每日矽不得高於 84 mg）。"
+      },
+      {
+        "tab": "history",
+        "keyword": "生物素",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 Lustriva、生物素鎂或精胺酸矽酸鹽的異動。資料時間戳 2026-12-07 06:16。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-07 連線添加物官方頁，TLS 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。添加物列名依查詢助手，時間戳 2026-12-07 06:16。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Everwell 產品頁：專利複方，每日 160 mg，寫 3 週支持既有頭髮生長、12 週改善膚質。頁上沒有拆兩邊的毫克。",
+      "Journal of Clinical & Experimental Dermatology Research 2021：90 名自述頭髮稀疏、醫師評 Savin/Ludwig I-2 到 II-1 的女性，12 週，三組各 30 人。高劑量是 146.5 mg 肌醇穩定精胺酸矽酸鹽加 11.7 mg 生物素鎂，提供 10 mg 矽與 10 mg 生物素。低劑量矽相同，生物素鎂 3.5 mg、生物素 3 mg。高劑量相對安慰劑，第 3 週毳毛與終毛比例的變化 p=0.029，並維持到試驗結束；第 12 週最大皺紋深度 p=0.031。皮膚彈性組間沒有變化。沒有不良事件。試驗品由 JDS Therapeutics 提供。",
+      "ClinicalTrials.gov NCT07974044：另一項 6 個月、160 mg 對安慰劑的試驗，頁上狀態是進行中、尚未招募後的追蹤未完成公開結果。登記說明把複方寫成約 90% 肌醇穩定精胺酸矽酸鹽與 10% 生物素鎂。這次不把尚未公布的結果寫成功效。"
+    ],
+    "suggestedDosage": "Everwell 頁寫每日 160 mg。2021 年論文的高劑量臂是 146.5 mg 肌醇穩定精胺酸矽酸鹽加 11.7 mg 生物素鎂。兩處數字都留下，沒有收成同一個 160。",
+    "dosageNote": "160 mg 是現在供應商頁的每日劑量。146.5 mg 加 11.7 mg 是 2021 年論文高劑量臂。都不是添加物條文本身。二氧化矽營養添加劑的每日矽上限是 84 mg；論文高劑量臂寫 10 mg 矽。那個上限規範的是二氧化矽這項添加物，不是這張卡已經核定的複方限量。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US11850219B2 Inositol-stabilized arginine-silicate for hair growth and thickening",
+        "url": "https://patents.google.com/patent/US11850219B2/en",
+        "note": "2023-12-26 核准。受讓人 Nutrition21, LLC。請求項 1 寫口服肌醇穩定精胺酸矽酸鹽，每日約每公斤體重 1.0–5.0 mg。這次讀到的請求項沒有寫生物素鎂。權利範圍是複方的一邊，不是 Everwell 頁上的 160 mg 成品。"
+      },
+      {
+        "title": "US11938117B2 Magnesium biotinate compositions and methods of use",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/patent/US-11938117-B2",
+        "note": "PubChem 著錄 2024-03-26 核准，受讓人 Nutrition21 LLC，優先權 2016-09-01。標題是生物素鎂組成物。這次沒有讀完全部請求項。"
+      }
+    ],
+    "note": "兩件都在 Nutrition21 名下，對上複方的兩邊。2021 年論文的供應者寫 JDS Therapeutics，與現在的 Everwell 頁不是同一個公司名。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "A Randomized Double-Blind Evaluation of a Novel Biotin and Silicon Ingredient Complex on the Hair and Skin of Healthy Women",
+        "url": "https://www.longdom.org/open-access/a-randomized-doubleblind-evaluation-of-a-novel-biotin-and-silicon-ingredient-complex-on-the-hair-and-skin-of-healthy-women-61185.html",
+        "note": "Journal of Clinical & Experimental Dermatology Research，2021。DOI 10.35248/2155-9554.21.12.551。90 人、12 週。高劑量 146.5 mg 加 11.7 mg。"
+      }
+    ],
+    "note": "NCT07974044 到這次查詢仍是進行中，沒有把登記頁的背景說明再算成一篇新論文。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://everwellhealth.com/wp-content/uploads/2026/01/Lustriva-Brochure.jpg",
+      "localPath": "",
+      "caption": "Everwell Lustriva 頁的簡介圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SupplySide Global 2026: What’s happening on the show floor",
+      "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-12-07",
+      "whatItContributes": "2026-10-14：Everwell 攤位 2765，冰沙吧日程把 Lustriva 放在由內而外的美容。"
+    },
+    {
+      "title": "Lustriva",
+      "url": "https://everwellhealth.com/lustriva/",
+      "publisher": "Everwell Health",
+      "channel": "supplier_site",
+      "accessed": "2026-12-07",
+      "whatItContributes": "複方組成、每日 160 mg，以及 Saddle Brook 地址。"
+    },
+    {
+      "title": "A Randomized Double-Blind Evaluation of a Novel Biotin and Silicon Ingredient Complex",
+      "url": "https://www.longdom.org/open-access/a-randomized-doubleblind-evaluation-of-a-novel-biotin-and-silicon-ingredient-complex-on-the-hair-and-skin-of-healthy-women-61185.html",
+      "publisher": "Journal of Clinical & Experimental Dermatology Research",
+      "channel": "paper",
+      "accessed": "2026-12-07",
+      "whatItContributes": "2021 年 90 人試驗的高低劑量組成與 p 值。"
+    },
+    {
+      "title": "US11850219B2",
+      "url": "https://patents.google.com/patent/US11850219B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-07",
+      "whatItContributes": "肌醇穩定精胺酸矽酸鹽的口服請求項與 Nutrition21 受讓人。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-07",
+    "notes": "從 NutraIngredients 的 SupplySide Global 2026 攤位預告進到 Everwell 產品頁、2021 年論文與兩件美國專利。香港成品頁與印度經銷頁用來核對，沒有把它們寫成台灣關聯。"
+  }
+}

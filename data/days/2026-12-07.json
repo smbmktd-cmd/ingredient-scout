@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-07",
+  "example": false,
+  "title": "2026-12-07 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：Kyoh 為新聞；Abg10+、Lustriva、BilVora 為展覽；Cocoamind 為產業報導。未收未確認安全性項目：鋸棕櫚（VeriPalmetto，Serenoa repens，id 16336）、歐洲白蠟樹（Glucevia 文獻用的 Fraxinus excelsior，id 16159）、心葉青牛膽（AuraFen 含的 Tinospora cordifolia，id 16363）、印度小檗（Novaberin 含的 Berberis aristata，id 16080）、石榴花葉與果皮（Pomanox 全果萃取會用到的部位，id 16513）。可可鹼純化物（id 16425）不是 Cocoamind。芝麻菜葉不是種子油。蒜球莖的列名不是生資頁寫的黑大蒜萃取物核准。生資自述代理 Kyoh 與 Abg10+，原廠頁沒有點名，也沒有寫獨家。Cocoactiv 不是 Cocoamind。香港 Food For Life 不是台灣公司。Chromax 的台灣目錄不是 Lustriva。",
+  "picks": [
+    "kyoh",
+    "abg10",
+    "cocoamind",
+    "lustriva",
+    "bilvora"
+  ]
+}

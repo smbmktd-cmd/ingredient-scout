@@ -1,0 +1,142 @@
+{
+  "id": "eczefolia",
+  "example": false,
+  "names": {
+    "commonZh": "三叉苦葉萃取（標準化苯乙酮）",
+    "commonEn": "Melicope ptelefolia leaf extract (acetophenone-enriched)",
+    "trade": "Eczefolia（Nexus Wise 的商品名。頁上寫 ECZEFOLIA）",
+    "scientific": "Melicope ptelefolia。馬來西亞俗名 Tenggek Burung。中國原料頁有時寫異名 Evodia lepta，那不是吳茱萸 Evodia rutaecarpa。"
+  },
+  "supply": {
+    "supplierName": "Nexus Wise",
+    "supplierCountry": "馬來西亞（產品頁地址在雪蘭莪 Petaling Jaya）",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 Eczefolia 的台灣關聯廠商",
+    "relationshipNote": "2026-12-08 以 Eczefolia、ECZEFOLIA、Nexus Wise、Melicope、Melicope ptelefolia、三叉苦、三椏苦、Tenggek Burung，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Nexus Wise 產品頁、Ingredients Network 產品頁、生資站內搜尋、綠茵代理列表。生資搜尋「Eczefolia」顯示沒有相關內容。綠茵列表沒有這個商品名。搜到的三叉苦萃取粉頁地址在陝西，寫的是另一種比例萃取，沒有 Eczefolia，也不是台灣公司。發布前再以「三叉苦 萃取 原料 台灣」複查，沒有台灣產品頁點名這個商品名或 tHGA 規格。查核日 2026-12-08。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "「Eczefolia」「Melicope」「三叉苦」在原料與添加物都是 0 筆。吳茱萸是 Evodia rutaecarpa 的果實，不是這支。查無不是准用，也不是禁用。",
+    "lookupDate": "2026-12-08",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Eczefolia",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Melicope、三叉苦、三椏苦、Tenggek 都是 0 筆。吳茱萸 id 16713 是另一個學名。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Eczefolia",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Melicope 與三叉苦在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Eczefolia",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 Eczefolia 或 Melicope 的異動。資料時間戳 2026-12-07 06:16。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-08 打開原料整合查詢平臺列表頁，關鍵字沒有這支。個別詳細頁連線出現 SSL_ERROR_SYSCALL。查無依查詢助手，時間戳 2026-12-07 06:16。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Ingredients Network 與 SupplySide 產品頁：標準化 tHGA 與 tHPA 合計大於 0.5%，口服，寫給皮膚舒適。頁上寫專利申請中。",
+      "SSRN 預印本（2026-02-20 張貼）：異位性皮膚炎成人，6 週雙盲後再 6 週開放。Eczefolia 每日 200 mg 相對安慰劑，第 6 週 EASI 變化 −9.41（7.03）對 −5.06（5.28），p=0.012；SCORAD −23.42 對 −14.59，p=0.042；受累面積 −9.48 對 −4.50，p=0.008；紅斑 −2.65 對 −1.32，p=0.029。45 人。資金來自 Nexus Wise。這是預印本，不是期刊定稿。",
+      "NutraIngredients 2026-06-29 的產品頁寫膠囊、錠、條包與粉末，每日 200 mg。沒有另給百分比。"
+    ],
+    "suggestedDosage": "預印本與 2026-06-29 產品頁都寫每日 200 mg。標準化寫 tHGA 與 tHPA 大於 0.5%。",
+    "dosageNote": "200 mg 是預印本的每日膠囊劑量，也是供應商產品頁的劑量。不是法規上限。預印本尚未標成期刊論文。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Putra Science Park：Eczefolia／標準化 Melicope ptelefolia 萃取為共同智慧財產",
+        "url": "https://sciencepark.upm.edu.my/news/mesyuarat_pengkomersilan_antara_putra_science_park_psp_dan_nexus_wise_sdnbhd_iaitu_pemilik_bersama_harta_intelek_eczefolia_standardized_melicope_ptelefolia_extract-88424",
+        "note": "2025-09-03 的大學頁寫與 Nexus Wise 共同擁有這項稱為專利的智慧財產。頁上沒有印申請號。商業產品頁仍寫 patent-pending。兩種寫法都留下。"
+      }
+    ],
+    "note": "2026-12-08 沒有打開一份載有號碼、且標題印著 Eczefolia 的專利公報，所以不補號碼。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Safety and Benefit of Oral Melicope ptelefolia Supplementation in Atopic Dermatitis",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6216065",
+        "note": "SSRN 預印本，2026-02-20。每日 200 mg、45 名成人。馬來西亞 NMRR ID-25-01222-ZA5。不是期刊刊出頁。"
+      }
+    ],
+    "note": "只讀了摘要。皮膚生理指標寫成沒有達到統計顯著。不把公司電子報的 85% 寫進這張卡。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://nexuswise.com/wp-content/uploads/2023/10/Eczefolia-BG-1-1.png",
+      "localPath": "",
+      "caption": "Nexus Wise 的 Eczefolia 產品頁背景圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vitafoods Asia 2026 show floor preview: Exhibitors H-P",
+      "url": "https://www.nutraingredients.com/Article/2026/08/25/vitafoods-asia-2026-show-floor-preview-exhibitors-h-p/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-12-08",
+      "whatItContributes": "2026-08-25：Nexus Wise 攤位把 Eczefolia 寫成標準化 Melicope ptelefolia，口服用於皮膚舒適。"
+    },
+    {
+      "title": "Eczefolia product page",
+      "url": "https://www.ingredientsnetwork.com/eczefolia-prod1288200.html",
+      "publisher": "Ingredients Network／Nexus Wise",
+      "channel": "exhibition",
+      "accessed": "2026-12-08",
+      "whatItContributes": "學名、tHGA 與 tHPA 大於 0.5%、專利申請中、馬來西亞地址。"
+    },
+    {
+      "title": "ECZEFOLIA",
+      "url": "https://nexuswise.com/ingredients/eczefolia/",
+      "publisher": "Nexus Wise",
+      "channel": "supplier_site",
+      "accessed": "2026-12-08",
+      "whatItContributes": "商品名、Petaling Jaya 地址，以及公司只對產業客戶供貨。"
+    },
+    {
+      "title": "Oral Melicope ptelefolia in atopic dermatitis",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6216065",
+      "publisher": "SSRN",
+      "channel": "paper",
+      "accessed": "2026-12-08",
+      "whatItContributes": "200 mg、6 週雙盲的分數與 p 值。預印本。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-08",
+    "notes": "從 Vitafoods Asia 2026 展前記追到 Ingredients Network、公司產品頁與 SSRN 預印本。同公司的 TigerPro 是另一種菇，這次沒有放進來。"
+  }
+}

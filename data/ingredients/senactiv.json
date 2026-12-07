@@ -1,0 +1,156 @@
+{
+  "id": "senactiv",
+  "example": false,
+  "names": {
+    "commonZh": "三七根與刺梨果實萃取複方",
+    "commonEn": "notoginseng root and chestnut-rose fruit extracts",
+    "trade": "Senactiv（NuLiv Science 的商品名。舊名 ActiGin。麥司克頁寫可力氧壯）",
+    "scientific": "Panax notoginseng 的根，加上 Rosa roxburghii 的果實。不是西洋參，也不是黃耆。專利請求項寫兩種萃取的水萃。"
+  },
+  "supply": {
+    "supplierName": "NuLiv Science",
+    "supplierCountry": "美國（TraceGains 地址在加州 Brea，1050 W Central Ave）",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "麥司克股份有限公司（該公司頁面自列。中文商品名可力氧壯）",
+    "relationshipNote": "2026-12-08 打開麥司克的可力氧壯頁與增強體力目錄，標題是 SENACTIV，簡介寫美國專利三七加刺梨萃取。首頁自述「代理的素材」，這句是全站用語，產品頁沒有寫獨家，也沒有寫 NuLiv。台灣生技聯盟頁寫公司在台北市松山區南京東路五段202號9樓。NuLiv 的 Senactiv 頁這次沒有點名麥司克。另看到非台灣的代工頁使用這個商品名，不把它寫成原廠製造廠。生資搜尋「Senactiv」沒有內容。查核日 2026-12-08。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "「Senactiv」是 0 筆。三七列名的部位是花與葉，不是專利請求項寫的根水萃；藤三七是另一種植物。刺梨果實有列名，備註空白。添加物這些詞是 0 筆。根沒有被單列成未確認安全性。",
+    "lookupDate": "2026-12-08",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Senactiv",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "三七 id 16762 的部位是花、葉。刺梨 id 17002 的部位是果實，備註空白。Panax notoginseng 與 Rosa roxburghii 各對到這兩筆。ActiGin、可力氧壯是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "三七",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "刺梨、Senactiv、notoginseng 在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Senactiv",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 Senactiv、三七根或刺梨的異動。資料時間戳 2026-12-07 06:16。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-08 打開原料列表頁。三七與刺梨的詳細頁連線出現 SSL_ERROR_SYSCALL。部位與備註依查詢助手，時間戳 2026-12-07 06:16。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "NuLiv 產品頁寫每日 50 mg，並把 20% 的力竭時間、47% 的檸檬酸合成酶、3.7 倍的運動後肌糖原、63% 的 SA-β-gal 下降寫成已發表人體研究。這頁沒有附那四個數字的論文連結。",
+      "US10806764B2 的說明書寫，急性有氧後 SA-β-gal 陽性肌纖維由約 1.6% 降到約 0.6%。請求項的一份供量含人參皂苷 Rg1 5 至 50 mg。舊商品名寫 ActiGin。",
+      "PR Newswire 2026-07-08：11 名 60 至 73 歲女性，隨機雙盲交叉，腿推 70% 1RM 前 1 小時服用。稿寫 Senactiv 使與肌肉修復相關的幹細胞數與細胞能量約為運動單獨時的兩倍，並寫雌二醇維持、黃體素上升。沒有在這篇稿寫出毫克。",
+      "PricePlow 2026-07-29 把同一試驗寫成單次 10 mg Rg1，並說這約等於 100 mg 的 Senactiv，粒線體指標 173%。這和 7 月 8 日新聞稿的「兩倍」、以及產品頁的 50 mg，沒有收成同一個數字。"
+    ],
+    "suggestedDosage": "NuLiv 現頁寫 50 mg。Qualia 的配方頁寫 50 mg 約提供 5 mg Rg1。2026 年 7 月 29 日的轉述把該次試驗寫成 10 mg Rg1。三處都留下。",
+    "dosageNote": "50 mg 是現在產品頁的建議份量。5 mg 與 10 mg 是不同頁對 Rg1 的寫法。都不是三七花葉或刺梨果實條文的上限。花葉列名不能直接套到根。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US10806764B2 Anti-aging method and composition",
+        "url": "https://patents.google.com/patent/US10806764B2/en",
+        "note": "2020-10-20 核准。受讓人 NuLiv Science USA。請求項含三七或人參萃取加刺梨萃取，Rg1 每份 5 至 50 mg。說明書把例子寫成 ActiGin。"
+      }
+    ],
+    "note": "2026-12-08 另看到 US20220378863A1，仍是申請公開，不把它寫成另一件核准。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Ginsenoside Rg1 supplementation clears senescence-associated β-galactosidase in exercising human skeletal muscle",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31695564/",
+        "note": "Journal of Ginseng Research。12 名年輕男性，運動前 5 mg Rg1。摘要寫 9/12 人在 Rg1 試程清除運動肌的 SA-β-gal。"
+      },
+      {
+        "title": "Reduced stem cell aging in exercised human skeletal muscle is enhanced by ginsenoside Rg1",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8266347/",
+        "note": "Aging，2021。12 名有訓練的年輕男性，蹲舉前 5 mg Rg1。自覺費力從 8 降到 6（p=0.007）。原料註明 NuLiv。"
+      }
+    ],
+    "note": "2026 年 7 月的女性試驗這次讀到的是新聞稿與轉述，還沒打開期刊全文，所以那一組數字不放進文獻出處。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://cdn.prod.website-files.com/6a2b019583423f86f9858698/6a2f507c77bd8c93f628d38d_Nuliv%20Logo.png",
+      "localPath": "",
+      "caption": "NuLiv 的 Senactiv 產品頁這次露出的是公司標誌，沒有另放原料粉末照。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Study Finds NuLiv Science Ingredient, Senactiv, Supports Stem Cell Activity",
+      "url": "https://www.prnewswire.com/news-releases/study-finds-nuliv-science-ingredient-senactiv-supports-stem-cell-activity-and-mitochondrial-gains-following-resistance-exercise-in-older-women-302819354.html",
+      "publisher": "PR Newswire／NuLiv Science",
+      "channel": "news",
+      "accessed": "2026-12-08",
+      "whatItContributes": "2026-07-08：11 名 60 至 73 歲女性、腿推、幹細胞與能量的公司說法。"
+    },
+    {
+      "title": "Senactiv",
+      "url": "https://nulivscience.com/ingredients/senactiv",
+      "publisher": "NuLiv Science",
+      "channel": "supplier_site",
+      "accessed": "2026-12-08",
+      "whatItContributes": "三七與刺梨、50 mg，以及頁上的四個百分比。"
+    },
+    {
+      "title": "可力氧壯 SENACTIV",
+      "url": "https://www.maxcarecorp.com/%E5%8F%AF%E5%8A%9B%E6%B0%A7%E5%A3%AF",
+      "publisher": "麥司克",
+      "channel": "supplier_site",
+      "accessed": "2026-12-08",
+      "whatItContributes": "台灣頁自列商品名與中文名可力氧壯，簡介寫美國專利三七加刺梨。"
+    },
+    {
+      "title": "US10806764B2",
+      "url": "https://patents.google.com/patent/US10806764B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-08",
+      "whatItContributes": "根與果實的水萃、Rg1 每份 5 至 50 mg、SA-β-gal 由約 1.6% 到約 0.6%。"
+    },
+    {
+      "title": "Senactiv at Vitafoods Asia 2026",
+      "url": "https://visitor.vitafoodsglobal.com/event/vitafoods-asia-2026/product/UHJvZHVjdF8xNTE0MjM5",
+      "publisher": "Vitafoods Asia",
+      "channel": "exhibition",
+      "accessed": "2026-12-08",
+      "whatItContributes": "展品頁寫三七與刺梨，並指向年長女性的新對照試驗。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-08",
+    "notes": "從 2026-07-08 的新聞稿追到 NuLiv 產品頁、美國專利、兩篇已讀摘要的人體論文，以及麥司克的可力氧壯頁。不是已收錄的 JointIQ，也不是西洋參。"
+  }
+}

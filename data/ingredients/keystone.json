@@ -1,0 +1,149 @@
+{
+  "id": "keystone",
+  "example": false,
+  "names": {
+    "commonZh": "燕麥發酵後生元（熱處理）",
+    "commonEn": "fermented oat postbiotic (pasteurised)",
+    "trade": "Keystone（Verb Biotics 的商品名。頁上寫 Keystone Postbiotic）",
+    "scientific": "不適用單一學名。製程菌是 Lactiplantibacillus plantarum 276 與 Lacticaseibacillus rhamnosus GG，基質是燕麥粉。不是活菌，也不是已收錄的燕麥麩 β-葡聚醣。"
+  },
+  "supply": {
+    "supplierName": "Verb Biotics",
+    "supplierCountry": "美國（論文與 TraceGains 公司地址寫麻州波士頓。TraceGains 另有一處製造地在威斯康辛 Franksville）",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 Keystone 的台灣關聯廠商",
+    "relationshipNote": "2026-12-08 以 Keystone、Keystone Postbiotic、Verb Biotics、燕麥後生元、發酵燕麥、Lactiplantibacillus plantarum 276、Lacticaseibacillus rhamnosus GG，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Verb 的 Keystone 頁、TraceGains 規格頁、B&D Nutritional Ingredients 的美國目錄頁、綠茵代理列表、生資站內搜尋，以及統園機能素材頁。生資搜尋「Keystone」顯示沒有相關內容。綠茵列表看得到的是瑞典燕麥麩皮，不是這支。統園頁沒有這個商品名。呈定的 Plenibiotic 是另一支稻米後生元。B&D 頁沒有台灣地址。發布前再以「燕麥後生元 台灣 原料」複查，打開的頁沒有點名 Keystone。頁面有打開。查核日 2026-12-08。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "原料「Keystone」是 0 筆。燕麥 4 筆是殼、穀物 β-聚葡萄糖、綠燕麥萃取粉（每日 300 毫克以下），以及膳食纖維應依實際名稱列示的文字命中，不是這支發酵後再熱處理的燕麥粉製備。植物乳植桿菌與鼠李糖乳桿菌列在乳酸菌，菌體可供食品原料；論文寫的是巴斯德後冷凍乾燥，不是活菌規格。添加物「Keystone」0 筆，「燕麥」1 筆是焦糖色素使用範圍的文字命中。",
+    "lookupDate": "2026-12-08",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Keystone",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "燕麥 4 筆：殼 id 16390、β-聚葡萄糖 id 17360、綠燕麥萃取粉 id 17367（每日 300 毫克以下）、膳食纖維 id 17386。Lactiplantibacillus 1 筆 id 17518。Lacticaseibacillus rhamnosus 1 筆 id 17507。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Keystone",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "燕麥 1 筆是焦糖色素 id 854，使用範圍文字命中，品名不是燕麥。兩個菌名在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Keystone",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 Keystone、植物乳植桿菌 276 或這個後生元的異動。資料時間戳 2026-12-07 06:16。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-08 打開原料整合查詢平臺列表頁，頁首說明有載入。個別詳細頁連線出現 SSL_ERROR_SYSCALL，沒有取得該筆 HTML。列名依查詢助手，時間戳 2026-12-07 06:16。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Verb 產品頁：每日低劑量，寫支持菌群、情緒與腸道屏障。頁上的 33 種、38 種與 68% 情緒改善，對到 2026 年 Beneficial Microbes 的人體試驗。",
+      "Beneficial Microbes 2026（DOI 10.1163/18762891-bja00129）：76 名一般健康成人完成 4 週，安慰劑與 Keystone 各 38 人，每日 300 mg。物種層級 Keystone 相對安慰劑富集 33 種、較低 38 種（FDR < 0.001）。文中舉例 Akkermansia sp001580195 為 243 倍、Akkermansia muciniphila_B 為 26.9 倍、Bifidobacterium pseudocatenulatum 為 9.6 倍。整體多樣性沒有改變。晨間皮質醇與 IL-8 的基線交互作用各是 P = 0.03 與 P = 0.04，白蛋白／球蛋白比 P = 0.03，血清丁酸交互作用 P = 0.053。這些生物標記寫成探索性、未校正。沒有不良事件。",
+      "同一期刊的機制文（DOI 10.1163/18762891-bja00125）：兩株菌發酵 15% 燕麥粉 24 小時後巴斯德、冷凍乾燥。Caco-2 與秀麗隱桿線蟲看到屏障指標，體外糞便模型的雙歧桿菌約 6.48 倍。這篇不是人體試驗。"
+    ],
+    "suggestedDosage": "論文與 Verb 的飲料文都寫每日 300 mg。TraceGains 的成分列另寫非基改米麥芽糊精、無麩質燕麥粉，以及兩株熱處理菌。",
+    "dosageNote": "300 mg 是 2026 年人體試驗的每日膠囊劑量，也是供應商頁的低劑量說法。不是食品原料條文的上限。綠燕麥萃取粉的每日 300 毫克是另一筆、另一個部位。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "WO 2025/069010 Postbiotic composition for improvement of intestinal barrier function",
+        "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4783853NWA1/document.html",
+        "note": "歐洲公開 EP4783853，申請人 Verb Biotics，發明人 Zimmerman 與 Delebecque，與兩篇論文相同。這次打開的書目頁沒有印商品名 Keystone。優先權寫 2023-09-29 的美國臨時案。"
+      }
+    ],
+    "note": "2026-12-08 以 Keystone、Verb Biotics、oat postbiotic 查公開專利。上列申請對到同一申請人與腸道屏障標題。沒有把申請寫成已核准。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "The effects of a postbiotic supplement on biomarkers of microbiome, gastrointestinal, cardiometabolic, and immunometabolic health",
+        "url": "https://doi.org/10.1163/18762891-bja00129",
+        "note": "Beneficial Microbes，2026-07-20 線上。4 週、300 mg、76 人完成。NCT07527286。"
+      },
+      {
+        "title": "Mechanistic characterisation of a novel oat-based postbiotic",
+        "url": "https://doi.org/10.1163/18762891-bja00125",
+        "note": "Beneficial Microbes，2026-07-07 線上。Caco-2、線蟲與體外糞便模型。文中代號 OP，菌株與燕麥發酵條件和 Keystone 的製程描述一致。"
+      }
+    ],
+    "note": "人體那篇的生物標記是探索性。68% 的情緒句子出現在供應商頁，論文正文寫的是組內情緒分數與事後方向分析，兩處沒有收成同一句。"
+  },
+  "evidenceLevels": [
+    "cell",
+    "animal",
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://verbbiotics.com/wp-content/uploads/2023/08/Verb-Postbiotic-1.png",
+      "localPath": "",
+      "caption": "Verb Biotics 的 Keystone 產品頁使用的後生元主視覺。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Verb Biotics eyes metabolic health opportunity with new probiotic strain",
+      "url": "https://www.nutraingredients.com/Article/2026/12/03/verb-biotics-eyes-metabolic-health-opportunity-with-new-probiotic-strain/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-08",
+      "whatItContributes": "2026-12-03：SupplySide 訪談裡 Keystone 是燕麥粉經兩株菌發酵的後生元，並指向 Beneficial Microbes 2026 的試驗。"
+    },
+    {
+      "title": "Verb Biotics’ Keystone Postbiotic enriches 33 beneficial gut species, trial finds",
+      "url": "https://www.nutritioninsight.com/news/verb-biotics-keystone-postbiotic-gut-microbiome-trial.html",
+      "publisher": "Nutrition Insight",
+      "channel": "news",
+      "accessed": "2026-12-08",
+      "whatItContributes": "2026-08-06：300 mg、兩株菌名、33 與 38 個物種，以及公司對 243 倍與 9.6 倍的說法。"
+    },
+    {
+      "title": "Keystone Postbiotic",
+      "url": "https://verbbiotics.com/solutions/keystone-postbiotic/",
+      "publisher": "Verb Biotics",
+      "channel": "supplier_site",
+      "accessed": "2026-12-08",
+      "whatItContributes": "商品名、300 mg 的低劑量定位，以及頁上的 33、38 與 68%。"
+    },
+    {
+      "title": "KEYSTONE Postbiotic item record",
+      "url": "https://gather.tracegains.com/market/item/0e856aba-3d01-4318-ba11-1ad967b68947",
+      "publisher": "TraceGains",
+      "channel": "supplier_site",
+      "accessed": "2026-12-08",
+      "whatItContributes": "成分列寫米麥芽糊精、燕麥粉與兩株熱處理菌。波士頓地址。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-08",
+    "notes": "從 2026-12-03 的 NutraIngredients 訪談追到 8 月的 Nutrition Insight、兩篇 Beneficial Microbes，再到 Verb 產品頁與 TraceGains。不是已收錄的 OatWell，也不是活的 LP299V 或 UREX。"
+  }
+}

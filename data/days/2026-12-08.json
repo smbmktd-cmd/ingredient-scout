@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-08",
+  "example": false,
+  "title": "2026-12-08 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：Keystone、Senactiv 為新聞；Cerenity、Eczefolia 為展覽；Citrose 為產業報導。未收未確認安全性項目：虎乳靈芝（TigerPro，Lignosus rhinocerotis，id 16437）。橙皮苷純化物（id 16545）與柚皮苷純化物（id 16551）不是 Citrose。Keystone 不是燕麥麩 β-葡聚醣，也不是活的 LP299V。Cerenity 不是 LAC-Living、Esflorin1 或 BPL1，原稿仍寫準備中。Eczefolia 不是吳茱萸。三七花葉的列名不是 Senactiv 的根。麥司克自述代理素材，並在目錄列出可力氧壯；原廠頁沒有點名，也沒有寫獨家。",
+  "picks": [
+    "keystone",
+    "cerenity",
+    "citrose",
+    "senactiv",
+    "eczefolia"
+  ]
+}

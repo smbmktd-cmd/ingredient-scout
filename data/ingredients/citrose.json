@@ -1,0 +1,142 @@
+{
+  "id": "citrose",
+  "example": false,
+  "names": {
+    "commonZh": "新橙皮苷二氫查耳酮與 γ-環狀糊精複合物",
+    "commonEn": "neohesperidin dihydrochalcone and gamma-cyclodextrin complex",
+    "trade": "Citrose（HTBA 的商品名。頁上寫 citrose、Citrose）",
+    "scientific": "不適用植物學名當作成分本身。甜味分子是新橙皮苷二氫查耳酮，來源植物頁寫未成熟苦橙 Citrus aurantium 的果皮類黃酮。不是香檸檬汁，也不是血橙果汁粉。"
+  },
+  "supply": {
+    "supplierName": "HealthTech Bio Actives（HTBA）",
+    "supplierCountry": "西班牙（總部頁寫巴塞隆納 Diagonal。製造頁寫 Murcia 的 Beniel）",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 Citrose 的台灣關聯廠商",
+    "relationshipNote": "2026-12-08 以 Citrose、citrosa、HTBA、HealthTech Bio Actives、新橙皮苷二氫查耳酮、neohesperidin dihydrochalcone、NHDC、苦橙甜味，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 citrose.org、HTBA 的 Citrose 頁、生資站內搜尋、綠茵代理列表、卓昇的 Neohesperidin 頁。生資搜尋「Citrose」顯示沒有相關內容。卓昇頁是 Neohesperidin 試劑品號，沒有寫 Citrose，也沒有寫食品級二氫查耳酮複合物。HTBA 的甲鈷胺藥品許可不是這支甜味劑。英國與中國的 NHDC 供應頁不是台灣公司。發布前再以「新橙皮苷二氫查耳酮 食品原料 台灣」複查，沒有台灣產品頁點名 Citrose。查核日 2026-12-08。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "「Citrose」與「neohesperidin」在原料和添加物都是 0 筆。苦橙果實含果皮有列名，辛弗林須百分之六以下、每日以辛弗林計 20 毫克，且不得與咖啡因同用；官網寫的是新橙皮苷二氫查耳酮加 γ-環狀糊精，不是那筆果實萃取。γ-環狀糊精列在食品原料，備註是加工的安定與粘稠。橙皮苷純化物與柚皮苷純化物另在未確認安全性，不是這個複合物。",
+    "lookupDate": "2026-12-08",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Citrose",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "苦橙果實 id 16893：辛弗林 6% 以下、每日 20 毫克、不得與咖啡因同用。花與葉是另一筆 id 16690。環狀糊精關鍵字 3 筆，和這支直接相關的是 α、β、γ-環狀糊精 id 17356。橙皮苷純化物 id 16545、柚皮苷純化物 id 16551 是未確認，這次不把複合物算成那兩筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Citrose",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "neohesperidin、新橙皮苷、二氫查耳酮在添加物是 0 筆。另讀甜味劑表附件，表內品項沒有新橙皮苷二氫查耳酮。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Citrose",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 Citrose 或新橙皮苷二氫查耳酮的異動。資料時間戳 2026-12-07 06:16。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-08 打開原料列表頁。詳細頁連線出現 SSL_ERROR_SYSCALL。甜味劑正面表列另讀 114 年 5 月 7 日附件，表內沒有這支。列名依查詢助手，時間戳 2026-12-07 06:16。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "citrose.org：複合物是新橙皮苷二氫查耳酮與 γ-環狀糊精。頁上寫兩種成分在美國為 GRAS、在歐盟可使用。沒有寫每日毫克。",
+      "HTBA 產品頁：未成熟苦橙落果的果皮類黃酮，用於減糖與掩蓋異味，並寫可配合其他甜味劑做到最多 2°Bx 的糖度下降。這是配方句子，不是人體功效試驗。",
+      "Cyclodextrin News 2026-07-21：把 GRAS 通知 1292 寫成約 30:70 的包合物，用水溶解後噴霧乾燥。文中的使用量是飲料 33.3 mg/kg 到餐桌糖替代品 3,333 mg/kg，不含嬰兒配方。這次沒有另開 FDA 那一頁核對原文。"
+    ],
+    "suggestedDosage": "打開的產品頁沒有每日毫克。2026-07-21 的報導寫食品中的使用量從飲料每公斤 33.3 毫克到餐桌糖替代品每公斤 3,333 毫克。",
+    "dosageNote": "上面的毫克是該篇報導轉述的食品使用量，不是補充品的每日顆數，也不是苦橙條文的辛弗林 20 毫克。2°Bx 是 HTBA 頁的減糖句子。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US11503848B2 Sweetening and taste-masking compositions",
+        "url": "https://patents.google.com/patent/US11503848B2/en",
+        "note": "2022-11-22 核准。受讓人 HealthTech Bio Actives。請求項 1 是新橙皮苷二氫查耳酮與 γ-環狀糊精，莫耳比 1.5:1 到 1:10。這次讀到的請求項沒有印商品名 Citrose。"
+      }
+    ],
+    "note": "商品頁寫的兩種成分和這件專利的請求項相同。專利全文沒有被當成已經寫上 Citrose 三個字。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-08 沒有讀到以 Citrose 為干預的人體功效論文。專利裡的甜味品評不是這張卡的臨床證據。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://citrose.org/wp-content/uploads/2024/11/dried-immature-oranges.jpg",
+      "localPath": "",
+      "caption": "citrose.org 自然來源頁的未成熟苦橙乾燥果照片。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FDA: inclusion complex of a GRAS guest and a GRAS host is also GRAS",
+      "url": "https://cyclodextrinnews.com/2026/07/21/fda-inclusion-complex-of-a-gras-guest-and-a-gras-host-is-also-gras/",
+      "publisher": "Cyclodextrin News",
+      "channel": "industry_report",
+      "accessed": "2026-12-08",
+      "whatItContributes": "2026-07-21：GRN 1292、約 30:70、噴霧乾燥，以及食品使用量範圍。並連到 HTBA 的 Citrose 頁。"
+    },
+    {
+      "title": "HTBA to unveil citrus-derived sweetener citrose at Fi Europe 2026",
+      "url": "https://nutraceuticalbusinessreview.com/htba-unveil-citrus-derived-sweetener-citrose-fi-europe",
+      "publisher": "Nutraceutical Business Review",
+      "channel": "exhibition",
+      "accessed": "2026-12-08",
+      "whatItContributes": "2026-11-04：Fi Europe 攤位 30C83，柑橘來源甜味劑與減糖試作。"
+    },
+    {
+      "title": "Citrose Benefits",
+      "url": "https://citrose.org/citrose-benefits/",
+      "publisher": "HTBA／citrose.org",
+      "channel": "supplier_site",
+      "accessed": "2026-12-08",
+      "whatItContributes": "複合物是新橙皮苷二氫查耳酮與 γ-環狀糊精。"
+    },
+    {
+      "title": "Citrose",
+      "url": "https://htba.com/citrose/",
+      "publisher": "HTBA",
+      "channel": "supplier_site",
+      "accessed": "2026-12-08",
+      "whatItContributes": "未成熟苦橙、巴塞隆納與 Beniel 地址，以及最多 2°Bx。"
+    },
+    {
+      "title": "US11503848B2",
+      "url": "https://patents.google.com/patent/US11503848B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-08",
+      "whatItContributes": "請求項的兩種成分與莫耳比。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-08",
+    "notes": "從 2026-07-21 的 GRAS 報導追到 citrose.org、HTBA 產品頁、美國專利，以及 Fi Europe 的展前稿。不是已收錄的 Morosil、Eriomin 或 Bergavit。橙皮苷純化物那一筆沒有拿來當這張卡。"
+  }
+}

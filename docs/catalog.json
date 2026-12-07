@@ -6,6 +6,737 @@
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-08",
+      "example": false,
+      "notes": "正式五筆。主管道：Keystone、Senactiv 為新聞；Cerenity、Eczefolia 為展覽；Citrose 為產業報導。未收未確認安全性項目：虎乳靈芝（TigerPro，Lignosus rhinocerotis，id 16437）。橙皮苷純化物（id 16545）與柚皮苷純化物（id 16551）不是 Citrose。Keystone 不是燕麥麩 β-葡聚醣，也不是活的 LP299V。Cerenity 不是 LAC-Living、Esflorin1 或 BPL1，原稿仍寫準備中。Eczefolia 不是吳茱萸。三七花葉的列名不是 Senactiv 的根。麥司克自述代理素材，並在目錄列出可力氧壯；原廠頁沒有點名，也沒有寫獨家。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 2026-12-03 的 NutraIngredients 訪談追到 8 月的 Nutrition Insight、兩篇 Beneficial Microbes，再到 Verb 產品頁與 TraceGains。不是已收錄的 OatWell，也不是活的 LP299V 或 UREX。",
+            "scoutDate": "2026-12-08"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Verb 產品頁：每日低劑量，寫支持菌群、情緒與腸道屏障。頁上的 33 種、38 種與 68% 情緒改善，對到 2026 年 Beneficial Microbes 的人體試驗。",
+              "Beneficial Microbes 2026（DOI 10.1163/18762891-bja00129）：76 名一般健康成人完成 4 週，安慰劑與 Keystone 各 38 人，每日 300 mg。物種層級 Keystone 相對安慰劑富集 33 種、較低 38 種（FDR \u003c 0.001）。文中舉例 Akkermansia sp001580195 為 243 倍、Akkermansia muciniphila_B 為 26.9 倍、Bifidobacterium pseudocatenulatum 為 9.6 倍。整體多樣性沒有改變。晨間皮質醇與 IL-8 的基線交互作用各是 P = 0.03 與 P = 0.04，白蛋白／球蛋白比 P = 0.03，血清丁酸交互作用 P = 0.053。這些生物標記寫成探索性、未校正。沒有不良事件。",
+              "同一期刊的機制文（DOI 10.1163/18762891-bja00125）：兩株菌發酵 15% 燕麥粉 24 小時後巴斯德、冷凍乾燥。Caco-2 與秀麗隱桿線蟲看到屏障指標，體外糞便模型的雙歧桿菌約 6.48 倍。這篇不是人體試驗。"
+            ],
+            "dosageNote": "300 mg 是 2026 年人體試驗的每日膠囊劑量，也是供應商頁的低劑量說法。不是食品原料條文的上限。綠燕麥萃取粉的每日 300 毫克是另一筆、另一個部位。",
+            "suggestedDosage": "論文與 Verb 的飲料文都寫每日 300 mg。TraceGains 的成分列另寫非基改米麥芽糊精、無麩質燕麥粉，以及兩株熱處理菌。"
+          },
+          "evidenceLevels": [
+            "cell",
+            "animal",
+            "clinical"
+          ],
+          "example": false,
+          "id": "keystone",
+          "images": [
+            {
+              "caption": "Verb Biotics 的 Keystone 產品頁使用的後生元主視覺。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://verbbiotics.com/wp-content/uploads/2023/08/Verb-Postbiotic-1.png"
+            }
+          ],
+          "literature": {
+            "note": "人體那篇的生物標記是探索性。68% 的情緒句子出現在供應商頁，論文正文寫的是組內情緒分數與事後方向分析，兩處沒有收成同一句。",
+            "refs": [
+              {
+                "note": "Beneficial Microbes，2026-07-20 線上。4 週、300 mg、76 人完成。NCT07527286。",
+                "title": "The effects of a postbiotic supplement on biomarkers of microbiome, gastrointestinal, cardiometabolic, and immunometabolic health",
+                "url": "https://doi.org/10.1163/18762891-bja00129"
+              },
+              {
+                "note": "Beneficial Microbes，2026-07-07 線上。Caco-2、線蟲與體外糞便模型。文中代號 OP，菌株與燕麥發酵條件和 Keystone 的製程描述一致。",
+                "title": "Mechanistic characterisation of a novel oat-based postbiotic",
+                "url": "https://doi.org/10.1163/18762891-bja00125"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "fermented oat postbiotic (pasteurised)",
+            "commonZh": "燕麥發酵後生元（熱處理）",
+            "scientific": "不適用單一學名。製程菌是 Lactiplantibacillus plantarum 276 與 Lacticaseibacillus rhamnosus GG，基質是燕麥粉。不是活菌，也不是已收錄的燕麥麩 β-葡聚醣。",
+            "trade": "Keystone（Verb Biotics 的商品名。頁上寫 Keystone Postbiotic）"
+          },
+          "patent": {
+            "note": "2026-12-08 以 Keystone、Verb Biotics、oat postbiotic 查公開專利。上列申請對到同一申請人與腸道屏障標題。沒有把申請寫成已核准。",
+            "refs": [
+              {
+                "note": "歐洲公開 EP4783853，申請人 Verb Biotics，發明人 Zimmerman 與 Delebecque，與兩篇論文相同。這次打開的書目頁沒有印商品名 Keystone。優先權寫 2023-09-29 的美國臨時案。",
+                "title": "WO 2025/069010 Postbiotic composition for improvement of intestinal barrier function",
+                "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4783853NWA1/document.html"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-08",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "Verb Biotics eyes metabolic health opportunity with new probiotic strain",
+              "url": "https://www.nutraingredients.com/Article/2026/12/03/verb-biotics-eyes-metabolic-health-opportunity-with-new-probiotic-strain/",
+              "whatItContributes": "2026-12-03：SupplySide 訪談裡 Keystone 是燕麥粉經兩株菌發酵的後生元，並指向 Beneficial Microbes 2026 的試驗。"
+            },
+            {
+              "accessed": "2026-12-08",
+              "channel": "news",
+              "publisher": "Nutrition Insight",
+              "title": "Verb Biotics’ Keystone Postbiotic enriches 33 beneficial gut species, trial finds",
+              "url": "https://www.nutritioninsight.com/news/verb-biotics-keystone-postbiotic-gut-microbiome-trial.html",
+              "whatItContributes": "2026-08-06：300 mg、兩株菌名、33 與 38 個物種，以及公司對 243 倍與 9.6 倍的說法。"
+            },
+            {
+              "accessed": "2026-12-08",
+              "channel": "supplier_site",
+              "publisher": "Verb Biotics",
+              "title": "Keystone Postbiotic",
+              "url": "https://verbbiotics.com/solutions/keystone-postbiotic/",
+              "whatItContributes": "商品名、300 mg 的低劑量定位，以及頁上的 33、38 與 68%。"
+            },
+            {
+              "accessed": "2026-12-08",
+              "channel": "supplier_site",
+              "publisher": "TraceGains",
+              "title": "KEYSTONE Postbiotic item record",
+              "url": "https://gather.tracegains.com/market/item/0e856aba-3d01-4318-ba11-1ad967b68947",
+              "whatItContributes": "成分列寫米麥芽糊精、燕麥粉與兩株熱處理菌。波士頓地址。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-08 以 Keystone、Keystone Postbiotic、Verb Biotics、燕麥後生元、發酵燕麥、Lactiplantibacillus plantarum 276、Lacticaseibacillus rhamnosus GG，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Verb 的 Keystone 頁、TraceGains 規格頁、B&D Nutritional Ingredients 的美國目錄頁、綠茵代理列表、生資站內搜尋，以及統園機能素材頁。生資搜尋「Keystone」顯示沒有相關內容。綠茵列表看得到的是瑞典燕麥麩皮，不是這支。統園頁沒有這個商品名。呈定的 Plenibiotic 是另一支稻米後生元。B&D 頁沒有台灣地址。發布前再以「燕麥後生元 台灣 原料」複查，打開的頁沒有點名 Keystone。頁面有打開。查核日 2026-12-08。",
+            "supplierCountry": "美國（論文與 TraceGains 公司地址寫麻州波士頓。TraceGains 另有一處製造地在威斯康辛 Franksville）",
+            "supplierName": "Verb Biotics",
+            "taiwanPartyName": "本次查無 Keystone 的台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "原料「Keystone」是 0 筆。燕麥 4 筆是殼、穀物 β-聚葡萄糖、綠燕麥萃取粉（每日 300 毫克以下），以及膳食纖維應依實際名稱列示的文字命中，不是這支發酵後再熱處理的燕麥粉製備。植物乳植桿菌與鼠李糖乳桿菌列在乳酸菌，菌體可供食品原料；論文寫的是巴斯德後冷凍乾燥，不是活菌規格。添加物「Keystone」0 筆，「燕麥」1 筆是焦糖色素使用範圍的文字命中。",
+            "lookupDate": "2026-12-08",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-08 打開原料整合查詢平臺列表頁，頁首說明有載入。個別詳細頁連線出現 SSL_ERROR_SYSCALL，沒有取得該筆 HTML。列名依查詢助手，時間戳 2026-12-07 06:16。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Keystone",
+                "matchedName": "",
+                "note": "燕麥 4 筆：殼 id 16390、β-聚葡萄糖 id 17360、綠燕麥萃取粉 id 17367（每日 300 毫克以下）、膳食纖維 id 17386。Lactiplantibacillus 1 筆 id 17518。Lacticaseibacillus rhamnosus 1 筆 id 17507。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Keystone",
+                "matchedName": "",
+                "note": "燕麥 1 筆是焦糖色素 id 854，使用範圍文字命中，品名不是燕麥。兩個菌名在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Keystone",
+                "matchedName": "",
+                "note": "更新歷程沒有 Keystone、植物乳植桿菌 276 或這個後生元的異動。資料時間戳 2026-12-07 06:16。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Vitafoods Asia 2026 的展場報導追到 2025 年上市稿與銀髮健康頁。Cerebiome 是其中兩株、沒有 Lafti B94，不是這張卡。不是已收錄的 LAC-Living、Esflorin1 或 BPL1。",
+            "scoutDate": "2026-12-08"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Lallemand 2025-03-18 稿：64 名 60 至 85 歲健康年長者，隨機雙盲安慰劑對照，16 週再加 4 週追蹤。每日一包 1.8 克，內含 Cerenity 60 億 CFU 與菊糖 900 毫克，或安慰劑。稿寫握力、Short Physical Performance Battery、Timed Up and Go，以及股中間肌型態相對安慰劑有改善。句末註明原稿尚在準備，沒有給 p 值或變化量。",
+              "Nutrition Insight 2026-09-02 的 Vitafoods Asia 訪談：產品經理說同一組合加菊糖後，握力、身體表現、活動力與肌肉型態有改善，部分效益在介入結束後仍在。這篇也沒有數字表。",
+              "2025-05-27 的展場訪談另寫，菊糖這個劑量被公司認為不足以單獨解釋益生元效果，公司把觀察到的差異主要歸給益生菌。這是受訪者的判斷，不是已發表論文的結論。"
+            ],
+            "dosageNote": "60 億 CFU 加 900 毫克菊糖是公司稿裡的試驗每日量，不是乳酸菌條文的上限。原稿未發表，所以這裡不補百分比。",
+            "suggestedDosage": "上市稿的試驗劑量是每日 60 億 CFU 的 Cerenity，加上 900 毫克菊糖，溶在水裡。加拿大粉末許可頁把菊糖寫在非藥用成分。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "cerenity",
+          "images": [
+            {
+              "caption": "Lallemand 銀髮健康頁的頁面圖是公司標誌。2025 年上市稿這次回 403，沒有另取得產品包裝照。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://admin.lallemand-health-solutions.com/wp-content/uploads/2023/08/LHS_EN.svg"
+            }
+          ],
+          "literature": {
+            "note": "公司稿到 2026-09 的展場訪談仍寫試驗結果，並在 2025-03 標成原稿準備中。這次沒有讀到已刊登、可對頁碼的論文，所以不標臨床文獻。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "three-strain probiotic blend (gut-muscle)",
+            "commonZh": "三株益生菌組合（腸道與肌肉取向）",
+            "scientific": "Lactobacillus helveticus Rosell-52、Bifidobacterium longum Rosell-175、Bifidobacterium animalis subsp. lactis Lafti B94。加拿大許可頁把 Rosell-175 與 R0175 分成兩行，這次不把它們加成第二株長雙歧桿菌。",
+            "trade": "Cerenity（Lallemand Health Solutions 的商品名。頁上寫 Cerenity）"
+          },
+          "patent": {
+            "note": "2026-12-08 以 Cerenity、Rosell-52、Lafti B94、Lallemand 查公開專利，沒有打開一份標題就寫這個三株配方的專利。菌株本身可能另有舊案，這次不把沒讀到的號碼寫進去。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-08",
+              "channel": "exhibition",
+              "publisher": "Nutrition Insight",
+              "title": "Vitafoods Asia 2026: Lallemand’s new research on longevity and cognitive probiotics",
+              "url": "https://www.nutritioninsight.com/news/vitafoods-asia-2026-lallemand-cerenity-cerebiome-aging.html",
+              "whatItContributes": "2026-09-02 曼谷展：Cerenity 加菊糖的年長者試驗被放在腸道與肌肉軸。"
+            },
+            {
+              "accessed": "2026-12-08",
+              "channel": "supplier_site",
+              "publisher": "Lallemand Health Solutions",
+              "title": "Lallemand Health Solutions Launches Cerenity",
+              "url": "https://www.lallemand-health-solutions.com/en/news-trends/press-releases/lallemand-health-solutions-launches-cerenity-a-clinically-studied-probiotic-formula-to-support-healthy-aging-2/",
+              "whatItContributes": "三株名稱、60 億 CFU、900 毫克菊糖、64 人、16 週，以及原稿準備中。"
+            },
+            {
+              "accessed": "2026-12-08",
+              "channel": "supplier_site",
+              "publisher": "Lallemand Health Solutions",
+              "title": "銀髮健康益生菌",
+              "url": "https://www.lallemand-health-solutions.com/zh-hans/health-solutions/healthy-aging/",
+              "whatItContributes": "中文頁把 Cerenity 寫成支持行動、肌力與生活品質的組合，沒有另給毫克。"
+            },
+            {
+              "accessed": "2026-12-08",
+              "channel": "exhibition",
+              "publisher": "Nutrition Insight",
+              "title": "Vitafoods Europe 2025: Healthy aging innovations",
+              "url": "https://www.nutritioninsight.com/news/vitafoods-healthy-aging-immunity-menopause-digestive-health.html",
+              "whatItContributes": "2025-05-27：公司說明菊糖劑量與益生菌哪一邊在解釋結果。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-08 以 Cerenity、拉曼、Lallemand、Rosell-52、Rosell-175、Lafti B94、LAFTI B94，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Lallemand 的銀髮健康頁、2025-03-18 上市稿、生資站內搜尋、綠茵代理列表與統園機能素材頁。生資搜尋「Cerenity」顯示沒有相關內容。統園與綠茵列表沒有這個商品名。一統食品的頁在中國，列出 Rosell 菌株，沒有寫 Cerenity，也不是台灣公司。發布前再以「Cerenity 台灣」「Rosell-52 總代理 台灣」複查，沒有台灣產品頁點名這個配方名。查核日 2026-12-08。",
+            "supplierCountry": "加拿大（2025-03-18 新聞稿的發稿地是 Mirabel）",
+            "supplierName": "Lallemand Health Solutions",
+            "taiwanPartyName": "本次查無 Cerenity 的台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "商品名「Cerenity」在原料與添加物都是 0 筆。瑞士乳桿菌、長雙歧桿菌、乳雙歧桿菌各有一筆乳酸菌，部位是菌體，備註可供為食品原料或食品加工使用。這三筆是菌種列名，不是 60 億 CFU 的三株組合，也不是試驗裡一併使用的菊糖。",
+            "lookupDate": "2026-12-08",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-08 打開原料整合查詢平臺列表頁。個別詳細頁連線出現 SSL_ERROR_SYSCALL。乳酸菌列名依查詢助手，時間戳 2026-12-07 06:16。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Cerenity",
+                "matchedName": "",
+                "note": "Lactobacillus helveticus 1 筆 id 17513。Bifidobacterium longum 1 筆 id 17500。Bifidobacterium lactis 1 筆 id 17499。三筆備註都是可供為食品原料或食品加工使用。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Cerenity",
+                "matchedName": "",
+                "note": "三個菌名在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Cerenity",
+                "matchedName": "",
+                "note": "更新歷程沒有 Cerenity 或這三個菌株編號的異動。資料時間戳 2026-12-07 06:16。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 2026-07-21 的 GRAS 報導追到 citrose.org、HTBA 產品頁、美國專利，以及 Fi Europe 的展前稿。不是已收錄的 Morosil、Eriomin 或 Bergavit。橙皮苷純化物那一筆沒有拿來當這張卡。",
+            "scoutDate": "2026-12-08"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "citrose.org：複合物是新橙皮苷二氫查耳酮與 γ-環狀糊精。頁上寫兩種成分在美國為 GRAS、在歐盟可使用。沒有寫每日毫克。",
+              "HTBA 產品頁：未成熟苦橙落果的果皮類黃酮，用於減糖與掩蓋異味，並寫可配合其他甜味劑做到最多 2°Bx 的糖度下降。這是配方句子，不是人體功效試驗。",
+              "Cyclodextrin News 2026-07-21：把 GRAS 通知 1292 寫成約 30:70 的包合物，用水溶解後噴霧乾燥。文中的使用量是飲料 33.3 mg/kg 到餐桌糖替代品 3,333 mg/kg，不含嬰兒配方。這次沒有另開 FDA 那一頁核對原文。"
+            ],
+            "dosageNote": "上面的毫克是該篇報導轉述的食品使用量，不是補充品的每日顆數，也不是苦橙條文的辛弗林 20 毫克。2°Bx 是 HTBA 頁的減糖句子。",
+            "suggestedDosage": "打開的產品頁沒有每日毫克。2026-07-21 的報導寫食品中的使用量從飲料每公斤 33.3 毫克到餐桌糖替代品每公斤 3,333 毫克。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "citrose",
+          "images": [
+            {
+              "caption": "citrose.org 自然來源頁的未成熟苦橙乾燥果照片。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://citrose.org/wp-content/uploads/2024/11/dried-immature-oranges.jpg"
+            }
+          ],
+          "literature": {
+            "note": "2026-12-08 沒有讀到以 Citrose 為干預的人體功效論文。專利裡的甜味品評不是這張卡的臨床證據。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "neohesperidin dihydrochalcone and gamma-cyclodextrin complex",
+            "commonZh": "新橙皮苷二氫查耳酮與 γ-環狀糊精複合物",
+            "scientific": "不適用植物學名當作成分本身。甜味分子是新橙皮苷二氫查耳酮，來源植物頁寫未成熟苦橙 Citrus aurantium 的果皮類黃酮。不是香檸檬汁，也不是血橙果汁粉。",
+            "trade": "Citrose（HTBA 的商品名。頁上寫 citrose、Citrose）"
+          },
+          "patent": {
+            "note": "商品頁寫的兩種成分和這件專利的請求項相同。專利全文沒有被當成已經寫上 Citrose 三個字。",
+            "refs": [
+              {
+                "note": "2022-11-22 核准。受讓人 HealthTech Bio Actives。請求項 1 是新橙皮苷二氫查耳酮與 γ-環狀糊精，莫耳比 1.5:1 到 1:10。這次讀到的請求項沒有印商品名 Citrose。",
+                "title": "US11503848B2 Sweetening and taste-masking compositions",
+                "url": "https://patents.google.com/patent/US11503848B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-08",
+              "channel": "industry_report",
+              "publisher": "Cyclodextrin News",
+              "title": "FDA: inclusion complex of a GRAS guest and a GRAS host is also GRAS",
+              "url": "https://cyclodextrinnews.com/2026/07/21/fda-inclusion-complex-of-a-gras-guest-and-a-gras-host-is-also-gras/",
+              "whatItContributes": "2026-07-21：GRN 1292、約 30:70、噴霧乾燥，以及食品使用量範圍。並連到 HTBA 的 Citrose 頁。"
+            },
+            {
+              "accessed": "2026-12-08",
+              "channel": "exhibition",
+              "publisher": "Nutraceutical Business Review",
+              "title": "HTBA to unveil citrus-derived sweetener citrose at Fi Europe 2026",
+              "url": "https://nutraceuticalbusinessreview.com/htba-unveil-citrus-derived-sweetener-citrose-fi-europe",
+              "whatItContributes": "2026-11-04：Fi Europe 攤位 30C83，柑橘來源甜味劑與減糖試作。"
+            },
+            {
+              "accessed": "2026-12-08",
+              "channel": "supplier_site",
+              "publisher": "HTBA／citrose.org",
+              "title": "Citrose Benefits",
+              "url": "https://citrose.org/citrose-benefits/",
+              "whatItContributes": "複合物是新橙皮苷二氫查耳酮與 γ-環狀糊精。"
+            },
+            {
+              "accessed": "2026-12-08",
+              "channel": "supplier_site",
+              "publisher": "HTBA",
+              "title": "Citrose",
+              "url": "https://htba.com/citrose/",
+              "whatItContributes": "未成熟苦橙、巴塞隆納與 Beniel 地址，以及最多 2°Bx。"
+            },
+            {
+              "accessed": "2026-12-08",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US11503848B2",
+              "url": "https://patents.google.com/patent/US11503848B2/en",
+              "whatItContributes": "請求項的兩種成分與莫耳比。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-08 以 Citrose、citrosa、HTBA、HealthTech Bio Actives、新橙皮苷二氫查耳酮、neohesperidin dihydrochalcone、NHDC、苦橙甜味，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 citrose.org、HTBA 的 Citrose 頁、生資站內搜尋、綠茵代理列表、卓昇的 Neohesperidin 頁。生資搜尋「Citrose」顯示沒有相關內容。卓昇頁是 Neohesperidin 試劑品號，沒有寫 Citrose，也沒有寫食品級二氫查耳酮複合物。HTBA 的甲鈷胺藥品許可不是這支甜味劑。英國與中國的 NHDC 供應頁不是台灣公司。發布前再以「新橙皮苷二氫查耳酮 食品原料 台灣」複查，沒有台灣產品頁點名 Citrose。查核日 2026-12-08。",
+            "supplierCountry": "西班牙（總部頁寫巴塞隆納 Diagonal。製造頁寫 Murcia 的 Beniel）",
+            "supplierName": "HealthTech Bio Actives（HTBA）",
+            "taiwanPartyName": "本次查無 Citrose 的台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "「Citrose」與「neohesperidin」在原料和添加物都是 0 筆。苦橙果實含果皮有列名，辛弗林須百分之六以下、每日以辛弗林計 20 毫克，且不得與咖啡因同用；官網寫的是新橙皮苷二氫查耳酮加 γ-環狀糊精，不是那筆果實萃取。γ-環狀糊精列在食品原料，備註是加工的安定與粘稠。橙皮苷純化物與柚皮苷純化物另在未確認安全性，不是這個複合物。",
+            "lookupDate": "2026-12-08",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-08 打開原料列表頁。詳細頁連線出現 SSL_ERROR_SYSCALL。甜味劑正面表列另讀 114 年 5 月 7 日附件，表內沒有這支。列名依查詢助手，時間戳 2026-12-07 06:16。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Citrose",
+                "matchedName": "",
+                "note": "苦橙果實 id 16893：辛弗林 6% 以下、每日 20 毫克、不得與咖啡因同用。花與葉是另一筆 id 16690。環狀糊精關鍵字 3 筆，和這支直接相關的是 α、β、γ-環狀糊精 id 17356。橙皮苷純化物 id 16545、柚皮苷純化物 id 16551 是未確認，這次不把複合物算成那兩筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Citrose",
+                "matchedName": "",
+                "note": "neohesperidin、新橙皮苷、二氫查耳酮在添加物是 0 筆。另讀甜味劑表附件，表內品項沒有新橙皮苷二氫查耳酮。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Citrose",
+                "matchedName": "",
+                "note": "更新歷程沒有 Citrose 或新橙皮苷二氫查耳酮的異動。資料時間戳 2026-12-07 06:16。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 2026-07-08 的新聞稿追到 NuLiv 產品頁、美國專利、兩篇已讀摘要的人體論文，以及麥司克的可力氧壯頁。不是已收錄的 JointIQ，也不是西洋參。",
+            "scoutDate": "2026-12-08"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "NuLiv 產品頁寫每日 50 mg，並把 20% 的力竭時間、47% 的檸檬酸合成酶、3.7 倍的運動後肌糖原、63% 的 SA-β-gal 下降寫成已發表人體研究。這頁沒有附那四個數字的論文連結。",
+              "US10806764B2 的說明書寫，急性有氧後 SA-β-gal 陽性肌纖維由約 1.6% 降到約 0.6%。請求項的一份供量含人參皂苷 Rg1 5 至 50 mg。舊商品名寫 ActiGin。",
+              "PR Newswire 2026-07-08：11 名 60 至 73 歲女性，隨機雙盲交叉，腿推 70% 1RM 前 1 小時服用。稿寫 Senactiv 使與肌肉修復相關的幹細胞數與細胞能量約為運動單獨時的兩倍，並寫雌二醇維持、黃體素上升。沒有在這篇稿寫出毫克。",
+              "PricePlow 2026-07-29 把同一試驗寫成單次 10 mg Rg1，並說這約等於 100 mg 的 Senactiv，粒線體指標 173%。這和 7 月 8 日新聞稿的「兩倍」、以及產品頁的 50 mg，沒有收成同一個數字。"
+            ],
+            "dosageNote": "50 mg 是現在產品頁的建議份量。5 mg 與 10 mg 是不同頁對 Rg1 的寫法。都不是三七花葉或刺梨果實條文的上限。花葉列名不能直接套到根。",
+            "suggestedDosage": "NuLiv 現頁寫 50 mg。Qualia 的配方頁寫 50 mg 約提供 5 mg Rg1。2026 年 7 月 29 日的轉述把該次試驗寫成 10 mg Rg1。三處都留下。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "senactiv",
+          "images": [
+            {
+              "caption": "NuLiv 的 Senactiv 產品頁這次露出的是公司標誌，沒有另放原料粉末照。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://cdn.prod.website-files.com/6a2b019583423f86f9858698/6a2f507c77bd8c93f628d38d_Nuliv%20Logo.png"
+            }
+          ],
+          "literature": {
+            "note": "2026 年 7 月的女性試驗這次讀到的是新聞稿與轉述，還沒打開期刊全文，所以那一組數字不放進文獻出處。",
+            "refs": [
+              {
+                "note": "Journal of Ginseng Research。12 名年輕男性，運動前 5 mg Rg1。摘要寫 9/12 人在 Rg1 試程清除運動肌的 SA-β-gal。",
+                "title": "Ginsenoside Rg1 supplementation clears senescence-associated β-galactosidase in exercising human skeletal muscle",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/31695564/"
+              },
+              {
+                "note": "Aging，2021。12 名有訓練的年輕男性，蹲舉前 5 mg Rg1。自覺費力從 8 降到 6（p=0.007）。原料註明 NuLiv。",
+                "title": "Reduced stem cell aging in exercised human skeletal muscle is enhanced by ginsenoside Rg1",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8266347/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "notoginseng root and chestnut-rose fruit extracts",
+            "commonZh": "三七根與刺梨果實萃取複方",
+            "scientific": "Panax notoginseng 的根，加上 Rosa roxburghii 的果實。不是西洋參，也不是黃耆。專利請求項寫兩種萃取的水萃。",
+            "trade": "Senactiv（NuLiv Science 的商品名。舊名 ActiGin。麥司克頁寫可力氧壯）"
+          },
+          "patent": {
+            "note": "2026-12-08 另看到 US20220378863A1，仍是申請公開，不把它寫成另一件核准。",
+            "refs": [
+              {
+                "note": "2020-10-20 核准。受讓人 NuLiv Science USA。請求項含三七或人參萃取加刺梨萃取，Rg1 每份 5 至 50 mg。說明書把例子寫成 ActiGin。",
+                "title": "US10806764B2 Anti-aging method and composition",
+                "url": "https://patents.google.com/patent/US10806764B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-08",
+              "channel": "news",
+              "publisher": "PR Newswire／NuLiv Science",
+              "title": "Study Finds NuLiv Science Ingredient, Senactiv, Supports Stem Cell Activity",
+              "url": "https://www.prnewswire.com/news-releases/study-finds-nuliv-science-ingredient-senactiv-supports-stem-cell-activity-and-mitochondrial-gains-following-resistance-exercise-in-older-women-302819354.html",
+              "whatItContributes": "2026-07-08：11 名 60 至 73 歲女性、腿推、幹細胞與能量的公司說法。"
+            },
+            {
+              "accessed": "2026-12-08",
+              "channel": "supplier_site",
+              "publisher": "NuLiv Science",
+              "title": "Senactiv",
+              "url": "https://nulivscience.com/ingredients/senactiv",
+              "whatItContributes": "三七與刺梨、50 mg，以及頁上的四個百分比。"
+            },
+            {
+              "accessed": "2026-12-08",
+              "channel": "supplier_site",
+              "publisher": "麥司克",
+              "title": "可力氧壯 SENACTIV",
+              "url": "https://www.maxcarecorp.com/%E5%8F%AF%E5%8A%9B%E6%B0%A7%E5%A3%AF",
+              "whatItContributes": "台灣頁自列商品名與中文名可力氧壯，簡介寫美國專利三七加刺梨。"
+            },
+            {
+              "accessed": "2026-12-08",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US10806764B2",
+              "url": "https://patents.google.com/patent/US10806764B2/en",
+              "whatItContributes": "根與果實的水萃、Rg1 每份 5 至 50 mg、SA-β-gal 由約 1.6% 到約 0.6%。"
+            },
+            {
+              "accessed": "2026-12-08",
+              "channel": "exhibition",
+              "publisher": "Vitafoods Asia",
+              "title": "Senactiv at Vitafoods Asia 2026",
+              "url": "https://visitor.vitafoodsglobal.com/event/vitafoods-asia-2026/product/UHJvZHVjdF8xNTE0MjM5",
+              "whatItContributes": "展品頁寫三七與刺梨，並指向年長女性的新對照試驗。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-08 打開麥司克的可力氧壯頁與增強體力目錄，標題是 SENACTIV，簡介寫美國專利三七加刺梨萃取。首頁自述「代理的素材」，這句是全站用語，產品頁沒有寫獨家，也沒有寫 NuLiv。台灣生技聯盟頁寫公司在台北市松山區南京東路五段202號9樓。NuLiv 的 Senactiv 頁這次沒有點名麥司克。另看到非台灣的代工頁使用這個商品名，不把它寫成原廠製造廠。生資搜尋「Senactiv」沒有內容。查核日 2026-12-08。",
+            "supplierCountry": "美國（TraceGains 地址在加州 Brea，1050 W Central Ave）",
+            "supplierName": "NuLiv Science",
+            "taiwanPartyName": "麥司克股份有限公司（該公司頁面自列。中文商品名可力氧壯）"
+          },
+          "tfda": {
+            "evidenceNotes": "「Senactiv」是 0 筆。三七列名的部位是花與葉，不是專利請求項寫的根水萃；藤三七是另一種植物。刺梨果實有列名，備註空白。添加物這些詞是 0 筆。根沒有被單列成未確認安全性。",
+            "lookupDate": "2026-12-08",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-08 打開原料列表頁。三七與刺梨的詳細頁連線出現 SSL_ERROR_SYSCALL。部位與備註依查詢助手，時間戳 2026-12-07 06:16。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Senactiv",
+                "matchedName": "",
+                "note": "三七 id 16762 的部位是花、葉。刺梨 id 17002 的部位是果實，備註空白。Panax notoginseng 與 Rosa roxburghii 各對到這兩筆。ActiGin、可力氧壯是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "三七",
+                "matchedName": "",
+                "note": "刺梨、Senactiv、notoginseng 在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Senactiv",
+                "matchedName": "",
+                "note": "更新歷程沒有 Senactiv、三七根或刺梨的異動。資料時間戳 2026-12-07 06:16。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Vitafoods Asia 2026 展前記追到 Ingredients Network、公司產品頁與 SSRN 預印本。同公司的 TigerPro 是另一種菇，這次沒有放進來。",
+            "scoutDate": "2026-12-08"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Ingredients Network 與 SupplySide 產品頁：標準化 tHGA 與 tHPA 合計大於 0.5%，口服，寫給皮膚舒適。頁上寫專利申請中。",
+              "SSRN 預印本（2026-02-20 張貼）：異位性皮膚炎成人，6 週雙盲後再 6 週開放。Eczefolia 每日 200 mg 相對安慰劑，第 6 週 EASI 變化 −9.41（7.03）對 −5.06（5.28），p=0.012；SCORAD −23.42 對 −14.59，p=0.042；受累面積 −9.48 對 −4.50，p=0.008；紅斑 −2.65 對 −1.32，p=0.029。45 人。資金來自 Nexus Wise。這是預印本，不是期刊定稿。",
+              "NutraIngredients 2026-06-29 的產品頁寫膠囊、錠、條包與粉末，每日 200 mg。沒有另給百分比。"
+            ],
+            "dosageNote": "200 mg 是預印本的每日膠囊劑量，也是供應商產品頁的劑量。不是法規上限。預印本尚未標成期刊論文。",
+            "suggestedDosage": "預印本與 2026-06-29 產品頁都寫每日 200 mg。標準化寫 tHGA 與 tHPA 大於 0.5%。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "eczefolia",
+          "images": [
+            {
+              "caption": "Nexus Wise 的 Eczefolia 產品頁背景圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://nexuswise.com/wp-content/uploads/2023/10/Eczefolia-BG-1-1.png"
+            }
+          ],
+          "literature": {
+            "note": "只讀了摘要。皮膚生理指標寫成沒有達到統計顯著。不把公司電子報的 85% 寫進這張卡。",
+            "refs": [
+              {
+                "note": "SSRN 預印本，2026-02-20。每日 200 mg、45 名成人。馬來西亞 NMRR ID-25-01222-ZA5。不是期刊刊出頁。",
+                "title": "Safety and Benefit of Oral Melicope ptelefolia Supplementation in Atopic Dermatitis",
+                "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6216065"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Melicope ptelefolia leaf extract (acetophenone-enriched)",
+            "commonZh": "三叉苦葉萃取（標準化苯乙酮）",
+            "scientific": "Melicope ptelefolia。馬來西亞俗名 Tenggek Burung。中國原料頁有時寫異名 Evodia lepta，那不是吳茱萸 Evodia rutaecarpa。",
+            "trade": "Eczefolia（Nexus Wise 的商品名。頁上寫 ECZEFOLIA）"
+          },
+          "patent": {
+            "note": "2026-12-08 沒有打開一份載有號碼、且標題印著 Eczefolia 的專利公報，所以不補號碼。",
+            "refs": [
+              {
+                "note": "2025-09-03 的大學頁寫與 Nexus Wise 共同擁有這項稱為專利的智慧財產。頁上沒有印申請號。商業產品頁仍寫 patent-pending。兩種寫法都留下。",
+                "title": "Putra Science Park：Eczefolia／標準化 Melicope ptelefolia 萃取為共同智慧財產",
+                "url": "https://sciencepark.upm.edu.my/news/mesyuarat_pengkomersilan_antara_putra_science_park_psp_dan_nexus_wise_sdnbhd_iaitu_pemilik_bersama_harta_intelek_eczefolia_standardized_melicope_ptelefolia_extract-88424"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-08",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "Vitafoods Asia 2026 show floor preview: Exhibitors H-P",
+              "url": "https://www.nutraingredients.com/Article/2026/08/25/vitafoods-asia-2026-show-floor-preview-exhibitors-h-p/",
+              "whatItContributes": "2026-08-25：Nexus Wise 攤位把 Eczefolia 寫成標準化 Melicope ptelefolia，口服用於皮膚舒適。"
+            },
+            {
+              "accessed": "2026-12-08",
+              "channel": "exhibition",
+              "publisher": "Ingredients Network／Nexus Wise",
+              "title": "Eczefolia product page",
+              "url": "https://www.ingredientsnetwork.com/eczefolia-prod1288200.html",
+              "whatItContributes": "學名、tHGA 與 tHPA 大於 0.5%、專利申請中、馬來西亞地址。"
+            },
+            {
+              "accessed": "2026-12-08",
+              "channel": "supplier_site",
+              "publisher": "Nexus Wise",
+              "title": "ECZEFOLIA",
+              "url": "https://nexuswise.com/ingredients/eczefolia/",
+              "whatItContributes": "商品名、Petaling Jaya 地址，以及公司只對產業客戶供貨。"
+            },
+            {
+              "accessed": "2026-12-08",
+              "channel": "paper",
+              "publisher": "SSRN",
+              "title": "Oral Melicope ptelefolia in atopic dermatitis",
+              "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6216065",
+              "whatItContributes": "200 mg、6 週雙盲的分數與 p 值。預印本。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-08 以 Eczefolia、ECZEFOLIA、Nexus Wise、Melicope、Melicope ptelefolia、三叉苦、三椏苦、Tenggek Burung，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Nexus Wise 產品頁、Ingredients Network 產品頁、生資站內搜尋、綠茵代理列表。生資搜尋「Eczefolia」顯示沒有相關內容。綠茵列表沒有這個商品名。搜到的三叉苦萃取粉頁地址在陝西，寫的是另一種比例萃取，沒有 Eczefolia，也不是台灣公司。發布前再以「三叉苦 萃取 原料 台灣」複查，沒有台灣產品頁點名這個商品名或 tHGA 規格。查核日 2026-12-08。",
+            "supplierCountry": "馬來西亞（產品頁地址在雪蘭莪 Petaling Jaya）",
+            "supplierName": "Nexus Wise",
+            "taiwanPartyName": "本次查無 Eczefolia 的台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "「Eczefolia」「Melicope」「三叉苦」在原料與添加物都是 0 筆。吳茱萸是 Evodia rutaecarpa 的果實，不是這支。查無不是准用，也不是禁用。",
+            "lookupDate": "2026-12-08",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-08 打開原料整合查詢平臺列表頁，關鍵字沒有這支。個別詳細頁連線出現 SSL_ERROR_SYSCALL。查無依查詢助手，時間戳 2026-12-07 06:16。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Eczefolia",
+                "matchedName": "",
+                "note": "Melicope、三叉苦、三椏苦、Tenggek 都是 0 筆。吳茱萸 id 16713 是另一個學名。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Eczefolia",
+                "matchedName": "",
+                "note": "Melicope 與三叉苦在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Eczefolia",
+                "matchedName": "",
+                "note": "更新歷程沒有 Eczefolia 或 Melicope 的異動。資料時間戳 2026-12-07 06:16。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-08 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-07",
       "example": false,
       "notes": "正式五筆。主管道：Kyoh 為新聞；Abg10+、Lustriva、BilVora 為展覽；Cocoamind 為產業報導。未收未確認安全性項目：鋸棕櫚（VeriPalmetto，Serenoa repens，id 16336）、歐洲白蠟樹（Glucevia 文獻用的 Fraxinus excelsior，id 16159）、心葉青牛膽（AuraFen 含的 Tinospora cordifolia，id 16363）、印度小檗（Novaberin 含的 Berberis aristata，id 16080）、石榴花葉與果皮（Pomanox 全果萃取會用到的部位，id 16513）。可可鹼純化物（id 16425）不是 Cocoamind。芝麻菜葉不是種子油。蒜球莖的列名不是生資頁寫的黑大蒜萃取物核准。生資自述代理 Kyoh 與 Abg10+，原廠頁沒有點名，也沒有寫獨家。Cocoactiv 不是 Cocoamind。香港 Food For Life 不是台灣公司。Chromax 的台灣目錄不是 Lustriva。",
@@ -34903,6 +35634,134 @@
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Vitafoods Asia 2026 的展場報導追到 2025 年上市稿與銀髮健康頁。Cerebiome 是其中兩株、沒有 Lafti B94，不是這張卡。不是已收錄的 LAC-Living、Esflorin1 或 BPL1。",
+        "scoutDate": "2026-12-08"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Lallemand 2025-03-18 稿：64 名 60 至 85 歲健康年長者，隨機雙盲安慰劑對照，16 週再加 4 週追蹤。每日一包 1.8 克，內含 Cerenity 60 億 CFU 與菊糖 900 毫克，或安慰劑。稿寫握力、Short Physical Performance Battery、Timed Up and Go，以及股中間肌型態相對安慰劑有改善。句末註明原稿尚在準備，沒有給 p 值或變化量。",
+          "Nutrition Insight 2026-09-02 的 Vitafoods Asia 訪談：產品經理說同一組合加菊糖後，握力、身體表現、活動力與肌肉型態有改善，部分效益在介入結束後仍在。這篇也沒有數字表。",
+          "2025-05-27 的展場訪談另寫，菊糖這個劑量被公司認為不足以單獨解釋益生元效果，公司把觀察到的差異主要歸給益生菌。這是受訪者的判斷，不是已發表論文的結論。"
+        ],
+        "dosageNote": "60 億 CFU 加 900 毫克菊糖是公司稿裡的試驗每日量，不是乳酸菌條文的上限。原稿未發表，所以這裡不補百分比。",
+        "suggestedDosage": "上市稿的試驗劑量是每日 60 億 CFU 的 Cerenity，加上 900 毫克菊糖，溶在水裡。加拿大粉末許可頁把菊糖寫在非藥用成分。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "cerenity",
+      "images": [
+        {
+          "caption": "Lallemand 銀髮健康頁的頁面圖是公司標誌。2025 年上市稿這次回 403，沒有另取得產品包裝照。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://admin.lallemand-health-solutions.com/wp-content/uploads/2023/08/LHS_EN.svg"
+        }
+      ],
+      "literature": {
+        "note": "公司稿到 2026-09 的展場訪談仍寫試驗結果，並在 2025-03 標成原稿準備中。這次沒有讀到已刊登、可對頁碼的論文，所以不標臨床文獻。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "three-strain probiotic blend (gut-muscle)",
+        "commonZh": "三株益生菌組合（腸道與肌肉取向）",
+        "scientific": "Lactobacillus helveticus Rosell-52、Bifidobacterium longum Rosell-175、Bifidobacterium animalis subsp. lactis Lafti B94。加拿大許可頁把 Rosell-175 與 R0175 分成兩行，這次不把它們加成第二株長雙歧桿菌。",
+        "trade": "Cerenity（Lallemand Health Solutions 的商品名。頁上寫 Cerenity）"
+      },
+      "patent": {
+        "note": "2026-12-08 以 Cerenity、Rosell-52、Lafti B94、Lallemand 查公開專利，沒有打開一份標題就寫這個三株配方的專利。菌株本身可能另有舊案，這次不把沒讀到的號碼寫進去。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-08",
+          "channel": "exhibition",
+          "publisher": "Nutrition Insight",
+          "title": "Vitafoods Asia 2026: Lallemand’s new research on longevity and cognitive probiotics",
+          "url": "https://www.nutritioninsight.com/news/vitafoods-asia-2026-lallemand-cerenity-cerebiome-aging.html",
+          "whatItContributes": "2026-09-02 曼谷展：Cerenity 加菊糖的年長者試驗被放在腸道與肌肉軸。"
+        },
+        {
+          "accessed": "2026-12-08",
+          "channel": "supplier_site",
+          "publisher": "Lallemand Health Solutions",
+          "title": "Lallemand Health Solutions Launches Cerenity",
+          "url": "https://www.lallemand-health-solutions.com/en/news-trends/press-releases/lallemand-health-solutions-launches-cerenity-a-clinically-studied-probiotic-formula-to-support-healthy-aging-2/",
+          "whatItContributes": "三株名稱、60 億 CFU、900 毫克菊糖、64 人、16 週，以及原稿準備中。"
+        },
+        {
+          "accessed": "2026-12-08",
+          "channel": "supplier_site",
+          "publisher": "Lallemand Health Solutions",
+          "title": "銀髮健康益生菌",
+          "url": "https://www.lallemand-health-solutions.com/zh-hans/health-solutions/healthy-aging/",
+          "whatItContributes": "中文頁把 Cerenity 寫成支持行動、肌力與生活品質的組合，沒有另給毫克。"
+        },
+        {
+          "accessed": "2026-12-08",
+          "channel": "exhibition",
+          "publisher": "Nutrition Insight",
+          "title": "Vitafoods Europe 2025: Healthy aging innovations",
+          "url": "https://www.nutritioninsight.com/news/vitafoods-healthy-aging-immunity-menopause-digestive-health.html",
+          "whatItContributes": "2025-05-27：公司說明菊糖劑量與益生菌哪一邊在解釋結果。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-08 以 Cerenity、拉曼、Lallemand、Rosell-52、Rosell-175、Lafti B94、LAFTI B94，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Lallemand 的銀髮健康頁、2025-03-18 上市稿、生資站內搜尋、綠茵代理列表與統園機能素材頁。生資搜尋「Cerenity」顯示沒有相關內容。統園與綠茵列表沒有這個商品名。一統食品的頁在中國，列出 Rosell 菌株，沒有寫 Cerenity，也不是台灣公司。發布前再以「Cerenity 台灣」「Rosell-52 總代理 台灣」複查，沒有台灣產品頁點名這個配方名。查核日 2026-12-08。",
+        "supplierCountry": "加拿大（2025-03-18 新聞稿的發稿地是 Mirabel）",
+        "supplierName": "Lallemand Health Solutions",
+        "taiwanPartyName": "本次查無 Cerenity 的台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "商品名「Cerenity」在原料與添加物都是 0 筆。瑞士乳桿菌、長雙歧桿菌、乳雙歧桿菌各有一筆乳酸菌，部位是菌體，備註可供為食品原料或食品加工使用。這三筆是菌種列名，不是 60 億 CFU 的三株組合，也不是試驗裡一併使用的菊糖。",
+        "lookupDate": "2026-12-08",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-08 打開原料整合查詢平臺列表頁。個別詳細頁連線出現 SSL_ERROR_SYSCALL。乳酸菌列名依查詢助手，時間戳 2026-12-07 06:16。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Cerenity",
+            "matchedName": "",
+            "note": "Lactobacillus helveticus 1 筆 id 17513。Bifidobacterium longum 1 筆 id 17500。Bifidobacterium lactis 1 筆 id 17499。三筆備註都是可供為食品原料或食品加工使用。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Cerenity",
+            "matchedName": "",
+            "note": "三個菌名在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Cerenity",
+            "matchedName": "",
+            "note": "更新歷程沒有 Cerenity 或這三個菌株編號的異動。資料時間戳 2026-12-07 06:16。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "industry_report",
         "notes": "從 NutraIngredients 2026-11-11 運動營養整理裡的酸櫻桃段落進入，再對到有商品名試驗的 CherryPURE、Shoreline 產品頁與 JISSN 2015。台灣關聯用 CherryPURE、酸櫻桃、Shoreline、tart cherry 搭配台灣、代理、經銷，打開恒宜與宸品兩頁。",
         "scoutDate": "2026-11-14"
@@ -35264,6 +36123,148 @@
           }
         ],
         "usable": "listed_food_additive"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 2026-07-21 的 GRAS 報導追到 citrose.org、HTBA 產品頁、美國專利，以及 Fi Europe 的展前稿。不是已收錄的 Morosil、Eriomin 或 Bergavit。橙皮苷純化物那一筆沒有拿來當這張卡。",
+        "scoutDate": "2026-12-08"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "citrose.org：複合物是新橙皮苷二氫查耳酮與 γ-環狀糊精。頁上寫兩種成分在美國為 GRAS、在歐盟可使用。沒有寫每日毫克。",
+          "HTBA 產品頁：未成熟苦橙落果的果皮類黃酮，用於減糖與掩蓋異味，並寫可配合其他甜味劑做到最多 2°Bx 的糖度下降。這是配方句子，不是人體功效試驗。",
+          "Cyclodextrin News 2026-07-21：把 GRAS 通知 1292 寫成約 30:70 的包合物，用水溶解後噴霧乾燥。文中的使用量是飲料 33.3 mg/kg 到餐桌糖替代品 3,333 mg/kg，不含嬰兒配方。這次沒有另開 FDA 那一頁核對原文。"
+        ],
+        "dosageNote": "上面的毫克是該篇報導轉述的食品使用量，不是補充品的每日顆數，也不是苦橙條文的辛弗林 20 毫克。2°Bx 是 HTBA 頁的減糖句子。",
+        "suggestedDosage": "打開的產品頁沒有每日毫克。2026-07-21 的報導寫食品中的使用量從飲料每公斤 33.3 毫克到餐桌糖替代品每公斤 3,333 毫克。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "citrose",
+      "images": [
+        {
+          "caption": "citrose.org 自然來源頁的未成熟苦橙乾燥果照片。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://citrose.org/wp-content/uploads/2024/11/dried-immature-oranges.jpg"
+        }
+      ],
+      "literature": {
+        "note": "2026-12-08 沒有讀到以 Citrose 為干預的人體功效論文。專利裡的甜味品評不是這張卡的臨床證據。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "neohesperidin dihydrochalcone and gamma-cyclodextrin complex",
+        "commonZh": "新橙皮苷二氫查耳酮與 γ-環狀糊精複合物",
+        "scientific": "不適用植物學名當作成分本身。甜味分子是新橙皮苷二氫查耳酮，來源植物頁寫未成熟苦橙 Citrus aurantium 的果皮類黃酮。不是香檸檬汁，也不是血橙果汁粉。",
+        "trade": "Citrose（HTBA 的商品名。頁上寫 citrose、Citrose）"
+      },
+      "patent": {
+        "note": "商品頁寫的兩種成分和這件專利的請求項相同。專利全文沒有被當成已經寫上 Citrose 三個字。",
+        "refs": [
+          {
+            "note": "2022-11-22 核准。受讓人 HealthTech Bio Actives。請求項 1 是新橙皮苷二氫查耳酮與 γ-環狀糊精，莫耳比 1.5:1 到 1:10。這次讀到的請求項沒有印商品名 Citrose。",
+            "title": "US11503848B2 Sweetening and taste-masking compositions",
+            "url": "https://patents.google.com/patent/US11503848B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-08",
+          "channel": "industry_report",
+          "publisher": "Cyclodextrin News",
+          "title": "FDA: inclusion complex of a GRAS guest and a GRAS host is also GRAS",
+          "url": "https://cyclodextrinnews.com/2026/07/21/fda-inclusion-complex-of-a-gras-guest-and-a-gras-host-is-also-gras/",
+          "whatItContributes": "2026-07-21：GRN 1292、約 30:70、噴霧乾燥，以及食品使用量範圍。並連到 HTBA 的 Citrose 頁。"
+        },
+        {
+          "accessed": "2026-12-08",
+          "channel": "exhibition",
+          "publisher": "Nutraceutical Business Review",
+          "title": "HTBA to unveil citrus-derived sweetener citrose at Fi Europe 2026",
+          "url": "https://nutraceuticalbusinessreview.com/htba-unveil-citrus-derived-sweetener-citrose-fi-europe",
+          "whatItContributes": "2026-11-04：Fi Europe 攤位 30C83，柑橘來源甜味劑與減糖試作。"
+        },
+        {
+          "accessed": "2026-12-08",
+          "channel": "supplier_site",
+          "publisher": "HTBA／citrose.org",
+          "title": "Citrose Benefits",
+          "url": "https://citrose.org/citrose-benefits/",
+          "whatItContributes": "複合物是新橙皮苷二氫查耳酮與 γ-環狀糊精。"
+        },
+        {
+          "accessed": "2026-12-08",
+          "channel": "supplier_site",
+          "publisher": "HTBA",
+          "title": "Citrose",
+          "url": "https://htba.com/citrose/",
+          "whatItContributes": "未成熟苦橙、巴塞隆納與 Beniel 地址，以及最多 2°Bx。"
+        },
+        {
+          "accessed": "2026-12-08",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US11503848B2",
+          "url": "https://patents.google.com/patent/US11503848B2/en",
+          "whatItContributes": "請求項的兩種成分與莫耳比。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-08 以 Citrose、citrosa、HTBA、HealthTech Bio Actives、新橙皮苷二氫查耳酮、neohesperidin dihydrochalcone、NHDC、苦橙甜味，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 citrose.org、HTBA 的 Citrose 頁、生資站內搜尋、綠茵代理列表、卓昇的 Neohesperidin 頁。生資搜尋「Citrose」顯示沒有相關內容。卓昇頁是 Neohesperidin 試劑品號，沒有寫 Citrose，也沒有寫食品級二氫查耳酮複合物。HTBA 的甲鈷胺藥品許可不是這支甜味劑。英國與中國的 NHDC 供應頁不是台灣公司。發布前再以「新橙皮苷二氫查耳酮 食品原料 台灣」複查，沒有台灣產品頁點名 Citrose。查核日 2026-12-08。",
+        "supplierCountry": "西班牙（總部頁寫巴塞隆納 Diagonal。製造頁寫 Murcia 的 Beniel）",
+        "supplierName": "HealthTech Bio Actives（HTBA）",
+        "taiwanPartyName": "本次查無 Citrose 的台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "「Citrose」與「neohesperidin」在原料和添加物都是 0 筆。苦橙果實含果皮有列名，辛弗林須百分之六以下、每日以辛弗林計 20 毫克，且不得與咖啡因同用；官網寫的是新橙皮苷二氫查耳酮加 γ-環狀糊精，不是那筆果實萃取。γ-環狀糊精列在食品原料，備註是加工的安定與粘稠。橙皮苷純化物與柚皮苷純化物另在未確認安全性，不是這個複合物。",
+        "lookupDate": "2026-12-08",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-08 打開原料列表頁。詳細頁連線出現 SSL_ERROR_SYSCALL。甜味劑正面表列另讀 114 年 5 月 7 日附件，表內沒有這支。列名依查詢助手，時間戳 2026-12-07 06:16。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Citrose",
+            "matchedName": "",
+            "note": "苦橙果實 id 16893：辛弗林 6% 以下、每日 20 毫克、不得與咖啡因同用。花與葉是另一筆 id 16690。環狀糊精關鍵字 3 筆，和這支直接相關的是 α、β、γ-環狀糊精 id 17356。橙皮苷純化物 id 16545、柚皮苷純化物 id 16551 是未確認，這次不把複合物算成那兩筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Citrose",
+            "matchedName": "",
+            "note": "neohesperidin、新橙皮苷、二氫查耳酮在添加物是 0 筆。另讀甜味劑表附件，表內品項沒有新橙皮苷二氫查耳酮。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Citrose",
+            "matchedName": "",
+            "note": "更新歷程沒有 Citrose 或新橙皮苷二氫查耳酮的異動。資料時間戳 2026-12-07 06:16。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
       }
     },
     {
@@ -37291,6 +38292,148 @@
             "keyword": "diamine oxidase",
             "matchedName": "",
             "note": "助手更新歷程（2026-11-01 至 2026-11-24）沒有這組字的異動。資料時間戳 2026-11-24 06:17。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Vitafoods Asia 2026 展前記追到 Ingredients Network、公司產品頁與 SSRN 預印本。同公司的 TigerPro 是另一種菇，這次沒有放進來。",
+        "scoutDate": "2026-12-08"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Ingredients Network 與 SupplySide 產品頁：標準化 tHGA 與 tHPA 合計大於 0.5%，口服，寫給皮膚舒適。頁上寫專利申請中。",
+          "SSRN 預印本（2026-02-20 張貼）：異位性皮膚炎成人，6 週雙盲後再 6 週開放。Eczefolia 每日 200 mg 相對安慰劑，第 6 週 EASI 變化 −9.41（7.03）對 −5.06（5.28），p=0.012；SCORAD −23.42 對 −14.59，p=0.042；受累面積 −9.48 對 −4.50，p=0.008；紅斑 −2.65 對 −1.32，p=0.029。45 人。資金來自 Nexus Wise。這是預印本，不是期刊定稿。",
+          "NutraIngredients 2026-06-29 的產品頁寫膠囊、錠、條包與粉末，每日 200 mg。沒有另給百分比。"
+        ],
+        "dosageNote": "200 mg 是預印本的每日膠囊劑量，也是供應商產品頁的劑量。不是法規上限。預印本尚未標成期刊論文。",
+        "suggestedDosage": "預印本與 2026-06-29 產品頁都寫每日 200 mg。標準化寫 tHGA 與 tHPA 大於 0.5%。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "eczefolia",
+      "images": [
+        {
+          "caption": "Nexus Wise 的 Eczefolia 產品頁背景圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://nexuswise.com/wp-content/uploads/2023/10/Eczefolia-BG-1-1.png"
+        }
+      ],
+      "literature": {
+        "note": "只讀了摘要。皮膚生理指標寫成沒有達到統計顯著。不把公司電子報的 85% 寫進這張卡。",
+        "refs": [
+          {
+            "note": "SSRN 預印本，2026-02-20。每日 200 mg、45 名成人。馬來西亞 NMRR ID-25-01222-ZA5。不是期刊刊出頁。",
+            "title": "Safety and Benefit of Oral Melicope ptelefolia Supplementation in Atopic Dermatitis",
+            "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6216065"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Melicope ptelefolia leaf extract (acetophenone-enriched)",
+        "commonZh": "三叉苦葉萃取（標準化苯乙酮）",
+        "scientific": "Melicope ptelefolia。馬來西亞俗名 Tenggek Burung。中國原料頁有時寫異名 Evodia lepta，那不是吳茱萸 Evodia rutaecarpa。",
+        "trade": "Eczefolia（Nexus Wise 的商品名。頁上寫 ECZEFOLIA）"
+      },
+      "patent": {
+        "note": "2026-12-08 沒有打開一份載有號碼、且標題印著 Eczefolia 的專利公報，所以不補號碼。",
+        "refs": [
+          {
+            "note": "2025-09-03 的大學頁寫與 Nexus Wise 共同擁有這項稱為專利的智慧財產。頁上沒有印申請號。商業產品頁仍寫 patent-pending。兩種寫法都留下。",
+            "title": "Putra Science Park：Eczefolia／標準化 Melicope ptelefolia 萃取為共同智慧財產",
+            "url": "https://sciencepark.upm.edu.my/news/mesyuarat_pengkomersilan_antara_putra_science_park_psp_dan_nexus_wise_sdnbhd_iaitu_pemilik_bersama_harta_intelek_eczefolia_standardized_melicope_ptelefolia_extract-88424"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-08",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "Vitafoods Asia 2026 show floor preview: Exhibitors H-P",
+          "url": "https://www.nutraingredients.com/Article/2026/08/25/vitafoods-asia-2026-show-floor-preview-exhibitors-h-p/",
+          "whatItContributes": "2026-08-25：Nexus Wise 攤位把 Eczefolia 寫成標準化 Melicope ptelefolia，口服用於皮膚舒適。"
+        },
+        {
+          "accessed": "2026-12-08",
+          "channel": "exhibition",
+          "publisher": "Ingredients Network／Nexus Wise",
+          "title": "Eczefolia product page",
+          "url": "https://www.ingredientsnetwork.com/eczefolia-prod1288200.html",
+          "whatItContributes": "學名、tHGA 與 tHPA 大於 0.5%、專利申請中、馬來西亞地址。"
+        },
+        {
+          "accessed": "2026-12-08",
+          "channel": "supplier_site",
+          "publisher": "Nexus Wise",
+          "title": "ECZEFOLIA",
+          "url": "https://nexuswise.com/ingredients/eczefolia/",
+          "whatItContributes": "商品名、Petaling Jaya 地址，以及公司只對產業客戶供貨。"
+        },
+        {
+          "accessed": "2026-12-08",
+          "channel": "paper",
+          "publisher": "SSRN",
+          "title": "Oral Melicope ptelefolia in atopic dermatitis",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6216065",
+          "whatItContributes": "200 mg、6 週雙盲的分數與 p 值。預印本。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-08 以 Eczefolia、ECZEFOLIA、Nexus Wise、Melicope、Melicope ptelefolia、三叉苦、三椏苦、Tenggek Burung，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Nexus Wise 產品頁、Ingredients Network 產品頁、生資站內搜尋、綠茵代理列表。生資搜尋「Eczefolia」顯示沒有相關內容。綠茵列表沒有這個商品名。搜到的三叉苦萃取粉頁地址在陝西，寫的是另一種比例萃取，沒有 Eczefolia，也不是台灣公司。發布前再以「三叉苦 萃取 原料 台灣」複查，沒有台灣產品頁點名這個商品名或 tHGA 規格。查核日 2026-12-08。",
+        "supplierCountry": "馬來西亞（產品頁地址在雪蘭莪 Petaling Jaya）",
+        "supplierName": "Nexus Wise",
+        "taiwanPartyName": "本次查無 Eczefolia 的台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "「Eczefolia」「Melicope」「三叉苦」在原料與添加物都是 0 筆。吳茱萸是 Evodia rutaecarpa 的果實，不是這支。查無不是准用，也不是禁用。",
+        "lookupDate": "2026-12-08",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-08 打開原料整合查詢平臺列表頁，關鍵字沒有這支。個別詳細頁連線出現 SSL_ERROR_SYSCALL。查無依查詢助手，時間戳 2026-12-07 06:16。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Eczefolia",
+            "matchedName": "",
+            "note": "Melicope、三叉苦、三椏苦、Tenggek 都是 0 筆。吳茱萸 id 16713 是另一個學名。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Eczefolia",
+            "matchedName": "",
+            "note": "Melicope 與三叉苦在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Eczefolia",
+            "matchedName": "",
+            "note": "更新歷程沒有 Eczefolia 或 Melicope 的異動。資料時間戳 2026-12-07 06:16。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -42953,6 +44096,155 @@
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 2026-12-03 的 NutraIngredients 訪談追到 8 月的 Nutrition Insight、兩篇 Beneficial Microbes，再到 Verb 產品頁與 TraceGains。不是已收錄的 OatWell，也不是活的 LP299V 或 UREX。",
+        "scoutDate": "2026-12-08"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Verb 產品頁：每日低劑量，寫支持菌群、情緒與腸道屏障。頁上的 33 種、38 種與 68% 情緒改善，對到 2026 年 Beneficial Microbes 的人體試驗。",
+          "Beneficial Microbes 2026（DOI 10.1163/18762891-bja00129）：76 名一般健康成人完成 4 週，安慰劑與 Keystone 各 38 人，每日 300 mg。物種層級 Keystone 相對安慰劑富集 33 種、較低 38 種（FDR \u003c 0.001）。文中舉例 Akkermansia sp001580195 為 243 倍、Akkermansia muciniphila_B 為 26.9 倍、Bifidobacterium pseudocatenulatum 為 9.6 倍。整體多樣性沒有改變。晨間皮質醇與 IL-8 的基線交互作用各是 P = 0.03 與 P = 0.04，白蛋白／球蛋白比 P = 0.03，血清丁酸交互作用 P = 0.053。這些生物標記寫成探索性、未校正。沒有不良事件。",
+          "同一期刊的機制文（DOI 10.1163/18762891-bja00125）：兩株菌發酵 15% 燕麥粉 24 小時後巴斯德、冷凍乾燥。Caco-2 與秀麗隱桿線蟲看到屏障指標，體外糞便模型的雙歧桿菌約 6.48 倍。這篇不是人體試驗。"
+        ],
+        "dosageNote": "300 mg 是 2026 年人體試驗的每日膠囊劑量，也是供應商頁的低劑量說法。不是食品原料條文的上限。綠燕麥萃取粉的每日 300 毫克是另一筆、另一個部位。",
+        "suggestedDosage": "論文與 Verb 的飲料文都寫每日 300 mg。TraceGains 的成分列另寫非基改米麥芽糊精、無麩質燕麥粉，以及兩株熱處理菌。"
+      },
+      "evidenceLevels": [
+        "cell",
+        "animal",
+        "clinical"
+      ],
+      "example": false,
+      "id": "keystone",
+      "images": [
+        {
+          "caption": "Verb Biotics 的 Keystone 產品頁使用的後生元主視覺。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://verbbiotics.com/wp-content/uploads/2023/08/Verb-Postbiotic-1.png"
+        }
+      ],
+      "literature": {
+        "note": "人體那篇的生物標記是探索性。68% 的情緒句子出現在供應商頁，論文正文寫的是組內情緒分數與事後方向分析，兩處沒有收成同一句。",
+        "refs": [
+          {
+            "note": "Beneficial Microbes，2026-07-20 線上。4 週、300 mg、76 人完成。NCT07527286。",
+            "title": "The effects of a postbiotic supplement on biomarkers of microbiome, gastrointestinal, cardiometabolic, and immunometabolic health",
+            "url": "https://doi.org/10.1163/18762891-bja00129"
+          },
+          {
+            "note": "Beneficial Microbes，2026-07-07 線上。Caco-2、線蟲與體外糞便模型。文中代號 OP，菌株與燕麥發酵條件和 Keystone 的製程描述一致。",
+            "title": "Mechanistic characterisation of a novel oat-based postbiotic",
+            "url": "https://doi.org/10.1163/18762891-bja00125"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "fermented oat postbiotic (pasteurised)",
+        "commonZh": "燕麥發酵後生元（熱處理）",
+        "scientific": "不適用單一學名。製程菌是 Lactiplantibacillus plantarum 276 與 Lacticaseibacillus rhamnosus GG，基質是燕麥粉。不是活菌，也不是已收錄的燕麥麩 β-葡聚醣。",
+        "trade": "Keystone（Verb Biotics 的商品名。頁上寫 Keystone Postbiotic）"
+      },
+      "patent": {
+        "note": "2026-12-08 以 Keystone、Verb Biotics、oat postbiotic 查公開專利。上列申請對到同一申請人與腸道屏障標題。沒有把申請寫成已核准。",
+        "refs": [
+          {
+            "note": "歐洲公開 EP4783853，申請人 Verb Biotics，發明人 Zimmerman 與 Delebecque，與兩篇論文相同。這次打開的書目頁沒有印商品名 Keystone。優先權寫 2023-09-29 的美國臨時案。",
+            "title": "WO 2025/069010 Postbiotic composition for improvement of intestinal barrier function",
+            "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4783853NWA1/document.html"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-08",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "Verb Biotics eyes metabolic health opportunity with new probiotic strain",
+          "url": "https://www.nutraingredients.com/Article/2026/12/03/verb-biotics-eyes-metabolic-health-opportunity-with-new-probiotic-strain/",
+          "whatItContributes": "2026-12-03：SupplySide 訪談裡 Keystone 是燕麥粉經兩株菌發酵的後生元，並指向 Beneficial Microbes 2026 的試驗。"
+        },
+        {
+          "accessed": "2026-12-08",
+          "channel": "news",
+          "publisher": "Nutrition Insight",
+          "title": "Verb Biotics’ Keystone Postbiotic enriches 33 beneficial gut species, trial finds",
+          "url": "https://www.nutritioninsight.com/news/verb-biotics-keystone-postbiotic-gut-microbiome-trial.html",
+          "whatItContributes": "2026-08-06：300 mg、兩株菌名、33 與 38 個物種，以及公司對 243 倍與 9.6 倍的說法。"
+        },
+        {
+          "accessed": "2026-12-08",
+          "channel": "supplier_site",
+          "publisher": "Verb Biotics",
+          "title": "Keystone Postbiotic",
+          "url": "https://verbbiotics.com/solutions/keystone-postbiotic/",
+          "whatItContributes": "商品名、300 mg 的低劑量定位，以及頁上的 33、38 與 68%。"
+        },
+        {
+          "accessed": "2026-12-08",
+          "channel": "supplier_site",
+          "publisher": "TraceGains",
+          "title": "KEYSTONE Postbiotic item record",
+          "url": "https://gather.tracegains.com/market/item/0e856aba-3d01-4318-ba11-1ad967b68947",
+          "whatItContributes": "成分列寫米麥芽糊精、燕麥粉與兩株熱處理菌。波士頓地址。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-08 以 Keystone、Keystone Postbiotic、Verb Biotics、燕麥後生元、發酵燕麥、Lactiplantibacillus plantarum 276、Lacticaseibacillus rhamnosus GG，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Verb 的 Keystone 頁、TraceGains 規格頁、B&D Nutritional Ingredients 的美國目錄頁、綠茵代理列表、生資站內搜尋，以及統園機能素材頁。生資搜尋「Keystone」顯示沒有相關內容。綠茵列表看得到的是瑞典燕麥麩皮，不是這支。統園頁沒有這個商品名。呈定的 Plenibiotic 是另一支稻米後生元。B&D 頁沒有台灣地址。發布前再以「燕麥後生元 台灣 原料」複查，打開的頁沒有點名 Keystone。頁面有打開。查核日 2026-12-08。",
+        "supplierCountry": "美國（論文與 TraceGains 公司地址寫麻州波士頓。TraceGains 另有一處製造地在威斯康辛 Franksville）",
+        "supplierName": "Verb Biotics",
+        "taiwanPartyName": "本次查無 Keystone 的台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "原料「Keystone」是 0 筆。燕麥 4 筆是殼、穀物 β-聚葡萄糖、綠燕麥萃取粉（每日 300 毫克以下），以及膳食纖維應依實際名稱列示的文字命中，不是這支發酵後再熱處理的燕麥粉製備。植物乳植桿菌與鼠李糖乳桿菌列在乳酸菌，菌體可供食品原料；論文寫的是巴斯德後冷凍乾燥，不是活菌規格。添加物「Keystone」0 筆，「燕麥」1 筆是焦糖色素使用範圍的文字命中。",
+        "lookupDate": "2026-12-08",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-08 打開原料整合查詢平臺列表頁，頁首說明有載入。個別詳細頁連線出現 SSL_ERROR_SYSCALL，沒有取得該筆 HTML。列名依查詢助手，時間戳 2026-12-07 06:16。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Keystone",
+            "matchedName": "",
+            "note": "燕麥 4 筆：殼 id 16390、β-聚葡萄糖 id 17360、綠燕麥萃取粉 id 17367（每日 300 毫克以下）、膳食纖維 id 17386。Lactiplantibacillus 1 筆 id 17518。Lacticaseibacillus rhamnosus 1 筆 id 17507。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Keystone",
+            "matchedName": "",
+            "note": "燕麥 1 筆是焦糖色素 id 854，使用範圍文字命中，品名不是燕麥。兩個菌名在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Keystone",
+            "matchedName": "",
+            "note": "更新歷程沒有 Keystone、植物乳植桿菌 276 或這個後生元的異動。資料時間戳 2026-12-07 06:16。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
       }
     },
     {
@@ -54221,6 +55513,162 @@
             "keyword": "鼠尾草",
             "matchedName": "",
             "note": "助手更新歷程（11/01–11/12）沒有這筆異動。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 2026-07-08 的新聞稿追到 NuLiv 產品頁、美國專利、兩篇已讀摘要的人體論文，以及麥司克的可力氧壯頁。不是已收錄的 JointIQ，也不是西洋參。",
+        "scoutDate": "2026-12-08"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "NuLiv 產品頁寫每日 50 mg，並把 20% 的力竭時間、47% 的檸檬酸合成酶、3.7 倍的運動後肌糖原、63% 的 SA-β-gal 下降寫成已發表人體研究。這頁沒有附那四個數字的論文連結。",
+          "US10806764B2 的說明書寫，急性有氧後 SA-β-gal 陽性肌纖維由約 1.6% 降到約 0.6%。請求項的一份供量含人參皂苷 Rg1 5 至 50 mg。舊商品名寫 ActiGin。",
+          "PR Newswire 2026-07-08：11 名 60 至 73 歲女性，隨機雙盲交叉，腿推 70% 1RM 前 1 小時服用。稿寫 Senactiv 使與肌肉修復相關的幹細胞數與細胞能量約為運動單獨時的兩倍，並寫雌二醇維持、黃體素上升。沒有在這篇稿寫出毫克。",
+          "PricePlow 2026-07-29 把同一試驗寫成單次 10 mg Rg1，並說這約等於 100 mg 的 Senactiv，粒線體指標 173%。這和 7 月 8 日新聞稿的「兩倍」、以及產品頁的 50 mg，沒有收成同一個數字。"
+        ],
+        "dosageNote": "50 mg 是現在產品頁的建議份量。5 mg 與 10 mg 是不同頁對 Rg1 的寫法。都不是三七花葉或刺梨果實條文的上限。花葉列名不能直接套到根。",
+        "suggestedDosage": "NuLiv 現頁寫 50 mg。Qualia 的配方頁寫 50 mg 約提供 5 mg Rg1。2026 年 7 月 29 日的轉述把該次試驗寫成 10 mg Rg1。三處都留下。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "senactiv",
+      "images": [
+        {
+          "caption": "NuLiv 的 Senactiv 產品頁這次露出的是公司標誌，沒有另放原料粉末照。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://cdn.prod.website-files.com/6a2b019583423f86f9858698/6a2f507c77bd8c93f628d38d_Nuliv%20Logo.png"
+        }
+      ],
+      "literature": {
+        "note": "2026 年 7 月的女性試驗這次讀到的是新聞稿與轉述，還沒打開期刊全文，所以那一組數字不放進文獻出處。",
+        "refs": [
+          {
+            "note": "Journal of Ginseng Research。12 名年輕男性，運動前 5 mg Rg1。摘要寫 9/12 人在 Rg1 試程清除運動肌的 SA-β-gal。",
+            "title": "Ginsenoside Rg1 supplementation clears senescence-associated β-galactosidase in exercising human skeletal muscle",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31695564/"
+          },
+          {
+            "note": "Aging，2021。12 名有訓練的年輕男性，蹲舉前 5 mg Rg1。自覺費力從 8 降到 6（p=0.007）。原料註明 NuLiv。",
+            "title": "Reduced stem cell aging in exercised human skeletal muscle is enhanced by ginsenoside Rg1",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8266347/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "notoginseng root and chestnut-rose fruit extracts",
+        "commonZh": "三七根與刺梨果實萃取複方",
+        "scientific": "Panax notoginseng 的根，加上 Rosa roxburghii 的果實。不是西洋參，也不是黃耆。專利請求項寫兩種萃取的水萃。",
+        "trade": "Senactiv（NuLiv Science 的商品名。舊名 ActiGin。麥司克頁寫可力氧壯）"
+      },
+      "patent": {
+        "note": "2026-12-08 另看到 US20220378863A1，仍是申請公開，不把它寫成另一件核准。",
+        "refs": [
+          {
+            "note": "2020-10-20 核准。受讓人 NuLiv Science USA。請求項含三七或人參萃取加刺梨萃取，Rg1 每份 5 至 50 mg。說明書把例子寫成 ActiGin。",
+            "title": "US10806764B2 Anti-aging method and composition",
+            "url": "https://patents.google.com/patent/US10806764B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-08",
+          "channel": "news",
+          "publisher": "PR Newswire／NuLiv Science",
+          "title": "Study Finds NuLiv Science Ingredient, Senactiv, Supports Stem Cell Activity",
+          "url": "https://www.prnewswire.com/news-releases/study-finds-nuliv-science-ingredient-senactiv-supports-stem-cell-activity-and-mitochondrial-gains-following-resistance-exercise-in-older-women-302819354.html",
+          "whatItContributes": "2026-07-08：11 名 60 至 73 歲女性、腿推、幹細胞與能量的公司說法。"
+        },
+        {
+          "accessed": "2026-12-08",
+          "channel": "supplier_site",
+          "publisher": "NuLiv Science",
+          "title": "Senactiv",
+          "url": "https://nulivscience.com/ingredients/senactiv",
+          "whatItContributes": "三七與刺梨、50 mg，以及頁上的四個百分比。"
+        },
+        {
+          "accessed": "2026-12-08",
+          "channel": "supplier_site",
+          "publisher": "麥司克",
+          "title": "可力氧壯 SENACTIV",
+          "url": "https://www.maxcarecorp.com/%E5%8F%AF%E5%8A%9B%E6%B0%A7%E5%A3%AF",
+          "whatItContributes": "台灣頁自列商品名與中文名可力氧壯，簡介寫美國專利三七加刺梨。"
+        },
+        {
+          "accessed": "2026-12-08",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US10806764B2",
+          "url": "https://patents.google.com/patent/US10806764B2/en",
+          "whatItContributes": "根與果實的水萃、Rg1 每份 5 至 50 mg、SA-β-gal 由約 1.6% 到約 0.6%。"
+        },
+        {
+          "accessed": "2026-12-08",
+          "channel": "exhibition",
+          "publisher": "Vitafoods Asia",
+          "title": "Senactiv at Vitafoods Asia 2026",
+          "url": "https://visitor.vitafoodsglobal.com/event/vitafoods-asia-2026/product/UHJvZHVjdF8xNTE0MjM5",
+          "whatItContributes": "展品頁寫三七與刺梨，並指向年長女性的新對照試驗。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-08 打開麥司克的可力氧壯頁與增強體力目錄，標題是 SENACTIV，簡介寫美國專利三七加刺梨萃取。首頁自述「代理的素材」，這句是全站用語，產品頁沒有寫獨家，也沒有寫 NuLiv。台灣生技聯盟頁寫公司在台北市松山區南京東路五段202號9樓。NuLiv 的 Senactiv 頁這次沒有點名麥司克。另看到非台灣的代工頁使用這個商品名，不把它寫成原廠製造廠。生資搜尋「Senactiv」沒有內容。查核日 2026-12-08。",
+        "supplierCountry": "美國（TraceGains 地址在加州 Brea，1050 W Central Ave）",
+        "supplierName": "NuLiv Science",
+        "taiwanPartyName": "麥司克股份有限公司（該公司頁面自列。中文商品名可力氧壯）"
+      },
+      "tfda": {
+        "evidenceNotes": "「Senactiv」是 0 筆。三七列名的部位是花與葉，不是專利請求項寫的根水萃；藤三七是另一種植物。刺梨果實有列名，備註空白。添加物這些詞是 0 筆。根沒有被單列成未確認安全性。",
+        "lookupDate": "2026-12-08",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-08 打開原料列表頁。三七與刺梨的詳細頁連線出現 SSL_ERROR_SYSCALL。部位與備註依查詢助手，時間戳 2026-12-07 06:16。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Senactiv",
+            "matchedName": "",
+            "note": "三七 id 16762 的部位是花、葉。刺梨 id 17002 的部位是果實，備註空白。Panax notoginseng 與 Rosa roxburghii 各對到這兩筆。ActiGin、可力氧壯是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "三七",
+            "matchedName": "",
+            "note": "刺梨、Senactiv、notoginseng 在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Senactiv",
+            "matchedName": "",
+            "note": "更新歷程沒有 Senactiv、三七根或刺梨的異動。資料時間戳 2026-12-07 06:16。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",

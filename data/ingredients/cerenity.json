@@ -1,0 +1,128 @@
+{
+  "id": "cerenity",
+  "example": false,
+  "names": {
+    "commonZh": "三株益生菌組合（腸道與肌肉取向）",
+    "commonEn": "three-strain probiotic blend (gut-muscle)",
+    "trade": "Cerenity（Lallemand Health Solutions 的商品名。頁上寫 Cerenity）",
+    "scientific": "Lactobacillus helveticus Rosell-52、Bifidobacterium longum Rosell-175、Bifidobacterium animalis subsp. lactis Lafti B94。加拿大許可頁把 Rosell-175 與 R0175 分成兩行，這次不把它們加成第二株長雙歧桿菌。"
+  },
+  "supply": {
+    "supplierName": "Lallemand Health Solutions",
+    "supplierCountry": "加拿大（2025-03-18 新聞稿的發稿地是 Mirabel）",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 Cerenity 的台灣關聯廠商",
+    "relationshipNote": "2026-12-08 以 Cerenity、拉曼、Lallemand、Rosell-52、Rosell-175、Lafti B94、LAFTI B94，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Lallemand 的銀髮健康頁、2025-03-18 上市稿、生資站內搜尋、綠茵代理列表與統園機能素材頁。生資搜尋「Cerenity」顯示沒有相關內容。統園與綠茵列表沒有這個商品名。一統食品的頁在中國，列出 Rosell 菌株，沒有寫 Cerenity，也不是台灣公司。發布前再以「Cerenity 台灣」「Rosell-52 總代理 台灣」複查，沒有台灣產品頁點名這個配方名。查核日 2026-12-08。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "商品名「Cerenity」在原料與添加物都是 0 筆。瑞士乳桿菌、長雙歧桿菌、乳雙歧桿菌各有一筆乳酸菌，部位是菌體，備註可供為食品原料或食品加工使用。這三筆是菌種列名，不是 60 億 CFU 的三株組合，也不是試驗裡一併使用的菊糖。",
+    "lookupDate": "2026-12-08",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Cerenity",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Lactobacillus helveticus 1 筆 id 17513。Bifidobacterium longum 1 筆 id 17500。Bifidobacterium lactis 1 筆 id 17499。三筆備註都是可供為食品原料或食品加工使用。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Cerenity",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "三個菌名在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Cerenity",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 Cerenity 或這三個菌株編號的異動。資料時間戳 2026-12-07 06:16。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-08 打開原料整合查詢平臺列表頁。個別詳細頁連線出現 SSL_ERROR_SYSCALL。乳酸菌列名依查詢助手，時間戳 2026-12-07 06:16。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Lallemand 2025-03-18 稿：64 名 60 至 85 歲健康年長者，隨機雙盲安慰劑對照，16 週再加 4 週追蹤。每日一包 1.8 克，內含 Cerenity 60 億 CFU 與菊糖 900 毫克，或安慰劑。稿寫握力、Short Physical Performance Battery、Timed Up and Go，以及股中間肌型態相對安慰劑有改善。句末註明原稿尚在準備，沒有給 p 值或變化量。",
+      "Nutrition Insight 2026-09-02 的 Vitafoods Asia 訪談：產品經理說同一組合加菊糖後，握力、身體表現、活動力與肌肉型態有改善，部分效益在介入結束後仍在。這篇也沒有數字表。",
+      "2025-05-27 的展場訪談另寫，菊糖這個劑量被公司認為不足以單獨解釋益生元效果，公司把觀察到的差異主要歸給益生菌。這是受訪者的判斷，不是已發表論文的結論。"
+    ],
+    "suggestedDosage": "上市稿的試驗劑量是每日 60 億 CFU 的 Cerenity，加上 900 毫克菊糖，溶在水裡。加拿大粉末許可頁把菊糖寫在非藥用成分。",
+    "dosageNote": "60 億 CFU 加 900 毫克菊糖是公司稿裡的試驗每日量，不是乳酸菌條文的上限。原稿未發表，所以這裡不補百分比。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-08 以 Cerenity、Rosell-52、Lafti B94、Lallemand 查公開專利，沒有打開一份標題就寫這個三株配方的專利。菌株本身可能另有舊案，這次不把沒讀到的號碼寫進去。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "公司稿到 2026-09 的展場訪談仍寫試驗結果，並在 2025-03 標成原稿準備中。這次沒有讀到已刊登、可對頁碼的論文，所以不標臨床文獻。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://admin.lallemand-health-solutions.com/wp-content/uploads/2023/08/LHS_EN.svg",
+      "localPath": "",
+      "caption": "Lallemand 銀髮健康頁的頁面圖是公司標誌。2025 年上市稿這次回 403，沒有另取得產品包裝照。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vitafoods Asia 2026: Lallemand’s new research on longevity and cognitive probiotics",
+      "url": "https://www.nutritioninsight.com/news/vitafoods-asia-2026-lallemand-cerenity-cerebiome-aging.html",
+      "publisher": "Nutrition Insight",
+      "channel": "exhibition",
+      "accessed": "2026-12-08",
+      "whatItContributes": "2026-09-02 曼谷展：Cerenity 加菊糖的年長者試驗被放在腸道與肌肉軸。"
+    },
+    {
+      "title": "Lallemand Health Solutions Launches Cerenity",
+      "url": "https://www.lallemand-health-solutions.com/en/news-trends/press-releases/lallemand-health-solutions-launches-cerenity-a-clinically-studied-probiotic-formula-to-support-healthy-aging-2/",
+      "publisher": "Lallemand Health Solutions",
+      "channel": "supplier_site",
+      "accessed": "2026-12-08",
+      "whatItContributes": "三株名稱、60 億 CFU、900 毫克菊糖、64 人、16 週，以及原稿準備中。"
+    },
+    {
+      "title": "銀髮健康益生菌",
+      "url": "https://www.lallemand-health-solutions.com/zh-hans/health-solutions/healthy-aging/",
+      "publisher": "Lallemand Health Solutions",
+      "channel": "supplier_site",
+      "accessed": "2026-12-08",
+      "whatItContributes": "中文頁把 Cerenity 寫成支持行動、肌力與生活品質的組合，沒有另給毫克。"
+    },
+    {
+      "title": "Vitafoods Europe 2025: Healthy aging innovations",
+      "url": "https://www.nutritioninsight.com/news/vitafoods-healthy-aging-immunity-menopause-digestive-health.html",
+      "publisher": "Nutrition Insight",
+      "channel": "exhibition",
+      "accessed": "2026-12-08",
+      "whatItContributes": "2025-05-27：公司說明菊糖劑量與益生菌哪一邊在解釋結果。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-08",
+    "notes": "從 Vitafoods Asia 2026 的展場報導追到 2025 年上市稿與銀髮健康頁。Cerebiome 是其中兩株、沒有 Lafti B94，不是這張卡。不是已收錄的 LAC-Living、Esflorin1 或 BPL1。"
+  }
+}

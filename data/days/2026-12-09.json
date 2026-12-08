@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-09",
+  "example": false,
+  "title": "2026-12-09 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：GPM 發酵鋅為新聞；Rham271h、Svetol、Nuherbs 紫錐菊為展覽；RiboBeauty 為產業報導。未收未確認安全性項目：Leanara 的 2S-橙皮苷（柑果苷；橙皮苷純化物，項次 1687）、Nuherbs 同則預告的牛蒡子（Arctium lappa 果實，項次 1615；另有毛頭牛蒡、山牛蒡）、纈草（Valeriana officinalis，項次 1186）、Glucevia 的歐洲白蠟樹（Fraxinus excelsior，項次 1307）。α-醣化橙皮苷（項次 748）不是橙皮苷純化物。Svetol 對綠咖啡種子，不是咖啡果肉。Rham271h 不是 LP299V，專利裡的植物乳植桿菌 299 是 DSM 6595。GPM 不是卡爾迪克的 CYPRESS 鋅酵母。RiboBeauty 的產品頁沒有寫接骨木，也不是草莓葉。紫錐菊兩筆都列名，但稿上沒有寫種與部位。綠茵把 Svetol 放在代理進口原料，原廠頁沒有點名，也沒有寫獨家。",
+  "picks": [
+    "gpm-zinc",
+    "rham271h",
+    "ribobeauty",
+    "svetol",
+    "nuherbs-echinacea"
+  ]
+}

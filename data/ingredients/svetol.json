@@ -1,0 +1,148 @@
+{
+  "id": "svetol",
+  "example": false,
+  "names": {
+    "commonZh": "綠咖啡豆萃取物（未烘焙、去咖啡因規格）",
+    "commonEn": "decaffeinated green coffee bean extract",
+    "trade": "Svetol（Givaudan Health & Nutrition 產品頁的商品名。專利與綠茵頁寫 Svetol、Naturex）",
+    "scientific": "專利實施例寫未烘焙、去咖啡因的 Coffea canephora 萃取。平台綠咖啡萃取物同時列 Coffea canephora（Coffea robusta）與 Coffea arabica，部位是種子。不是已收錄的咖啡果肉粉末，也不是咖啡葉。"
+  },
+  "supply": {
+    "supplierName": "Givaudan（Health & Nutrition 產品頁。專利現行受讓人寫 Givaudan France Naturals SAS；實施例與綠茵頁仍寫 Naturex）",
+    "supplierCountry": "法國（US9358264B2 的實施例寫 Svetol 由法國 Avignon 的 Naturex 供應。現行受讓人欄是 Givaudan France Naturals SAS）",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "綠茵生技（該公司網站把這一頁放在「代理進口原料」。文案寫 Naturex 出品，沒有寫獨家）",
+    "relationshipNote": "2026-12-09 打開綠茵生技的法國綠咖啡萃取頁，導覽列的原料分類是「代理進口原料」，網址路徑含 agent。頁上寫 Naturex 出品、羅巴斯塔綠咖啡豆、美國專利、6 篇原廠實驗，沒有寫總代理、獨家，也沒有寫 Givaudan。Givaudan 的 Svetol 產品頁這次沒有點名綠茵。盛美保健原料目錄的搜尋標題有 Svetol，同一天連到 shinemate.com.tw 被網站中斷，沒有打開全文，不把搜尋摘錄當成已核對的代理。這是綠茵網站自己的分類，不是原廠證實。查核日 2026-12-09。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "「Svetol」在原料與添加物都是 0 筆。綠咖啡萃取物有列名，學名含 Coffea canephora 與 Coffea arabica，部位是未烘焙乾燥種子。每日 400 毫克；只有咖啡因在 0.05% 以下才可以到 1500 毫克，並要標示十二歲以下孩童、孕婦、消化不良與重大疾病患者不宜食用。產品頁寫咖啡因低於 2%，所以對到的是 400 毫克那一檔。咖啡果肉粉末是另一筆。",
+    "lookupDate": "2026-12-09",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Svetol",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "綠咖啡關鍵字 1 筆：綠咖啡萃取物，項次 649。咖啡關鍵字另有咖啡葉、苦橙、咖啡果肉粉末。咖啡果肉粉末項次 400，學名只有 Coffea arabica，部位果實含果皮，備註空白，不是這支種子萃取。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Svetol",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "綠咖啡在添加物是 0 筆。咖啡關鍵字的添加物是焦糖色素與咖啡因，不是綠咖啡萃取物。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Svetol",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 Svetol 或綠咖啡的異動。第一次頁首是 2026-12-08 06:21，稍後再開是 2026-12-09 06:18。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-09 連官方原料列表頁，TLS 在握手時出現 SSL_ERROR_SYSCALL，沒有打開詳細頁。列名與限量依查詢助手，頁面寫資料來自 TFDA 消費者專區詳細頁。助手時間戳先是 2026-12-08 06:21，稍後為 2026-12-09 06:18，更新歷程沒有綠咖啡的異動。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Givaudan 產品頁：未烘焙、去咖啡因的綠咖啡豆萃取，咖啡因低於 2%，建議每日 400 毫克，並寫體重管理與加拿大兩項健康聲稱。頁上把一項 50 人、60 日的試驗寫成體重 4.97 公斤（5.7%）對照 2.45 公斤（2.9%），BMI 下降 1.9 對 0.9。",
+      "Dellalibera 等，Phytothérapie，2006：摘要寫 50 位 BMI 大於 25 的人，Svetol 組 30 人、對照 20 人，每日兩顆、隨兩餐，60 日並搭配輕度低熱量飲食。Svetol 組體重減少 4.97±0.32 公斤（5.7%），肌肉量／脂肪量比增加 4.1±0.7% 對照 1.6±0.6%。摘要沒有寫安慰劑組的 2.45 公斤。",
+      "綠茵產品頁把原廠實驗寫成 6 篇。Givaudan 頁把體重管理的臨床寫成 3 篇。兩處篇數不同，都留下。"
+    ],
+    "suggestedDosage": "Givaudan 產品頁與 US9358264B2 的較佳例都寫每日約 400 毫克。專利另寫約 200 到 1,000 毫克。2006 年試驗是每次 200 毫克、每日兩次。",
+    "dosageNote": "400 毫克同時是供應商頁的建議與 TFDA 在咖啡因未低於 0.05% 時的每日上限。專利寫到約 1,000 毫克，高過這次讀到的 400 毫克上限。咖啡因低於 2% 不是 0.05% 那一檔。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US9358264B2 Effects of a decaffeinated green coffee extract on body weight control by regulation of glucose metabolism",
+        "url": "https://patents.google.com/patent/US9358264B2/en",
+        "note": "原申請人 Naturex SA。2026-12-09 讀到的現行受讓人是 Givaudan France Naturals SAS。實施例把 Svetol 寫成 Coffea canephora 的未烘焙去咖啡因萃取，總綠原酸大於 45%、5-CQA 大於 10%。較早的 US20100112098A1 是放棄的申請，摘要反而把較佳的 5-CQA 寫成約低於 10%。兩處都留下。"
+      }
+    ],
+    "note": "核准專利的實施例有寫商品名 Svetol。放棄申請案的 5-CQA 門檻和後來的實施例相反，沒有併成一個數字。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Dellalibera 等，Le Svetol, un extrait de café vert décaféiné，Phytothérapie，2006",
+        "url": "https://link.springer.com/article/10.1007/s10298-006-0181-7",
+        "note": "2026-12-09 讀到的是摘要，不是全文。50 人、Svetol 30 人對照 20 人、60 日、體重與肌肉量／脂肪量比的數字如上。BMI 的 1.9 對 0.9 只出現在 Givaudan 頁；專利轉述寫治療組 BMI 約減少 1.7 kg/m²。三處沒有併成一個 BMI。"
+      }
+    ],
+    "note": "這一筆是人體試驗摘要。Givaudan 頁另寫體外機制，那些論文這次沒有另開。"
+  },
+  "evidenceLevels": ["clinical"],
+  "images": [
+    {
+      "url": "https://cdn.prod.website-files.com/650c62b48f3a81f4bf41b59f/6941507c0f27bc117ef2ec8f_PaSbYtT4ZBIsV3eVtt4ZnXZKQhvt4sR6Tz2gNd_Am18.jpeg",
+      "localPath": "",
+      "caption": "Givaudan Svetol 產品頁的主圖，是枝上的綠色咖啡果實，不是萃取粉末的包裝。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2026 SupplySide Global Preview",
+      "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+      "publisher": "WholeFoods Magazine",
+      "channel": "exhibition",
+      "accessed": "2026-12-09",
+      "whatItContributes": "2026-09-21 的展前記把 Svetol 列在 Givaudan 攤位，和 OatWell、Glucevia 同一段。Glucevia 沒有收進這一天。"
+    },
+    {
+      "title": "Svetol Green Coffee Bean Extract",
+      "url": "https://healthnutritionhub.givaudan.com/ingredients/svetol",
+      "publisher": "Givaudan Health & Nutrition",
+      "channel": "supplier_site",
+      "accessed": "2026-12-09",
+      "whatItContributes": "未烘焙、去咖啡因、咖啡因低於 2%、每日 400 毫克，以及頁上轉述的 50 人試驗數字。"
+    },
+    {
+      "title": "法國綠咖啡萃取",
+      "url": "https://www.greenynbio.com/product/agent/plant/svetol/",
+      "publisher": "綠茵生技",
+      "channel": "other",
+      "accessed": "2026-12-09",
+      "whatItContributes": "網站把此頁放在代理進口原料。文案寫 Naturex、羅巴斯塔，以及 6 篇原廠實驗。"
+    },
+    {
+      "title": "US9358264B2",
+      "url": "https://patents.google.com/patent/US9358264B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-09",
+      "whatItContributes": "受讓人、Coffea canephora、綠原酸規格，以及 Svetol 這個商品名。"
+    },
+    {
+      "title": "Le Svetol, un extrait de café vert décaféiné",
+      "url": "https://link.springer.com/article/10.1007/s10298-006-0181-7",
+      "publisher": "Phytothérapie / Springer",
+      "channel": "paper",
+      "accessed": "2026-12-09",
+      "whatItContributes": "2006 年人體試驗摘要的人數、劑量與體重數字。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-09",
+    "notes": "從 WholeFoods 的 SupplySide Global 2026 展前記看到 Givaudan 攤位點名 Svetol，再對到產品頁、美國專利、2006 年摘要與綠茵的代理進口原料頁。不是已收錄的 CognatiQ 咖啡果肉。同一則展前記裡的 Glucevia 沒有收。"
+  }
+}

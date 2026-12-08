@@ -1,0 +1,119 @@
+{
+  "id": "nuherbs-echinacea",
+  "example": false,
+  "names": {
+    "commonZh": "紫錐菊粉末（有機，種與部位未寫明）",
+    "commonEn": "organic echinacea powder",
+    "trade": "無獨立商品名。Nuherbs 在 SupplySide 預告的是認證有機紫錐菊粉末，稿上沒有另取萃取品牌名。",
+    "scientific": "新聞稿只寫 echinacea，沒有寫拉丁學名，也沒有寫根或全株。平台有兩筆：Echinacea purpurea 全株，以及 Echinacea angustifolia 的根。種與部位沒分開前，不把這批粉末算成其中一筆。"
+  },
+  "supply": {
+    "supplierName": "Nuherbs",
+    "supplierCountry": "美國（公司頁寫加州 San Leandro，14722 Wicks Blvd.。稿上說新的一批預期在美國栽種，這次沒有寫是哪一州的農場）",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 Nuherbs 紫錐菊粉末的台灣關聯廠商",
+    "relationshipNote": "2026-12-09 以 Nuherbs、echinacea、紫錐菊、紫錐花、有機紫錐菊粉末，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 nuherbs.com 與有機草本頁。公司頁的地址在加州，有機草本頁寫的是美國有機認證的中藥材線，沒有把這次預告的美國紫錐菊粉末寫成台灣代理品。沒有台灣產品頁點名 Nuherbs 的紫錐菊。發布前再以「Nuherbs 台灣」「紫錐菊 有機粉末 代理」複查，沒有新的代理頁。查核日 2026-12-09。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "「紫錐花」是 0 筆，「Echinacea」是 2 筆，都不是未確認分類。紫錐菊是 Echinacea purpurea 全株，每日 900 毫克，並要標示幼童、糖尿病與免疫相關疾病或用藥者應先諮詢醫療人員。狹葉紫錐菊根是另一筆，警語類似，這次沒有讀到每日毫克。新聞稿沒有寫是哪一種。添加物是 0 筆。",
+    "lookupDate": "2026-12-09",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Echinacea",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "紫錐菊；狹葉紫錐菊根",
+        "restrictionNote": "紫錐菊每日食用限量 900 毫克，並應標示二歲以下幼童、糖尿病患者、免疫相關疾病或正在使用免疫相關藥物者，使用前須先諮詢醫療人員。狹葉紫錐菊根的標示文字相同，這次讀到的備註沒有每日毫克。",
+        "unconfirmedSafety": false,
+        "note": "紫錐菊是項次 273，學名 Echinacea purpurea，部位全株。狹葉紫錐菊根是項次 398，學名 Echinacea angustifolia DC.，部位根。紫錐花這個寫法是 0 筆。兩筆依據都是 108 年 10 月 18 日衛授食字第 1081302650 號。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Echinacea",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "紫錐菊與紫錐花在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "紫錐菊",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有紫錐菊。頁首 2026-12-09 06:18。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-09 官方原料列表頁 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。兩筆紫錐菊內文依查詢助手，時間戳 2026-12-09 06:18。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Nutraceuticals World 2026-09-29：Nuherbs 要在 SupplySide 介紹美國栽種的認證有機草本，其中點名 echinacea。稿上沒有寫功效、萃取比例或每日毫克。"
+    ],
+    "suggestedDosage": "這次打開的新聞稿與 Nuherbs 頁沒有寫這批粉末的每日毫克。",
+    "dosageNote": "平台上 Echinacea purpurea 全株的每日 900 毫克是那一筆的食用限量，不是這批粉末的供應商建議。種與部位還沒對上之前，不把 900 毫克當成這支的劑量。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-09 以 Nuherbs、echinacea、紫錐菊查公開專利標題，沒有打開把這批有機粉末寫成請求項的專利。沒有查完不能寫成無。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "展前記沒有附這批粉末的論文。紫錐菊的一般文獻這次沒有拿來標成這支的證據。"
+  },
+  "evidenceLevels": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "Nuherbs to Highlight New Sourcing Regions, Supply Chain Management, Product Development Services",
+      "url": "https://www.nutraceuticalsworld.com/live_from_shows/nuherbs-to-highlight-new-sourcing-regions-supply-chain-management-product-development-services/",
+      "publisher": "Nutraceuticals World",
+      "channel": "exhibition",
+      "accessed": "2026-12-09",
+      "whatItContributes": "2026-09-29：SupplySide 攤位 7301。新的認證有機草本點名 echinacea、burdock、valerian，預期在美國栽種。牛蒡與纈草沒有收進這一天。"
+    },
+    {
+      "title": "SupplySide Global 2026: What’s happening on the show floor",
+      "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-12-09",
+      "whatItContributes": "2026-10-14：同一攤位再次寫認證有機的 echinacea、burdock 與 valerian 粉末。"
+    },
+    {
+      "title": "Nuherbs",
+      "url": "https://nuherbs.com/",
+      "publisher": "Nuherbs",
+      "channel": "supplier_site",
+      "accessed": "2026-12-09",
+      "whatItContributes": "公司地址在加州 San Leandro。這次打開的首頁沒有這批紫錐菊的規格。"
+    },
+    {
+      "title": "Nuherbs to Highlight New Sourcing Regions at SupplySide Global",
+      "url": "https://www.sheltongrouppr.com/press-releases/nuherbs-to-highlight-new-sourcing-regions-for-sustainable-botanical-offerings-supply-chain-management-and-product-development-services-at-supplyside-global",
+      "publisher": "The Shelton Group",
+      "channel": "other",
+      "accessed": "2026-12-09",
+      "whatItContributes": "2026-09-28 的公司通稿：同一批美國有機草本，點名 echinacea，沒有寫學名與毫克。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-09",
+    "notes": "從 Nutraceuticals World 的 SupplySide 展前記看到 Nuherbs 點名 echinacea，再對到 NutraIngredients 的攤位預告、公司通稿與 nuherbs.com。同一則預告裡的牛蒡與纈草是未確認分類，沒有收。種與部位沒有寫在稿上，所以不指定是全株還是根。"
+  }
+}

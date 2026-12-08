@@ -1,0 +1,148 @@
+{
+  "id": "gpm-zinc",
+  "example": false,
+  "names": {
+    "commonZh": "醣蛋白基質結合的發酵鋅",
+    "commonEn": "glycoprotein-matrix fermented zinc",
+    "trade": "GPM Fermented Zinc（Pharmachem 產品頁寫 GPM。2024 年試驗寫 GPM Soy-Free Zinc）",
+    "scientific": "不適用植物學名。成品是包在醣蛋白基質裡的鋅。2024 年論文寫發酵用 Saccharomyces cerevisiae，之後再加入益生菌；討論段寫乳桿菌與雙歧桿菌，乾燥後不存活。起始鋅源寫氧化鋅。US6864231B2 請求項寫的菌是 Saccharomyces cerevisiae、Lactobacillus acidophilus 與 Bacterium bifidus。不是卡爾迪克頁上的 CYPRESS／NutraFeast 鋅酵母。"
+  },
+  "supply": {
+    "supplierName": "Pharmachem Innovations（2024 年論文與 NutraIngredients 寫資助者與當時供應商是 Ashland，地址同在紐澤西 Kearny）",
+    "supplierCountry": "美國（賣方資料寫 Kearny, New Jersey。論文寫 Ashland, Kearny, NJ）",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 GPM 發酵鋅的台灣關聯廠商",
+    "relationshipNote": "2026-12-09 以 GPM、GPM Fermented Zinc、Pharmachem、Ashland、醣蛋白基質、發酵鋅、鋅酵母，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Pharmachem 的 GPM 頁、2024 年賣方資料與卡爾迪克的 CYPRESS 鋅酵母頁。卡爾迪克頁寫的是 NutraFeast High Zinc Yeast 10%，沒有寫 GPM 或 Pharmachem。Pharmachem 這次打開的頁沒有台灣經銷名單。發布前再以「Pharmachem 台灣」「GPM 鋅 代理」複查，沒有台灣產品頁點名 GPM。查核日 2026-12-09。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "原料「鋅」對到鋅酵母，學名 Saccharomyces cerevisiae，鋅每日不得超過 30 毫克。添加物「鋅」有 18 筆鹽類，含氧化鋅、葡萄糖酸鋅與甘胺酸鋅；膠囊與錠劑的鋅總量每日不得高於 30 毫克。論文寫起始礦物是氧化鋅，再經酵母發酵，不是把氧化鋅直接當成品。商品名沒有列上，原料與添加物都命中。",
+    "lookupDate": "2026-12-09",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "鋅酵母",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "鋅酵母",
+        "restrictionNote": "鋅之每日最高攝食量不得超過30 mg。",
+        "unconfirmedSafety": false,
+        "note": "項次 944。外文名 Zinc yeast，學名 Saccharomyces cerevisiae，部位菌體。大分類是可供食品使用之原料。鋅這個字在原料是這 1 筆。GPM 這個商標是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "鋅",
+        "category": "",
+        "resultCount": 18,
+        "matchedName": "硫酸鋅、氯化鋅、葡萄糖酸鋅、氧化鋅、甘胺酸鋅等",
+        "restrictionNote": "膠囊狀、錠狀且標示每日食用量者，鋅總量不得高於 30 mg。葡萄糖酸鋅另有一般食品 22.5 mg、嬰兒食品 7.5 mg 的寫法。",
+        "unconfirmedSafety": false,
+        "note": "鋅酵母在添加物是 0 筆。葡萄糖酸鋅是項次 249，氧化鋅是項次 250，甘胺酸鋅是項次 483。沒有一筆的品名是 GPM 或醣蛋白基質。"
+      },
+      {
+        "tab": "history",
+        "keyword": "鋅酵母",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有鋅酵母。頁首 2026-12-09 06:18。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-09 官方原料列表頁 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。鋅酵母與鋅鹽的內文依查詢助手，時間戳 2026-12-09 06:18。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Jäger 等，Nutrients，2024：16 位成年人交叉試驗，GPM Soy-Free Zinc 220 毫克（含鋅 5%，元素鋅 11 毫克）對照氧化鋅。GPM 的增量曲線下面積高 40%（5840±2684 對 4183±1132 mcg/dL·480 分，p=0.02）。這是吸收試驗，不是缺鋅治療試驗。",
+      "Pharmachem 產品頁把同一篇寫成吸收較高、對胃較溫和。頁上沒有另寫每日建議毫克。"
+    ],
+    "suggestedDosage": "2024 年試驗用的是一次 11 毫克元素鋅，來自 220 毫克、鋅含量 5% 的錠。賣方頁沒有另寫每日建議量。",
+    "dosageNote": "11 毫克是那一次試驗的元素鋅，不是供應商目錄上的日常劑量。平台鋅酵母與膠囊錠劑的鋅上限都是每日 30 毫克。一般食品裡的葡萄糖酸鋅另有 22.5 毫克寫法。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US6864231B2 Glycoprotein matrix compositions and methods related thereto",
+        "url": "https://patents.google.com/patent/US6864231B2/en",
+        "note": "2005-03-08 核准，受讓人 Pharmachem Laboratories, Inc.。請求項 1 是礦物加上酵母發酵，再加蛋白水解酶、Lactobacillus acidophilus 與 Bacterium bifidus。請求項 8 指明礦物可以是鋅。這次讀到的請求項沒有印 GPM 三個字。"
+      }
+    ],
+    "note": "2024 年論文的製程描述和請求項接近，但菌名用詞不完全相同：論文討論段寫乳桿菌與雙歧桿菌，請求項寫 acidophilus 與 bifidus。賣方資料寫製程有專利，沒有在那一頁重印專利號。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Jäger 等，Glycoprotein Matrix Zinc Exhibits Improved Absorption，Nutrients 2024;16:1012",
+        "url": "https://www.mdpi.com/2072-6643/16/7/1012",
+        "note": "隨機交叉，16 人，元素鋅 11 毫克。資助者寫 Ashland。登錄 ISRCTN67008850。"
+      }
+    ],
+    "note": "人體資料是短時間的血中鋅吸收，不是疾病療效。"
+  },
+  "evidenceLevels": ["clinical"],
+  "images": [],
+  "sources": [
+    {
+      "title": "Glycoprotein matrix may boost zinc bioavailability by 40%",
+      "url": "https://www.nutraingredients.com/Article/2024/04/26/Glycoprotein-matrix-may-boost-zinc-bioavailability-by-40/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-09",
+      "whatItContributes": "2024-04-26：16 人、11 毫克元素鋅、吸收高約 40%，以及當時供應商寫成 Ashland。"
+    },
+    {
+      "title": "SupplySide Global 2026: What’s happening on the show floor",
+      "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-12-09",
+      "whatItContributes": "2026-10-14：Pharmachem Innovations 攤位 4373，展出 GPM 發酵鋅、鎂與鐵。"
+    },
+    {
+      "title": "GPM Fermented Nutrients",
+      "url": "https://pharmachem.com/gpm-fermented-nutrients/",
+      "publisher": "Pharmachem Innovations",
+      "channel": "supplier_site",
+      "accessed": "2026-12-09",
+      "whatItContributes": "現行商品名、酵母發酵基質，以及對 2024 年試驗的轉述。"
+    },
+    {
+      "title": "US6864231B2",
+      "url": "https://patents.google.com/patent/US6864231B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-09",
+      "whatItContributes": "請求項裡的菌與鋅。"
+    },
+    {
+      "title": "Glycoprotein Matrix Zinc Exhibits Improved Absorption",
+      "url": "https://www.mdpi.com/2072-6643/16/7/1012",
+      "publisher": "Nutrients",
+      "channel": "paper",
+      "accessed": "2026-12-09",
+      "whatItContributes": "試驗設計、11 毫克、40% 與菌種用詞。"
+    },
+    {
+      "title": "CYPRESS 鋅酵母",
+      "url": "https://www.caldic.com.tw/raw/cypress-%E9%89%BB%E9%85%B5%E6%AF%8D/",
+      "publisher": "台灣卡爾迪克",
+      "channel": "other",
+      "accessed": "2026-12-09",
+      "whatItContributes": "用來核對同名鋅酵母。頁上是 NutraFeast，沒有寫 GPM。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-09",
+    "notes": "2026 年 SupplySide 展前記把 Pharmachem 的 GPM 鋅再列出後，追到 2024-04-26 的 NutraIngredients 報導、Nutrients 論文與 US6864231B2。不是 Lipofer 的焦磷酸鐵，也不是 Magtein 的鎂鹽。卡爾迪克的鋅酵母沒有併進來。"
+  }
+}

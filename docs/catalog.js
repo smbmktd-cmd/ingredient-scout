@@ -7,6 +7,693 @@ window.INGREDIENT_CATALOG = {
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-09",
+      "example": false,
+      "notes": "正式五筆。主管道：GPM 發酵鋅為新聞；Rham271h、Svetol、Nuherbs 紫錐菊為展覽；RiboBeauty 為產業報導。未收未確認安全性項目：Leanara 的 2S-橙皮苷（柑果苷；橙皮苷純化物，項次 1687）、Nuherbs 同則預告的牛蒡子（Arctium lappa 果實，項次 1615；另有毛頭牛蒡、山牛蒡）、纈草（Valeriana officinalis，項次 1186）、Glucevia 的歐洲白蠟樹（Fraxinus excelsior，項次 1307）。α-醣化橙皮苷（項次 748）不是橙皮苷純化物。Svetol 對綠咖啡種子，不是咖啡果肉。Rham271h 不是 LP299V，專利裡的植物乳植桿菌 299 是 DSM 6595。GPM 不是卡爾迪克的 CYPRESS 鋅酵母。RiboBeauty 的產品頁沒有寫接骨木，也不是草莓葉。紫錐菊兩筆都列名，但稿上沒有寫種與部位。綠茵把 Svetol 放在代理進口原料，原廠頁沒有點名，也沒有寫獨家。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "2026 年 SupplySide 展前記把 Pharmachem 的 GPM 鋅再列出後，追到 2024-04-26 的 NutraIngredients 報導、Nutrients 論文與 US6864231B2。不是 Lipofer 的焦磷酸鐵，也不是 Magtein 的鎂鹽。卡爾迪克的鋅酵母沒有併進來。",
+            "scoutDate": "2026-12-09"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Jäger 等，Nutrients，2024：16 位成年人交叉試驗，GPM Soy-Free Zinc 220 毫克（含鋅 5%，元素鋅 11 毫克）對照氧化鋅。GPM 的增量曲線下面積高 40%（5840±2684 對 4183±1132 mcg/dL·480 分，p=0.02）。這是吸收試驗，不是缺鋅治療試驗。",
+              "Pharmachem 產品頁把同一篇寫成吸收較高、對胃較溫和。頁上沒有另寫每日建議毫克。"
+            ],
+            "dosageNote": "11 毫克是那一次試驗的元素鋅，不是供應商目錄上的日常劑量。平台鋅酵母與膠囊錠劑的鋅上限都是每日 30 毫克。一般食品裡的葡萄糖酸鋅另有 22.5 毫克寫法。",
+            "suggestedDosage": "2024 年試驗用的是一次 11 毫克元素鋅，來自 220 毫克、鋅含量 5% 的錠。賣方頁沒有另寫每日建議量。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "gpm-zinc",
+          "images": [],
+          "literature": {
+            "note": "人體資料是短時間的血中鋅吸收，不是疾病療效。",
+            "refs": [
+              {
+                "note": "隨機交叉，16 人，元素鋅 11 毫克。資助者寫 Ashland。登錄 ISRCTN67008850。",
+                "title": "Jäger 等，Glycoprotein Matrix Zinc Exhibits Improved Absorption，Nutrients 2024;16:1012",
+                "url": "https://www.mdpi.com/2072-6643/16/7/1012"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "glycoprotein-matrix fermented zinc",
+            "commonZh": "醣蛋白基質結合的發酵鋅",
+            "scientific": "不適用植物學名。成品是包在醣蛋白基質裡的鋅。2024 年論文寫發酵用 Saccharomyces cerevisiae，之後再加入益生菌；討論段寫乳桿菌與雙歧桿菌，乾燥後不存活。起始鋅源寫氧化鋅。US6864231B2 請求項寫的菌是 Saccharomyces cerevisiae、Lactobacillus acidophilus 與 Bacterium bifidus。不是卡爾迪克頁上的 CYPRESS／NutraFeast 鋅酵母。",
+            "trade": "GPM Fermented Zinc（Pharmachem 產品頁寫 GPM。2024 年試驗寫 GPM Soy-Free Zinc）"
+          },
+          "patent": {
+            "note": "2024 年論文的製程描述和請求項接近，但菌名用詞不完全相同：論文討論段寫乳桿菌與雙歧桿菌，請求項寫 acidophilus 與 bifidus。賣方資料寫製程有專利，沒有在那一頁重印專利號。",
+            "refs": [
+              {
+                "note": "2005-03-08 核准，受讓人 Pharmachem Laboratories, Inc.。請求項 1 是礦物加上酵母發酵，再加蛋白水解酶、Lactobacillus acidophilus 與 Bacterium bifidus。請求項 8 指明礦物可以是鋅。這次讀到的請求項沒有印 GPM 三個字。",
+                "title": "US6864231B2 Glycoprotein matrix compositions and methods related thereto",
+                "url": "https://patents.google.com/patent/US6864231B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-09",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "Glycoprotein matrix may boost zinc bioavailability by 40%",
+              "url": "https://www.nutraingredients.com/Article/2024/04/26/Glycoprotein-matrix-may-boost-zinc-bioavailability-by-40/",
+              "whatItContributes": "2024-04-26：16 人、11 毫克元素鋅、吸收高約 40%，以及當時供應商寫成 Ashland。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "SupplySide Global 2026: What’s happening on the show floor",
+              "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+              "whatItContributes": "2026-10-14：Pharmachem Innovations 攤位 4373，展出 GPM 發酵鋅、鎂與鐵。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "supplier_site",
+              "publisher": "Pharmachem Innovations",
+              "title": "GPM Fermented Nutrients",
+              "url": "https://pharmachem.com/gpm-fermented-nutrients/",
+              "whatItContributes": "現行商品名、酵母發酵基質，以及對 2024 年試驗的轉述。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US6864231B2",
+              "url": "https://patents.google.com/patent/US6864231B2/en",
+              "whatItContributes": "請求項裡的菌與鋅。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "paper",
+              "publisher": "Nutrients",
+              "title": "Glycoprotein Matrix Zinc Exhibits Improved Absorption",
+              "url": "https://www.mdpi.com/2072-6643/16/7/1012",
+              "whatItContributes": "試驗設計、11 毫克、40% 與菌種用詞。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "other",
+              "publisher": "台灣卡爾迪克",
+              "title": "CYPRESS 鋅酵母",
+              "url": "https://www.caldic.com.tw/raw/cypress-%E9%89%BB%E9%85%B5%E6%AF%8D/",
+              "whatItContributes": "用來核對同名鋅酵母。頁上是 NutraFeast，沒有寫 GPM。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-09 以 GPM、GPM Fermented Zinc、Pharmachem、Ashland、醣蛋白基質、發酵鋅、鋅酵母，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Pharmachem 的 GPM 頁、2024 年賣方資料與卡爾迪克的 CYPRESS 鋅酵母頁。卡爾迪克頁寫的是 NutraFeast High Zinc Yeast 10%，沒有寫 GPM 或 Pharmachem。Pharmachem 這次打開的頁沒有台灣經銷名單。發布前再以「Pharmachem 台灣」「GPM 鋅 代理」複查，沒有台灣產品頁點名 GPM。查核日 2026-12-09。",
+            "supplierCountry": "美國（賣方資料寫 Kearny, New Jersey。論文寫 Ashland, Kearny, NJ）",
+            "supplierName": "Pharmachem Innovations（2024 年論文與 NutraIngredients 寫資助者與當時供應商是 Ashland，地址同在紐澤西 Kearny）",
+            "taiwanPartyName": "本次查無 GPM 發酵鋅的台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "原料「鋅」對到鋅酵母，學名 Saccharomyces cerevisiae，鋅每日不得超過 30 毫克。添加物「鋅」有 18 筆鹽類，含氧化鋅、葡萄糖酸鋅與甘胺酸鋅；膠囊與錠劑的鋅總量每日不得高於 30 毫克。論文寫起始礦物是氧化鋅，再經酵母發酵，不是把氧化鋅直接當成品。商品名沒有列上，原料與添加物都命中。",
+            "lookupDate": "2026-12-09",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-09 官方原料列表頁 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。鋅酵母與鋅鹽的內文依查詢助手，時間戳 2026-12-09 06:18。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "鋅酵母",
+                "matchedName": "鋅酵母",
+                "note": "項次 944。外文名 Zinc yeast，學名 Saccharomyces cerevisiae，部位菌體。大分類是可供食品使用之原料。鋅這個字在原料是這 1 筆。GPM 這個商標是 0 筆。",
+                "restrictionNote": "鋅之每日最高攝食量不得超過30 mg。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "鋅",
+                "matchedName": "硫酸鋅、氯化鋅、葡萄糖酸鋅、氧化鋅、甘胺酸鋅等",
+                "note": "鋅酵母在添加物是 0 筆。葡萄糖酸鋅是項次 249，氧化鋅是項次 250，甘胺酸鋅是項次 483。沒有一筆的品名是 GPM 或醣蛋白基質。",
+                "restrictionNote": "膠囊狀、錠狀且標示每日食用量者，鋅總量不得高於 30 mg。葡萄糖酸鋅另有一般食品 22.5 mg、嬰兒食品 7.5 mg 的寫法。",
+                "resultCount": 18,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "鋅酵母",
+                "matchedName": "",
+                "note": "更新歷程沒有鋅酵母。頁首 2026-12-09 06:18。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 2026-10-26 的 SupplySide 展前記追到 Probi 的 Vitafoods 新聞稿、Nutritional Outlook，以及 1995 年菌株專利。不是已收錄的 LP299V，也不是 UREX 的 GR-1。",
+            "scoutDate": "2026-12-09"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Probi 2026-05-05 新聞稿：熱處理後的 Lacticaseibacillus rhamnosus 271 仍有活性，體外試驗寫會提高 IL-10，並寫腸道屏障。最低有效每日劑量寫 10 億 TFU。同一則稿把菌株編號寫成 DSM 6594，另一句寫成 DMS 6594。",
+              "Nutraceutical Business Review 2026-10-26：標題寫 Rham271h 有新的臨床發現，內文寫的是體外免疫指標與腸道屏障，每日 10 億 TFU。標題和內文不一致，都留下。這次沒有讀到以熱處理 Rham271h 為干預的人體論文。"
+            ],
+            "dosageNote": "TFU 是新聞稿寫的總螢光單位，不是活菌 CFU。這個數字是供應商建議。平台乳酸菌那一筆沒有寫每日菌數上限。",
+            "suggestedDosage": "Probi 新聞稿與 Nutraceutical Business Review 都寫每日 10 億 TFU。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "rham271h",
+          "images": [
+            {
+              "caption": "Probi 2026-05-05 新聞稿頁首圖，是一碗優格與莓果，不是菌粉包裝。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.probi.com/media/evhf1xdu/probi-enters-the-fast-growing-postbiotic-market-with-rham271h-launch-at-vitafoods-europe.png"
+            }
+          ],
+          "literature": {
+            "note": "2026-12-09 沒有讀到以熱處理 Rham271h 為干預的人體論文。公司頁寫的是體外 IL-10。2021 年 Pediatric Research 的嬰兒試驗用的是活的 L. rhamnosus 271 加上 L. plantarum HEAL9，不是這支後生元，所以不放進這張卡的臨床證據。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "heat-inactivated Lacticaseibacillus rhamnosus 271",
+            "commonZh": "熱處理鼠李糖乳桿菌 271（後生元）",
+            "scientific": "Lacticaseibacillus rhamnosus 271，寄存編號 DSM 6594。新聞稿有一處寫成 DMS 6594。US5474932 把同一編號寫成 Lactobacillus casei ssp. rhamnosus 271。活菌規格與熱處理後生元是兩種型態。不是植物乳植桿菌 299v（DSM 9843）。專利裡另一株植物乳植桿菌 299 的編號是 DSM 6595，也不是 299v。",
+            "trade": "Rham271h（Probi 的商品名。稿上亦寫 Rham 271h、Rham271h）"
+          },
+          "patent": {
+            "note": "專利保護的是會在腸道定殖的活菌培養。熱處理後生元不再定殖，不能把請求項直接當成 Rham271h 的製程專利。",
+            "refs": [
+              {
+                "note": "1995-12-12 核准，受讓人 Probi AB。請求項 3 是 Lactobacillus ssp. rhamnosus 271 DSM 6594 的生物純培養。這次讀到的請求項沒有寫 Rham271h，也沒有寫熱處理。菌株是 1991-07-02 寄存。",
+                "title": "US5474932 Intestine colonizing strains of lactobacilli",
+                "url": "https://patents.google.com/patent/US5474932/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-09",
+              "channel": "exhibition",
+              "publisher": "Nutraceutical Business Review",
+              "title": "Probi and Symrise spotlight new clinical evidence at SupplySide Global",
+              "url": "https://nutraceuticalbusinessreview.com/probi-and-symrise-spotlight-new-clinical-evidence-at",
+              "whatItContributes": "2026-10-26：SupplySide Global 攤位 2364。標題寫臨床發現，內文寫體外 IL-10 與每日 10 億 TFU。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "supplier_site",
+              "publisher": "Probi",
+              "title": "Probi enters the fast-growing postbiotic market with Rham271h launch at Vitafoods Europe",
+              "url": "https://www.probi.com/press-releases/2026/probi-enters-the-fast-growing-postbiotic-market-with-rham271h-launch-at-vitafoods-europe/",
+              "whatItContributes": "2026-05-05：Vitafoods 攤位 3A88、DSM／DMS 兩種寫法、10 億 TFU、瑞典與新加坡地址。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "industry_report",
+              "publisher": "Nutritional Outlook",
+              "title": "Symrise and Probi Highlight Biotic and Botanical Innovations",
+              "url": "https://www.nutritionaloutlook.com/view/symrise-probi-biotic-botanical-expansion-vascular-postbiotic",
+              "whatItContributes": "2026-05-21：把 Rham271h 寫成 Vitafoods 推出的熱處理後生元，證據是體外。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US5474932",
+              "url": "https://patents.google.com/patent/US5474932/en",
+              "whatItContributes": "活菌 DSM 6594 的請求項與 Probi AB。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-09 以 Rham271h、Rham271、Rham 271、Probi、普諾碧、鼠李糖乳桿菌 271，搭配台灣、臺灣、Taiwan、代理、總代理、經銷檢索，並打開 probi.com 的後生元頁、probi.com.tw、關於我們頁，以及 probi.com/zh。com.tw 與中文頁列出的地址是瑞典、新加坡與美國。中文站的中國區銷售聯絡在中國，不是台灣公司。沒有台灣產品頁點名 Rham271h。發布前再以「普諾碧 總代理 台灣」複查，仍是原廠站。查核日 2026-12-09。",
+            "supplierCountry": "瑞典（總部頁寫隆德 Ideongatan 1A。亞太聯絡點在新加坡，不是台灣公司）",
+            "supplierName": "Probi（Symrise 集團。新聞稿這樣寫）",
+            "taiwanPartyName": "本次查無 Rham271h 的台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "「Rham271h」與「鼠李糖乳桿菌」在原料和添加物都是 0 筆。Lactobacillus rhamnosus 對到乳酸菌兩筆，學名含 Lacticaseibacillus rhamnosus，部位菌體，備註是可供為食品原料或食品加工使用。列名沒有寫這支商品名，也沒有寫熱處理。添加物是 0 筆。",
+            "lookupDate": "2026-12-09",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-09 官方原料列表頁在 TLS 握手時出現 SSL_ERROR_SYSCALL。列名依查詢助手，時間戳 2026-12-09 06:18；前一次讀到的乳酸菌內文是 2026-12-08 06:21 那一版，更新歷程沒有這支的異動。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Rham271h",
+                "matchedName": "",
+                "note": "鼠李糖乳桿菌是 0 筆。Lactobacillus rhamnosus 是 2 筆，都叫乳酸菌：項次 927 的學名含 Lactobacillus rhamnosus、Lactobacillus casei subsp. Rhamnosus、Lacticaseibacillus rhamnosus；項次 940 只寫 Lactobacillus rhamnosus。兩筆備註都是可供為食品原料或食品加工使用。Lacticaseibacillus 另會命中乾酪乳桿菌那一筆，不是這支。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Rham271h",
+                "matchedName": "",
+                "note": "Lactobacillus rhamnosus 與鼠李糖乳桿菌在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Rham271h",
+                "matchedName": "",
+                "note": "更新歷程沒有 Rham271h。頁首先是 2026-12-08 06:21，稍後為 2026-12-09 06:18。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Nutritional Outlook 的 Expo West 訪談追到 Specnova 產品頁、SupplySide Supplement Journal，以及 2026 年 10 月的攤位預告。成分三處不一致，沒有併成一種配方。不是 Sepibright 的草莓葉，也不是 ElderCraft 的接骨木果實。",
+            "scoutDate": "2026-12-09"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Specnova 產品頁：每日 500 毫克，並寫相對安慰劑，皺紋面積、數量、周長與體積下降，掉髮在 8 週減少 25.3%、12 週減少 31.1%。這是公司頁的數字，這次沒有打開那篇論文。",
+              "Nutritional Outlook 2026-03-25 的訪談把配方寫成紅醋栗、黑醋栗、生物素與草莓萃取，並說公司認為有作用的是生物鹼而不是多酚。產品頁則寫多酚。兩處不一致。",
+              "SupplySide Supplement Journal 2026-03-13 另寫草莓與接骨木粉末。產品頁沒有寫接骨木。"
+            ],
+            "dosageNote": "500 毫克是供應商頁寫的複方每日量，不是黑醋栗或紅醋栗的法規上限。這兩筆果實的備註是空白。生物素添加物寫的是視需要適量。",
+            "suggestedDosage": "Specnova 產品頁寫每日 500 毫克。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "ribobeauty",
+          "images": [],
+          "literature": {
+            "note": "公司頁與訪談都說有人體試驗。SupplySide Supplement Journal 寫試驗正要送審。這次沒有讀到期刊論文，所以不把公司頁的皺紋與掉髮百分比標成臨床證據。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "redcurrant and blackcurrant extracts with biotin",
+            "commonZh": "紅醋栗與黑醋栗萃取複方（含生物素）",
+            "scientific": "產品頁寫歐洲紅醋栗與黑醋栗的多酚，再加上生物素。紅醋栗是 Ribes rubrum，黑醋栗是 Ribes nigrum。訪談另寫草莓萃取，SupplySide Supplement Journal 另寫草莓與接骨木粉末。三處成分用詞不同，都留下。草莓萃取不是已收錄的草莓葉。接骨木沒有被產品頁寫成這支的成分。",
+            "trade": "RiboBeauty（Specnova 的商品名）"
+          },
+          "patent": {
+            "note": "2026-12-09 以 RiboBeauty、Specnova、黑醋栗與生物素查公開專利標題，沒有打開寫有這個商品名的專利。沒有查完不能寫成無。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-09",
+              "channel": "industry_report",
+              "publisher": "Nutritional Outlook",
+              "title": "RiboBeauty Debuts as Plant-Based Alternative in the Beauty-From-Within Market",
+              "url": "https://www.nutritionaloutlook.com/view/ribobeauty-debuts-plant-based-alternative-beauty-from-within-",
+              "whatItContributes": "2026-03-25：Expo West 訪談。每日 500 毫克，以及紅醋栗、黑醋栗、生物素、草莓萃取的說法。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "exhibition",
+              "publisher": "SupplySide Supplement Journal",
+              "title": "Trending supplement ingredients at Expo West 2026",
+              "url": "https://www.supplysidesj.com/market-trends-analysis/ingredient-trendspotting-top-insights-from-natural-products-expo-west",
+              "whatItContributes": "2026-03-13：把成分寫成紅醋栗、黑醋栗、生物素、草莓與接骨木粉末，並寫試驗正要送審。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "supplier_site",
+              "publisher": "Specnova",
+              "title": "RiboBeauty",
+              "url": "https://specnova.com/ribobeauty/",
+              "whatItContributes": "每日 500 毫克、紅醋栗與黑醋栗多酚加生物素、公司頁上的皺紋與掉髮百分比、維吉尼亞地址。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "SupplySide Global 2026: What’s happening on the show floor",
+              "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+              "whatItContributes": "2026-10-14：Specnova 攤位 5040 展出 RiboBeauty。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-09 以 RiboBeauty、Specnova、紅醋栗、黑醋栗、黑加侖、生物素，搭配台灣、臺灣、Taiwan、代理、總代理、經銷檢索，並打開 Specnova 產品頁、百康的 Oxi-fend 黑醋栗頁、美生機的黑醋栗萃取頁、綠茵的代理原料列表。這三頁是其他黑醋栗原料，沒有寫 RiboBeauty 或 Specnova。Specnova 產品頁沒有台灣經銷名單。發布前再以「RiboBeauty 台灣」「Specnova 代理」複查，沒有新的台灣產品頁。查核日 2026-12-09。",
+            "supplierCountry": "美國（產品頁地址是維吉尼亞 Tysons Corner，8609 Westwood Center Dr.）",
+            "supplierName": "Specnova",
+            "taiwanPartyName": "本次查無 RiboBeauty 的台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "「RiboBeauty」是 0 筆。黑醋栗果實與紅醋栗果實有列名，備註空白；黑醋栗葉那筆寫果實可作一般食品原料。生物素在添加物，可於各類食品視需要適量使用，原料分頁是 0 筆。草莓關鍵字沒有一般栽培草莓果實，命中的是野草莓果實與草莓種子萃取物。原料與添加物都命中。",
+            "lookupDate": "2026-12-09",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-09 官方原料列表頁 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。果實與生物素內文依查詢助手，時間戳 2026-12-09 06:18。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "黑醋栗",
+                "matchedName": "黑醋栗；黑醋栗葉",
+                "note": "果實是項次 353，學名 Ribes nigrum L.。葉是項次 143。紅醋栗是項次 535，學名 Ribes rubrum，部位果實，備註空白。RiboBeauty、Specnova 是 0 筆。草莓 3 筆：野草莓果實項次 484（Fragaria vesca）、奇異果種子萃取物項次 730、草莓種子萃取物項次 731。沒有讀到栽培草莓果實的單獨列名。",
+                "restrictionNote": "果實那筆備註空白。葉那筆寫果實得供為一般食品原料。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "生物素",
+                "matchedName": "生物素",
+                "note": "項次 239，英文名 Biotin，類別是營養添加劑。生物素在原料分頁是 0 筆。黑醋栗與紅醋栗在添加物是 0 筆。",
+                "restrictionNote": "本品可於各類食品中視實際需要適量使用。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "黑醋栗",
+                "matchedName": "",
+                "note": "更新歷程沒有黑醋栗、紅醋栗或 RiboBeauty。頁首 2026-12-09 06:18。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 WholeFoods 的 SupplySide Global 2026 展前記看到 Givaudan 攤位點名 Svetol，再對到產品頁、美國專利、2006 年摘要與綠茵的代理進口原料頁。不是已收錄的 CognatiQ 咖啡果肉。同一則展前記裡的 Glucevia 沒有收。",
+            "scoutDate": "2026-12-09"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Givaudan 產品頁：未烘焙、去咖啡因的綠咖啡豆萃取，咖啡因低於 2%，建議每日 400 毫克，並寫體重管理與加拿大兩項健康聲稱。頁上把一項 50 人、60 日的試驗寫成體重 4.97 公斤（5.7%）對照 2.45 公斤（2.9%），BMI 下降 1.9 對 0.9。",
+              "Dellalibera 等，Phytothérapie，2006：摘要寫 50 位 BMI 大於 25 的人，Svetol 組 30 人、對照 20 人，每日兩顆、隨兩餐，60 日並搭配輕度低熱量飲食。Svetol 組體重減少 4.97±0.32 公斤（5.7%），肌肉量／脂肪量比增加 4.1±0.7% 對照 1.6±0.6%。摘要沒有寫安慰劑組的 2.45 公斤。",
+              "綠茵產品頁把原廠實驗寫成 6 篇。Givaudan 頁把體重管理的臨床寫成 3 篇。兩處篇數不同，都留下。"
+            ],
+            "dosageNote": "400 毫克同時是供應商頁的建議與 TFDA 在咖啡因未低於 0.05% 時的每日上限。專利寫到約 1,000 毫克，高過這次讀到的 400 毫克上限。咖啡因低於 2% 不是 0.05% 那一檔。",
+            "suggestedDosage": "Givaudan 產品頁與 US9358264B2 的較佳例都寫每日約 400 毫克。專利另寫約 200 到 1,000 毫克。2006 年試驗是每次 200 毫克、每日兩次。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "svetol",
+          "images": [
+            {
+              "caption": "Givaudan Svetol 產品頁的主圖，是枝上的綠色咖啡果實，不是萃取粉末的包裝。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://cdn.prod.website-files.com/650c62b48f3a81f4bf41b59f/6941507c0f27bc117ef2ec8f_PaSbYtT4ZBIsV3eVtt4ZnXZKQhvt4sR6Tz2gNd_Am18.jpeg"
+            }
+          ],
+          "literature": {
+            "note": "這一筆是人體試驗摘要。Givaudan 頁另寫體外機制，那些論文這次沒有另開。",
+            "refs": [
+              {
+                "note": "2026-12-09 讀到的是摘要，不是全文。50 人、Svetol 30 人對照 20 人、60 日、體重與肌肉量／脂肪量比的數字如上。BMI 的 1.9 對 0.9 只出現在 Givaudan 頁；專利轉述寫治療組 BMI 約減少 1.7 kg/m²。三處沒有併成一個 BMI。",
+                "title": "Dellalibera 等，Le Svetol, un extrait de café vert décaféiné，Phytothérapie，2006",
+                "url": "https://link.springer.com/article/10.1007/s10298-006-0181-7"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "decaffeinated green coffee bean extract",
+            "commonZh": "綠咖啡豆萃取物（未烘焙、去咖啡因規格）",
+            "scientific": "專利實施例寫未烘焙、去咖啡因的 Coffea canephora 萃取。平台綠咖啡萃取物同時列 Coffea canephora（Coffea robusta）與 Coffea arabica，部位是種子。不是已收錄的咖啡果肉粉末，也不是咖啡葉。",
+            "trade": "Svetol（Givaudan Health & Nutrition 產品頁的商品名。專利與綠茵頁寫 Svetol、Naturex）"
+          },
+          "patent": {
+            "note": "核准專利的實施例有寫商品名 Svetol。放棄申請案的 5-CQA 門檻和後來的實施例相反，沒有併成一個數字。",
+            "refs": [
+              {
+                "note": "原申請人 Naturex SA。2026-12-09 讀到的現行受讓人是 Givaudan France Naturals SAS。實施例把 Svetol 寫成 Coffea canephora 的未烘焙去咖啡因萃取，總綠原酸大於 45%、5-CQA 大於 10%。較早的 US20100112098A1 是放棄的申請，摘要反而把較佳的 5-CQA 寫成約低於 10%。兩處都留下。",
+                "title": "US9358264B2 Effects of a decaffeinated green coffee extract on body weight control by regulation of glucose metabolism",
+                "url": "https://patents.google.com/patent/US9358264B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-09",
+              "channel": "exhibition",
+              "publisher": "WholeFoods Magazine",
+              "title": "2026 SupplySide Global Preview",
+              "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+              "whatItContributes": "2026-09-21 的展前記把 Svetol 列在 Givaudan 攤位，和 OatWell、Glucevia 同一段。Glucevia 沒有收進這一天。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "supplier_site",
+              "publisher": "Givaudan Health & Nutrition",
+              "title": "Svetol Green Coffee Bean Extract",
+              "url": "https://healthnutritionhub.givaudan.com/ingredients/svetol",
+              "whatItContributes": "未烘焙、去咖啡因、咖啡因低於 2%、每日 400 毫克，以及頁上轉述的 50 人試驗數字。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "other",
+              "publisher": "綠茵生技",
+              "title": "法國綠咖啡萃取",
+              "url": "https://www.greenynbio.com/product/agent/plant/svetol/",
+              "whatItContributes": "網站把此頁放在代理進口原料。文案寫 Naturex、羅巴斯塔，以及 6 篇原廠實驗。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US9358264B2",
+              "url": "https://patents.google.com/patent/US9358264B2/en",
+              "whatItContributes": "受讓人、Coffea canephora、綠原酸規格，以及 Svetol 這個商品名。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "paper",
+              "publisher": "Phytothérapie / Springer",
+              "title": "Le Svetol, un extrait de café vert décaféiné",
+              "url": "https://link.springer.com/article/10.1007/s10298-006-0181-7",
+              "whatItContributes": "2006 年人體試驗摘要的人數、劑量與體重數字。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-09 打開綠茵生技的法國綠咖啡萃取頁，導覽列的原料分類是「代理進口原料」，網址路徑含 agent。頁上寫 Naturex 出品、羅巴斯塔綠咖啡豆、美國專利、6 篇原廠實驗，沒有寫總代理、獨家，也沒有寫 Givaudan。Givaudan 的 Svetol 產品頁這次沒有點名綠茵。盛美保健原料目錄的搜尋標題有 Svetol，同一天連到 shinemate.com.tw 被網站中斷，沒有打開全文，不把搜尋摘錄當成已核對的代理。這是綠茵網站自己的分類，不是原廠證實。查核日 2026-12-09。",
+            "supplierCountry": "法國（US9358264B2 的實施例寫 Svetol 由法國 Avignon 的 Naturex 供應。現行受讓人欄是 Givaudan France Naturals SAS）",
+            "supplierName": "Givaudan（Health & Nutrition 產品頁。專利現行受讓人寫 Givaudan France Naturals SAS；實施例與綠茵頁仍寫 Naturex）",
+            "taiwanPartyName": "綠茵生技（該公司網站把這一頁放在「代理進口原料」。文案寫 Naturex 出品，沒有寫獨家）"
+          },
+          "tfda": {
+            "evidenceNotes": "「Svetol」在原料與添加物都是 0 筆。綠咖啡萃取物有列名，學名含 Coffea canephora 與 Coffea arabica，部位是未烘焙乾燥種子。每日 400 毫克；只有咖啡因在 0.05% 以下才可以到 1500 毫克，並要標示十二歲以下孩童、孕婦、消化不良與重大疾病患者不宜食用。產品頁寫咖啡因低於 2%，所以對到的是 400 毫克那一檔。咖啡果肉粉末是另一筆。",
+            "lookupDate": "2026-12-09",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-09 連官方原料列表頁，TLS 在握手時出現 SSL_ERROR_SYSCALL，沒有打開詳細頁。列名與限量依查詢助手，頁面寫資料來自 TFDA 消費者專區詳細頁。助手時間戳先是 2026-12-08 06:21，稍後為 2026-12-09 06:18，更新歷程沒有綠咖啡的異動。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Svetol",
+                "matchedName": "",
+                "note": "綠咖啡關鍵字 1 筆：綠咖啡萃取物，項次 649。咖啡關鍵字另有咖啡葉、苦橙、咖啡果肉粉末。咖啡果肉粉末項次 400，學名只有 Coffea arabica，部位果實含果皮，備註空白，不是這支種子萃取。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Svetol",
+                "matchedName": "",
+                "note": "綠咖啡在添加物是 0 筆。咖啡關鍵字的添加物是焦糖色素與咖啡因，不是綠咖啡萃取物。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Svetol",
+                "matchedName": "",
+                "note": "更新歷程沒有 Svetol 或綠咖啡的異動。第一次頁首是 2026-12-08 06:21，稍後再開是 2026-12-09 06:18。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Nutraceuticals World 的 SupplySide 展前記看到 Nuherbs 點名 echinacea，再對到 NutraIngredients 的攤位預告、公司通稿與 nuherbs.com。同一則預告裡的牛蒡與纈草是未確認分類，沒有收。種與部位沒有寫在稿上，所以不指定是全株還是根。",
+            "scoutDate": "2026-12-09"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Nutraceuticals World 2026-09-29：Nuherbs 要在 SupplySide 介紹美國栽種的認證有機草本，其中點名 echinacea。稿上沒有寫功效、萃取比例或每日毫克。"
+            ],
+            "dosageNote": "平台上 Echinacea purpurea 全株的每日 900 毫克是那一筆的食用限量，不是這批粉末的供應商建議。種與部位還沒對上之前，不把 900 毫克當成這支的劑量。",
+            "suggestedDosage": "這次打開的新聞稿與 Nuherbs 頁沒有寫這批粉末的每日毫克。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "nuherbs-echinacea",
+          "images": [],
+          "literature": {
+            "note": "展前記沒有附這批粉末的論文。紫錐菊的一般文獻這次沒有拿來標成這支的證據。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "organic echinacea powder",
+            "commonZh": "紫錐菊粉末（有機，種與部位未寫明）",
+            "scientific": "新聞稿只寫 echinacea，沒有寫拉丁學名，也沒有寫根或全株。平台有兩筆：Echinacea purpurea 全株，以及 Echinacea angustifolia 的根。種與部位沒分開前，不把這批粉末算成其中一筆。",
+            "trade": "無獨立商品名。Nuherbs 在 SupplySide 預告的是認證有機紫錐菊粉末，稿上沒有另取萃取品牌名。"
+          },
+          "patent": {
+            "note": "2026-12-09 以 Nuherbs、echinacea、紫錐菊查公開專利標題，沒有打開把這批有機粉末寫成請求項的專利。沒有查完不能寫成無。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-09",
+              "channel": "exhibition",
+              "publisher": "Nutraceuticals World",
+              "title": "Nuherbs to Highlight New Sourcing Regions, Supply Chain Management, Product Development Services",
+              "url": "https://www.nutraceuticalsworld.com/live_from_shows/nuherbs-to-highlight-new-sourcing-regions-supply-chain-management-product-development-services/",
+              "whatItContributes": "2026-09-29：SupplySide 攤位 7301。新的認證有機草本點名 echinacea、burdock、valerian，預期在美國栽種。牛蒡與纈草沒有收進這一天。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "SupplySide Global 2026: What’s happening on the show floor",
+              "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+              "whatItContributes": "2026-10-14：同一攤位再次寫認證有機的 echinacea、burdock 與 valerian 粉末。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "supplier_site",
+              "publisher": "Nuherbs",
+              "title": "Nuherbs",
+              "url": "https://nuherbs.com/",
+              "whatItContributes": "公司地址在加州 San Leandro。這次打開的首頁沒有這批紫錐菊的規格。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "other",
+              "publisher": "The Shelton Group",
+              "title": "Nuherbs to Highlight New Sourcing Regions at SupplySide Global",
+              "url": "https://www.sheltongrouppr.com/press-releases/nuherbs-to-highlight-new-sourcing-regions-for-sustainable-botanical-offerings-supply-chain-management-and-product-development-services-at-supplyside-global",
+              "whatItContributes": "2026-09-28 的公司通稿：同一批美國有機草本，點名 echinacea，沒有寫學名與毫克。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-09 以 Nuherbs、echinacea、紫錐菊、紫錐花、有機紫錐菊粉末，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 nuherbs.com 與有機草本頁。公司頁的地址在加州，有機草本頁寫的是美國有機認證的中藥材線，沒有把這次預告的美國紫錐菊粉末寫成台灣代理品。沒有台灣產品頁點名 Nuherbs 的紫錐菊。發布前再以「Nuherbs 台灣」「紫錐菊 有機粉末 代理」複查，沒有新的代理頁。查核日 2026-12-09。",
+            "supplierCountry": "美國（公司頁寫加州 San Leandro，14722 Wicks Blvd.。稿上說新的一批預期在美國栽種，這次沒有寫是哪一州的農場）",
+            "supplierName": "Nuherbs",
+            "taiwanPartyName": "本次查無 Nuherbs 紫錐菊粉末的台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "「紫錐花」是 0 筆，「Echinacea」是 2 筆，都不是未確認分類。紫錐菊是 Echinacea purpurea 全株，每日 900 毫克，並要標示幼童、糖尿病與免疫相關疾病或用藥者應先諮詢醫療人員。狹葉紫錐菊根是另一筆，警語類似，這次沒有讀到每日毫克。新聞稿沒有寫是哪一種。添加物是 0 筆。",
+            "lookupDate": "2026-12-09",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-09 官方原料列表頁 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。兩筆紫錐菊內文依查詢助手，時間戳 2026-12-09 06:18。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Echinacea",
+                "matchedName": "紫錐菊；狹葉紫錐菊根",
+                "note": "紫錐菊是項次 273，學名 Echinacea purpurea，部位全株。狹葉紫錐菊根是項次 398，學名 Echinacea angustifolia DC.，部位根。紫錐花這個寫法是 0 筆。兩筆依據都是 108 年 10 月 18 日衛授食字第 1081302650 號。",
+                "restrictionNote": "紫錐菊每日食用限量 900 毫克，並應標示二歲以下幼童、糖尿病患者、免疫相關疾病或正在使用免疫相關藥物者，使用前須先諮詢醫療人員。狹葉紫錐菊根的標示文字相同，這次讀到的備註沒有每日毫克。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Echinacea",
+                "matchedName": "",
+                "note": "紫錐菊與紫錐花在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "紫錐菊",
+                "matchedName": "",
+                "note": "更新歷程沒有紫錐菊。頁首 2026-12-09 06:18。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-09 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-08",
       "example": false,
       "notes": "正式五筆。主管道：Keystone、Senactiv 為新聞；Cerenity、Eczefolia 為展覽；Citrose 為產業報導。未收未確認安全性項目：虎乳靈芝（TigerPro，Lignosus rhinocerotis，id 16437）。橙皮苷純化物（id 16545）與柚皮苷純化物（id 16551）不是 Citrose。Keystone 不是燕麥麩 β-葡聚醣，也不是活的 LP299V。Cerenity 不是 LAC-Living、Esflorin1 或 BPL1，原稿仍寫準備中。Eczefolia 不是吳茱萸。三七花葉的列名不是 Senactiv 的根。麥司克自述代理素材，並在目錄列出可力氧壯；原廠頁沒有點名，也沒有寫獨家。",
@@ -41259,6 +41946,156 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "news",
+        "notes": "2026 年 SupplySide 展前記把 Pharmachem 的 GPM 鋅再列出後，追到 2024-04-26 的 NutraIngredients 報導、Nutrients 論文與 US6864231B2。不是 Lipofer 的焦磷酸鐵，也不是 Magtein 的鎂鹽。卡爾迪克的鋅酵母沒有併進來。",
+        "scoutDate": "2026-12-09"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Jäger 等，Nutrients，2024：16 位成年人交叉試驗，GPM Soy-Free Zinc 220 毫克（含鋅 5%，元素鋅 11 毫克）對照氧化鋅。GPM 的增量曲線下面積高 40%（5840±2684 對 4183±1132 mcg/dL·480 分，p=0.02）。這是吸收試驗，不是缺鋅治療試驗。",
+          "Pharmachem 產品頁把同一篇寫成吸收較高、對胃較溫和。頁上沒有另寫每日建議毫克。"
+        ],
+        "dosageNote": "11 毫克是那一次試驗的元素鋅，不是供應商目錄上的日常劑量。平台鋅酵母與膠囊錠劑的鋅上限都是每日 30 毫克。一般食品裡的葡萄糖酸鋅另有 22.5 毫克寫法。",
+        "suggestedDosage": "2024 年試驗用的是一次 11 毫克元素鋅，來自 220 毫克、鋅含量 5% 的錠。賣方頁沒有另寫每日建議量。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "gpm-zinc",
+      "images": [],
+      "literature": {
+        "note": "人體資料是短時間的血中鋅吸收，不是疾病療效。",
+        "refs": [
+          {
+            "note": "隨機交叉，16 人，元素鋅 11 毫克。資助者寫 Ashland。登錄 ISRCTN67008850。",
+            "title": "Jäger 等，Glycoprotein Matrix Zinc Exhibits Improved Absorption，Nutrients 2024;16:1012",
+            "url": "https://www.mdpi.com/2072-6643/16/7/1012"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "glycoprotein-matrix fermented zinc",
+        "commonZh": "醣蛋白基質結合的發酵鋅",
+        "scientific": "不適用植物學名。成品是包在醣蛋白基質裡的鋅。2024 年論文寫發酵用 Saccharomyces cerevisiae，之後再加入益生菌；討論段寫乳桿菌與雙歧桿菌，乾燥後不存活。起始鋅源寫氧化鋅。US6864231B2 請求項寫的菌是 Saccharomyces cerevisiae、Lactobacillus acidophilus 與 Bacterium bifidus。不是卡爾迪克頁上的 CYPRESS／NutraFeast 鋅酵母。",
+        "trade": "GPM Fermented Zinc（Pharmachem 產品頁寫 GPM。2024 年試驗寫 GPM Soy-Free Zinc）"
+      },
+      "patent": {
+        "note": "2024 年論文的製程描述和請求項接近，但菌名用詞不完全相同：論文討論段寫乳桿菌與雙歧桿菌，請求項寫 acidophilus 與 bifidus。賣方資料寫製程有專利，沒有在那一頁重印專利號。",
+        "refs": [
+          {
+            "note": "2005-03-08 核准，受讓人 Pharmachem Laboratories, Inc.。請求項 1 是礦物加上酵母發酵，再加蛋白水解酶、Lactobacillus acidophilus 與 Bacterium bifidus。請求項 8 指明礦物可以是鋅。這次讀到的請求項沒有印 GPM 三個字。",
+            "title": "US6864231B2 Glycoprotein matrix compositions and methods related thereto",
+            "url": "https://patents.google.com/patent/US6864231B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-09",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "Glycoprotein matrix may boost zinc bioavailability by 40%",
+          "url": "https://www.nutraingredients.com/Article/2024/04/26/Glycoprotein-matrix-may-boost-zinc-bioavailability-by-40/",
+          "whatItContributes": "2024-04-26：16 人、11 毫克元素鋅、吸收高約 40%，以及當時供應商寫成 Ashland。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "SupplySide Global 2026: What’s happening on the show floor",
+          "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+          "whatItContributes": "2026-10-14：Pharmachem Innovations 攤位 4373，展出 GPM 發酵鋅、鎂與鐵。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "supplier_site",
+          "publisher": "Pharmachem Innovations",
+          "title": "GPM Fermented Nutrients",
+          "url": "https://pharmachem.com/gpm-fermented-nutrients/",
+          "whatItContributes": "現行商品名、酵母發酵基質，以及對 2024 年試驗的轉述。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US6864231B2",
+          "url": "https://patents.google.com/patent/US6864231B2/en",
+          "whatItContributes": "請求項裡的菌與鋅。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "paper",
+          "publisher": "Nutrients",
+          "title": "Glycoprotein Matrix Zinc Exhibits Improved Absorption",
+          "url": "https://www.mdpi.com/2072-6643/16/7/1012",
+          "whatItContributes": "試驗設計、11 毫克、40% 與菌種用詞。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "other",
+          "publisher": "台灣卡爾迪克",
+          "title": "CYPRESS 鋅酵母",
+          "url": "https://www.caldic.com.tw/raw/cypress-%E9%89%BB%E9%85%B5%E6%AF%8D/",
+          "whatItContributes": "用來核對同名鋅酵母。頁上是 NutraFeast，沒有寫 GPM。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-09 以 GPM、GPM Fermented Zinc、Pharmachem、Ashland、醣蛋白基質、發酵鋅、鋅酵母，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Pharmachem 的 GPM 頁、2024 年賣方資料與卡爾迪克的 CYPRESS 鋅酵母頁。卡爾迪克頁寫的是 NutraFeast High Zinc Yeast 10%，沒有寫 GPM 或 Pharmachem。Pharmachem 這次打開的頁沒有台灣經銷名單。發布前再以「Pharmachem 台灣」「GPM 鋅 代理」複查，沒有台灣產品頁點名 GPM。查核日 2026-12-09。",
+        "supplierCountry": "美國（賣方資料寫 Kearny, New Jersey。論文寫 Ashland, Kearny, NJ）",
+        "supplierName": "Pharmachem Innovations（2024 年論文與 NutraIngredients 寫資助者與當時供應商是 Ashland，地址同在紐澤西 Kearny）",
+        "taiwanPartyName": "本次查無 GPM 發酵鋅的台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "原料「鋅」對到鋅酵母，學名 Saccharomyces cerevisiae，鋅每日不得超過 30 毫克。添加物「鋅」有 18 筆鹽類，含氧化鋅、葡萄糖酸鋅與甘胺酸鋅；膠囊與錠劑的鋅總量每日不得高於 30 毫克。論文寫起始礦物是氧化鋅，再經酵母發酵，不是把氧化鋅直接當成品。商品名沒有列上，原料與添加物都命中。",
+        "lookupDate": "2026-12-09",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-09 官方原料列表頁 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。鋅酵母與鋅鹽的內文依查詢助手，時間戳 2026-12-09 06:18。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "鋅酵母",
+            "matchedName": "鋅酵母",
+            "note": "項次 944。外文名 Zinc yeast，學名 Saccharomyces cerevisiae，部位菌體。大分類是可供食品使用之原料。鋅這個字在原料是這 1 筆。GPM 這個商標是 0 筆。",
+            "restrictionNote": "鋅之每日最高攝食量不得超過30 mg。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "鋅",
+            "matchedName": "硫酸鋅、氯化鋅、葡萄糖酸鋅、氧化鋅、甘胺酸鋅等",
+            "note": "鋅酵母在添加物是 0 筆。葡萄糖酸鋅是項次 249，氧化鋅是項次 250，甘胺酸鋅是項次 483。沒有一筆的品名是 GPM 或醣蛋白基質。",
+            "restrictionNote": "膠囊狀、錠狀且標示每日食用量者，鋅總量不得高於 30 mg。葡萄糖酸鋅另有一般食品 22.5 mg、嬰兒食品 7.5 mg 的寫法。",
+            "resultCount": 18,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "鋅酵母",
+            "matchedName": "",
+            "note": "更新歷程沒有鋅酵母。頁首 2026-12-09 06:18。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
         "channel": "industry_report",
         "notes": "從 MicrobiomePost 的 2026 Vitafoods 報告進入 Martin Bauer Nutraceuticals 官網、2022 年先導試驗與法國 Pharmanager 頁，再打開大醫生技、大自然生技的百里香頁。小飛揚草與家畜胸腺沒有併成這支。EFLA633 與 THYMOX 是別的百里香商品。",
         "scoutDate": "2026-11-22"
@@ -50253,6 +51090,125 @@ window.INGREDIENT_CATALOG = {
     {
       "discovery": {
         "channel": "exhibition",
+        "notes": "從 Nutraceuticals World 的 SupplySide 展前記看到 Nuherbs 點名 echinacea，再對到 NutraIngredients 的攤位預告、公司通稿與 nuherbs.com。同一則預告裡的牛蒡與纈草是未確認分類，沒有收。種與部位沒有寫在稿上，所以不指定是全株還是根。",
+        "scoutDate": "2026-12-09"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Nutraceuticals World 2026-09-29：Nuherbs 要在 SupplySide 介紹美國栽種的認證有機草本，其中點名 echinacea。稿上沒有寫功效、萃取比例或每日毫克。"
+        ],
+        "dosageNote": "平台上 Echinacea purpurea 全株的每日 900 毫克是那一筆的食用限量，不是這批粉末的供應商建議。種與部位還沒對上之前，不把 900 毫克當成這支的劑量。",
+        "suggestedDosage": "這次打開的新聞稿與 Nuherbs 頁沒有寫這批粉末的每日毫克。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "nuherbs-echinacea",
+      "images": [],
+      "literature": {
+        "note": "展前記沒有附這批粉末的論文。紫錐菊的一般文獻這次沒有拿來標成這支的證據。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "organic echinacea powder",
+        "commonZh": "紫錐菊粉末（有機，種與部位未寫明）",
+        "scientific": "新聞稿只寫 echinacea，沒有寫拉丁學名，也沒有寫根或全株。平台有兩筆：Echinacea purpurea 全株，以及 Echinacea angustifolia 的根。種與部位沒分開前，不把這批粉末算成其中一筆。",
+        "trade": "無獨立商品名。Nuherbs 在 SupplySide 預告的是認證有機紫錐菊粉末，稿上沒有另取萃取品牌名。"
+      },
+      "patent": {
+        "note": "2026-12-09 以 Nuherbs、echinacea、紫錐菊查公開專利標題，沒有打開把這批有機粉末寫成請求項的專利。沒有查完不能寫成無。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-09",
+          "channel": "exhibition",
+          "publisher": "Nutraceuticals World",
+          "title": "Nuherbs to Highlight New Sourcing Regions, Supply Chain Management, Product Development Services",
+          "url": "https://www.nutraceuticalsworld.com/live_from_shows/nuherbs-to-highlight-new-sourcing-regions-supply-chain-management-product-development-services/",
+          "whatItContributes": "2026-09-29：SupplySide 攤位 7301。新的認證有機草本點名 echinacea、burdock、valerian，預期在美國栽種。牛蒡與纈草沒有收進這一天。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "SupplySide Global 2026: What’s happening on the show floor",
+          "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+          "whatItContributes": "2026-10-14：同一攤位再次寫認證有機的 echinacea、burdock 與 valerian 粉末。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "supplier_site",
+          "publisher": "Nuherbs",
+          "title": "Nuherbs",
+          "url": "https://nuherbs.com/",
+          "whatItContributes": "公司地址在加州 San Leandro。這次打開的首頁沒有這批紫錐菊的規格。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "other",
+          "publisher": "The Shelton Group",
+          "title": "Nuherbs to Highlight New Sourcing Regions at SupplySide Global",
+          "url": "https://www.sheltongrouppr.com/press-releases/nuherbs-to-highlight-new-sourcing-regions-for-sustainable-botanical-offerings-supply-chain-management-and-product-development-services-at-supplyside-global",
+          "whatItContributes": "2026-09-28 的公司通稿：同一批美國有機草本，點名 echinacea，沒有寫學名與毫克。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-09 以 Nuherbs、echinacea、紫錐菊、紫錐花、有機紫錐菊粉末，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 nuherbs.com 與有機草本頁。公司頁的地址在加州，有機草本頁寫的是美國有機認證的中藥材線，沒有把這次預告的美國紫錐菊粉末寫成台灣代理品。沒有台灣產品頁點名 Nuherbs 的紫錐菊。發布前再以「Nuherbs 台灣」「紫錐菊 有機粉末 代理」複查，沒有新的代理頁。查核日 2026-12-09。",
+        "supplierCountry": "美國（公司頁寫加州 San Leandro，14722 Wicks Blvd.。稿上說新的一批預期在美國栽種，這次沒有寫是哪一州的農場）",
+        "supplierName": "Nuherbs",
+        "taiwanPartyName": "本次查無 Nuherbs 紫錐菊粉末的台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "「紫錐花」是 0 筆，「Echinacea」是 2 筆，都不是未確認分類。紫錐菊是 Echinacea purpurea 全株，每日 900 毫克，並要標示幼童、糖尿病與免疫相關疾病或用藥者應先諮詢醫療人員。狹葉紫錐菊根是另一筆，警語類似，這次沒有讀到每日毫克。新聞稿沒有寫是哪一種。添加物是 0 筆。",
+        "lookupDate": "2026-12-09",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-09 官方原料列表頁 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。兩筆紫錐菊內文依查詢助手，時間戳 2026-12-09 06:18。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Echinacea",
+            "matchedName": "紫錐菊；狹葉紫錐菊根",
+            "note": "紫錐菊是項次 273，學名 Echinacea purpurea，部位全株。狹葉紫錐菊根是項次 398，學名 Echinacea angustifolia DC.，部位根。紫錐花這個寫法是 0 筆。兩筆依據都是 108 年 10 月 18 日衛授食字第 1081302650 號。",
+            "restrictionNote": "紫錐菊每日食用限量 900 毫克，並應標示二歲以下幼童、糖尿病患者、免疫相關疾病或正在使用免疫相關藥物者，使用前須先諮詢醫療人員。狹葉紫錐菊根的標示文字相同，這次讀到的備註沒有每日毫克。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Echinacea",
+            "matchedName": "",
+            "note": "紫錐菊與紫錐花在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "紫錐菊",
+            "matchedName": "",
+            "note": "更新歷程沒有紫錐菊。頁首 2026-12-09 06:18。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
         "notes": "從 Nutraceuticals World 2025-10-16 的 SupplySide 預告進到 2025-08-06 認證稿、Nuherbs 商品頁與 FairWild 頁，再對勝昌與順天堂的許可證。華中五味子列在同一筆平台資料，但 FairWild 寫的是北五味子。藥典的 1.5–7.5 g 沒有寫成食品建議。",
         "scoutDate": "2026-12-06"
       },
@@ -54589,6 +55545,139 @@ window.INGREDIENT_CATALOG = {
     {
       "discovery": {
         "channel": "exhibition",
+        "notes": "從 2026-10-26 的 SupplySide 展前記追到 Probi 的 Vitafoods 新聞稿、Nutritional Outlook，以及 1995 年菌株專利。不是已收錄的 LP299V，也不是 UREX 的 GR-1。",
+        "scoutDate": "2026-12-09"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Probi 2026-05-05 新聞稿：熱處理後的 Lacticaseibacillus rhamnosus 271 仍有活性，體外試驗寫會提高 IL-10，並寫腸道屏障。最低有效每日劑量寫 10 億 TFU。同一則稿把菌株編號寫成 DSM 6594，另一句寫成 DMS 6594。",
+          "Nutraceutical Business Review 2026-10-26：標題寫 Rham271h 有新的臨床發現，內文寫的是體外免疫指標與腸道屏障，每日 10 億 TFU。標題和內文不一致，都留下。這次沒有讀到以熱處理 Rham271h 為干預的人體論文。"
+        ],
+        "dosageNote": "TFU 是新聞稿寫的總螢光單位，不是活菌 CFU。這個數字是供應商建議。平台乳酸菌那一筆沒有寫每日菌數上限。",
+        "suggestedDosage": "Probi 新聞稿與 Nutraceutical Business Review 都寫每日 10 億 TFU。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "rham271h",
+      "images": [
+        {
+          "caption": "Probi 2026-05-05 新聞稿頁首圖，是一碗優格與莓果，不是菌粉包裝。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.probi.com/media/evhf1xdu/probi-enters-the-fast-growing-postbiotic-market-with-rham271h-launch-at-vitafoods-europe.png"
+        }
+      ],
+      "literature": {
+        "note": "2026-12-09 沒有讀到以熱處理 Rham271h 為干預的人體論文。公司頁寫的是體外 IL-10。2021 年 Pediatric Research 的嬰兒試驗用的是活的 L. rhamnosus 271 加上 L. plantarum HEAL9，不是這支後生元，所以不放進這張卡的臨床證據。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "heat-inactivated Lacticaseibacillus rhamnosus 271",
+        "commonZh": "熱處理鼠李糖乳桿菌 271（後生元）",
+        "scientific": "Lacticaseibacillus rhamnosus 271，寄存編號 DSM 6594。新聞稿有一處寫成 DMS 6594。US5474932 把同一編號寫成 Lactobacillus casei ssp. rhamnosus 271。活菌規格與熱處理後生元是兩種型態。不是植物乳植桿菌 299v（DSM 9843）。專利裡另一株植物乳植桿菌 299 的編號是 DSM 6595，也不是 299v。",
+        "trade": "Rham271h（Probi 的商品名。稿上亦寫 Rham 271h、Rham271h）"
+      },
+      "patent": {
+        "note": "專利保護的是會在腸道定殖的活菌培養。熱處理後生元不再定殖，不能把請求項直接當成 Rham271h 的製程專利。",
+        "refs": [
+          {
+            "note": "1995-12-12 核准，受讓人 Probi AB。請求項 3 是 Lactobacillus ssp. rhamnosus 271 DSM 6594 的生物純培養。這次讀到的請求項沒有寫 Rham271h，也沒有寫熱處理。菌株是 1991-07-02 寄存。",
+            "title": "US5474932 Intestine colonizing strains of lactobacilli",
+            "url": "https://patents.google.com/patent/US5474932/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-09",
+          "channel": "exhibition",
+          "publisher": "Nutraceutical Business Review",
+          "title": "Probi and Symrise spotlight new clinical evidence at SupplySide Global",
+          "url": "https://nutraceuticalbusinessreview.com/probi-and-symrise-spotlight-new-clinical-evidence-at",
+          "whatItContributes": "2026-10-26：SupplySide Global 攤位 2364。標題寫臨床發現，內文寫體外 IL-10 與每日 10 億 TFU。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "supplier_site",
+          "publisher": "Probi",
+          "title": "Probi enters the fast-growing postbiotic market with Rham271h launch at Vitafoods Europe",
+          "url": "https://www.probi.com/press-releases/2026/probi-enters-the-fast-growing-postbiotic-market-with-rham271h-launch-at-vitafoods-europe/",
+          "whatItContributes": "2026-05-05：Vitafoods 攤位 3A88、DSM／DMS 兩種寫法、10 億 TFU、瑞典與新加坡地址。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "industry_report",
+          "publisher": "Nutritional Outlook",
+          "title": "Symrise and Probi Highlight Biotic and Botanical Innovations",
+          "url": "https://www.nutritionaloutlook.com/view/symrise-probi-biotic-botanical-expansion-vascular-postbiotic",
+          "whatItContributes": "2026-05-21：把 Rham271h 寫成 Vitafoods 推出的熱處理後生元，證據是體外。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US5474932",
+          "url": "https://patents.google.com/patent/US5474932/en",
+          "whatItContributes": "活菌 DSM 6594 的請求項與 Probi AB。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-09 以 Rham271h、Rham271、Rham 271、Probi、普諾碧、鼠李糖乳桿菌 271，搭配台灣、臺灣、Taiwan、代理、總代理、經銷檢索，並打開 probi.com 的後生元頁、probi.com.tw、關於我們頁，以及 probi.com/zh。com.tw 與中文頁列出的地址是瑞典、新加坡與美國。中文站的中國區銷售聯絡在中國，不是台灣公司。沒有台灣產品頁點名 Rham271h。發布前再以「普諾碧 總代理 台灣」複查，仍是原廠站。查核日 2026-12-09。",
+        "supplierCountry": "瑞典（總部頁寫隆德 Ideongatan 1A。亞太聯絡點在新加坡，不是台灣公司）",
+        "supplierName": "Probi（Symrise 集團。新聞稿這樣寫）",
+        "taiwanPartyName": "本次查無 Rham271h 的台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "「Rham271h」與「鼠李糖乳桿菌」在原料和添加物都是 0 筆。Lactobacillus rhamnosus 對到乳酸菌兩筆，學名含 Lacticaseibacillus rhamnosus，部位菌體，備註是可供為食品原料或食品加工使用。列名沒有寫這支商品名，也沒有寫熱處理。添加物是 0 筆。",
+        "lookupDate": "2026-12-09",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-09 官方原料列表頁在 TLS 握手時出現 SSL_ERROR_SYSCALL。列名依查詢助手，時間戳 2026-12-09 06:18；前一次讀到的乳酸菌內文是 2026-12-08 06:21 那一版，更新歷程沒有這支的異動。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Rham271h",
+            "matchedName": "",
+            "note": "鼠李糖乳桿菌是 0 筆。Lactobacillus rhamnosus 是 2 筆，都叫乳酸菌：項次 927 的學名含 Lactobacillus rhamnosus、Lactobacillus casei subsp. Rhamnosus、Lacticaseibacillus rhamnosus；項次 940 只寫 Lactobacillus rhamnosus。兩筆備註都是可供為食品原料或食品加工使用。Lacticaseibacillus 另會命中乾酪乳桿菌那一筆，不是這支。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Rham271h",
+            "matchedName": "",
+            "note": "Lactobacillus rhamnosus 與鼠李糖乳桿菌在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Rham271h",
+            "matchedName": "",
+            "note": "更新歷程沒有 Rham271h。頁首先是 2026-12-08 06:21，稍後為 2026-12-09 06:18。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
         "notes": "從 Vitafoods Europe 2026 Nektium 展前新聞稿進入，以 Nutraceuticals World 展會報導交叉，再對 Nektium 規格頁與 PubMed。台灣關聯以「Rhodiolife／紅景天／Rhodiola rosea／Nektium」搭配台灣、代理、經銷、distributor 交叉搜尋，打開漢馨與韋鎮產品頁及 Nektium 經銷新聞。TFDA 對紅景天根。",
         "scoutDate": "2026-11-11"
       },
@@ -54769,6 +55858,127 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 Nutritional Outlook 的 Expo West 訪談追到 Specnova 產品頁、SupplySide Supplement Journal，以及 2026 年 10 月的攤位預告。成分三處不一致，沒有併成一種配方。不是 Sepibright 的草莓葉，也不是 ElderCraft 的接骨木果實。",
+        "scoutDate": "2026-12-09"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Specnova 產品頁：每日 500 毫克，並寫相對安慰劑，皺紋面積、數量、周長與體積下降，掉髮在 8 週減少 25.3%、12 週減少 31.1%。這是公司頁的數字，這次沒有打開那篇論文。",
+          "Nutritional Outlook 2026-03-25 的訪談把配方寫成紅醋栗、黑醋栗、生物素與草莓萃取，並說公司認為有作用的是生物鹼而不是多酚。產品頁則寫多酚。兩處不一致。",
+          "SupplySide Supplement Journal 2026-03-13 另寫草莓與接骨木粉末。產品頁沒有寫接骨木。"
+        ],
+        "dosageNote": "500 毫克是供應商頁寫的複方每日量，不是黑醋栗或紅醋栗的法規上限。這兩筆果實的備註是空白。生物素添加物寫的是視需要適量。",
+        "suggestedDosage": "Specnova 產品頁寫每日 500 毫克。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "ribobeauty",
+      "images": [],
+      "literature": {
+        "note": "公司頁與訪談都說有人體試驗。SupplySide Supplement Journal 寫試驗正要送審。這次沒有讀到期刊論文，所以不把公司頁的皺紋與掉髮百分比標成臨床證據。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "redcurrant and blackcurrant extracts with biotin",
+        "commonZh": "紅醋栗與黑醋栗萃取複方（含生物素）",
+        "scientific": "產品頁寫歐洲紅醋栗與黑醋栗的多酚，再加上生物素。紅醋栗是 Ribes rubrum，黑醋栗是 Ribes nigrum。訪談另寫草莓萃取，SupplySide Supplement Journal 另寫草莓與接骨木粉末。三處成分用詞不同，都留下。草莓萃取不是已收錄的草莓葉。接骨木沒有被產品頁寫成這支的成分。",
+        "trade": "RiboBeauty（Specnova 的商品名）"
+      },
+      "patent": {
+        "note": "2026-12-09 以 RiboBeauty、Specnova、黑醋栗與生物素查公開專利標題，沒有打開寫有這個商品名的專利。沒有查完不能寫成無。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-09",
+          "channel": "industry_report",
+          "publisher": "Nutritional Outlook",
+          "title": "RiboBeauty Debuts as Plant-Based Alternative in the Beauty-From-Within Market",
+          "url": "https://www.nutritionaloutlook.com/view/ribobeauty-debuts-plant-based-alternative-beauty-from-within-",
+          "whatItContributes": "2026-03-25：Expo West 訪談。每日 500 毫克，以及紅醋栗、黑醋栗、生物素、草莓萃取的說法。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "exhibition",
+          "publisher": "SupplySide Supplement Journal",
+          "title": "Trending supplement ingredients at Expo West 2026",
+          "url": "https://www.supplysidesj.com/market-trends-analysis/ingredient-trendspotting-top-insights-from-natural-products-expo-west",
+          "whatItContributes": "2026-03-13：把成分寫成紅醋栗、黑醋栗、生物素、草莓與接骨木粉末，並寫試驗正要送審。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "supplier_site",
+          "publisher": "Specnova",
+          "title": "RiboBeauty",
+          "url": "https://specnova.com/ribobeauty/",
+          "whatItContributes": "每日 500 毫克、紅醋栗與黑醋栗多酚加生物素、公司頁上的皺紋與掉髮百分比、維吉尼亞地址。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "SupplySide Global 2026: What’s happening on the show floor",
+          "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+          "whatItContributes": "2026-10-14：Specnova 攤位 5040 展出 RiboBeauty。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-09 以 RiboBeauty、Specnova、紅醋栗、黑醋栗、黑加侖、生物素，搭配台灣、臺灣、Taiwan、代理、總代理、經銷檢索，並打開 Specnova 產品頁、百康的 Oxi-fend 黑醋栗頁、美生機的黑醋栗萃取頁、綠茵的代理原料列表。這三頁是其他黑醋栗原料，沒有寫 RiboBeauty 或 Specnova。Specnova 產品頁沒有台灣經銷名單。發布前再以「RiboBeauty 台灣」「Specnova 代理」複查，沒有新的台灣產品頁。查核日 2026-12-09。",
+        "supplierCountry": "美國（產品頁地址是維吉尼亞 Tysons Corner，8609 Westwood Center Dr.）",
+        "supplierName": "Specnova",
+        "taiwanPartyName": "本次查無 RiboBeauty 的台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "「RiboBeauty」是 0 筆。黑醋栗果實與紅醋栗果實有列名，備註空白；黑醋栗葉那筆寫果實可作一般食品原料。生物素在添加物，可於各類食品視需要適量使用，原料分頁是 0 筆。草莓關鍵字沒有一般栽培草莓果實，命中的是野草莓果實與草莓種子萃取物。原料與添加物都命中。",
+        "lookupDate": "2026-12-09",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-09 官方原料列表頁 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。果實與生物素內文依查詢助手，時間戳 2026-12-09 06:18。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "黑醋栗",
+            "matchedName": "黑醋栗；黑醋栗葉",
+            "note": "果實是項次 353，學名 Ribes nigrum L.。葉是項次 143。紅醋栗是項次 535，學名 Ribes rubrum，部位果實，備註空白。RiboBeauty、Specnova 是 0 筆。草莓 3 筆：野草莓果實項次 484（Fragaria vesca）、奇異果種子萃取物項次 730、草莓種子萃取物項次 731。沒有讀到栽培草莓果實的單獨列名。",
+            "restrictionNote": "果實那筆備註空白。葉那筆寫果實得供為一般食品原料。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "生物素",
+            "matchedName": "生物素",
+            "note": "項次 239，英文名 Biotin，類別是營養添加劑。生物素在原料分頁是 0 筆。黑醋栗與紅醋栗在添加物是 0 筆。",
+            "restrictionNote": "本品可於各類食品中視實際需要適量使用。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "黑醋栗",
+            "matchedName": "",
+            "note": "更新歷程沒有黑醋栗、紅醋栗或 RiboBeauty。頁首 2026-12-09 06:18。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
       }
     },
     {
@@ -57041,6 +58251,156 @@ window.INGREDIENT_CATALOG = {
             "keyword": "磷蝦",
             "matchedName": "",
             "note": "助手更新歷程（11/01–11/08）沒有異動。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 WholeFoods 的 SupplySide Global 2026 展前記看到 Givaudan 攤位點名 Svetol，再對到產品頁、美國專利、2006 年摘要與綠茵的代理進口原料頁。不是已收錄的 CognatiQ 咖啡果肉。同一則展前記裡的 Glucevia 沒有收。",
+        "scoutDate": "2026-12-09"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Givaudan 產品頁：未烘焙、去咖啡因的綠咖啡豆萃取，咖啡因低於 2%，建議每日 400 毫克，並寫體重管理與加拿大兩項健康聲稱。頁上把一項 50 人、60 日的試驗寫成體重 4.97 公斤（5.7%）對照 2.45 公斤（2.9%），BMI 下降 1.9 對 0.9。",
+          "Dellalibera 等，Phytothérapie，2006：摘要寫 50 位 BMI 大於 25 的人，Svetol 組 30 人、對照 20 人，每日兩顆、隨兩餐，60 日並搭配輕度低熱量飲食。Svetol 組體重減少 4.97±0.32 公斤（5.7%），肌肉量／脂肪量比增加 4.1±0.7% 對照 1.6±0.6%。摘要沒有寫安慰劑組的 2.45 公斤。",
+          "綠茵產品頁把原廠實驗寫成 6 篇。Givaudan 頁把體重管理的臨床寫成 3 篇。兩處篇數不同，都留下。"
+        ],
+        "dosageNote": "400 毫克同時是供應商頁的建議與 TFDA 在咖啡因未低於 0.05% 時的每日上限。專利寫到約 1,000 毫克，高過這次讀到的 400 毫克上限。咖啡因低於 2% 不是 0.05% 那一檔。",
+        "suggestedDosage": "Givaudan 產品頁與 US9358264B2 的較佳例都寫每日約 400 毫克。專利另寫約 200 到 1,000 毫克。2006 年試驗是每次 200 毫克、每日兩次。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "svetol",
+      "images": [
+        {
+          "caption": "Givaudan Svetol 產品頁的主圖，是枝上的綠色咖啡果實，不是萃取粉末的包裝。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://cdn.prod.website-files.com/650c62b48f3a81f4bf41b59f/6941507c0f27bc117ef2ec8f_PaSbYtT4ZBIsV3eVtt4ZnXZKQhvt4sR6Tz2gNd_Am18.jpeg"
+        }
+      ],
+      "literature": {
+        "note": "這一筆是人體試驗摘要。Givaudan 頁另寫體外機制，那些論文這次沒有另開。",
+        "refs": [
+          {
+            "note": "2026-12-09 讀到的是摘要，不是全文。50 人、Svetol 30 人對照 20 人、60 日、體重與肌肉量／脂肪量比的數字如上。BMI 的 1.9 對 0.9 只出現在 Givaudan 頁；專利轉述寫治療組 BMI 約減少 1.7 kg/m²。三處沒有併成一個 BMI。",
+            "title": "Dellalibera 等，Le Svetol, un extrait de café vert décaféiné，Phytothérapie，2006",
+            "url": "https://link.springer.com/article/10.1007/s10298-006-0181-7"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "decaffeinated green coffee bean extract",
+        "commonZh": "綠咖啡豆萃取物（未烘焙、去咖啡因規格）",
+        "scientific": "專利實施例寫未烘焙、去咖啡因的 Coffea canephora 萃取。平台綠咖啡萃取物同時列 Coffea canephora（Coffea robusta）與 Coffea arabica，部位是種子。不是已收錄的咖啡果肉粉末，也不是咖啡葉。",
+        "trade": "Svetol（Givaudan Health & Nutrition 產品頁的商品名。專利與綠茵頁寫 Svetol、Naturex）"
+      },
+      "patent": {
+        "note": "核准專利的實施例有寫商品名 Svetol。放棄申請案的 5-CQA 門檻和後來的實施例相反，沒有併成一個數字。",
+        "refs": [
+          {
+            "note": "原申請人 Naturex SA。2026-12-09 讀到的現行受讓人是 Givaudan France Naturals SAS。實施例把 Svetol 寫成 Coffea canephora 的未烘焙去咖啡因萃取，總綠原酸大於 45%、5-CQA 大於 10%。較早的 US20100112098A1 是放棄的申請，摘要反而把較佳的 5-CQA 寫成約低於 10%。兩處都留下。",
+            "title": "US9358264B2 Effects of a decaffeinated green coffee extract on body weight control by regulation of glucose metabolism",
+            "url": "https://patents.google.com/patent/US9358264B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-09",
+          "channel": "exhibition",
+          "publisher": "WholeFoods Magazine",
+          "title": "2026 SupplySide Global Preview",
+          "url": "https://www.wholefoodsmagazine.com/articles/18117-2026-supplyside-global-preview",
+          "whatItContributes": "2026-09-21 的展前記把 Svetol 列在 Givaudan 攤位，和 OatWell、Glucevia 同一段。Glucevia 沒有收進這一天。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "supplier_site",
+          "publisher": "Givaudan Health & Nutrition",
+          "title": "Svetol Green Coffee Bean Extract",
+          "url": "https://healthnutritionhub.givaudan.com/ingredients/svetol",
+          "whatItContributes": "未烘焙、去咖啡因、咖啡因低於 2%、每日 400 毫克，以及頁上轉述的 50 人試驗數字。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "other",
+          "publisher": "綠茵生技",
+          "title": "法國綠咖啡萃取",
+          "url": "https://www.greenynbio.com/product/agent/plant/svetol/",
+          "whatItContributes": "網站把此頁放在代理進口原料。文案寫 Naturex、羅巴斯塔，以及 6 篇原廠實驗。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US9358264B2",
+          "url": "https://patents.google.com/patent/US9358264B2/en",
+          "whatItContributes": "受讓人、Coffea canephora、綠原酸規格，以及 Svetol 這個商品名。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "paper",
+          "publisher": "Phytothérapie / Springer",
+          "title": "Le Svetol, un extrait de café vert décaféiné",
+          "url": "https://link.springer.com/article/10.1007/s10298-006-0181-7",
+          "whatItContributes": "2006 年人體試驗摘要的人數、劑量與體重數字。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-09 打開綠茵生技的法國綠咖啡萃取頁，導覽列的原料分類是「代理進口原料」，網址路徑含 agent。頁上寫 Naturex 出品、羅巴斯塔綠咖啡豆、美國專利、6 篇原廠實驗，沒有寫總代理、獨家，也沒有寫 Givaudan。Givaudan 的 Svetol 產品頁這次沒有點名綠茵。盛美保健原料目錄的搜尋標題有 Svetol，同一天連到 shinemate.com.tw 被網站中斷，沒有打開全文，不把搜尋摘錄當成已核對的代理。這是綠茵網站自己的分類，不是原廠證實。查核日 2026-12-09。",
+        "supplierCountry": "法國（US9358264B2 的實施例寫 Svetol 由法國 Avignon 的 Naturex 供應。現行受讓人欄是 Givaudan France Naturals SAS）",
+        "supplierName": "Givaudan（Health & Nutrition 產品頁。專利現行受讓人寫 Givaudan France Naturals SAS；實施例與綠茵頁仍寫 Naturex）",
+        "taiwanPartyName": "綠茵生技（該公司網站把這一頁放在「代理進口原料」。文案寫 Naturex 出品，沒有寫獨家）"
+      },
+      "tfda": {
+        "evidenceNotes": "「Svetol」在原料與添加物都是 0 筆。綠咖啡萃取物有列名，學名含 Coffea canephora 與 Coffea arabica，部位是未烘焙乾燥種子。每日 400 毫克；只有咖啡因在 0.05% 以下才可以到 1500 毫克，並要標示十二歲以下孩童、孕婦、消化不良與重大疾病患者不宜食用。產品頁寫咖啡因低於 2%，所以對到的是 400 毫克那一檔。咖啡果肉粉末是另一筆。",
+        "lookupDate": "2026-12-09",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-09 連官方原料列表頁，TLS 在握手時出現 SSL_ERROR_SYSCALL，沒有打開詳細頁。列名與限量依查詢助手，頁面寫資料來自 TFDA 消費者專區詳細頁。助手時間戳先是 2026-12-08 06:21，稍後為 2026-12-09 06:18，更新歷程沒有綠咖啡的異動。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Svetol",
+            "matchedName": "",
+            "note": "綠咖啡關鍵字 1 筆：綠咖啡萃取物，項次 649。咖啡關鍵字另有咖啡葉、苦橙、咖啡果肉粉末。咖啡果肉粉末項次 400，學名只有 Coffea arabica，部位果實含果皮，備註空白，不是這支種子萃取。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Svetol",
+            "matchedName": "",
+            "note": "綠咖啡在添加物是 0 筆。咖啡關鍵字的添加物是焦糖色素與咖啡因，不是綠咖啡萃取物。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Svetol",
+            "matchedName": "",
+            "note": "更新歷程沒有 Svetol 或綠咖啡的異動。第一次頁首是 2026-12-08 06:21，稍後再開是 2026-12-09 06:18。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",

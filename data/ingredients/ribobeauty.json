@@ -1,0 +1,121 @@
+{
+  "id": "ribobeauty",
+  "example": false,
+  "names": {
+    "commonZh": "紅醋栗與黑醋栗萃取複方（含生物素）",
+    "commonEn": "redcurrant and blackcurrant extracts with biotin",
+    "trade": "RiboBeauty（Specnova 的商品名）",
+    "scientific": "產品頁寫歐洲紅醋栗與黑醋栗的多酚，再加上生物素。紅醋栗是 Ribes rubrum，黑醋栗是 Ribes nigrum。訪談另寫草莓萃取，SupplySide Supplement Journal 另寫草莓與接骨木粉末。三處成分用詞不同，都留下。草莓萃取不是已收錄的草莓葉。接骨木沒有被產品頁寫成這支的成分。"
+  },
+  "supply": {
+    "supplierName": "Specnova",
+    "supplierCountry": "美國（產品頁地址是維吉尼亞 Tysons Corner，8609 Westwood Center Dr.）",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 RiboBeauty 的台灣關聯廠商",
+    "relationshipNote": "2026-12-09 以 RiboBeauty、Specnova、紅醋栗、黑醋栗、黑加侖、生物素，搭配台灣、臺灣、Taiwan、代理、總代理、經銷檢索，並打開 Specnova 產品頁、百康的 Oxi-fend 黑醋栗頁、美生機的黑醋栗萃取頁、綠茵的代理原料列表。這三頁是其他黑醋栗原料，沒有寫 RiboBeauty 或 Specnova。Specnova 產品頁沒有台灣經銷名單。發布前再以「RiboBeauty 台灣」「Specnova 代理」複查，沒有新的台灣產品頁。查核日 2026-12-09。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "「RiboBeauty」是 0 筆。黑醋栗果實與紅醋栗果實有列名，備註空白；黑醋栗葉那筆寫果實可作一般食品原料。生物素在添加物，可於各類食品視需要適量使用，原料分頁是 0 筆。草莓關鍵字沒有一般栽培草莓果實，命中的是野草莓果實與草莓種子萃取物。原料與添加物都命中。",
+    "lookupDate": "2026-12-09",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "黑醋栗",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "黑醋栗；黑醋栗葉",
+        "restrictionNote": "果實那筆備註空白。葉那筆寫果實得供為一般食品原料。",
+        "unconfirmedSafety": false,
+        "note": "果實是項次 353，學名 Ribes nigrum L.。葉是項次 143。紅醋栗是項次 535，學名 Ribes rubrum，部位果實，備註空白。RiboBeauty、Specnova 是 0 筆。草莓 3 筆：野草莓果實項次 484（Fragaria vesca）、奇異果種子萃取物項次 730、草莓種子萃取物項次 731。沒有讀到栽培草莓果實的單獨列名。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "生物素",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "生物素",
+        "restrictionNote": "本品可於各類食品中視實際需要適量使用。",
+        "unconfirmedSafety": false,
+        "note": "項次 239，英文名 Biotin，類別是營養添加劑。生物素在原料分頁是 0 筆。黑醋栗與紅醋栗在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "黑醋栗",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有黑醋栗、紅醋栗或 RiboBeauty。頁首 2026-12-09 06:18。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-09 官方原料列表頁 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。果實與生物素內文依查詢助手，時間戳 2026-12-09 06:18。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Specnova 產品頁：每日 500 毫克，並寫相對安慰劑，皺紋面積、數量、周長與體積下降，掉髮在 8 週減少 25.3%、12 週減少 31.1%。這是公司頁的數字，這次沒有打開那篇論文。",
+      "Nutritional Outlook 2026-03-25 的訪談把配方寫成紅醋栗、黑醋栗、生物素與草莓萃取，並說公司認為有作用的是生物鹼而不是多酚。產品頁則寫多酚。兩處不一致。",
+      "SupplySide Supplement Journal 2026-03-13 另寫草莓與接骨木粉末。產品頁沒有寫接骨木。"
+    ],
+    "suggestedDosage": "Specnova 產品頁寫每日 500 毫克。",
+    "dosageNote": "500 毫克是供應商頁寫的複方每日量，不是黑醋栗或紅醋栗的法規上限。這兩筆果實的備註是空白。生物素添加物寫的是視需要適量。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-09 以 RiboBeauty、Specnova、黑醋栗與生物素查公開專利標題，沒有打開寫有這個商品名的專利。沒有查完不能寫成無。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "公司頁與訪談都說有人體試驗。SupplySide Supplement Journal 寫試驗正要送審。這次沒有讀到期刊論文，所以不把公司頁的皺紋與掉髮百分比標成臨床證據。"
+  },
+  "evidenceLevels": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "RiboBeauty Debuts as Plant-Based Alternative in the Beauty-From-Within Market",
+      "url": "https://www.nutritionaloutlook.com/view/ribobeauty-debuts-plant-based-alternative-beauty-from-within-",
+      "publisher": "Nutritional Outlook",
+      "channel": "industry_report",
+      "accessed": "2026-12-09",
+      "whatItContributes": "2026-03-25：Expo West 訪談。每日 500 毫克，以及紅醋栗、黑醋栗、生物素、草莓萃取的說法。"
+    },
+    {
+      "title": "Trending supplement ingredients at Expo West 2026",
+      "url": "https://www.supplysidesj.com/market-trends-analysis/ingredient-trendspotting-top-insights-from-natural-products-expo-west",
+      "publisher": "SupplySide Supplement Journal",
+      "channel": "exhibition",
+      "accessed": "2026-12-09",
+      "whatItContributes": "2026-03-13：把成分寫成紅醋栗、黑醋栗、生物素、草莓與接骨木粉末，並寫試驗正要送審。"
+    },
+    {
+      "title": "RiboBeauty",
+      "url": "https://specnova.com/ribobeauty/",
+      "publisher": "Specnova",
+      "channel": "supplier_site",
+      "accessed": "2026-12-09",
+      "whatItContributes": "每日 500 毫克、紅醋栗與黑醋栗多酚加生物素、公司頁上的皺紋與掉髮百分比、維吉尼亞地址。"
+    },
+    {
+      "title": "SupplySide Global 2026: What’s happening on the show floor",
+      "url": "https://www.nutraingredients.com/Article/2026/10/14/supplyside-global-2026-whats-happening-on-the-show-floor/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-12-09",
+      "whatItContributes": "2026-10-14：Specnova 攤位 5040 展出 RiboBeauty。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-09",
+    "notes": "從 Nutritional Outlook 的 Expo West 訪談追到 Specnova 產品頁、SupplySide Supplement Journal，以及 2026 年 10 月的攤位預告。成分三處不一致，沒有併成一種配方。不是 Sepibright 的草莓葉，也不是 ElderCraft 的接骨木果實。"
+  }
+}

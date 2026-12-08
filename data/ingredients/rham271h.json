@@ -1,0 +1,133 @@
+{
+  "id": "rham271h",
+  "example": false,
+  "names": {
+    "commonZh": "熱處理鼠李糖乳桿菌 271（後生元）",
+    "commonEn": "heat-inactivated Lacticaseibacillus rhamnosus 271",
+    "trade": "Rham271h（Probi 的商品名。稿上亦寫 Rham 271h、Rham271h）",
+    "scientific": "Lacticaseibacillus rhamnosus 271，寄存編號 DSM 6594。新聞稿有一處寫成 DMS 6594。US5474932 把同一編號寫成 Lactobacillus casei ssp. rhamnosus 271。活菌規格與熱處理後生元是兩種型態。不是植物乳植桿菌 299v（DSM 9843）。專利裡另一株植物乳植桿菌 299 的編號是 DSM 6595，也不是 299v。"
+  },
+  "supply": {
+    "supplierName": "Probi（Symrise 集團。新聞稿這樣寫）",
+    "supplierCountry": "瑞典（總部頁寫隆德 Ideongatan 1A。亞太聯絡點在新加坡，不是台灣公司）",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 Rham271h 的台灣關聯廠商",
+    "relationshipNote": "2026-12-09 以 Rham271h、Rham271、Rham 271、Probi、普諾碧、鼠李糖乳桿菌 271，搭配台灣、臺灣、Taiwan、代理、總代理、經銷檢索，並打開 probi.com 的後生元頁、probi.com.tw、關於我們頁，以及 probi.com/zh。com.tw 與中文頁列出的地址是瑞典、新加坡與美國。中文站的中國區銷售聯絡在中國，不是台灣公司。沒有台灣產品頁點名 Rham271h。發布前再以「普諾碧 總代理 台灣」複查，仍是原廠站。查核日 2026-12-09。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "「Rham271h」與「鼠李糖乳桿菌」在原料和添加物都是 0 筆。Lactobacillus rhamnosus 對到乳酸菌兩筆，學名含 Lacticaseibacillus rhamnosus，部位菌體，備註是可供為食品原料或食品加工使用。列名沒有寫這支商品名，也沒有寫熱處理。添加物是 0 筆。",
+    "lookupDate": "2026-12-09",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Rham271h",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "鼠李糖乳桿菌是 0 筆。Lactobacillus rhamnosus 是 2 筆，都叫乳酸菌：項次 927 的學名含 Lactobacillus rhamnosus、Lactobacillus casei subsp. Rhamnosus、Lacticaseibacillus rhamnosus；項次 940 只寫 Lactobacillus rhamnosus。兩筆備註都是可供為食品原料或食品加工使用。Lacticaseibacillus 另會命中乾酪乳桿菌那一筆，不是這支。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Rham271h",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Lactobacillus rhamnosus 與鼠李糖乳桿菌在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Rham271h",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 Rham271h。頁首先是 2026-12-08 06:21，稍後為 2026-12-09 06:18。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-09 官方原料列表頁在 TLS 握手時出現 SSL_ERROR_SYSCALL。列名依查詢助手，時間戳 2026-12-09 06:18；前一次讀到的乳酸菌內文是 2026-12-08 06:21 那一版，更新歷程沒有這支的異動。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Probi 2026-05-05 新聞稿：熱處理後的 Lacticaseibacillus rhamnosus 271 仍有活性，體外試驗寫會提高 IL-10，並寫腸道屏障。最低有效每日劑量寫 10 億 TFU。同一則稿把菌株編號寫成 DSM 6594，另一句寫成 DMS 6594。",
+      "Nutraceutical Business Review 2026-10-26：標題寫 Rham271h 有新的臨床發現，內文寫的是體外免疫指標與腸道屏障，每日 10 億 TFU。標題和內文不一致，都留下。這次沒有讀到以熱處理 Rham271h 為干預的人體論文。"
+    ],
+    "suggestedDosage": "Probi 新聞稿與 Nutraceutical Business Review 都寫每日 10 億 TFU。",
+    "dosageNote": "TFU 是新聞稿寫的總螢光單位，不是活菌 CFU。這個數字是供應商建議。平台乳酸菌那一筆沒有寫每日菌數上限。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US5474932 Intestine colonizing strains of lactobacilli",
+        "url": "https://patents.google.com/patent/US5474932/en",
+        "note": "1995-12-12 核准，受讓人 Probi AB。請求項 3 是 Lactobacillus ssp. rhamnosus 271 DSM 6594 的生物純培養。這次讀到的請求項沒有寫 Rham271h，也沒有寫熱處理。菌株是 1991-07-02 寄存。"
+      }
+    ],
+    "note": "專利保護的是會在腸道定殖的活菌培養。熱處理後生元不再定殖，不能把請求項直接當成 Rham271h 的製程專利。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-09 沒有讀到以熱處理 Rham271h 為干預的人體論文。公司頁寫的是體外 IL-10。2021 年 Pediatric Research 的嬰兒試驗用的是活的 L. rhamnosus 271 加上 L. plantarum HEAL9，不是這支後生元，所以不放進這張卡的臨床證據。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://www.probi.com/media/evhf1xdu/probi-enters-the-fast-growing-postbiotic-market-with-rham271h-launch-at-vitafoods-europe.png",
+      "localPath": "",
+      "caption": "Probi 2026-05-05 新聞稿頁首圖，是一碗優格與莓果，不是菌粉包裝。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Probi and Symrise spotlight new clinical evidence at SupplySide Global",
+      "url": "https://nutraceuticalbusinessreview.com/probi-and-symrise-spotlight-new-clinical-evidence-at",
+      "publisher": "Nutraceutical Business Review",
+      "channel": "exhibition",
+      "accessed": "2026-12-09",
+      "whatItContributes": "2026-10-26：SupplySide Global 攤位 2364。標題寫臨床發現，內文寫體外 IL-10 與每日 10 億 TFU。"
+    },
+    {
+      "title": "Probi enters the fast-growing postbiotic market with Rham271h launch at Vitafoods Europe",
+      "url": "https://www.probi.com/press-releases/2026/probi-enters-the-fast-growing-postbiotic-market-with-rham271h-launch-at-vitafoods-europe/",
+      "publisher": "Probi",
+      "channel": "supplier_site",
+      "accessed": "2026-12-09",
+      "whatItContributes": "2026-05-05：Vitafoods 攤位 3A88、DSM／DMS 兩種寫法、10 億 TFU、瑞典與新加坡地址。"
+    },
+    {
+      "title": "Symrise and Probi Highlight Biotic and Botanical Innovations",
+      "url": "https://www.nutritionaloutlook.com/view/symrise-probi-biotic-botanical-expansion-vascular-postbiotic",
+      "publisher": "Nutritional Outlook",
+      "channel": "industry_report",
+      "accessed": "2026-12-09",
+      "whatItContributes": "2026-05-21：把 Rham271h 寫成 Vitafoods 推出的熱處理後生元，證據是體外。"
+    },
+    {
+      "title": "US5474932",
+      "url": "https://patents.google.com/patent/US5474932/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-09",
+      "whatItContributes": "活菌 DSM 6594 的請求項與 Probi AB。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-09",
+    "notes": "從 2026-10-26 的 SupplySide 展前記追到 Probi 的 Vitafoods 新聞稿、Nutritional Outlook，以及 1995 年菌株專利。不是已收錄的 LP299V，也不是 UREX 的 GR-1。"
+  }
+}

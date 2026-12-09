@@ -1,0 +1,137 @@
+{
+  "id": "macanity",
+  "example": false,
+  "names": {
+    "commonZh": "紅瑪卡根萃取",
+    "commonEn": "red maca root extract",
+    "trade": "Macanity Bio（展會頁寫 MACANITY Bio。登記寫 Macanity。產品頁寫 Macanity）",
+    "scientific": "Lepidium meyenii Walp.。新鮮紅瑪卡根，水醇萃取，在法國加工。產品頁寫苄基硫苷至少 1.5%（HPLC），並寫不含咪唑類生物鹼。不是夏威夷豆。"
+  },
+  "supply": {
+    "supplierName": "Laboratoires Expanscience（原料頁寫 Expanscience Ingrédients）",
+    "supplierCountry": "法國加工；根來自秘魯（產品頁寫 Fair For Life 供應鏈，並寫 2016 年取得利馬的 Deshidratados Tropicales）",
+    "relationship": "unknown",
+    "taiwanPartyName": "綠茵生技（頁上是 Givaudan 的美國馬卡萃取，不是 Macanity）；怡得國際（原料表有水溶瑪卡萃取 10:1，沒有品牌名）；崴達國際（該公司自述代理 MADX10，製造商寫 Zanaceutica）",
+    "relationshipNote": "2026-12-10 以 Macanity、MACANITY、Expanscience、紅瑪卡、Lepidium meyenii、苄基硫苷，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開綠茵、怡得、崴達的頁。三頁都是瑪卡根，但都沒有 Macanity 或 Expanscience。崴達的「代理」是該公司對 MADX10 的自述，不是 Expanscience 的經銷名單，也不寫獨家。Expanscience 產品頁與 2025-11-05 新聞稿沒有台灣公司。同植物其他商品不升成這個品牌的代理。發布前再以「Macanity 台灣」「Expanscience 瑪卡 代理」複查，沒有這個商品名的台灣產品頁。查核日 2026-12-10。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "原料「馬卡；貓戈」列名，學名 Lepidium meyenii，部位根，備註空白。商品名 Macanity、寫法「瑪卡」、添加物都是 0 筆。這是根，不是夏威夷豆。",
+    "lookupDate": "2026-12-10",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "馬卡",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "馬卡；貓戈",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "外文名 Maca。學名 Lepidium meyenii Walp. 與 Lepidium Peruvianum Chacon。部位根。大分類是可供食品使用之原料。Macanity 是 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "瑪卡",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "這個常見寫法是 0 筆。列名用的是「馬卡」。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "馬卡",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Lepidium、Macanity 在添加物都是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "馬卡",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程 2026-12-10 06:14（台北）的變更清單是空的。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-10 兩個官方頁都在 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。馬卡根的列名依查詢助手，時間戳 2026-12-10 06:14。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Vitafoods Europe 2026 產品頁與 Expanscience 產品頁：有機紅瑪卡根萃取，寫體外試驗支持肌肉張力與骨密度，並指向更年期與健康老化。這是展會與供應商的說法，頁上沒有人體試驗結果。",
+      "2025-11-05 新聞稿：在 SupplySide Global 向美國市場推出，寫更年期期間的活動力、肌肉與骨密度。稿上沒有人數、劑量或對照組。"
+    ],
+    "suggestedDosage": "產品頁與展會頁這次沒有寫每日毫克。已登記、尚未開始收案的 NCT07816172 寫每日兩顆、合計 290 毫克、12 週。",
+    "dosageNote": "290 毫克是那份登記的計畫劑量，不是已完成試驗的結果，也不是產品頁印出的建議量。平台的馬卡根沒有每日毫克。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-10 用 Macanity、Expanscience、Lepidium meyenii 查公開專利。這次打開的產品頁、展會頁與新聞稿沒有專利號。US6878731 是另一家公司的瑪卡咪唑生物鹼，不是這支原料；Macanity 頁寫的是不含這類生物鹼。沒有讀到號碼，不填成無。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "展會頁寫專有體外試驗，這次沒有打開那份體外報告。NCT07816172 預計收 200 人，狀態是尚未開始收案，沒有結果。不把其他瑪卡論文算成 Macanity 的人體資料。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://www.expanscience-ingredients.com/sites/default/files/node/field_main_picture/2025-10/recette_carre_6.jpg",
+      "localPath": "",
+      "caption": "Expanscience Macanity 產品頁主圖。檔名是 recette，這次沒有另看到原料粉末特寫。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MACANITY Bio at Vitafoods Europe 2026",
+      "url": "https://visitor.vitafoodsglobal.com/event/vitafoods-europe-2026/product/UHJvZHVjdF8xNDM5NjQ5",
+      "publisher": "Vitafoods Europe",
+      "channel": "exhibition",
+      "accessed": "2026-12-10",
+      "whatItContributes": "展品頁：有機紅瑪卡、苄基硫苷至少 1.5%，並寫體外試驗與骨、肌肉。"
+    },
+    {
+      "title": "Macanity Bio",
+      "url": "https://www.expanscience-ingredients.com/en/our-active-sensorial-ingredients/nutraceutical/macanity",
+      "publisher": "Expanscience Ingrédients",
+      "channel": "supplier_site",
+      "accessed": "2026-12-10",
+      "whatItContributes": "學名、新鮮紅瑪卡根、秘魯來源、法國水醇萃取，以及產品頁主圖。"
+    },
+    {
+      "title": "Expanscience presents TULSINITY and MACANITY Bio",
+      "url": "https://www.expanscience.com/sites/default/files/press_release/TULSINITY%C2%AE-and-MACANITY%C2%AEBio-press-release-presse_251105.pdf",
+      "publisher": "Laboratoires Expanscience",
+      "channel": "other",
+      "accessed": "2026-12-10",
+      "whatItContributes": "2025-11-05：SupplySide Global 向美國市場推出，並寫不含咪唑生物鹼。"
+    },
+    {
+      "title": "NCT07816172 Effects of Macanity on urinary health",
+      "url": "https://clinicaltrials.gov/study/NCT07816172",
+      "publisher": "ClinicalTrials.gov",
+      "channel": "other",
+      "accessed": "2026-12-10",
+      "whatItContributes": "尚未開始收案。計畫每日 290 毫克、12 週。合作者寫 Laboratoires Expanscience。沒有結果。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-10",
+    "notes": "從 Vitafoods Europe 2026 的展品頁進入 Expanscience 產品頁、2025 年新聞稿與臨床登記。綠茵、怡得、崴達的瑪卡是別的供應商。"
+  }
+}

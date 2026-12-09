@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-10",
+  "example": false,
+  "title": "2026-12-10 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：Solnul、Lembas Edge 為新聞；Cognigrape、Macanity 為展覽；Lynside Forte Se+ 為產業報導。未收未確認安全性項目：假馬齒莧（BacoMind，Bacopa monnieri）、東革阿里（Physta，Eurycoma longifolia）、總序天冬（SRI-81，Asparagus racemosus；Fenavari 含同一學名）、肉蓯蓉（Cistanche deserticola；12 月 9 日皮膚研究複方。桂花列名，複方整筆不收）、蘋果薄荷（MintyBright Nu，Mentha suaveolens）。稀少糖 D-阿洛酮糖也是未確認。Solnul 不是蛋白酶抑制劑，也不是漢馨的 SolaThin。Cognigrape 是紅葡萄汁，不是葡萄籽或果皮。Macanity 不是綠茵的 Givaudan 馬卡，也不是崴達自述代理的 MADX10。Lynside 不是鋅酵母；報導把它和 Quatrefolic 並提，葉酸不是這張卡。登盛表列出 Se+1200，沒有寫代理或獨家。Lembas 序列未公開，官網的大鼠與小鼠寫法不一致。",
+  "picks": [
+    "solnul",
+    "cognigrape",
+    "macanity",
+    "lynside-forte-se",
+    "lembas-edge"
+  ]
+}

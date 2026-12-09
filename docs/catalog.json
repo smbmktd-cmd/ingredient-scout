@@ -6,6 +6,676 @@
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-10",
+      "example": false,
+      "notes": "正式五筆。主管道：Solnul、Lembas Edge 為新聞；Cognigrape、Macanity 為展覽；Lynside Forte Se+ 為產業報導。未收未確認安全性項目：假馬齒莧（BacoMind，Bacopa monnieri）、東革阿里（Physta，Eurycoma longifolia）、總序天冬（SRI-81，Asparagus racemosus；Fenavari 含同一學名）、肉蓯蓉（Cistanche deserticola；12 月 9 日皮膚研究複方。桂花列名，複方整筆不收）、蘋果薄荷（MintyBright Nu，Mentha suaveolens）。稀少糖 D-阿洛酮糖也是未確認。Solnul 不是蛋白酶抑制劑，也不是漢馨的 SolaThin。Cognigrape 是紅葡萄汁，不是葡萄籽或果皮。Macanity 不是綠茵的 Givaudan 馬卡，也不是崴達自述代理的 MADX10。Lynside 不是鋅酵母；報導把它和 Quatrefolic 並提，葉酸不是這張卡。登盛表列出 Se+1200，沒有寫代理或獨家。Lembas 序列未公開，官網的大鼠與小鼠寫法不一致。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 Nutrition Insight 2026-12-08 的重現試驗進入論文與官網。漢馨與若亞方舟的馬鈴薯頁是蛋白酶抑制劑或複方，沒有寫 Solnul。",
+            "scoutDate": "2026-12-10"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Bush 等，Nutrients，2026：70 位健康成人，每日 3.5 克 Solnul 或 7 克高支鏈澱粉安慰劑，四週。雙歧桿菌相對量增加（p=0.049），正常型大便次數較多（p=0.0077）。主要終點阿克曼氏菌與安慰劑沒有差別（p=0.49）。腸胃症狀量表沒有變化，沒有嚴重不良事件。",
+              "Nutrition Insight 引 Bush：同一劑量在兩個獨立族群都看到雙歧桿菌增加與大便型態正常化，腸胃沒有副作用。這是作者對重現試驗的說法。阿克曼氏菌對安慰劑沒有顯著差，報導沒有改寫成已經重現。"
+            ],
+            "dosageNote": "3.5 克是兩次試驗用的每日劑量，不是平台上限。原料與添加物都沒有這支抗性澱粉的限量。安慰劑是另一種可消化玉米澱粉，不是 Solnul。",
+            "suggestedDosage": "論文與 Nutrition Insight 用的是每日 3.5 克 Solnul。該批抗性澱粉 61.4%，文中寫每份至少 2.1 克抗性澱粉。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "solnul",
+          "images": [
+            {
+              "caption": "Solnul 官網標誌。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://solnul.com/wp-content/uploads/2024/06/Solnul-Logo-RGB.png"
+            }
+          ],
+          "literature": {
+            "note": "人體資料是健康成人的菌相與大便型態，不是疾病治療。",
+            "refs": [
+              {
+                "note": "隨機雙盲，35 對 35，每日 3.5 克，四週。登錄 NCT06949631。主要終點阿克曼氏菌沒有對安慰劑達顯著。",
+                "title": "Bush 等，Examining the Gastrointestinal Effects of Solnul，Nutrients 2026;18(21):3538",
+                "url": "https://www.mdpi.com/2072-6643/18/21/3538"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "resistant potato starch",
+            "commonZh": "抗性馬鈴薯澱粉",
+            "scientific": "Solanum tuberosum。第二型抗性澱粉，製程保留澱粉顆粒。2026 年論文寫以 AOAC 2002.02 計，該批抗性澱粉 61.4%（批號 008546）。不是蛋白酶抑制劑 II，也不是化學修飾澱粉。",
+            "trade": "Solnul（MSP Starch Products 的商品名。頁上寫 Solnul）"
+          },
+          "patent": {
+            "note": "首頁把這個號碼放在 Solnul 名下。請求項範圍這次沒有核完，不把首頁的「專利組合」寫成已經讀過的權利範圍。",
+            "refs": [
+              {
+                "note": "2026-12-10 Solnul 首頁寫專利 US11058711B2，並寫另有申請中專利。同日 Google Patents 標題讀到這句，隨後頁面擋住自動查詢，請求項與受讓人沒有讀完。",
+                "title": "US11058711B2 Use of resistant potato starch as a prebiotic to modify microbiota",
+                "url": "https://patents.google.com/patent/US11058711B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-10",
+              "channel": "news",
+              "publisher": "Nutrition Insight",
+              "title": "Solnul resistant potato starch boosts Bifidobacterium in second trial",
+              "url": "https://www.nutritioninsight.com/news/solnul-resistant-potato-starch-prebiotic-replication-trial.html",
+              "whatItContributes": "2026-12-08：70 人、每日 3.5 克、雙歧桿菌與大便型態，以及歐洲經銷 Lehvoss。阿克曼氏菌對安慰劑沒有顯著差。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "paper",
+              "publisher": "Nutrients",
+              "title": "Examining the Gastrointestinal Effects of Solnul",
+              "url": "https://www.mdpi.com/2072-6643/18/21/3538",
+              "whatItContributes": "試驗設計、61.4% 抗性澱粉、p 值，以及供應商 MSP Starch Products。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "supplier_site",
+              "publisher": "MSP Starch Products",
+              "title": "Solnul",
+              "url": "https://solnul.com/",
+              "whatItContributes": "商品名、加拿大地址、專利號 US11058711B2，以及官網標誌。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-10 以 Solnul、MSP Starch、resistant potato starch、抗性馬鈴薯澱粉、抗性澱粉，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。打開漢馨的 SolaThin 頁與若亞方舟的馬鈴薯胜肽酵母蛋白沖泡粉頁：前者是 Cyvex 的馬鈴薯汁蛋白酶抑制劑，後者是複方，文中提到抗性澱粉，成分不是 Solnul。Nutrition Insight 寫歐洲經銷是 Lehvoss Nutrition，不是台灣公司。Solnul 首頁沒有台灣名單。發布前再以「Solnul 台灣」「MSP Starch 代理」複查，沒有台灣產品頁點名 Solnul。查核日 2026-12-10。",
+            "supplierCountry": "加拿大（論文與官網寫 Carberry, Manitoba）",
+            "supplierName": "MSP Starch Products Inc.",
+            "taiwanPartyName": "本次查無 Solnul 的台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "抗性澱粉、Solnul、Solanum tuberosum 在原料與添加物都是 0 筆。原料「馬鈴薯」命中的是澱粉糊精，由馬鈴薯製得，不是這支保留顆粒的第二型抗性澱粉。添加物裡的修飾澱粉是化學處理澱粉。馬鈴薯塊莖沒有單獨列名。",
+            "lookupDate": "2026-12-10",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-10 兩個官方頁都在 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。筆數與內文依查詢助手，時間戳 2026-12-10 06:14。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "抗性澱粉",
+                "matchedName": "",
+                "note": "Solnul、Solanum tuberosum 也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "馬鈴薯",
+                "matchedName": "澱粉糊精",
+                "note": "外文名 Lactwei（amylogen, amylodextrin）。不是 Solnul，也不是第二型抗性澱粉。",
+                "restrictionNote": "由馬鈴薯製得。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "抗性澱粉",
+                "matchedName": "",
+                "note": "Solnul 是 0 筆。關鍵字「澱粉」會命中酸處理澱粉等化學修飾澱粉，那些不是這支原料。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "抗性澱粉",
+                "matchedName": "",
+                "note": "更新歷程 2026-12-10 06:14（台北）的變更清單是空的，沒有這個詞。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Vitafoods Asia 2026 的 Bionap 預告進入產品頁與 2024 年論文。綠茵與怡得的葡萄頁是果皮、種子或白藜蘆醇，不是這支果汁。",
+            "scoutDate": "2026-12-10"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Bionap 產品頁：紅葡萄汁粉末，建議每日 250 毫克，並寫兩篇隨機雙盲安慰劑對照試驗支持腦部健康。規格寫前花青素大於 9%，花青素以 malvidin-3-glucoside 計 4% 至 5%。這些是供應商句子。",
+              "Foods，2024：96 位健康年長成人，每日 250 毫克 Cognigrape 或安慰劑，84 天。摘要寫立即與延遲記憶、視覺空間、語言與注意力有改善，14 天內就出現，選擇性注意力在第一劑後 90 分鐘有改善。摘要沒有給分數差額。"
+            ],
+            "dosageNote": "250 毫克是供應商建議，也是這篇試驗的每日劑量，不是平台上限。若被當成種子或果皮萃取物，前花青素每日上限是 150 毫克；果汁這筆沒有這個上限。產品頁只寫前花青素大於 9%，沒有給每一批的毫克數。",
+            "suggestedDosage": "Bionap 產品頁與 2024 年試驗都是每日 250 毫克。試驗膠囊裡的萃取承載在麥芽糊精上。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "cognigrape",
+          "images": [
+            {
+              "caption": "Bionap Cognigrape 產品頁頁首圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://bionap.com/assets/images/products/cognigrape/header_cognigrape.jpg"
+            }
+          ],
+          "literature": {
+            "note": "人體資料是健康年長成人的認知測驗。更早的 NCT03145987 也寫每日 250 毫克、12 週，這次沒有把那份登記的結果重算進來。",
+            "refs": [
+              {
+                "note": "隨機雙盲，96 人，每日 250 毫克，84 天，另有服後 90 分鐘的選擇性注意力。登錄 ISRCTN10100061。Bionap 人員為作者。",
+                "title": "Standardized Grape Extract Improves Short- and Long-Term Cognitive Performances，Foods 2024;13(18):2999",
+                "url": "https://www.mdpi.com/2304-8158/13/18/2999"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "red grape juice extract",
+            "commonZh": "紅葡萄汁萃取物",
+            "scientific": "Vitis vinifera L.。紅葡萄汁做成的粉末萃取。2024 年論文寫噴霧乾燥，載體有麥芽糊精。不是種子萃取，也不是果皮或葉。",
+            "trade": "Cognigrape（Bionap 產品頁寫 cognigrape。展會預告寫 COGNIGRAPE）"
+          },
+          "patent": {
+            "note": "2026-12-10 用 Cognigrape、Bionap、葡萄汁萃取查公開專利，這次打開的產品頁、展會預告與 2024 年論文沒有專利號。沒有讀到號碼，不填成無。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-10",
+              "channel": "exhibition",
+              "publisher": "Vitafoods Insights",
+              "title": "BIONAP brings the Mediterranean to Vitafoods Asia",
+              "url": "https://www.vitafoodsinsights.com/botanicals-herbs/bionap-brings-the-mediterranean-to-vitafoods-asia",
+              "whatItContributes": "2026-07-14：Vitafoods Asia 攤位 H5-E41 將介紹 COGNIGRAPE，並寫它是 NutraIngredients Europe Award 2026 心智與情緒類入圍。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "supplier_site",
+              "publisher": "Bionap",
+              "title": "Cognigrape",
+              "url": "https://bionap.com/products/cognigrape",
+              "whatItContributes": "紅葡萄汁粉末、每日 250 毫克、前花青素與 malvidin-3-glucoside 規格，以及產品圖。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "paper",
+              "publisher": "Foods",
+              "title": "Standardized grape extract and cognitive performance",
+              "url": "https://www.mdpi.com/2304-8158/13/18/2999",
+              "whatItContributes": "96 人、250 毫克、84 天，以及萃取承載在麥芽糊精上。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-10 以 Cognigrape、cognigrape、Bionap、紅葡萄汁、Vitis vinifera 果汁，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開綠茵代理原料頁與怡得原料表。綠茵寫 Natac 西班牙葡萄萃取（白藜蘆醇）與美國葡萄子萃取。怡得寫葡萄籽前花青素與葡萄皮白藜蘆醇。都沒有 Cognigrape。Bionap 產品頁寫銷售有地區限制，沒有點名台灣公司。既有日報裡統園、和聚代理的是 Bionap 其他商品，這次檢索沒有把 Cognigrape 連到那兩家的產品頁，不把同廠其他商品當成這支的代理。發布前再以「Cognigrape 台灣」「紅葡萄汁萃取 Bionap 代理」複查，沒有這個商品名的台灣產品頁。查核日 2026-12-10。",
+            "supplierCountry": "義大利（2024 年論文寫 Belpasso, Catania）",
+            "supplierName": "Bionap S.r.l.",
+            "taiwanPartyName": "本次查無 Cognigrape 的台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "學名 Vitis vinifera 有 4 筆。果實列名且備註空白。種子或果皮萃取物以前花青素計，每日 150 毫克。葉的紅葡萄葉萃取物每日 720 毫克。根、莖、藤、嫩芽是未確認安全性，尚不得作為食品原料。Cognigrape 官網寫紅葡萄汁粉末，商品名沒有列上。",
+            "lookupDate": "2026-12-10",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-10 兩個官方頁都在 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。四筆葡萄的部位與限量依查詢助手，時間戳 2026-12-10 06:14。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Vitis vinifera",
+                "matchedName": "葡萄（果實；種子、果皮；根、莖、藤、嫩芽）；紅葡萄葉萃取物",
+                "note": "未確認的是根、莖、藤、嫩芽那一筆。果實是另一筆，可供食品使用。Cognigrape 這個商標是 0 筆。關鍵字「葡萄」有 33 筆，多半是葡萄糖等別的品項，不以那個數字為準。",
+                "restrictionNote": "種子或果皮萃取物以前花青素計每日 150 毫克。紅葡萄葉萃取物每日 720 毫克。果實備註空白。根、莖、藤、嫩芽未經確認其食用安全性前，不得供為食品原料使用。",
+                "resultCount": 4,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "葡萄汁",
+                "matchedName": "",
+                "note": "紅葡萄汁、Cognigrape 都是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Vitis vinifera",
+                "matchedName": "",
+                "note": "Cognigrape 在添加物是 0 筆。關鍵字「葡萄」會命中葡萄糖酸鹽等，不是這支果汁萃取。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Vitis",
+                "matchedName": "",
+                "note": "更新歷程 2026-12-10 06:14（台北）的變更清單是空的。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Vitafoods Europe 2026 的展品頁進入 Expanscience 產品頁、2025 年新聞稿與臨床登記。綠茵、怡得、崴達的瑪卡是別的供應商。",
+            "scoutDate": "2026-12-10"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Vitafoods Europe 2026 產品頁與 Expanscience 產品頁：有機紅瑪卡根萃取，寫體外試驗支持肌肉張力與骨密度，並指向更年期與健康老化。這是展會與供應商的說法，頁上沒有人體試驗結果。",
+              "2025-11-05 新聞稿：在 SupplySide Global 向美國市場推出，寫更年期期間的活動力、肌肉與骨密度。稿上沒有人數、劑量或對照組。"
+            ],
+            "dosageNote": "290 毫克是那份登記的計畫劑量，不是已完成試驗的結果，也不是產品頁印出的建議量。平台的馬卡根沒有每日毫克。",
+            "suggestedDosage": "產品頁與展會頁這次沒有寫每日毫克。已登記、尚未開始收案的 NCT07816172 寫每日兩顆、合計 290 毫克、12 週。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "macanity",
+          "images": [
+            {
+              "caption": "Expanscience Macanity 產品頁主圖。檔名是 recette，這次沒有另看到原料粉末特寫。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.expanscience-ingredients.com/sites/default/files/node/field_main_picture/2025-10/recette_carre_6.jpg"
+            }
+          ],
+          "literature": {
+            "note": "展會頁寫專有體外試驗，這次沒有打開那份體外報告。NCT07816172 預計收 200 人，狀態是尚未開始收案，沒有結果。不把其他瑪卡論文算成 Macanity 的人體資料。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "red maca root extract",
+            "commonZh": "紅瑪卡根萃取",
+            "scientific": "Lepidium meyenii Walp.。新鮮紅瑪卡根，水醇萃取，在法國加工。產品頁寫苄基硫苷至少 1.5%（HPLC），並寫不含咪唑類生物鹼。不是夏威夷豆。",
+            "trade": "Macanity Bio（展會頁寫 MACANITY Bio。登記寫 Macanity。產品頁寫 Macanity）"
+          },
+          "patent": {
+            "note": "2026-12-10 用 Macanity、Expanscience、Lepidium meyenii 查公開專利。這次打開的產品頁、展會頁與新聞稿沒有專利號。US6878731 是另一家公司的瑪卡咪唑生物鹼，不是這支原料；Macanity 頁寫的是不含這類生物鹼。沒有讀到號碼，不填成無。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-10",
+              "channel": "exhibition",
+              "publisher": "Vitafoods Europe",
+              "title": "MACANITY Bio at Vitafoods Europe 2026",
+              "url": "https://visitor.vitafoodsglobal.com/event/vitafoods-europe-2026/product/UHJvZHVjdF8xNDM5NjQ5",
+              "whatItContributes": "展品頁：有機紅瑪卡、苄基硫苷至少 1.5%，並寫體外試驗與骨、肌肉。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "supplier_site",
+              "publisher": "Expanscience Ingrédients",
+              "title": "Macanity Bio",
+              "url": "https://www.expanscience-ingredients.com/en/our-active-sensorial-ingredients/nutraceutical/macanity",
+              "whatItContributes": "學名、新鮮紅瑪卡根、秘魯來源、法國水醇萃取，以及產品頁主圖。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "other",
+              "publisher": "Laboratoires Expanscience",
+              "title": "Expanscience presents TULSINITY and MACANITY Bio",
+              "url": "https://www.expanscience.com/sites/default/files/press_release/TULSINITY%C2%AE-and-MACANITY%C2%AEBio-press-release-presse_251105.pdf",
+              "whatItContributes": "2025-11-05：SupplySide Global 向美國市場推出，並寫不含咪唑生物鹼。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "other",
+              "publisher": "ClinicalTrials.gov",
+              "title": "NCT07816172 Effects of Macanity on urinary health",
+              "url": "https://clinicaltrials.gov/study/NCT07816172",
+              "whatItContributes": "尚未開始收案。計畫每日 290 毫克、12 週。合作者寫 Laboratoires Expanscience。沒有結果。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-10 以 Macanity、MACANITY、Expanscience、紅瑪卡、Lepidium meyenii、苄基硫苷，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開綠茵、怡得、崴達的頁。三頁都是瑪卡根，但都沒有 Macanity 或 Expanscience。崴達的「代理」是該公司對 MADX10 的自述，不是 Expanscience 的經銷名單，也不寫獨家。Expanscience 產品頁與 2025-11-05 新聞稿沒有台灣公司。同植物其他商品不升成這個品牌的代理。發布前再以「Macanity 台灣」「Expanscience 瑪卡 代理」複查，沒有這個商品名的台灣產品頁。查核日 2026-12-10。",
+            "supplierCountry": "法國加工；根來自秘魯（產品頁寫 Fair For Life 供應鏈，並寫 2016 年取得利馬的 Deshidratados Tropicales）",
+            "supplierName": "Laboratoires Expanscience（原料頁寫 Expanscience Ingrédients）",
+            "taiwanPartyName": "綠茵生技（頁上是 Givaudan 的美國馬卡萃取，不是 Macanity）；怡得國際（原料表有水溶瑪卡萃取 10:1，沒有品牌名）；崴達國際（該公司自述代理 MADX10，製造商寫 Zanaceutica）"
+          },
+          "tfda": {
+            "evidenceNotes": "原料「馬卡；貓戈」列名，學名 Lepidium meyenii，部位根，備註空白。商品名 Macanity、寫法「瑪卡」、添加物都是 0 筆。這是根，不是夏威夷豆。",
+            "lookupDate": "2026-12-10",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-10 兩個官方頁都在 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。馬卡根的列名依查詢助手，時間戳 2026-12-10 06:14。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "馬卡",
+                "matchedName": "馬卡；貓戈",
+                "note": "外文名 Maca。學名 Lepidium meyenii Walp. 與 Lepidium Peruvianum Chacon。部位根。大分類是可供食品使用之原料。Macanity 是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "瑪卡",
+                "matchedName": "",
+                "note": "這個常見寫法是 0 筆。列名用的是「馬卡」。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "馬卡",
+                "matchedName": "",
+                "note": "Lepidium、Macanity 在添加物都是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "馬卡",
+                "matchedName": "",
+                "note": "更新歷程 2026-12-10 06:14（台北）的變更清單是空的。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Nutritional Outlook 2026-05-12 的生育力報導進入 Gnosis 頁、2000 規格單與登盛原料表。文章把 Lynside 與 Quatrefolic 並提，葉酸那一支已另有收錄。",
+            "scoutDate": "2026-12-10"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Nutritional Outlook，2026-05-12：Gnosis by Lesaffre 資深產品經理 Stefania Sala 說，把 Quatrefolic 與硒酵母 Lynside Forte Se+ 放在一起，是為了男性與女性生育力。她說有機硒有助降低同半胱胺酸，並提到抗氧化、胚胎發育、精子生成與精子活動力。這是受訪說明，不是一篇 Lynside 試驗的結果。",
+              "Forte Se+ 2000 規格單：寫硒以有機形式結合，主要是 L-硒代蛋胺酸，並指向 EFSA 2008 年意見，寫生物利用率高於無機硒。這次沒有打開該意見全文。"
+            ],
+            "dosageNote": "沒有讀到供應商的每日建議份量。原料硒酵母與膠囊錠劑的硒上限都是每日 200 微克。2000 微克／克是 2000 這個規格的含量，不是建議食用量。1200 這個規格的含量這次沒有在原廠規格單上讀到。",
+            "suggestedDosage": "這次打開的產業報導與 Gnosis 文字沒有寫每日毫克。規格單寫 Forte Se+ 2000 的硒是每克 2000 至 2400 微克。登盛表的品名是 Se+1200，表上沒有含量。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "lynside-forte-se",
+          "images": [],
+          "literature": {
+            "note": "規格單指向 EFSA Journal 2008 的硒酵母意見（DOI 10.2903/j.efsa.2008.766），這次沒有讀全文，不把那份意見標成這支商品的臨床試驗。Sala 的句子是配方說明。SelenoExcell 的試驗是另一個品牌，不算進來。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "selenium-enriched yeast",
+            "commonZh": "硒酵母",
+            "scientific": "Saccharomyces cerevisiae。規格單寫發酵時把硒併入菌體，主要形式是 L-硒代蛋胺酸。不是鋅酵母，也不是啤酒酵母發酵物。",
+            "trade": "Lynside Forte Se+（Nutritional Outlook 寫 Lynside Forte Se+。登盛表寫 Lynside Forte Se+1200。這次讀到的規格單是 Forte Se+ 2000）"
+          },
+          "patent": {
+            "note": "2026-12-10 用 Lynside、Forte Se、Lesaffre selenium yeast 查公開專利。規格單、產業報導與較早讀到的產品文字都沒有專利號。沒有讀到號碼，不填成無。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-10",
+              "channel": "industry_report",
+              "publisher": "Nutritional Outlook",
+              "title": "The Science Behind Women’s Fertility Supplements",
+              "url": "https://www.nutritionaloutlook.com/view/the-science-behind-women-s-fertility-supplements",
+              "whatItContributes": "2026-05-12：點名 Lynside Forte Se+，並引 Stefania Sala 說明與 Quatrefolic 並用的理由。沒有試驗人數或劑量。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "supplier_site",
+              "publisher": "Gnosis by Lesaffre",
+              "title": "Lynside Forte Se+",
+              "url": "https://gnosisbylesaffre.com/ingredient/forte-se/",
+              "whatItContributes": "商品名、有機結合硒與硒代蛋胺酸的製程描述。同日稍後直接連線被擋（403），沒有取得產品圖。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "other",
+              "publisher": "經銷規格單（生產地寫 Red Star Yeast，Cedar Rapids）",
+              "title": "LYNSIDE FORTE Se+ 2000 technical data sheet",
+              "url": "http://www.vizian.cz/dokumenty/selen_specifikace.pdf",
+              "whatItContributes": "2000 規格的硒含量 2000 至 2400 微克／克，以及美國工廠地址。不是登盛表上的 1200 規格。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "other",
+              "publisher": "登盛企業",
+              "title": "登盛企業特殊營養成分",
+              "url": "https://www.masterasia.com.tw/content.php?id=5707",
+              "whatItContributes": "原料表有 Lynside Forte Se+1200。表上沒有寫代理或獨家。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-10 以 Lynside、Lynside Forte Se、硒酵母、Lesaffre、樂斯福、Gnosis，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開登盛企業特殊營養成分表。表上有「硒酵母 Lynside Forte Se+1200 (Selenium yeast)」，同一表還有鉻酵母、鉬酵母、鋅酵母與酵母維生素 B。表格沒有「代理」「總代理」或「獨家」，也沒有樂斯福的任命文字。Gnosis 產品頁後來被直接連線擋下（403）；較早讀到的內文沒有台灣名單。發布前再以「Lynside 台灣 代理」「硒酵母 樂斯福」複查，沒有第二家點名這個商品名，也沒有原廠經銷名單。查核日 2026-12-10。",
+            "supplierCountry": "品牌是樂斯福體系；規格單寫的工廠在美國愛荷華州 Cedar Rapids",
+            "supplierName": "Gnosis by Lesaffre（規格單生產地寫 Red Star Yeast，Cedar Rapids）",
+            "taiwanPartyName": "登盛企業（特殊營養成分表列出 Lynside Forte Se+1200；表上沒有寫代理或獨家）"
+          },
+          "tfda": {
+            "evidenceNotes": "原料「硒酵母」列名，學名釀酒酵母，菌體，硒每日不得超過 200 微克。添加物「硒」有 8 筆鹽類，膠囊與錠劑的硒同樣不得高於 200 微克。商品名 Lynside 沒有列上。原料與添加物都命中，酵母和硒鹽不是同一筆。",
+            "lookupDate": "2026-12-10",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-10 兩個官方頁都在 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。硒酵母與硒鹽的內文依查詢助手，時間戳 2026-12-10 06:14。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "硒酵母",
+                "matchedName": "硒酵母",
+                "note": "外文名 Selenium yeast，學名 Saccharomyces cerevisiae，部位菌體。Lynside 是 0 筆。",
+                "restrictionNote": "硒之每日最高攝食量不得超過200 μg。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "硒",
+                "matchedName": "硒酸鈉、亞硒酸鈉、二氧化硒、檸檬酸硒、HAP 螯合硒、HVP 螯合硒、半胱胺酸硒、甲硫胺酸硒",
+                "note": "硒酵母在添加物是 0 筆。這些是硒鹽，不是 Lynside。",
+                "restrictionNote": "膠囊狀、錠狀且標示每日食用量者，硒總量不得高於 200 μg。亞硒酸鈉另有一至三歲幼兒奶粉 20 μg 的寫法。",
+                "resultCount": 8,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "硒酵母",
+                "matchedName": "",
+                "note": "更新歷程 2026-12-10 06:14（台北）的變更清單是空的。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2026-12-09 的採訪進入官網 Edge 頁與合作頁。序列與劑量都沒有公開，動物敘述前後不一致，所以文獻維持未知。",
+            "scoutDate": "2026-12-10"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "NutraIngredients，2026-12-09：執行長 Shay Hilel 在 SupplySide Global 2026 說，Lembas Edge 要支持身體自己分泌 GLP-1、飽足、血糖與食慾，並說胜肽會包覆、在腸道釋放。新聞寫人體試驗在美國與加拿大進行中，又寫試驗據稱已經做過。兩句都留下。商業上市寫 2027 年初，先做美國。",
+              "官網 Edge 頁：標題寫肥胖大鼠 28 天的體重變化，內文又寫胜肽增加飽足相關激素、減少進食與體重，並以 semaglutide 為藥理對照。頁末星號寫研究是小鼠、胜肽注射一次。標題與星號不一致，頁上沒有數字。這是供應商頁，沒有論文連結。"
+            ],
+            "dosageNote": "沒有讀到供應商建議劑量或試驗劑量。平台沒有這支商品的限量。大鼠 28 天與小鼠單次注射是同一頁的兩種寫法，不把其中一種當成已經確認的設計。",
+            "suggestedDosage": "新聞、常見問答與 Edge 頁這次都沒有寫每日毫克。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "lembas-edge",
+          "images": [
+            {
+              "caption": "Lembas 官網標誌。這次沒有看到胜肽粉末的照片。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://static.wixstatic.com/media/53a96c_1987623ae96d45019b2526aab51d7dc9~mv2.png/v1/fill/w_308,h_88,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/53a96c_1987623ae96d45019b2526aab51d7dc9~mv2.png"
+            }
+          ],
+          "literature": {
+            "note": "新聞沒有附上已發表的人體論文。官網的動物敘述前後不一致，而且沒有期刊出處。不把供應商頁標成動物或臨床證據。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "precision-fermented food-derived peptide",
+            "commonZh": "精準發酵的食品來源胜肽",
+            "scientific": "不適用單一學名。NutraIngredients 寫序列出現在食品系統常見蛋白裡，但以精準發酵生產，不是從原食物直接萃取。序列、來源蛋白與生產菌這次都沒有公開。",
+            "trade": "Lembas Edge（官網寫 Lembas Edge。新聞亦寫 Lembas Edge）"
+          },
+          "patent": {
+            "note": "官網寫使用授權中的大學技術，並寫專利申請中。頁上沒有公開號或申請號。沒有號碼，不填成有，也不填成無。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-10",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "Lembas targets post-GLP-1 market with food-derived peptide",
+              "url": "https://www.nutraingredients.com/Article/2026/12/09/lembas-targets-post-glp-1-market-with-food-derived-peptide-for-metabolic-health/",
+              "whatItContributes": "2026-12-09：以色列公司、精準發酵、序列未從原食物萃取、試驗狀態的兩種說法，以及 2027 年初美國上市。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "supplier_site",
+              "publisher": "Lembas",
+              "title": "Lembas Edge",
+              "url": "https://www.hellolembas.com/contact/lembasedge",
+              "whatItContributes": "供應商的 GLP-1 與飽足說法，以及大鼠 28 天與小鼠單次注射兩種不一致的動物敘述。沒有劑量。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "supplier_site",
+              "publisher": "Lembas",
+              "title": "Lembas partnerships",
+              "url": "https://www.hellolembas.com/contact/partnerships",
+              "whatItContributes": "合作頁寫與 Organoleaf 做軟糖。沒有寫該公司的國家。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-10 以 Lembas、Lembas Edge、hellolembas、精準發酵胜肽、GLP-1 胜肽，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開官網首頁、常見問答、Edge 頁與合作頁。合作頁寫與 Organoleaf 做軟糖，頁上沒有 Organoleaf 的國家或台灣地址，不能當成台灣廠商。官網沒有台灣經銷名單。發布前再以「Lembas 台灣」「Lembas 胜肽 代理」複查，沒有台灣產品頁。查核日 2026-12-10。",
+            "supplierCountry": "以色列（NutraIngredients 寫 Israeli startup。官網這次沒有印街道地址）",
+            "supplierName": "Lembas",
+            "taiwanPartyName": "本次查無 Lembas Edge 的台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "Lembas、Lembas Edge 在原料與添加物都是 0 筆。序列與來源蛋白沒有公開，不能對到某一筆已列名的蛋白或胜肽。查無不是准用，也不是禁用。公司寫預計 2027 年初才在美國上市。",
+            "lookupDate": "2026-12-10",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-10 兩個官方頁都在 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。商品名查無依查詢助手，時間戳 2026-12-10 06:14。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Lembas",
+                "matchedName": "",
+                "note": "Lembas Edge 也是 0 筆。沒有序列，不用寬泛的「胜肽」筆數當成這支原料。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Lembas",
+                "matchedName": "",
+                "note": "Lembas Edge 在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Lembas",
+                "matchedName": "",
+                "note": "更新歷程 2026-12-10 06:14（台北）的變更清單是空的。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-10 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-09",
       "example": false,
       "notes": "正式五筆。主管道：GPM 發酵鋅為新聞；Rham271h、Svetol、Nuherbs 紫錐菊為展覽；RiboBeauty 為產業報導。未收未確認安全性項目：Leanara 的 2S-橙皮苷（柑果苷；橙皮苷純化物，項次 1687）、Nuherbs 同則預告的牛蒡子（Arctium lappa 果實，項次 1615；另有毛頭牛蒡、山牛蒡）、纈草（Valeriana officinalis，項次 1186）、Glucevia 的歐洲白蠟樹（Fraxinus excelsior，項次 1307）。α-醣化橙皮苷（項次 748）不是橙皮苷純化物。Svetol 對綠咖啡種子，不是咖啡果肉。Rham271h 不是 LP299V，專利裡的植物乳植桿菌 299 是 DSM 6595。GPM 不是卡爾迪克的 CYPRESS 鋅酵母。RiboBeauty 的產品頁沒有寫接骨木，也不是草莓葉。紫錐菊兩筆都列名，但稿上沒有寫種與部位。綠茵把 Svetol 放在代理進口原料，原廠頁沒有點名，也沒有寫獨家。",
@@ -37261,6 +37931,143 @@
     {
       "discovery": {
         "channel": "exhibition",
+        "notes": "從 Vitafoods Asia 2026 的 Bionap 預告進入產品頁與 2024 年論文。綠茵與怡得的葡萄頁是果皮、種子或白藜蘆醇，不是這支果汁。",
+        "scoutDate": "2026-12-10"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Bionap 產品頁：紅葡萄汁粉末，建議每日 250 毫克，並寫兩篇隨機雙盲安慰劑對照試驗支持腦部健康。規格寫前花青素大於 9%，花青素以 malvidin-3-glucoside 計 4% 至 5%。這些是供應商句子。",
+          "Foods，2024：96 位健康年長成人，每日 250 毫克 Cognigrape 或安慰劑，84 天。摘要寫立即與延遲記憶、視覺空間、語言與注意力有改善，14 天內就出現，選擇性注意力在第一劑後 90 分鐘有改善。摘要沒有給分數差額。"
+        ],
+        "dosageNote": "250 毫克是供應商建議，也是這篇試驗的每日劑量，不是平台上限。若被當成種子或果皮萃取物，前花青素每日上限是 150 毫克；果汁這筆沒有這個上限。產品頁只寫前花青素大於 9%，沒有給每一批的毫克數。",
+        "suggestedDosage": "Bionap 產品頁與 2024 年試驗都是每日 250 毫克。試驗膠囊裡的萃取承載在麥芽糊精上。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "cognigrape",
+      "images": [
+        {
+          "caption": "Bionap Cognigrape 產品頁頁首圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://bionap.com/assets/images/products/cognigrape/header_cognigrape.jpg"
+        }
+      ],
+      "literature": {
+        "note": "人體資料是健康年長成人的認知測驗。更早的 NCT03145987 也寫每日 250 毫克、12 週，這次沒有把那份登記的結果重算進來。",
+        "refs": [
+          {
+            "note": "隨機雙盲，96 人，每日 250 毫克，84 天，另有服後 90 分鐘的選擇性注意力。登錄 ISRCTN10100061。Bionap 人員為作者。",
+            "title": "Standardized Grape Extract Improves Short- and Long-Term Cognitive Performances，Foods 2024;13(18):2999",
+            "url": "https://www.mdpi.com/2304-8158/13/18/2999"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "red grape juice extract",
+        "commonZh": "紅葡萄汁萃取物",
+        "scientific": "Vitis vinifera L.。紅葡萄汁做成的粉末萃取。2024 年論文寫噴霧乾燥，載體有麥芽糊精。不是種子萃取，也不是果皮或葉。",
+        "trade": "Cognigrape（Bionap 產品頁寫 cognigrape。展會預告寫 COGNIGRAPE）"
+      },
+      "patent": {
+        "note": "2026-12-10 用 Cognigrape、Bionap、葡萄汁萃取查公開專利，這次打開的產品頁、展會預告與 2024 年論文沒有專利號。沒有讀到號碼，不填成無。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-10",
+          "channel": "exhibition",
+          "publisher": "Vitafoods Insights",
+          "title": "BIONAP brings the Mediterranean to Vitafoods Asia",
+          "url": "https://www.vitafoodsinsights.com/botanicals-herbs/bionap-brings-the-mediterranean-to-vitafoods-asia",
+          "whatItContributes": "2026-07-14：Vitafoods Asia 攤位 H5-E41 將介紹 COGNIGRAPE，並寫它是 NutraIngredients Europe Award 2026 心智與情緒類入圍。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "supplier_site",
+          "publisher": "Bionap",
+          "title": "Cognigrape",
+          "url": "https://bionap.com/products/cognigrape",
+          "whatItContributes": "紅葡萄汁粉末、每日 250 毫克、前花青素與 malvidin-3-glucoside 規格，以及產品圖。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "paper",
+          "publisher": "Foods",
+          "title": "Standardized grape extract and cognitive performance",
+          "url": "https://www.mdpi.com/2304-8158/13/18/2999",
+          "whatItContributes": "96 人、250 毫克、84 天，以及萃取承載在麥芽糊精上。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-10 以 Cognigrape、cognigrape、Bionap、紅葡萄汁、Vitis vinifera 果汁，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開綠茵代理原料頁與怡得原料表。綠茵寫 Natac 西班牙葡萄萃取（白藜蘆醇）與美國葡萄子萃取。怡得寫葡萄籽前花青素與葡萄皮白藜蘆醇。都沒有 Cognigrape。Bionap 產品頁寫銷售有地區限制，沒有點名台灣公司。既有日報裡統園、和聚代理的是 Bionap 其他商品，這次檢索沒有把 Cognigrape 連到那兩家的產品頁，不把同廠其他商品當成這支的代理。發布前再以「Cognigrape 台灣」「紅葡萄汁萃取 Bionap 代理」複查，沒有這個商品名的台灣產品頁。查核日 2026-12-10。",
+        "supplierCountry": "義大利（2024 年論文寫 Belpasso, Catania）",
+        "supplierName": "Bionap S.r.l.",
+        "taiwanPartyName": "本次查無 Cognigrape 的台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "學名 Vitis vinifera 有 4 筆。果實列名且備註空白。種子或果皮萃取物以前花青素計，每日 150 毫克。葉的紅葡萄葉萃取物每日 720 毫克。根、莖、藤、嫩芽是未確認安全性，尚不得作為食品原料。Cognigrape 官網寫紅葡萄汁粉末，商品名沒有列上。",
+        "lookupDate": "2026-12-10",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-10 兩個官方頁都在 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。四筆葡萄的部位與限量依查詢助手，時間戳 2026-12-10 06:14。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Vitis vinifera",
+            "matchedName": "葡萄（果實；種子、果皮；根、莖、藤、嫩芽）；紅葡萄葉萃取物",
+            "note": "未確認的是根、莖、藤、嫩芽那一筆。果實是另一筆，可供食品使用。Cognigrape 這個商標是 0 筆。關鍵字「葡萄」有 33 筆，多半是葡萄糖等別的品項，不以那個數字為準。",
+            "restrictionNote": "種子或果皮萃取物以前花青素計每日 150 毫克。紅葡萄葉萃取物每日 720 毫克。果實備註空白。根、莖、藤、嫩芽未經確認其食用安全性前，不得供為食品原料使用。",
+            "resultCount": 4,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "葡萄汁",
+            "matchedName": "",
+            "note": "紅葡萄汁、Cognigrape 都是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Vitis vinifera",
+            "matchedName": "",
+            "note": "Cognigrape 在添加物是 0 筆。關鍵字「葡萄」會命中葡萄糖酸鹽等，不是這支果汁萃取。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Vitis",
+            "matchedName": "",
+            "note": "更新歷程 2026-12-10 06:14（台北）的變更清單是空的。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
         "notes": "從 NutraIngredients 2026-10-14 SupplySide Global 展場預告的 Kyowa Hakko 攤位進入，再對協和產品頁、Cognizin 專利新聞、兩篇人體試驗。台灣關聯打開 heal.com.tw 成品頁與亨元首頁；前者是成品自述，後者沒有這個商品名。",
         "scoutDate": "2026-11-12"
       },
@@ -46069,6 +46876,125 @@
     },
     {
       "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2026-12-09 的採訪進入官網 Edge 頁與合作頁。序列與劑量都沒有公開，動物敘述前後不一致，所以文獻維持未知。",
+        "scoutDate": "2026-12-10"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "NutraIngredients，2026-12-09：執行長 Shay Hilel 在 SupplySide Global 2026 說，Lembas Edge 要支持身體自己分泌 GLP-1、飽足、血糖與食慾，並說胜肽會包覆、在腸道釋放。新聞寫人體試驗在美國與加拿大進行中，又寫試驗據稱已經做過。兩句都留下。商業上市寫 2027 年初，先做美國。",
+          "官網 Edge 頁：標題寫肥胖大鼠 28 天的體重變化，內文又寫胜肽增加飽足相關激素、減少進食與體重，並以 semaglutide 為藥理對照。頁末星號寫研究是小鼠、胜肽注射一次。標題與星號不一致，頁上沒有數字。這是供應商頁，沒有論文連結。"
+        ],
+        "dosageNote": "沒有讀到供應商建議劑量或試驗劑量。平台沒有這支商品的限量。大鼠 28 天與小鼠單次注射是同一頁的兩種寫法，不把其中一種當成已經確認的設計。",
+        "suggestedDosage": "新聞、常見問答與 Edge 頁這次都沒有寫每日毫克。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "lembas-edge",
+      "images": [
+        {
+          "caption": "Lembas 官網標誌。這次沒有看到胜肽粉末的照片。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://static.wixstatic.com/media/53a96c_1987623ae96d45019b2526aab51d7dc9~mv2.png/v1/fill/w_308,h_88,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/53a96c_1987623ae96d45019b2526aab51d7dc9~mv2.png"
+        }
+      ],
+      "literature": {
+        "note": "新聞沒有附上已發表的人體論文。官網的動物敘述前後不一致，而且沒有期刊出處。不把供應商頁標成動物或臨床證據。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "precision-fermented food-derived peptide",
+        "commonZh": "精準發酵的食品來源胜肽",
+        "scientific": "不適用單一學名。NutraIngredients 寫序列出現在食品系統常見蛋白裡，但以精準發酵生產，不是從原食物直接萃取。序列、來源蛋白與生產菌這次都沒有公開。",
+        "trade": "Lembas Edge（官網寫 Lembas Edge。新聞亦寫 Lembas Edge）"
+      },
+      "patent": {
+        "note": "官網寫使用授權中的大學技術，並寫專利申請中。頁上沒有公開號或申請號。沒有號碼，不填成有，也不填成無。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-10",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "Lembas targets post-GLP-1 market with food-derived peptide",
+          "url": "https://www.nutraingredients.com/Article/2026/12/09/lembas-targets-post-glp-1-market-with-food-derived-peptide-for-metabolic-health/",
+          "whatItContributes": "2026-12-09：以色列公司、精準發酵、序列未從原食物萃取、試驗狀態的兩種說法，以及 2027 年初美國上市。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "supplier_site",
+          "publisher": "Lembas",
+          "title": "Lembas Edge",
+          "url": "https://www.hellolembas.com/contact/lembasedge",
+          "whatItContributes": "供應商的 GLP-1 與飽足說法，以及大鼠 28 天與小鼠單次注射兩種不一致的動物敘述。沒有劑量。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "supplier_site",
+          "publisher": "Lembas",
+          "title": "Lembas partnerships",
+          "url": "https://www.hellolembas.com/contact/partnerships",
+          "whatItContributes": "合作頁寫與 Organoleaf 做軟糖。沒有寫該公司的國家。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-10 以 Lembas、Lembas Edge、hellolembas、精準發酵胜肽、GLP-1 胜肽，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開官網首頁、常見問答、Edge 頁與合作頁。合作頁寫與 Organoleaf 做軟糖，頁上沒有 Organoleaf 的國家或台灣地址，不能當成台灣廠商。官網沒有台灣經銷名單。發布前再以「Lembas 台灣」「Lembas 胜肽 代理」複查，沒有台灣產品頁。查核日 2026-12-10。",
+        "supplierCountry": "以色列（NutraIngredients 寫 Israeli startup。官網這次沒有印街道地址）",
+        "supplierName": "Lembas",
+        "taiwanPartyName": "本次查無 Lembas Edge 的台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "Lembas、Lembas Edge 在原料與添加物都是 0 筆。序列與來源蛋白沒有公開，不能對到某一筆已列名的蛋白或胜肽。查無不是准用，也不是禁用。公司寫預計 2027 年初才在美國上市。",
+        "lookupDate": "2026-12-10",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-10 兩個官方頁都在 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。商品名查無依查詢助手，時間戳 2026-12-10 06:14。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Lembas",
+            "matchedName": "",
+            "note": "Lembas Edge 也是 0 筆。沒有序列，不用寬泛的「胜肽」筆數當成這支原料。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Lembas",
+            "matchedName": "",
+            "note": "Lembas Edge 在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Lembas",
+            "matchedName": "",
+            "note": "更新歷程 2026-12-10 06:14（台北）的變更清單是空的。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
         "channel": "industry_report",
         "notes": "從 Nutrition Insight 2026-11-05 腦健康產業訪談進入，再對 Saanroo 與 Pharmako 產品頁、PMC10891801，以及 2018 年 LipiSperse 專利新聞。台灣關聯打開生資總表、HydroCurc 頁與和聚 Testofen 頁，確認同集團其他商品沒有寫 Levagen。",
         "scoutDate": "2026-11-12"
@@ -47432,6 +48358,263 @@
           }
         ],
         "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 Nutritional Outlook 2026-05-12 的生育力報導進入 Gnosis 頁、2000 規格單與登盛原料表。文章把 Lynside 與 Quatrefolic 並提，葉酸那一支已另有收錄。",
+        "scoutDate": "2026-12-10"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Nutritional Outlook，2026-05-12：Gnosis by Lesaffre 資深產品經理 Stefania Sala 說，把 Quatrefolic 與硒酵母 Lynside Forte Se+ 放在一起，是為了男性與女性生育力。她說有機硒有助降低同半胱胺酸，並提到抗氧化、胚胎發育、精子生成與精子活動力。這是受訪說明，不是一篇 Lynside 試驗的結果。",
+          "Forte Se+ 2000 規格單：寫硒以有機形式結合，主要是 L-硒代蛋胺酸，並指向 EFSA 2008 年意見，寫生物利用率高於無機硒。這次沒有打開該意見全文。"
+        ],
+        "dosageNote": "沒有讀到供應商的每日建議份量。原料硒酵母與膠囊錠劑的硒上限都是每日 200 微克。2000 微克／克是 2000 這個規格的含量，不是建議食用量。1200 這個規格的含量這次沒有在原廠規格單上讀到。",
+        "suggestedDosage": "這次打開的產業報導與 Gnosis 文字沒有寫每日毫克。規格單寫 Forte Se+ 2000 的硒是每克 2000 至 2400 微克。登盛表的品名是 Se+1200，表上沒有含量。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "lynside-forte-se",
+      "images": [],
+      "literature": {
+        "note": "規格單指向 EFSA Journal 2008 的硒酵母意見（DOI 10.2903/j.efsa.2008.766），這次沒有讀全文，不把那份意見標成這支商品的臨床試驗。Sala 的句子是配方說明。SelenoExcell 的試驗是另一個品牌，不算進來。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "selenium-enriched yeast",
+        "commonZh": "硒酵母",
+        "scientific": "Saccharomyces cerevisiae。規格單寫發酵時把硒併入菌體，主要形式是 L-硒代蛋胺酸。不是鋅酵母，也不是啤酒酵母發酵物。",
+        "trade": "Lynside Forte Se+（Nutritional Outlook 寫 Lynside Forte Se+。登盛表寫 Lynside Forte Se+1200。這次讀到的規格單是 Forte Se+ 2000）"
+      },
+      "patent": {
+        "note": "2026-12-10 用 Lynside、Forte Se、Lesaffre selenium yeast 查公開專利。規格單、產業報導與較早讀到的產品文字都沒有專利號。沒有讀到號碼，不填成無。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-10",
+          "channel": "industry_report",
+          "publisher": "Nutritional Outlook",
+          "title": "The Science Behind Women’s Fertility Supplements",
+          "url": "https://www.nutritionaloutlook.com/view/the-science-behind-women-s-fertility-supplements",
+          "whatItContributes": "2026-05-12：點名 Lynside Forte Se+，並引 Stefania Sala 說明與 Quatrefolic 並用的理由。沒有試驗人數或劑量。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "supplier_site",
+          "publisher": "Gnosis by Lesaffre",
+          "title": "Lynside Forte Se+",
+          "url": "https://gnosisbylesaffre.com/ingredient/forte-se/",
+          "whatItContributes": "商品名、有機結合硒與硒代蛋胺酸的製程描述。同日稍後直接連線被擋（403），沒有取得產品圖。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "other",
+          "publisher": "經銷規格單（生產地寫 Red Star Yeast，Cedar Rapids）",
+          "title": "LYNSIDE FORTE Se+ 2000 technical data sheet",
+          "url": "http://www.vizian.cz/dokumenty/selen_specifikace.pdf",
+          "whatItContributes": "2000 規格的硒含量 2000 至 2400 微克／克，以及美國工廠地址。不是登盛表上的 1200 規格。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "other",
+          "publisher": "登盛企業",
+          "title": "登盛企業特殊營養成分",
+          "url": "https://www.masterasia.com.tw/content.php?id=5707",
+          "whatItContributes": "原料表有 Lynside Forte Se+1200。表上沒有寫代理或獨家。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-10 以 Lynside、Lynside Forte Se、硒酵母、Lesaffre、樂斯福、Gnosis，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開登盛企業特殊營養成分表。表上有「硒酵母 Lynside Forte Se+1200 (Selenium yeast)」，同一表還有鉻酵母、鉬酵母、鋅酵母與酵母維生素 B。表格沒有「代理」「總代理」或「獨家」，也沒有樂斯福的任命文字。Gnosis 產品頁後來被直接連線擋下（403）；較早讀到的內文沒有台灣名單。發布前再以「Lynside 台灣 代理」「硒酵母 樂斯福」複查，沒有第二家點名這個商品名，也沒有原廠經銷名單。查核日 2026-12-10。",
+        "supplierCountry": "品牌是樂斯福體系；規格單寫的工廠在美國愛荷華州 Cedar Rapids",
+        "supplierName": "Gnosis by Lesaffre（規格單生產地寫 Red Star Yeast，Cedar Rapids）",
+        "taiwanPartyName": "登盛企業（特殊營養成分表列出 Lynside Forte Se+1200；表上沒有寫代理或獨家）"
+      },
+      "tfda": {
+        "evidenceNotes": "原料「硒酵母」列名，學名釀酒酵母，菌體，硒每日不得超過 200 微克。添加物「硒」有 8 筆鹽類，膠囊與錠劑的硒同樣不得高於 200 微克。商品名 Lynside 沒有列上。原料與添加物都命中，酵母和硒鹽不是同一筆。",
+        "lookupDate": "2026-12-10",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-10 兩個官方頁都在 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。硒酵母與硒鹽的內文依查詢助手，時間戳 2026-12-10 06:14。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "硒酵母",
+            "matchedName": "硒酵母",
+            "note": "外文名 Selenium yeast，學名 Saccharomyces cerevisiae，部位菌體。Lynside 是 0 筆。",
+            "restrictionNote": "硒之每日最高攝食量不得超過200 μg。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "硒",
+            "matchedName": "硒酸鈉、亞硒酸鈉、二氧化硒、檸檬酸硒、HAP 螯合硒、HVP 螯合硒、半胱胺酸硒、甲硫胺酸硒",
+            "note": "硒酵母在添加物是 0 筆。這些是硒鹽，不是 Lynside。",
+            "restrictionNote": "膠囊狀、錠狀且標示每日食用量者，硒總量不得高於 200 μg。亞硒酸鈉另有一至三歲幼兒奶粉 20 μg 的寫法。",
+            "resultCount": 8,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "硒酵母",
+            "matchedName": "",
+            "note": "更新歷程 2026-12-10 06:14（台北）的變更清單是空的。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Vitafoods Europe 2026 的展品頁進入 Expanscience 產品頁、2025 年新聞稿與臨床登記。綠茵、怡得、崴達的瑪卡是別的供應商。",
+        "scoutDate": "2026-12-10"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Vitafoods Europe 2026 產品頁與 Expanscience 產品頁：有機紅瑪卡根萃取，寫體外試驗支持肌肉張力與骨密度，並指向更年期與健康老化。這是展會與供應商的說法，頁上沒有人體試驗結果。",
+          "2025-11-05 新聞稿：在 SupplySide Global 向美國市場推出，寫更年期期間的活動力、肌肉與骨密度。稿上沒有人數、劑量或對照組。"
+        ],
+        "dosageNote": "290 毫克是那份登記的計畫劑量，不是已完成試驗的結果，也不是產品頁印出的建議量。平台的馬卡根沒有每日毫克。",
+        "suggestedDosage": "產品頁與展會頁這次沒有寫每日毫克。已登記、尚未開始收案的 NCT07816172 寫每日兩顆、合計 290 毫克、12 週。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "macanity",
+      "images": [
+        {
+          "caption": "Expanscience Macanity 產品頁主圖。檔名是 recette，這次沒有另看到原料粉末特寫。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.expanscience-ingredients.com/sites/default/files/node/field_main_picture/2025-10/recette_carre_6.jpg"
+        }
+      ],
+      "literature": {
+        "note": "展會頁寫專有體外試驗，這次沒有打開那份體外報告。NCT07816172 預計收 200 人，狀態是尚未開始收案，沒有結果。不把其他瑪卡論文算成 Macanity 的人體資料。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "red maca root extract",
+        "commonZh": "紅瑪卡根萃取",
+        "scientific": "Lepidium meyenii Walp.。新鮮紅瑪卡根，水醇萃取，在法國加工。產品頁寫苄基硫苷至少 1.5%（HPLC），並寫不含咪唑類生物鹼。不是夏威夷豆。",
+        "trade": "Macanity Bio（展會頁寫 MACANITY Bio。登記寫 Macanity。產品頁寫 Macanity）"
+      },
+      "patent": {
+        "note": "2026-12-10 用 Macanity、Expanscience、Lepidium meyenii 查公開專利。這次打開的產品頁、展會頁與新聞稿沒有專利號。US6878731 是另一家公司的瑪卡咪唑生物鹼，不是這支原料；Macanity 頁寫的是不含這類生物鹼。沒有讀到號碼，不填成無。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-10",
+          "channel": "exhibition",
+          "publisher": "Vitafoods Europe",
+          "title": "MACANITY Bio at Vitafoods Europe 2026",
+          "url": "https://visitor.vitafoodsglobal.com/event/vitafoods-europe-2026/product/UHJvZHVjdF8xNDM5NjQ5",
+          "whatItContributes": "展品頁：有機紅瑪卡、苄基硫苷至少 1.5%，並寫體外試驗與骨、肌肉。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "supplier_site",
+          "publisher": "Expanscience Ingrédients",
+          "title": "Macanity Bio",
+          "url": "https://www.expanscience-ingredients.com/en/our-active-sensorial-ingredients/nutraceutical/macanity",
+          "whatItContributes": "學名、新鮮紅瑪卡根、秘魯來源、法國水醇萃取，以及產品頁主圖。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "other",
+          "publisher": "Laboratoires Expanscience",
+          "title": "Expanscience presents TULSINITY and MACANITY Bio",
+          "url": "https://www.expanscience.com/sites/default/files/press_release/TULSINITY%C2%AE-and-MACANITY%C2%AEBio-press-release-presse_251105.pdf",
+          "whatItContributes": "2025-11-05：SupplySide Global 向美國市場推出，並寫不含咪唑生物鹼。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "other",
+          "publisher": "ClinicalTrials.gov",
+          "title": "NCT07816172 Effects of Macanity on urinary health",
+          "url": "https://clinicaltrials.gov/study/NCT07816172",
+          "whatItContributes": "尚未開始收案。計畫每日 290 毫克、12 週。合作者寫 Laboratoires Expanscience。沒有結果。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-10 以 Macanity、MACANITY、Expanscience、紅瑪卡、Lepidium meyenii、苄基硫苷，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開綠茵、怡得、崴達的頁。三頁都是瑪卡根，但都沒有 Macanity 或 Expanscience。崴達的「代理」是該公司對 MADX10 的自述，不是 Expanscience 的經銷名單，也不寫獨家。Expanscience 產品頁與 2025-11-05 新聞稿沒有台灣公司。同植物其他商品不升成這個品牌的代理。發布前再以「Macanity 台灣」「Expanscience 瑪卡 代理」複查，沒有這個商品名的台灣產品頁。查核日 2026-12-10。",
+        "supplierCountry": "法國加工；根來自秘魯（產品頁寫 Fair For Life 供應鏈，並寫 2016 年取得利馬的 Deshidratados Tropicales）",
+        "supplierName": "Laboratoires Expanscience（原料頁寫 Expanscience Ingrédients）",
+        "taiwanPartyName": "綠茵生技（頁上是 Givaudan 的美國馬卡萃取，不是 Macanity）；怡得國際（原料表有水溶瑪卡萃取 10:1，沒有品牌名）；崴達國際（該公司自述代理 MADX10，製造商寫 Zanaceutica）"
+      },
+      "tfda": {
+        "evidenceNotes": "原料「馬卡；貓戈」列名，學名 Lepidium meyenii，部位根，備註空白。商品名 Macanity、寫法「瑪卡」、添加物都是 0 筆。這是根，不是夏威夷豆。",
+        "lookupDate": "2026-12-10",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-10 兩個官方頁都在 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。馬卡根的列名依查詢助手，時間戳 2026-12-10 06:14。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "馬卡",
+            "matchedName": "馬卡；貓戈",
+            "note": "外文名 Maca。學名 Lepidium meyenii Walp. 與 Lepidium Peruvianum Chacon。部位根。大分類是可供食品使用之原料。Macanity 是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "瑪卡",
+            "matchedName": "",
+            "note": "這個常見寫法是 0 筆。列名用的是「馬卡」。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "馬卡",
+            "matchedName": "",
+            "note": "Lepidium、Macanity 在添加物都是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "馬卡",
+            "matchedName": "",
+            "note": "更新歷程 2026-12-10 06:14（台北）的變更清單是空的。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
       }
     },
     {
@@ -57577,6 +58760,149 @@
             "keyword": "馬鈴薯",
             "matchedName": "",
             "note": "助手更新歷程（2026-11-01 至 2026-11-18）沒有這筆異動。資料時間戳 2026-11-18 06:20。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 Nutrition Insight 2026-12-08 的重現試驗進入論文與官網。漢馨與若亞方舟的馬鈴薯頁是蛋白酶抑制劑或複方，沒有寫 Solnul。",
+        "scoutDate": "2026-12-10"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Bush 等，Nutrients，2026：70 位健康成人，每日 3.5 克 Solnul 或 7 克高支鏈澱粉安慰劑，四週。雙歧桿菌相對量增加（p=0.049），正常型大便次數較多（p=0.0077）。主要終點阿克曼氏菌與安慰劑沒有差別（p=0.49）。腸胃症狀量表沒有變化，沒有嚴重不良事件。",
+          "Nutrition Insight 引 Bush：同一劑量在兩個獨立族群都看到雙歧桿菌增加與大便型態正常化，腸胃沒有副作用。這是作者對重現試驗的說法。阿克曼氏菌對安慰劑沒有顯著差，報導沒有改寫成已經重現。"
+        ],
+        "dosageNote": "3.5 克是兩次試驗用的每日劑量，不是平台上限。原料與添加物都沒有這支抗性澱粉的限量。安慰劑是另一種可消化玉米澱粉，不是 Solnul。",
+        "suggestedDosage": "論文與 Nutrition Insight 用的是每日 3.5 克 Solnul。該批抗性澱粉 61.4%，文中寫每份至少 2.1 克抗性澱粉。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "solnul",
+      "images": [
+        {
+          "caption": "Solnul 官網標誌。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://solnul.com/wp-content/uploads/2024/06/Solnul-Logo-RGB.png"
+        }
+      ],
+      "literature": {
+        "note": "人體資料是健康成人的菌相與大便型態，不是疾病治療。",
+        "refs": [
+          {
+            "note": "隨機雙盲，35 對 35，每日 3.5 克，四週。登錄 NCT06949631。主要終點阿克曼氏菌沒有對安慰劑達顯著。",
+            "title": "Bush 等，Examining the Gastrointestinal Effects of Solnul，Nutrients 2026;18(21):3538",
+            "url": "https://www.mdpi.com/2072-6643/18/21/3538"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "resistant potato starch",
+        "commonZh": "抗性馬鈴薯澱粉",
+        "scientific": "Solanum tuberosum。第二型抗性澱粉，製程保留澱粉顆粒。2026 年論文寫以 AOAC 2002.02 計，該批抗性澱粉 61.4%（批號 008546）。不是蛋白酶抑制劑 II，也不是化學修飾澱粉。",
+        "trade": "Solnul（MSP Starch Products 的商品名。頁上寫 Solnul）"
+      },
+      "patent": {
+        "note": "首頁把這個號碼放在 Solnul 名下。請求項範圍這次沒有核完，不把首頁的「專利組合」寫成已經讀過的權利範圍。",
+        "refs": [
+          {
+            "note": "2026-12-10 Solnul 首頁寫專利 US11058711B2，並寫另有申請中專利。同日 Google Patents 標題讀到這句，隨後頁面擋住自動查詢，請求項與受讓人沒有讀完。",
+            "title": "US11058711B2 Use of resistant potato starch as a prebiotic to modify microbiota",
+            "url": "https://patents.google.com/patent/US11058711B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-10",
+          "channel": "news",
+          "publisher": "Nutrition Insight",
+          "title": "Solnul resistant potato starch boosts Bifidobacterium in second trial",
+          "url": "https://www.nutritioninsight.com/news/solnul-resistant-potato-starch-prebiotic-replication-trial.html",
+          "whatItContributes": "2026-12-08：70 人、每日 3.5 克、雙歧桿菌與大便型態，以及歐洲經銷 Lehvoss。阿克曼氏菌對安慰劑沒有顯著差。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "paper",
+          "publisher": "Nutrients",
+          "title": "Examining the Gastrointestinal Effects of Solnul",
+          "url": "https://www.mdpi.com/2072-6643/18/21/3538",
+          "whatItContributes": "試驗設計、61.4% 抗性澱粉、p 值，以及供應商 MSP Starch Products。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "supplier_site",
+          "publisher": "MSP Starch Products",
+          "title": "Solnul",
+          "url": "https://solnul.com/",
+          "whatItContributes": "商品名、加拿大地址、專利號 US11058711B2，以及官網標誌。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-10 以 Solnul、MSP Starch、resistant potato starch、抗性馬鈴薯澱粉、抗性澱粉，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。打開漢馨的 SolaThin 頁與若亞方舟的馬鈴薯胜肽酵母蛋白沖泡粉頁：前者是 Cyvex 的馬鈴薯汁蛋白酶抑制劑，後者是複方，文中提到抗性澱粉，成分不是 Solnul。Nutrition Insight 寫歐洲經銷是 Lehvoss Nutrition，不是台灣公司。Solnul 首頁沒有台灣名單。發布前再以「Solnul 台灣」「MSP Starch 代理」複查，沒有台灣產品頁點名 Solnul。查核日 2026-12-10。",
+        "supplierCountry": "加拿大（論文與官網寫 Carberry, Manitoba）",
+        "supplierName": "MSP Starch Products Inc.",
+        "taiwanPartyName": "本次查無 Solnul 的台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "抗性澱粉、Solnul、Solanum tuberosum 在原料與添加物都是 0 筆。原料「馬鈴薯」命中的是澱粉糊精，由馬鈴薯製得，不是這支保留顆粒的第二型抗性澱粉。添加物裡的修飾澱粉是化學處理澱粉。馬鈴薯塊莖沒有單獨列名。",
+        "lookupDate": "2026-12-10",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-10 兩個官方頁都在 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。筆數與內文依查詢助手，時間戳 2026-12-10 06:14。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "抗性澱粉",
+            "matchedName": "",
+            "note": "Solnul、Solanum tuberosum 也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "馬鈴薯",
+            "matchedName": "澱粉糊精",
+            "note": "外文名 Lactwei（amylogen, amylodextrin）。不是 Solnul，也不是第二型抗性澱粉。",
+            "restrictionNote": "由馬鈴薯製得。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "抗性澱粉",
+            "matchedName": "",
+            "note": "Solnul 是 0 筆。關鍵字「澱粉」會命中酸處理澱粉等化學修飾澱粉，那些不是這支原料。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "抗性澱粉",
+            "matchedName": "",
+            "note": "更新歷程 2026-12-10 06:14（台北）的變更清單是空的，沒有這個詞。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",

@@ -1,0 +1,119 @@
+{
+  "id": "lembas-edge",
+  "example": false,
+  "names": {
+    "commonZh": "精準發酵的食品來源胜肽",
+    "commonEn": "precision-fermented food-derived peptide",
+    "trade": "Lembas Edge（官網寫 Lembas Edge。新聞亦寫 Lembas Edge）",
+    "scientific": "不適用單一學名。NutraIngredients 寫序列出現在食品系統常見蛋白裡，但以精準發酵生產，不是從原食物直接萃取。序列、來源蛋白與生產菌這次都沒有公開。"
+  },
+  "supply": {
+    "supplierName": "Lembas",
+    "supplierCountry": "以色列（NutraIngredients 寫 Israeli startup。官網這次沒有印街道地址）",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 Lembas Edge 的台灣關聯廠商",
+    "relationshipNote": "2026-12-10 以 Lembas、Lembas Edge、hellolembas、精準發酵胜肽、GLP-1 胜肽，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開官網首頁、常見問答、Edge 頁與合作頁。合作頁寫與 Organoleaf 做軟糖，頁上沒有 Organoleaf 的國家或台灣地址，不能當成台灣廠商。官網沒有台灣經銷名單。發布前再以「Lembas 台灣」「Lembas 胜肽 代理」複查，沒有台灣產品頁。查核日 2026-12-10。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "Lembas、Lembas Edge 在原料與添加物都是 0 筆。序列與來源蛋白沒有公開，不能對到某一筆已列名的蛋白或胜肽。查無不是准用，也不是禁用。公司寫預計 2027 年初才在美國上市。",
+    "lookupDate": "2026-12-10",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Lembas",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Lembas Edge 也是 0 筆。沒有序列，不用寬泛的「胜肽」筆數當成這支原料。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Lembas",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Lembas Edge 在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Lembas",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程 2026-12-10 06:14（台北）的變更清單是空的。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-10 兩個官方頁都在 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。商品名查無依查詢助手，時間戳 2026-12-10 06:14。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "NutraIngredients，2026-12-09：執行長 Shay Hilel 在 SupplySide Global 2026 說，Lembas Edge 要支持身體自己分泌 GLP-1、飽足、血糖與食慾，並說胜肽會包覆、在腸道釋放。新聞寫人體試驗在美國與加拿大進行中，又寫試驗據稱已經做過。兩句都留下。商業上市寫 2027 年初，先做美國。",
+      "官網 Edge 頁：標題寫肥胖大鼠 28 天的體重變化，內文又寫胜肽增加飽足相關激素、減少進食與體重，並以 semaglutide 為藥理對照。頁末星號寫研究是小鼠、胜肽注射一次。標題與星號不一致，頁上沒有數字。這是供應商頁，沒有論文連結。"
+    ],
+    "suggestedDosage": "新聞、常見問答與 Edge 頁這次都沒有寫每日毫克。",
+    "dosageNote": "沒有讀到供應商建議劑量或試驗劑量。平台沒有這支商品的限量。大鼠 28 天與小鼠單次注射是同一頁的兩種寫法，不把其中一種當成已經確認的設計。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "官網寫使用授權中的大學技術，並寫專利申請中。頁上沒有公開號或申請號。沒有號碼，不填成有，也不填成無。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "新聞沒有附上已發表的人體論文。官網的動物敘述前後不一致，而且沒有期刊出處。不把供應商頁標成動物或臨床證據。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://static.wixstatic.com/media/53a96c_1987623ae96d45019b2526aab51d7dc9~mv2.png/v1/fill/w_308,h_88,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/53a96c_1987623ae96d45019b2526aab51d7dc9~mv2.png",
+      "localPath": "",
+      "caption": "Lembas 官網標誌。這次沒有看到胜肽粉末的照片。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lembas targets post-GLP-1 market with food-derived peptide",
+      "url": "https://www.nutraingredients.com/Article/2026/12/09/lembas-targets-post-glp-1-market-with-food-derived-peptide-for-metabolic-health/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-10",
+      "whatItContributes": "2026-12-09：以色列公司、精準發酵、序列未從原食物萃取、試驗狀態的兩種說法，以及 2027 年初美國上市。"
+    },
+    {
+      "title": "Lembas Edge",
+      "url": "https://www.hellolembas.com/contact/lembasedge",
+      "publisher": "Lembas",
+      "channel": "supplier_site",
+      "accessed": "2026-12-10",
+      "whatItContributes": "供應商的 GLP-1 與飽足說法，以及大鼠 28 天與小鼠單次注射兩種不一致的動物敘述。沒有劑量。"
+    },
+    {
+      "title": "Lembas partnerships",
+      "url": "https://www.hellolembas.com/contact/partnerships",
+      "publisher": "Lembas",
+      "channel": "supplier_site",
+      "accessed": "2026-12-10",
+      "whatItContributes": "合作頁寫與 Organoleaf 做軟糖。沒有寫該公司的國家。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-10",
+    "notes": "從 NutraIngredients 2026-12-09 的採訪進入官網 Edge 頁與合作頁。序列與劑量都沒有公開，動物敘述前後不一致，所以文獻維持未知。"
+  }
+}

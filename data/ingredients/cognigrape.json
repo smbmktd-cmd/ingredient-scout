@@ -1,0 +1,135 @@
+{
+  "id": "cognigrape",
+  "example": false,
+  "names": {
+    "commonZh": "紅葡萄汁萃取物",
+    "commonEn": "red grape juice extract",
+    "trade": "Cognigrape（Bionap 產品頁寫 cognigrape。展會預告寫 COGNIGRAPE）",
+    "scientific": "Vitis vinifera L.。紅葡萄汁做成的粉末萃取。2024 年論文寫噴霧乾燥，載體有麥芽糊精。不是種子萃取，也不是果皮或葉。"
+  },
+  "supply": {
+    "supplierName": "Bionap S.r.l.",
+    "supplierCountry": "義大利（2024 年論文寫 Belpasso, Catania）",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 Cognigrape 的台灣關聯廠商",
+    "relationshipNote": "2026-12-10 以 Cognigrape、cognigrape、Bionap、紅葡萄汁、Vitis vinifera 果汁，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開綠茵代理原料頁與怡得原料表。綠茵寫 Natac 西班牙葡萄萃取（白藜蘆醇）與美國葡萄子萃取。怡得寫葡萄籽前花青素與葡萄皮白藜蘆醇。都沒有 Cognigrape。Bionap 產品頁寫銷售有地區限制，沒有點名台灣公司。既有日報裡統園、和聚代理的是 Bionap 其他商品，這次檢索沒有把 Cognigrape 連到那兩家的產品頁，不把同廠其他商品當成這支的代理。發布前再以「Cognigrape 台灣」「紅葡萄汁萃取 Bionap 代理」複查，沒有這個商品名的台灣產品頁。查核日 2026-12-10。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "學名 Vitis vinifera 有 4 筆。果實列名且備註空白。種子或果皮萃取物以前花青素計，每日 150 毫克。葉的紅葡萄葉萃取物每日 720 毫克。根、莖、藤、嫩芽是未確認安全性，尚不得作為食品原料。Cognigrape 官網寫紅葡萄汁粉末，商品名沒有列上。",
+    "lookupDate": "2026-12-10",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Vitis vinifera",
+        "category": "",
+        "resultCount": 4,
+        "matchedName": "葡萄（果實；種子、果皮；根、莖、藤、嫩芽）；紅葡萄葉萃取物",
+        "restrictionNote": "種子或果皮萃取物以前花青素計每日 150 毫克。紅葡萄葉萃取物每日 720 毫克。果實備註空白。根、莖、藤、嫩芽未經確認其食用安全性前，不得供為食品原料使用。",
+        "unconfirmedSafety": true,
+        "note": "未確認的是根、莖、藤、嫩芽那一筆。果實是另一筆，可供食品使用。Cognigrape 這個商標是 0 筆。關鍵字「葡萄」有 33 筆，多半是葡萄糖等別的品項，不以那個數字為準。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "葡萄汁",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "紅葡萄汁、Cognigrape 都是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Vitis vinifera",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Cognigrape 在添加物是 0 筆。關鍵字「葡萄」會命中葡萄糖酸鹽等，不是這支果汁萃取。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Vitis",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程 2026-12-10 06:14（台北）的變更清單是空的。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-10 兩個官方頁都在 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。四筆葡萄的部位與限量依查詢助手，時間戳 2026-12-10 06:14。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Bionap 產品頁：紅葡萄汁粉末，建議每日 250 毫克，並寫兩篇隨機雙盲安慰劑對照試驗支持腦部健康。規格寫前花青素大於 9%，花青素以 malvidin-3-glucoside 計 4% 至 5%。這些是供應商句子。",
+      "Foods，2024：96 位健康年長成人，每日 250 毫克 Cognigrape 或安慰劑，84 天。摘要寫立即與延遲記憶、視覺空間、語言與注意力有改善，14 天內就出現，選擇性注意力在第一劑後 90 分鐘有改善。摘要沒有給分數差額。"
+    ],
+    "suggestedDosage": "Bionap 產品頁與 2024 年試驗都是每日 250 毫克。試驗膠囊裡的萃取承載在麥芽糊精上。",
+    "dosageNote": "250 毫克是供應商建議，也是這篇試驗的每日劑量，不是平台上限。若被當成種子或果皮萃取物，前花青素每日上限是 150 毫克；果汁這筆沒有這個上限。產品頁只寫前花青素大於 9%，沒有給每一批的毫克數。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-10 用 Cognigrape、Bionap、葡萄汁萃取查公開專利，這次打開的產品頁、展會預告與 2024 年論文沒有專利號。沒有讀到號碼，不填成無。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Standardized Grape Extract Improves Short- and Long-Term Cognitive Performances，Foods 2024;13(18):2999",
+        "url": "https://www.mdpi.com/2304-8158/13/18/2999",
+        "note": "隨機雙盲，96 人，每日 250 毫克，84 天，另有服後 90 分鐘的選擇性注意力。登錄 ISRCTN10100061。Bionap 人員為作者。"
+      }
+    ],
+    "note": "人體資料是健康年長成人的認知測驗。更早的 NCT03145987 也寫每日 250 毫克、12 週，這次沒有把那份登記的結果重算進來。"
+  },
+  "evidenceLevels": ["clinical"],
+  "images": [
+    {
+      "url": "https://bionap.com/assets/images/products/cognigrape/header_cognigrape.jpg",
+      "localPath": "",
+      "caption": "Bionap Cognigrape 產品頁頁首圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "BIONAP brings the Mediterranean to Vitafoods Asia",
+      "url": "https://www.vitafoodsinsights.com/botanicals-herbs/bionap-brings-the-mediterranean-to-vitafoods-asia",
+      "publisher": "Vitafoods Insights",
+      "channel": "exhibition",
+      "accessed": "2026-12-10",
+      "whatItContributes": "2026-07-14：Vitafoods Asia 攤位 H5-E41 將介紹 COGNIGRAPE，並寫它是 NutraIngredients Europe Award 2026 心智與情緒類入圍。"
+    },
+    {
+      "title": "Cognigrape",
+      "url": "https://bionap.com/products/cognigrape",
+      "publisher": "Bionap",
+      "channel": "supplier_site",
+      "accessed": "2026-12-10",
+      "whatItContributes": "紅葡萄汁粉末、每日 250 毫克、前花青素與 malvidin-3-glucoside 規格，以及產品圖。"
+    },
+    {
+      "title": "Standardized grape extract and cognitive performance",
+      "url": "https://www.mdpi.com/2304-8158/13/18/2999",
+      "publisher": "Foods",
+      "channel": "paper",
+      "accessed": "2026-12-10",
+      "whatItContributes": "96 人、250 毫克、84 天，以及萃取承載在麥芽糊精上。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-10",
+    "notes": "從 Vitafoods Asia 2026 的 Bionap 預告進入產品頁與 2024 年論文。綠茵與怡得的葡萄頁是果皮、種子或白藜蘆醇，不是這支果汁。"
+  }
+}

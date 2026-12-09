@@ -1,0 +1,120 @@
+{
+  "id": "lynside-forte-se",
+  "example": false,
+  "names": {
+    "commonZh": "硒酵母",
+    "commonEn": "selenium-enriched yeast",
+    "trade": "Lynside Forte Se+（Nutritional Outlook 寫 Lynside Forte Se+。登盛表寫 Lynside Forte Se+1200。這次讀到的規格單是 Forte Se+ 2000）",
+    "scientific": "Saccharomyces cerevisiae。規格單寫發酵時把硒併入菌體，主要形式是 L-硒代蛋胺酸。不是鋅酵母，也不是啤酒酵母發酵物。"
+  },
+  "supply": {
+    "supplierName": "Gnosis by Lesaffre（規格單生產地寫 Red Star Yeast，Cedar Rapids）",
+    "supplierCountry": "品牌是樂斯福體系；規格單寫的工廠在美國愛荷華州 Cedar Rapids",
+    "relationship": "unknown",
+    "taiwanPartyName": "登盛企業（特殊營養成分表列出 Lynside Forte Se+1200；表上沒有寫代理或獨家）",
+    "relationshipNote": "2026-12-10 以 Lynside、Lynside Forte Se、硒酵母、Lesaffre、樂斯福、Gnosis，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開登盛企業特殊營養成分表。表上有「硒酵母 Lynside Forte Se+1200 (Selenium yeast)」，同一表還有鉻酵母、鉬酵母、鋅酵母與酵母維生素 B。表格沒有「代理」「總代理」或「獨家」，也沒有樂斯福的任命文字。Gnosis 產品頁後來被直接連線擋下（403）；較早讀到的內文沒有台灣名單。發布前再以「Lynside 台灣 代理」「硒酵母 樂斯福」複查，沒有第二家點名這個商品名，也沒有原廠經銷名單。查核日 2026-12-10。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "原料「硒酵母」列名，學名釀酒酵母，菌體，硒每日不得超過 200 微克。添加物「硒」有 8 筆鹽類，膠囊與錠劑的硒同樣不得高於 200 微克。商品名 Lynside 沒有列上。原料與添加物都命中，酵母和硒鹽不是同一筆。",
+    "lookupDate": "2026-12-10",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "硒酵母",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "硒酵母",
+        "restrictionNote": "硒之每日最高攝食量不得超過200 μg。",
+        "unconfirmedSafety": false,
+        "note": "外文名 Selenium yeast，學名 Saccharomyces cerevisiae，部位菌體。Lynside 是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "硒",
+        "category": "",
+        "resultCount": 8,
+        "matchedName": "硒酸鈉、亞硒酸鈉、二氧化硒、檸檬酸硒、HAP 螯合硒、HVP 螯合硒、半胱胺酸硒、甲硫胺酸硒",
+        "restrictionNote": "膠囊狀、錠狀且標示每日食用量者，硒總量不得高於 200 μg。亞硒酸鈉另有一至三歲幼兒奶粉 20 μg 的寫法。",
+        "unconfirmedSafety": false,
+        "note": "硒酵母在添加物是 0 筆。這些是硒鹽，不是 Lynside。"
+      },
+      {
+        "tab": "history",
+        "keyword": "硒酵母",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程 2026-12-10 06:14（台北）的變更清單是空的。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-10 兩個官方頁都在 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。硒酵母與硒鹽的內文依查詢助手，時間戳 2026-12-10 06:14。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Nutritional Outlook，2026-05-12：Gnosis by Lesaffre 資深產品經理 Stefania Sala 說，把 Quatrefolic 與硒酵母 Lynside Forte Se+ 放在一起，是為了男性與女性生育力。她說有機硒有助降低同半胱胺酸，並提到抗氧化、胚胎發育、精子生成與精子活動力。這是受訪說明，不是一篇 Lynside 試驗的結果。",
+      "Forte Se+ 2000 規格單：寫硒以有機形式結合，主要是 L-硒代蛋胺酸，並指向 EFSA 2008 年意見，寫生物利用率高於無機硒。這次沒有打開該意見全文。"
+    ],
+    "suggestedDosage": "這次打開的產業報導與 Gnosis 文字沒有寫每日毫克。規格單寫 Forte Se+ 2000 的硒是每克 2000 至 2400 微克。登盛表的品名是 Se+1200，表上沒有含量。",
+    "dosageNote": "沒有讀到供應商的每日建議份量。原料硒酵母與膠囊錠劑的硒上限都是每日 200 微克。2000 微克／克是 2000 這個規格的含量，不是建議食用量。1200 這個規格的含量這次沒有在原廠規格單上讀到。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-10 用 Lynside、Forte Se、Lesaffre selenium yeast 查公開專利。規格單、產業報導與較早讀到的產品文字都沒有專利號。沒有讀到號碼，不填成無。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "規格單指向 EFSA Journal 2008 的硒酵母意見（DOI 10.2903/j.efsa.2008.766），這次沒有讀全文，不把那份意見標成這支商品的臨床試驗。Sala 的句子是配方說明。SelenoExcell 的試驗是另一個品牌，不算進來。"
+  },
+  "evidenceLevels": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "The Science Behind Women’s Fertility Supplements",
+      "url": "https://www.nutritionaloutlook.com/view/the-science-behind-women-s-fertility-supplements",
+      "publisher": "Nutritional Outlook",
+      "channel": "industry_report",
+      "accessed": "2026-12-10",
+      "whatItContributes": "2026-05-12：點名 Lynside Forte Se+，並引 Stefania Sala 說明與 Quatrefolic 並用的理由。沒有試驗人數或劑量。"
+    },
+    {
+      "title": "Lynside Forte Se+",
+      "url": "https://gnosisbylesaffre.com/ingredient/forte-se/",
+      "publisher": "Gnosis by Lesaffre",
+      "channel": "supplier_site",
+      "accessed": "2026-12-10",
+      "whatItContributes": "商品名、有機結合硒與硒代蛋胺酸的製程描述。同日稍後直接連線被擋（403），沒有取得產品圖。"
+    },
+    {
+      "title": "LYNSIDE FORTE Se+ 2000 technical data sheet",
+      "url": "http://www.vizian.cz/dokumenty/selen_specifikace.pdf",
+      "publisher": "經銷規格單（生產地寫 Red Star Yeast，Cedar Rapids）",
+      "channel": "other",
+      "accessed": "2026-12-10",
+      "whatItContributes": "2000 規格的硒含量 2000 至 2400 微克／克，以及美國工廠地址。不是登盛表上的 1200 規格。"
+    },
+    {
+      "title": "登盛企業特殊營養成分",
+      "url": "https://www.masterasia.com.tw/content.php?id=5707",
+      "publisher": "登盛企業",
+      "channel": "other",
+      "accessed": "2026-12-10",
+      "whatItContributes": "原料表有 Lynside Forte Se+1200。表上沒有寫代理或獨家。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-10",
+    "notes": "從 Nutritional Outlook 2026-05-12 的生育力報導進入 Gnosis 頁、2000 規格單與登盛原料表。文章把 Lynside 與 Quatrefolic 並提，葉酸那一支已另有收錄。"
+  }
+}

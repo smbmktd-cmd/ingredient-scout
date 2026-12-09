@@ -1,0 +1,141 @@
+{
+  "id": "solnul",
+  "example": false,
+  "names": {
+    "commonZh": "抗性馬鈴薯澱粉",
+    "commonEn": "resistant potato starch",
+    "trade": "Solnul（MSP Starch Products 的商品名。頁上寫 Solnul）",
+    "scientific": "Solanum tuberosum。第二型抗性澱粉，製程保留澱粉顆粒。2026 年論文寫以 AOAC 2002.02 計，該批抗性澱粉 61.4%（批號 008546）。不是蛋白酶抑制劑 II，也不是化學修飾澱粉。"
+  },
+  "supply": {
+    "supplierName": "MSP Starch Products Inc.",
+    "supplierCountry": "加拿大（論文與官網寫 Carberry, Manitoba）",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 Solnul 的台灣關聯廠商",
+    "relationshipNote": "2026-12-10 以 Solnul、MSP Starch、resistant potato starch、抗性馬鈴薯澱粉、抗性澱粉，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。打開漢馨的 SolaThin 頁與若亞方舟的馬鈴薯胜肽酵母蛋白沖泡粉頁：前者是 Cyvex 的馬鈴薯汁蛋白酶抑制劑，後者是複方，文中提到抗性澱粉，成分不是 Solnul。Nutrition Insight 寫歐洲經銷是 Lehvoss Nutrition，不是台灣公司。Solnul 首頁沒有台灣名單。發布前再以「Solnul 台灣」「MSP Starch 代理」複查，沒有台灣產品頁點名 Solnul。查核日 2026-12-10。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "抗性澱粉、Solnul、Solanum tuberosum 在原料與添加物都是 0 筆。原料「馬鈴薯」命中的是澱粉糊精，由馬鈴薯製得，不是這支保留顆粒的第二型抗性澱粉。添加物裡的修飾澱粉是化學處理澱粉。馬鈴薯塊莖沒有單獨列名。",
+    "lookupDate": "2026-12-10",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "抗性澱粉",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Solnul、Solanum tuberosum 也是 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "馬鈴薯",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "澱粉糊精",
+        "restrictionNote": "由馬鈴薯製得。",
+        "unconfirmedSafety": false,
+        "note": "外文名 Lactwei（amylogen, amylodextrin）。不是 Solnul，也不是第二型抗性澱粉。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "抗性澱粉",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Solnul 是 0 筆。關鍵字「澱粉」會命中酸處理澱粉等化學修飾澱粉，那些不是這支原料。"
+      },
+      {
+        "tab": "history",
+        "keyword": "抗性澱粉",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程 2026-12-10 06:14（台北）的變更清單是空的，沒有這個詞。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-10 兩個官方頁都在 TLS 握手失敗，錯誤是 SSL_ERROR_SYSCALL。筆數與內文依查詢助手，時間戳 2026-12-10 06:14。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Bush 等，Nutrients，2026：70 位健康成人，每日 3.5 克 Solnul 或 7 克高支鏈澱粉安慰劑，四週。雙歧桿菌相對量增加（p=0.049），正常型大便次數較多（p=0.0077）。主要終點阿克曼氏菌與安慰劑沒有差別（p=0.49）。腸胃症狀量表沒有變化，沒有嚴重不良事件。",
+      "Nutrition Insight 引 Bush：同一劑量在兩個獨立族群都看到雙歧桿菌增加與大便型態正常化，腸胃沒有副作用。這是作者對重現試驗的說法。阿克曼氏菌對安慰劑沒有顯著差，報導沒有改寫成已經重現。"
+    ],
+    "suggestedDosage": "論文與 Nutrition Insight 用的是每日 3.5 克 Solnul。該批抗性澱粉 61.4%，文中寫每份至少 2.1 克抗性澱粉。",
+    "dosageNote": "3.5 克是兩次試驗用的每日劑量，不是平台上限。原料與添加物都沒有這支抗性澱粉的限量。安慰劑是另一種可消化玉米澱粉，不是 Solnul。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US11058711B2 Use of resistant potato starch as a prebiotic to modify microbiota",
+        "url": "https://patents.google.com/patent/US11058711B2/en",
+        "note": "2026-12-10 Solnul 首頁寫專利 US11058711B2，並寫另有申請中專利。同日 Google Patents 標題讀到這句，隨後頁面擋住自動查詢，請求項與受讓人沒有讀完。"
+      }
+    ],
+    "note": "首頁把這個號碼放在 Solnul 名下。請求項範圍這次沒有核完，不把首頁的「專利組合」寫成已經讀過的權利範圍。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Bush 等，Examining the Gastrointestinal Effects of Solnul，Nutrients 2026;18(21):3538",
+        "url": "https://www.mdpi.com/2072-6643/18/21/3538",
+        "note": "隨機雙盲，35 對 35，每日 3.5 克，四週。登錄 NCT06949631。主要終點阿克曼氏菌沒有對安慰劑達顯著。"
+      }
+    ],
+    "note": "人體資料是健康成人的菌相與大便型態，不是疾病治療。"
+  },
+  "evidenceLevels": ["clinical"],
+  "images": [
+    {
+      "url": "https://solnul.com/wp-content/uploads/2024/06/Solnul-Logo-RGB.png",
+      "localPath": "",
+      "caption": "Solnul 官網標誌。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Solnul resistant potato starch boosts Bifidobacterium in second trial",
+      "url": "https://www.nutritioninsight.com/news/solnul-resistant-potato-starch-prebiotic-replication-trial.html",
+      "publisher": "Nutrition Insight",
+      "channel": "news",
+      "accessed": "2026-12-10",
+      "whatItContributes": "2026-12-08：70 人、每日 3.5 克、雙歧桿菌與大便型態，以及歐洲經銷 Lehvoss。阿克曼氏菌對安慰劑沒有顯著差。"
+    },
+    {
+      "title": "Examining the Gastrointestinal Effects of Solnul",
+      "url": "https://www.mdpi.com/2072-6643/18/21/3538",
+      "publisher": "Nutrients",
+      "channel": "paper",
+      "accessed": "2026-12-10",
+      "whatItContributes": "試驗設計、61.4% 抗性澱粉、p 值，以及供應商 MSP Starch Products。"
+    },
+    {
+      "title": "Solnul",
+      "url": "https://solnul.com/",
+      "publisher": "MSP Starch Products",
+      "channel": "supplier_site",
+      "accessed": "2026-12-10",
+      "whatItContributes": "商品名、加拿大地址、專利號 US11058711B2，以及官網標誌。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-10",
+    "notes": "從 Nutrition Insight 2026-12-08 的重現試驗進入論文與官網。漢馨與若亞方舟的馬鈴薯頁是蛋白酶抑制劑或複方，沒有寫 Solnul。"
+  }
+}

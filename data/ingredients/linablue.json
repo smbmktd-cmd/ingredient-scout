@@ -1,0 +1,143 @@
+{
+  "id": "linablue",
+  "example": false,
+  "names": {
+    "commonZh": "螺旋藻藍色素（藻藍蛋白）",
+    "commonEn": "spirulina blue color (phycocyanin)",
+    "trade": "LINABLUE（Sun Chemical 與 DIC 寫 LINABLUE。Fi Europe 新品區寫 LINABLUE CE。專業頁另有粉末 G1 與液體 LE4。幾種寫法都留下）",
+    "scientific": "Arthrospira platensis（平台螺旋藻亦列 Spirulina platensis 等）。水萃的是藻藍蛋白。不是雨生紅球藻的蝦紅素，也不是分離的亞精胺。"
+  },
+  "supply": {
+    "supplierName": "Sun Chemical（母公司 DIC。螺旋藻由 DIC 集團培養）",
+    "supplierCountry": "展出稿的發稿地是英國 South Normanton。稿上寫螺旋藻在加州培養，DIC 另有中國海南據點。DIC 是日本公司。",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 LINABLUE 的台灣關聯廠商",
+    "relationshipNote": "2026-12-11 以 LINABLUE、Lina Blue、リナブルー、藻藍蛋白、螺旋藻藍、Sun Chemical、DIC，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。dic-healthcare.jp 的繁中產品頁是 DIC 自己的說明，不是台灣公司。材料世界網 2026-08-12 寫培養與萃取在美國加州 Earthrise 與中國海南，沒有台灣代理。發布前再以「LINABLUE 台灣」「Lina Blue 代理」複查，沒有台灣產品頁點名這支色素。查核日 2026-12-11。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "螺旋藻有列名，部位是藻體，學名含 Arthrospira platensis，備註空白，不是未確認分類。LINABLUE、藻藍、phycocyanin 在原料與添加物都是 0 筆。這支是螺旋藻的水萃藍色素，查詢助手沒有另立色素規格。",
+    "lookupDate": "2026-12-11",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "螺旋藻",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "藍藻；螺旋藻",
+        "restrictionNote": "藻體。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "項次 789。學名含 Arthrospira platensis、Spirulina platensis、Arthrospira maxima 等。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "藻藍",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "phycocyanin、LINABLUE 也是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "螺旋藻",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "藻藍、phycocyanin、LINABLUE 在添加物也是 0 筆。著色用途沒有在這次助手裡另列一筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "螺旋藻",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-12-11 06:20 的變更清單沒有螺旋藻或藻藍。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-11 兩個官方頁都在 TLS 握手失敗，Chrome 為 net::ERR_CONNECTION_CLOSED，curl 為 SSL_ERROR_SYSCALL。筆數與內文依查詢助手，時間戳 2026-12-11 06:20。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Fi Europe 2026 新品頁：LINABLUE CE 是高色價的螺旋藻藍色素，藻藍蛋白濃度較高，用來在食品與飲料做藍色，並作為合成藍色素的替代。這是展品頁的著色用途，不是保健功效試驗。",
+      "DIC 繁中專業頁：G1 由 DIC 培養的螺旋藻水萃，不使用有機溶劑。同頁寫大鼠急性口服 LD50 大於或等於 30 g/kg，以及 12 個月慢性毒性沒有看到致癌性。沒有附期刊出處。"
+    ],
+    "suggestedDosage": "DIC 消費者頁寫建議用量約為食品重量的 0.1%，並建議先溶在少量水。這是著色用量，不是保健食品的每日毫克。G1 色價（10% E）寫 180–190。",
+    "dosageNote": "0.1% 是 DIC 頁的著色建議。原料螺旋藻沒有寫每日上限。添加物分頁沒有這支藍色素的限量。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "JP7047984B2 フィコシアニン組成物",
+        "url": "https://patents.google.com/patent/JP7047984B2/en",
+        "note": "申請人 DIC。請求項是藻藍蛋白與二氧化矽的非水溶性複合物。實施例寫使用的藻藍蛋白是市售 LINABLUE G1（海藻糖 55%、藻藍蛋白色素 40%、檸檬酸三鈉 5%）。這不是著色劑規格本身的請求項。"
+      }
+    ],
+    "note": "這號專利把 LINABLUE G1 當原料。展出的 LINABLUE CE 沒有出現在這次讀到的請求項。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "DIC 頁描述大鼠毒性，沒有給出期刊。這次沒有另讀藻藍蛋白的人體試驗，不把著色頁的安全性句子標成臨床證據。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://www.sunchemical.com/wp-content/uploads/2025/10/Linablue-Candy-400x167-1.webp",
+      "localPath": "",
+      "caption": "Sun Chemical 的 LINABLUE 頁圖片，呈現糖果上的藍色。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "LINABLUE CE Spirulina Extract, Fi Europe 2026",
+      "url": "https://visitor.figlobal.com/event/fi-europe2026/product/UHJvZHVjdF8xNTU3NTQ4",
+      "publisher": "Fi Europe",
+      "channel": "exhibition",
+      "accessed": "2026-12-11",
+      "whatItContributes": "新品區品名 LINABLUE CE、展位 51B105，以及高藻藍蛋白藍色素的展品說明。"
+    },
+    {
+      "title": "Sun Chemical to showcase natural color solutions at Fi Europe 2026",
+      "url": "https://www.sunchemical.com/sun-chemical-to-showcase-natural-color-solutions-at-fi-europe-2026/",
+      "publisher": "Sun Chemical",
+      "channel": "supplier_site",
+      "accessed": "2026-12-11",
+      "whatItContributes": "2026-10-14：11 月 17–19 日法蘭克福，加州培養的螺旋藻，並點名 LINABLUE G1。"
+    },
+    {
+      "title": "LINABLUE G1",
+      "url": "https://dic-healthcare.jp/tw/product/business/lina-blue-g1/",
+      "publisher": "DIC Healthcare",
+      "channel": "supplier_site",
+      "accessed": "2026-12-11",
+      "whatItContributes": "水萃、色價、食品標示用語，以及頁上的大鼠毒性句子。這是 DIC 自己的繁中頁。"
+    },
+    {
+      "title": "JP7047984B2",
+      "url": "https://patents.google.com/patent/JP7047984B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-11",
+      "whatItContributes": "DIC 專利實施例點名 LINABLUE G1 的組成比例。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-11",
+    "notes": "從 Fi Europe 2026 新品區的 LINABLUE CE 進入 Sun Chemical 的展前稿與 DIC 的 G1 頁。繁中頁不是台灣代理。G1 與 CE 是同商品名下的不同規格，都留下。"
+  }
+}

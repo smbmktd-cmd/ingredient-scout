@@ -7,6 +7,753 @@ window.INGREDIENT_CATALOG = {
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-11",
+      "example": false,
+      "notes": "正式五筆。主管道：Passienol、KABP-065 為新聞；Lycomato、LINABLUE 為展覽；Indena 洋甘菊為產業報導。未收未確認安全性項目：周氏扁藻（TetraSOD，Tetraselmis chuii）、鋸棕櫚（VeriPalmetto，Serenoa repens）、槐樹（Quercefit 的 Sophora japonica 花與果實）、水飛薊（Siliphos，Silybum marianum）、嗜粘蛋白阿克曼菌、麥角硫因、瓜胺酸、印度小檗（Rebersa，Berberis aristata）、石榴花葉果皮與石榴籽油（Pomanox 全果與 SPH-24 果皮）、銀杏葉。Lycomato 不是大自然頁上的 Lyc-O-Pen 或 Lumenato。LINABLUE 的繁中頁是 DIC 自己的站。Passienol 是種子，不是未確認的莖。KABP-065 與綠茵頁的 proBio65 商品名不同。Indena 洋甘菊不是 S.F.S. 的 Naturex，也不是和聚的 Relissa。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2026-12-09 的美妝原料彙整進入森永頁、2018 年論文與專利。和聚、摩根的產品頁是台灣供應線索，不是原廠經銷名單。",
+            "scoutDate": "2026-12-11"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Journal of Nutritional Science and Vitaminology，2018：32 名自述乾燥肌膚的日本女性，百香果種子萃取每日 5 毫克皮西坦醇或糊精安慰劑，8 週。只有萃取組的皮膚水分相對試驗前顯著上升；水分不超過 200 mS 的分層裡，萃取組高於安慰劑。經皮水分散失的組間差不顯著。",
+              "森永英文頁另寫兩個人體試驗：Yamamoto 等，2019，每日 30 毫克皮西坦醇、8 週，皮膚水分變化量與回復彈性 R7 高於安慰劑；Yoshihara 等，2023，每日 10 毫克、8 週，黏彈性 R5 高於對照。這兩篇這次沒有打開全文，數字依森永頁。"
+            ],
+            "dosageNote": "毫克有兩種單位，萃取物重量與皮西坦醇重量不能換成同一個數字。平台沒有這支種子萃取的每日上限。5 毫克是 2018 年試驗的皮西坦醇劑量。",
+            "suggestedDosage": "打開的試驗用過每日 5、10 或 30 毫克皮西坦醇。摩根頁寫的建議是萃取物每日 150–300 毫克，不是皮西坦醇毫克。和聚頁只寫皮西坦醇高於 3.5%，沒有寫每日毫克。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "passienol",
+          "images": [
+            {
+              "caption": "森永 Passienol 英文頁的圖片。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.morinaga.co.jp/company/english/healthcare/assets/img/passienol/en/pa_24.jpg"
+            }
+          ],
+          "literature": {
+            "note": "NutraIngredients 2026-12-09 另寫一篇 Frontiers in Nutrition 的森永資助試驗。那篇全文這次沒有打開，不把報導裡的皺紋句子算進這張卡的數字。",
+            "refs": [
+              {
+                "note": "隨機雙盲，每日 5 毫克皮西坦醇，8 週。登錄 UMIN000025920。森永提供萃取物。",
+                "title": "百香果種子萃取與女性皮膚，J Nutr Sci Vitaminol. 2018;64:75",
+                "url": "https://doi.org/10.3177/jnsv.64.75"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "passion fruit seed extract (piceatannol)",
+            "commonZh": "百香果種子萃取（含皮西坦醇）",
+            "scientific": "Passiflora edulis。部位是果實裡的種子，不是莖。平台把 Passiflora edulis、P. incarnata、P. quadrangularis 寫在同一列。皮西坦醇是種子裡的多酚，不是白藜蘆醇。",
+            "trade": "Passienol（森永製菓的商品名。台灣頁亦寫 PASSIENOL、パセノール）"
+          },
+          "patent": {
+            "note": "和司特頁寫 38 件國際專利。這次只核了 JP5347018B2 的摘要，不把 38 件當成已讀。",
+            "refs": [
+              {
+                "note": "申請人森永製菓。摘要寫百香果種子含皮西坦醇 0.0001–99.9 質量%，並用含水醇或含水酮萃取。森永頁寫專利 5347018。請求項沒有出現 Passienol 商標。",
+                "title": "JP5347018B2 ピセアタンノール含有組成物",
+                "url": "https://patents.google.com/patent/JP5347018B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-11",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "Catching up with glow up supplement science",
+              "url": "https://www.nutraingredients.com/Article/2026/12/09/catching-up-with-glow-up-supplement-science/",
+              "whatItContributes": "2026-12-09 把森永的皮西坦醇放進美妝原料科學彙整，並寫種子來源。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "supplier_site",
+              "publisher": "Morinaga",
+              "title": "Passienol",
+              "url": "https://www.morinaga.co.jp/company/english/healthcare/passion.html",
+              "whatItContributes": "商品名、種子萃取、5／10／30 毫克皮西坦醇的試驗出處，以及公司對吸收倍數的說法。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "paper",
+              "publisher": "Journal of Nutritional Science and Vitaminology",
+              "title": "Passion fruit seed extract and skin moisture",
+              "url": "https://doi.org/10.3177/jnsv.64.75",
+              "whatItContributes": "2018 年 5 毫克、8 週的設計與水分結果。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "other",
+              "publisher": "和聚國際生醫材料有限公司",
+              "title": "Passienol 產品頁",
+              "url": "https://www.hg-bio.com.tw/en/products/passienol/",
+              "whatItContributes": "台灣頁寫森永、皮西坦醇高於 3.5%。沒有寫總代理。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "JP5347018B2",
+              "url": "https://patents.google.com/patent/JP5347018B2/en",
+              "whatItContributes": "森永的百香果種子皮西坦醇組成物與萃取溶劑。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_distributor",
+            "relationshipNote": "2026-12-11 打開和聚的 Passienol 頁與摩根的時鐘果籽頁，兩頁都寫森永、Passiflora edulis 種子、皮西坦醇高於或等於 3.5%。兩頁都沒有寫總代理、獨家或森永任命。和聚首頁自述代理多國原料，這句不是這支產品的授權證明。和司特頁寫森永百香果種子萃取、HPLC 3.5% 皮西坦醇，這次打開的英文頁沒有印出 Passienol，不把它算成點名同一商品。三家說法都留下，不判定誰是經銷。查核日 2026-12-11。",
+            "supplierCountry": "日本",
+            "supplierName": "森永製菓 Morinaga & Co., Ltd.",
+            "taiwanPartyName": "和聚國際生醫材料有限公司；摩根醫藥生技"
+          },
+          "tfda": {
+            "evidenceNotes": "西番蓮有三筆。花與葉列在可供食品使用，並寫果實得供為一般食品原料。莖是未確認，寫未經確認不得供為食品原料。Passienol 是果實裡的種子，不是莖。皮西坦醇這個詞在原料與添加物都是 0 筆。",
+            "lookupDate": "2026-12-11",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-11 兩個官方頁都在 TLS 握手失敗，Chrome 為 net::ERR_CONNECTION_CLOSED，curl 為 SSL_ERROR_SYSCALL。筆數與內文依查詢助手，時間戳 2026-12-11 06:20。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "西番蓮",
+                "matchedName": "西番蓮；另有藍花西番蓮與莖的未確認筆",
+                "note": "未確認的是莖與藍花西番蓮，不是這次的種子。百香果、Passiflora 命中同一組。",
+                "restrictionNote": "項次 115：花、葉，可供茶包或萃取，並寫果實得供為一般食品原料。項次 1401：莖，未經確認其食用安全性前，不得供為食品原料使用。項次 1400 藍花西番蓮的花也是未確認，學名是 Passiflora caerulea，不是百香果。",
+                "resultCount": 3,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "皮西坦醇",
+                "matchedName": "",
+                "note": "piceatannol、Passienol 也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "百香果",
+                "matchedName": "",
+                "note": "西番蓮、Passiflora、皮西坦醇、piceatannol 在添加物都是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "西番蓮",
+                "matchedName": "",
+                "note": "2026-12-11 06:20 的變更清單沒有西番蓮或皮西坦醇。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 的 Lycored 展位品牌列進入官網規格與 2023 年皮膚試驗。大自然自述代理 Lycored，分類頁沒有寫 Lycomato。",
+            "scoutDate": "2026-12-11"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Lycored 產品頁：Lycomato 6 是番茄來源的營養複合物，頁上寫對抗氧化壓力、降低發炎、支持粒線體與端粒。這是供應商頁的句子。",
+              "Tarshish 等，Journal of Cosmetic Dermatology，2023：開放性試驗，50 名 35–55 歲女性每天一顆含 15 毫克茄紅素的 Lycomato 軟膠囊，12 週。第 12 週經皮水分散失改善，專家目視的膚色、細紋、毛孔與緊實也有變化。沒有安慰劑組。"
+            ],
+            "dosageNote": "15 毫克是那篇開放性試驗的茄紅素劑量，不是法規上限。添加物條文的每日 20 毫克只寫在合成與 Blakeslea 來源，沒有寫番茄果實油樹脂。",
+            "suggestedDosage": "2023 年試驗用的是每天 15 毫克茄紅素的 Lycomato 軟膠囊，連續 12 週。油樹脂規格頁寫茄紅素最低 5% 到 15%，沒有把 15 毫克換算成油樹脂重量。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "lycomato",
+          "images": [
+            {
+              "caption": "Lycomato 官網產品圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.lycored.com/wp-content/uploads/2024/01/Lycomato-General-1024x657.jpg"
+            }
+          ],
+          "literature": {
+            "note": "人體資料是健康女性的皮膚外觀與屏障，不是疾病治療。沒有安慰劑，不能把前後差異寫成對照試驗的結果。",
+            "refs": [
+              {
+                "note": "開放性、無安慰劑。56 人招募、50 人完成。軟膠囊由 Lycored Ltd.（Beer Sheva）提供，標準化 15 毫克茄紅素。",
+                "title": "Tarshish 等，Beauty from within with Lycomato，J Cosmet Dermatol. 2023",
+                "url": "https://onlinelibrary.wiley.com/doi/10.1111/jocd.15650"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "tomato oleoresin (lycopene-standardized)",
+            "commonZh": "番茄油樹脂（含茄紅素）",
+            "scientific": "Solanum lycopersicum。果實做成的油樹脂，標準化天然番茄茄紅素，並含八氫番茄紅素、六氫番茄紅素等。不是合成番茄紅素，也不是 Blakeslea trispora 發酵的番茄紅素，更不是金盞花的葉黃素。",
+            "trade": "Lycomato（Lycored 官網寫 Lycomato 6。SupplySide 展位品牌列寫 Lycomato。規格頁另有 15%、10%、7%、6%、5% 油樹脂與 5% 微粒）"
+          },
+          "patent": {
+            "note": "官網另列 US5837311 與 US6797303。這次只讀了 US7641931 的摘要，沒有把整組專利寫成已核過的權利範圍。",
+            "refs": [
+              {
+                "note": "受讓人 Lycored Natural Products Industries Ltd.。摘要寫番茄漿不含種子與果皮，茄紅素濃度為原料番茄的 5 到 15 倍。Lycored 營養複合物頁把這號列在番茄製程專利。請求項沒有出現 Lycomato 這個商標。",
+                "title": "US7641931B2 Industrial tomato process and product obtained thereof",
+                "url": "https://patents.google.com/patent/US7641931B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-11",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global",
+              "title": "Lycored exhibitor listing, SupplySide Global 2026",
+              "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=152016",
+              "whatItContributes": "展位 3257，聯絡地 Branchburg, NJ。品牌列有 Lycomato，與 Lumenato、Lycoderm 分開。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "supplier_site",
+              "publisher": "Lycored",
+              "title": "Lycomato 6",
+              "url": "https://www.lycored.com/lycomato/",
+              "whatItContributes": "商品名、油樹脂與微粒規格、番茄來源，以及供應商頁的功效句子。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "paper",
+              "publisher": "Journal of Cosmetic Dermatology",
+              "title": "Beauty from within: Lycomato",
+              "url": "https://onlinelibrary.wiley.com/doi/10.1111/jocd.15650",
+              "whatItContributes": "開放性試驗的人數、15 毫克茄紅素與 12 週，以及沒有安慰劑。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US7641931B2",
+              "url": "https://patents.google.com/patent/US7641931B2/en",
+              "whatItContributes": "Lycored 的番茄漿製程專利與受讓人。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-11 打開大自然沿革，原文寫 1998/11「成為 IFF、Lycored、Alfasigma、Novonesis 等多間保健食品原料台灣代理商」，關於我們另寫與 Lycored「深度合作」。這是該公司自述，這次沒有打開 Lycored 官網的台灣經銷名單，不能升格為原廠證實或獨家。同日分類頁列出的是 Lyc-O-Beta、Lyc-O-Lutein、Lyc-O-Pen、Lumenato，沒有寫 Lycomato。Lyc-O-Pen 是微膠囊化茄紅素，Lumenato 是白晶番茄，都不是這支油樹脂。印尼 DKSH 頁寫 Lycored，台灣大昌華嘉特用原料頁沒有點名 Lycored。",
+            "supplierCountry": "以色列（2023 年皮膚試驗寫軟膠囊由 Lycored Ltd., Beer Sheva 提供）。SupplySide Global 2026 展位聯絡地寫美國紐澤西 Branchburg。",
+            "supplierName": "Lycored",
+            "taiwanPartyName": "大自然生技素材有限公司（該公司自述）"
+          },
+          "tfda": {
+            "evidenceNotes": "番茄果實有列名，可供直接食用，備註是空白。Lycomato 與「番茄紅素」在原料分頁是 0 筆。添加物另有合成番茄紅素與 Blakeslea trispora 來源，膠囊或錠狀每日茄紅素不得高於 20 毫克，並限於補充營養素；著色劑另有每公斤 50 毫克。這支是番茄油樹脂，不是那兩種添加物。",
+            "lookupDate": "2026-12-11",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-11 兩個官方頁都在 TLS 握手失敗，Chrome 為 net::ERR_CONNECTION_CLOSED，curl 為 SSL_ERROR_SYSCALL。筆數與內文依查詢助手，時間戳 2026-12-11 06:20。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "番茄",
+                "matchedName": "番茄",
+                "note": "項次 550。學名 Solanum lycopersicum。",
+                "restrictionNote": "果實。可供直接食用。備註空白。另一筆是樹番茄 Solanum betaceum，不是這支。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "番茄紅素",
+                "matchedName": "",
+                "note": "Lycomato、lycopene 在原料分頁也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "番茄紅素",
+                "matchedName": "番茄紅素(來自Blakeslea trispora)；合成番茄紅素",
+                "note": "關鍵字「番茄」在添加物另會命中防腐劑條文裡的「番茄醬」，那些不是這支原料。兩種番茄紅素都不是番茄果實油樹脂。",
+                "restrictionNote": "營養添加劑：膠囊狀、錠狀且標示每日食用量者，每日 lycopene 總含量不得高於 20 mg，限於補充食品中不足之營養素。著色劑：各類食品以 lycopene 計 50 mg/kg 以下，生鮮肉魚豆菜果、味噌、醬油、海帶、海苔、茶不得使用。",
+                "resultCount": 4,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "番茄",
+                "matchedName": "",
+                "note": "更新歷程 2026-12-11 06:20 的變更清單沒有番茄或番茄紅素。當日原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Fi Europe 2026 新品區的 LINABLUE CE 進入 Sun Chemical 的展前稿與 DIC 的 G1 頁。繁中頁不是台灣代理。G1 與 CE 是同商品名下的不同規格，都留下。",
+            "scoutDate": "2026-12-11"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Fi Europe 2026 新品頁：LINABLUE CE 是高色價的螺旋藻藍色素，藻藍蛋白濃度較高，用來在食品與飲料做藍色，並作為合成藍色素的替代。這是展品頁的著色用途，不是保健功效試驗。",
+              "DIC 繁中專業頁：G1 由 DIC 培養的螺旋藻水萃，不使用有機溶劑。同頁寫大鼠急性口服 LD50 大於或等於 30 g/kg，以及 12 個月慢性毒性沒有看到致癌性。沒有附期刊出處。"
+            ],
+            "dosageNote": "0.1% 是 DIC 頁的著色建議。原料螺旋藻沒有寫每日上限。添加物分頁沒有這支藍色素的限量。",
+            "suggestedDosage": "DIC 消費者頁寫建議用量約為食品重量的 0.1%，並建議先溶在少量水。這是著色用量，不是保健食品的每日毫克。G1 色價（10% E）寫 180–190。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "linablue",
+          "images": [
+            {
+              "caption": "Sun Chemical 的 LINABLUE 頁圖片，呈現糖果上的藍色。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.sunchemical.com/wp-content/uploads/2025/10/Linablue-Candy-400x167-1.webp"
+            }
+          ],
+          "literature": {
+            "note": "DIC 頁描述大鼠毒性，沒有給出期刊。這次沒有另讀藻藍蛋白的人體試驗，不把著色頁的安全性句子標成臨床證據。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "spirulina blue color (phycocyanin)",
+            "commonZh": "螺旋藻藍色素（藻藍蛋白）",
+            "scientific": "Arthrospira platensis（平台螺旋藻亦列 Spirulina platensis 等）。水萃的是藻藍蛋白。不是雨生紅球藻的蝦紅素，也不是分離的亞精胺。",
+            "trade": "LINABLUE（Sun Chemical 與 DIC 寫 LINABLUE。Fi Europe 新品區寫 LINABLUE CE。專業頁另有粉末 G1 與液體 LE4。幾種寫法都留下）"
+          },
+          "patent": {
+            "note": "這號專利把 LINABLUE G1 當原料。展出的 LINABLUE CE 沒有出現在這次讀到的請求項。",
+            "refs": [
+              {
+                "note": "申請人 DIC。請求項是藻藍蛋白與二氧化矽的非水溶性複合物。實施例寫使用的藻藍蛋白是市售 LINABLUE G1（海藻糖 55%、藻藍蛋白色素 40%、檸檬酸三鈉 5%）。這不是著色劑規格本身的請求項。",
+                "title": "JP7047984B2 フィコシアニン組成物",
+                "url": "https://patents.google.com/patent/JP7047984B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-11",
+              "channel": "exhibition",
+              "publisher": "Fi Europe",
+              "title": "LINABLUE CE Spirulina Extract, Fi Europe 2026",
+              "url": "https://visitor.figlobal.com/event/fi-europe2026/product/UHJvZHVjdF8xNTU3NTQ4",
+              "whatItContributes": "新品區品名 LINABLUE CE、展位 51B105，以及高藻藍蛋白藍色素的展品說明。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "supplier_site",
+              "publisher": "Sun Chemical",
+              "title": "Sun Chemical to showcase natural color solutions at Fi Europe 2026",
+              "url": "https://www.sunchemical.com/sun-chemical-to-showcase-natural-color-solutions-at-fi-europe-2026/",
+              "whatItContributes": "2026-10-14：11 月 17–19 日法蘭克福，加州培養的螺旋藻，並點名 LINABLUE G1。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "supplier_site",
+              "publisher": "DIC Healthcare",
+              "title": "LINABLUE G1",
+              "url": "https://dic-healthcare.jp/tw/product/business/lina-blue-g1/",
+              "whatItContributes": "水萃、色價、食品標示用語，以及頁上的大鼠毒性句子。這是 DIC 自己的繁中頁。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "JP7047984B2",
+              "url": "https://patents.google.com/patent/JP7047984B2/en",
+              "whatItContributes": "DIC 專利實施例點名 LINABLUE G1 的組成比例。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-11 以 LINABLUE、Lina Blue、リナブルー、藻藍蛋白、螺旋藻藍、Sun Chemical、DIC，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。dic-healthcare.jp 的繁中產品頁是 DIC 自己的說明，不是台灣公司。材料世界網 2026-08-12 寫培養與萃取在美國加州 Earthrise 與中國海南，沒有台灣代理。發布前再以「LINABLUE 台灣」「Lina Blue 代理」複查，沒有台灣產品頁點名這支色素。查核日 2026-12-11。",
+            "supplierCountry": "展出稿的發稿地是英國 South Normanton。稿上寫螺旋藻在加州培養，DIC 另有中國海南據點。DIC 是日本公司。",
+            "supplierName": "Sun Chemical（母公司 DIC。螺旋藻由 DIC 集團培養）",
+            "taiwanPartyName": "本次查無 LINABLUE 的台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "螺旋藻有列名，部位是藻體，學名含 Arthrospira platensis，備註空白，不是未確認分類。LINABLUE、藻藍、phycocyanin 在原料與添加物都是 0 筆。這支是螺旋藻的水萃藍色素，查詢助手沒有另立色素規格。",
+            "lookupDate": "2026-12-11",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-11 兩個官方頁都在 TLS 握手失敗，Chrome 為 net::ERR_CONNECTION_CLOSED，curl 為 SSL_ERROR_SYSCALL。筆數與內文依查詢助手，時間戳 2026-12-11 06:20。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "螺旋藻",
+                "matchedName": "藍藻；螺旋藻",
+                "note": "項次 789。學名含 Arthrospira platensis、Spirulina platensis、Arthrospira maxima 等。",
+                "restrictionNote": "藻體。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "藻藍",
+                "matchedName": "",
+                "note": "phycocyanin、LINABLUE 也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "螺旋藻",
+                "matchedName": "",
+                "note": "藻藍、phycocyanin、LINABLUE 在添加物也是 0 筆。著色用途沒有在這次助手裡另列一筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "螺旋藻",
+                "matchedName": "",
+                "note": "2026-12-11 06:20 的變更清單沒有螺旋藻或藻藍。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2026-12-09 的美妝彙整進入 2025 年論文與 Kaneka 產品頁。綠茵頁的 proBio65 是台灣線索，商品名與 KABP 不同，都留下。",
+            "scoutDate": "2026-12-11"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Sawashita 等，Journal of Cosmetic Dermatology，2025：60 名 30 歲以上、未滿 50 歲的日本女性，熱處理 KABP-065 每日 1×10^10 個細胞或澱粉安慰劑，8 週。兩組的頰部角質水分與經皮水分散失都比試驗前改善，組間變化量沒有顯著差。皮膚回復率 R2 在第 5 週的變化量大於安慰劑（p=0.022），第 8 週是趨勢（p=0.072）。",
+              "同一篇的 40 多歲分層：第 5 週頰部水分變化量大於安慰劑（p=0.043）。這是事後分層。Kaneka 產品頁另寫活菌規格每劑 50 億 CFU，用於皮膚不適，和這篇熱處理後生元的 100 億個細胞不是同一個劑量。"
+            ],
+            "dosageNote": "100 億個細胞是那篇熱處理試驗的每日劑量。50 億 CFU 是產品頁另一種規格。平台乳酸菌沒有寫這株的每日上限。兩種數字不能合成一個建議。",
+            "suggestedDosage": "2025 年熱處理後生元試驗是每日 1×10^10 個細胞，一顆膠囊，建議早餐後，8 週。Kaneka 產品頁的活菌或一般皮膚規格寫每劑 50 億 CFU。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "kabp-065",
+          "images": [
+            {
+              "caption": "Kaneka 產品頁上的 proBio65 圖，不是原料粉末外觀。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://kanekaprobiotics.com/wp-content/uploads/graph-l-sakei-probio65.png"
+            }
+          ],
+          "literature": {
+            "note": "人體資料是自述皮膚乾燥的健康女性。不良事件頻率與安慰劑沒有顯著差（p=0.195），文中寫與試驗無關。",
+            "refs": [
+              {
+                "note": "隨機雙盲。熱處理菌體來自 Probionic。水分與 TEWL 的組間差不顯著；R2 在第 5 週顯著。作者含 Kaneka 與 AB-Biotics。",
+                "title": "Sawashita 等，Oral postbiotics and facial skin，J Cosmet Dermatol. 2025;24:e70617",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12715452/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "heat-treated Latilactobacillus sakei KABP-065",
+            "commonZh": "清酒乳桿菌 KABP-065（熱處理後生元）",
+            "scientific": "Latilactobacillus sakei KABP-065，寄存編號 KCTC 10755BP。平台乳酸菌那一列的學名仍是 Lactobacillus sakei。從泡菜分離。不是植物乳植桿菌 299v，也不是凝結芽孢桿菌 BC99。",
+            "trade": "KABP L. Sakei（Kaneka 產品頁寫 KABP。論文與綠茵頁寫 proBio65。AB-Biotics 頁亦寫 AB-SAKEI 65。幾種商品名都留下）"
+          },
+          "patent": {
+            "note": "論文寫寄存編號 KCTC 10755BP。Kaneka 頁寫美國商標權人是 Probionic。這次沒有打開對應的專利請求項，不把商標或寄存編號寫成已核過的專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-11",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "Catching up with glow up supplement science",
+              "url": "https://www.nutraingredients.com/Article/2026/12/09/catching-up-with-glow-up-supplement-science/",
+              "whatItContributes": "2026-12-09 彙整寫 Kaneka 資助的 KABP-065 熱處理後生元與皮膚彈性、頰部水分。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "paper",
+              "publisher": "Journal of Cosmetic Dermatology",
+              "title": "Novel application of oral postbiotics for skin",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12715452/",
+              "whatItContributes": "菌株編號、每日 1×10^10、8 週，以及 R2、水分與 TEWL 的組間結果。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "supplier_site",
+              "publisher": "Kaneka Probiotics",
+              "title": "KABP L. Sakei",
+              "url": "https://kanekaprobiotics.com/product/kabp-l-sakei/",
+              "whatItContributes": "商品名、每劑 50 億 CFU、活菌與熱處理兩種型態，以及商標權人 Probionic。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "other",
+              "publisher": "綠茵生技",
+              "title": "Lactobacillus sakei proBio65",
+              "url": "https://www.greenynbio.com/product/agent/probiotics/",
+              "whatItContributes": "台灣頁把 proBio65 放在代理分類。內文沒有寫 KABP-065 或 Kaneka。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-11 打開綠茵益生菌分類，標題寫「代理國際熱銷品牌」。其中「韓國熱封型乳酸菌 Lactopy」的內文是 Lactobacillus sakei proBio65，沒有寫 KABP-065、Kaneka 或總代理。Kaneka 產品頁寫 KABP L. Sakei 的美國商標權人是 Probionic，並把 proBio65 放在同一株的圖說，沒有台灣名單。綠茵是該公司自己把菌株放進代理分類，不能升格為 Kaneka 或 Probionic 證實的代理。查核日 2026-12-11。",
+            "supplierCountry": "Kaneka 為日本。Probionic 在韓國。AB-Biotics 頁的聯絡寫西班牙業務，這次沒有把製造國另寫成西班牙。",
+            "supplierName": "Kaneka Probiotics／AB-Biotics 銷售。論文寫菌體來自韓國 Probionic。",
+            "taiwanPartyName": "綠茵生技（該公司自述的代理分類）"
+          },
+          "tfda": {
+            "evidenceNotes": "sakei 命中乳酸菌一筆，學名 Lactobacillus sakei，部位菌體，可供為食品原料或食品加工使用。清酒乳桿菌與 KABP-065 是 0 筆。添加物也是 0 筆。平台沒有寫 Latilactobacillus，也沒有把這株放進未確認分類。",
+            "lookupDate": "2026-12-11",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-11 兩個官方頁都在 TLS 握手失敗，Chrome 為 net::ERR_CONNECTION_CLOSED，curl 為 SSL_ERROR_SYSCALL。筆數與內文依查詢助手，時間戳 2026-12-11 06:20。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "sakei",
+                "matchedName": "乳酸菌",
+                "note": "項次 1000。學名 Lactobacillus sakei。清酒乳桿菌是 0 筆。",
+                "restrictionNote": "菌體。可供為食品原料或食品加工使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "KABP-065",
+                "matchedName": "",
+                "note": "proBio65 沒有另查成另一個學名。菌株編號不在這筆乳酸菌的學名欄。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "sakei",
+                "matchedName": "",
+                "note": "清酒乳桿菌在添加物也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "sakei",
+                "matchedName": "",
+                "note": "2026-12-11 06:20 的變更清單沒有 sakei 或清酒乳桿菌。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 HerbalGram 第 148 期主流通路洋甘菊銷售進入 Indena 的標準化萃取頁。和聚的 Indena 頁沒有這支洋甘菊。S.F.S. 的 Naturex 與百貿的化妝品萃取是別的商品。",
+            "scoutDate": "2026-12-11"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Indena 產品頁：洋甘菊標準化萃取的健康利益寫 soothing、spasmolytic。這是供應商頁的分類，不是試驗結果。規格是 HPLC 總芹菜素至少 1.2%。",
+              "HerbalGram 第 148 期 2025 年美國草本補充品報告：主流通路洋甘菊（Matricaria chamomilla）銷售 13,071,624 美元，比更新後的 2024 年增加 17.5%，排名第 24。這是銷售數字，不是功效。"
+            ],
+            "dosageNote": "沒有供應商建議劑量，也沒有平台上限。1.2% 是萃取物的芹菜素規格，不是每日攝取量。S.F.S. 的 Naturex 洋甘菊也寫 1.2%，那是另一個製造商，不拿來補 Indena 的劑量。",
+            "suggestedDosage": "這次打開的 Indena 產品頁沒有寫每日毫克。規格只寫總芹菜素至少 1.2%。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "indena-chamomile",
+          "images": [
+            {
+              "caption": "Indena 洋甘菊產品卡。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.indena.com/indena_files/2021/02/chamomille-card-product-nutra-listing.jpg"
+            }
+          ],
+          "literature": {
+            "note": "這次沒有打開以 Indena 批次做的對照試驗，所以不標臨床證據等級。1.2% 只說明規格與綜述裡的常見標準化寫法相同。",
+            "refs": [
+              {
+                "note": "綜述。寫德國洋甘菊與羅馬洋甘菊，並寫標準化萃取常見約 1.2% 芹菜素。不是 Indena 這支的人體試驗。",
+                "title": "Srivastava 等，Chamomile: a herbal medicine of the past with bright future，Mol Med Rep. 2010;3:895",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2995283/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "chamomile flowering-head extract",
+            "commonZh": "洋甘菊萃取（頭狀花序）",
+            "scientific": "Matricaria chamomilla L.（頁上亦寫同種 Matricaria recutita L.）。部位是頭狀花序與舌狀花。平台同一筆另含羅馬洋甘菊 Anthemis nobilis。不是香蜂草 Melissa officinalis。",
+            "trade": "無獨立商品名。Indena 產品頁的名稱是 Chamomile standardized extract，沒有另取像 Relissa 那樣的商標。"
+          },
+          "patent": {
+            "note": "Indena 這頁沒有寫專利號。2026-12-11 沒有另以洋甘菊與 Indena 核到可對上這支萃取的請求項。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-11",
+              "channel": "industry_report",
+              "publisher": "HerbalGram / American Botanical Council",
+              "title": "US sales of herbal supplements increase 7% in 2025",
+              "url": "https://umb.herbalgram.org/media/hmidy3f3/hg148-hmr.pdf",
+              "whatItContributes": "主流通路洋甘菊 2025 年銷售 13,071,624 美元、年增 17.5%、排名 24。學名 Matricaria chamomilla。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "supplier_site",
+              "publisher": "Indena",
+              "title": "Chamomile",
+              "url": "https://www.indena.com/product/chamomile/",
+              "whatItContributes": "無獨立商標、頭狀花序與舌狀花、總芹菜素至少 1.2%，以及 soothing、spasmolytic 的頁上分類。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "paper",
+              "publisher": "Molecular Medicine Reports",
+              "title": "Chamomile review",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2995283/",
+              "whatItContributes": "德國洋甘菊與羅馬洋甘菊的區分，以及標準化萃取常見 1.2% 芹菜素的寫法。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-11 以 Indena chamomile、洋甘菊、甘菊、Matricaria、芹菜素，搭配台灣、臺灣、Taiwan、代理、總代理、經銷檢索。和聚國際有 Indena 品牌彙整頁，站內打開的是 Relissa 與 Mirtoselect，沒有洋甘菊產品頁。S.F.S. 頁寫 Naturex 製造、總芹菜素 1.2%，那不是 Indena。百貿的是甘油、水與母菊花的化妝品萃取。發布前再以「Indena 洋甘菊 台灣」複查，沒有產品頁把 Indena 與這支洋甘菊寫在一起。查核日 2026-12-11。",
+            "supplierCountry": "義大利（公司頁與產品文件的生產地寫義大利）",
+            "supplierName": "Indena S.p.A.",
+            "taiwanPartyName": "本次查無 Indena 這支洋甘菊萃取的台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "洋甘菊、甘菊、Matricaria 命中同一筆，部位是花、莖、葉，備註空白，不是未確認分類。Indena 用的頭狀花序與舌狀花落在花。添加物分頁是 0 筆，沒有每日毫克上限。",
+            "lookupDate": "2026-12-11",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-11 兩個官方頁都在 TLS 握手失敗，Chrome 為 net::ERR_CONNECTION_CLOSED，curl 為 SSL_ERROR_SYSCALL。筆數與內文依查詢助手，時間戳 2026-12-11 06:20。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "洋甘菊",
+                "matchedName": "甘菊；黃金菊；洋甘菊",
+                "note": "項次 104。學名 Matricaria chamomilla L.（Matricaria recutita L.）、Anthemis nobilis L.、Ormenis multicaulis。甘菊、Matricaria 命中同一筆。",
+                "restrictionNote": "花、莖、葉。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "芹菜素",
+                "matchedName": "",
+                "note": "apigenin 沒有另成一筆原料。標準化指標不是獨立列名。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "洋甘菊",
+                "matchedName": "",
+                "note": "甘菊、Matricaria 在添加物也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "洋甘菊",
+                "matchedName": "",
+                "note": "2026-12-11 06:20 的變更清單沒有洋甘菊或甘菊。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-11 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-10",
       "example": false,
       "notes": "正式五筆。主管道：Solnul、Lembas Edge 為新聞；Cognigrape、Macanity 為展覽；Lynside Forte Se+ 為產業報導。未收未確認安全性項目：假馬齒莧（BacoMind，Bacopa monnieri）、東革阿里（Physta，Eurycoma longifolia）、總序天冬（SRI-81，Asparagus racemosus；Fenavari 含同一學名）、肉蓯蓉（Cistanche deserticola；12 月 9 日皮膚研究複方。桂花列名，複方整筆不收）、蘋果薄荷（MintyBright Nu，Mentha suaveolens）。稀少糖 D-阿洛酮糖也是未確認。Solnul 不是蛋白酶抑制劑，也不是漢馨的 SolaThin。Cognigrape 是紅葡萄汁，不是葡萄籽或果皮。Macanity 不是綠茵的 Givaudan 馬卡，也不是崴達自述代理的 MADX10。Lynside 不是鋅酵母；報導把它和 Quatrefolic 並提，葉酸不是這張卡。登盛表列出 Se+1200，沒有寫代理或獨家。Lembas 序列未公開，官網的大鼠與小鼠寫法不一致。",
@@ -44829,6 +45576,141 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "industry_report",
+        "notes": "從 HerbalGram 第 148 期主流通路洋甘菊銷售進入 Indena 的標準化萃取頁。和聚的 Indena 頁沒有這支洋甘菊。S.F.S. 的 Naturex 與百貿的化妝品萃取是別的商品。",
+        "scoutDate": "2026-12-11"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Indena 產品頁：洋甘菊標準化萃取的健康利益寫 soothing、spasmolytic。這是供應商頁的分類，不是試驗結果。規格是 HPLC 總芹菜素至少 1.2%。",
+          "HerbalGram 第 148 期 2025 年美國草本補充品報告：主流通路洋甘菊（Matricaria chamomilla）銷售 13,071,624 美元，比更新後的 2024 年增加 17.5%，排名第 24。這是銷售數字，不是功效。"
+        ],
+        "dosageNote": "沒有供應商建議劑量，也沒有平台上限。1.2% 是萃取物的芹菜素規格，不是每日攝取量。S.F.S. 的 Naturex 洋甘菊也寫 1.2%，那是另一個製造商，不拿來補 Indena 的劑量。",
+        "suggestedDosage": "這次打開的 Indena 產品頁沒有寫每日毫克。規格只寫總芹菜素至少 1.2%。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "indena-chamomile",
+      "images": [
+        {
+          "caption": "Indena 洋甘菊產品卡。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.indena.com/indena_files/2021/02/chamomille-card-product-nutra-listing.jpg"
+        }
+      ],
+      "literature": {
+        "note": "這次沒有打開以 Indena 批次做的對照試驗，所以不標臨床證據等級。1.2% 只說明規格與綜述裡的常見標準化寫法相同。",
+        "refs": [
+          {
+            "note": "綜述。寫德國洋甘菊與羅馬洋甘菊，並寫標準化萃取常見約 1.2% 芹菜素。不是 Indena 這支的人體試驗。",
+            "title": "Srivastava 等，Chamomile: a herbal medicine of the past with bright future，Mol Med Rep. 2010;3:895",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2995283/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "chamomile flowering-head extract",
+        "commonZh": "洋甘菊萃取（頭狀花序）",
+        "scientific": "Matricaria chamomilla L.（頁上亦寫同種 Matricaria recutita L.）。部位是頭狀花序與舌狀花。平台同一筆另含羅馬洋甘菊 Anthemis nobilis。不是香蜂草 Melissa officinalis。",
+        "trade": "無獨立商品名。Indena 產品頁的名稱是 Chamomile standardized extract，沒有另取像 Relissa 那樣的商標。"
+      },
+      "patent": {
+        "note": "Indena 這頁沒有寫專利號。2026-12-11 沒有另以洋甘菊與 Indena 核到可對上這支萃取的請求項。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-11",
+          "channel": "industry_report",
+          "publisher": "HerbalGram / American Botanical Council",
+          "title": "US sales of herbal supplements increase 7% in 2025",
+          "url": "https://umb.herbalgram.org/media/hmidy3f3/hg148-hmr.pdf",
+          "whatItContributes": "主流通路洋甘菊 2025 年銷售 13,071,624 美元、年增 17.5%、排名 24。學名 Matricaria chamomilla。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "supplier_site",
+          "publisher": "Indena",
+          "title": "Chamomile",
+          "url": "https://www.indena.com/product/chamomile/",
+          "whatItContributes": "無獨立商標、頭狀花序與舌狀花、總芹菜素至少 1.2%，以及 soothing、spasmolytic 的頁上分類。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "paper",
+          "publisher": "Molecular Medicine Reports",
+          "title": "Chamomile review",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2995283/",
+          "whatItContributes": "德國洋甘菊與羅馬洋甘菊的區分，以及標準化萃取常見 1.2% 芹菜素的寫法。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-11 以 Indena chamomile、洋甘菊、甘菊、Matricaria、芹菜素，搭配台灣、臺灣、Taiwan、代理、總代理、經銷檢索。和聚國際有 Indena 品牌彙整頁，站內打開的是 Relissa 與 Mirtoselect，沒有洋甘菊產品頁。S.F.S. 頁寫 Naturex 製造、總芹菜素 1.2%，那不是 Indena。百貿的是甘油、水與母菊花的化妝品萃取。發布前再以「Indena 洋甘菊 台灣」複查，沒有產品頁把 Indena 與這支洋甘菊寫在一起。查核日 2026-12-11。",
+        "supplierCountry": "義大利（公司頁與產品文件的生產地寫義大利）",
+        "supplierName": "Indena S.p.A.",
+        "taiwanPartyName": "本次查無 Indena 這支洋甘菊萃取的台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "洋甘菊、甘菊、Matricaria 命中同一筆，部位是花、莖、葉，備註空白，不是未確認分類。Indena 用的頭狀花序與舌狀花落在花。添加物分頁是 0 筆，沒有每日毫克上限。",
+        "lookupDate": "2026-12-11",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-11 兩個官方頁都在 TLS 握手失敗，Chrome 為 net::ERR_CONNECTION_CLOSED，curl 為 SSL_ERROR_SYSCALL。筆數與內文依查詢助手，時間戳 2026-12-11 06:20。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "洋甘菊",
+            "matchedName": "甘菊；黃金菊；洋甘菊",
+            "note": "項次 104。學名 Matricaria chamomilla L.（Matricaria recutita L.）、Anthemis nobilis L.、Ormenis multicaulis。甘菊、Matricaria 命中同一筆。",
+            "restrictionNote": "花、莖、葉。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "芹菜素",
+            "matchedName": "",
+            "note": "apigenin 沒有另成一筆原料。標準化指標不是獨立列名。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "洋甘菊",
+            "matchedName": "",
+            "note": "甘菊、Matricaria 在添加物也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "洋甘菊",
+            "matchedName": "",
+            "note": "2026-12-11 06:20 的變更清單沒有洋甘菊或甘菊。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "exhibition",
         "notes": "從 Food Ingredients First 2026-11-25 的 Fi Europe 展後報導進入 Les Echos、Ingredients Network 與 NutraIngredients 特稿。isolate 與水解物、鉀鎂與鉀鈉鋅都留下。盛美的澳洲扁豆蛋白沒有寫成這支的經銷。山扁豆的未確認列沒有併進小扁豆。",
         "scoutDate": "2026-11-28"
@@ -45360,6 +46242,151 @@ window.INGREDIENT_CATALOG = {
             "keyword": "黃耆",
             "matchedName": "",
             "note": "助手更新歷程（2026-11-01 至 2026-11-18）沒有這筆異動。資料時間戳 2026-11-18 06:20。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2026-12-09 的美妝彙整進入 2025 年論文與 Kaneka 產品頁。綠茵頁的 proBio65 是台灣線索，商品名與 KABP 不同，都留下。",
+        "scoutDate": "2026-12-11"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Sawashita 等，Journal of Cosmetic Dermatology，2025：60 名 30 歲以上、未滿 50 歲的日本女性，熱處理 KABP-065 每日 1×10^10 個細胞或澱粉安慰劑，8 週。兩組的頰部角質水分與經皮水分散失都比試驗前改善，組間變化量沒有顯著差。皮膚回復率 R2 在第 5 週的變化量大於安慰劑（p=0.022），第 8 週是趨勢（p=0.072）。",
+          "同一篇的 40 多歲分層：第 5 週頰部水分變化量大於安慰劑（p=0.043）。這是事後分層。Kaneka 產品頁另寫活菌規格每劑 50 億 CFU，用於皮膚不適，和這篇熱處理後生元的 100 億個細胞不是同一個劑量。"
+        ],
+        "dosageNote": "100 億個細胞是那篇熱處理試驗的每日劑量。50 億 CFU 是產品頁另一種規格。平台乳酸菌沒有寫這株的每日上限。兩種數字不能合成一個建議。",
+        "suggestedDosage": "2025 年熱處理後生元試驗是每日 1×10^10 個細胞，一顆膠囊，建議早餐後，8 週。Kaneka 產品頁的活菌或一般皮膚規格寫每劑 50 億 CFU。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "kabp-065",
+      "images": [
+        {
+          "caption": "Kaneka 產品頁上的 proBio65 圖，不是原料粉末外觀。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://kanekaprobiotics.com/wp-content/uploads/graph-l-sakei-probio65.png"
+        }
+      ],
+      "literature": {
+        "note": "人體資料是自述皮膚乾燥的健康女性。不良事件頻率與安慰劑沒有顯著差（p=0.195），文中寫與試驗無關。",
+        "refs": [
+          {
+            "note": "隨機雙盲。熱處理菌體來自 Probionic。水分與 TEWL 的組間差不顯著；R2 在第 5 週顯著。作者含 Kaneka 與 AB-Biotics。",
+            "title": "Sawashita 等，Oral postbiotics and facial skin，J Cosmet Dermatol. 2025;24:e70617",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12715452/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "heat-treated Latilactobacillus sakei KABP-065",
+        "commonZh": "清酒乳桿菌 KABP-065（熱處理後生元）",
+        "scientific": "Latilactobacillus sakei KABP-065，寄存編號 KCTC 10755BP。平台乳酸菌那一列的學名仍是 Lactobacillus sakei。從泡菜分離。不是植物乳植桿菌 299v，也不是凝結芽孢桿菌 BC99。",
+        "trade": "KABP L. Sakei（Kaneka 產品頁寫 KABP。論文與綠茵頁寫 proBio65。AB-Biotics 頁亦寫 AB-SAKEI 65。幾種商品名都留下）"
+      },
+      "patent": {
+        "note": "論文寫寄存編號 KCTC 10755BP。Kaneka 頁寫美國商標權人是 Probionic。這次沒有打開對應的專利請求項，不把商標或寄存編號寫成已核過的專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-11",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "Catching up with glow up supplement science",
+          "url": "https://www.nutraingredients.com/Article/2026/12/09/catching-up-with-glow-up-supplement-science/",
+          "whatItContributes": "2026-12-09 彙整寫 Kaneka 資助的 KABP-065 熱處理後生元與皮膚彈性、頰部水分。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "paper",
+          "publisher": "Journal of Cosmetic Dermatology",
+          "title": "Novel application of oral postbiotics for skin",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12715452/",
+          "whatItContributes": "菌株編號、每日 1×10^10、8 週，以及 R2、水分與 TEWL 的組間結果。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "supplier_site",
+          "publisher": "Kaneka Probiotics",
+          "title": "KABP L. Sakei",
+          "url": "https://kanekaprobiotics.com/product/kabp-l-sakei/",
+          "whatItContributes": "商品名、每劑 50 億 CFU、活菌與熱處理兩種型態，以及商標權人 Probionic。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "other",
+          "publisher": "綠茵生技",
+          "title": "Lactobacillus sakei proBio65",
+          "url": "https://www.greenynbio.com/product/agent/probiotics/",
+          "whatItContributes": "台灣頁把 proBio65 放在代理分類。內文沒有寫 KABP-065 或 Kaneka。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-11 打開綠茵益生菌分類，標題寫「代理國際熱銷品牌」。其中「韓國熱封型乳酸菌 Lactopy」的內文是 Lactobacillus sakei proBio65，沒有寫 KABP-065、Kaneka 或總代理。Kaneka 產品頁寫 KABP L. Sakei 的美國商標權人是 Probionic，並把 proBio65 放在同一株的圖說，沒有台灣名單。綠茵是該公司自己把菌株放進代理分類，不能升格為 Kaneka 或 Probionic 證實的代理。查核日 2026-12-11。",
+        "supplierCountry": "Kaneka 為日本。Probionic 在韓國。AB-Biotics 頁的聯絡寫西班牙業務，這次沒有把製造國另寫成西班牙。",
+        "supplierName": "Kaneka Probiotics／AB-Biotics 銷售。論文寫菌體來自韓國 Probionic。",
+        "taiwanPartyName": "綠茵生技（該公司自述的代理分類）"
+      },
+      "tfda": {
+        "evidenceNotes": "sakei 命中乳酸菌一筆，學名 Lactobacillus sakei，部位菌體，可供為食品原料或食品加工使用。清酒乳桿菌與 KABP-065 是 0 筆。添加物也是 0 筆。平台沒有寫 Latilactobacillus，也沒有把這株放進未確認分類。",
+        "lookupDate": "2026-12-11",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-11 兩個官方頁都在 TLS 握手失敗，Chrome 為 net::ERR_CONNECTION_CLOSED，curl 為 SSL_ERROR_SYSCALL。筆數與內文依查詢助手，時間戳 2026-12-11 06:20。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "sakei",
+            "matchedName": "乳酸菌",
+            "note": "項次 1000。學名 Lactobacillus sakei。清酒乳桿菌是 0 筆。",
+            "restrictionNote": "菌體。可供為食品原料或食品加工使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "KABP-065",
+            "matchedName": "",
+            "note": "proBio65 沒有另查成另一個學名。菌株編號不在這筆乳酸菌的學名欄。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "sakei",
+            "matchedName": "",
+            "note": "清酒乳桿菌在添加物也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "sakei",
+            "matchedName": "",
+            "note": "2026-12-11 06:20 的變更清單沒有 sakei 或清酒乳桿菌。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -47337,6 +48364,149 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Fi Europe 2026 新品區的 LINABLUE CE 進入 Sun Chemical 的展前稿與 DIC 的 G1 頁。繁中頁不是台灣代理。G1 與 CE 是同商品名下的不同規格，都留下。",
+        "scoutDate": "2026-12-11"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Fi Europe 2026 新品頁：LINABLUE CE 是高色價的螺旋藻藍色素，藻藍蛋白濃度較高，用來在食品與飲料做藍色，並作為合成藍色素的替代。這是展品頁的著色用途，不是保健功效試驗。",
+          "DIC 繁中專業頁：G1 由 DIC 培養的螺旋藻水萃，不使用有機溶劑。同頁寫大鼠急性口服 LD50 大於或等於 30 g/kg，以及 12 個月慢性毒性沒有看到致癌性。沒有附期刊出處。"
+        ],
+        "dosageNote": "0.1% 是 DIC 頁的著色建議。原料螺旋藻沒有寫每日上限。添加物分頁沒有這支藍色素的限量。",
+        "suggestedDosage": "DIC 消費者頁寫建議用量約為食品重量的 0.1%，並建議先溶在少量水。這是著色用量，不是保健食品的每日毫克。G1 色價（10% E）寫 180–190。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "linablue",
+      "images": [
+        {
+          "caption": "Sun Chemical 的 LINABLUE 頁圖片，呈現糖果上的藍色。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.sunchemical.com/wp-content/uploads/2025/10/Linablue-Candy-400x167-1.webp"
+        }
+      ],
+      "literature": {
+        "note": "DIC 頁描述大鼠毒性，沒有給出期刊。這次沒有另讀藻藍蛋白的人體試驗，不把著色頁的安全性句子標成臨床證據。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "spirulina blue color (phycocyanin)",
+        "commonZh": "螺旋藻藍色素（藻藍蛋白）",
+        "scientific": "Arthrospira platensis（平台螺旋藻亦列 Spirulina platensis 等）。水萃的是藻藍蛋白。不是雨生紅球藻的蝦紅素，也不是分離的亞精胺。",
+        "trade": "LINABLUE（Sun Chemical 與 DIC 寫 LINABLUE。Fi Europe 新品區寫 LINABLUE CE。專業頁另有粉末 G1 與液體 LE4。幾種寫法都留下）"
+      },
+      "patent": {
+        "note": "這號專利把 LINABLUE G1 當原料。展出的 LINABLUE CE 沒有出現在這次讀到的請求項。",
+        "refs": [
+          {
+            "note": "申請人 DIC。請求項是藻藍蛋白與二氧化矽的非水溶性複合物。實施例寫使用的藻藍蛋白是市售 LINABLUE G1（海藻糖 55%、藻藍蛋白色素 40%、檸檬酸三鈉 5%）。這不是著色劑規格本身的請求項。",
+            "title": "JP7047984B2 フィコシアニン組成物",
+            "url": "https://patents.google.com/patent/JP7047984B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-11",
+          "channel": "exhibition",
+          "publisher": "Fi Europe",
+          "title": "LINABLUE CE Spirulina Extract, Fi Europe 2026",
+          "url": "https://visitor.figlobal.com/event/fi-europe2026/product/UHJvZHVjdF8xNTU3NTQ4",
+          "whatItContributes": "新品區品名 LINABLUE CE、展位 51B105，以及高藻藍蛋白藍色素的展品說明。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "supplier_site",
+          "publisher": "Sun Chemical",
+          "title": "Sun Chemical to showcase natural color solutions at Fi Europe 2026",
+          "url": "https://www.sunchemical.com/sun-chemical-to-showcase-natural-color-solutions-at-fi-europe-2026/",
+          "whatItContributes": "2026-10-14：11 月 17–19 日法蘭克福，加州培養的螺旋藻，並點名 LINABLUE G1。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "supplier_site",
+          "publisher": "DIC Healthcare",
+          "title": "LINABLUE G1",
+          "url": "https://dic-healthcare.jp/tw/product/business/lina-blue-g1/",
+          "whatItContributes": "水萃、色價、食品標示用語，以及頁上的大鼠毒性句子。這是 DIC 自己的繁中頁。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "JP7047984B2",
+          "url": "https://patents.google.com/patent/JP7047984B2/en",
+          "whatItContributes": "DIC 專利實施例點名 LINABLUE G1 的組成比例。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-11 以 LINABLUE、Lina Blue、リナブルー、藻藍蛋白、螺旋藻藍、Sun Chemical、DIC，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。dic-healthcare.jp 的繁中產品頁是 DIC 自己的說明，不是台灣公司。材料世界網 2026-08-12 寫培養與萃取在美國加州 Earthrise 與中國海南，沒有台灣代理。發布前再以「LINABLUE 台灣」「Lina Blue 代理」複查，沒有台灣產品頁點名這支色素。查核日 2026-12-11。",
+        "supplierCountry": "展出稿的發稿地是英國 South Normanton。稿上寫螺旋藻在加州培養，DIC 另有中國海南據點。DIC 是日本公司。",
+        "supplierName": "Sun Chemical（母公司 DIC。螺旋藻由 DIC 集團培養）",
+        "taiwanPartyName": "本次查無 LINABLUE 的台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "螺旋藻有列名，部位是藻體，學名含 Arthrospira platensis，備註空白，不是未確認分類。LINABLUE、藻藍、phycocyanin 在原料與添加物都是 0 筆。這支是螺旋藻的水萃藍色素，查詢助手沒有另立色素規格。",
+        "lookupDate": "2026-12-11",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-11 兩個官方頁都在 TLS 握手失敗，Chrome 為 net::ERR_CONNECTION_CLOSED，curl 為 SSL_ERROR_SYSCALL。筆數與內文依查詢助手，時間戳 2026-12-11 06:20。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "螺旋藻",
+            "matchedName": "藍藻；螺旋藻",
+            "note": "項次 789。學名含 Arthrospira platensis、Spirulina platensis、Arthrospira maxima 等。",
+            "restrictionNote": "藻體。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "藻藍",
+            "matchedName": "",
+            "note": "phycocyanin、LINABLUE 也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "螺旋藻",
+            "matchedName": "",
+            "note": "藻藍、phycocyanin、LINABLUE 在添加物也是 0 筆。著色用途沒有在這次助手裡另列一筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "螺旋藻",
+            "matchedName": "",
+            "note": "2026-12-11 06:20 的變更清單沒有螺旋藻或藻藍。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "industry_report",
         "notes": "從 Nutrition Insight 2026-11-12 劑型產業訪談的 Lipofer 段落進入，再對路博潤產品頁與漢馨的品牌頁、產品頁。台灣關聯用 Lipofer、焦磷酸鐵、Lubrizol、路博潤搭配台灣、代理、經銷，打開漢馨三個頁面。",
         "scoutDate": "2026-11-13"
@@ -48359,6 +49529,157 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 的 Lycored 展位品牌列進入官網規格與 2023 年皮膚試驗。大自然自述代理 Lycored，分類頁沒有寫 Lycomato。",
+        "scoutDate": "2026-12-11"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Lycored 產品頁：Lycomato 6 是番茄來源的營養複合物，頁上寫對抗氧化壓力、降低發炎、支持粒線體與端粒。這是供應商頁的句子。",
+          "Tarshish 等，Journal of Cosmetic Dermatology，2023：開放性試驗，50 名 35–55 歲女性每天一顆含 15 毫克茄紅素的 Lycomato 軟膠囊，12 週。第 12 週經皮水分散失改善，專家目視的膚色、細紋、毛孔與緊實也有變化。沒有安慰劑組。"
+        ],
+        "dosageNote": "15 毫克是那篇開放性試驗的茄紅素劑量，不是法規上限。添加物條文的每日 20 毫克只寫在合成與 Blakeslea 來源，沒有寫番茄果實油樹脂。",
+        "suggestedDosage": "2023 年試驗用的是每天 15 毫克茄紅素的 Lycomato 軟膠囊，連續 12 週。油樹脂規格頁寫茄紅素最低 5% 到 15%，沒有把 15 毫克換算成油樹脂重量。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "lycomato",
+      "images": [
+        {
+          "caption": "Lycomato 官網產品圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.lycored.com/wp-content/uploads/2024/01/Lycomato-General-1024x657.jpg"
+        }
+      ],
+      "literature": {
+        "note": "人體資料是健康女性的皮膚外觀與屏障，不是疾病治療。沒有安慰劑，不能把前後差異寫成對照試驗的結果。",
+        "refs": [
+          {
+            "note": "開放性、無安慰劑。56 人招募、50 人完成。軟膠囊由 Lycored Ltd.（Beer Sheva）提供，標準化 15 毫克茄紅素。",
+            "title": "Tarshish 等，Beauty from within with Lycomato，J Cosmet Dermatol. 2023",
+            "url": "https://onlinelibrary.wiley.com/doi/10.1111/jocd.15650"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "tomato oleoresin (lycopene-standardized)",
+        "commonZh": "番茄油樹脂（含茄紅素）",
+        "scientific": "Solanum lycopersicum。果實做成的油樹脂，標準化天然番茄茄紅素，並含八氫番茄紅素、六氫番茄紅素等。不是合成番茄紅素，也不是 Blakeslea trispora 發酵的番茄紅素，更不是金盞花的葉黃素。",
+        "trade": "Lycomato（Lycored 官網寫 Lycomato 6。SupplySide 展位品牌列寫 Lycomato。規格頁另有 15%、10%、7%、6%、5% 油樹脂與 5% 微粒）"
+      },
+      "patent": {
+        "note": "官網另列 US5837311 與 US6797303。這次只讀了 US7641931 的摘要，沒有把整組專利寫成已核過的權利範圍。",
+        "refs": [
+          {
+            "note": "受讓人 Lycored Natural Products Industries Ltd.。摘要寫番茄漿不含種子與果皮，茄紅素濃度為原料番茄的 5 到 15 倍。Lycored 營養複合物頁把這號列在番茄製程專利。請求項沒有出現 Lycomato 這個商標。",
+            "title": "US7641931B2 Industrial tomato process and product obtained thereof",
+            "url": "https://patents.google.com/patent/US7641931B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-11",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global",
+          "title": "Lycored exhibitor listing, SupplySide Global 2026",
+          "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=152016",
+          "whatItContributes": "展位 3257，聯絡地 Branchburg, NJ。品牌列有 Lycomato，與 Lumenato、Lycoderm 分開。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "supplier_site",
+          "publisher": "Lycored",
+          "title": "Lycomato 6",
+          "url": "https://www.lycored.com/lycomato/",
+          "whatItContributes": "商品名、油樹脂與微粒規格、番茄來源，以及供應商頁的功效句子。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "paper",
+          "publisher": "Journal of Cosmetic Dermatology",
+          "title": "Beauty from within: Lycomato",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/jocd.15650",
+          "whatItContributes": "開放性試驗的人數、15 毫克茄紅素與 12 週，以及沒有安慰劑。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US7641931B2",
+          "url": "https://patents.google.com/patent/US7641931B2/en",
+          "whatItContributes": "Lycored 的番茄漿製程專利與受讓人。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-11 打開大自然沿革，原文寫 1998/11「成為 IFF、Lycored、Alfasigma、Novonesis 等多間保健食品原料台灣代理商」，關於我們另寫與 Lycored「深度合作」。這是該公司自述，這次沒有打開 Lycored 官網的台灣經銷名單，不能升格為原廠證實或獨家。同日分類頁列出的是 Lyc-O-Beta、Lyc-O-Lutein、Lyc-O-Pen、Lumenato，沒有寫 Lycomato。Lyc-O-Pen 是微膠囊化茄紅素，Lumenato 是白晶番茄，都不是這支油樹脂。印尼 DKSH 頁寫 Lycored，台灣大昌華嘉特用原料頁沒有點名 Lycored。",
+        "supplierCountry": "以色列（2023 年皮膚試驗寫軟膠囊由 Lycored Ltd., Beer Sheva 提供）。SupplySide Global 2026 展位聯絡地寫美國紐澤西 Branchburg。",
+        "supplierName": "Lycored",
+        "taiwanPartyName": "大自然生技素材有限公司（該公司自述）"
+      },
+      "tfda": {
+        "evidenceNotes": "番茄果實有列名，可供直接食用，備註是空白。Lycomato 與「番茄紅素」在原料分頁是 0 筆。添加物另有合成番茄紅素與 Blakeslea trispora 來源，膠囊或錠狀每日茄紅素不得高於 20 毫克，並限於補充營養素；著色劑另有每公斤 50 毫克。這支是番茄油樹脂，不是那兩種添加物。",
+        "lookupDate": "2026-12-11",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-11 兩個官方頁都在 TLS 握手失敗，Chrome 為 net::ERR_CONNECTION_CLOSED，curl 為 SSL_ERROR_SYSCALL。筆數與內文依查詢助手，時間戳 2026-12-11 06:20。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "番茄",
+            "matchedName": "番茄",
+            "note": "項次 550。學名 Solanum lycopersicum。",
+            "restrictionNote": "果實。可供直接食用。備註空白。另一筆是樹番茄 Solanum betaceum，不是這支。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "番茄紅素",
+            "matchedName": "",
+            "note": "Lycomato、lycopene 在原料分頁也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "番茄紅素",
+            "matchedName": "番茄紅素(來自Blakeslea trispora)；合成番茄紅素",
+            "note": "關鍵字「番茄」在添加物另會命中防腐劑條文裡的「番茄醬」，那些不是這支原料。兩種番茄紅素都不是番茄果實油樹脂。",
+            "restrictionNote": "營養添加劑：膠囊狀、錠狀且標示每日食用量者，每日 lycopene 總含量不得高於 20 mg，限於補充食品中不足之營養素。著色劑：各類食品以 lycopene 計 50 mg/kg 以下，生鮮肉魚豆菜果、味噌、醬油、海帶、海苔、茶不得使用。",
+            "resultCount": 4,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "番茄",
+            "matchedName": "",
+            "note": "更新歷程 2026-12-11 06:20 的變更清單沒有番茄或番茄紅素。當日原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
       }
     },
     {
@@ -54247,6 +55568,165 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2026-12-09 的美妝原料彙整進入森永頁、2018 年論文與專利。和聚、摩根的產品頁是台灣供應線索，不是原廠經銷名單。",
+        "scoutDate": "2026-12-11"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Journal of Nutritional Science and Vitaminology，2018：32 名自述乾燥肌膚的日本女性，百香果種子萃取每日 5 毫克皮西坦醇或糊精安慰劑，8 週。只有萃取組的皮膚水分相對試驗前顯著上升；水分不超過 200 mS 的分層裡，萃取組高於安慰劑。經皮水分散失的組間差不顯著。",
+          "森永英文頁另寫兩個人體試驗：Yamamoto 等，2019，每日 30 毫克皮西坦醇、8 週，皮膚水分變化量與回復彈性 R7 高於安慰劑；Yoshihara 等，2023，每日 10 毫克、8 週，黏彈性 R5 高於對照。這兩篇這次沒有打開全文，數字依森永頁。"
+        ],
+        "dosageNote": "毫克有兩種單位，萃取物重量與皮西坦醇重量不能換成同一個數字。平台沒有這支種子萃取的每日上限。5 毫克是 2018 年試驗的皮西坦醇劑量。",
+        "suggestedDosage": "打開的試驗用過每日 5、10 或 30 毫克皮西坦醇。摩根頁寫的建議是萃取物每日 150–300 毫克，不是皮西坦醇毫克。和聚頁只寫皮西坦醇高於 3.5%，沒有寫每日毫克。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "passienol",
+      "images": [
+        {
+          "caption": "森永 Passienol 英文頁的圖片。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.morinaga.co.jp/company/english/healthcare/assets/img/passienol/en/pa_24.jpg"
+        }
+      ],
+      "literature": {
+        "note": "NutraIngredients 2026-12-09 另寫一篇 Frontiers in Nutrition 的森永資助試驗。那篇全文這次沒有打開，不把報導裡的皺紋句子算進這張卡的數字。",
+        "refs": [
+          {
+            "note": "隨機雙盲，每日 5 毫克皮西坦醇，8 週。登錄 UMIN000025920。森永提供萃取物。",
+            "title": "百香果種子萃取與女性皮膚，J Nutr Sci Vitaminol. 2018;64:75",
+            "url": "https://doi.org/10.3177/jnsv.64.75"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "passion fruit seed extract (piceatannol)",
+        "commonZh": "百香果種子萃取（含皮西坦醇）",
+        "scientific": "Passiflora edulis。部位是果實裡的種子，不是莖。平台把 Passiflora edulis、P. incarnata、P. quadrangularis 寫在同一列。皮西坦醇是種子裡的多酚，不是白藜蘆醇。",
+        "trade": "Passienol（森永製菓的商品名。台灣頁亦寫 PASSIENOL、パセノール）"
+      },
+      "patent": {
+        "note": "和司特頁寫 38 件國際專利。這次只核了 JP5347018B2 的摘要，不把 38 件當成已讀。",
+        "refs": [
+          {
+            "note": "申請人森永製菓。摘要寫百香果種子含皮西坦醇 0.0001–99.9 質量%，並用含水醇或含水酮萃取。森永頁寫專利 5347018。請求項沒有出現 Passienol 商標。",
+            "title": "JP5347018B2 ピセアタンノール含有組成物",
+            "url": "https://patents.google.com/patent/JP5347018B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-11",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "Catching up with glow up supplement science",
+          "url": "https://www.nutraingredients.com/Article/2026/12/09/catching-up-with-glow-up-supplement-science/",
+          "whatItContributes": "2026-12-09 把森永的皮西坦醇放進美妝原料科學彙整，並寫種子來源。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "supplier_site",
+          "publisher": "Morinaga",
+          "title": "Passienol",
+          "url": "https://www.morinaga.co.jp/company/english/healthcare/passion.html",
+          "whatItContributes": "商品名、種子萃取、5／10／30 毫克皮西坦醇的試驗出處，以及公司對吸收倍數的說法。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "paper",
+          "publisher": "Journal of Nutritional Science and Vitaminology",
+          "title": "Passion fruit seed extract and skin moisture",
+          "url": "https://doi.org/10.3177/jnsv.64.75",
+          "whatItContributes": "2018 年 5 毫克、8 週的設計與水分結果。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "other",
+          "publisher": "和聚國際生醫材料有限公司",
+          "title": "Passienol 產品頁",
+          "url": "https://www.hg-bio.com.tw/en/products/passienol/",
+          "whatItContributes": "台灣頁寫森永、皮西坦醇高於 3.5%。沒有寫總代理。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "JP5347018B2",
+          "url": "https://patents.google.com/patent/JP5347018B2/en",
+          "whatItContributes": "森永的百香果種子皮西坦醇組成物與萃取溶劑。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_distributor",
+        "relationshipNote": "2026-12-11 打開和聚的 Passienol 頁與摩根的時鐘果籽頁，兩頁都寫森永、Passiflora edulis 種子、皮西坦醇高於或等於 3.5%。兩頁都沒有寫總代理、獨家或森永任命。和聚首頁自述代理多國原料，這句不是這支產品的授權證明。和司特頁寫森永百香果種子萃取、HPLC 3.5% 皮西坦醇，這次打開的英文頁沒有印出 Passienol，不把它算成點名同一商品。三家說法都留下，不判定誰是經銷。查核日 2026-12-11。",
+        "supplierCountry": "日本",
+        "supplierName": "森永製菓 Morinaga & Co., Ltd.",
+        "taiwanPartyName": "和聚國際生醫材料有限公司；摩根醫藥生技"
+      },
+      "tfda": {
+        "evidenceNotes": "西番蓮有三筆。花與葉列在可供食品使用，並寫果實得供為一般食品原料。莖是未確認，寫未經確認不得供為食品原料。Passienol 是果實裡的種子，不是莖。皮西坦醇這個詞在原料與添加物都是 0 筆。",
+        "lookupDate": "2026-12-11",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-11 兩個官方頁都在 TLS 握手失敗，Chrome 為 net::ERR_CONNECTION_CLOSED，curl 為 SSL_ERROR_SYSCALL。筆數與內文依查詢助手，時間戳 2026-12-11 06:20。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "西番蓮",
+            "matchedName": "西番蓮；另有藍花西番蓮與莖的未確認筆",
+            "note": "未確認的是莖與藍花西番蓮，不是這次的種子。百香果、Passiflora 命中同一組。",
+            "restrictionNote": "項次 115：花、葉，可供茶包或萃取，並寫果實得供為一般食品原料。項次 1401：莖，未經確認其食用安全性前，不得供為食品原料使用。項次 1400 藍花西番蓮的花也是未確認，學名是 Passiflora caerulea，不是百香果。",
+            "resultCount": 3,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "皮西坦醇",
+            "matchedName": "",
+            "note": "piceatannol、Passienol 也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "百香果",
+            "matchedName": "",
+            "note": "西番蓮、Passiflora、皮西坦醇、piceatannol 在添加物都是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "西番蓮",
+            "matchedName": "",
+            "note": "2026-12-11 06:20 的變更清單沒有西番蓮或皮西坦醇。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
       }
     },
     {

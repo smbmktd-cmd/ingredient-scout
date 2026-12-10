@@ -1,0 +1,157 @@
+{
+  "id": "passienol",
+  "example": false,
+  "names": {
+    "commonZh": "百香果種子萃取（含皮西坦醇）",
+    "commonEn": "passion fruit seed extract (piceatannol)",
+    "trade": "Passienol（森永製菓的商品名。台灣頁亦寫 PASSIENOL、パセノール）",
+    "scientific": "Passiflora edulis。部位是果實裡的種子，不是莖。平台把 Passiflora edulis、P. incarnata、P. quadrangularis 寫在同一列。皮西坦醇是種子裡的多酚，不是白藜蘆醇。"
+  },
+  "supply": {
+    "supplierName": "森永製菓 Morinaga & Co., Ltd.",
+    "supplierCountry": "日本",
+    "relationship": "taiwan_distributor",
+    "taiwanPartyName": "和聚國際生醫材料有限公司；摩根醫藥生技",
+    "relationshipNote": "2026-12-11 打開和聚的 Passienol 頁與摩根的時鐘果籽頁，兩頁都寫森永、Passiflora edulis 種子、皮西坦醇高於或等於 3.5%。兩頁都沒有寫總代理、獨家或森永任命。和聚首頁自述代理多國原料，這句不是這支產品的授權證明。和司特頁寫森永百香果種子萃取、HPLC 3.5% 皮西坦醇，這次打開的英文頁沒有印出 Passienol，不把它算成點名同一商品。三家說法都留下，不判定誰是經銷。查核日 2026-12-11。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "西番蓮有三筆。花與葉列在可供食品使用，並寫果實得供為一般食品原料。莖是未確認，寫未經確認不得供為食品原料。Passienol 是果實裡的種子，不是莖。皮西坦醇這個詞在原料與添加物都是 0 筆。",
+    "lookupDate": "2026-12-11",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "西番蓮",
+        "category": "",
+        "resultCount": 3,
+        "matchedName": "西番蓮；另有藍花西番蓮與莖的未確認筆",
+        "restrictionNote": "項次 115：花、葉，可供茶包或萃取，並寫果實得供為一般食品原料。項次 1401：莖，未經確認其食用安全性前，不得供為食品原料使用。項次 1400 藍花西番蓮的花也是未確認，學名是 Passiflora caerulea，不是百香果。",
+        "unconfirmedSafety": true,
+        "note": "未確認的是莖與藍花西番蓮，不是這次的種子。百香果、Passiflora 命中同一組。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "皮西坦醇",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "piceatannol、Passienol 也是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "百香果",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "西番蓮、Passiflora、皮西坦醇、piceatannol 在添加物都是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "西番蓮",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-12-11 06:20 的變更清單沒有西番蓮或皮西坦醇。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-11 兩個官方頁都在 TLS 握手失敗，Chrome 為 net::ERR_CONNECTION_CLOSED，curl 為 SSL_ERROR_SYSCALL。筆數與內文依查詢助手，時間戳 2026-12-11 06:20。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Journal of Nutritional Science and Vitaminology，2018：32 名自述乾燥肌膚的日本女性，百香果種子萃取每日 5 毫克皮西坦醇或糊精安慰劑，8 週。只有萃取組的皮膚水分相對試驗前顯著上升；水分不超過 200 mS 的分層裡，萃取組高於安慰劑。經皮水分散失的組間差不顯著。",
+      "森永英文頁另寫兩個人體試驗：Yamamoto 等，2019，每日 30 毫克皮西坦醇、8 週，皮膚水分變化量與回復彈性 R7 高於安慰劑；Yoshihara 等，2023，每日 10 毫克、8 週，黏彈性 R5 高於對照。這兩篇這次沒有打開全文，數字依森永頁。"
+    ],
+    "suggestedDosage": "打開的試驗用過每日 5、10 或 30 毫克皮西坦醇。摩根頁寫的建議是萃取物每日 150–300 毫克，不是皮西坦醇毫克。和聚頁只寫皮西坦醇高於 3.5%，沒有寫每日毫克。",
+    "dosageNote": "毫克有兩種單位，萃取物重量與皮西坦醇重量不能換成同一個數字。平台沒有這支種子萃取的每日上限。5 毫克是 2018 年試驗的皮西坦醇劑量。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "JP5347018B2 ピセアタンノール含有組成物",
+        "url": "https://patents.google.com/patent/JP5347018B2/en",
+        "note": "申請人森永製菓。摘要寫百香果種子含皮西坦醇 0.0001–99.9 質量%，並用含水醇或含水酮萃取。森永頁寫專利 5347018。請求項沒有出現 Passienol 商標。"
+      }
+    ],
+    "note": "和司特頁寫 38 件國際專利。這次只核了 JP5347018B2 的摘要，不把 38 件當成已讀。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "百香果種子萃取與女性皮膚，J Nutr Sci Vitaminol. 2018;64:75",
+        "url": "https://doi.org/10.3177/jnsv.64.75",
+        "note": "隨機雙盲，每日 5 毫克皮西坦醇，8 週。登錄 UMIN000025920。森永提供萃取物。"
+      }
+    ],
+    "note": "NutraIngredients 2026-12-09 另寫一篇 Frontiers in Nutrition 的森永資助試驗。那篇全文這次沒有打開，不把報導裡的皺紋句子算進這張卡的數字。"
+  },
+  "evidenceLevels": ["clinical"],
+  "images": [
+    {
+      "url": "https://www.morinaga.co.jp/company/english/healthcare/assets/img/passienol/en/pa_24.jpg",
+      "localPath": "",
+      "caption": "森永 Passienol 英文頁的圖片。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Catching up with glow up supplement science",
+      "url": "https://www.nutraingredients.com/Article/2026/12/09/catching-up-with-glow-up-supplement-science/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-11",
+      "whatItContributes": "2026-12-09 把森永的皮西坦醇放進美妝原料科學彙整，並寫種子來源。"
+    },
+    {
+      "title": "Passienol",
+      "url": "https://www.morinaga.co.jp/company/english/healthcare/passion.html",
+      "publisher": "Morinaga",
+      "channel": "supplier_site",
+      "accessed": "2026-12-11",
+      "whatItContributes": "商品名、種子萃取、5／10／30 毫克皮西坦醇的試驗出處，以及公司對吸收倍數的說法。"
+    },
+    {
+      "title": "Passion fruit seed extract and skin moisture",
+      "url": "https://doi.org/10.3177/jnsv.64.75",
+      "publisher": "Journal of Nutritional Science and Vitaminology",
+      "channel": "paper",
+      "accessed": "2026-12-11",
+      "whatItContributes": "2018 年 5 毫克、8 週的設計與水分結果。"
+    },
+    {
+      "title": "Passienol 產品頁",
+      "url": "https://www.hg-bio.com.tw/en/products/passienol/",
+      "publisher": "和聚國際生醫材料有限公司",
+      "channel": "other",
+      "accessed": "2026-12-11",
+      "whatItContributes": "台灣頁寫森永、皮西坦醇高於 3.5%。沒有寫總代理。"
+    },
+    {
+      "title": "JP5347018B2",
+      "url": "https://patents.google.com/patent/JP5347018B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-11",
+      "whatItContributes": "森永的百香果種子皮西坦醇組成物與萃取溶劑。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-11",
+    "notes": "從 NutraIngredients 2026-12-09 的美妝原料彙整進入森永頁、2018 年論文與專利。和聚、摩根的產品頁是台灣供應線索，不是原廠經銷名單。"
+  }
+}

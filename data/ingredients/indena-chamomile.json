@@ -1,0 +1,135 @@
+{
+  "id": "indena-chamomile",
+  "example": false,
+  "names": {
+    "commonZh": "洋甘菊萃取（頭狀花序）",
+    "commonEn": "chamomile flowering-head extract",
+    "trade": "無獨立商品名。Indena 產品頁的名稱是 Chamomile standardized extract，沒有另取像 Relissa 那樣的商標。",
+    "scientific": "Matricaria chamomilla L.（頁上亦寫同種 Matricaria recutita L.）。部位是頭狀花序與舌狀花。平台同一筆另含羅馬洋甘菊 Anthemis nobilis。不是香蜂草 Melissa officinalis。"
+  },
+  "supply": {
+    "supplierName": "Indena S.p.A.",
+    "supplierCountry": "義大利（公司頁與產品文件的生產地寫義大利）",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 Indena 這支洋甘菊萃取的台灣關聯廠商",
+    "relationshipNote": "2026-12-11 以 Indena chamomile、洋甘菊、甘菊、Matricaria、芹菜素，搭配台灣、臺灣、Taiwan、代理、總代理、經銷檢索。和聚國際有 Indena 品牌彙整頁，站內打開的是 Relissa 與 Mirtoselect，沒有洋甘菊產品頁。S.F.S. 頁寫 Naturex 製造、總芹菜素 1.2%，那不是 Indena。百貿的是甘油、水與母菊花的化妝品萃取。發布前再以「Indena 洋甘菊 台灣」複查，沒有產品頁把 Indena 與這支洋甘菊寫在一起。查核日 2026-12-11。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "洋甘菊、甘菊、Matricaria 命中同一筆，部位是花、莖、葉，備註空白，不是未確認分類。Indena 用的頭狀花序與舌狀花落在花。添加物分頁是 0 筆，沒有每日毫克上限。",
+    "lookupDate": "2026-12-11",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "洋甘菊",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "甘菊；黃金菊；洋甘菊",
+        "restrictionNote": "花、莖、葉。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "項次 104。學名 Matricaria chamomilla L.（Matricaria recutita L.）、Anthemis nobilis L.、Ormenis multicaulis。甘菊、Matricaria 命中同一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "芹菜素",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "apigenin 沒有另成一筆原料。標準化指標不是獨立列名。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "洋甘菊",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "甘菊、Matricaria 在添加物也是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "洋甘菊",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-12-11 06:20 的變更清單沒有洋甘菊或甘菊。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-11 兩個官方頁都在 TLS 握手失敗，Chrome 為 net::ERR_CONNECTION_CLOSED，curl 為 SSL_ERROR_SYSCALL。筆數與內文依查詢助手，時間戳 2026-12-11 06:20。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Indena 產品頁：洋甘菊標準化萃取的健康利益寫 soothing、spasmolytic。這是供應商頁的分類，不是試驗結果。規格是 HPLC 總芹菜素至少 1.2%。",
+      "HerbalGram 第 148 期 2025 年美國草本補充品報告：主流通路洋甘菊（Matricaria chamomilla）銷售 13,071,624 美元，比更新後的 2024 年增加 17.5%，排名第 24。這是銷售數字，不是功效。"
+    ],
+    "suggestedDosage": "這次打開的 Indena 產品頁沒有寫每日毫克。規格只寫總芹菜素至少 1.2%。",
+    "dosageNote": "沒有供應商建議劑量，也沒有平台上限。1.2% 是萃取物的芹菜素規格，不是每日攝取量。S.F.S. 的 Naturex 洋甘菊也寫 1.2%，那是另一個製造商，不拿來補 Indena 的劑量。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "Indena 這頁沒有寫專利號。2026-12-11 沒有另以洋甘菊與 Indena 核到可對上這支萃取的請求項。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Srivastava 等，Chamomile: a herbal medicine of the past with bright future，Mol Med Rep. 2010;3:895",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2995283/",
+        "note": "綜述。寫德國洋甘菊與羅馬洋甘菊，並寫標準化萃取常見約 1.2% 芹菜素。不是 Indena 這支的人體試驗。"
+      }
+    ],
+    "note": "這次沒有打開以 Indena 批次做的對照試驗，所以不標臨床證據等級。1.2% 只說明規格與綜述裡的常見標準化寫法相同。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://www.indena.com/indena_files/2021/02/chamomille-card-product-nutra-listing.jpg",
+      "localPath": "",
+      "caption": "Indena 洋甘菊產品卡。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "US sales of herbal supplements increase 7% in 2025",
+      "url": "https://umb.herbalgram.org/media/hmidy3f3/hg148-hmr.pdf",
+      "publisher": "HerbalGram / American Botanical Council",
+      "channel": "industry_report",
+      "accessed": "2026-12-11",
+      "whatItContributes": "主流通路洋甘菊 2025 年銷售 13,071,624 美元、年增 17.5%、排名 24。學名 Matricaria chamomilla。"
+    },
+    {
+      "title": "Chamomile",
+      "url": "https://www.indena.com/product/chamomile/",
+      "publisher": "Indena",
+      "channel": "supplier_site",
+      "accessed": "2026-12-11",
+      "whatItContributes": "無獨立商標、頭狀花序與舌狀花、總芹菜素至少 1.2%，以及 soothing、spasmolytic 的頁上分類。"
+    },
+    {
+      "title": "Chamomile review",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2995283/",
+      "publisher": "Molecular Medicine Reports",
+      "channel": "paper",
+      "accessed": "2026-12-11",
+      "whatItContributes": "德國洋甘菊與羅馬洋甘菊的區分，以及標準化萃取常見 1.2% 芹菜素的寫法。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-11",
+    "notes": "從 HerbalGram 第 148 期主流通路洋甘菊銷售進入 Indena 的標準化萃取頁。和聚的 Indena 頁沒有這支洋甘菊。S.F.S. 的 Naturex 與百貿的化妝品萃取是別的商品。"
+  }
+}

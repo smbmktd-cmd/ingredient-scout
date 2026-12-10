@@ -1,0 +1,149 @@
+{
+  "id": "lycomato",
+  "example": false,
+  "names": {
+    "commonZh": "番茄油樹脂（含茄紅素）",
+    "commonEn": "tomato oleoresin (lycopene-standardized)",
+    "trade": "Lycomato（Lycored 官網寫 Lycomato 6。SupplySide 展位品牌列寫 Lycomato。規格頁另有 15%、10%、7%、6%、5% 油樹脂與 5% 微粒）",
+    "scientific": "Solanum lycopersicum。果實做成的油樹脂，標準化天然番茄茄紅素，並含八氫番茄紅素、六氫番茄紅素等。不是合成番茄紅素，也不是 Blakeslea trispora 發酵的番茄紅素，更不是金盞花的葉黃素。"
+  },
+  "supply": {
+    "supplierName": "Lycored",
+    "supplierCountry": "以色列（2023 年皮膚試驗寫軟膠囊由 Lycored Ltd., Beer Sheva 提供）。SupplySide Global 2026 展位聯絡地寫美國紐澤西 Branchburg。",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "大自然生技素材有限公司（該公司自述）",
+    "relationshipNote": "2026-12-11 打開大自然沿革，原文寫 1998/11「成為 IFF、Lycored、Alfasigma、Novonesis 等多間保健食品原料台灣代理商」，關於我們另寫與 Lycored「深度合作」。這是該公司自述，這次沒有打開 Lycored 官網的台灣經銷名單，不能升格為原廠證實或獨家。同日分類頁列出的是 Lyc-O-Beta、Lyc-O-Lutein、Lyc-O-Pen、Lumenato，沒有寫 Lycomato。Lyc-O-Pen 是微膠囊化茄紅素，Lumenato 是白晶番茄，都不是這支油樹脂。印尼 DKSH 頁寫 Lycored，台灣大昌華嘉特用原料頁沒有點名 Lycored。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "番茄果實有列名，可供直接食用，備註是空白。Lycomato 與「番茄紅素」在原料分頁是 0 筆。添加物另有合成番茄紅素與 Blakeslea trispora 來源，膠囊或錠狀每日茄紅素不得高於 20 毫克，並限於補充營養素；著色劑另有每公斤 50 毫克。這支是番茄油樹脂，不是那兩種添加物。",
+    "lookupDate": "2026-12-11",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "番茄",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "番茄",
+        "restrictionNote": "果實。可供直接食用。備註空白。另一筆是樹番茄 Solanum betaceum，不是這支。",
+        "unconfirmedSafety": false,
+        "note": "項次 550。學名 Solanum lycopersicum。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "番茄紅素",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Lycomato、lycopene 在原料分頁也是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "番茄紅素",
+        "category": "",
+        "resultCount": 4,
+        "matchedName": "番茄紅素(來自Blakeslea trispora)；合成番茄紅素",
+        "restrictionNote": "營養添加劑：膠囊狀、錠狀且標示每日食用量者，每日 lycopene 總含量不得高於 20 mg，限於補充食品中不足之營養素。著色劑：各類食品以 lycopene 計 50 mg/kg 以下，生鮮肉魚豆菜果、味噌、醬油、海帶、海苔、茶不得使用。",
+        "unconfirmedSafety": false,
+        "note": "關鍵字「番茄」在添加物另會命中防腐劑條文裡的「番茄醬」，那些不是這支原料。兩種番茄紅素都不是番茄果實油樹脂。"
+      },
+      {
+        "tab": "history",
+        "keyword": "番茄",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程 2026-12-11 06:20 的變更清單沒有番茄或番茄紅素。當日原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-11 兩個官方頁都在 TLS 握手失敗，Chrome 為 net::ERR_CONNECTION_CLOSED，curl 為 SSL_ERROR_SYSCALL。筆數與內文依查詢助手，時間戳 2026-12-11 06:20。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Lycored 產品頁：Lycomato 6 是番茄來源的營養複合物，頁上寫對抗氧化壓力、降低發炎、支持粒線體與端粒。這是供應商頁的句子。",
+      "Tarshish 等，Journal of Cosmetic Dermatology，2023：開放性試驗，50 名 35–55 歲女性每天一顆含 15 毫克茄紅素的 Lycomato 軟膠囊，12 週。第 12 週經皮水分散失改善，專家目視的膚色、細紋、毛孔與緊實也有變化。沒有安慰劑組。"
+    ],
+    "suggestedDosage": "2023 年試驗用的是每天 15 毫克茄紅素的 Lycomato 軟膠囊，連續 12 週。油樹脂規格頁寫茄紅素最低 5% 到 15%，沒有把 15 毫克換算成油樹脂重量。",
+    "dosageNote": "15 毫克是那篇開放性試驗的茄紅素劑量，不是法規上限。添加物條文的每日 20 毫克只寫在合成與 Blakeslea 來源，沒有寫番茄果實油樹脂。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US7641931B2 Industrial tomato process and product obtained thereof",
+        "url": "https://patents.google.com/patent/US7641931B2/en",
+        "note": "受讓人 Lycored Natural Products Industries Ltd.。摘要寫番茄漿不含種子與果皮，茄紅素濃度為原料番茄的 5 到 15 倍。Lycored 營養複合物頁把這號列在番茄製程專利。請求項沒有出現 Lycomato 這個商標。"
+      }
+    ],
+    "note": "官網另列 US5837311 與 US6797303。這次只讀了 US7641931 的摘要，沒有把整組專利寫成已核過的權利範圍。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Tarshish 等，Beauty from within with Lycomato，J Cosmet Dermatol. 2023",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/jocd.15650",
+        "note": "開放性、無安慰劑。56 人招募、50 人完成。軟膠囊由 Lycored Ltd.（Beer Sheva）提供，標準化 15 毫克茄紅素。"
+      }
+    ],
+    "note": "人體資料是健康女性的皮膚外觀與屏障，不是疾病治療。沒有安慰劑，不能把前後差異寫成對照試驗的結果。"
+  },
+  "evidenceLevels": ["clinical"],
+  "images": [
+    {
+      "url": "https://www.lycored.com/wp-content/uploads/2024/01/Lycomato-General-1024x657.jpg",
+      "localPath": "",
+      "caption": "Lycomato 官網產品圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lycored exhibitor listing, SupplySide Global 2026",
+      "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=152016",
+      "publisher": "SupplySide Global",
+      "channel": "exhibition",
+      "accessed": "2026-12-11",
+      "whatItContributes": "展位 3257，聯絡地 Branchburg, NJ。品牌列有 Lycomato，與 Lumenato、Lycoderm 分開。"
+    },
+    {
+      "title": "Lycomato 6",
+      "url": "https://www.lycored.com/lycomato/",
+      "publisher": "Lycored",
+      "channel": "supplier_site",
+      "accessed": "2026-12-11",
+      "whatItContributes": "商品名、油樹脂與微粒規格、番茄來源，以及供應商頁的功效句子。"
+    },
+    {
+      "title": "Beauty from within: Lycomato",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/jocd.15650",
+      "publisher": "Journal of Cosmetic Dermatology",
+      "channel": "paper",
+      "accessed": "2026-12-11",
+      "whatItContributes": "開放性試驗的人數、15 毫克茄紅素與 12 週，以及沒有安慰劑。"
+    },
+    {
+      "title": "US7641931B2",
+      "url": "https://patents.google.com/patent/US7641931B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-11",
+      "whatItContributes": "Lycored 的番茄漿製程專利與受讓人。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-11",
+    "notes": "從 SupplySide Global 2026 的 Lycored 展位品牌列進入官網規格與 2023 年皮膚試驗。大自然自述代理 Lycored，分類頁沒有寫 Lycomato。"
+  }
+}

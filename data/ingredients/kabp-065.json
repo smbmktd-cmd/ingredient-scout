@@ -1,0 +1,143 @@
+{
+  "id": "kabp-065",
+  "example": false,
+  "names": {
+    "commonZh": "清酒乳桿菌 KABP-065（熱處理後生元）",
+    "commonEn": "heat-treated Latilactobacillus sakei KABP-065",
+    "trade": "KABP L. Sakei（Kaneka 產品頁寫 KABP。論文與綠茵頁寫 proBio65。AB-Biotics 頁亦寫 AB-SAKEI 65。幾種商品名都留下）",
+    "scientific": "Latilactobacillus sakei KABP-065，寄存編號 KCTC 10755BP。平台乳酸菌那一列的學名仍是 Lactobacillus sakei。從泡菜分離。不是植物乳植桿菌 299v，也不是凝結芽孢桿菌 BC99。"
+  },
+  "supply": {
+    "supplierName": "Kaneka Probiotics／AB-Biotics 銷售。論文寫菌體來自韓國 Probionic。",
+    "supplierCountry": "Kaneka 為日本。Probionic 在韓國。AB-Biotics 頁的聯絡寫西班牙業務，這次沒有把製造國另寫成西班牙。",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "綠茵生技（該公司自述的代理分類）",
+    "relationshipNote": "2026-12-11 打開綠茵益生菌分類，標題寫「代理國際熱銷品牌」。其中「韓國熱封型乳酸菌 Lactopy」的內文是 Lactobacillus sakei proBio65，沒有寫 KABP-065、Kaneka 或總代理。Kaneka 產品頁寫 KABP L. Sakei 的美國商標權人是 Probionic，並把 proBio65 放在同一株的圖說，沒有台灣名單。綠茵是該公司自己把菌株放進代理分類，不能升格為 Kaneka 或 Probionic 證實的代理。查核日 2026-12-11。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "sakei 命中乳酸菌一筆，學名 Lactobacillus sakei，部位菌體，可供為食品原料或食品加工使用。清酒乳桿菌與 KABP-065 是 0 筆。添加物也是 0 筆。平台沒有寫 Latilactobacillus，也沒有把這株放進未確認分類。",
+    "lookupDate": "2026-12-11",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "sakei",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "菌體。可供為食品原料或食品加工使用。",
+        "unconfirmedSafety": false,
+        "note": "項次 1000。學名 Lactobacillus sakei。清酒乳桿菌是 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "KABP-065",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "proBio65 沒有另查成另一個學名。菌株編號不在這筆乳酸菌的學名欄。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "sakei",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "清酒乳桿菌在添加物也是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "sakei",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-12-11 06:20 的變更清單沒有 sakei 或清酒乳桿菌。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-11 兩個官方頁都在 TLS 握手失敗，Chrome 為 net::ERR_CONNECTION_CLOSED，curl 為 SSL_ERROR_SYSCALL。筆數與內文依查詢助手，時間戳 2026-12-11 06:20。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Sawashita 等，Journal of Cosmetic Dermatology，2025：60 名 30 歲以上、未滿 50 歲的日本女性，熱處理 KABP-065 每日 1×10^10 個細胞或澱粉安慰劑，8 週。兩組的頰部角質水分與經皮水分散失都比試驗前改善，組間變化量沒有顯著差。皮膚回復率 R2 在第 5 週的變化量大於安慰劑（p=0.022），第 8 週是趨勢（p=0.072）。",
+      "同一篇的 40 多歲分層：第 5 週頰部水分變化量大於安慰劑（p=0.043）。這是事後分層。Kaneka 產品頁另寫活菌規格每劑 50 億 CFU，用於皮膚不適，和這篇熱處理後生元的 100 億個細胞不是同一個劑量。"
+    ],
+    "suggestedDosage": "2025 年熱處理後生元試驗是每日 1×10^10 個細胞，一顆膠囊，建議早餐後，8 週。Kaneka 產品頁的活菌或一般皮膚規格寫每劑 50 億 CFU。",
+    "dosageNote": "100 億個細胞是那篇熱處理試驗的每日劑量。50 億 CFU 是產品頁另一種規格。平台乳酸菌沒有寫這株的每日上限。兩種數字不能合成一個建議。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "論文寫寄存編號 KCTC 10755BP。Kaneka 頁寫美國商標權人是 Probionic。這次沒有打開對應的專利請求項，不把商標或寄存編號寫成已核過的專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Sawashita 等，Oral postbiotics and facial skin，J Cosmet Dermatol. 2025;24:e70617",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12715452/",
+        "note": "隨機雙盲。熱處理菌體來自 Probionic。水分與 TEWL 的組間差不顯著；R2 在第 5 週顯著。作者含 Kaneka 與 AB-Biotics。"
+      }
+    ],
+    "note": "人體資料是自述皮膚乾燥的健康女性。不良事件頻率與安慰劑沒有顯著差（p=0.195），文中寫與試驗無關。"
+  },
+  "evidenceLevels": ["clinical"],
+  "images": [
+    {
+      "url": "https://kanekaprobiotics.com/wp-content/uploads/graph-l-sakei-probio65.png",
+      "localPath": "",
+      "caption": "Kaneka 產品頁上的 proBio65 圖，不是原料粉末外觀。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Catching up with glow up supplement science",
+      "url": "https://www.nutraingredients.com/Article/2026/12/09/catching-up-with-glow-up-supplement-science/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-11",
+      "whatItContributes": "2026-12-09 彙整寫 Kaneka 資助的 KABP-065 熱處理後生元與皮膚彈性、頰部水分。"
+    },
+    {
+      "title": "Novel application of oral postbiotics for skin",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12715452/",
+      "publisher": "Journal of Cosmetic Dermatology",
+      "channel": "paper",
+      "accessed": "2026-12-11",
+      "whatItContributes": "菌株編號、每日 1×10^10、8 週，以及 R2、水分與 TEWL 的組間結果。"
+    },
+    {
+      "title": "KABP L. Sakei",
+      "url": "https://kanekaprobiotics.com/product/kabp-l-sakei/",
+      "publisher": "Kaneka Probiotics",
+      "channel": "supplier_site",
+      "accessed": "2026-12-11",
+      "whatItContributes": "商品名、每劑 50 億 CFU、活菌與熱處理兩種型態，以及商標權人 Probionic。"
+    },
+    {
+      "title": "Lactobacillus sakei proBio65",
+      "url": "https://www.greenynbio.com/product/agent/probiotics/",
+      "publisher": "綠茵生技",
+      "channel": "other",
+      "accessed": "2026-12-11",
+      "whatItContributes": "台灣頁把 proBio65 放在代理分類。內文沒有寫 KABP-065 或 Kaneka。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-11",
+    "notes": "從 NutraIngredients 2026-12-09 的美妝彙整進入 2025 年論文與 Kaneka 產品頁。綠茵頁的 proBio65 是台灣線索，商品名與 KABP 不同，都留下。"
+  }
+}

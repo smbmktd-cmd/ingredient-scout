@@ -1,0 +1,137 @@
+{
+  "id": "cordyfuel-10x",
+  "example": false,
+  "names": {
+    "commonZh": "蛹蟲草全譜粉末（含子實體、菌絲體與培養基代謝物）",
+    "commonEn": "full-spectrum Cordyceps militaris powder",
+    "trade": "CordyFuel 10X（NuCelium 的商品名。Maypro 頁亦寫 CordyFuel。官網有一處寫 CordyFuel™，銷售規格寫 CordyFuel 10X）",
+    "scientific": "Cordyceps militaris。NuCelium 寫粉末含菌絲體、子實體，以及高粱固態發酵時釋到培養基的胞外成分。不是冬蟲夏草 Cordyceps sinensis，也不是已收錄的 CordycepsPrime（頁上寫的是冬蟲夏草菌絲體與 Paecilomyces hepiali）。"
+  },
+  "supply": {
+    "supplierName": "NuCelium（栽培地寫加拿大不列顛哥倫比亞省 Coldstream）。美國經銷寫 Maypro。",
+    "supplierCountry": "加拿大（栽培與工廠）。Maypro 的聯絡地寫美國紐約州 Purchase。",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 CordyFuel／NuCelium 的台灣關聯廠商",
+    "relationshipNote": "2026-12-12 以 CordyFuel、Cordyfuel、NuCelium、Maypro、蛹蟲草、Cordyceps militaris、蟲草素，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。打開的 NuCelium 與 Maypro 頁只寫美國經銷，沒有台灣公司。怡得國際的菇菌表有冬蟲夏草菌絲體，沒有寫蛹蟲草，也沒有寫 CordyFuel。發布前再以「CordyFuel 台灣」「NuCelium 代理」複查，仍沒有產品頁把這支商品名和台灣公司寫在一起。查核日 2026-12-12。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "蛹蟲草有列名，子實體與菌絲體都在同一筆，不是未確認分類。子實體乾品每日 600 毫克以下；菌絲體乾品每日 2 公克以下。萃取物則以蟲草素每日不超過 3.6 毫克、腺核苷每日不超過 0.5 毫克計算。CordyFuel 是兩種部位再加上高粱培養基代謝物的粉末，銷售頁沒有寫每日克數，也沒有寫商業規格的腺核苷，對不上單一上限。",
+    "lookupDate": "2026-12-12",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "蛹蟲草",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "蛹蟲草",
+        "restrictionNote": "子實體：人工培養、無蟲體，乾品每日 600 毫克以下；萃取則蟲草素與腺核苷每日分別不得超過 3.6 毫克與 0.5 毫克。菌絲體：液態培養後高溫失活，乾品每日 2 公克以下；萃取的蟲草素與腺核苷上限相同。食品須標「不建議嬰幼兒、兒童、孕婦與真菌過敏者使用」。膠囊或錠狀須標一日份數上限。106 年 7 月 26 日衛授食字第 1061301697 號。",
+        "unconfirmedSafety": false,
+        "note": "項次 853，id 17436。學名 Cordyceps militaris（L. ex Fr.）Link。部位子實體、菌絲體。Cordyceps militaris、蟲草素也命中這一筆，因為限制原文含蟲草素。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "CordyFuel",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名沒有另列。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "蛹蟲草",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "蟲草素、Cordyceps 在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "蛹蟲草",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-12-12 06:14 的更新歷程沒有蛹蟲草。當日原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-12 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Maypro 2026-09-03 的 SupplySide 預告：CordyFuel 10X 是濃縮的 Cordyceps militaris，標準化到每克 3 毫克蟲草素，句子寫的是無刺激的能量、耐力與體能表現。這是供應商頁的定位。",
+      "NuCelium 2026-02-25 的新聞轉述 PricePlow：2025 Cordy Cup 的比賽樣品是蟲草素 14.83 mg/g、腺核苷 4.2 mg/g。同一頁寫比賽樣品可以被挑選，銷售中的 CordyFuel 10X 保證的是蟲草素至少 3 mg/g，每批用 UPLC 確認。4.2 mg/g 不是商業規格。"
+    ],
+    "suggestedDosage": "這次打開的 Maypro 與 NuCelium 頁都沒有寫每日幾克。商業規格寫蟲草素至少每克 3 毫克；Maypro 2026-09-03 頁寫的是每克 3 毫克，NuCelium 首頁有一處寫高於每克 3 毫克。",
+    "dosageNote": "平台對萃取物的每日上限是蟲草素 3.6 毫克、腺核苷 0.5 毫克。粉末若剛好每克 3 毫克蟲草素，1 克是 3 毫克，1.2 克就到 3.6 毫克；實際批次若高於每克 3 毫克，會更早碰到上限。商業頁沒有寫腺核苷含量，不能用比賽樣品的 4.2 mg/g 換算。子實體乾品 600 毫克與菌絲體乾品 2 公克是另外兩條，這支粉末同時含兩種部位和培養基代謝物，沒有單一條可直接套用。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-12 以 CordyFuel、NuCelium、Cordyceps militaris 與蟲草素查公開專利標題，沒有打開一件把請求項寫到這支 10X 粉末的專利。不把查詢未完成寫成沒有專利。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "供應商頁用蟲草素說明規格，這次沒有打開以 CordyFuel 批次做的對照試驗。蛹蟲草其他製備的人體資料不拿來填這支的臨床等級。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://nucelium.com/images/cordyceps-cultivation-with-scientist-holding-harve-2026-03-25-06-00-22-utc.jpg",
+      "localPath": "",
+      "caption": "NuCelium 蛹蟲草報導頁的栽培照片。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Discover What’s Next: Maypro at SupplySide Global 2026",
+      "url": "https://www.maypro.com/blogs/news/discover-whats-next-supplyside-global-2026",
+      "publisher": "Maypro",
+      "channel": "exhibition",
+      "accessed": "2026-12-12",
+      "whatItContributes": "SupplySide Global 2026 攤位 5836 的預告把 CordyFuel 10X 寫成蛹蟲草、每克 3 毫克蟲草素。"
+    },
+    {
+      "title": "SupplySide Global 2026 exhibitor index",
+      "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/Exhibitors.aspx?CatID=21",
+      "publisher": "SupplySide Global",
+      "channel": "exhibition",
+      "accessed": "2026-12-12",
+      "whatItContributes": "草本原料名錄寫 Maypro Industries，地圖編號 MapItBooth=5836。"
+    },
+    {
+      "title": "PricePlow Profiles NuCelium’s Cordyceps Potency",
+      "url": "https://nucelium.com/news/priceplow-new-standard-for-cordyceps",
+      "publisher": "NuCelium",
+      "channel": "supplier_site",
+      "accessed": "2026-12-12",
+      "whatItContributes": "商業規格至少每克 3 毫克蟲草素；比賽樣品 14.83 mg/g 蟲草素與 4.2 mg/g 腺核苷，以及頁上對比賽樣品的保留。"
+    },
+    {
+      "title": "Maypro to Distribute NuCelium Mushroom Ingredients in the U.S.",
+      "url": "https://nucelium.com/news/maypro-us-distribution",
+      "publisher": "NuCelium",
+      "channel": "supplier_site",
+      "accessed": "2026-12-12",
+      "whatItContributes": "栽培在加拿大 Coldstream，全譜含菌絲體、子實體與培養基代謝物，基質是高粱。美國經銷是 Maypro。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-12",
+    "notes": "從 Maypro 的 SupplySide Global 2026 攤位預告進入官方名錄的 5836，再對到 NuCelium 的栽培與規格頁。同則預告裡的 Aspurūs 與 AKK PROBIO 是另外的原料，沒有放進這張卡。"
+  }
+}

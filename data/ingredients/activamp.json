@@ -1,0 +1,157 @@
+{
+  "id": "activamp",
+  "example": false,
+  "names": {
+    "commonZh": "絞股藍葉萃取",
+    "commonEn": "Gynostemma pentaphyllum leaf extract",
+    "trade": "ActivAMP（Saanroo 的商品名。崴達英文頁寫 ActivAMP，並把植物寫成 Jiaogulan）",
+    "scientific": "Gynostemma pentaphyllum。Saanroo 寫葉子。平台這一筆的部位是全草，使用限制允許經萃取後供食用。不是人參 Panax ginseng。崴達頁用 Southern Ginseng 當絞股藍的英文俗稱。"
+  },
+  "supply": {
+    "supplierName": "Saanroo（品牌頁）。萃取製造寫 BTC Corporation。崴達頁寫全球供應是 Gencor Pacific。",
+    "supplierCountry": "Saanroo 聯絡地址在美國德州 Austin。BTC 的製造與 US10639343B2 的受讓人在韓國。葉子產地：Saanroo 寫中國，崴達英文產品頁寫韓國絞股藍。兩處都留下。",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "崴達國際（WEDAR Biotechnology Co., Ltd.，該公司自述）",
+    "relationshipNote": "2026-12-12 打開崴達首頁，ActivAMP 列在「國際專利原料代理」清單，中文寫專利絞股藍萃取物。英文產品頁寫製造是韓國 BTC、全球供應是 Gencor Pacific，並把台灣總部寫成高雄的 WEDAR Biotechnology。頁上沒有寫獨家。Saanroo 的 ActivAMP 頁沒有點名崴達。產地一頁寫中國葉子、一頁寫韓國絞股藍，不自行判定。查核日 2026-12-12。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "絞股藍、七葉膽、Gynostemma 命中同一筆，部位全草，不是未確認分類。限以濾袋包裹後沖泡或調味，或經萃取後供食用。使用時要標「本品請勿長期或大量食用」。沒有寫每日毫克上限。ActivAMP 這個商品名是 0 筆。添加物是 0 筆。",
+    "lookupDate": "2026-12-12",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "絞股藍",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "絞股藍；七葉膽；五葉蔘",
+        "restrictionNote": "全草。限以濾袋等材料包裹後供沖泡茶飲或膳食調味使用，或經萃取後供食用。應標示「本品請勿長期或大量食用」。依據 113 年 7 月 11 日衛授食字第 1131301534 號。",
+        "unconfirmedSafety": false,
+        "note": "項次 72，id 16722。學名 Gynostemma pentaphyllum Makino。七葉膽、Gynostemma 命中同一筆。ActivAMP 是 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "ActivAMP",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名沒有另列。對上的是植物列名。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "絞股藍",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Gynostemma、七葉膽在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "絞股藍",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-12-12 06:14 的更新歷程沒有絞股藍或七葉膽。當日原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-12 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Saanroo 產品頁：葉萃取，絞股藍皂苷 L 至少 1.0%、20(S)-人參皂苷 Rg3 至少 0.1%，並寫活化 AMPK。頁上的 4% 是 20 公里計時的表現增幅，出處對到下面這篇。建議量寫 450 mg。",
+      "Nayyar 等，Nutrients，2023：隨機雙盲交叉，健康未受訓男性，19 人進入、16 人完成。每日 450 毫克 ACTIVAMP 葉萃取（兩顆各 225 毫克，相當於乾葉 2.25 克），4 週，中間洗脫 4 週。20 公里計時比安慰劑快 112±61 秒（2747±121 秒對 2634±101 秒），文中寫大約 4%。力竭時間沒有組間差。"
+    ],
+    "suggestedDosage": "Saanroo 頁寫 450 mg。2023 年試驗是每日 450 毫克葉萃取，分兩顆、隨早餐，連續 4 週。",
+    "dosageNote": "450 毫克是供應商頁與那篇交叉試驗的每日萃取物重量，不是平台上的數字上限。平台沒有寫毫克，寫的是萃取或茶包的使用型態，以及「請勿長期或大量食用」。試驗長度是 4 週，不能把警語讀成已經核准長期使用。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US10639343B2 Preparation method of Gynostemma pentaphyllum leaves extract",
+        "url": "https://patents.google.com/patent/US10639343B2/en",
+        "note": "受讓人 BTC CORPORATION。請求項是葉的烘烤或蒸、再蒸、熱水萃取後以低碳醇萃取殘渣再合併。請求項寫苯並芘 10 ppb 以下，以及人參皂苷 Rg3、絞股藍皂苷 L 與 LI 的含量範圍。商標 ActivAMP 沒有出現在這份摘要。"
+      }
+    ],
+    "note": "Saanroo 與崴達都寫專利製程用來提高小分子皂苷並降低苯並芘。商業頁沒有把 10 ppb 印成批次規格，所以 10 ppb 只留在專利請求項。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Nayyar 等，絞股藍與運動表現，Nutrients 2023;15:4721",
+        "url": "https://doi.org/10.3390/nu15224721",
+        "note": "膠囊用的品牌名寫 ACTIVAMP。對象是 BMI 低於 25 的未受訓年輕男性。20 公里計時有差異，力竭時間沒有。"
+      }
+    ],
+    "note": "Saanroo 另列 2023 年 Phytotherapy Research 的疲勞試驗，以及 Journal of Human Nutrition and Dietetics 的體組成試驗。這次打開的是 Nutrients 這篇，臨床等級只對到它。"
+  },
+  "evidenceLevels": ["clinical"],
+  "images": [
+    {
+      "url": "https://www.wedar.com/assets/img/2025-09-wedar-functional-ingredient-activamp-weight-management-1-1280.webp",
+      "localPath": "",
+      "caption": "崴達 ActivAMP 產品頁的原料圖。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Keep Calm and Add Adaptogens",
+      "url": "https://www.ift.org/food-technology-magazine/keep-calm-and-add-adaptogens",
+      "publisher": "Food Technology / Institute of Food Technologists",
+      "channel": "industry_report",
+      "accessed": "2026-12-12",
+      "whatItContributes": "2026-12-08 的適應原趨勢稿把絞股藍萃取列為正在增加的原料，並在詞彙表寫 jiaogulan。沒有寫 ActivAMP。"
+    },
+    {
+      "title": "ActivAMP",
+      "url": "https://www.saanroo.com/ingredients/activamp",
+      "publisher": "Saanroo",
+      "channel": "supplier_site",
+      "accessed": "2026-12-12",
+      "whatItContributes": "葉萃取、皂苷規格、450 mg，以及製造商 BTC、葉子產地寫中國。"
+    },
+    {
+      "title": "Gynostemma and 20 km time trial",
+      "url": "https://doi.org/10.3390/nu15224721",
+      "publisher": "Nutrients",
+      "channel": "paper",
+      "accessed": "2026-12-12",
+      "whatItContributes": "ACTIVAMP 每日 450 毫克、16 人完成，以及 20 公里大約快 4%、力竭時間沒有差異。"
+    },
+    {
+      "title": "US10639343B2",
+      "url": "https://patents.google.com/patent/US10639343B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-12",
+      "whatItContributes": "BTC 的葉萃取製程，以及請求項裡的苯並芘與皂苷範圍。"
+    },
+    {
+      "title": "ActivAMP Patented Jiaogulan Extract",
+      "url": "https://www.wedar.com/en/product/activamp",
+      "publisher": "崴達國際",
+      "channel": "other",
+      "accessed": "2026-12-12",
+      "whatItContributes": "台灣頁列出這支原料，製造寫韓國 BTC，產地句子寫韓國絞股藍，並轉述衛福部的長期或大量食用警語。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-12",
+    "notes": "從 Food Technology 2026-12-08 的適應原趨勢進入 Saanroo 的 ActivAMP 頁、2023 年 Nutrients 與 BTC 專利。崴達的代理清單是該公司網站。同篇趨勢稿的白樺茸、南非醉茄與人參果實莖籽沒有放進這張卡。"
+  }
+}

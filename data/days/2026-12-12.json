@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-12",
+  "example": false,
+  "title": "2026-12-12 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：Protectis 為新聞；CordyFuel 10X、Undersun 靈芝萃取為展覽；ActivAMP、Nexira 猴麵包果肉粉為產業報導。未收未確認安全性項目：EverZen 的玉米幼葉（Zea mays 苞葉與葉，項次 1530）、野梧桐（Mallotus japonicus，項次 1365；12 月 10 日 Naris 產品含這味）、Aspurūs 的總序天冬（Asparagus racemosus，項次 1220）、AKK PROBIO 的嗜粘蛋白阿克曼菌（項次 1586）、白樺茸（Inonotus obliquus，項次 1581；Undersun 攤位與 Food Technology 蘑菇咖啡都有）、硫辛酸純化物（項次 1679）、紫芝 Ganoderma sinense（項次 1580）、人參果實莖籽（Panax ginseng，項次 1397）。Protectis 不是 UREX 的 RC-14。CordyFuel 不是 CordycepsPrime。Undersun 的赤芝不是虎乳靈芝，也不是鹿角靈芝。ActivAMP 的葉子產地，Saanroo 寫中國、崴達寫韓國。Nexira 果肉粉不是 inavea 的果肉加阿拉伯膠，由美生機的果粉頁沒有寫 Nexira。",
+  "picks": [
+    "biogaia-protectis",
+    "cordyfuel-10x",
+    "undersun-reishi",
+    "activamp",
+    "nexira-baobab"
+  ]
+}

@@ -6,6 +6,724 @@
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-12",
+      "example": false,
+      "notes": "正式五筆。主管道：Protectis 為新聞；CordyFuel 10X、Undersun 靈芝萃取為展覽；ActivAMP、Nexira 猴麵包果肉粉為產業報導。未收未確認安全性項目：EverZen 的玉米幼葉（Zea mays 苞葉與葉，項次 1530）、野梧桐（Mallotus japonicus，項次 1365；12 月 10 日 Naris 產品含這味）、Aspurūs 的總序天冬（Asparagus racemosus，項次 1220）、AKK PROBIO 的嗜粘蛋白阿克曼菌（項次 1586）、白樺茸（Inonotus obliquus，項次 1581；Undersun 攤位與 Food Technology 蘑菇咖啡都有）、硫辛酸純化物（項次 1679）、紫芝 Ganoderma sinense（項次 1580）、人參果實莖籽（Panax ginseng，項次 1397）。Protectis 不是 UREX 的 RC-14。CordyFuel 不是 CordycepsPrime。Undersun 的赤芝不是虎乳靈芝，也不是鹿角靈芝。ActivAMP 的葉子產地，Saanroo 寫中國、崴達寫韓國。Nexira 果肉粉不是 inavea 的果肉加阿拉伯膠，由美生機的果粉頁沒有寫 Nexira。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2026-12-10 的微生物組新品彙整進入 BioGaia 菌株頁、2026 年統合分析與 US8603460B2。躍聯的總代理是該公司聲明。",
+            "scoutDate": "2026-12-12"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "NutraIngredients 2026-12-10：BioGaia 宣布 Protectis 快速溶解錠，含 Limosilactobacillus reuteri DSM 17938，定位是常見消化不適；給成人與 3 歲以上兒童，混合莓果口味，預計 2027 年上市。消費者試驗總分 4.3／5 是公司引用的 data on file，不是這次打開的期刊。",
+              "Dinleyici 等，Frontiers in Pediatrics，2026-10-16：6 項隨機對照試驗、565 名兒童隨機、527 人納入主要結果。DSM 17938 使腹瀉時間平均少 0.68 天（95% CI −1.09 到 −0.27）。48 小時仍腹瀉的風險比 0.45，72 小時 0.41。沒有報告嚴重或與治療相關的不良事件。腹瀉時間的 GRADE 是 very low，48–72 小時持續腹瀉是 low。"
+            ],
+            "dosageNote": "1 億 CFU 是品牌常見問答對 Protectis 的每日量，不是平台上的法規上限。快速溶解錠的菌數這次沒有在新聞稿印出，不能把咀嚼錠的數字直接套到新劑型。",
+            "suggestedDosage": "BioGaia 法文常見問答寫 Protectis 每日建議量是 1 億 CFU，等於益生菌滴劑 5 滴，或 1 顆咀嚼錠。2026-12-08 的快速溶解錠新聞沒有寫 CFU。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "biogaia-protectis",
+          "images": [
+            {
+              "caption": "BioGaia 菌株介紹頁的品牌圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.biogaia.com/cdn/shop/files/BioGaia_1200_x_628.jpg?v=1757694133"
+            }
+          ],
+          "literature": {
+            "note": "英文菌株頁寫 Protectis 有 174 項臨床試驗、約 1.7 萬人。法文問答寫截至 2025 年 12 月超過 190 項。2026-12-08 新聞稿寫超過 190 項。三處數字不同，都留下。這張卡的臨床等級只對到上面那篇已打開的統合分析。",
+            "refs": [
+              {
+                "note": "系統性回顧與統合分析，檢索到 2026-04-01。主要結果的證據等級是 very low。對象是兒童急性胃腸炎，不是一般成人的消化舒適宣稱。",
+                "title": "Dinleyici 等，L. reuteri DSM 17938 與兒童急性胃腸炎，Front. Pediatr. 2026",
+                "url": "https://doi.org/10.3389/fped.2026.1941872"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Limosilactobacillus reuteri DSM 17938",
+            "commonZh": "羅伊氏乳桿菌 DSM 17938",
+            "scientific": "Limosilactobacillus reuteri DSM 17938。US8603460B2 寫這株由 Lactobacillus reuteri ATCC 55730 去掉質體 pLR581 與 pLR585 而來，2006-02-06 寄存於 DSMZ。平台乳酸菌那一列的學名仍寫 Lactobacillus reuteri。不是已收錄 UREX 裡的 Limosilactobacillus reuteri RC-14。",
+            "trade": "BioGaia Protectis（頁上亦寫 L. reuteri Protectis。2026-12 宣布的新劑型是 Fast Melting tablets／快速溶解錠）"
+          },
+          "patent": {
+            "note": "菌株頁另寫 BioGaia 的 L. reuteri 相關已核准專利超過 600 件。這次只核了 US8603460B2 的摘要與菌株沿革，不把 600 件當成已讀。",
+            "refs": [
+              {
+                "note": "受讓人 Biogaia AB。摘要寫 DSM 17938 由 ATCC 55730 去掉 pLR581 與 pLR585 而來，對四環黴素與林可黴素更敏感，酸性條件下存活較好。請求項是移除質體的方法，沒有出現 Protectis 商標。",
+                "title": "US8603460B2 Method of making a Lactobacillus reuteri with increased acid tolerance",
+                "url": "https://patents.google.com/patent/US8603460B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-12",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "Novel formats, metabolic benefits dominate new microbiome product launches",
+              "url": "https://www.nutraingredients.com/Article/2026/12/10/novel-formats-metabolic-benefits-dominate-new-microbiome-product-launches/",
+              "whatItContributes": "2026-12-10 報導 Protectis 快速溶解錠、菌株 DSM 17938、3 歲以上，以及 2027 年上市的說法。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "supplier_site",
+              "publisher": "BioGaia",
+              "title": "Meet L. reuteri DSM 17938",
+              "url": "https://www.biogaia.com/pages/meet-l-reuteri",
+              "whatItContributes": "商品名 Protectis 對上 DSM 17938，以及 174 項試驗、約 1.7 萬人的頁上數字。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "paper",
+              "publisher": "Frontiers in Pediatrics",
+              "title": "DSM 17938 for acute gastroenteritis in children",
+              "url": "https://doi.org/10.3389/fped.2026.1941872",
+              "whatItContributes": "6 項試驗、腹瀉時間少 0.68 天，以及 GRADE very low。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US8603460B2",
+              "url": "https://patents.google.com/patent/US8603460B2/en",
+              "whatItContributes": "DSM 17938 的前株 ATCC 55730 與兩個質體的移除。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "other",
+              "publisher": "躍聯生命科學股份有限公司",
+              "title": "台灣寶乖亞正版商品聲明",
+              "url": "https://www.ulst.com.tw/article_d.php?id=332&lang=tw&tb=2",
+              "whatItContributes": "該公司自述由瑞典 BioGaia 授權、為台灣唯一總代理。原廠 where-to-buy 頁沒有印出這句。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-12 打開躍聯 2024-12-18 的聲明，原文寫「寶乖亞是由躍聯生命科學股份有限公司由瑞典BioGaia原廠授權在台灣唯一的總代理」。這是該公司自述，不能升格為原廠頁上的獨家證明。同日 BioGaia 的 where-to-buy 頁只寫產品在 100 多國經經銷網銷售，打開的正文沒有印出台灣公司名稱。菌株頁把 Protectis 定義成 DSM 17938。另以 Protectis、寶乖亞、羅伊氏乳桿菌、DSM 17938、Limosilactobacillus reuteri，搭配台灣、臺灣、Taiwan、代理、總代理、經銷複查，仍是躍聯這則聲明。查核日 2026-12-12。",
+            "supplierCountry": "瑞典（US8603460B2 的受讓人寫 Biogaia AB）",
+            "supplierName": "BioGaia AB",
+            "taiwanPartyName": "躍聯生命科學股份有限公司（該公司自述）"
+          },
+          "tfda": {
+            "evidenceNotes": "「reuteri」在原料命中 1 筆：乳酸菌，學名 Lactobacillus reuteri，部位菌體，寫可供為食品原料或食品加工使用，不是未確認分類。羅伊氏、Protectis、DSM 17938 都是 0 筆。添加物同樣是 0 筆。平台用的是舊屬名。",
+            "lookupDate": "2026-12-12",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-12 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "reuteri",
+                "matchedName": "乳酸菌",
+                "note": "項次 939，id 17519。羅伊氏、Protectis、DSM 17938 在原料都是 0 筆。",
+                "restrictionNote": "學名 Lactobacillus reuteri。部位菌體。可供為食品原料或食品加工使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "羅伊氏",
+                "matchedName": "",
+                "note": "中文俗名沒有單獨列成一筆。對上的是學名欄的 Lactobacillus reuteri。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "reuteri",
+                "matchedName": "",
+                "note": "羅伊氏、Protectis 在添加物也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "reuteri",
+                "matchedName": "",
+                "note": "2026-12-12 06:14 的更新歷程沒有 reuteri 或羅伊氏。當日原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Maypro 的 SupplySide Global 2026 攤位預告進入官方名錄的 5836，再對到 NuCelium 的栽培與規格頁。同則預告裡的 Aspurūs 與 AKK PROBIO 是另外的原料，沒有放進這張卡。",
+            "scoutDate": "2026-12-12"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Maypro 2026-09-03 的 SupplySide 預告：CordyFuel 10X 是濃縮的 Cordyceps militaris，標準化到每克 3 毫克蟲草素，句子寫的是無刺激的能量、耐力與體能表現。這是供應商頁的定位。",
+              "NuCelium 2026-02-25 的新聞轉述 PricePlow：2025 Cordy Cup 的比賽樣品是蟲草素 14.83 mg/g、腺核苷 4.2 mg/g。同一頁寫比賽樣品可以被挑選，銷售中的 CordyFuel 10X 保證的是蟲草素至少 3 mg/g，每批用 UPLC 確認。4.2 mg/g 不是商業規格。"
+            ],
+            "dosageNote": "平台對萃取物的每日上限是蟲草素 3.6 毫克、腺核苷 0.5 毫克。粉末若剛好每克 3 毫克蟲草素，1 克是 3 毫克，1.2 克就到 3.6 毫克；實際批次若高於每克 3 毫克，會更早碰到上限。商業頁沒有寫腺核苷含量，不能用比賽樣品的 4.2 mg/g 換算。子實體乾品 600 毫克與菌絲體乾品 2 公克是另外兩條，這支粉末同時含兩種部位和培養基代謝物，沒有單一條可直接套用。",
+            "suggestedDosage": "這次打開的 Maypro 與 NuCelium 頁都沒有寫每日幾克。商業規格寫蟲草素至少每克 3 毫克；Maypro 2026-09-03 頁寫的是每克 3 毫克，NuCelium 首頁有一處寫高於每克 3 毫克。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "cordyfuel-10x",
+          "images": [
+            {
+              "caption": "NuCelium 蛹蟲草報導頁的栽培照片。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://nucelium.com/images/cordyceps-cultivation-with-scientist-holding-harve-2026-03-25-06-00-22-utc.jpg"
+            }
+          ],
+          "literature": {
+            "note": "供應商頁用蟲草素說明規格，這次沒有打開以 CordyFuel 批次做的對照試驗。蛹蟲草其他製備的人體資料不拿來填這支的臨床等級。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "full-spectrum Cordyceps militaris powder",
+            "commonZh": "蛹蟲草全譜粉末（含子實體、菌絲體與培養基代謝物）",
+            "scientific": "Cordyceps militaris。NuCelium 寫粉末含菌絲體、子實體，以及高粱固態發酵時釋到培養基的胞外成分。不是冬蟲夏草 Cordyceps sinensis，也不是已收錄的 CordycepsPrime（頁上寫的是冬蟲夏草菌絲體與 Paecilomyces hepiali）。",
+            "trade": "CordyFuel 10X（NuCelium 的商品名。Maypro 頁亦寫 CordyFuel。官網有一處寫 CordyFuel™，銷售規格寫 CordyFuel 10X）"
+          },
+          "patent": {
+            "note": "2026-12-12 以 CordyFuel、NuCelium、Cordyceps militaris 與蟲草素查公開專利標題，沒有打開一件把請求項寫到這支 10X 粉末的專利。不把查詢未完成寫成沒有專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-12",
+              "channel": "exhibition",
+              "publisher": "Maypro",
+              "title": "Discover What’s Next: Maypro at SupplySide Global 2026",
+              "url": "https://www.maypro.com/blogs/news/discover-whats-next-supplyside-global-2026",
+              "whatItContributes": "SupplySide Global 2026 攤位 5836 的預告把 CordyFuel 10X 寫成蛹蟲草、每克 3 毫克蟲草素。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global",
+              "title": "SupplySide Global 2026 exhibitor index",
+              "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/Exhibitors.aspx?CatID=21",
+              "whatItContributes": "草本原料名錄寫 Maypro Industries，地圖編號 MapItBooth=5836。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "supplier_site",
+              "publisher": "NuCelium",
+              "title": "PricePlow Profiles NuCelium’s Cordyceps Potency",
+              "url": "https://nucelium.com/news/priceplow-new-standard-for-cordyceps",
+              "whatItContributes": "商業規格至少每克 3 毫克蟲草素；比賽樣品 14.83 mg/g 蟲草素與 4.2 mg/g 腺核苷，以及頁上對比賽樣品的保留。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "supplier_site",
+              "publisher": "NuCelium",
+              "title": "Maypro to Distribute NuCelium Mushroom Ingredients in the U.S.",
+              "url": "https://nucelium.com/news/maypro-us-distribution",
+              "whatItContributes": "栽培在加拿大 Coldstream，全譜含菌絲體、子實體與培養基代謝物，基質是高粱。美國經銷是 Maypro。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-12 以 CordyFuel、Cordyfuel、NuCelium、Maypro、蛹蟲草、Cordyceps militaris、蟲草素，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。打開的 NuCelium 與 Maypro 頁只寫美國經銷，沒有台灣公司。怡得國際的菇菌表有冬蟲夏草菌絲體，沒有寫蛹蟲草，也沒有寫 CordyFuel。發布前再以「CordyFuel 台灣」「NuCelium 代理」複查，仍沒有產品頁把這支商品名和台灣公司寫在一起。查核日 2026-12-12。",
+            "supplierCountry": "加拿大（栽培與工廠）。Maypro 的聯絡地寫美國紐約州 Purchase。",
+            "supplierName": "NuCelium（栽培地寫加拿大不列顛哥倫比亞省 Coldstream）。美國經銷寫 Maypro。",
+            "taiwanPartyName": "本次查無 CordyFuel／NuCelium 的台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "蛹蟲草有列名，子實體與菌絲體都在同一筆，不是未確認分類。子實體乾品每日 600 毫克以下；菌絲體乾品每日 2 公克以下。萃取物則以蟲草素每日不超過 3.6 毫克、腺核苷每日不超過 0.5 毫克計算。CordyFuel 是兩種部位再加上高粱培養基代謝物的粉末，銷售頁沒有寫每日克數，也沒有寫商業規格的腺核苷，對不上單一上限。",
+            "lookupDate": "2026-12-12",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-12 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "蛹蟲草",
+                "matchedName": "蛹蟲草",
+                "note": "項次 853，id 17436。學名 Cordyceps militaris（L. ex Fr.）Link。部位子實體、菌絲體。Cordyceps militaris、蟲草素也命中這一筆，因為限制原文含蟲草素。",
+                "restrictionNote": "子實體：人工培養、無蟲體，乾品每日 600 毫克以下；萃取則蟲草素與腺核苷每日分別不得超過 3.6 毫克與 0.5 毫克。菌絲體：液態培養後高溫失活，乾品每日 2 公克以下；萃取的蟲草素與腺核苷上限相同。食品須標「不建議嬰幼兒、兒童、孕婦與真菌過敏者使用」。膠囊或錠狀須標一日份數上限。106 年 7 月 26 日衛授食字第 1061301697 號。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "CordyFuel",
+                "matchedName": "",
+                "note": "商品名沒有另列。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "蛹蟲草",
+                "matchedName": "",
+                "note": "蟲草素、Cordyceps 在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "蛹蟲草",
+                "matchedName": "",
+                "note": "2026-12-12 06:14 的更新歷程沒有蛹蟲草。當日原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Undersun 的 SupplySide Global 2026 展出稿進入官方名錄的 7643。同稿的白樺茸是未確認分類，蛹蟲草萃取是另一列規格，都沒有併進這張卡。靈芝的多筆平台列名分開留著。",
+            "scoutDate": "2026-12-12"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Undersun 2026-10-23 展出稿把 Reishi Extract 列在菇蕈原料表，規格是多醣至少 40%、β-葡聚醣至少 40%、三萜與固醇至少 0.5%、三萜酸至少 6%。稿上沒有寫人體試驗的結果。"
+            ],
+            "dosageNote": "40% 與 6% 是萃取物的規格，不是每日攝取量。平台赤芝這一筆的備註是空白，沒有寫每日上限。鹿角靈芝是另一筆，不拿它的部位來補這支的劑量。",
+            "suggestedDosage": "這次打開的展出稿沒有寫每日毫克或每日克數。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "undersun-reishi",
+          "images": [
+            {
+              "caption": "Undersun 2026-10-23 SupplySide 展出稿的頁首圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.underherb.com/uploads/17112/news/n20261023143132bbd0b.jpg"
+            }
+          ],
+          "literature": {
+            "note": "這次沒有打開以這支萃取批次做的論文。其他靈芝製備的文獻不填進這張卡的證據等級。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "reishi extract",
+            "commonZh": "靈芝萃取",
+            "scientific": "展出稿寫 Ganoderma lucidum (Curtis) P. Karst。平台赤芝寫 Ganoderma lucidum (Leyss. : Fr.) Karst.。兩處命名作者不同，都留下。鹿角靈芝是另一筆，學名寫成 Ganoderma lucidum (Antler)。不是未確認的虎乳靈芝 Lignosus rhinocerotis，也不是未確認的紫芝 Ganoderma sinense。",
+            "trade": "無獨立商品名。Undersun 2026-10-23 展出稿的表把這一列寫成 Reishi Extract，沒有另取商標。同頁另有一列 Reishi Mushroom Powder，是粉末不是這張卡的萃取規格。"
+          },
+          "patent": {
+            "note": "展出稿沒有寫專利號。2026-12-12 沒有另核到一件把受讓人寫成 Undersun、請求項對上這支 40% 多醣萃取的專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-12",
+              "channel": "exhibition",
+              "publisher": "Undersun Biomedtech",
+              "title": "Undersun Biomedtech To Exhibit At SupplySide West 2026 – Booth 7643",
+              "url": "https://www.underherb.com/news/undersun-biomedtech-to-exhibit-at-supplyside-w-85683684.html",
+              "whatItContributes": "攤位 7643、展期 2026-10-28 至 10-30，以及靈芝萃取的多醣、β-葡聚醣與三萜規格。同表的白樺茸不在這張卡。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global",
+              "title": "SupplySide Global 2026 exhibitor index",
+              "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/Exhibitors.aspx?CatID=21",
+              "whatItContributes": "草本原料名錄寫 Undersun Biomedtech Corp.，地圖編號 MapItBooth=7643。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-12 以 Undersun、Underherb、Reishi Extract、Ganoderma lucidum、靈芝萃取、赤芝，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開展出稿與 SupplySide 名錄。怡得國際的菇菌表寫靈芝子實體萃取 10:1 水萃，沒有出現 Undersun。那是另一支原料，不把它算成這支的代理。發布前再以「Undersun 台灣」「Underherb 代理」複查，沒有台灣產品頁點名這家的靈芝萃取。查核日 2026-12-12。",
+            "supplierCountry": "展出稿同時寫美國加州 City of Industry 的街道地址，信箱網域是 undersun.com.cn。這次沒有把公司登記國收成一個國家。",
+            "supplierName": "Undersun Biomedtech",
+            "taiwanPartyName": "本次查無 Undersun 這支靈芝萃取的台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "關鍵字「靈芝」有 8 筆。赤芝 Ganoderma lucidum 列在可供食品使用，部位是子實體、菌絲體、孢子，備註空白。鹿角靈芝是另一筆已列名。虎乳靈芝是未確認，學名是 Lignosus rhinocerotis。展出稿的萃取沒有寫子實體或菌絲體，也沒有寫鹿角，所以不把 8 筆收成單一結論。",
+            "lookupDate": "2026-12-12",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-12 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "靈芝",
+                "matchedName": "靈芝；赤芝",
+                "note": "未確認的是項次 1582 虎乳靈芝，不是赤芝。赤芝是項次 864，id 17447。白鶴靈芝的學名是 Rhinacanthus nasutus，不是 Ganoderma。",
+                "restrictionNote": "赤芝：子實體、菌絲體、孢子，備註空白。同次搜尋還有白鶴靈芝、黑靈芝、樹舌靈芝、鹿角靈芝、松杉靈芝、小孢子靈芝類球蛋白濃縮液，以及未確認的虎乳靈芝。",
+                "resultCount": 8,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "Ganoderma lucidum",
+                "matchedName": "靈芝；赤芝",
+                "note": "兩筆都在可供食品使用。展出稿沒有寫 antler。",
+                "restrictionNote": "赤芝備註空白。另一筆是鹿角靈芝，學名欄寫 Ganoderma lucidum (Antler)，部位子實體。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "靈芝",
+                "matchedName": "",
+                "note": "Ganoderma、赤芝在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "靈芝",
+                "matchedName": "",
+                "note": "2026-12-12 06:14 的更新歷程沒有靈芝或赤芝。當日原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Food Technology 2026-12-08 的適應原趨勢進入 Saanroo 的 ActivAMP 頁、2023 年 Nutrients 與 BTC 專利。崴達的代理清單是該公司網站。同篇趨勢稿的白樺茸、南非醉茄與人參果實莖籽沒有放進這張卡。",
+            "scoutDate": "2026-12-12"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Saanroo 產品頁：葉萃取，絞股藍皂苷 L 至少 1.0%、20(S)-人參皂苷 Rg3 至少 0.1%，並寫活化 AMPK。頁上的 4% 是 20 公里計時的表現增幅，出處對到下面這篇。建議量寫 450 mg。",
+              "Nayyar 等，Nutrients，2023：隨機雙盲交叉，健康未受訓男性，19 人進入、16 人完成。每日 450 毫克 ACTIVAMP 葉萃取（兩顆各 225 毫克，相當於乾葉 2.25 克），4 週，中間洗脫 4 週。20 公里計時比安慰劑快 112±61 秒（2747±121 秒對 2634±101 秒），文中寫大約 4%。力竭時間沒有組間差。"
+            ],
+            "dosageNote": "450 毫克是供應商頁與那篇交叉試驗的每日萃取物重量，不是平台上的數字上限。平台沒有寫毫克，寫的是萃取或茶包的使用型態，以及「請勿長期或大量食用」。試驗長度是 4 週，不能把警語讀成已經核准長期使用。",
+            "suggestedDosage": "Saanroo 頁寫 450 mg。2023 年試驗是每日 450 毫克葉萃取，分兩顆、隨早餐，連續 4 週。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "activamp",
+          "images": [
+            {
+              "caption": "崴達 ActivAMP 產品頁的原料圖。",
+              "localPath": "",
+              "source": "other",
+              "url": "https://www.wedar.com/assets/img/2025-09-wedar-functional-ingredient-activamp-weight-management-1-1280.webp"
+            }
+          ],
+          "literature": {
+            "note": "Saanroo 另列 2023 年 Phytotherapy Research 的疲勞試驗，以及 Journal of Human Nutrition and Dietetics 的體組成試驗。這次打開的是 Nutrients 這篇，臨床等級只對到它。",
+            "refs": [
+              {
+                "note": "膠囊用的品牌名寫 ACTIVAMP。對象是 BMI 低於 25 的未受訓年輕男性。20 公里計時有差異，力竭時間沒有。",
+                "title": "Nayyar 等，絞股藍與運動表現，Nutrients 2023;15:4721",
+                "url": "https://doi.org/10.3390/nu15224721"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Gynostemma pentaphyllum leaf extract",
+            "commonZh": "絞股藍葉萃取",
+            "scientific": "Gynostemma pentaphyllum。Saanroo 寫葉子。平台這一筆的部位是全草，使用限制允許經萃取後供食用。不是人參 Panax ginseng。崴達頁用 Southern Ginseng 當絞股藍的英文俗稱。",
+            "trade": "ActivAMP（Saanroo 的商品名。崴達英文頁寫 ActivAMP，並把植物寫成 Jiaogulan）"
+          },
+          "patent": {
+            "note": "Saanroo 與崴達都寫專利製程用來提高小分子皂苷並降低苯並芘。商業頁沒有把 10 ppb 印成批次規格，所以 10 ppb 只留在專利請求項。",
+            "refs": [
+              {
+                "note": "受讓人 BTC CORPORATION。請求項是葉的烘烤或蒸、再蒸、熱水萃取後以低碳醇萃取殘渣再合併。請求項寫苯並芘 10 ppb 以下，以及人參皂苷 Rg3、絞股藍皂苷 L 與 LI 的含量範圍。商標 ActivAMP 沒有出現在這份摘要。",
+                "title": "US10639343B2 Preparation method of Gynostemma pentaphyllum leaves extract",
+                "url": "https://patents.google.com/patent/US10639343B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-12",
+              "channel": "industry_report",
+              "publisher": "Food Technology / Institute of Food Technologists",
+              "title": "Keep Calm and Add Adaptogens",
+              "url": "https://www.ift.org/food-technology-magazine/keep-calm-and-add-adaptogens",
+              "whatItContributes": "2026-12-08 的適應原趨勢稿把絞股藍萃取列為正在增加的原料，並在詞彙表寫 jiaogulan。沒有寫 ActivAMP。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "supplier_site",
+              "publisher": "Saanroo",
+              "title": "ActivAMP",
+              "url": "https://www.saanroo.com/ingredients/activamp",
+              "whatItContributes": "葉萃取、皂苷規格、450 mg，以及製造商 BTC、葉子產地寫中國。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "paper",
+              "publisher": "Nutrients",
+              "title": "Gynostemma and 20 km time trial",
+              "url": "https://doi.org/10.3390/nu15224721",
+              "whatItContributes": "ACTIVAMP 每日 450 毫克、16 人完成，以及 20 公里大約快 4%、力竭時間沒有差異。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US10639343B2",
+              "url": "https://patents.google.com/patent/US10639343B2/en",
+              "whatItContributes": "BTC 的葉萃取製程，以及請求項裡的苯並芘與皂苷範圍。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "other",
+              "publisher": "崴達國際",
+              "title": "ActivAMP Patented Jiaogulan Extract",
+              "url": "https://www.wedar.com/en/product/activamp",
+              "whatItContributes": "台灣頁列出這支原料，製造寫韓國 BTC，產地句子寫韓國絞股藍，並轉述衛福部的長期或大量食用警語。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-12 打開崴達首頁，ActivAMP 列在「國際專利原料代理」清單，中文寫專利絞股藍萃取物。英文產品頁寫製造是韓國 BTC、全球供應是 Gencor Pacific，並把台灣總部寫成高雄的 WEDAR Biotechnology。頁上沒有寫獨家。Saanroo 的 ActivAMP 頁沒有點名崴達。產地一頁寫中國葉子、一頁寫韓國絞股藍，不自行判定。查核日 2026-12-12。",
+            "supplierCountry": "Saanroo 聯絡地址在美國德州 Austin。BTC 的製造與 US10639343B2 的受讓人在韓國。葉子產地：Saanroo 寫中國，崴達英文產品頁寫韓國絞股藍。兩處都留下。",
+            "supplierName": "Saanroo（品牌頁）。萃取製造寫 BTC Corporation。崴達頁寫全球供應是 Gencor Pacific。",
+            "taiwanPartyName": "崴達國際（WEDAR Biotechnology Co., Ltd.，該公司自述）"
+          },
+          "tfda": {
+            "evidenceNotes": "絞股藍、七葉膽、Gynostemma 命中同一筆，部位全草，不是未確認分類。限以濾袋包裹後沖泡或調味，或經萃取後供食用。使用時要標「本品請勿長期或大量食用」。沒有寫每日毫克上限。ActivAMP 這個商品名是 0 筆。添加物是 0 筆。",
+            "lookupDate": "2026-12-12",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-12 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "絞股藍",
+                "matchedName": "絞股藍；七葉膽；五葉蔘",
+                "note": "項次 72，id 16722。學名 Gynostemma pentaphyllum Makino。七葉膽、Gynostemma 命中同一筆。ActivAMP 是 0 筆。",
+                "restrictionNote": "全草。限以濾袋等材料包裹後供沖泡茶飲或膳食調味使用，或經萃取後供食用。應標示「本品請勿長期或大量食用」。依據 113 年 7 月 11 日衛授食字第 1131301534 號。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "ActivAMP",
+                "matchedName": "",
+                "note": "商品名沒有另列。對上的是植物列名。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "絞股藍",
+                "matchedName": "",
+                "note": "Gynostemma、七葉膽在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "絞股藍",
+                "matchedName": "",
+                "note": "2026-12-12 06:14 的更新歷程沒有絞股藍或七葉膽。當日原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 SupplySide Food & Beverage Journal 2026-04-15 的猴麵包訪談進入 Nexira 果肉粉頁。inavea 的果肉加阿拉伯膠是另一支。由美生機賣的果粉沒有寫原廠名。",
+            "scoutDate": "2026-12-12"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Nexira 產品頁：果肉粉保證纖維 45%，並寫有機、只用不傷樹的果實。頁上另寫研究指出營養素含量，以及抗氧化力高於芒果、柳橙、石榴、奇異果、山桑子等。後面這句比較是產品頁的句子，它引用的論文這次沒有打開。",
+              "SupplySide Food & Beverage Journal 2026-04-15 的訪談：Nexira 說 2019 年自己的 SHIME 模型，在每日 10 克時看到短鏈脂肪酸與菌相變化。這是公司描述的體外腸道模型，不是這次打開的期刊人體試驗。"
+            ],
+            "dosageNote": "10 克是公司對 2019 年體外模型的用量，不是平台上限，也不是人體試驗劑量。45% 是纖維規格。平台果實這一筆的備註是空白。",
+            "suggestedDosage": "訪談裡的 SHIME 用的是每日 10 克果肉粉。產品頁沒有另寫一份每日建議量。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "nexira-baobab",
+          "images": [
+            {
+              "caption": "Nexira 猴麵包果肉粉產品圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.nexira.com/wp-content/uploads/2020/04/baobab.jpg"
+            }
+          ],
+          "literature": {
+            "note": "產品頁點名 Muthai 2017 等論文，這次沒有打開全文，所以不把抗氧化比較寫成已讀結果，也不標證據等級。SHIME 的 10 克只留在供應商訪談。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "baobab fruit pulp powder",
+            "commonZh": "猴麵包果肉粉",
+            "scientific": "Adansonia digitata。產品頁寫只用果實，種子與果莢在製粉時分開，樹木不砍。不是已收錄的阿拉伯膠 Acacia senegal 或 Acacia seyal。",
+            "trade": "無獨立商品名。Nexira 產品頁寫 Organic Baobab Pulp Powder，也寫 Baobab fruit pulp。同站的 inavea Baobab Acacia 是果肉再加阿拉伯膠，不是這張卡。"
+          },
+          "patent": {
+            "note": "產品頁與 4 月訪談都沒有寫專利號。2026-12-12 沒有另核到一件把權利範圍寫成 Nexira 這支果肉粉的專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-12",
+              "channel": "industry_report",
+              "publisher": "SupplySide Food & Beverage Journal",
+              "title": "Baobab: A sustainable superfruit",
+              "url": "https://www.supplysidefbj.com/food-ingredients/baobab-a-sustainable-superfruit",
+              "whatItContributes": "2026-04-15 訪談寫有機果肉粉、非洲採收，以及每日 10 克的 SHIME 描述。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "supplier_site",
+              "publisher": "Nexira",
+              "title": "Baobab",
+              "url": "https://www.nexira.com/brand/baobab/",
+              "whatItContributes": "只用果實、纖維 45%，以及頁上的營養與抗氧化句子。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "other",
+              "publisher": "由美生機有限公司",
+              "title": "有機猴麵包果粉",
+              "url": "https://www.ubiorganics.com/page/product/show.aspx?num=85",
+              "whatItContributes": "台灣頁販售猴麵包果粉，產地寫南非。沒有寫 Nexira。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-12 以 Nexira、baobab、猴麵包、猢猻木、Adansonia、inavea，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。由美生機的產品頁寫有機猴麵包果粉、成分猴麵包果、產地南非、規格 20 公斤，沒有出現 Nexira。這是販售同名果粉，不是原廠經銷名單。Nexira 猴麵包頁與 4 月訪談也沒有點名台灣公司。發布前再以「Nexira 猴麵包 台灣」「baobab 總代理」複查，仍沒有把 Nexira 與台灣代理寫在同一產品頁。查核日 2026-12-12。",
+            "supplierCountry": "產品頁與 2026-04-15 訪談都寫非洲採收和在地供應鏈。這兩頁沒有印出公司登記國。",
+            "supplierName": "Nexira",
+            "taiwanPartyName": "由美生機有限公司（販售猴麵包果粉；頁面沒有寫 Nexira）"
+          },
+          "tfda": {
+            "evidenceNotes": "猴麵包、猢猻木、Adansonia、baobab 命中同一筆，部位果實，備註空白，不是未確認分類。沒有寫每日克數上限，也沒有寫纖維百分比。商品名與 inavea 是 0 筆。添加物是 0 筆。",
+            "lookupDate": "2026-12-12",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-12 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "猴麵包",
+                "matchedName": "猢猻木；猴麵包樹",
+                "note": "項次 395，id 17042。學名 Adansonia digitata。外文名 Baobab。猢猻木、Adansonia、baobab 命中同一筆。",
+                "restrictionNote": "果實。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "inavea",
+                "matchedName": "",
+                "note": "商品系列名沒有另列。果肉加阿拉伯膠的複方不在這一筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "猴麵包",
+                "matchedName": "",
+                "note": "baobab、Adansonia 在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "猴麵包",
+                "matchedName": "",
+                "note": "2026-12-12 06:14 的更新歷程沒有猴麵包或猢猻木。當日原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-12 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-11",
       "example": false,
       "notes": "正式五筆。主管道：Passienol、KABP-065 為新聞；Lycomato、LINABLUE 為展覽；Indena 洋甘菊為產業報導。未收未確認安全性項目：周氏扁藻（TetraSOD，Tetraselmis chuii）、鋸棕櫚（VeriPalmetto，Serenoa repens）、槐樹（Quercefit 的 Sophora japonica 花與果實）、水飛薊（Siliphos，Silybum marianum）、嗜粘蛋白阿克曼菌、麥角硫因、瓜胺酸、印度小檗（Rebersa，Berberis aristata）、石榴花葉果皮與石榴籽油（Pomanox 全果與 SPH-24 果皮）、銀杏葉。Lycomato 不是大自然頁上的 Lyc-O-Pen 或 Lumenato。LINABLUE 的繁中頁是 DIC 自己的站。Passienol 是種子，不是未確認的莖。KABP-065 與綠茵頁的 proBio65 商品名不同。Indena 洋甘菊不是 S.F.S. 的 Naturex，也不是和聚的 Relissa。",
@@ -32852,6 +33570,165 @@
     },
     {
       "discovery": {
+        "channel": "industry_report",
+        "notes": "從 Food Technology 2026-12-08 的適應原趨勢進入 Saanroo 的 ActivAMP 頁、2023 年 Nutrients 與 BTC 專利。崴達的代理清單是該公司網站。同篇趨勢稿的白樺茸、南非醉茄與人參果實莖籽沒有放進這張卡。",
+        "scoutDate": "2026-12-12"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Saanroo 產品頁：葉萃取，絞股藍皂苷 L 至少 1.0%、20(S)-人參皂苷 Rg3 至少 0.1%，並寫活化 AMPK。頁上的 4% 是 20 公里計時的表現增幅，出處對到下面這篇。建議量寫 450 mg。",
+          "Nayyar 等，Nutrients，2023：隨機雙盲交叉，健康未受訓男性，19 人進入、16 人完成。每日 450 毫克 ACTIVAMP 葉萃取（兩顆各 225 毫克，相當於乾葉 2.25 克），4 週，中間洗脫 4 週。20 公里計時比安慰劑快 112±61 秒（2747±121 秒對 2634±101 秒），文中寫大約 4%。力竭時間沒有組間差。"
+        ],
+        "dosageNote": "450 毫克是供應商頁與那篇交叉試驗的每日萃取物重量，不是平台上的數字上限。平台沒有寫毫克，寫的是萃取或茶包的使用型態，以及「請勿長期或大量食用」。試驗長度是 4 週，不能把警語讀成已經核准長期使用。",
+        "suggestedDosage": "Saanroo 頁寫 450 mg。2023 年試驗是每日 450 毫克葉萃取，分兩顆、隨早餐，連續 4 週。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "activamp",
+      "images": [
+        {
+          "caption": "崴達 ActivAMP 產品頁的原料圖。",
+          "localPath": "",
+          "source": "other",
+          "url": "https://www.wedar.com/assets/img/2025-09-wedar-functional-ingredient-activamp-weight-management-1-1280.webp"
+        }
+      ],
+      "literature": {
+        "note": "Saanroo 另列 2023 年 Phytotherapy Research 的疲勞試驗，以及 Journal of Human Nutrition and Dietetics 的體組成試驗。這次打開的是 Nutrients 這篇，臨床等級只對到它。",
+        "refs": [
+          {
+            "note": "膠囊用的品牌名寫 ACTIVAMP。對象是 BMI 低於 25 的未受訓年輕男性。20 公里計時有差異，力竭時間沒有。",
+            "title": "Nayyar 等，絞股藍與運動表現，Nutrients 2023;15:4721",
+            "url": "https://doi.org/10.3390/nu15224721"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Gynostemma pentaphyllum leaf extract",
+        "commonZh": "絞股藍葉萃取",
+        "scientific": "Gynostemma pentaphyllum。Saanroo 寫葉子。平台這一筆的部位是全草，使用限制允許經萃取後供食用。不是人參 Panax ginseng。崴達頁用 Southern Ginseng 當絞股藍的英文俗稱。",
+        "trade": "ActivAMP（Saanroo 的商品名。崴達英文頁寫 ActivAMP，並把植物寫成 Jiaogulan）"
+      },
+      "patent": {
+        "note": "Saanroo 與崴達都寫專利製程用來提高小分子皂苷並降低苯並芘。商業頁沒有把 10 ppb 印成批次規格，所以 10 ppb 只留在專利請求項。",
+        "refs": [
+          {
+            "note": "受讓人 BTC CORPORATION。請求項是葉的烘烤或蒸、再蒸、熱水萃取後以低碳醇萃取殘渣再合併。請求項寫苯並芘 10 ppb 以下，以及人參皂苷 Rg3、絞股藍皂苷 L 與 LI 的含量範圍。商標 ActivAMP 沒有出現在這份摘要。",
+            "title": "US10639343B2 Preparation method of Gynostemma pentaphyllum leaves extract",
+            "url": "https://patents.google.com/patent/US10639343B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-12",
+          "channel": "industry_report",
+          "publisher": "Food Technology / Institute of Food Technologists",
+          "title": "Keep Calm and Add Adaptogens",
+          "url": "https://www.ift.org/food-technology-magazine/keep-calm-and-add-adaptogens",
+          "whatItContributes": "2026-12-08 的適應原趨勢稿把絞股藍萃取列為正在增加的原料，並在詞彙表寫 jiaogulan。沒有寫 ActivAMP。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "supplier_site",
+          "publisher": "Saanroo",
+          "title": "ActivAMP",
+          "url": "https://www.saanroo.com/ingredients/activamp",
+          "whatItContributes": "葉萃取、皂苷規格、450 mg，以及製造商 BTC、葉子產地寫中國。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "paper",
+          "publisher": "Nutrients",
+          "title": "Gynostemma and 20 km time trial",
+          "url": "https://doi.org/10.3390/nu15224721",
+          "whatItContributes": "ACTIVAMP 每日 450 毫克、16 人完成，以及 20 公里大約快 4%、力竭時間沒有差異。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US10639343B2",
+          "url": "https://patents.google.com/patent/US10639343B2/en",
+          "whatItContributes": "BTC 的葉萃取製程，以及請求項裡的苯並芘與皂苷範圍。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "other",
+          "publisher": "崴達國際",
+          "title": "ActivAMP Patented Jiaogulan Extract",
+          "url": "https://www.wedar.com/en/product/activamp",
+          "whatItContributes": "台灣頁列出這支原料，製造寫韓國 BTC，產地句子寫韓國絞股藍，並轉述衛福部的長期或大量食用警語。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-12 打開崴達首頁，ActivAMP 列在「國際專利原料代理」清單，中文寫專利絞股藍萃取物。英文產品頁寫製造是韓國 BTC、全球供應是 Gencor Pacific，並把台灣總部寫成高雄的 WEDAR Biotechnology。頁上沒有寫獨家。Saanroo 的 ActivAMP 頁沒有點名崴達。產地一頁寫中國葉子、一頁寫韓國絞股藍，不自行判定。查核日 2026-12-12。",
+        "supplierCountry": "Saanroo 聯絡地址在美國德州 Austin。BTC 的製造與 US10639343B2 的受讓人在韓國。葉子產地：Saanroo 寫中國，崴達英文產品頁寫韓國絞股藍。兩處都留下。",
+        "supplierName": "Saanroo（品牌頁）。萃取製造寫 BTC Corporation。崴達頁寫全球供應是 Gencor Pacific。",
+        "taiwanPartyName": "崴達國際（WEDAR Biotechnology Co., Ltd.，該公司自述）"
+      },
+      "tfda": {
+        "evidenceNotes": "絞股藍、七葉膽、Gynostemma 命中同一筆，部位全草，不是未確認分類。限以濾袋包裹後沖泡或調味，或經萃取後供食用。使用時要標「本品請勿長期或大量食用」。沒有寫每日毫克上限。ActivAMP 這個商品名是 0 筆。添加物是 0 筆。",
+        "lookupDate": "2026-12-12",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-12 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "絞股藍",
+            "matchedName": "絞股藍；七葉膽；五葉蔘",
+            "note": "項次 72，id 16722。學名 Gynostemma pentaphyllum Makino。七葉膽、Gynostemma 命中同一筆。ActivAMP 是 0 筆。",
+            "restrictionNote": "全草。限以濾袋等材料包裹後供沖泡茶飲或膳食調味使用，或經萃取後供食用。應標示「本品請勿長期或大量食用」。依據 113 年 7 月 11 日衛授食字第 1131301534 號。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "ActivAMP",
+            "matchedName": "",
+            "note": "商品名沒有另列。對上的是植物列名。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "絞股藍",
+            "matchedName": "",
+            "note": "Gynostemma、七葉膽在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "絞股藍",
+            "matchedName": "",
+            "note": "2026-12-12 06:14 的更新歷程沒有絞股藍或七葉膽。當日原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "news",
         "notes": "從 NutraIngredients 2026-06 的 Affron 新聞進入，打開 PMC 全文與 PR Newswire 新聞稿，再對 Pharmactive 官網、Google Patents 與綠茵生技代理頁。",
         "scoutDate": "2026-11-09"
@@ -35824,6 +36701,165 @@
             "keyword": "半乳寡糖",
             "matchedName": "",
             "note": "助手更新歷程（2026-11-01 至 2026-11-23）沒有這筆異動。資料時間戳 2026-11-23 06:18。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2026-12-10 的微生物組新品彙整進入 BioGaia 菌株頁、2026 年統合分析與 US8603460B2。躍聯的總代理是該公司聲明。",
+        "scoutDate": "2026-12-12"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "NutraIngredients 2026-12-10：BioGaia 宣布 Protectis 快速溶解錠，含 Limosilactobacillus reuteri DSM 17938，定位是常見消化不適；給成人與 3 歲以上兒童，混合莓果口味，預計 2027 年上市。消費者試驗總分 4.3／5 是公司引用的 data on file，不是這次打開的期刊。",
+          "Dinleyici 等，Frontiers in Pediatrics，2026-10-16：6 項隨機對照試驗、565 名兒童隨機、527 人納入主要結果。DSM 17938 使腹瀉時間平均少 0.68 天（95% CI −1.09 到 −0.27）。48 小時仍腹瀉的風險比 0.45，72 小時 0.41。沒有報告嚴重或與治療相關的不良事件。腹瀉時間的 GRADE 是 very low，48–72 小時持續腹瀉是 low。"
+        ],
+        "dosageNote": "1 億 CFU 是品牌常見問答對 Protectis 的每日量，不是平台上的法規上限。快速溶解錠的菌數這次沒有在新聞稿印出，不能把咀嚼錠的數字直接套到新劑型。",
+        "suggestedDosage": "BioGaia 法文常見問答寫 Protectis 每日建議量是 1 億 CFU，等於益生菌滴劑 5 滴，或 1 顆咀嚼錠。2026-12-08 的快速溶解錠新聞沒有寫 CFU。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "biogaia-protectis",
+      "images": [
+        {
+          "caption": "BioGaia 菌株介紹頁的品牌圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.biogaia.com/cdn/shop/files/BioGaia_1200_x_628.jpg?v=1757694133"
+        }
+      ],
+      "literature": {
+        "note": "英文菌株頁寫 Protectis 有 174 項臨床試驗、約 1.7 萬人。法文問答寫截至 2025 年 12 月超過 190 項。2026-12-08 新聞稿寫超過 190 項。三處數字不同，都留下。這張卡的臨床等級只對到上面那篇已打開的統合分析。",
+        "refs": [
+          {
+            "note": "系統性回顧與統合分析，檢索到 2026-04-01。主要結果的證據等級是 very low。對象是兒童急性胃腸炎，不是一般成人的消化舒適宣稱。",
+            "title": "Dinleyici 等，L. reuteri DSM 17938 與兒童急性胃腸炎，Front. Pediatr. 2026",
+            "url": "https://doi.org/10.3389/fped.2026.1941872"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Limosilactobacillus reuteri DSM 17938",
+        "commonZh": "羅伊氏乳桿菌 DSM 17938",
+        "scientific": "Limosilactobacillus reuteri DSM 17938。US8603460B2 寫這株由 Lactobacillus reuteri ATCC 55730 去掉質體 pLR581 與 pLR585 而來，2006-02-06 寄存於 DSMZ。平台乳酸菌那一列的學名仍寫 Lactobacillus reuteri。不是已收錄 UREX 裡的 Limosilactobacillus reuteri RC-14。",
+        "trade": "BioGaia Protectis（頁上亦寫 L. reuteri Protectis。2026-12 宣布的新劑型是 Fast Melting tablets／快速溶解錠）"
+      },
+      "patent": {
+        "note": "菌株頁另寫 BioGaia 的 L. reuteri 相關已核准專利超過 600 件。這次只核了 US8603460B2 的摘要與菌株沿革，不把 600 件當成已讀。",
+        "refs": [
+          {
+            "note": "受讓人 Biogaia AB。摘要寫 DSM 17938 由 ATCC 55730 去掉 pLR581 與 pLR585 而來，對四環黴素與林可黴素更敏感，酸性條件下存活較好。請求項是移除質體的方法，沒有出現 Protectis 商標。",
+            "title": "US8603460B2 Method of making a Lactobacillus reuteri with increased acid tolerance",
+            "url": "https://patents.google.com/patent/US8603460B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-12",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "Novel formats, metabolic benefits dominate new microbiome product launches",
+          "url": "https://www.nutraingredients.com/Article/2026/12/10/novel-formats-metabolic-benefits-dominate-new-microbiome-product-launches/",
+          "whatItContributes": "2026-12-10 報導 Protectis 快速溶解錠、菌株 DSM 17938、3 歲以上，以及 2027 年上市的說法。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "supplier_site",
+          "publisher": "BioGaia",
+          "title": "Meet L. reuteri DSM 17938",
+          "url": "https://www.biogaia.com/pages/meet-l-reuteri",
+          "whatItContributes": "商品名 Protectis 對上 DSM 17938，以及 174 項試驗、約 1.7 萬人的頁上數字。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "paper",
+          "publisher": "Frontiers in Pediatrics",
+          "title": "DSM 17938 for acute gastroenteritis in children",
+          "url": "https://doi.org/10.3389/fped.2026.1941872",
+          "whatItContributes": "6 項試驗、腹瀉時間少 0.68 天，以及 GRADE very low。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US8603460B2",
+          "url": "https://patents.google.com/patent/US8603460B2/en",
+          "whatItContributes": "DSM 17938 的前株 ATCC 55730 與兩個質體的移除。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "other",
+          "publisher": "躍聯生命科學股份有限公司",
+          "title": "台灣寶乖亞正版商品聲明",
+          "url": "https://www.ulst.com.tw/article_d.php?id=332&lang=tw&tb=2",
+          "whatItContributes": "該公司自述由瑞典 BioGaia 授權、為台灣唯一總代理。原廠 where-to-buy 頁沒有印出這句。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-12 打開躍聯 2024-12-18 的聲明，原文寫「寶乖亞是由躍聯生命科學股份有限公司由瑞典BioGaia原廠授權在台灣唯一的總代理」。這是該公司自述，不能升格為原廠頁上的獨家證明。同日 BioGaia 的 where-to-buy 頁只寫產品在 100 多國經經銷網銷售，打開的正文沒有印出台灣公司名稱。菌株頁把 Protectis 定義成 DSM 17938。另以 Protectis、寶乖亞、羅伊氏乳桿菌、DSM 17938、Limosilactobacillus reuteri，搭配台灣、臺灣、Taiwan、代理、總代理、經銷複查，仍是躍聯這則聲明。查核日 2026-12-12。",
+        "supplierCountry": "瑞典（US8603460B2 的受讓人寫 Biogaia AB）",
+        "supplierName": "BioGaia AB",
+        "taiwanPartyName": "躍聯生命科學股份有限公司（該公司自述）"
+      },
+      "tfda": {
+        "evidenceNotes": "「reuteri」在原料命中 1 筆：乳酸菌，學名 Lactobacillus reuteri，部位菌體，寫可供為食品原料或食品加工使用，不是未確認分類。羅伊氏、Protectis、DSM 17938 都是 0 筆。添加物同樣是 0 筆。平台用的是舊屬名。",
+        "lookupDate": "2026-12-12",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-12 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "reuteri",
+            "matchedName": "乳酸菌",
+            "note": "項次 939，id 17519。羅伊氏、Protectis、DSM 17938 在原料都是 0 筆。",
+            "restrictionNote": "學名 Lactobacillus reuteri。部位菌體。可供為食品原料或食品加工使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "羅伊氏",
+            "matchedName": "",
+            "note": "中文俗名沒有單獨列成一筆。對上的是學名欄的 Lactobacillus reuteri。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "reuteri",
+            "matchedName": "",
+            "note": "羅伊氏、Protectis 在添加物也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "reuteri",
+            "matchedName": "",
+            "note": "2026-12-12 06:14 的更新歷程沒有 reuteri 或羅伊氏。當日原料 1709 筆、添加物 804 筆。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -39318,6 +40354,143 @@
             "keyword": "冬蟲夏草",
             "matchedName": "",
             "note": "更新歷程沒有冬蟲夏草或 CordycepsPrime 的異動。資料時間戳 2026-12-05 06:18。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Maypro 的 SupplySide Global 2026 攤位預告進入官方名錄的 5836，再對到 NuCelium 的栽培與規格頁。同則預告裡的 Aspurūs 與 AKK PROBIO 是另外的原料，沒有放進這張卡。",
+        "scoutDate": "2026-12-12"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Maypro 2026-09-03 的 SupplySide 預告：CordyFuel 10X 是濃縮的 Cordyceps militaris，標準化到每克 3 毫克蟲草素，句子寫的是無刺激的能量、耐力與體能表現。這是供應商頁的定位。",
+          "NuCelium 2026-02-25 的新聞轉述 PricePlow：2025 Cordy Cup 的比賽樣品是蟲草素 14.83 mg/g、腺核苷 4.2 mg/g。同一頁寫比賽樣品可以被挑選，銷售中的 CordyFuel 10X 保證的是蟲草素至少 3 mg/g，每批用 UPLC 確認。4.2 mg/g 不是商業規格。"
+        ],
+        "dosageNote": "平台對萃取物的每日上限是蟲草素 3.6 毫克、腺核苷 0.5 毫克。粉末若剛好每克 3 毫克蟲草素，1 克是 3 毫克，1.2 克就到 3.6 毫克；實際批次若高於每克 3 毫克，會更早碰到上限。商業頁沒有寫腺核苷含量，不能用比賽樣品的 4.2 mg/g 換算。子實體乾品 600 毫克與菌絲體乾品 2 公克是另外兩條，這支粉末同時含兩種部位和培養基代謝物，沒有單一條可直接套用。",
+        "suggestedDosage": "這次打開的 Maypro 與 NuCelium 頁都沒有寫每日幾克。商業規格寫蟲草素至少每克 3 毫克；Maypro 2026-09-03 頁寫的是每克 3 毫克，NuCelium 首頁有一處寫高於每克 3 毫克。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "cordyfuel-10x",
+      "images": [
+        {
+          "caption": "NuCelium 蛹蟲草報導頁的栽培照片。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://nucelium.com/images/cordyceps-cultivation-with-scientist-holding-harve-2026-03-25-06-00-22-utc.jpg"
+        }
+      ],
+      "literature": {
+        "note": "供應商頁用蟲草素說明規格，這次沒有打開以 CordyFuel 批次做的對照試驗。蛹蟲草其他製備的人體資料不拿來填這支的臨床等級。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "full-spectrum Cordyceps militaris powder",
+        "commonZh": "蛹蟲草全譜粉末（含子實體、菌絲體與培養基代謝物）",
+        "scientific": "Cordyceps militaris。NuCelium 寫粉末含菌絲體、子實體，以及高粱固態發酵時釋到培養基的胞外成分。不是冬蟲夏草 Cordyceps sinensis，也不是已收錄的 CordycepsPrime（頁上寫的是冬蟲夏草菌絲體與 Paecilomyces hepiali）。",
+        "trade": "CordyFuel 10X（NuCelium 的商品名。Maypro 頁亦寫 CordyFuel。官網有一處寫 CordyFuel™，銷售規格寫 CordyFuel 10X）"
+      },
+      "patent": {
+        "note": "2026-12-12 以 CordyFuel、NuCelium、Cordyceps militaris 與蟲草素查公開專利標題，沒有打開一件把請求項寫到這支 10X 粉末的專利。不把查詢未完成寫成沒有專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-12",
+          "channel": "exhibition",
+          "publisher": "Maypro",
+          "title": "Discover What’s Next: Maypro at SupplySide Global 2026",
+          "url": "https://www.maypro.com/blogs/news/discover-whats-next-supplyside-global-2026",
+          "whatItContributes": "SupplySide Global 2026 攤位 5836 的預告把 CordyFuel 10X 寫成蛹蟲草、每克 3 毫克蟲草素。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global",
+          "title": "SupplySide Global 2026 exhibitor index",
+          "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/Exhibitors.aspx?CatID=21",
+          "whatItContributes": "草本原料名錄寫 Maypro Industries，地圖編號 MapItBooth=5836。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "supplier_site",
+          "publisher": "NuCelium",
+          "title": "PricePlow Profiles NuCelium’s Cordyceps Potency",
+          "url": "https://nucelium.com/news/priceplow-new-standard-for-cordyceps",
+          "whatItContributes": "商業規格至少每克 3 毫克蟲草素；比賽樣品 14.83 mg/g 蟲草素與 4.2 mg/g 腺核苷，以及頁上對比賽樣品的保留。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "supplier_site",
+          "publisher": "NuCelium",
+          "title": "Maypro to Distribute NuCelium Mushroom Ingredients in the U.S.",
+          "url": "https://nucelium.com/news/maypro-us-distribution",
+          "whatItContributes": "栽培在加拿大 Coldstream，全譜含菌絲體、子實體與培養基代謝物，基質是高粱。美國經銷是 Maypro。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-12 以 CordyFuel、Cordyfuel、NuCelium、Maypro、蛹蟲草、Cordyceps militaris、蟲草素，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。打開的 NuCelium 與 Maypro 頁只寫美國經銷，沒有台灣公司。怡得國際的菇菌表有冬蟲夏草菌絲體，沒有寫蛹蟲草，也沒有寫 CordyFuel。發布前再以「CordyFuel 台灣」「NuCelium 代理」複查，仍沒有產品頁把這支商品名和台灣公司寫在一起。查核日 2026-12-12。",
+        "supplierCountry": "加拿大（栽培與工廠）。Maypro 的聯絡地寫美國紐約州 Purchase。",
+        "supplierName": "NuCelium（栽培地寫加拿大不列顛哥倫比亞省 Coldstream）。美國經銷寫 Maypro。",
+        "taiwanPartyName": "本次查無 CordyFuel／NuCelium 的台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "蛹蟲草有列名，子實體與菌絲體都在同一筆，不是未確認分類。子實體乾品每日 600 毫克以下；菌絲體乾品每日 2 公克以下。萃取物則以蟲草素每日不超過 3.6 毫克、腺核苷每日不超過 0.5 毫克計算。CordyFuel 是兩種部位再加上高粱培養基代謝物的粉末，銷售頁沒有寫每日克數，也沒有寫商業規格的腺核苷，對不上單一上限。",
+        "lookupDate": "2026-12-12",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-12 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "蛹蟲草",
+            "matchedName": "蛹蟲草",
+            "note": "項次 853，id 17436。學名 Cordyceps militaris（L. ex Fr.）Link。部位子實體、菌絲體。Cordyceps militaris、蟲草素也命中這一筆，因為限制原文含蟲草素。",
+            "restrictionNote": "子實體：人工培養、無蟲體，乾品每日 600 毫克以下；萃取則蟲草素與腺核苷每日分別不得超過 3.6 毫克與 0.5 毫克。菌絲體：液態培養後高溫失活，乾品每日 2 公克以下；萃取的蟲草素與腺核苷上限相同。食品須標「不建議嬰幼兒、兒童、孕婦與真菌過敏者使用」。膠囊或錠狀須標一日份數上限。106 年 7 月 26 日衛授食字第 1061301697 號。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "CordyFuel",
+            "matchedName": "",
+            "note": "商品名沒有另列。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "蛹蟲草",
+            "matchedName": "",
+            "note": "蟲草素、Cordyceps 在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "蛹蟲草",
+            "matchedName": "",
+            "note": "2026-12-12 06:14 的更新歷程沒有蛹蟲草。當日原料 1709 筆、添加物 804 筆。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -53278,6 +54451,135 @@
     {
       "discovery": {
         "channel": "industry_report",
+        "notes": "從 SupplySide Food & Beverage Journal 2026-04-15 的猴麵包訪談進入 Nexira 果肉粉頁。inavea 的果肉加阿拉伯膠是另一支。由美生機賣的果粉沒有寫原廠名。",
+        "scoutDate": "2026-12-12"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Nexira 產品頁：果肉粉保證纖維 45%，並寫有機、只用不傷樹的果實。頁上另寫研究指出營養素含量，以及抗氧化力高於芒果、柳橙、石榴、奇異果、山桑子等。後面這句比較是產品頁的句子，它引用的論文這次沒有打開。",
+          "SupplySide Food & Beverage Journal 2026-04-15 的訪談：Nexira 說 2019 年自己的 SHIME 模型，在每日 10 克時看到短鏈脂肪酸與菌相變化。這是公司描述的體外腸道模型，不是這次打開的期刊人體試驗。"
+        ],
+        "dosageNote": "10 克是公司對 2019 年體外模型的用量，不是平台上限，也不是人體試驗劑量。45% 是纖維規格。平台果實這一筆的備註是空白。",
+        "suggestedDosage": "訪談裡的 SHIME 用的是每日 10 克果肉粉。產品頁沒有另寫一份每日建議量。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "nexira-baobab",
+      "images": [
+        {
+          "caption": "Nexira 猴麵包果肉粉產品圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.nexira.com/wp-content/uploads/2020/04/baobab.jpg"
+        }
+      ],
+      "literature": {
+        "note": "產品頁點名 Muthai 2017 等論文，這次沒有打開全文，所以不把抗氧化比較寫成已讀結果，也不標證據等級。SHIME 的 10 克只留在供應商訪談。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "baobab fruit pulp powder",
+        "commonZh": "猴麵包果肉粉",
+        "scientific": "Adansonia digitata。產品頁寫只用果實，種子與果莢在製粉時分開，樹木不砍。不是已收錄的阿拉伯膠 Acacia senegal 或 Acacia seyal。",
+        "trade": "無獨立商品名。Nexira 產品頁寫 Organic Baobab Pulp Powder，也寫 Baobab fruit pulp。同站的 inavea Baobab Acacia 是果肉再加阿拉伯膠，不是這張卡。"
+      },
+      "patent": {
+        "note": "產品頁與 4 月訪談都沒有寫專利號。2026-12-12 沒有另核到一件把權利範圍寫成 Nexira 這支果肉粉的專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-12",
+          "channel": "industry_report",
+          "publisher": "SupplySide Food & Beverage Journal",
+          "title": "Baobab: A sustainable superfruit",
+          "url": "https://www.supplysidefbj.com/food-ingredients/baobab-a-sustainable-superfruit",
+          "whatItContributes": "2026-04-15 訪談寫有機果肉粉、非洲採收，以及每日 10 克的 SHIME 描述。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "supplier_site",
+          "publisher": "Nexira",
+          "title": "Baobab",
+          "url": "https://www.nexira.com/brand/baobab/",
+          "whatItContributes": "只用果實、纖維 45%，以及頁上的營養與抗氧化句子。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "other",
+          "publisher": "由美生機有限公司",
+          "title": "有機猴麵包果粉",
+          "url": "https://www.ubiorganics.com/page/product/show.aspx?num=85",
+          "whatItContributes": "台灣頁販售猴麵包果粉，產地寫南非。沒有寫 Nexira。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-12 以 Nexira、baobab、猴麵包、猢猻木、Adansonia、inavea，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。由美生機的產品頁寫有機猴麵包果粉、成分猴麵包果、產地南非、規格 20 公斤，沒有出現 Nexira。這是販售同名果粉，不是原廠經銷名單。Nexira 猴麵包頁與 4 月訪談也沒有點名台灣公司。發布前再以「Nexira 猴麵包 台灣」「baobab 總代理」複查，仍沒有把 Nexira 與台灣代理寫在同一產品頁。查核日 2026-12-12。",
+        "supplierCountry": "產品頁與 2026-04-15 訪談都寫非洲採收和在地供應鏈。這兩頁沒有印出公司登記國。",
+        "supplierName": "Nexira",
+        "taiwanPartyName": "由美生機有限公司（販售猴麵包果粉；頁面沒有寫 Nexira）"
+      },
+      "tfda": {
+        "evidenceNotes": "猴麵包、猢猻木、Adansonia、baobab 命中同一筆，部位果實，備註空白，不是未確認分類。沒有寫每日克數上限，也沒有寫纖維百分比。商品名與 inavea 是 0 筆。添加物是 0 筆。",
+        "lookupDate": "2026-12-12",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-12 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "猴麵包",
+            "matchedName": "猢猻木；猴麵包樹",
+            "note": "項次 395，id 17042。學名 Adansonia digitata。外文名 Baobab。猢猻木、Adansonia、baobab 命中同一筆。",
+            "restrictionNote": "果實。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "inavea",
+            "matchedName": "",
+            "note": "商品系列名沒有另列。果肉加阿拉伯膠的複方不在這一筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "猴麵包",
+            "matchedName": "",
+            "note": "baobab、Adansonia 在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "猴麵包",
+            "matchedName": "",
+            "note": "2026-12-12 06:14 的更新歷程沒有猴麵包或猢猻木。當日原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
         "notes": "從 Darling Ingredients 公司產業稿進入 Nextida GC，再對 Rousselot 產品頁與兩頁簡報；Vitafoods 2026 展後稿作交叉。台灣代理公開頁查無。",
         "scoutDate": "2026-11-06"
       },
@@ -62904,6 +64206,126 @@
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Undersun 的 SupplySide Global 2026 展出稿進入官方名錄的 7643。同稿的白樺茸是未確認分類，蛹蟲草萃取是另一列規格，都沒有併進這張卡。靈芝的多筆平台列名分開留著。",
+        "scoutDate": "2026-12-12"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Undersun 2026-10-23 展出稿把 Reishi Extract 列在菇蕈原料表，規格是多醣至少 40%、β-葡聚醣至少 40%、三萜與固醇至少 0.5%、三萜酸至少 6%。稿上沒有寫人體試驗的結果。"
+        ],
+        "dosageNote": "40% 與 6% 是萃取物的規格，不是每日攝取量。平台赤芝這一筆的備註是空白，沒有寫每日上限。鹿角靈芝是另一筆，不拿它的部位來補這支的劑量。",
+        "suggestedDosage": "這次打開的展出稿沒有寫每日毫克或每日克數。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "undersun-reishi",
+      "images": [
+        {
+          "caption": "Undersun 2026-10-23 SupplySide 展出稿的頁首圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.underherb.com/uploads/17112/news/n20261023143132bbd0b.jpg"
+        }
+      ],
+      "literature": {
+        "note": "這次沒有打開以這支萃取批次做的論文。其他靈芝製備的文獻不填進這張卡的證據等級。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "reishi extract",
+        "commonZh": "靈芝萃取",
+        "scientific": "展出稿寫 Ganoderma lucidum (Curtis) P. Karst。平台赤芝寫 Ganoderma lucidum (Leyss. : Fr.) Karst.。兩處命名作者不同，都留下。鹿角靈芝是另一筆，學名寫成 Ganoderma lucidum (Antler)。不是未確認的虎乳靈芝 Lignosus rhinocerotis，也不是未確認的紫芝 Ganoderma sinense。",
+        "trade": "無獨立商品名。Undersun 2026-10-23 展出稿的表把這一列寫成 Reishi Extract，沒有另取商標。同頁另有一列 Reishi Mushroom Powder，是粉末不是這張卡的萃取規格。"
+      },
+      "patent": {
+        "note": "展出稿沒有寫專利號。2026-12-12 沒有另核到一件把受讓人寫成 Undersun、請求項對上這支 40% 多醣萃取的專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-12",
+          "channel": "exhibition",
+          "publisher": "Undersun Biomedtech",
+          "title": "Undersun Biomedtech To Exhibit At SupplySide West 2026 – Booth 7643",
+          "url": "https://www.underherb.com/news/undersun-biomedtech-to-exhibit-at-supplyside-w-85683684.html",
+          "whatItContributes": "攤位 7643、展期 2026-10-28 至 10-30，以及靈芝萃取的多醣、β-葡聚醣與三萜規格。同表的白樺茸不在這張卡。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global",
+          "title": "SupplySide Global 2026 exhibitor index",
+          "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/Exhibitors.aspx?CatID=21",
+          "whatItContributes": "草本原料名錄寫 Undersun Biomedtech Corp.，地圖編號 MapItBooth=7643。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-12 以 Undersun、Underherb、Reishi Extract、Ganoderma lucidum、靈芝萃取、赤芝，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開展出稿與 SupplySide 名錄。怡得國際的菇菌表寫靈芝子實體萃取 10:1 水萃，沒有出現 Undersun。那是另一支原料，不把它算成這支的代理。發布前再以「Undersun 台灣」「Underherb 代理」複查，沒有台灣產品頁點名這家的靈芝萃取。查核日 2026-12-12。",
+        "supplierCountry": "展出稿同時寫美國加州 City of Industry 的街道地址，信箱網域是 undersun.com.cn。這次沒有把公司登記國收成一個國家。",
+        "supplierName": "Undersun Biomedtech",
+        "taiwanPartyName": "本次查無 Undersun 這支靈芝萃取的台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "關鍵字「靈芝」有 8 筆。赤芝 Ganoderma lucidum 列在可供食品使用，部位是子實體、菌絲體、孢子，備註空白。鹿角靈芝是另一筆已列名。虎乳靈芝是未確認，學名是 Lignosus rhinocerotis。展出稿的萃取沒有寫子實體或菌絲體，也沒有寫鹿角，所以不把 8 筆收成單一結論。",
+        "lookupDate": "2026-12-12",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-12 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "靈芝",
+            "matchedName": "靈芝；赤芝",
+            "note": "未確認的是項次 1582 虎乳靈芝，不是赤芝。赤芝是項次 864，id 17447。白鶴靈芝的學名是 Rhinacanthus nasutus，不是 Ganoderma。",
+            "restrictionNote": "赤芝：子實體、菌絲體、孢子，備註空白。同次搜尋還有白鶴靈芝、黑靈芝、樹舌靈芝、鹿角靈芝、松杉靈芝、小孢子靈芝類球蛋白濃縮液，以及未確認的虎乳靈芝。",
+            "resultCount": 8,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "Ganoderma lucidum",
+            "matchedName": "靈芝；赤芝",
+            "note": "兩筆都在可供食品使用。展出稿沒有寫 antler。",
+            "restrictionNote": "赤芝備註空白。另一筆是鹿角靈芝，學名欄寫 Ganoderma lucidum (Antler)，部位子實體。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "靈芝",
+            "matchedName": "",
+            "note": "Ganoderma、赤芝在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "靈芝",
+            "matchedName": "",
+            "note": "2026-12-12 06:14 的更新歷程沒有靈芝或赤芝。當日原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
       }
     },
     {

@@ -1,0 +1,157 @@
+{
+  "id": "biogaia-protectis",
+  "example": false,
+  "names": {
+    "commonZh": "羅伊氏乳桿菌 DSM 17938",
+    "commonEn": "Limosilactobacillus reuteri DSM 17938",
+    "trade": "BioGaia Protectis（頁上亦寫 L. reuteri Protectis。2026-12 宣布的新劑型是 Fast Melting tablets／快速溶解錠）",
+    "scientific": "Limosilactobacillus reuteri DSM 17938。US8603460B2 寫這株由 Lactobacillus reuteri ATCC 55730 去掉質體 pLR581 與 pLR585 而來，2006-02-06 寄存於 DSMZ。平台乳酸菌那一列的學名仍寫 Lactobacillus reuteri。不是已收錄 UREX 裡的 Limosilactobacillus reuteri RC-14。"
+  },
+  "supply": {
+    "supplierName": "BioGaia AB",
+    "supplierCountry": "瑞典（US8603460B2 的受讓人寫 Biogaia AB）",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "躍聯生命科學股份有限公司（該公司自述）",
+    "relationshipNote": "2026-12-12 打開躍聯 2024-12-18 的聲明，原文寫「寶乖亞是由躍聯生命科學股份有限公司由瑞典BioGaia原廠授權在台灣唯一的總代理」。這是該公司自述，不能升格為原廠頁上的獨家證明。同日 BioGaia 的 where-to-buy 頁只寫產品在 100 多國經經銷網銷售，打開的正文沒有印出台灣公司名稱。菌株頁把 Protectis 定義成 DSM 17938。另以 Protectis、寶乖亞、羅伊氏乳桿菌、DSM 17938、Limosilactobacillus reuteri，搭配台灣、臺灣、Taiwan、代理、總代理、經銷複查，仍是躍聯這則聲明。查核日 2026-12-12。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "「reuteri」在原料命中 1 筆：乳酸菌，學名 Lactobacillus reuteri，部位菌體，寫可供為食品原料或食品加工使用，不是未確認分類。羅伊氏、Protectis、DSM 17938 都是 0 筆。添加物同樣是 0 筆。平台用的是舊屬名。",
+    "lookupDate": "2026-12-12",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "reuteri",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "學名 Lactobacillus reuteri。部位菌體。可供為食品原料或食品加工使用。",
+        "unconfirmedSafety": false,
+        "note": "項次 939，id 17519。羅伊氏、Protectis、DSM 17938 在原料都是 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "羅伊氏",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "中文俗名沒有單獨列成一筆。對上的是學名欄的 Lactobacillus reuteri。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "reuteri",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "羅伊氏、Protectis 在添加物也是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "reuteri",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-12-12 06:14 的更新歷程沒有 reuteri 或羅伊氏。當日原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-12 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "NutraIngredients 2026-12-10：BioGaia 宣布 Protectis 快速溶解錠，含 Limosilactobacillus reuteri DSM 17938，定位是常見消化不適；給成人與 3 歲以上兒童，混合莓果口味，預計 2027 年上市。消費者試驗總分 4.3／5 是公司引用的 data on file，不是這次打開的期刊。",
+      "Dinleyici 等，Frontiers in Pediatrics，2026-10-16：6 項隨機對照試驗、565 名兒童隨機、527 人納入主要結果。DSM 17938 使腹瀉時間平均少 0.68 天（95% CI −1.09 到 −0.27）。48 小時仍腹瀉的風險比 0.45，72 小時 0.41。沒有報告嚴重或與治療相關的不良事件。腹瀉時間的 GRADE 是 very low，48–72 小時持續腹瀉是 low。"
+    ],
+    "suggestedDosage": "BioGaia 法文常見問答寫 Protectis 每日建議量是 1 億 CFU，等於益生菌滴劑 5 滴，或 1 顆咀嚼錠。2026-12-08 的快速溶解錠新聞沒有寫 CFU。",
+    "dosageNote": "1 億 CFU 是品牌常見問答對 Protectis 的每日量，不是平台上的法規上限。快速溶解錠的菌數這次沒有在新聞稿印出，不能把咀嚼錠的數字直接套到新劑型。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US8603460B2 Method of making a Lactobacillus reuteri with increased acid tolerance",
+        "url": "https://patents.google.com/patent/US8603460B2/en",
+        "note": "受讓人 Biogaia AB。摘要寫 DSM 17938 由 ATCC 55730 去掉 pLR581 與 pLR585 而來，對四環黴素與林可黴素更敏感，酸性條件下存活較好。請求項是移除質體的方法，沒有出現 Protectis 商標。"
+      }
+    ],
+    "note": "菌株頁另寫 BioGaia 的 L. reuteri 相關已核准專利超過 600 件。這次只核了 US8603460B2 的摘要與菌株沿革，不把 600 件當成已讀。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Dinleyici 等，L. reuteri DSM 17938 與兒童急性胃腸炎，Front. Pediatr. 2026",
+        "url": "https://doi.org/10.3389/fped.2026.1941872",
+        "note": "系統性回顧與統合分析，檢索到 2026-04-01。主要結果的證據等級是 very low。對象是兒童急性胃腸炎，不是一般成人的消化舒適宣稱。"
+      }
+    ],
+    "note": "英文菌株頁寫 Protectis 有 174 項臨床試驗、約 1.7 萬人。法文問答寫截至 2025 年 12 月超過 190 項。2026-12-08 新聞稿寫超過 190 項。三處數字不同，都留下。這張卡的臨床等級只對到上面那篇已打開的統合分析。"
+  },
+  "evidenceLevels": ["clinical"],
+  "images": [
+    {
+      "url": "https://www.biogaia.com/cdn/shop/files/BioGaia_1200_x_628.jpg?v=1757694133",
+      "localPath": "",
+      "caption": "BioGaia 菌株介紹頁的品牌圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Novel formats, metabolic benefits dominate new microbiome product launches",
+      "url": "https://www.nutraingredients.com/Article/2026/12/10/novel-formats-metabolic-benefits-dominate-new-microbiome-product-launches/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-12",
+      "whatItContributes": "2026-12-10 報導 Protectis 快速溶解錠、菌株 DSM 17938、3 歲以上，以及 2027 年上市的說法。"
+    },
+    {
+      "title": "Meet L. reuteri DSM 17938",
+      "url": "https://www.biogaia.com/pages/meet-l-reuteri",
+      "publisher": "BioGaia",
+      "channel": "supplier_site",
+      "accessed": "2026-12-12",
+      "whatItContributes": "商品名 Protectis 對上 DSM 17938，以及 174 項試驗、約 1.7 萬人的頁上數字。"
+    },
+    {
+      "title": "DSM 17938 for acute gastroenteritis in children",
+      "url": "https://doi.org/10.3389/fped.2026.1941872",
+      "publisher": "Frontiers in Pediatrics",
+      "channel": "paper",
+      "accessed": "2026-12-12",
+      "whatItContributes": "6 項試驗、腹瀉時間少 0.68 天，以及 GRADE very low。"
+    },
+    {
+      "title": "US8603460B2",
+      "url": "https://patents.google.com/patent/US8603460B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-12",
+      "whatItContributes": "DSM 17938 的前株 ATCC 55730 與兩個質體的移除。"
+    },
+    {
+      "title": "台灣寶乖亞正版商品聲明",
+      "url": "https://www.ulst.com.tw/article_d.php?id=332&lang=tw&tb=2",
+      "publisher": "躍聯生命科學股份有限公司",
+      "channel": "other",
+      "accessed": "2026-12-12",
+      "whatItContributes": "該公司自述由瑞典 BioGaia 授權、為台灣唯一總代理。原廠 where-to-buy 頁沒有印出這句。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-12",
+    "notes": "從 NutraIngredients 2026-12-10 的微生物組新品彙整進入 BioGaia 菌株頁、2026 年統合分析與 US8603460B2。躍聯的總代理是該公司聲明。"
+  }
+}

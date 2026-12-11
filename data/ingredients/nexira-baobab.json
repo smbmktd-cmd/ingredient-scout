@@ -1,0 +1,129 @@
+{
+  "id": "nexira-baobab",
+  "example": false,
+  "names": {
+    "commonZh": "猴麵包果肉粉",
+    "commonEn": "baobab fruit pulp powder",
+    "trade": "無獨立商品名。Nexira 產品頁寫 Organic Baobab Pulp Powder，也寫 Baobab fruit pulp。同站的 inavea Baobab Acacia 是果肉再加阿拉伯膠，不是這張卡。",
+    "scientific": "Adansonia digitata。產品頁寫只用果實，種子與果莢在製粉時分開，樹木不砍。不是已收錄的阿拉伯膠 Acacia senegal 或 Acacia seyal。"
+  },
+  "supply": {
+    "supplierName": "Nexira",
+    "supplierCountry": "產品頁與 2026-04-15 訪談都寫非洲採收和在地供應鏈。這兩頁沒有印出公司登記國。",
+    "relationship": "unknown",
+    "taiwanPartyName": "由美生機有限公司（販售猴麵包果粉；頁面沒有寫 Nexira）",
+    "relationshipNote": "2026-12-12 以 Nexira、baobab、猴麵包、猢猻木、Adansonia、inavea，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。由美生機的產品頁寫有機猴麵包果粉、成分猴麵包果、產地南非、規格 20 公斤，沒有出現 Nexira。這是販售同名果粉，不是原廠經銷名單。Nexira 猴麵包頁與 4 月訪談也沒有點名台灣公司。發布前再以「Nexira 猴麵包 台灣」「baobab 總代理」複查，仍沒有把 Nexira 與台灣代理寫在同一產品頁。查核日 2026-12-12。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "猴麵包、猢猻木、Adansonia、baobab 命中同一筆，部位果實，備註空白，不是未確認分類。沒有寫每日克數上限，也沒有寫纖維百分比。商品名與 inavea 是 0 筆。添加物是 0 筆。",
+    "lookupDate": "2026-12-12",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "猴麵包",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "猢猻木；猴麵包樹",
+        "restrictionNote": "果實。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "項次 395，id 17042。學名 Adansonia digitata。外文名 Baobab。猢猻木、Adansonia、baobab 命中同一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "inavea",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品系列名沒有另列。果肉加阿拉伯膠的複方不在這一筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "猴麵包",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "baobab、Adansonia 在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "猴麵包",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-12-12 06:14 的更新歷程沒有猴麵包或猢猻木。當日原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-12 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Nexira 產品頁：果肉粉保證纖維 45%，並寫有機、只用不傷樹的果實。頁上另寫研究指出營養素含量，以及抗氧化力高於芒果、柳橙、石榴、奇異果、山桑子等。後面這句比較是產品頁的句子，它引用的論文這次沒有打開。",
+      "SupplySide Food & Beverage Journal 2026-04-15 的訪談：Nexira 說 2019 年自己的 SHIME 模型，在每日 10 克時看到短鏈脂肪酸與菌相變化。這是公司描述的體外腸道模型，不是這次打開的期刊人體試驗。"
+    ],
+    "suggestedDosage": "訪談裡的 SHIME 用的是每日 10 克果肉粉。產品頁沒有另寫一份每日建議量。",
+    "dosageNote": "10 克是公司對 2019 年體外模型的用量，不是平台上限，也不是人體試驗劑量。45% 是纖維規格。平台果實這一筆的備註是空白。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "產品頁與 4 月訪談都沒有寫專利號。2026-12-12 沒有另核到一件把權利範圍寫成 Nexira 這支果肉粉的專利。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "產品頁點名 Muthai 2017 等論文，這次沒有打開全文，所以不把抗氧化比較寫成已讀結果，也不標證據等級。SHIME 的 10 克只留在供應商訪談。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://www.nexira.com/wp-content/uploads/2020/04/baobab.jpg",
+      "localPath": "",
+      "caption": "Nexira 猴麵包果肉粉產品圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Baobab: A sustainable superfruit",
+      "url": "https://www.supplysidefbj.com/food-ingredients/baobab-a-sustainable-superfruit",
+      "publisher": "SupplySide Food & Beverage Journal",
+      "channel": "industry_report",
+      "accessed": "2026-12-12",
+      "whatItContributes": "2026-04-15 訪談寫有機果肉粉、非洲採收，以及每日 10 克的 SHIME 描述。"
+    },
+    {
+      "title": "Baobab",
+      "url": "https://www.nexira.com/brand/baobab/",
+      "publisher": "Nexira",
+      "channel": "supplier_site",
+      "accessed": "2026-12-12",
+      "whatItContributes": "只用果實、纖維 45%，以及頁上的營養與抗氧化句子。"
+    },
+    {
+      "title": "有機猴麵包果粉",
+      "url": "https://www.ubiorganics.com/page/product/show.aspx?num=85",
+      "publisher": "由美生機有限公司",
+      "channel": "other",
+      "accessed": "2026-12-12",
+      "whatItContributes": "台灣頁販售猴麵包果粉，產地寫南非。沒有寫 Nexira。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-12",
+    "notes": "從 SupplySide Food & Beverage Journal 2026-04-15 的猴麵包訪談進入 Nexira 果肉粉頁。inavea 的果肉加阿拉伯膠是另一支。由美生機賣的果粉沒有寫原廠名。"
+  }
+}

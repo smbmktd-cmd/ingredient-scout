@@ -1,0 +1,120 @@
+{
+  "id": "undersun-reishi",
+  "example": false,
+  "names": {
+    "commonZh": "靈芝萃取",
+    "commonEn": "reishi extract",
+    "trade": "無獨立商品名。Undersun 2026-10-23 展出稿的表把這一列寫成 Reishi Extract，沒有另取商標。同頁另有一列 Reishi Mushroom Powder，是粉末不是這張卡的萃取規格。",
+    "scientific": "展出稿寫 Ganoderma lucidum (Curtis) P. Karst。平台赤芝寫 Ganoderma lucidum (Leyss. : Fr.) Karst.。兩處命名作者不同，都留下。鹿角靈芝是另一筆，學名寫成 Ganoderma lucidum (Antler)。不是未確認的虎乳靈芝 Lignosus rhinocerotis，也不是未確認的紫芝 Ganoderma sinense。"
+  },
+  "supply": {
+    "supplierName": "Undersun Biomedtech",
+    "supplierCountry": "展出稿同時寫美國加州 City of Industry 的街道地址，信箱網域是 undersun.com.cn。這次沒有把公司登記國收成一個國家。",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無 Undersun 這支靈芝萃取的台灣關聯廠商",
+    "relationshipNote": "2026-12-12 以 Undersun、Underherb、Reishi Extract、Ganoderma lucidum、靈芝萃取、赤芝，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開展出稿與 SupplySide 名錄。怡得國際的菇菌表寫靈芝子實體萃取 10:1 水萃，沒有出現 Undersun。那是另一支原料，不把它算成這支的代理。發布前再以「Undersun 台灣」「Underherb 代理」複查，沒有台灣產品頁點名這家的靈芝萃取。查核日 2026-12-12。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "關鍵字「靈芝」有 8 筆。赤芝 Ganoderma lucidum 列在可供食品使用，部位是子實體、菌絲體、孢子，備註空白。鹿角靈芝是另一筆已列名。虎乳靈芝是未確認，學名是 Lignosus rhinocerotis。展出稿的萃取沒有寫子實體或菌絲體，也沒有寫鹿角，所以不把 8 筆收成單一結論。",
+    "lookupDate": "2026-12-12",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "靈芝",
+        "category": "",
+        "resultCount": 8,
+        "matchedName": "靈芝；赤芝",
+        "restrictionNote": "赤芝：子實體、菌絲體、孢子，備註空白。同次搜尋還有白鶴靈芝、黑靈芝、樹舌靈芝、鹿角靈芝、松杉靈芝、小孢子靈芝類球蛋白濃縮液，以及未確認的虎乳靈芝。",
+        "unconfirmedSafety": true,
+        "note": "未確認的是項次 1582 虎乳靈芝，不是赤芝。赤芝是項次 864，id 17447。白鶴靈芝的學名是 Rhinacanthus nasutus，不是 Ganoderma。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Ganoderma lucidum",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "靈芝；赤芝",
+        "restrictionNote": "赤芝備註空白。另一筆是鹿角靈芝，學名欄寫 Ganoderma lucidum (Antler)，部位子實體。",
+        "unconfirmedSafety": false,
+        "note": "兩筆都在可供食品使用。展出稿沒有寫 antler。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "靈芝",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Ganoderma、赤芝在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "靈芝",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-12-12 06:14 的更新歷程沒有靈芝或赤芝。當日原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-12 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Undersun 2026-10-23 展出稿把 Reishi Extract 列在菇蕈原料表，規格是多醣至少 40%、β-葡聚醣至少 40%、三萜與固醇至少 0.5%、三萜酸至少 6%。稿上沒有寫人體試驗的結果。"
+    ],
+    "suggestedDosage": "這次打開的展出稿沒有寫每日毫克或每日克數。",
+    "dosageNote": "40% 與 6% 是萃取物的規格，不是每日攝取量。平台赤芝這一筆的備註是空白，沒有寫每日上限。鹿角靈芝是另一筆，不拿它的部位來補這支的劑量。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "展出稿沒有寫專利號。2026-12-12 沒有另核到一件把受讓人寫成 Undersun、請求項對上這支 40% 多醣萃取的專利。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "這次沒有打開以這支萃取批次做的論文。其他靈芝製備的文獻不填進這張卡的證據等級。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://www.underherb.com/uploads/17112/news/n20261023143132bbd0b.jpg",
+      "localPath": "",
+      "caption": "Undersun 2026-10-23 SupplySide 展出稿的頁首圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Undersun Biomedtech To Exhibit At SupplySide West 2026 – Booth 7643",
+      "url": "https://www.underherb.com/news/undersun-biomedtech-to-exhibit-at-supplyside-w-85683684.html",
+      "publisher": "Undersun Biomedtech",
+      "channel": "exhibition",
+      "accessed": "2026-12-12",
+      "whatItContributes": "攤位 7643、展期 2026-10-28 至 10-30，以及靈芝萃取的多醣、β-葡聚醣與三萜規格。同表的白樺茸不在這張卡。"
+    },
+    {
+      "title": "SupplySide Global 2026 exhibitor index",
+      "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/Exhibitors.aspx?CatID=21",
+      "publisher": "SupplySide Global",
+      "channel": "exhibition",
+      "accessed": "2026-12-12",
+      "whatItContributes": "草本原料名錄寫 Undersun Biomedtech Corp.，地圖編號 MapItBooth=7643。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-12",
+    "notes": "從 Undersun 的 SupplySide Global 2026 展出稿進入官方名錄的 7643。同稿的白樺茸是未確認分類，蛹蟲草萃取是另一列規格，都沒有併進這張卡。靈芝的多筆平台列名分開留著。"
+  }
+}

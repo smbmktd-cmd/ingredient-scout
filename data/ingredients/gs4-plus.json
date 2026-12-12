@@ -1,0 +1,137 @@
+{
+  "id": "gs4-plus",
+  "example": false,
+  "names": {
+    "commonZh": "武靴藤葉萃取",
+    "commonEn": "Gymnema sylvestre leaf extract",
+    "trade": "GS4 PLUS（Sabinsa 的商品名。和聚頁寫 GS4 Plus。原廠寫 25% 與 75% 兩檔武靴藤酸）",
+    "scientific": "Gymnema sylvestre R.Br.。Sabinsa 寫葉子。平台部位也是葉。不是同屬的其他植物。韓國 2026 年 4 月的進口禁令針對的是這個學名，不是另一個商品名。"
+  },
+  "supply": {
+    "supplierName": "Sabinsa",
+    "supplierCountry": "產品頁的聯絡地址在美國紐澤西 East Windsor。和聚產品頁把產地寫成印度。兩處都留下。",
+    "relationship": "unknown",
+    "taiwanPartyName": "和聚（hg-bio.com.tw 販售這一支）；晶華股份有限公司（該公司自述，頁面沒有點名 GS4 PLUS）；綠茵生技（目錄有武靴葉萃取粉，沒有寫 Sabinsa）",
+    "relationshipNote": "2026-12-13 以 GS4、GS4 PLUS、武靴藤、武靴葉、Gymnema、gurmar，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開頁面。和聚產品頁寫廠牌 Sabinsa、規格 Gymnemic acids 25%、產地印度、專利欄寫無，沒有寫總代理或獨家。晶華股份有限公司的頁面標題自述「Sabinsa保健原料-晶華獨家總代理」，內文沒有出現 GS4 或武靴藤，所以不把獨家升格到這一支，也不是原廠頁證實。綠茵生技把「武靴葉萃取粉」放在代理進口原料目錄，產品頁沒有寫 Sabinsa 或 GS4 PLUS。Sabinsa 的 GS4 PLUS 頁沒有點名台灣公司。查核日 2026-12-13。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "武靴藤、Gymnema 命中同一筆，部位葉，不是未確認分類。備註空白，沒有寫每日毫克上限。GS4、GS4 PLUS 是 0 筆。添加物是 0 筆。韓國 2026 年 4 月的進口禁令不是這一筆的警語。",
+    "lookupDate": "2026-12-13",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "武靴藤",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "武靴藤",
+        "restrictionNote": "葉。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "項次 71，id 16721。學名 Gymnema sylvestre R.Br.。外文名 Gymnema。大分類是可供食品使用之原料，次分類是茶包、膳食調理包或萃取後作為原料。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "GS4 PLUS",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名沒有另列。對上的是植物列名。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "武靴藤",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Gymnema、GS4 在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "武靴藤",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手資料檔的更新歷程從 2026-11-01 06:50 到 2026-12-12 06:14，共 42 筆，沒有武靴藤或 Gymnema。原料 1709 筆、添加物 804 筆。fetched 2026-12-12 06:01，詳細頁時間戳 2026-12-12 06:14。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-13 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手 data.json。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Sabinsa 產品頁：葉子萃取，標準化武靴藤酸，有 25% 與 75% 兩檔，並寫支持健康血糖。建議量寫 75 mg、一天兩次。頁上的人體研究寫的是複方 GlycaCare II，裡面還有肉桂、紫檀、苦瓜、Salacia、Eugenia 與胡椒，不是 GS4 PLUS 單方。那篇論文這次沒有打開。",
+      "NutraIngredients 2026-04-27：韓國食品醫藥品安全處重申保健食品進口禁令包含 Gymnema sylvestre，並寫這個成分可能造成藥物性肝炎，與胰島素一起用可能低血糖。這是韓國主管機關的句子，不是台灣平台上的警語。"
+    ],
+    "suggestedDosage": "Sabinsa 頁寫 75 mg，一天兩次。",
+    "dosageNote": "75 mg 兩次是供應商頁的建議，不是平台上的數字。平台武靴藤這一筆的備註是空白。韓國禁令沒有寫成台灣的毫克上限。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "Sabinsa 產品頁沒有寫專利號。和聚產品頁的專利欄寫「無」。2026-12-13 沒有另核到一件把權利範圍寫成 GS4 PLUS 的專利。台灣商標註冊第 02421719 號的權利人是 SABINSA CORPORATION USA，那是商標，不是專利。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "供應商頁把人體資料寫成複方 GlycaCare II。這次沒有打開那篇論文，所以不把複方的血糖句子寫成 GS4 PLUS 單方的臨床結果，也不標證據等級。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://sabinsa.com/wp-content/uploads/2026/03/gs4-banner.webp",
+      "localPath": "",
+      "caption": "Sabinsa GS4 PLUS 產品頁橫幅。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "South Korea’s MFDS reiterates ban on Gymnema sylvestre, Bacopa in supplements",
+      "url": "https://www.nutraingredients.com/Article/2026/04/27/mfds-reiterates-ban-on-gymnema-sylvestre-bacopa-in-health-supplements/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-13",
+      "whatItContributes": "2026-04-27 報導韓國把 Gymnema sylvestre 列在保健食品進口禁令，並寫肝炎與併用胰島素的低血糖。"
+    },
+    {
+      "title": "GS 4 PLUS",
+      "url": "https://sabinsa.com/brand/gs4-plus",
+      "publisher": "Sabinsa",
+      "channel": "supplier_site",
+      "accessed": "2026-12-13",
+      "whatItContributes": "葉萃取、25% 與 75% 兩檔、75 mg 一天兩次，以及人體資料是複方 GlycaCare II。"
+    },
+    {
+      "title": "Sabinsa｜GS4 Plus 武靴葉萃取",
+      "url": "https://www.hg-bio.com.tw/products/gs4plus/",
+      "publisher": "和聚",
+      "channel": "other",
+      "accessed": "2026-12-13",
+      "whatItContributes": "台灣頁販售這一支，廠牌寫 Sabinsa、規格 25%、產地印度、專利欄寫無。沒有寫代理。"
+    },
+    {
+      "title": "Sabinsa保健原料-晶華獨家總代理",
+      "url": "https://79964160.tw66.com.tw/web/NMD?postId=229441",
+      "publisher": "晶華股份有限公司",
+      "channel": "other",
+      "accessed": "2026-12-13",
+      "whatItContributes": "該公司自述是 Sabinsa 保健原料的獨家總代理。內文沒有點名 GS4 PLUS。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-13",
+    "notes": "從 NutraIngredients 2026-04-27 的韓國禁令報導進入 Sabinsa 的 GS4 PLUS 頁。新聞講的是學名，不是這個商品名。同則報導的假馬齒莧沒有放進這張卡。綠茵目錄的武靴葉萃取粉沒有寫原廠。"
+  }
+}

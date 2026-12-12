@@ -1,0 +1,129 @@
+{
+  "id": "vegadelight",
+  "example": false,
+  "names": {
+    "commonZh": "地衣來源維生素 D3（膽鈣化醇）",
+    "commonEn": "cholecalciferol from reindeer lichen",
+    "trade": "Vegadelight（Nutraland USA 的商品名。官網亦寫 VegaDelight。CleanShield 是微囊規格）",
+    "scientific": "化合物是膽鈣化醇。來源頁寫野生採集的馴鹿地衣 Cladonia rangiferina。不是未確認分類的冰島地衣 Cetraria islandica。搜「地衣」另會撞到溶菌酶製程裡的地衣芽孢桿菌，那不是這支原料。"
+  },
+  "supply": {
+    "supplierName": "Nutraland USA",
+    "supplierCountry": "官網地址在美國加州 Irvine，9267 Research Dr。",
+    "relationship": "unknown",
+    "taiwanPartyName": "待確認",
+    "relationshipNote": "2026-12-13 以 Vegadelight、VegaDelight、Nutraland、地衣、馴鹿地衣、Cladonia、維生素D3，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。Nutraland 2024-08-19 的新聞稿寫 Biowell NutriScience（稿上網站 pharmachief.com.tw）是 Somato 的台灣獨家經銷，稿文沒有寫 Vegadelight。當天打開的 pharmachief 首頁是良勵生技的代工介紹，沒有出現 Vegadelight 或 Somato。vitamins.com.tw 的一則素食 D3 商品頁在檢索結果裡寫地衣與 VegaDELight，直接開啟該頁得到 403，不能把成品採用寫成已核對。上海原衍的頁面不是台灣公司。原廠頁沒有點名台灣代理。因為有一頁打不開，這支不寫查無。缺的是打得開、且寫明 Vegadelight 原料關係的台灣頁。查核日 2026-12-13。"
+  },
+  "tfda": {
+    "usable": "listed_food_additive",
+    "evidenceNotes": "膽鈣化醇在添加物有一筆，營養添加劑，不是未確認分類。膠囊或錠狀且標每日食用量者，維生素 D 總量不得高於 800 IU（20 微克）。其他一般食品與嬰兒輔助食品，每日食用量或每 300 克不得高於 15 微克。限於補充不足的營養素。原料分頁的膽鈣化醇、Vegadelight、Cladonia 是 0 筆。冰島地衣是另一筆未確認項目。",
+    "lookupDate": "2026-12-13",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "additive",
+        "keyword": "膽鈣化醇",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "膽鈣化醇（維生素Ｄ3）",
+        "restrictionNote": "1. 形態屬膠囊狀、錠狀且標示有每日食用限量之食品，在每日食用量中，其維生素Ｄ之總含量不得高於 800 I.U.（20 μg）。2. 其他一般食品及嬰兒（輔助）食品，在每日食用量或每 300 g 食品（未標示每日食用量者）中，其維生素Ｄ之總含量不得高於 15 μg。使用限制：限於補充食品中不足之營養素時使用。",
+        "unconfirmedSafety": false,
+        "note": "添加物項次 197，id 181。外文名 Cholecalciferol（Vitamin D3）。維生素Ｄ 另有鈣化醇（維生素Ｄ2，項次 196），不是這一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "膽鈣化醇",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Vegadelight、Cladonia 在原料是 0 筆。對上的是添加物的化合物列名。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "地衣",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "冰島地衣；冰島苔",
+        "restrictionNote": "冰島地衣學名 Cetraria islandica，未確認分類，未經確認食用安全性前不得供為食品原料使用。另一筆是雞蛋白溶菌酶水解蛋白，因為製程寫地衣芽孢桿菌而命中，不是地衣植物。",
+        "unconfirmedSafety": true,
+        "note": "冰島地衣 id 16105。Cladonia rangiferina 沒有出現在這兩筆。未確認的是冰島地衣，不是這支馴鹿地衣來源的膽鈣化醇。"
+      },
+      {
+        "tab": "history",
+        "keyword": "膽鈣化醇",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 至 2026-12-12 06:14 的更新歷程沒有膽鈣化醇或地衣。快照原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-13 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手 data.json。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Vegadelight 官網：從馴鹿地衣抽出膽鈣化醇，並寫地衣裡本來就有維生素 D3，不是只取出前驅物再化學轉換。CleanShield 寫成植物來源的微囊，用來減少多礦物配方對 D3 的影響。頁上沒有寫每日 IU。",
+      "All4Nutra 2026-11-05 的展後稿：攤位傳單把情緒平衡放在效益裡，並寫粉末 85,000 與 100,000 IU/g、油劑 850,000 與 1,000,000 IU/g、CleanShield 粉末 100,000 IU/g。同稿引用的 VITAL-DEP 是一般維生素 D3，每日 2,000 IU、中位 5.3 年，沒有降低 50 歲以上成人的憂鬱風險。那篇不是地衣原料的試驗。"
+    ],
+    "suggestedDosage": "官網與 All4Nutra 讀到的段落都沒有寫每日攝取量。All4Nutra 寫的 IU/g 是原料濃度。",
+    "dosageNote": "IU/g 是供應商傳單上的含量規格，不是每日劑量，也不是平台上限。平台上限是成品裡的維生素 D 總量：標示每日食用量的膠囊或錠狀不得高於 800 IU，其他一般食品不得高於 15 微克。傳單濃度不能直接換成這兩個上限。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "官網與 All4Nutra 這次讀到的段落沒有寫專利號。2026-12-13 沒有另核到一件把權利範圍寫成 Vegadelight 的專利。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "All4Nutra 點名的 VITAL-DEP 測的是一般維生素 D3 與憂鬱，不是這支地衣原料，而且該稿寫主要結果沒有差異。地衣含膽鈣化醇的分析論文這次沒有打開，所以不標證據等級。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://img1.wsimg.com/isteam/ip/69670805-4c0a-4d99-b9c6-68ba41bef8dc/VegaDelightC76a-A04bT01a-Z.png/:/rs=w:1200,h:800",
+      "localPath": "",
+      "caption": "Vegadelight 官網的產品圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cognitive and Mood Ingredients at SupplySide Global 2026: Recap",
+      "url": "https://www.all4nutra.com/news/cognitive-mood-ingredients-7476/",
+      "publisher": "All4Nutra",
+      "channel": "industry_report",
+      "accessed": "2026-12-13",
+      "whatItContributes": "2026-11-05 展後稿寫地衣來源、IU/g 規格，以及一般維生素 D3 的 VITAL-DEP 沒有降低憂鬱風險。"
+    },
+    {
+      "title": "Vegadelight",
+      "url": "https://www.vegadelight.com/",
+      "publisher": "Nutraland USA",
+      "channel": "supplier_site",
+      "accessed": "2026-12-13",
+      "whatItContributes": "Cladonia rangiferina、直接抽出膽鈣化醇、CleanShield，以及 Irvine 地址。"
+    },
+    {
+      "title": "良勵生技簡介",
+      "url": "https://www.pharmachief.com.tw/",
+      "publisher": "良勵生技",
+      "channel": "other",
+      "accessed": "2026-12-13",
+      "whatItContributes": "Nutraland 舊稿指向的台灣網站，首頁沒有寫 Vegadelight。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-13",
+    "notes": "從 All4Nutra 對 SupplySide Global 2026 的認知與情緒原料整理進入 Vegadelight 官網。同稿的 Biowell 關係只寫到 Somato。冰島地衣沒有放進這張卡。"
+  }
+}

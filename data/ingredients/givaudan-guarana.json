@@ -1,0 +1,145 @@
+{
+  "id": "givaudan-guarana",
+  "example": false,
+  "names": {
+    "commonZh": "瓜拿納種子",
+    "commonEn": "guarana seed",
+    "trade": "無獨立商品名。Fi Europe 2026 的 Givaudan 頁把 Guarana 列在 wellness botanicals。同集團的 RitualEssenz Brazilian Guarana 是保養品線，不是這張卡。",
+    "scientific": "Paullinia cupana。平台寫 Paullinia cupana H.B.& K.，部位種子。保健營養頁寫巴西亞馬遜的攀緣植物，種子用來取咖啡因。不是咖啡，也不是已收錄的可可。"
+  },
+  "supply": {
+    "supplierName": "Givaudan",
+    "supplierCountry": "保健營養頁寫種子來自巴西，產區包括亞馬遜與巴伊亞，並寫可追溯到農場。公司登記國這次打開的頁沒有印。",
+    "relationship": "unknown",
+    "taiwanPartyName": "恒宜貿易股份有限公司（販售瓜拿納萃取物，產地寫西班牙）；聖馥欣有限公司（販售瓜拿納萃取，頁寫法商。兩頁都沒有寫 Givaudan）",
+    "relationshipNote": "2026-12-13 以 Givaudan、guarana、瓜拿納、瓜拿那、Paullinia，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開產品頁。恒宜的頁寫富含天然咖啡因、應用於膠囊錠片與飲料、產地西班牙，沒有寫 Givaudan，產地也和 Givaudan 的巴西句子不同。聖馥欣的頁寫 GUARANA PE 7% NOC WS 與 GUARANA PE 22% CAFFEINE WS，並寫法商生產製造，沒有寫 Givaudan 或 Naturex。22% 只留在聖馥欣頁，不升格成 Givaudan 的規格。Givaudan 的瓜拿納頁與 Fi Europe 頁沒有點名台灣公司。發布前再以「Givaudan 瓜拿納 台灣」複查，仍沒有把原廠與台灣代理寫在同一產品頁。查核日 2026-12-13。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "瓜拿納、瓜拿那、Paullinia 命中同一筆，部位種子，不是未確認分類。每日最高攝食量 2.4 公克。沒有寫咖啡因百分比。Givaudan 與 RitualEssenz 是 0 筆。添加物是 0 筆。2.4 公克是種子這一筆的上限，不是萃取物的換算。",
+    "lookupDate": "2026-12-13",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "瓜拿納",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "瓜拿那；瓜拿納",
+        "restrictionNote": "種子。每日最高攝食量為 2.4 g。",
+        "unconfirmedSafety": false,
+        "note": "項次 331，id 16977。學名 Paullinia cupana H.B.& K.。外文名 Guarana。瓜拿那、Paullinia 命中同一筆。Givaudan 是 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "RitualEssenz",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "保養品線的商品名沒有另列。這張卡也不是那條線。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "瓜拿納",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "guarana、Paullinia 在添加物是 0 筆。咖啡因若以添加物使用是另一個查詢，這次沒有把種子列名改成咖啡因添加物。"
+      },
+      {
+        "tab": "history",
+        "keyword": "瓜拿納",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 至 2026-12-12 06:14 的更新歷程沒有瓜拿納或 Paullinia。快照原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-13 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手 data.json。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Givaudan 保健營養頁：種子的咖啡因可高到烘焙咖啡豆的兩倍，並寫可追溯到巴西農場。頁上另寫有文獻談到注意力速度、警覺與情緒。那些論文這次沒有打開，所以不把結果寫進來。",
+      "NutraIngredients 2026-11-17 的 Fi Europe 預告：Givaudan 攤位的植物組合包含瓜拿納，句子寫能量、情緒、專注、腸道與免疫。沒有寫咖啡因百分比或每日克數。"
+    ],
+    "suggestedDosage": "保健營養頁與 Fi Europe 預告都沒有寫每日克數。",
+    "dosageNote": "平台每日最高攝食量 2.4 公克指的是種子這一筆，不是萃取物的換算，也不是咖啡因毫克。聖馥欣頁的 22% 咖啡因是該頁自己的規格，頁上沒有寫 Givaudan。Givaudan 這次打開的頁只寫到約為咖啡豆的兩倍，沒有寫百分比。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "保健營養頁與展會預告都沒有寫專利號。2026-12-13 沒有另核到一件把權利範圍寫成 Givaudan 這支食品用瓜拿納的專利。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "產品頁說有文獻談到注意力與情緒，這次沒有打開。不把頁上的文獻句子標成已讀的臨床結果。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://cdn.prod.website-files.com/650c62b48f3a81f4bf41b59f/697b78a96613e39a54546f73_Guarana.png",
+      "localPath": "",
+      "caption": "Givaudan 保健營養頁的瓜拿納圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "What are nutraceutical suppliers showcasing at FiE 2026?",
+      "url": "https://www.nutraingredients.com/Article/2026/11/17/supplement-industry-must-sees-at-fi-europe-2026/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-12-13",
+      "whatItContributes": "Fi Europe 2026 預告 Givaudan 攤位包含瓜拿納，並寫能量、情緒與專注。"
+    },
+    {
+      "title": "Discover our natural food & beverage solutions",
+      "url": "https://www.givaudan.com/media/events/2026/fie",
+      "publisher": "Givaudan",
+      "channel": "exhibition",
+      "accessed": "2026-12-13",
+      "whatItContributes": "Fi Europe 活動頁把 Guarana 列在 wellness botanicals。"
+    },
+    {
+      "title": "Guarana",
+      "url": "https://healthnutritionhub.givaudan.com/ingredients/guarana",
+      "publisher": "Givaudan Health & Nutrition",
+      "channel": "supplier_site",
+      "accessed": "2026-12-13",
+      "whatItContributes": "巴西種子、咖啡因約可到烘焙咖啡豆的兩倍，以及可追溯到農場。"
+    },
+    {
+      "title": "瓜拿納萃取物",
+      "url": "https://hengyi-bio.com/tw/products_d.php?pd=1027",
+      "publisher": "恒宜貿易股份有限公司",
+      "channel": "other",
+      "accessed": "2026-12-13",
+      "whatItContributes": "台灣頁販售瓜拿納萃取物，產地寫西班牙。沒有寫 Givaudan。"
+    },
+    {
+      "title": "Guarana 瓜拿納",
+      "url": "https://www.sfstaiwan.com/product-detail-2761087.html",
+      "publisher": "聖馥欣有限公司",
+      "channel": "other",
+      "accessed": "2026-12-13",
+      "whatItContributes": "台灣頁寫法商製造，以及 7% 與 22% 咖啡因兩種規格。沒有寫 Givaudan。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-13",
+    "notes": "從 NutraIngredients 的 Fi Europe 2026 預告進入 Givaudan 活動頁與保健營養的瓜拿納頁。RitualEssenz 是保養品線。恒宜寫西班牙，聖馥欣寫法商與 22%，都沒有寫 Givaudan。"
+  }
+}

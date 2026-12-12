@@ -6,6 +6,711 @@
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-13",
+      "example": false,
+      "notes": "正式五筆。主管道：GS4 PLUS 為新聞；AMPAK 洋車前子殼、Givaudan 瓜拿納為展覽；Vegadelight、Purallis 為產業報導。未收未確認安全性項目：Novaberin 的印度小檗（Berberis aristata）、Fenavari 與 SRI-81 的總序天冬（Asparagus racemosus）、Sleeproot 的纈草（Valeriana officinalis）、TestFactor 的絨毛戴星草（Sphaeranthus indicus）、VeriPalmetto 的鋸棕櫚、NūGensia 的嗜粘蛋白阿克曼菌、富含生育三烯酚之棕櫚油萃取物（Elaeis guineensis，id 16416）、冰島地衣（Cetraria islandica，id 16105；不是 Vegadelight 的 Cladonia rangiferina）、秋葵花（id 16397；Digexin 的果實有列名，但複方含已收錄的南非醉茄）、葡萄糖胺硫酸鹽（id 16030，公告不以食品管理）。GS4 PLUS 不是綠茵目錄上沒寫品牌的武靴葉萃取粉。晶華自述 Sabinsa 獨家總代理，頁面沒有點名 GS4 PLUS。和司特的洋車前子殼頁沒有寫 AMPAK。聖馥欣的 22% 咖啡因規格沒有寫 Givaudan。恒宜寫西班牙，Givaudan 頁寫巴西。Biowell 的新聞稿是 Somato，不是 Vegadelight。Purallis 的台灣綠藻公司頁這次打不開，不把檢索裡的停產句寫成已核對。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2026-04-27 的韓國禁令報導進入 Sabinsa 的 GS4 PLUS 頁。新聞講的是學名，不是這個商品名。同則報導的假馬齒莧沒有放進這張卡。綠茵目錄的武靴葉萃取粉沒有寫原廠。",
+            "scoutDate": "2026-12-13"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Sabinsa 產品頁：葉子萃取，標準化武靴藤酸，有 25% 與 75% 兩檔，並寫支持健康血糖。建議量寫 75 mg、一天兩次。頁上的人體研究寫的是複方 GlycaCare II，裡面還有肉桂、紫檀、苦瓜、Salacia、Eugenia 與胡椒，不是 GS4 PLUS 單方。那篇論文這次沒有打開。",
+              "NutraIngredients 2026-04-27：韓國食品醫藥品安全處重申保健食品進口禁令包含 Gymnema sylvestre，並寫這個成分可能造成藥物性肝炎，與胰島素一起用可能低血糖。這是韓國主管機關的句子，不是台灣平台上的警語。"
+            ],
+            "dosageNote": "75 mg 兩次是供應商頁的建議，不是平台上的數字。平台武靴藤這一筆的備註是空白。韓國禁令沒有寫成台灣的毫克上限。",
+            "suggestedDosage": "Sabinsa 頁寫 75 mg，一天兩次。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "gs4-plus",
+          "images": [
+            {
+              "caption": "Sabinsa GS4 PLUS 產品頁橫幅。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://sabinsa.com/wp-content/uploads/2026/03/gs4-banner.webp"
+            }
+          ],
+          "literature": {
+            "note": "供應商頁把人體資料寫成複方 GlycaCare II。這次沒有打開那篇論文，所以不把複方的血糖句子寫成 GS4 PLUS 單方的臨床結果，也不標證據等級。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "Gymnema sylvestre leaf extract",
+            "commonZh": "武靴藤葉萃取",
+            "scientific": "Gymnema sylvestre R.Br.。Sabinsa 寫葉子。平台部位也是葉。不是同屬的其他植物。韓國 2026 年 4 月的進口禁令針對的是這個學名，不是另一個商品名。",
+            "trade": "GS4 PLUS（Sabinsa 的商品名。和聚頁寫 GS4 Plus。原廠寫 25% 與 75% 兩檔武靴藤酸）"
+          },
+          "patent": {
+            "note": "Sabinsa 產品頁沒有寫專利號。和聚產品頁的專利欄寫「無」。2026-12-13 沒有另核到一件把權利範圍寫成 GS4 PLUS 的專利。台灣商標註冊第 02421719 號的權利人是 SABINSA CORPORATION USA，那是商標，不是專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-13",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "South Korea’s MFDS reiterates ban on Gymnema sylvestre, Bacopa in supplements",
+              "url": "https://www.nutraingredients.com/Article/2026/04/27/mfds-reiterates-ban-on-gymnema-sylvestre-bacopa-in-health-supplements/",
+              "whatItContributes": "2026-04-27 報導韓國把 Gymnema sylvestre 列在保健食品進口禁令，並寫肝炎與併用胰島素的低血糖。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "supplier_site",
+              "publisher": "Sabinsa",
+              "title": "GS 4 PLUS",
+              "url": "https://sabinsa.com/brand/gs4-plus",
+              "whatItContributes": "葉萃取、25% 與 75% 兩檔、75 mg 一天兩次，以及人體資料是複方 GlycaCare II。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "other",
+              "publisher": "和聚",
+              "title": "Sabinsa｜GS4 Plus 武靴葉萃取",
+              "url": "https://www.hg-bio.com.tw/products/gs4plus/",
+              "whatItContributes": "台灣頁販售這一支，廠牌寫 Sabinsa、規格 25%、產地印度、專利欄寫無。沒有寫代理。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "other",
+              "publisher": "晶華股份有限公司",
+              "title": "Sabinsa保健原料-晶華獨家總代理",
+              "url": "https://79964160.tw66.com.tw/web/NMD?postId=229441",
+              "whatItContributes": "該公司自述是 Sabinsa 保健原料的獨家總代理。內文沒有點名 GS4 PLUS。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-13 以 GS4、GS4 PLUS、武靴藤、武靴葉、Gymnema、gurmar，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開頁面。和聚產品頁寫廠牌 Sabinsa、規格 Gymnemic acids 25%、產地印度、專利欄寫無，沒有寫總代理或獨家。晶華股份有限公司的頁面標題自述「Sabinsa保健原料-晶華獨家總代理」，內文沒有出現 GS4 或武靴藤，所以不把獨家升格到這一支，也不是原廠頁證實。綠茵生技把「武靴葉萃取粉」放在代理進口原料目錄，產品頁沒有寫 Sabinsa 或 GS4 PLUS。Sabinsa 的 GS4 PLUS 頁沒有點名台灣公司。查核日 2026-12-13。",
+            "supplierCountry": "產品頁的聯絡地址在美國紐澤西 East Windsor。和聚產品頁把產地寫成印度。兩處都留下。",
+            "supplierName": "Sabinsa",
+            "taiwanPartyName": "和聚（hg-bio.com.tw 販售這一支）；晶華股份有限公司（該公司自述，頁面沒有點名 GS4 PLUS）；綠茵生技（目錄有武靴葉萃取粉，沒有寫 Sabinsa）"
+          },
+          "tfda": {
+            "evidenceNotes": "武靴藤、Gymnema 命中同一筆，部位葉，不是未確認分類。備註空白，沒有寫每日毫克上限。GS4、GS4 PLUS 是 0 筆。添加物是 0 筆。韓國 2026 年 4 月的進口禁令不是這一筆的警語。",
+            "lookupDate": "2026-12-13",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-13 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手 data.json。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "武靴藤",
+                "matchedName": "武靴藤",
+                "note": "項次 71，id 16721。學名 Gymnema sylvestre R.Br.。外文名 Gymnema。大分類是可供食品使用之原料，次分類是茶包、膳食調理包或萃取後作為原料。",
+                "restrictionNote": "葉。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "GS4 PLUS",
+                "matchedName": "",
+                "note": "商品名沒有另列。對上的是植物列名。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "武靴藤",
+                "matchedName": "",
+                "note": "Gymnema、GS4 在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "武靴藤",
+                "matchedName": "",
+                "note": "助手資料檔的更新歷程從 2026-11-01 06:50 到 2026-12-12 06:14，共 42 筆，沒有武靴藤或 Gymnema。原料 1709 筆、添加物 804 筆。fetched 2026-12-12 06:01，詳細頁時間戳 2026-12-12 06:14。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 的 AMPAK 洋車前子廣告進入公司部落格。和司特賣的是同名殼，頁上沒有原廠名。",
+            "scoutDate": "2026-12-13"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "AMPAK 部落格：殼粉有 85%、95%、98%、99% 純度，以及 Whole 95%，用途寫膠囊、即溶飲料粉與膨體應用。需求句子寫便秘支持、膽固醇與血糖管理、腸道與無麩質烘焙。這些是公司對市場的描述，頁上沒有附試驗。",
+              "SupplySide Global 的 AMPAK 廣告：把洋車前子寫成腸道、消化、膽固醇、血糖與體重管理的纖維，並寫可用於飲料、奶昔、無麩質粉與麵包。同樣沒有寫每日克數或試驗編號。"
+            ],
+            "dosageNote": "平台的每日食用限量是 10.2 公克，並要求足量水與過敏警語。這不是供應商建議量。和司特頁寫遇水約可膨脹 50 倍，那是該公司的句子，AMPAK 這次打開的頁沒有寫 50 倍。",
+            "suggestedDosage": "AMPAK 部落格與展會廣告都沒有寫每日克數。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "ampak-psyllium",
+          "images": [
+            {
+              "caption": "AMPAK 洋車前子殼部落格的頁首圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://static.wixstatic.com/media/2727c1_5b066bb24acf4f95b832c8ea0df24d35~mv2.jpg"
+            }
+          ],
+          "literature": {
+            "note": "公司頁把膽固醇、血糖與腸道寫成市場用途，沒有點名一篇論文。這次沒有另開試驗全文，所以不標證據等級。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "psyllium seed husk",
+            "commonZh": "洋車前子殼",
+            "scientific": "Plantago ovata。AMPAK 2026-05 的說明把殼寫成這個種的種子外殼。平台同一筆還列 Plantago asiatica L.、Plantago depressa Willd. 與 Plantago psyllium。不是車前草的其他部位。",
+            "trade": "無獨立商品名。AMPAK 以洋車前子殼粉供應。部落格寫粉末純度 85%、95%、98%、99%，另有 Whole 95%。"
+          },
+          "patent": {
+            "note": "部落格與展會廣告都沒有寫專利號。2026-12-13 沒有另核到一件把權利範圍寫成 AMPAK 這支殼粉的專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-13",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global / Informa",
+              "title": "The Power of Psyllium",
+              "url": "https://eu-assets.contentstack.com/v3/assets/blt2183a7e3152cc969/blt6f303302882de02f/6ac4e9defddff75f41393598/INS26_SSW26_Whats_Hot_Final_3888300.pdf",
+              "whatItContributes": "展會廣告寫 Booth 5141，以及腸道、膽固醇、血糖、體重與無麩質烘焙的用途句子。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "supplier_site",
+              "publisher": "AMPAK Company",
+              "title": "Nutraceuticals: Psyllium Husk - Fiber That Actually Performs",
+              "url": "https://www.ampakcompany.com/post/psyllium-husk",
+              "whatItContributes": "印度古吉拉特來源、1978 年起的供應、美國專線加工，以及 85% 到 99% 與 Whole 95% 的純度。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "other",
+              "publisher": "和司特",
+              "title": "洋車前子殼/粉",
+              "url": "https://healthtake.com.tw/catalog/weight-mgmt/psyllium-seed-husk/",
+              "whatItContributes": "台灣頁販售洋車前子殼與殼粉，並轉述 10.2 克與警語。沒有寫 AMPAK。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-13 以 AMPAK、psyllium、洋車前子、車前子殼、Plantago ovata，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。和司特的產品頁寫洋車前子殼／粉，並轉述每日 10.2 克與足量水、過敏警語，沒有出現 AMPAK。這是販售同名殼，不是原廠經銷名單。AMPAK 部落格與 SupplySide 廣告也沒有點名台灣公司。發布前再以「AMPAK 台灣」「psyllium 總代理 台灣」複查，沒有打開到把 AMPAK 與台灣代理寫在同一產品頁。查核日 2026-12-13。",
+            "supplierCountry": "部落格地址在美國紐約州 Larchmont。殼的來源寫印度古吉拉特，並寫美國只做洋車前子的加工。",
+            "supplierName": "AMPAK Company",
+            "taiwanPartyName": "和司特（healthtake.com.tw 販售洋車前子殼／粉；頁面沒有寫 AMPAK）"
+          },
+          "tfda": {
+            "evidenceNotes": "車前子、psyllium、Plantago ovata 命中同一筆，部位種子殼，不是未確認分類。每日食用限量 10.2 公克，並要標「請配合足量水一起食用，對車前子過敏者請勿食用」。AMPAK 這個名字是 0 筆。添加物是 0 筆。",
+            "lookupDate": "2026-12-13",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-13 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手 data.json。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "車前子",
+                "matchedName": "(洋)車前子殼",
+                "note": "項次 339，id 16985。外文名 Psyllium seed husk。psyllium、Plantago ovata 命中同一筆。AMPAK 是 0 筆。",
+                "restrictionNote": "種子殼。每日食用限量 10.2 公克。使用此原料的食品應標示「請配合足量水一起食用，對車前子過敏者請勿食用」。依據 113 年 1 月 4 日衛授食字第 1121302837 號。學名含 Plantago ovata。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "AMPAK",
+                "matchedName": "",
+                "note": "公司名沒有另列。對上的是植物列名。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "車前子",
+                "matchedName": "",
+                "note": "psyllium、Plantago 在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "車前子",
+                "matchedName": "",
+                "note": "2026-11-01 至 2026-12-12 06:14 的更新歷程沒有車前子或 psyllium。當日快照原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 NutraIngredients 的 Fi Europe 2026 預告進入 Givaudan 活動頁與保健營養的瓜拿納頁。RitualEssenz 是保養品線。恒宜寫西班牙，聖馥欣寫法商與 22%，都沒有寫 Givaudan。",
+            "scoutDate": "2026-12-13"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Givaudan 保健營養頁：種子的咖啡因可高到烘焙咖啡豆的兩倍，並寫可追溯到巴西農場。頁上另寫有文獻談到注意力速度、警覺與情緒。那些論文這次沒有打開，所以不把結果寫進來。",
+              "NutraIngredients 2026-11-17 的 Fi Europe 預告：Givaudan 攤位的植物組合包含瓜拿納，句子寫能量、情緒、專注、腸道與免疫。沒有寫咖啡因百分比或每日克數。"
+            ],
+            "dosageNote": "平台每日最高攝食量 2.4 公克指的是種子這一筆，不是萃取物的換算，也不是咖啡因毫克。聖馥欣頁的 22% 咖啡因是該頁自己的規格，頁上沒有寫 Givaudan。Givaudan 這次打開的頁只寫到約為咖啡豆的兩倍，沒有寫百分比。",
+            "suggestedDosage": "保健營養頁與 Fi Europe 預告都沒有寫每日克數。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "givaudan-guarana",
+          "images": [
+            {
+              "caption": "Givaudan 保健營養頁的瓜拿納圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://cdn.prod.website-files.com/650c62b48f3a81f4bf41b59f/697b78a96613e39a54546f73_Guarana.png"
+            }
+          ],
+          "literature": {
+            "note": "產品頁說有文獻談到注意力與情緒，這次沒有打開。不把頁上的文獻句子標成已讀的臨床結果。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "guarana seed",
+            "commonZh": "瓜拿納種子",
+            "scientific": "Paullinia cupana。平台寫 Paullinia cupana H.B.& K.，部位種子。保健營養頁寫巴西亞馬遜的攀緣植物，種子用來取咖啡因。不是咖啡，也不是已收錄的可可。",
+            "trade": "無獨立商品名。Fi Europe 2026 的 Givaudan 頁把 Guarana 列在 wellness botanicals。同集團的 RitualEssenz Brazilian Guarana 是保養品線，不是這張卡。"
+          },
+          "patent": {
+            "note": "保健營養頁與展會預告都沒有寫專利號。2026-12-13 沒有另核到一件把權利範圍寫成 Givaudan 這支食品用瓜拿納的專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-13",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "What are nutraceutical suppliers showcasing at FiE 2026?",
+              "url": "https://www.nutraingredients.com/Article/2026/11/17/supplement-industry-must-sees-at-fi-europe-2026/",
+              "whatItContributes": "Fi Europe 2026 預告 Givaudan 攤位包含瓜拿納，並寫能量、情緒與專注。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "exhibition",
+              "publisher": "Givaudan",
+              "title": "Discover our natural food & beverage solutions",
+              "url": "https://www.givaudan.com/media/events/2026/fie",
+              "whatItContributes": "Fi Europe 活動頁把 Guarana 列在 wellness botanicals。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "supplier_site",
+              "publisher": "Givaudan Health & Nutrition",
+              "title": "Guarana",
+              "url": "https://healthnutritionhub.givaudan.com/ingredients/guarana",
+              "whatItContributes": "巴西種子、咖啡因約可到烘焙咖啡豆的兩倍，以及可追溯到農場。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "other",
+              "publisher": "恒宜貿易股份有限公司",
+              "title": "瓜拿納萃取物",
+              "url": "https://hengyi-bio.com/tw/products_d.php?pd=1027",
+              "whatItContributes": "台灣頁販售瓜拿納萃取物，產地寫西班牙。沒有寫 Givaudan。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "other",
+              "publisher": "聖馥欣有限公司",
+              "title": "Guarana 瓜拿納",
+              "url": "https://www.sfstaiwan.com/product-detail-2761087.html",
+              "whatItContributes": "台灣頁寫法商製造，以及 7% 與 22% 咖啡因兩種規格。沒有寫 Givaudan。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-13 以 Givaudan、guarana、瓜拿納、瓜拿那、Paullinia，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開產品頁。恒宜的頁寫富含天然咖啡因、應用於膠囊錠片與飲料、產地西班牙，沒有寫 Givaudan，產地也和 Givaudan 的巴西句子不同。聖馥欣的頁寫 GUARANA PE 7% NOC WS 與 GUARANA PE 22% CAFFEINE WS，並寫法商生產製造，沒有寫 Givaudan 或 Naturex。22% 只留在聖馥欣頁，不升格成 Givaudan 的規格。Givaudan 的瓜拿納頁與 Fi Europe 頁沒有點名台灣公司。發布前再以「Givaudan 瓜拿納 台灣」複查，仍沒有把原廠與台灣代理寫在同一產品頁。查核日 2026-12-13。",
+            "supplierCountry": "保健營養頁寫種子來自巴西，產區包括亞馬遜與巴伊亞，並寫可追溯到農場。公司登記國這次打開的頁沒有印。",
+            "supplierName": "Givaudan",
+            "taiwanPartyName": "恒宜貿易股份有限公司（販售瓜拿納萃取物，產地寫西班牙）；聖馥欣有限公司（販售瓜拿納萃取，頁寫法商。兩頁都沒有寫 Givaudan）"
+          },
+          "tfda": {
+            "evidenceNotes": "瓜拿納、瓜拿那、Paullinia 命中同一筆，部位種子，不是未確認分類。每日最高攝食量 2.4 公克。沒有寫咖啡因百分比。Givaudan 與 RitualEssenz 是 0 筆。添加物是 0 筆。2.4 公克是種子這一筆的上限，不是萃取物的換算。",
+            "lookupDate": "2026-12-13",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-13 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手 data.json。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "瓜拿納",
+                "matchedName": "瓜拿那；瓜拿納",
+                "note": "項次 331，id 16977。學名 Paullinia cupana H.B.& K.。外文名 Guarana。瓜拿那、Paullinia 命中同一筆。Givaudan 是 0 筆。",
+                "restrictionNote": "種子。每日最高攝食量為 2.4 g。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "RitualEssenz",
+                "matchedName": "",
+                "note": "保養品線的商品名沒有另列。這張卡也不是那條線。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "瓜拿納",
+                "matchedName": "",
+                "note": "guarana、Paullinia 在添加物是 0 筆。咖啡因若以添加物使用是另一個查詢，這次沒有把種子列名改成咖啡因添加物。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "瓜拿納",
+                "matchedName": "",
+                "note": "2026-11-01 至 2026-12-12 06:14 的更新歷程沒有瓜拿納或 Paullinia。快照原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 All4Nutra 對 SupplySide Global 2026 的認知與情緒原料整理進入 Vegadelight 官網。同稿的 Biowell 關係只寫到 Somato。冰島地衣沒有放進這張卡。",
+            "scoutDate": "2026-12-13"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Vegadelight 官網：從馴鹿地衣抽出膽鈣化醇，並寫地衣裡本來就有維生素 D3，不是只取出前驅物再化學轉換。CleanShield 寫成植物來源的微囊，用來減少多礦物配方對 D3 的影響。頁上沒有寫每日 IU。",
+              "All4Nutra 2026-11-05 的展後稿：攤位傳單把情緒平衡放在效益裡，並寫粉末 85,000 與 100,000 IU/g、油劑 850,000 與 1,000,000 IU/g、CleanShield 粉末 100,000 IU/g。同稿引用的 VITAL-DEP 是一般維生素 D3，每日 2,000 IU、中位 5.3 年，沒有降低 50 歲以上成人的憂鬱風險。那篇不是地衣原料的試驗。"
+            ],
+            "dosageNote": "IU/g 是供應商傳單上的含量規格，不是每日劑量，也不是平台上限。平台上限是成品裡的維生素 D 總量：標示每日食用量的膠囊或錠狀不得高於 800 IU，其他一般食品不得高於 15 微克。傳單濃度不能直接換成這兩個上限。",
+            "suggestedDosage": "官網與 All4Nutra 讀到的段落都沒有寫每日攝取量。All4Nutra 寫的 IU/g 是原料濃度。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "vegadelight",
+          "images": [
+            {
+              "caption": "Vegadelight 官網的產品圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://img1.wsimg.com/isteam/ip/69670805-4c0a-4d99-b9c6-68ba41bef8dc/VegaDelightC76a-A04bT01a-Z.png/:/rs=w:1200,h:800"
+            }
+          ],
+          "literature": {
+            "note": "All4Nutra 點名的 VITAL-DEP 測的是一般維生素 D3 與憂鬱，不是這支地衣原料，而且該稿寫主要結果沒有差異。地衣含膽鈣化醇的分析論文這次沒有打開，所以不標證據等級。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "cholecalciferol from reindeer lichen",
+            "commonZh": "地衣來源維生素 D3（膽鈣化醇）",
+            "scientific": "化合物是膽鈣化醇。來源頁寫野生採集的馴鹿地衣 Cladonia rangiferina。不是未確認分類的冰島地衣 Cetraria islandica。搜「地衣」另會撞到溶菌酶製程裡的地衣芽孢桿菌，那不是這支原料。",
+            "trade": "Vegadelight（Nutraland USA 的商品名。官網亦寫 VegaDelight。CleanShield 是微囊規格）"
+          },
+          "patent": {
+            "note": "官網與 All4Nutra 這次讀到的段落沒有寫專利號。2026-12-13 沒有另核到一件把權利範圍寫成 Vegadelight 的專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-13",
+              "channel": "industry_report",
+              "publisher": "All4Nutra",
+              "title": "Cognitive and Mood Ingredients at SupplySide Global 2026: Recap",
+              "url": "https://www.all4nutra.com/news/cognitive-mood-ingredients-7476/",
+              "whatItContributes": "2026-11-05 展後稿寫地衣來源、IU/g 規格，以及一般維生素 D3 的 VITAL-DEP 沒有降低憂鬱風險。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "supplier_site",
+              "publisher": "Nutraland USA",
+              "title": "Vegadelight",
+              "url": "https://www.vegadelight.com/",
+              "whatItContributes": "Cladonia rangiferina、直接抽出膽鈣化醇、CleanShield，以及 Irvine 地址。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "other",
+              "publisher": "良勵生技",
+              "title": "良勵生技簡介",
+              "url": "https://www.pharmachief.com.tw/",
+              "whatItContributes": "Nutraland 舊稿指向的台灣網站，首頁沒有寫 Vegadelight。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-13 以 Vegadelight、VegaDelight、Nutraland、地衣、馴鹿地衣、Cladonia、維生素D3，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。Nutraland 2024-08-19 的新聞稿寫 Biowell NutriScience（稿上網站 pharmachief.com.tw）是 Somato 的台灣獨家經銷，稿文沒有寫 Vegadelight。當天打開的 pharmachief 首頁是良勵生技的代工介紹，沒有出現 Vegadelight 或 Somato。vitamins.com.tw 的一則素食 D3 商品頁在檢索結果裡寫地衣與 VegaDELight，直接開啟該頁得到 403，不能把成品採用寫成已核對。上海原衍的頁面不是台灣公司。原廠頁沒有點名台灣代理。因為有一頁打不開，這支不寫查無。缺的是打得開、且寫明 Vegadelight 原料關係的台灣頁。查核日 2026-12-13。",
+            "supplierCountry": "官網地址在美國加州 Irvine，9267 Research Dr。",
+            "supplierName": "Nutraland USA",
+            "taiwanPartyName": "待確認"
+          },
+          "tfda": {
+            "evidenceNotes": "膽鈣化醇在添加物有一筆，營養添加劑，不是未確認分類。膠囊或錠狀且標每日食用量者，維生素 D 總量不得高於 800 IU（20 微克）。其他一般食品與嬰兒輔助食品，每日食用量或每 300 克不得高於 15 微克。限於補充不足的營養素。原料分頁的膽鈣化醇、Vegadelight、Cladonia 是 0 筆。冰島地衣是另一筆未確認項目。",
+            "lookupDate": "2026-12-13",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-13 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手 data.json。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "膽鈣化醇",
+                "matchedName": "膽鈣化醇（維生素Ｄ3）",
+                "note": "添加物項次 197，id 181。外文名 Cholecalciferol（Vitamin D3）。維生素Ｄ 另有鈣化醇（維生素Ｄ2，項次 196），不是這一筆。",
+                "restrictionNote": "1. 形態屬膠囊狀、錠狀且標示有每日食用限量之食品，在每日食用量中，其維生素Ｄ之總含量不得高於 800 I.U.（20 μg）。2. 其他一般食品及嬰兒（輔助）食品，在每日食用量或每 300 g 食品（未標示每日食用量者）中，其維生素Ｄ之總含量不得高於 15 μg。使用限制：限於補充食品中不足之營養素時使用。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "膽鈣化醇",
+                "matchedName": "",
+                "note": "Vegadelight、Cladonia 在原料是 0 筆。對上的是添加物的化合物列名。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "地衣",
+                "matchedName": "冰島地衣；冰島苔",
+                "note": "冰島地衣 id 16105。Cladonia rangiferina 沒有出現在這兩筆。未確認的是冰島地衣，不是這支馴鹿地衣來源的膽鈣化醇。",
+                "restrictionNote": "冰島地衣學名 Cetraria islandica，未確認分類，未經確認食用安全性前不得供為食品原料使用。另一筆是雞蛋白溶菌酶水解蛋白，因為製程寫地衣芽孢桿菌而命中，不是地衣植物。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "膽鈣化醇",
+                "matchedName": "",
+                "note": "2026-11-01 至 2026-12-12 06:14 的更新歷程沒有膽鈣化醇或地衣。快照原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_additive"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Nutritional Outlook 2026-03-23 的 Purallis 稿進入 Brevel 產品頁、2026 年綠藻綜述與 WO2024154140A1。台灣綠藻工業的關於頁這次打不開，不把檢索裡的停產句寫成已核對。",
+            "scoutDate": "2026-12-13"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Brevel 產品頁：Purallis 是破壁的 Chlorella vulgaris 藻體，以光照發酵生產，並寫批次一致、可調整鐵含量，含蛋白、維生素、礦物質、抗氧化成分與葉綠素。頁上沒有寫蛋白百分比，也沒有寫每日克數。",
+              "Nutritional Outlook 2026-03-23：轉述公司 3 月新聞稿，密閉光照發酵用來避開開放池的重金屬與微生物，並以機械珠磨破壁、不使用化學溶劑或高熱。稿中的「精準益生元」指向 2021 年 Frontiers in Nutrition 的一般綠藻試驗，不是標成 Purallis 的試驗。"
+            ],
+            "dosageNote": "Nutrition & Diabetes 2026 年綜述納入的是其他綠藻試驗，劑量從每日 135 毫克到 15,000 毫克。那不是 Purallis 的建議量，也不是平台上限。平台這一筆沒有寫克數。",
+            "suggestedDosage": "產品頁與 2026 年 3 月的產業稿都沒有寫 Purallis 的每日克數。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "purallis",
+          "images": [
+            {
+              "caption": "Brevel 產品頁圖檔。同頁還有另一支蛋白，這次沒有讀到 alt 指定哪一張是 Purallis。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://brevel.co.il/wp-content/uploads/2026/03/product2.png"
+            }
+          ],
+          "literature": {
+            "note": "臨床等級只對到這篇綜述裡的其他人體試驗，不是 Brevel 這支原料的試驗。公司稿另點 2021 年 Frontiers in Nutrition，這次沒有打開。",
+            "refs": [
+              {
+                "note": "24 項試驗、815 人。劑量每日 135 到 15,000 毫克，物種含 C. vulgaris 與 C. pyrenoidosa，沒有寫 Purallis。體重約少 1.28 公斤、BMI 約少 0.30。多數結果的 GRADE 是非常低，文中寫幾乎所有試驗的偏差風險都高。",
+                "title": "Mardani 等，一般族群的綠藻補充，Nutrition & Diabetes 2026",
+                "url": "https://www.nature.com/articles/s41387-026-00449-3"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "broken-cell Chlorella vulgaris biomass",
+            "commonZh": "破壁綠藻（光照發酵）",
+            "scientific": "Chlorella vulgaris。產品頁寫破壁的藻體，用光照發酵。平台綠藻同一筆還列 Chlorella pyrenoidosa、Chlorella sorokiniana 與 Monodus subterraneus。不是螺旋藻的藻藍蛋白。",
+            "trade": "Purallis（Brevel 的商品名。頁上寫 Purallis）"
+          },
+          "patent": {
+            "note": "公司頁寫光照發酵是專有製程。上列專利的權利範圍是混營培養與產物，不是把 Purallis 這個商標寫進摘要。",
+            "refs": [
+              {
+                "note": "申請人 BREVEL LTD.。摘要是密閉光生物反應器裡的混營食用蛋白產物。美國公開 US20260223885A1 的受讓人同樣是 BREVEL LTD.。這兩份摘要都沒有出現商品名 Purallis。",
+                "title": "WO2024154140A1 Edible mixotrophic-borne proteinic food products and methods thereof",
+                "url": "https://patentscope.wipo.int/search/en/WO2024154140"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-13",
+              "channel": "industry_report",
+              "publisher": "Nutritional Outlook",
+              "title": "Brevel Introduces Fermentation-Derived Chlorella to Address Supply, Purity Challenges",
+              "url": "https://www.nutritionaloutlook.com/view/brevel-introduces-fermentation-derived-chlorella-to-address-supply-purity-challenges",
+              "whatItContributes": "2026-03-23 稿寫 Purallis、密閉光照發酵、珠磨破壁，以及可調整鐵含量。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "supplier_site",
+              "publisher": "Brevel",
+              "title": "Purallis by Brevel",
+              "url": "https://brevel.co.il/products/",
+              "whatItContributes": "破壁 Chlorella vulgaris、光照發酵、蛋白與葉綠素，以及沒有寫每日克數。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "paper",
+              "publisher": "Nutrition & Diabetes",
+              "title": "Beneficial effects of Chlorella species supplementation in the general population",
+              "url": "https://www.nature.com/articles/s41387-026-00449-3",
+              "whatItContributes": "一般綠藻試驗的劑量範圍、體重與 BMI 的合併差，以及 GRADE 非常低。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "patent",
+              "publisher": "WIPO PATENTSCOPE",
+              "title": "WO2024154140A1",
+              "url": "https://patentscope.wipo.int/search/en/WO2024154140",
+              "whatItContributes": "Brevel 的混營光生物反應器產物。摘要沒有商品名。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-13 以 Purallis、Brevel、綠藻、Chlorella vulgaris、光照發酵，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。沒有打開到把 Brevel 或 Purallis 寫成台灣代理的產品頁。台灣綠藻工業的關於頁直接開啟得到 500，首頁連線中斷；檢索結果裡有該公司自述停產的句子，原頁沒打開，不把停產寫成已核對事實，也不把該公司寫成 Brevel 的關係。大醫生技與苦行生化的綠藻粉頁同樣只在檢索結果出現，這次沒有打開。因為製造商官網打不開、成品頁沒核完，這支不寫查無。缺的是打得開的台灣頁，用來確認有沒有人寫明 Purallis。查核日 2026-12-13。",
+            "supplierCountry": "US20260223885A1 的受讓人寫 BREVEL LTD.，地址在以色列 Kiryat Gat。產品頁這次沒有另印登記國。",
+            "supplierName": "Brevel",
+            "taiwanPartyName": "待確認"
+          },
+          "tfda": {
+            "evidenceNotes": "綠藻、Chlorella 命中同一筆，部位藻體，不是未確認分類。學名串還有 Chlorella pyrenoidosa、Chlorella sorokiniana 與 Monodus subterraneus。備註空白，沒有寫每日克數。Purallis、Brevel 是 0 筆。添加物是 0 筆。",
+            "lookupDate": "2026-12-13",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-13 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手 data.json。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "綠藻",
+                "matchedName": "綠藻",
+                "note": "項次 791，id 17658。外文名 Chlorella。學名 Chlorella pyrenoidosa, Chlorella sorokiniana, Chlorella vulgaris, Monodus subterraneus。Chlorella vulgaris 命中同一筆。Purallis 是 0 筆。",
+                "restrictionNote": "藻體。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Purallis",
+                "matchedName": "",
+                "note": "商品名沒有另列。對上的是藻類列名。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "綠藻",
+                "matchedName": "",
+                "note": "Chlorella、Purallis 在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "綠藻",
+                "matchedName": "",
+                "note": "2026-11-01 至 2026-12-12 06:14 的更新歷程沒有綠藻或 Chlorella。快照原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-13 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-12",
       "example": false,
       "notes": "正式五筆。主管道：Protectis 為新聞；CordyFuel 10X、Undersun 靈芝萃取為展覽；ActivAMP、Nexira 猴麵包果肉粉為產業報導。未收未確認安全性項目：EverZen 的玉米幼葉（Zea mays 苞葉與葉，項次 1530）、野梧桐（Mallotus japonicus，項次 1365；12 月 10 日 Naris 產品含這味）、Aspurūs 的總序天冬（Asparagus racemosus，項次 1220）、AKK PROBIO 的嗜粘蛋白阿克曼菌（項次 1586）、白樺茸（Inonotus obliquus，項次 1581；Undersun 攤位與 Food Technology 蘑菇咖啡都有）、硫辛酸純化物（項次 1679）、紫芝 Ganoderma sinense（項次 1580）、人參果實莖籽（Panax ginseng，項次 1397）。Protectis 不是 UREX 的 RC-14。CordyFuel 不是 CordycepsPrime。Undersun 的赤芝不是虎乳靈芝，也不是鹿角靈芝。ActivAMP 的葉子產地，Saanroo 寫中國、崴達寫韓國。Nexira 果肉粉不是 inavea 的果肉加阿拉伯膠，由美生機的果粉頁沒有寫 Nexira。",
@@ -34606,6 +35311,135 @@
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 的 AMPAK 洋車前子廣告進入公司部落格。和司特賣的是同名殼，頁上沒有原廠名。",
+        "scoutDate": "2026-12-13"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "AMPAK 部落格：殼粉有 85%、95%、98%、99% 純度，以及 Whole 95%，用途寫膠囊、即溶飲料粉與膨體應用。需求句子寫便秘支持、膽固醇與血糖管理、腸道與無麩質烘焙。這些是公司對市場的描述，頁上沒有附試驗。",
+          "SupplySide Global 的 AMPAK 廣告：把洋車前子寫成腸道、消化、膽固醇、血糖與體重管理的纖維，並寫可用於飲料、奶昔、無麩質粉與麵包。同樣沒有寫每日克數或試驗編號。"
+        ],
+        "dosageNote": "平台的每日食用限量是 10.2 公克，並要求足量水與過敏警語。這不是供應商建議量。和司特頁寫遇水約可膨脹 50 倍，那是該公司的句子，AMPAK 這次打開的頁沒有寫 50 倍。",
+        "suggestedDosage": "AMPAK 部落格與展會廣告都沒有寫每日克數。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "ampak-psyllium",
+      "images": [
+        {
+          "caption": "AMPAK 洋車前子殼部落格的頁首圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://static.wixstatic.com/media/2727c1_5b066bb24acf4f95b832c8ea0df24d35~mv2.jpg"
+        }
+      ],
+      "literature": {
+        "note": "公司頁把膽固醇、血糖與腸道寫成市場用途，沒有點名一篇論文。這次沒有另開試驗全文，所以不標證據等級。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "psyllium seed husk",
+        "commonZh": "洋車前子殼",
+        "scientific": "Plantago ovata。AMPAK 2026-05 的說明把殼寫成這個種的種子外殼。平台同一筆還列 Plantago asiatica L.、Plantago depressa Willd. 與 Plantago psyllium。不是車前草的其他部位。",
+        "trade": "無獨立商品名。AMPAK 以洋車前子殼粉供應。部落格寫粉末純度 85%、95%、98%、99%，另有 Whole 95%。"
+      },
+      "patent": {
+        "note": "部落格與展會廣告都沒有寫專利號。2026-12-13 沒有另核到一件把權利範圍寫成 AMPAK 這支殼粉的專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-13",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global / Informa",
+          "title": "The Power of Psyllium",
+          "url": "https://eu-assets.contentstack.com/v3/assets/blt2183a7e3152cc969/blt6f303302882de02f/6ac4e9defddff75f41393598/INS26_SSW26_Whats_Hot_Final_3888300.pdf",
+          "whatItContributes": "展會廣告寫 Booth 5141，以及腸道、膽固醇、血糖、體重與無麩質烘焙的用途句子。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "supplier_site",
+          "publisher": "AMPAK Company",
+          "title": "Nutraceuticals: Psyllium Husk - Fiber That Actually Performs",
+          "url": "https://www.ampakcompany.com/post/psyllium-husk",
+          "whatItContributes": "印度古吉拉特來源、1978 年起的供應、美國專線加工，以及 85% 到 99% 與 Whole 95% 的純度。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "other",
+          "publisher": "和司特",
+          "title": "洋車前子殼/粉",
+          "url": "https://healthtake.com.tw/catalog/weight-mgmt/psyllium-seed-husk/",
+          "whatItContributes": "台灣頁販售洋車前子殼與殼粉，並轉述 10.2 克與警語。沒有寫 AMPAK。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-13 以 AMPAK、psyllium、洋車前子、車前子殼、Plantago ovata，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。和司特的產品頁寫洋車前子殼／粉，並轉述每日 10.2 克與足量水、過敏警語，沒有出現 AMPAK。這是販售同名殼，不是原廠經銷名單。AMPAK 部落格與 SupplySide 廣告也沒有點名台灣公司。發布前再以「AMPAK 台灣」「psyllium 總代理 台灣」複查，沒有打開到把 AMPAK 與台灣代理寫在同一產品頁。查核日 2026-12-13。",
+        "supplierCountry": "部落格地址在美國紐約州 Larchmont。殼的來源寫印度古吉拉特，並寫美國只做洋車前子的加工。",
+        "supplierName": "AMPAK Company",
+        "taiwanPartyName": "和司特（healthtake.com.tw 販售洋車前子殼／粉；頁面沒有寫 AMPAK）"
+      },
+      "tfda": {
+        "evidenceNotes": "車前子、psyllium、Plantago ovata 命中同一筆，部位種子殼，不是未確認分類。每日食用限量 10.2 公克，並要標「請配合足量水一起食用，對車前子過敏者請勿食用」。AMPAK 這個名字是 0 筆。添加物是 0 筆。",
+        "lookupDate": "2026-12-13",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-13 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手 data.json。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "車前子",
+            "matchedName": "(洋)車前子殼",
+            "note": "項次 339，id 16985。外文名 Psyllium seed husk。psyllium、Plantago ovata 命中同一筆。AMPAK 是 0 筆。",
+            "restrictionNote": "種子殼。每日食用限量 10.2 公克。使用此原料的食品應標示「請配合足量水一起食用，對車前子過敏者請勿食用」。依據 113 年 1 月 4 日衛授食字第 1121302837 號。學名含 Plantago ovata。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "AMPAK",
+            "matchedName": "",
+            "note": "公司名沒有另列。對上的是植物列名。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "車前子",
+            "matchedName": "",
+            "note": "psyllium、Plantago 在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "車前子",
+            "matchedName": "",
+            "note": "2026-11-01 至 2026-12-12 06:14 的更新歷程沒有車前子或 psyllium。當日快照原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "news",
         "notes": "從 PR Newswire 2026-11-25 的 Fi Europe 新聞進到 PPTI、安琪 FIC 頁與盛美產品頁。啤酒酵母未純化的列名沒有當成蛋白分離物的准許。酵母 β-葡聚醣與發酵物也沒有併進來。",
         "scoutDate": "2026-11-30"
@@ -44084,6 +44918,151 @@
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 NutraIngredients 的 Fi Europe 2026 預告進入 Givaudan 活動頁與保健營養的瓜拿納頁。RitualEssenz 是保養品線。恒宜寫西班牙，聖馥欣寫法商與 22%，都沒有寫 Givaudan。",
+        "scoutDate": "2026-12-13"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Givaudan 保健營養頁：種子的咖啡因可高到烘焙咖啡豆的兩倍，並寫可追溯到巴西農場。頁上另寫有文獻談到注意力速度、警覺與情緒。那些論文這次沒有打開，所以不把結果寫進來。",
+          "NutraIngredients 2026-11-17 的 Fi Europe 預告：Givaudan 攤位的植物組合包含瓜拿納，句子寫能量、情緒、專注、腸道與免疫。沒有寫咖啡因百分比或每日克數。"
+        ],
+        "dosageNote": "平台每日最高攝食量 2.4 公克指的是種子這一筆，不是萃取物的換算，也不是咖啡因毫克。聖馥欣頁的 22% 咖啡因是該頁自己的規格，頁上沒有寫 Givaudan。Givaudan 這次打開的頁只寫到約為咖啡豆的兩倍，沒有寫百分比。",
+        "suggestedDosage": "保健營養頁與 Fi Europe 預告都沒有寫每日克數。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "givaudan-guarana",
+      "images": [
+        {
+          "caption": "Givaudan 保健營養頁的瓜拿納圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://cdn.prod.website-files.com/650c62b48f3a81f4bf41b59f/697b78a96613e39a54546f73_Guarana.png"
+        }
+      ],
+      "literature": {
+        "note": "產品頁說有文獻談到注意力與情緒，這次沒有打開。不把頁上的文獻句子標成已讀的臨床結果。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "guarana seed",
+        "commonZh": "瓜拿納種子",
+        "scientific": "Paullinia cupana。平台寫 Paullinia cupana H.B.& K.，部位種子。保健營養頁寫巴西亞馬遜的攀緣植物，種子用來取咖啡因。不是咖啡，也不是已收錄的可可。",
+        "trade": "無獨立商品名。Fi Europe 2026 的 Givaudan 頁把 Guarana 列在 wellness botanicals。同集團的 RitualEssenz Brazilian Guarana 是保養品線，不是這張卡。"
+      },
+      "patent": {
+        "note": "保健營養頁與展會預告都沒有寫專利號。2026-12-13 沒有另核到一件把權利範圍寫成 Givaudan 這支食品用瓜拿納的專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-13",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "What are nutraceutical suppliers showcasing at FiE 2026?",
+          "url": "https://www.nutraingredients.com/Article/2026/11/17/supplement-industry-must-sees-at-fi-europe-2026/",
+          "whatItContributes": "Fi Europe 2026 預告 Givaudan 攤位包含瓜拿納，並寫能量、情緒與專注。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "exhibition",
+          "publisher": "Givaudan",
+          "title": "Discover our natural food & beverage solutions",
+          "url": "https://www.givaudan.com/media/events/2026/fie",
+          "whatItContributes": "Fi Europe 活動頁把 Guarana 列在 wellness botanicals。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "supplier_site",
+          "publisher": "Givaudan Health & Nutrition",
+          "title": "Guarana",
+          "url": "https://healthnutritionhub.givaudan.com/ingredients/guarana",
+          "whatItContributes": "巴西種子、咖啡因約可到烘焙咖啡豆的兩倍，以及可追溯到農場。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "other",
+          "publisher": "恒宜貿易股份有限公司",
+          "title": "瓜拿納萃取物",
+          "url": "https://hengyi-bio.com/tw/products_d.php?pd=1027",
+          "whatItContributes": "台灣頁販售瓜拿納萃取物，產地寫西班牙。沒有寫 Givaudan。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "other",
+          "publisher": "聖馥欣有限公司",
+          "title": "Guarana 瓜拿納",
+          "url": "https://www.sfstaiwan.com/product-detail-2761087.html",
+          "whatItContributes": "台灣頁寫法商製造，以及 7% 與 22% 咖啡因兩種規格。沒有寫 Givaudan。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-13 以 Givaudan、guarana、瓜拿納、瓜拿那、Paullinia，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開產品頁。恒宜的頁寫富含天然咖啡因、應用於膠囊錠片與飲料、產地西班牙，沒有寫 Givaudan，產地也和 Givaudan 的巴西句子不同。聖馥欣的頁寫 GUARANA PE 7% NOC WS 與 GUARANA PE 22% CAFFEINE WS，並寫法商生產製造，沒有寫 Givaudan 或 Naturex。22% 只留在聖馥欣頁，不升格成 Givaudan 的規格。Givaudan 的瓜拿納頁與 Fi Europe 頁沒有點名台灣公司。發布前再以「Givaudan 瓜拿納 台灣」複查，仍沒有把原廠與台灣代理寫在同一產品頁。查核日 2026-12-13。",
+        "supplierCountry": "保健營養頁寫種子來自巴西，產區包括亞馬遜與巴伊亞，並寫可追溯到農場。公司登記國這次打開的頁沒有印。",
+        "supplierName": "Givaudan",
+        "taiwanPartyName": "恒宜貿易股份有限公司（販售瓜拿納萃取物，產地寫西班牙）；聖馥欣有限公司（販售瓜拿納萃取，頁寫法商。兩頁都沒有寫 Givaudan）"
+      },
+      "tfda": {
+        "evidenceNotes": "瓜拿納、瓜拿那、Paullinia 命中同一筆，部位種子，不是未確認分類。每日最高攝食量 2.4 公克。沒有寫咖啡因百分比。Givaudan 與 RitualEssenz 是 0 筆。添加物是 0 筆。2.4 公克是種子這一筆的上限，不是萃取物的換算。",
+        "lookupDate": "2026-12-13",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-13 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手 data.json。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "瓜拿納",
+            "matchedName": "瓜拿那；瓜拿納",
+            "note": "項次 331，id 16977。學名 Paullinia cupana H.B.& K.。外文名 Guarana。瓜拿那、Paullinia 命中同一筆。Givaudan 是 0 筆。",
+            "restrictionNote": "種子。每日最高攝食量為 2.4 g。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "RitualEssenz",
+            "matchedName": "",
+            "note": "保養品線的商品名沒有另列。這張卡也不是那條線。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "瓜拿納",
+            "matchedName": "",
+            "note": "guarana、Paullinia 在添加物是 0 筆。咖啡因若以添加物使用是另一個查詢，這次沒有把種子列名改成咖啡因添加物。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "瓜拿納",
+            "matchedName": "",
+            "note": "2026-11-01 至 2026-12-12 06:14 的更新歷程沒有瓜拿納或 Paullinia。快照原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "industry_report",
         "notes": "從 Nutraceuticals World 2026-10-22 認知類產業報導的猴頭菇成長數據進入，追到 NutraIngredients 2026-06-04 ErinaPrime 新聞，確認原料為台灣葡萄王 GK Heripene，再對 SNQ 頁與 PubMed。台灣關聯以「GK Heripene／ErinaPrime／猴頭菇菌絲體／Hericium erinaceus mycelium／葡萄王」搭配台灣、代理、經銷交叉搜尋，供應商本身在台灣。TFDA 對猴頭菇菌絲體。",
         "scoutDate": "2026-11-11"
@@ -44818,6 +45797,143 @@
           }
         ],
         "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2026-04-27 的韓國禁令報導進入 Sabinsa 的 GS4 PLUS 頁。新聞講的是學名，不是這個商品名。同則報導的假馬齒莧沒有放進這張卡。綠茵目錄的武靴葉萃取粉沒有寫原廠。",
+        "scoutDate": "2026-12-13"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Sabinsa 產品頁：葉子萃取，標準化武靴藤酸，有 25% 與 75% 兩檔，並寫支持健康血糖。建議量寫 75 mg、一天兩次。頁上的人體研究寫的是複方 GlycaCare II，裡面還有肉桂、紫檀、苦瓜、Salacia、Eugenia 與胡椒，不是 GS4 PLUS 單方。那篇論文這次沒有打開。",
+          "NutraIngredients 2026-04-27：韓國食品醫藥品安全處重申保健食品進口禁令包含 Gymnema sylvestre，並寫這個成分可能造成藥物性肝炎，與胰島素一起用可能低血糖。這是韓國主管機關的句子，不是台灣平台上的警語。"
+        ],
+        "dosageNote": "75 mg 兩次是供應商頁的建議，不是平台上的數字。平台武靴藤這一筆的備註是空白。韓國禁令沒有寫成台灣的毫克上限。",
+        "suggestedDosage": "Sabinsa 頁寫 75 mg，一天兩次。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "gs4-plus",
+      "images": [
+        {
+          "caption": "Sabinsa GS4 PLUS 產品頁橫幅。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://sabinsa.com/wp-content/uploads/2026/03/gs4-banner.webp"
+        }
+      ],
+      "literature": {
+        "note": "供應商頁把人體資料寫成複方 GlycaCare II。這次沒有打開那篇論文，所以不把複方的血糖句子寫成 GS4 PLUS 單方的臨床結果，也不標證據等級。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "Gymnema sylvestre leaf extract",
+        "commonZh": "武靴藤葉萃取",
+        "scientific": "Gymnema sylvestre R.Br.。Sabinsa 寫葉子。平台部位也是葉。不是同屬的其他植物。韓國 2026 年 4 月的進口禁令針對的是這個學名，不是另一個商品名。",
+        "trade": "GS4 PLUS（Sabinsa 的商品名。和聚頁寫 GS4 Plus。原廠寫 25% 與 75% 兩檔武靴藤酸）"
+      },
+      "patent": {
+        "note": "Sabinsa 產品頁沒有寫專利號。和聚產品頁的專利欄寫「無」。2026-12-13 沒有另核到一件把權利範圍寫成 GS4 PLUS 的專利。台灣商標註冊第 02421719 號的權利人是 SABINSA CORPORATION USA，那是商標，不是專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-13",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "South Korea’s MFDS reiterates ban on Gymnema sylvestre, Bacopa in supplements",
+          "url": "https://www.nutraingredients.com/Article/2026/04/27/mfds-reiterates-ban-on-gymnema-sylvestre-bacopa-in-health-supplements/",
+          "whatItContributes": "2026-04-27 報導韓國把 Gymnema sylvestre 列在保健食品進口禁令，並寫肝炎與併用胰島素的低血糖。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "supplier_site",
+          "publisher": "Sabinsa",
+          "title": "GS 4 PLUS",
+          "url": "https://sabinsa.com/brand/gs4-plus",
+          "whatItContributes": "葉萃取、25% 與 75% 兩檔、75 mg 一天兩次，以及人體資料是複方 GlycaCare II。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "other",
+          "publisher": "和聚",
+          "title": "Sabinsa｜GS4 Plus 武靴葉萃取",
+          "url": "https://www.hg-bio.com.tw/products/gs4plus/",
+          "whatItContributes": "台灣頁販售這一支，廠牌寫 Sabinsa、規格 25%、產地印度、專利欄寫無。沒有寫代理。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "other",
+          "publisher": "晶華股份有限公司",
+          "title": "Sabinsa保健原料-晶華獨家總代理",
+          "url": "https://79964160.tw66.com.tw/web/NMD?postId=229441",
+          "whatItContributes": "該公司自述是 Sabinsa 保健原料的獨家總代理。內文沒有點名 GS4 PLUS。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-13 以 GS4、GS4 PLUS、武靴藤、武靴葉、Gymnema、gurmar，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開頁面。和聚產品頁寫廠牌 Sabinsa、規格 Gymnemic acids 25%、產地印度、專利欄寫無，沒有寫總代理或獨家。晶華股份有限公司的頁面標題自述「Sabinsa保健原料-晶華獨家總代理」，內文沒有出現 GS4 或武靴藤，所以不把獨家升格到這一支，也不是原廠頁證實。綠茵生技把「武靴葉萃取粉」放在代理進口原料目錄，產品頁沒有寫 Sabinsa 或 GS4 PLUS。Sabinsa 的 GS4 PLUS 頁沒有點名台灣公司。查核日 2026-12-13。",
+        "supplierCountry": "產品頁的聯絡地址在美國紐澤西 East Windsor。和聚產品頁把產地寫成印度。兩處都留下。",
+        "supplierName": "Sabinsa",
+        "taiwanPartyName": "和聚（hg-bio.com.tw 販售這一支）；晶華股份有限公司（該公司自述，頁面沒有點名 GS4 PLUS）；綠茵生技（目錄有武靴葉萃取粉，沒有寫 Sabinsa）"
+      },
+      "tfda": {
+        "evidenceNotes": "武靴藤、Gymnema 命中同一筆，部位葉，不是未確認分類。備註空白，沒有寫每日毫克上限。GS4、GS4 PLUS 是 0 筆。添加物是 0 筆。韓國 2026 年 4 月的進口禁令不是這一筆的警語。",
+        "lookupDate": "2026-12-13",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-13 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手 data.json。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "武靴藤",
+            "matchedName": "武靴藤",
+            "note": "項次 71，id 16721。學名 Gymnema sylvestre R.Br.。外文名 Gymnema。大分類是可供食品使用之原料，次分類是茶包、膳食調理包或萃取後作為原料。",
+            "restrictionNote": "葉。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "GS4 PLUS",
+            "matchedName": "",
+            "note": "商品名沒有另列。對上的是植物列名。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "武靴藤",
+            "matchedName": "",
+            "note": "Gymnema、GS4 在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "武靴藤",
+            "matchedName": "",
+            "note": "助手資料檔的更新歷程從 2026-11-01 06:50 到 2026-12-12 06:14，共 42 筆，沒有武靴藤或 Gymnema。原料 1709 筆、添加物 804 筆。fetched 2026-12-12 06:01，詳細頁時間戳 2026-12-12 06:14。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
       }
     },
     {
@@ -58499,6 +59615,157 @@
     },
     {
       "discovery": {
+        "channel": "industry_report",
+        "notes": "從 Nutritional Outlook 2026-03-23 的 Purallis 稿進入 Brevel 產品頁、2026 年綠藻綜述與 WO2024154140A1。台灣綠藻工業的關於頁這次打不開，不把檢索裡的停產句寫成已核對。",
+        "scoutDate": "2026-12-13"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Brevel 產品頁：Purallis 是破壁的 Chlorella vulgaris 藻體，以光照發酵生產，並寫批次一致、可調整鐵含量，含蛋白、維生素、礦物質、抗氧化成分與葉綠素。頁上沒有寫蛋白百分比，也沒有寫每日克數。",
+          "Nutritional Outlook 2026-03-23：轉述公司 3 月新聞稿，密閉光照發酵用來避開開放池的重金屬與微生物，並以機械珠磨破壁、不使用化學溶劑或高熱。稿中的「精準益生元」指向 2021 年 Frontiers in Nutrition 的一般綠藻試驗，不是標成 Purallis 的試驗。"
+        ],
+        "dosageNote": "Nutrition & Diabetes 2026 年綜述納入的是其他綠藻試驗，劑量從每日 135 毫克到 15,000 毫克。那不是 Purallis 的建議量，也不是平台上限。平台這一筆沒有寫克數。",
+        "suggestedDosage": "產品頁與 2026 年 3 月的產業稿都沒有寫 Purallis 的每日克數。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "purallis",
+      "images": [
+        {
+          "caption": "Brevel 產品頁圖檔。同頁還有另一支蛋白，這次沒有讀到 alt 指定哪一張是 Purallis。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://brevel.co.il/wp-content/uploads/2026/03/product2.png"
+        }
+      ],
+      "literature": {
+        "note": "臨床等級只對到這篇綜述裡的其他人體試驗，不是 Brevel 這支原料的試驗。公司稿另點 2021 年 Frontiers in Nutrition，這次沒有打開。",
+        "refs": [
+          {
+            "note": "24 項試驗、815 人。劑量每日 135 到 15,000 毫克，物種含 C. vulgaris 與 C. pyrenoidosa，沒有寫 Purallis。體重約少 1.28 公斤、BMI 約少 0.30。多數結果的 GRADE 是非常低，文中寫幾乎所有試驗的偏差風險都高。",
+            "title": "Mardani 等，一般族群的綠藻補充，Nutrition & Diabetes 2026",
+            "url": "https://www.nature.com/articles/s41387-026-00449-3"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "broken-cell Chlorella vulgaris biomass",
+        "commonZh": "破壁綠藻（光照發酵）",
+        "scientific": "Chlorella vulgaris。產品頁寫破壁的藻體，用光照發酵。平台綠藻同一筆還列 Chlorella pyrenoidosa、Chlorella sorokiniana 與 Monodus subterraneus。不是螺旋藻的藻藍蛋白。",
+        "trade": "Purallis（Brevel 的商品名。頁上寫 Purallis）"
+      },
+      "patent": {
+        "note": "公司頁寫光照發酵是專有製程。上列專利的權利範圍是混營培養與產物，不是把 Purallis 這個商標寫進摘要。",
+        "refs": [
+          {
+            "note": "申請人 BREVEL LTD.。摘要是密閉光生物反應器裡的混營食用蛋白產物。美國公開 US20260223885A1 的受讓人同樣是 BREVEL LTD.。這兩份摘要都沒有出現商品名 Purallis。",
+            "title": "WO2024154140A1 Edible mixotrophic-borne proteinic food products and methods thereof",
+            "url": "https://patentscope.wipo.int/search/en/WO2024154140"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-13",
+          "channel": "industry_report",
+          "publisher": "Nutritional Outlook",
+          "title": "Brevel Introduces Fermentation-Derived Chlorella to Address Supply, Purity Challenges",
+          "url": "https://www.nutritionaloutlook.com/view/brevel-introduces-fermentation-derived-chlorella-to-address-supply-purity-challenges",
+          "whatItContributes": "2026-03-23 稿寫 Purallis、密閉光照發酵、珠磨破壁，以及可調整鐵含量。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "supplier_site",
+          "publisher": "Brevel",
+          "title": "Purallis by Brevel",
+          "url": "https://brevel.co.il/products/",
+          "whatItContributes": "破壁 Chlorella vulgaris、光照發酵、蛋白與葉綠素，以及沒有寫每日克數。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "paper",
+          "publisher": "Nutrition & Diabetes",
+          "title": "Beneficial effects of Chlorella species supplementation in the general population",
+          "url": "https://www.nature.com/articles/s41387-026-00449-3",
+          "whatItContributes": "一般綠藻試驗的劑量範圍、體重與 BMI 的合併差，以及 GRADE 非常低。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "patent",
+          "publisher": "WIPO PATENTSCOPE",
+          "title": "WO2024154140A1",
+          "url": "https://patentscope.wipo.int/search/en/WO2024154140",
+          "whatItContributes": "Brevel 的混營光生物反應器產物。摘要沒有商品名。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-13 以 Purallis、Brevel、綠藻、Chlorella vulgaris、光照發酵，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。沒有打開到把 Brevel 或 Purallis 寫成台灣代理的產品頁。台灣綠藻工業的關於頁直接開啟得到 500，首頁連線中斷；檢索結果裡有該公司自述停產的句子，原頁沒打開，不把停產寫成已核對事實，也不把該公司寫成 Brevel 的關係。大醫生技與苦行生化的綠藻粉頁同樣只在檢索結果出現，這次沒有打開。因為製造商官網打不開、成品頁沒核完，這支不寫查無。缺的是打得開的台灣頁，用來確認有沒有人寫明 Purallis。查核日 2026-12-13。",
+        "supplierCountry": "US20260223885A1 的受讓人寫 BREVEL LTD.，地址在以色列 Kiryat Gat。產品頁這次沒有另印登記國。",
+        "supplierName": "Brevel",
+        "taiwanPartyName": "待確認"
+      },
+      "tfda": {
+        "evidenceNotes": "綠藻、Chlorella 命中同一筆，部位藻體，不是未確認分類。學名串還有 Chlorella pyrenoidosa、Chlorella sorokiniana 與 Monodus subterraneus。備註空白，沒有寫每日克數。Purallis、Brevel 是 0 筆。添加物是 0 筆。",
+        "lookupDate": "2026-12-13",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-13 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手 data.json。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "綠藻",
+            "matchedName": "綠藻",
+            "note": "項次 791，id 17658。外文名 Chlorella。學名 Chlorella pyrenoidosa, Chlorella sorokiniana, Chlorella vulgaris, Monodus subterraneus。Chlorella vulgaris 命中同一筆。Purallis 是 0 筆。",
+            "restrictionNote": "藻體。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Purallis",
+            "matchedName": "",
+            "note": "商品名沒有另列。對上的是藻類列名。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "綠藻",
+            "matchedName": "",
+            "note": "Chlorella、Purallis 在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "綠藻",
+            "matchedName": "",
+            "note": "2026-11-01 至 2026-12-12 06:14 的更新歷程沒有綠藻或 Chlorella。快照原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "exhibition",
         "notes": "從 Fi Europe 2026 新產品區的 PurusPro Micronised 進到 ClonBio 產品頁與科學頁。β-聚葡萄糖那一筆是備註命中，沒有併進大麥蛋白。LinkedIn 寫總部都柏林，產品頁只寫歐洲工廠。",
         "scoutDate": "2026-11-30"
@@ -64658,6 +65925,135 @@
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 All4Nutra 對 SupplySide Global 2026 的認知與情緒原料整理進入 Vegadelight 官網。同稿的 Biowell 關係只寫到 Somato。冰島地衣沒有放進這張卡。",
+        "scoutDate": "2026-12-13"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Vegadelight 官網：從馴鹿地衣抽出膽鈣化醇，並寫地衣裡本來就有維生素 D3，不是只取出前驅物再化學轉換。CleanShield 寫成植物來源的微囊，用來減少多礦物配方對 D3 的影響。頁上沒有寫每日 IU。",
+          "All4Nutra 2026-11-05 的展後稿：攤位傳單把情緒平衡放在效益裡，並寫粉末 85,000 與 100,000 IU/g、油劑 850,000 與 1,000,000 IU/g、CleanShield 粉末 100,000 IU/g。同稿引用的 VITAL-DEP 是一般維生素 D3，每日 2,000 IU、中位 5.3 年，沒有降低 50 歲以上成人的憂鬱風險。那篇不是地衣原料的試驗。"
+        ],
+        "dosageNote": "IU/g 是供應商傳單上的含量規格，不是每日劑量，也不是平台上限。平台上限是成品裡的維生素 D 總量：標示每日食用量的膠囊或錠狀不得高於 800 IU，其他一般食品不得高於 15 微克。傳單濃度不能直接換成這兩個上限。",
+        "suggestedDosage": "官網與 All4Nutra 讀到的段落都沒有寫每日攝取量。All4Nutra 寫的 IU/g 是原料濃度。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "vegadelight",
+      "images": [
+        {
+          "caption": "Vegadelight 官網的產品圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://img1.wsimg.com/isteam/ip/69670805-4c0a-4d99-b9c6-68ba41bef8dc/VegaDelightC76a-A04bT01a-Z.png/:/rs=w:1200,h:800"
+        }
+      ],
+      "literature": {
+        "note": "All4Nutra 點名的 VITAL-DEP 測的是一般維生素 D3 與憂鬱，不是這支地衣原料，而且該稿寫主要結果沒有差異。地衣含膽鈣化醇的分析論文這次沒有打開，所以不標證據等級。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "cholecalciferol from reindeer lichen",
+        "commonZh": "地衣來源維生素 D3（膽鈣化醇）",
+        "scientific": "化合物是膽鈣化醇。來源頁寫野生採集的馴鹿地衣 Cladonia rangiferina。不是未確認分類的冰島地衣 Cetraria islandica。搜「地衣」另會撞到溶菌酶製程裡的地衣芽孢桿菌，那不是這支原料。",
+        "trade": "Vegadelight（Nutraland USA 的商品名。官網亦寫 VegaDelight。CleanShield 是微囊規格）"
+      },
+      "patent": {
+        "note": "官網與 All4Nutra 這次讀到的段落沒有寫專利號。2026-12-13 沒有另核到一件把權利範圍寫成 Vegadelight 的專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-13",
+          "channel": "industry_report",
+          "publisher": "All4Nutra",
+          "title": "Cognitive and Mood Ingredients at SupplySide Global 2026: Recap",
+          "url": "https://www.all4nutra.com/news/cognitive-mood-ingredients-7476/",
+          "whatItContributes": "2026-11-05 展後稿寫地衣來源、IU/g 規格，以及一般維生素 D3 的 VITAL-DEP 沒有降低憂鬱風險。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "supplier_site",
+          "publisher": "Nutraland USA",
+          "title": "Vegadelight",
+          "url": "https://www.vegadelight.com/",
+          "whatItContributes": "Cladonia rangiferina、直接抽出膽鈣化醇、CleanShield，以及 Irvine 地址。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "other",
+          "publisher": "良勵生技",
+          "title": "良勵生技簡介",
+          "url": "https://www.pharmachief.com.tw/",
+          "whatItContributes": "Nutraland 舊稿指向的台灣網站，首頁沒有寫 Vegadelight。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-13 以 Vegadelight、VegaDelight、Nutraland、地衣、馴鹿地衣、Cladonia、維生素D3，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。Nutraland 2024-08-19 的新聞稿寫 Biowell NutriScience（稿上網站 pharmachief.com.tw）是 Somato 的台灣獨家經銷，稿文沒有寫 Vegadelight。當天打開的 pharmachief 首頁是良勵生技的代工介紹，沒有出現 Vegadelight 或 Somato。vitamins.com.tw 的一則素食 D3 商品頁在檢索結果裡寫地衣與 VegaDELight，直接開啟該頁得到 403，不能把成品採用寫成已核對。上海原衍的頁面不是台灣公司。原廠頁沒有點名台灣代理。因為有一頁打不開，這支不寫查無。缺的是打得開、且寫明 Vegadelight 原料關係的台灣頁。查核日 2026-12-13。",
+        "supplierCountry": "官網地址在美國加州 Irvine，9267 Research Dr。",
+        "supplierName": "Nutraland USA",
+        "taiwanPartyName": "待確認"
+      },
+      "tfda": {
+        "evidenceNotes": "膽鈣化醇在添加物有一筆，營養添加劑，不是未確認分類。膠囊或錠狀且標每日食用量者，維生素 D 總量不得高於 800 IU（20 微克）。其他一般食品與嬰兒輔助食品，每日食用量或每 300 克不得高於 15 微克。限於補充不足的營養素。原料分頁的膽鈣化醇、Vegadelight、Cladonia 是 0 筆。冰島地衣是另一筆未確認項目。",
+        "lookupDate": "2026-12-13",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-13 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手 data.json。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "膽鈣化醇",
+            "matchedName": "膽鈣化醇（維生素Ｄ3）",
+            "note": "添加物項次 197，id 181。外文名 Cholecalciferol（Vitamin D3）。維生素Ｄ 另有鈣化醇（維生素Ｄ2，項次 196），不是這一筆。",
+            "restrictionNote": "1. 形態屬膠囊狀、錠狀且標示有每日食用限量之食品，在每日食用量中，其維生素Ｄ之總含量不得高於 800 I.U.（20 μg）。2. 其他一般食品及嬰兒（輔助）食品，在每日食用量或每 300 g 食品（未標示每日食用量者）中，其維生素Ｄ之總含量不得高於 15 μg。使用限制：限於補充食品中不足之營養素時使用。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "膽鈣化醇",
+            "matchedName": "",
+            "note": "Vegadelight、Cladonia 在原料是 0 筆。對上的是添加物的化合物列名。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "地衣",
+            "matchedName": "冰島地衣；冰島苔",
+            "note": "冰島地衣 id 16105。Cladonia rangiferina 沒有出現在這兩筆。未確認的是冰島地衣，不是這支馴鹿地衣來源的膽鈣化醇。",
+            "restrictionNote": "冰島地衣學名 Cetraria islandica，未確認分類，未經確認食用安全性前不得供為食品原料使用。另一筆是雞蛋白溶菌酶水解蛋白，因為製程寫地衣芽孢桿菌而命中，不是地衣植物。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "膽鈣化醇",
+            "matchedName": "",
+            "note": "2026-11-01 至 2026-12-12 06:14 的更新歷程沒有膽鈣化醇或地衣。快照原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_additive"
       }
     },
     {

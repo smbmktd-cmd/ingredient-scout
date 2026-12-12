@@ -1,0 +1,149 @@
+{
+  "id": "purallis",
+  "example": false,
+  "names": {
+    "commonZh": "破壁綠藻（光照發酵）",
+    "commonEn": "broken-cell Chlorella vulgaris biomass",
+    "trade": "Purallis（Brevel 的商品名。頁上寫 Purallis）",
+    "scientific": "Chlorella vulgaris。產品頁寫破壁的藻體，用光照發酵。平台綠藻同一筆還列 Chlorella pyrenoidosa、Chlorella sorokiniana 與 Monodus subterraneus。不是螺旋藻的藻藍蛋白。"
+  },
+  "supply": {
+    "supplierName": "Brevel",
+    "supplierCountry": "US20260223885A1 的受讓人寫 BREVEL LTD.，地址在以色列 Kiryat Gat。產品頁這次沒有另印登記國。",
+    "relationship": "unknown",
+    "taiwanPartyName": "待確認",
+    "relationshipNote": "2026-12-13 以 Purallis、Brevel、綠藻、Chlorella vulgaris、光照發酵，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。沒有打開到把 Brevel 或 Purallis 寫成台灣代理的產品頁。台灣綠藻工業的關於頁直接開啟得到 500，首頁連線中斷；檢索結果裡有該公司自述停產的句子，原頁沒打開，不把停產寫成已核對事實，也不把該公司寫成 Brevel 的關係。大醫生技與苦行生化的綠藻粉頁同樣只在檢索結果出現，這次沒有打開。因為製造商官網打不開、成品頁沒核完，這支不寫查無。缺的是打得開的台灣頁，用來確認有沒有人寫明 Purallis。查核日 2026-12-13。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "綠藻、Chlorella 命中同一筆，部位藻體，不是未確認分類。學名串還有 Chlorella pyrenoidosa、Chlorella sorokiniana 與 Monodus subterraneus。備註空白，沒有寫每日克數。Purallis、Brevel 是 0 筆。添加物是 0 筆。",
+    "lookupDate": "2026-12-13",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "綠藻",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "綠藻",
+        "restrictionNote": "藻體。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "項次 791，id 17658。外文名 Chlorella。學名 Chlorella pyrenoidosa, Chlorella sorokiniana, Chlorella vulgaris, Monodus subterraneus。Chlorella vulgaris 命中同一筆。Purallis 是 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Purallis",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名沒有另列。對上的是藻類列名。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "綠藻",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Chlorella、Purallis 在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "綠藻",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 至 2026-12-12 06:14 的更新歷程沒有綠藻或 Chlorella。快照原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-13 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手 data.json。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Brevel 產品頁：Purallis 是破壁的 Chlorella vulgaris 藻體，以光照發酵生產，並寫批次一致、可調整鐵含量，含蛋白、維生素、礦物質、抗氧化成分與葉綠素。頁上沒有寫蛋白百分比，也沒有寫每日克數。",
+      "Nutritional Outlook 2026-03-23：轉述公司 3 月新聞稿，密閉光照發酵用來避開開放池的重金屬與微生物，並以機械珠磨破壁、不使用化學溶劑或高熱。稿中的「精準益生元」指向 2021 年 Frontiers in Nutrition 的一般綠藻試驗，不是標成 Purallis 的試驗。"
+    ],
+    "suggestedDosage": "產品頁與 2026 年 3 月的產業稿都沒有寫 Purallis 的每日克數。",
+    "dosageNote": "Nutrition & Diabetes 2026 年綜述納入的是其他綠藻試驗，劑量從每日 135 毫克到 15,000 毫克。那不是 Purallis 的建議量，也不是平台上限。平台這一筆沒有寫克數。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "WO2024154140A1 Edible mixotrophic-borne proteinic food products and methods thereof",
+        "url": "https://patentscope.wipo.int/search/en/WO2024154140",
+        "note": "申請人 BREVEL LTD.。摘要是密閉光生物反應器裡的混營食用蛋白產物。美國公開 US20260223885A1 的受讓人同樣是 BREVEL LTD.。這兩份摘要都沒有出現商品名 Purallis。"
+      }
+    ],
+    "note": "公司頁寫光照發酵是專有製程。上列專利的權利範圍是混營培養與產物，不是把 Purallis 這個商標寫進摘要。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Mardani 等，一般族群的綠藻補充，Nutrition & Diabetes 2026",
+        "url": "https://www.nature.com/articles/s41387-026-00449-3",
+        "note": "24 項試驗、815 人。劑量每日 135 到 15,000 毫克，物種含 C. vulgaris 與 C. pyrenoidosa，沒有寫 Purallis。體重約少 1.28 公斤、BMI 約少 0.30。多數結果的 GRADE 是非常低，文中寫幾乎所有試驗的偏差風險都高。"
+      }
+    ],
+    "note": "臨床等級只對到這篇綜述裡的其他人體試驗，不是 Brevel 這支原料的試驗。公司稿另點 2021 年 Frontiers in Nutrition，這次沒有打開。"
+  },
+  "evidenceLevels": ["clinical"],
+  "images": [
+    {
+      "url": "https://brevel.co.il/wp-content/uploads/2026/03/product2.png",
+      "localPath": "",
+      "caption": "Brevel 產品頁圖檔。同頁還有另一支蛋白，這次沒有讀到 alt 指定哪一張是 Purallis。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brevel Introduces Fermentation-Derived Chlorella to Address Supply, Purity Challenges",
+      "url": "https://www.nutritionaloutlook.com/view/brevel-introduces-fermentation-derived-chlorella-to-address-supply-purity-challenges",
+      "publisher": "Nutritional Outlook",
+      "channel": "industry_report",
+      "accessed": "2026-12-13",
+      "whatItContributes": "2026-03-23 稿寫 Purallis、密閉光照發酵、珠磨破壁，以及可調整鐵含量。"
+    },
+    {
+      "title": "Purallis by Brevel",
+      "url": "https://brevel.co.il/products/",
+      "publisher": "Brevel",
+      "channel": "supplier_site",
+      "accessed": "2026-12-13",
+      "whatItContributes": "破壁 Chlorella vulgaris、光照發酵、蛋白與葉綠素，以及沒有寫每日克數。"
+    },
+    {
+      "title": "Beneficial effects of Chlorella species supplementation in the general population",
+      "url": "https://www.nature.com/articles/s41387-026-00449-3",
+      "publisher": "Nutrition & Diabetes",
+      "channel": "paper",
+      "accessed": "2026-12-13",
+      "whatItContributes": "一般綠藻試驗的劑量範圍、體重與 BMI 的合併差，以及 GRADE 非常低。"
+    },
+    {
+      "title": "WO2024154140A1",
+      "url": "https://patentscope.wipo.int/search/en/WO2024154140",
+      "publisher": "WIPO PATENTSCOPE",
+      "channel": "patent",
+      "accessed": "2026-12-13",
+      "whatItContributes": "Brevel 的混營光生物反應器產物。摘要沒有商品名。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-13",
+    "notes": "從 Nutritional Outlook 2026-03-23 的 Purallis 稿進入 Brevel 產品頁、2026 年綠藻綜述與 WO2024154140A1。台灣綠藻工業的關於頁這次打不開，不把檢索裡的停產句寫成已核對。"
+  }
+}

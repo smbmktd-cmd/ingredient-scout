@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-13",
+  "example": false,
+  "title": "2026-12-13 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：GS4 PLUS 為新聞；AMPAK 洋車前子殼、Givaudan 瓜拿納為展覽；Vegadelight、Purallis 為產業報導。未收未確認安全性項目：Novaberin 的印度小檗（Berberis aristata）、Fenavari 與 SRI-81 的總序天冬（Asparagus racemosus）、Sleeproot 的纈草（Valeriana officinalis）、TestFactor 的絨毛戴星草（Sphaeranthus indicus）、VeriPalmetto 的鋸棕櫚、NūGensia 的嗜粘蛋白阿克曼菌、富含生育三烯酚之棕櫚油萃取物（Elaeis guineensis，id 16416）、冰島地衣（Cetraria islandica，id 16105；不是 Vegadelight 的 Cladonia rangiferina）、秋葵花（id 16397；Digexin 的果實有列名，但複方含已收錄的南非醉茄）、葡萄糖胺硫酸鹽（id 16030，公告不以食品管理）。GS4 PLUS 不是綠茵目錄上沒寫品牌的武靴葉萃取粉。晶華自述 Sabinsa 獨家總代理，頁面沒有點名 GS4 PLUS。和司特的洋車前子殼頁沒有寫 AMPAK。聖馥欣的 22% 咖啡因規格沒有寫 Givaudan。恒宜寫西班牙，Givaudan 頁寫巴西。Biowell 的新聞稿是 Somato，不是 Vegadelight。Purallis 的台灣綠藻公司頁這次打不開，不把檢索裡的停產句寫成已核對。",
+  "picks": [
+    "gs4-plus",
+    "ampak-psyllium",
+    "givaudan-guarana",
+    "vegadelight",
+    "purallis"
+  ]
+}

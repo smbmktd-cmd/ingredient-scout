@@ -1,0 +1,129 @@
+{
+  "id": "ampak-psyllium",
+  "example": false,
+  "names": {
+    "commonZh": "洋車前子殼",
+    "commonEn": "psyllium seed husk",
+    "trade": "無獨立商品名。AMPAK 以洋車前子殼粉供應。部落格寫粉末純度 85%、95%、98%、99%，另有 Whole 95%。",
+    "scientific": "Plantago ovata。AMPAK 2026-05 的說明把殼寫成這個種的種子外殼。平台同一筆還列 Plantago asiatica L.、Plantago depressa Willd. 與 Plantago psyllium。不是車前草的其他部位。"
+  },
+  "supply": {
+    "supplierName": "AMPAK Company",
+    "supplierCountry": "部落格地址在美國紐約州 Larchmont。殼的來源寫印度古吉拉特，並寫美國只做洋車前子的加工。",
+    "relationship": "unknown",
+    "taiwanPartyName": "和司特（healthtake.com.tw 販售洋車前子殼／粉；頁面沒有寫 AMPAK）",
+    "relationshipNote": "2026-12-13 以 AMPAK、psyllium、洋車前子、車前子殼、Plantago ovata，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。和司特的產品頁寫洋車前子殼／粉，並轉述每日 10.2 克與足量水、過敏警語，沒有出現 AMPAK。這是販售同名殼，不是原廠經銷名單。AMPAK 部落格與 SupplySide 廣告也沒有點名台灣公司。發布前再以「AMPAK 台灣」「psyllium 總代理 台灣」複查，沒有打開到把 AMPAK 與台灣代理寫在同一產品頁。查核日 2026-12-13。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "車前子、psyllium、Plantago ovata 命中同一筆，部位種子殼，不是未確認分類。每日食用限量 10.2 公克，並要標「請配合足量水一起食用，對車前子過敏者請勿食用」。AMPAK 這個名字是 0 筆。添加物是 0 筆。",
+    "lookupDate": "2026-12-13",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "車前子",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "(洋)車前子殼",
+        "restrictionNote": "種子殼。每日食用限量 10.2 公克。使用此原料的食品應標示「請配合足量水一起食用，對車前子過敏者請勿食用」。依據 113 年 1 月 4 日衛授食字第 1121302837 號。學名含 Plantago ovata。",
+        "unconfirmedSafety": false,
+        "note": "項次 339，id 16985。外文名 Psyllium seed husk。psyllium、Plantago ovata 命中同一筆。AMPAK 是 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "AMPAK",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "公司名沒有另列。對上的是植物列名。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "車前子",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "psyllium、Plantago 在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "車前子",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 至 2026-12-12 06:14 的更新歷程沒有車前子或 psyllium。當日快照原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-13 兩個官方頁都在 TLS 握手失敗，curl 為 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。筆數與內文依查詢助手 data.json。詳細頁時間戳 2026-12-12 06:14，開放資料 fetched 2026-12-12 06:01。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "AMPAK 部落格：殼粉有 85%、95%、98%、99% 純度，以及 Whole 95%，用途寫膠囊、即溶飲料粉與膨體應用。需求句子寫便秘支持、膽固醇與血糖管理、腸道與無麩質烘焙。這些是公司對市場的描述，頁上沒有附試驗。",
+      "SupplySide Global 的 AMPAK 廣告：把洋車前子寫成腸道、消化、膽固醇、血糖與體重管理的纖維，並寫可用於飲料、奶昔、無麩質粉與麵包。同樣沒有寫每日克數或試驗編號。"
+    ],
+    "suggestedDosage": "AMPAK 部落格與展會廣告都沒有寫每日克數。",
+    "dosageNote": "平台的每日食用限量是 10.2 公克，並要求足量水與過敏警語。這不是供應商建議量。和司特頁寫遇水約可膨脹 50 倍，那是該公司的句子，AMPAK 這次打開的頁沒有寫 50 倍。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "部落格與展會廣告都沒有寫專利號。2026-12-13 沒有另核到一件把權利範圍寫成 AMPAK 這支殼粉的專利。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "公司頁把膽固醇、血糖與腸道寫成市場用途，沒有點名一篇論文。這次沒有另開試驗全文，所以不標證據等級。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://static.wixstatic.com/media/2727c1_5b066bb24acf4f95b832c8ea0df24d35~mv2.jpg",
+      "localPath": "",
+      "caption": "AMPAK 洋車前子殼部落格的頁首圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Power of Psyllium",
+      "url": "https://eu-assets.contentstack.com/v3/assets/blt2183a7e3152cc969/blt6f303302882de02f/6ac4e9defddff75f41393598/INS26_SSW26_Whats_Hot_Final_3888300.pdf",
+      "publisher": "SupplySide Global / Informa",
+      "channel": "exhibition",
+      "accessed": "2026-12-13",
+      "whatItContributes": "展會廣告寫 Booth 5141，以及腸道、膽固醇、血糖、體重與無麩質烘焙的用途句子。"
+    },
+    {
+      "title": "Nutraceuticals: Psyllium Husk - Fiber That Actually Performs",
+      "url": "https://www.ampakcompany.com/post/psyllium-husk",
+      "publisher": "AMPAK Company",
+      "channel": "supplier_site",
+      "accessed": "2026-12-13",
+      "whatItContributes": "印度古吉拉特來源、1978 年起的供應、美國專線加工，以及 85% 到 99% 與 Whole 95% 的純度。"
+    },
+    {
+      "title": "洋車前子殼/粉",
+      "url": "https://healthtake.com.tw/catalog/weight-mgmt/psyllium-seed-husk/",
+      "publisher": "和司特",
+      "channel": "other",
+      "accessed": "2026-12-13",
+      "whatItContributes": "台灣頁販售洋車前子殼與殼粉，並轉述 10.2 克與警語。沒有寫 AMPAK。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-13",
+    "notes": "從 SupplySide Global 2026 的 AMPAK 洋車前子廣告進入公司部落格。和司特賣的是同名殼，頁上沒有原廠名。"
+  }
+}

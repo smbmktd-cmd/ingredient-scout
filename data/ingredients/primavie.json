@@ -1,0 +1,132 @@
+{
+  "id": "primavie",
+  "example": false,
+  "names": {
+    "commonZh": "精製喜來芝",
+    "commonEn": "purified shilajit",
+    "trade": "PrimaVie（Natreon 的精製喜來芝商品名。論文亦寫 PrimaVie Shilajit、PVS）",
+    "scientific": "不適用植物學名。2016 年 Journal of the International Society of Sports Nutrition 寫它是喜馬拉雅岩石滲出的礦物瀝青，由 Natreon 純化。不是同公司的南非醉茄 Sensoril，也不是餘甘子 Capros。"
+  },
+  "supply": {
+    "supplierName": "Natreon, Inc.",
+    "supplierCountry": "美國。2016 年肌肉論文寫膠囊由 Natreon, Inc.（紐澤西 New Brunswick）提供。同篇有一位作者單位在印度加爾各答的 Natreon India。US11077045 的受讓人也是 Natreon, Inc.。",
+    "relationship": "unknown",
+    "taiwanPartyName": "大醫生技（該公司自述代理的是 Natreon 的 Sensoril，頁面沒有 PrimaVie）",
+    "relationshipNote": "2026-12-14 以 PrimaVie、shilajit、喜來芝、石蜜、Natreon，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各查一輪，並打開綠茵生技代理目錄、怡得原料表、生資原料列表、漢和原料頁與大醫生技的 Sensoril 頁。這些頁沒有把 PrimaVie 或喜來芝寫成在售原料。大醫生技頁自述 Sensoril 來自美國 Natreon，內文沒有 PrimaVie，所以不把南非醉茄的代理升格到喜來芝。2008 年 NutraIngredients 寫 Maypro 經銷 Natreon 的亞洲市場並點名 PrimaVie，沒有寫台灣公司，也不把 2008 年的協議當成現在的代理。這輪查完，這一支商品名本次查無台灣關聯廠商。查核日 2026-12-14。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "PrimaVie、shilajit、喜來芝在原料與添加物都是 0 筆，也沒有落在未確認分類。查無不是核准。論文裡的富里酸百分比與每日毫克都不是平台上的句子。",
+    "lookupDate": "2026-12-14",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "喜來芝",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "shilajit、PrimaVie、石蜜都是 0 筆。沒有看到未確認分類的同名列。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "喜來芝",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "shilajit、PrimaVie 在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "喜來芝",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-12-14 06:15 的更新歷程沒有喜來芝、shilajit 或 PrimaVie。當日原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-14 兩個官方頁的 curl 都是 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。原料與添加物的 0 筆依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。查無資料不是列名。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Food Technology 2026-12-08：適應原趨勢稿把 shilajit extract 寫成正在增加的原料，與蟲草菌絲體、絞股藍並列。沒有寫 PrimaVie，也沒有寫毫克。",
+      "Das 等，Journal of Medicinal Food，2016：過重或第一級肥胖成人，口服精製喜來芝。材料寫 Natreon 的 PrimaVie，每天 250 mg 兩次，先 8 週，再加 4 週併跑步機。8 週後肌肉裡一群細胞外基質基因上調。血糖、血脂、肌酸激酶與肌紅素沒有因補充而改變。論文寫標準化為富里酸當量不低於 60.3%（其中富里酸 50%，游離與結合的二苯并-α-吡喃酮 10.3%）。"
+    ],
+    "suggestedDosage": "2016 年這篇用的是每天 250 mg、一天兩次，連續 8 週，其後 4 週同樣劑量並加上運動。US11077045 的皮膚試驗寫 125 mg 或 250 mg、一天兩次、14 週。",
+    "dosageNote": "250 mg 兩次是這篇論文的試驗劑量，不是平台上的數字，這次也沒有打開寫著建議攝取量的原廠規格頁。另一篇 2019 年皮膚轉錄組論文把 PrimaVie 寫成富里酸與當量至少 60%，和 60.3% 的拆法不完全相同，都留下。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US11077045B2 Blood microperfusion to skin by Shilajit",
+        "url": "https://patents.google.com/patent/US11077045B2/en",
+        "note": "受讓人 Natreon, Inc.。請求項是每天使用喜來芝或其成分以改善皮膚微灌流，人體劑量範圍寫約 20–2000 mg，另一項寫約 100–500 mg。說明書把 PrimaVie 寫成 US 6,869,612 與 US 6,558,712 所描述的精製萃取。"
+      }
+    ],
+    "note": "2016 年肌肉論文把相關專利寫成 US 6,969,612、6,440,436、6,558,712、8,894,993 與 EP 1 387 614。6,969,612 和說明書裡的 6,869,612 差一位數，兩處都留下，不自行改號。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Das 等，口服喜來芝與骨骼肌轉錄組，J Med Food 2016;19(7):701-709",
+        "url": "https://doi.org/10.1089/jmf.2016.0010",
+        "note": "材料是 PrimaVie，250 mg、一天兩次。ClinicalTrials.gov 編號 NCT02026414。主要看到的是肌肉基因表現，不是體重。"
+      }
+    ],
+    "note": "2019 年 Journal of the American College of Nutrition 的皮膚轉錄組（doi:10.1080/07315724.2018.1564088）也寫 PrimaVie，125 mg 或 250 mg、一天兩次、14 週。這次臨床等級對到 2016 年這篇已打開的全文；皮膚那篇的百分比只用來對規格。"
+  },
+  "evidenceLevels": ["clinical"],
+  "images": [],
+  "sources": [
+    {
+      "title": "Keep Calm and Add Adaptogens",
+      "url": "https://www.ift.org/food-technology-magazine/keep-calm-and-add-adaptogens",
+      "publisher": "Food Technology / Institute of Food Technologists",
+      "channel": "industry_report",
+      "accessed": "2026-12-14",
+      "whatItContributes": "2026-12-08 的適應原趨勢稿把 shilajit extract 列為正在增加的原料。沒有寫 PrimaVie。"
+    },
+    {
+      "title": "The human skeletal muscle transcriptome in response to oral shilajit supplementation",
+      "url": "https://doi.org/10.1089/jmf.2016.0010",
+      "publisher": "Journal of Medicinal Food",
+      "channel": "paper",
+      "accessed": "2026-12-14",
+      "whatItContributes": "Natreon、PrimaVie、250 mg 一天兩次、富里酸當量 60.3%，以及 8 週的肌肉基因結果。"
+    },
+    {
+      "title": "US11077045B2 Blood microperfusion to skin by Shilajit",
+      "url": "https://patents.google.com/patent/US11077045B2/en",
+      "publisher": "USPTO / Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-14",
+      "whatItContributes": "受讓人 Natreon，以及說明書把 PrimaVie 連到較早的兩件美國專利。"
+    },
+    {
+      "title": "Sensoril",
+      "url": "https://www.greencome.com.tw/Sensoril",
+      "publisher": "大醫生技",
+      "channel": "other",
+      "accessed": "2026-12-14",
+      "whatItContributes": "該公司自述 Sensoril 來自 Natreon。頁面沒有 PrimaVie 或喜來芝。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-14",
+    "notes": "從 Food Technology 2026-12-08 的適應原稿進入。稿點名的是 shilajit extract，沒有品牌。同段的蟲草菌絲體與絞股藍已經有別的卡。再對到 Natreon 的 PrimaVie 與 2016 年那篇用這個商品名的試驗。大醫生技的 Sensoril 是同一家公司的另一支原料。"
+  }
+}

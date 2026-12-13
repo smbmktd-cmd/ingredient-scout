@@ -1,0 +1,159 @@
+{
+  "id": "enxtra",
+  "example": false,
+  "names": {
+    "commonZh": "大高良薑根莖萃取（南薑）",
+    "commonEn": "greater galangal rhizome extract",
+    "trade": "enXtra（OmniActive 的商品名。SupplySide 展商頁寫 enXtra Alpina Galanga，Alpina 是頁上的拼法）",
+    "scientific": "Alpinia galanga。漢馨產品頁寫栽種三年的成熟根莖、水萃取。enxtra.com 寫 root。平台部位是根莖。不是高良薑 Alpinia officinarum。"
+  },
+  "supply": {
+    "supplierName": "OmniActive Health Technologies。2021-02-16 新聞稿把專利與 Enovate Biolife 一起宣布。",
+    "supplierCountry": "展商頁聯絡地在美國紐澤西 Bridgewater。漢馨寫產地印度。2021 年新聞稿同時寫印度孟買與美國紐澤西 Morristown。三處都留下。",
+    "relationship": "unknown",
+    "taiwanPartyName": "漢馨科技有限公司（販售這一支）；來裕的大高良薑根莖提取物是 DERMALAB，不是 enXtra；香辛深淵賣的是台東南薑粉",
+    "relationshipNote": "2026-12-14 以 enXtra、南薑、大高良薑、Alpinia galanga、OmniActive，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開頁面。漢馨產品頁寫原廠 OmniActive、產地印度、專利欄寫有，分類是香料，沒有寫總代理或獨家。同站 OmniActive 供應商頁把 enXtra 列在品項下，也沒有寫代理。foodadditives.iwiki.tw 寫登錄碼 TFAB30000348676、英文名 enXtra Alpinia Galanga Extract，漢馨同時是輸入業與販售業，頁上寫更新於 2026-12-02；食藥署登錄原頁這次打不開，不把這組登錄碼升格成已核對的官方登記。來裕頁的原料廠牌是 DERMALAB、INCI 是根莖提取物，用途寫化妝品，不是 enXtra。香辛深淵賣台東產南薑粉，不是這一支萃取。查核日 2026-12-14。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "大高良薑、南薑、Alpinia galanga 命中同一筆，部位根莖，不是未確認分類。次分類是供香辛調味使用，備註寫僅以達香辛調味目的、適量使用。沒有寫每日毫克上限。enXtra 這個商品名是 0 筆。搜高良薑會同時撞到高良薑 Alpinia officinarum。添加物規格是 0 筆。",
+    "lookupDate": "2026-12-14",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "大高良薑",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "大高良薑；南薑",
+        "restrictionNote": "根莖。可作為賦予食品特殊香味或風味，惟該等品項僅以達香辛調味目的，適量使用為宜。",
+        "unconfirmedSafety": false,
+        "note": "項次 591，id 17227。學名 Alpinia galanga (L.), Languas galanga。外文名 Greater galangallongwas, Siameseginger。南薑、Alpinia galanga 命中同一筆。次分類是草、木本植物類(3)供香辛調味使用。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "enXtra",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名沒有另列。對上的是植物列名。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "高良薑",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "高良薑；大高良薑；南薑",
+        "restrictionNote": "高良薑是 Alpinia officinarum 的根莖，同樣寫僅供香辛調味、適量使用。",
+        "unconfirmedSafety": false,
+        "note": "兩筆都在可供食品使用之原料。大高良薑的中文名含有「高良薑」所以被一起搜到。不是益智 Alpinia oxyphylla，那一筆在未確認分類。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "南薑",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "大高良薑、Alpinia galanga、enXtra、高良薑在添加物規格是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "大高良薑",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "助手資料檔的更新歷程從 2026-11-01 06:50 到 2026-12-14 06:15，共 44 筆，沒有大高良薑、南薑、enXtra 或 Alpinia galanga。原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02，詳細頁時間戳 2026-12-14 06:15。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-14 兩個官方頁的 curl 都是 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。稍早原料平臺的未確認分類列表頁有打開，id 17227 的詳細頁隨後連線被中斷。筆數與內文依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "OmniActive 產品頁：Alpinia galanga 萃取，不含咖啡因。頁上寫 300 mg 可支持注意力、警覺與最長約 5 小時的精神能量，並寫對心率、血壓與睡眠沒有負面影響。這些是供應商頁的句子。",
+      "Srivastava、Mennemeier、Pimple，Journal of the American College of Nutrition，2017：隨機雙盲交叉，59 人、18–40 歲、有咖啡因飲用習慣。專有萃取寫成 E-AG-01，文末寫市售名是 EnXtra。E-AG-01 組的警覺分數在 1、3、5 小時比基線增加 11.65±23.94、12.50±19.73、12.62±0.68 毫秒，其中 3 小時對安慰劑 p=0.042。與咖啡因合併的那一組，3 小時的平均反應時間少 15.55 毫秒（p=0.026）。這篇摘要沒有印出毫克。"
+    ],
+    "suggestedDosage": "OmniActive 頁與漢馨頁寫每天 300 mg。2017 年論文摘要沒有寫毫克。US10946059B2 請求項寫 100–900 mg 的水萃取。",
+    "dosageNote": "300 mg 是供應商頁與漢馨頁的數字，不是平台上的上限，也不是這篇摘要裡的句子。平台沒有寫毫克，寫的是香辛調味、適量使用。把 300 mg 當成日常補充，和「僅以達香辛調味目的」不是同一句。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US10946059B2 Formulation containing an extract of Alpinia galanga",
+        "url": "https://patents.google.com/patent/US10946059B2/en",
+        "note": "受讓人是 Enovate Biolife LLC，不是 OmniActive。請求項 1 是 100–900 mg、不含甲基丁香酚的 Alpinia galanga 水萃取，用來改善認知表現，並寫可溶於水、醇或兩者。請求項沒有出現 enXtra 這個商標。"
+      }
+    ],
+    "note": "OmniActive 2021-02-16 新聞稿把公開號 US20180221430A1 的核准請求項寫成 enXtra 的用途專利，並與 Enovate Biolife 一起宣布。商標和受讓人要分開看。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Srivastava 等，Alpinia galanga 與警覺、持續注意力，J Am Coll Nutr 2017;36(8):631-639",
+        "url": "https://doi.org/10.1080/07315724.2017.1342576",
+        "note": "試驗由 Enovate Biolife 出資並提供樣品。作者寫 E-AG-01 的市售名是 EnXtra。摘要有 3 小時的組間差，沒有寫 300 mg。"
+      }
+    ],
+    "note": "OmniActive 頁另列數篇臨床。這次打開的是 2017 年這篇，臨床等級只對到它。"
+  },
+  "evidenceLevels": ["clinical"],
+  "images": [
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/63976a44e846c93ad71459ad/52eb5dd1-4c87-45dc-ade3-5210cf0b86dc/Microsite+Images+-+enXtra.jpg",
+      "localPath": "",
+      "caption": "enxtra.com 官網上的 enXtra 圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OmniActive Health Technologies，SupplySide Global 2026 展商頁",
+      "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=153205&FromPage=Exhibitors.aspx&IndexInList=914&ListByBooth=true&Nav=False&ParentBoothID=",
+      "publisher": "SupplySide Global",
+      "channel": "exhibition",
+      "accessed": "2026-12-14",
+      "whatItContributes": "攤位 5273。公司介紹把 enXtra 與能量、專注寫在一起，品牌列寫 enXtra Alpina Galanga。聯絡地在美國紐澤西 Bridgewater。"
+    },
+    {
+      "title": "enXtra",
+      "url": "https://omniactives.com/product/enxtra/",
+      "publisher": "OmniActive",
+      "channel": "supplier_site",
+      "accessed": "2026-12-14",
+      "whatItContributes": "Alpinia galanga、300 mg、不含咖啡因，以及注意力與最長約 5 小時的供應商句子。"
+    },
+    {
+      "title": "enXtra 南薑萃取物（香料）",
+      "url": "https://www.hansient.com.tw/product/enxtra-%e5%8d%97%e8%96%91%e8%90%83%e5%8f%96%e7%89%a9/",
+      "publisher": "漢馨科技",
+      "channel": "other",
+      "accessed": "2026-12-14",
+      "whatItContributes": "台灣頁販售這一支，寫原廠 OmniActive、產地印度、根莖、每天 300 mg、專利欄寫有。沒有寫代理。"
+    },
+    {
+      "title": "Effect of Alpinia galanga on Mental Alertness and Sustained Attention With or Without Caffeine",
+      "url": "https://doi.org/10.1080/07315724.2017.1342576",
+      "publisher": "Journal of the American College of Nutrition",
+      "channel": "paper",
+      "accessed": "2026-12-14",
+      "whatItContributes": "交叉試驗的警覺分數，以及 E-AG-01 的市售名寫成 EnXtra。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-14",
+    "notes": "從 SupplySide Global 2026 的 OmniActive 展商頁進入產品頁。展商頁把植物寫成 Alpina Galanga。同頁的 Lutemax 2020 已經收錄，沒有放進這張卡。來裕的化妝品根莖提取物與台東南薑粉都不是這個商品名。"
+  }
+}

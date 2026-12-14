@@ -1,0 +1,159 @@
+{
+  "id": "lp815",
+  "example": false,
+  "names": {
+    "commonZh": "植物乳植桿菌 LP815（產 GABA）",
+    "commonEn": "GABA-producing Lactiplantibacillus plantarum LP815",
+    "trade": "LP815（Verb Biotics 的商品名。產品頁亦寫 GABA Probiotic、LP815）",
+    "scientific": "Lactiplantibacillus plantarum LP815。US20260263543A1 請求項 1 寫寄存編號 NRRL Deposit No. B-68326。不是已收錄的植物乳植桿菌 299v（DSM 9843），也不是熱處理的 L-137，更不是產 GABA 的短乳桿菌 LBR-6108。成品不是 γ-胺基丁酸這個化合物。"
+  },
+  "supply": {
+    "supplierName": "Verb Biotics",
+    "supplierCountry": "美國。專利申請把受讓人 Verb Biotics 寫在麻薩諸塞波士頓。產品頁常見問答寫 Made in the U.S.。",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無台灣關聯廠商",
+    "relationshipNote": "2026-12-15 以 LP815、Lp815、GABA Probiotic、Verb Biotics、Lactiplantibacillus plantarum、植物乳植桿菌，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 verbbiotics.com 的 LP815 產品頁與解決方案頁。這兩頁沒有台灣公司。2025-09-05 的公司貼文寫 Blue Dot Ingredient Solutions 的 Steve Quinn 會在 Vitafoods Asia 代表 Verb，地點是該展，不是台灣公司，也不把展會代表寫成台灣代理。沒有打開到把 LP815 寫成在售原料的 .tw 產品頁。發布前再以「LP815 台灣」「Verb Biotics 代理」獨立複查，仍然沒有原始頁。這一支菌株本次查無台灣關聯廠商。查核日 2026-12-15。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "LP815 這個商品名在原料與添加物都是 0 筆。Lactiplantibacillus plantarum 命中乳酸菌（id 17518），學名同時寫 Lactobacillus plantarum，部位菌體，備註是可供食品原料或加工使用，沒有未確認句，也沒有菌株編號。Lactobacillus plantarum 這串再多命中亞種那一筆（id 17603）。單獨搜 plantarum 還會碰到 Lactobacillus paraplantarum（id 17552），那是另一個種名。添加物的 plantarum 是 0 筆。",
+    "lookupDate": "2026-12-15",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "LP815",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Lp815、GABA Probiotic 也是 0 筆。商品名沒有另列。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Lactiplantibacillus plantarum",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "id 17518，項次 938。學名 Lactobacillus plantarum, Lactiplantibacillus plantarum。部位菌體。備註：可供為食品原料或食品加工使用。",
+        "unconfirmedSafety": false,
+        "note": "現用學名這一筆。沒有寫 LP815 或 NRRL B-68326。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Lactobacillus plantarum",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "id 17518 含 Lactobacillus plantarum 與 Lactiplantibacillus plantarum。id 17603 學名 Lactobacillus plantarum subsp. Plantarum。兩筆都寫可供食品原料或加工使用。",
+        "unconfirmedSafety": false,
+        "note": "關鍵字改成 plantarum 是 3 筆，多出來的是 id 17552 Lactobacillus paraplantarum。中文「植物乳植桿菌」是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "LP815",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Lactiplantibacillus、Lactobacillus plantarum、plantarum 在添加物都是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "LP815",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程從 2026-11-01 06:50 到 2026-12-14 06:15，沒有 LP815 或 plantarum。當日原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02，詳細頁時間戳 2026-12-14 06:15。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-15 對 id 17518 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。筆數與內文依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。列名的是這個種的乳酸菌，不是 LP815 這個商品名。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Verb Biotics 產品頁：LP815 是會在腸道產生 GABA 的 Lactiplantibacillus plantarum，用來支持情緒、壓力與睡眠。頁上寫臨床有效劑量是 5 billion CFU，並寫這個劑量會產生 50 mg GABA。這些是供應商頁的句子。",
+      "Grant 等，Scientific Reports，2026：分散式、雙盲、隨機、安慰劑對照。139 人評估（LP815 70 人、安慰劑 69 人），每天 5 billion CFU 或安慰劑、6 週。第 6 週失眠嚴重度指數 9.31±4.58 對 12.0±5.78（p=0.01）。指數下降至少 4 分的人，LP815 是 77.3%，安慰劑是 57.8%（p=0.02）。尿液 GABA 的子群是 17 人。"
+    ],
+    "suggestedDosage": "產品頁與 2026 年這篇都是每天 5 billion CFU。產品頁另寫這個 CFU 對應 50 mg GABA。寵物頁寫的是狗的 1 billion CFU，不是這張卡的人用劑量。",
+    "dosageNote": "5 billion CFU 同時出現在供應商頁與 Scientific Reports。50 mg GABA 只出現在供應商頁，這篇摘要沒有寫 50 mg。平台乳酸菌那一筆沒有 CFU，也沒有毫克。口服 GABA 的藥品或食品原料限制是另一張卡，不能把這支菌株的 CFU 當成那個化合物的核准劑量。供應商頁把睡眠試驗的 77.3% 與 57.8% 寫成 77% 與 58%，這裡留下論文的數字。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US20260263543A1 Compositions and methods to increase production of gamma-aminobutyric acid",
+        "url": "https://patents.justia.com/patent/20260263543",
+        "note": "公開日 2026-09-10，申請日 2026-04-24，申請號 19/658,073。受讓人 Verb Biotics。請求項 1 是寄存為 NRRL B-68326 的 Lactiplantibacillus plantarum Lp815。這是公開申請，不是這次讀到的核准公告。"
+      }
+    ],
+    "note": "產品頁沒有印專利號。這一號是用菌株名與申請人查到的公開申請。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Grant 等，Lp815 與睡眠、尿液 GABA，Sci Rep 16, 644 (2026)",
+        "url": "https://doi.org/10.1038/s41598-025-27861-6",
+        "note": "每天 5 billion CFU、6 週。ClinicalTrials.gov NCT06789718。作者單位含 Verb Biotics。尿液 GABA 只有 17 人的子群。"
+      }
+    ],
+    "note": "產品頁另把壓力試驗寫成 Beneficial Microbes 2025, 16(5):521-532，83 名輕中度焦慮成人、5 billion CFU、6 週。這次沒有打開那一篇全文，臨床等級只對到已打開的 2026 年睡眠試驗。"
+  },
+  "evidenceLevels": ["clinical"],
+  "images": [
+    {
+      "url": "https://verbbiotics.com/wp-content/uploads/2024/02/VerbBiotics_GABA-Section-2-Lifestyle-2.png",
+      "localPath": "",
+      "caption": "verbbiotics.com 的 LP815 產品頁頁面圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Novel formats, metabolic benefits dominate new microbiome product launches",
+      "url": "https://www.nutraingredients.com/Article/2026/12/10/novel-formats-metabolic-benefits-dominate-new-microbiome-product-launches/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-15",
+      "whatItContributes": "2026-12-10 的產品稿寫 CORE7 for Kids 含 Lactiplantibacillus plantarum Lp815，並寫這株在腸道產生 GABA。沒有寫 CFU。"
+    },
+    {
+      "title": "GABA Probiotic, LP815",
+      "url": "https://verbbiotics.com/solutions/gaba-probiotic/",
+      "publisher": "Verb Biotics",
+      "channel": "supplier_site",
+      "accessed": "2026-12-15",
+      "whatItContributes": "商品名、5 billion CFU、50 mg GABA 的供應商句子，以及睡眠試驗出處。"
+    },
+    {
+      "title": "Lactiplantibacillus plantarum Lp815 improves sleep and increases urinary GABA",
+      "url": "https://doi.org/10.1038/s41598-025-27861-6",
+      "publisher": "Scientific Reports",
+      "channel": "paper",
+      "accessed": "2026-12-15",
+      "whatItContributes": "6 週、5 billion CFU 的失眠嚴重度指數與 77.3% 對 57.8%。"
+    },
+    {
+      "title": "US20260263543A1",
+      "url": "https://patents.justia.com/patent/20260263543",
+      "publisher": "Justia / USPTO",
+      "channel": "patent",
+      "accessed": "2026-12-15",
+      "whatItContributes": "受讓人 Verb Biotics，以及 NRRL B-68326。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-15",
+    "notes": "從 NutraIngredients 2026-12-10 的微生物組產品稿進入。稿裡的 CORE7 還點了 HN019、猴頭菇、茶胺酸與 VitaCholine，那些不是這張卡。再對到 Verb 的 LP815 頁與 2026 年用這個菌株名的睡眠試驗。同公司的 Keystone 與 LX03 已經收錄。"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": "layn-goji",
+  "example": false,
+  "names": {
+    "commonZh": "枸杞果實萃取（多醣）",
+    "commonEn": "goji (wolfberry) fruit extract",
+    "trade": "無另一個商標。Layn 2026-11-03 的公司帖寫 Layn Goji (Wolfberry) Extract。layncorp.com 的產品清單寫 Goji Extract。",
+    "scientific": "Lycium barbarum L.。公司帖寫 goji berries，並寫水萃取、多醣至少 40%。平台果實那一筆同時列 Lycium chinense Mill. 與 Lycium halimifolium Mill.。不是未確認的黑枸杞 Lycium ruthenicum，也不是枝、葉、根皮（地骨皮）那一筆，更不是枸杞種籽油。"
+  },
+  "supply": {
+    "supplierName": "Layn Natural Ingredients（桂林萊茵生物）",
+    "supplierCountry": "中國。layncorp.com 把製造據點電話寫在桂林，全球創新中心另寫中國，美國 Irvine 與歐洲 Layn Europe 是銷售據點。這次打開的枸杞帖沒有單獨寫這一支的工廠地址。",
+    "relationship": "unknown",
+    "taiwanPartyName": "生資有限公司（販售沒有寫品牌的枸杞萃取）；綠茵生技（頁名是枸杞萃取粉 50%，內文沒有寫 Layn）",
+    "relationshipNote": "2026-12-15 以 Layn Goji、Goji Extract、Wolfberry、枸杞萃取、枸杞多醣、Lycium barbarum、萊茵生物、桂林萊茵，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開生資與綠茵的頁。生資頁寫產地中國、多醣（UV）一處寫≧40%、另一處寫大於 40%，沒有出現 Layn、萊茵或果實／葉。同百分比不是同品牌。綠茵頁的標題是枸杞萃取粉50%，打開的內文是洽詢表，沒有原廠、部位或 40%。華諾頁寫的是枸杞籽與 50% 多醣，和公司帖的果實水萃不是同一句。Layn 的枸杞帖與產品清單沒有點名台灣公司。發布前再以「萊茵 枸杞 台灣 代理」複查，沒有打開到把這一支寫成代理的頁。查核日 2026-12-15。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "枸杞這個詞在原料是 4 筆。果實那一筆（id 16952）在可供直接食用，學名含 Lycium barbarum，沒有未確認句，也沒有每日毫克。同一詞還會碰到枝、葉、根皮，枸杞種籽油，以及未確認的黑枸杞。Goji、Wolfberry 是 0 筆。添加物是 0 筆。這張卡對的是果實萃取，不是黑枸杞。",
+    "lookupDate": "2026-12-15",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "枸杞",
+        "category": "",
+        "resultCount": 4,
+        "matchedName": "枸杞",
+        "restrictionNote": "果實 id 16952，項次 306，學名 Lycium chinense Mill., Lycium barbarum L., Lycium halimifolium Mill.，備註空白。枝、葉、根皮是 id 16747。種籽油是 id 17358。黑枸杞 id 16215 在未確認分類。",
+        "unconfirmedSafety": false,
+        "note": "四筆裡只有黑枸杞標成未確認。果實這一筆不是。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Lycium barbarum",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "枸杞",
+        "restrictionNote": "id 16952 部位果實。id 16747 部位枝、葉、根皮（地骨皮）。兩筆都在可供食品使用之原料。",
+        "unconfirmedSafety": false,
+        "note": "公司帖寫的是漿果。葉與根皮是另一筆。Goji、Wolfberry、Layn 是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "枸杞",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Lycium、Goji 在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "枸杞",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 至 2026-12-14 06:15 的更新歷程沒有枸杞、Lycium 或 Goji。原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-15 對 id 16952 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。四筆的分類依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。黑枸杞仍在未確認分類，不併進果實這一筆。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Layn 2026-11-03 的公司帖：枸杞（Lycium barbarum L.）水萃取，標準化多醣至少 40%，並寫可用於膠囊、錠劑、軟糖、果凍、機能飲與粉狀飲品。帖上沒有寫每日毫克，也沒有寫臨床人數。",
+      "Mehdikhanloo 等，Tissue and Cell，2026：精索靜脈曲張患者，雙盲，80 人分成 40 與 40。介入組口服 400 mg 枸杞萃取、兩個月，對照是安慰劑。摘要寫抗氧化酶活性上升、丙二醛下降，睪固酮與精子數、活動力、型態改善，精液量除外。材料沒有寫 Layn。"
+    ],
+    "suggestedDosage": "Layn 這次打開的帖與產品清單沒有寫每日毫克。2026 年這篇用的是每天 400 mg 枸杞萃取、兩個月。",
+    "dosageNote": "至少 40% 多醣是公司帖的規格，不是食用量，也不是平台上的上限。400 mg 是這篇試驗的數字，摘要沒有寫多醣百分比，不能把它當成 Layn 40% 規格的建議劑量。摘要有一句把組間無差異和 P<0.05 寫在一起，數字沒有改寫。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "這次沒有打開到受讓人是 Layn、請求項寫枸杞果實水萃且多醣至少 40% 的專利。查不到不寫成沒有。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Mehdikhanloo 等，枸杞多醣與精索靜脈曲張的氧化壓力、精子，Tissue Cell 2026",
+        "url": "https://doi.org/10.1016/j.tice.2025.103160",
+        "note": "400 mg、兩個月、80 人。標題寫 polysaccharide，方法段寫 Lycium barbarum extract。沒有寫 Layn 或 40%。"
+      }
+    ],
+    "note": "臨床等級只對到這一篇已讀到的摘要。它不是 Layn 批次的試驗。"
+  },
+  "evidenceLevels": ["clinical"],
+  "images": [],
+  "sources": [
+    {
+      "title": "Layn：More than just Goji powder",
+      "url": "https://www.linkedin.com/posts/layn-natural-ingredients-_layneurope-gojiberry-botanicalextracts-activity-7523373420022190080-i-cI",
+      "publisher": "Layn Natural Ingredients",
+      "channel": "exhibition",
+      "accessed": "2026-12-15",
+      "whatItContributes": "2026-11-03 的公司帖寫 Lycium barbarum 水萃取、多醣至少 40%，並邀請到 Food Ingredients Europe 2026 看這一支。沒有寫攤位號或每日毫克。"
+    },
+    {
+      "title": "Layn Product List with Functionalities",
+      "url": "https://layncorp.com/wp-content/uploads/2023/11/Layn-Product-List-with-Functionality-V3.0-compressed-4.pdf",
+      "publisher": "Layn",
+      "channel": "supplier_site",
+      "accessed": "2026-12-15",
+      "whatItContributes": "產品清單有 Goji Extract，並寫萃取原料除了標成油的以外是粉末。清單沒有寫 40% 或多醣。"
+    },
+    {
+      "title": "The effects of Lycium barbarum polysaccharide on oxidative stress and sperm health in varicocele patients",
+      "url": "https://doi.org/10.1016/j.tice.2025.103160",
+      "publisher": "Tissue and Cell",
+      "channel": "paper",
+      "accessed": "2026-12-15",
+      "whatItContributes": "400 mg、兩個月的人體試驗。沒有寫 Layn。"
+    },
+    {
+      "title": "枸杞萃取物",
+      "url": "https://www.nutrisense.com.tw/ingredients/lycium-extract/",
+      "publisher": "生資有限公司",
+      "channel": "other",
+      "accessed": "2026-12-15",
+      "whatItContributes": "台灣頁販售產地中國、多醣 UV 至少 40% 的枸杞萃取，沒有寫 Layn。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-15",
+    "notes": "從 Layn 邀約 Fi Europe 2026 的枸杞帖進入，再對到 layncorp.com 清單上的 Goji Extract。同公司的羅漢果水煎已經收錄。生資與綠茵賣的枸杞萃取沒有寫這個供應商。黑枸杞是另一筆未確認分類，沒有放進這張卡。"
+  }
+}

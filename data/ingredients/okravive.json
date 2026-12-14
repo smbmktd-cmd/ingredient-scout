@@ -1,0 +1,151 @@
+{
+  "id": "okravive",
+  "example": false,
+  "names": {
+    "commonZh": "秋葵果莢萃取",
+    "commonEn": "okra pod extract",
+    "trade": "Okravive（Arjuna Natural 的商品名）",
+    "scientific": "Abelmoschus esculentus。原廠頁與 2025-05-15 說明頁寫 okra pods。Amita 頁寫果莢萃取、多醣至少 10%（UV）。原廠說明頁沒有印這個百分比。平台果實這一筆可供食用；花是另一筆。不是百康的籽萃取 elastOKRA，也不是若亞方舟頁寫的全株、花及籽。"
+  },
+  "supply": {
+    "supplierName": "Arjuna Natural。說明頁同時印印度 Kerala 的 Arjuna Natural Pvt. Ltd. 與美國德州 Irving 的 Arjuna Natural LLC。",
+    "supplierCountry": "印度 Kerala 的 Aluva，以及美國德州 Irving。兩處都留在說明頁上。",
+    "relationship": "unknown",
+    "taiwanPartyName": "漢馨（Arjuna 的其他品牌，頁面沒有 Okravive）；和司特（秋葵萃取，沒有寫 Okravive）；會昌與普禾芬的 Okralin、百康的 elastOKRA、若亞方舟的秋葵萃取物 TG 都是別的貨",
+    "relationshipNote": "2026-12-14 以 Okravive、秋葵萃取、秋葵、Abelmoschus、okra extract、Arjuna Natural，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開頁面。漢馨的 Arjuna Natural 供應商頁列出 Amlamax、BosPure、OXYSTORM、Shoden，沒有 Okravive。同站另文自述是 BCM-95 的台灣唯一代理，那是薑黃，不是秋葵。和司特有秋葵萃取物頁，學名寫 Abelmoschus esculentus、部位對到果實，沒有寫 Okravive 或 Arjuna。會昌與普禾芬賣的是 Nexira 的 Okralin。百康賣日本兵庫的秋葵籽 elastOKRA。若亞方舟的 TG 頁寫萃取自全株、花及籽，花是另一筆未確認分類，而且不是這個商品名。查核日 2026-12-14。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "秋葵、Abelmoschus 命中兩筆。果實這一筆在可供食品使用之原料，備註空白，沒有寫每日毫克上限。花是另一筆，在未確認分類。Okravive 寫的是果莢，對到果實，不是花。商品名是 0 筆。添加物是 0 筆。",
+    "lookupDate": "2026-12-14",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "秋葵",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "秋葵",
+        "restrictionNote": "果實這一筆備註空白。花這一筆寫未經確認其食用安全性前，不得供為食品原料使用。",
+        "unconfirmedSafety": false,
+        "note": "果實是項次 575，id 17726，學名 Abelmoschus esculentus，外文名 Okra, Lady's-fingers，次分類可供直接食用。花是項次 1542，id 16397，同一學名，未確認安全性。這張卡的商品用果莢，不把花那一筆算進來。查詢的 unconfirmedSafety 對的是果實這一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Okravive",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名沒有另列。對上的是果實列名。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "秋葵",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Abelmoschus、Okravive 在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "秋葵",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-12-14 06:15 的更新歷程沒有秋葵或 Abelmoschus。當日原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-14 兩個官方頁的 curl 都是 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。詳細頁連線被中斷。果實與花分屬兩筆，依查詢助手。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Arjuna 產品頁：水溶性秋葵果莢萃取，並寫支持耐力、減輕疲勞。建議量寫 500–1000 mg。頁上沒有印多醣百分比。",
+      "WO2025202860A1：申請人 Arjuna Natural Pte Ltd。說明書把一種秋葵粉寫成多醣 5–50%，並描述休閒跑者 30 天、每天 500 mg 或 1000 mg 的跑步機距離。1000 mg 那一組的距離增幅寫成 62%。這是專利說明書裡的句子，這次沒有打開同內容的期刊論文。"
+    ],
+    "suggestedDosage": "原廠頁與 2025-05-15 說明頁寫 500–1000 mg。Amita 頁的成分表寫 500–1000 mg/天，同頁另一欄寫 800 mg、睡前一次。",
+    "dosageNote": "500–1000 mg 是原廠頁的建議。800 mg 只出現在 Amita 的另一欄。平台果實這一筆沒有寫毫克上限。62% 只留在專利說明書，不把它寫成已發表的試驗結論。多醣至少 10% 是 Amita 頁的句子，原廠這次打開的說明頁沒有印這個百分比。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "WO2025202860A1 A composition for enhancing endurance derived from okra",
+        "url": "https://patents.google.com/patent/WO2025202860A1/en",
+        "note": "申請人 Arjuna Natural Pte Ltd。公開日 2025-10-02。摘要寫秋葵來源的粉末，多醣 5–50%，口服劑量範圍寫 100–2000 mg/天。說明書沒有出現 Okravive 這個商標。"
+      }
+    ],
+    "note": "原廠說明頁寫公司有 35 件以上國際專利，沒有把件號印在 Okravive 這一段。上面這件是這次對到秋葵耐力組成物的公開案。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "專利說明書描述了跑者試驗。2026-12-14 沒有打開一篇期刊論文把材料寫成 Okravive，所以不標臨床證據等級。IHR 的原料目錄也寫這次沒有定位到已發表的人體研究，該頁不是試驗本身。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://arjunanatural.com/wp-content/uploads/2025/06/292x171-V2.jpg",
+      "localPath": "",
+      "caption": "Arjuna Natural 的 Okravive 產品頁圖片。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bharat Nutraverse Expo 2026 exhibitor directory",
+      "url": "https://bharatnutraverse.com/pdf/Exhibitor%20Directory.pdf",
+      "publisher": "Bharat Nutraverse",
+      "channel": "exhibition",
+      "accessed": "2026-12-14",
+      "whatItContributes": "2026 年 9 月 7–9 日新德里展。Arjuna Natural 段把 Okravive 寫成秋葵萃取，並寫耐力與疲勞。同段的 Oxystorm、Shoden、BCM-95 不是這張卡。"
+    },
+    {
+      "title": "Okravive",
+      "url": "https://arjunanatural.com/okravive/",
+      "publisher": "Arjuna Natural",
+      "channel": "supplier_site",
+      "accessed": "2026-12-14",
+      "whatItContributes": "果莢、水溶性、500–1000 mg，以及耐力與疲勞的供應商句子。"
+    },
+    {
+      "title": "Okravive leaflet",
+      "url": "https://arjunanatural.com/wp-content/uploads/2025/05/Okravive_Leaflet-Okra-Extract.pdf",
+      "publisher": "Arjuna Natural",
+      "channel": "supplier_site",
+      "accessed": "2026-12-14",
+      "whatItContributes": "果莢、多醣、劑量 500–1000 mg，以及印度 Kerala 與美國德州兩個地址。"
+    },
+    {
+      "title": "Arjuna Natural",
+      "url": "https://www.hansient.com.tw/supplier/arjuna-natural/",
+      "publisher": "漢馨科技",
+      "channel": "other",
+      "accessed": "2026-12-14",
+      "whatItContributes": "台灣頁列出這家原廠的其他品牌，沒有 Okravive。"
+    },
+    {
+      "title": "秋葵萃取物",
+      "url": "https://healthtake.com.tw/catalog/weight-mgmt/okra-extract/",
+      "publisher": "和司特",
+      "channel": "other",
+      "accessed": "2026-12-14",
+      "whatItContributes": "台灣頁販售秋葵萃取，學名與果實列名對得上，沒有寫 Okravive。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-14",
+    "notes": "從 Bharat Nutraverse Expo 2026 目錄的 Arjuna Natural 段進入 Okravive 產品頁。同段的 Shoden 是南非醉茄、BCM-95 是薑黃，都已經有別的卡或同一學名，沒有放進這張卡。秋葵花那一筆未確認，這支寫的是果莢。"
+  }
+}

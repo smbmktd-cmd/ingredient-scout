@@ -1,0 +1,120 @@
+{
+  "id": "serratiopeptidase",
+  "example": false,
+  "names": {
+    "commonZh": "沙雷肽酶（鋸齒肽酶）",
+    "commonEn": "serratiopeptidase",
+    "trade": "無獨立商品名。EFSA 意見與 OpenEFSA 卷宗寫的是 serratiopeptidase，申請人 Advanced Enzyme Technologies Ltd.，生產菌是 Serratia marcescens NPSC。不是崴達與生資頁的 Serrazimes。",
+    "scientific": "不適用植物學名。酵素由非基因改造的黏質沙雷氏菌 Serratia marcescens 菌株 NPSC 發酵製得。EFSA 寫這株最初從蠶的腸道細菌分離。成品還有麥芽糊精，最多約佔 12%。"
+  },
+  "supply": {
+    "supplierName": "Advanced Enzyme Technologies Ltd.",
+    "supplierCountry": "印度。公司首頁地址寫 Thane (W) 400 604, India。",
+    "relationship": "unknown",
+    "taiwanPartyName": "台灣荃新（藥品原料頁列出這個化合物，沒有寫 Advanced Enzyme）；崴達與生資（Serrazimes，頁面寫不是細菌來源）；雙隆貿易的原料藥許可證已註銷",
+    "relationshipNote": "2026-12-14 以 serratiopeptidase、serrapeptase、沙雷肽酶、舍雷肽酶、鋸齒酵素、鋸齒肽酶、Advanced Enzyme，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開頁面。荃新英文頁把 Serratiopeptidase 放在 pharmaceuticals，CAS 37312-62-2，並寫美國 DMF，沒有出現 Advanced Enzyme 或 NPSC。崴達頁自述獨家代理 ADM Deerland 的 Serrazimes，並寫它是食品級真菌發酵、用來替代細菌來源的鋸齒酵素，活性 600,000 U/g。生資頁同樣寫 Serrazimes 來自 Aspergillus，不是黏質沙雷氏菌。雙隆貿易的衛署藥輸字第 023295 號原料藥「太平洋鋸齒酵素」登記為已於 2010-05-31 註銷。沒有看到把這件歐盟新型食品申請寫成台灣代理的頁。查核日 2026-12-14。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "serratiopeptidase、serrapeptase、Serratia、沙雷肽酶、鋸齒酵素在原料與添加物都是 0 筆，也沒有落在未確認分類。查無不是核准。EFSA 的 30 mg 是歐盟申請劑量，不是台灣平台上的句子。印度把 5 mg、10 mg 錠劑當藥核准，那也不是這一筆。",
+    "lookupDate": "2026-12-14",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "serratiopeptidase",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "serrapeptase、Serratia、沙雷肽酶、舍雷肽酶、鋸齒酵素、黏質沙雷都是 0 筆。沒有看到未確認分類的同名列。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "serratiopeptidase",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "serrapeptase、鋸齒酵素在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "serratiopeptidase",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-12-14 06:15 的更新歷程沒有 serratiopeptidase 或鋸齒酵素。當日原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-14 兩個官方頁的 curl 都是 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。原料與添加物的 0 筆依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。查無資料不是列名。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "EFSA Journal 2026; 意見 10.2903/j.efsa.2026.10425：這份評估的是安全性，不是功效。新型食品以沙雷肽酶為主，穩定劑是麥芽糊精，擬用於沒有腸溶或耐胃酸設計的食品補充品。",
+      "NutraIngredients 2026-12-08：報導引述研究，認為鋸齒肽酶可能減輕組織腫脹與不適。同則寫歐盟目前沒有已核准或懸置的健康宣稱，所以就算日後核准，也不能用補充品廣告講功效。850 人的那項研究這次沒有打開，數字只留在新聞句。"
+    ],
+    "suggestedDosage": "EFSA 意見寫申請的最高每日 30 mg，酵素活性 69,000–90,000 U/天。對象是 10 歲以上，不含孕婦與哺乳婦女。製劑不要做成腸溶或其他耐胃酸形式。",
+    "dosageNote": "30 mg 是歐盟申請書裡的上限，意見結論是這個條件下沒有安全疑慮，不是台灣的核准劑量，也不是功效劑量。EFSA 另寫印度 CDSCO 曾把 5 mg 與 10 mg 錠劑當藥核准。那是藥品劑量，不是這份新型食品的 30 mg。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-14 打開的 EFSA 意見與新聞沒有寫專利號。沒有另核到一件把權利範圍寫成這株 NPSC 新型食品的專利。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "EFSA 意見明確不評估功效。新聞提到的 850 人研究這次沒有打開，所以不標證據等級，也不把抗發炎寫成已核對的臨床結論。"
+  },
+  "evidenceLevels": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "EFSA backs safety of serratiopeptidase for food supplements",
+      "url": "https://www.nutraingredients.com/Article/2026/12/08/efsa-backs-safety-of-serratiopeptidase-for-food-supplements/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-14",
+      "whatItContributes": "2026-12-08 報導 EFSA 的正面安全意見、30 mg、10 歲以上不含孕婦與哺乳，以及尚未取得歐盟上市授權、沒有健康宣稱。"
+    },
+    {
+      "title": "Safety of serratiopeptidase from Serratia marcescens NPSC as a novel food",
+      "url": "https://doi.org/10.2903/j.efsa.2026.10425",
+      "publisher": "EFSA Journal",
+      "channel": "paper",
+      "accessed": "2026-12-14",
+      "whatItContributes": "申請人 Advanced Enzyme Technologies Ltd.、菌株 NPSC、麥芽糊精、30 mg 與 69,000–90,000 U/天，以及這不是功效評估。"
+    },
+    {
+      "title": "Serratiopeptidase",
+      "url": "https://newin.com.tw/en/pharmaceuticals/5810/",
+      "publisher": "台灣荃新",
+      "channel": "other",
+      "accessed": "2026-12-14",
+      "whatItContributes": "台灣頁把這個化合物放在藥品原料，CAS 37312-62-2，寫美國 DMF。沒有寫 Advanced Enzyme。"
+    },
+    {
+      "title": "Serrazimes",
+      "url": "https://www.wedar.com/product/serrazimes",
+      "publisher": "崴達國際",
+      "channel": "other",
+      "accessed": "2026-12-14",
+      "whatItContributes": "該公司自述獨家代理的是真菌來源的 Serrazimes，並寫它不是細菌來源的鋸齒酵素。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-14",
+    "notes": "從 NutraIngredients 2026-12-08 的 EFSA 報導進入意見全文。新聞沒有給商品名。崴達的 Serrazimes 與已註銷的雙隆原料藥都不是這株 NPSC。"
+  }
+}

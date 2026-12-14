@@ -7,6 +7,731 @@ window.INGREDIENT_CATALOG = {
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-14",
+      "example": false,
+      "notes": "正式五筆。主管道：沙雷肽酶為新聞；enXtra、Furoslim、Okravive 為展覽；PrimaVie 為產業報導。未收未確認安全性項目：TetraSOD 的周氏扁藻（Tetraselmis chuii，項次 1575）、EstroG-100 的糙蘇（Phlomis umbrosa，項次 1413）與韓國當歸（Angelica gigas，項次 1205）、Zembrin 的松葉菊（Sceletium tortuosum，項次 1478）、Pomanox 的全果（石榴的花、葉、果皮，項次 1655）、ABC 市場報告裡的水飛薊（Silybum marianum，項次 1181）與鋸棕櫚（項次 1482）、DiosVein Forte 裡的橙皮苷（柑果苷，項次 1687）、Novaberin 的印度小檗（項次 1231）、含銀杏葉的管花肉蓯蓉複方（銀杏葉，項次 1182）、假馬齒莧（項次 1225）、RipFACTOR 的绒毛戴星草（項次 1490）、芒果葉（項次 1368）。enXtra 不是來裕的 DERMALAB，也不是台東南薑粉。Furoslim 不是 IGOB131。Okravive 的果莢不是秋葵花，也不是若亞方舟頁寫的全株、花及籽。沙雷肽酶不是 Serrazimes。PrimaVie 不是 Sensoril。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2026-12-08 的 EFSA 報導進入意見全文。新聞沒有給商品名。崴達的 Serrazimes 與已註銷的雙隆原料藥都不是這株 NPSC。",
+            "scoutDate": "2026-12-14"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "EFSA Journal 2026; 意見 10.2903/j.efsa.2026.10425：這份評估的是安全性，不是功效。新型食品以沙雷肽酶為主，穩定劑是麥芽糊精，擬用於沒有腸溶或耐胃酸設計的食品補充品。",
+              "NutraIngredients 2026-12-08：報導引述研究，認為鋸齒肽酶可能減輕組織腫脹與不適。同則寫歐盟目前沒有已核准或懸置的健康宣稱，所以就算日後核准，也不能用補充品廣告講功效。850 人的那項研究這次沒有打開，數字只留在新聞句。"
+            ],
+            "dosageNote": "30 mg 是歐盟申請書裡的上限，意見結論是這個條件下沒有安全疑慮，不是台灣的核准劑量，也不是功效劑量。EFSA 另寫印度 CDSCO 曾把 5 mg 與 10 mg 錠劑當藥核准。那是藥品劑量，不是這份新型食品的 30 mg。",
+            "suggestedDosage": "EFSA 意見寫申請的最高每日 30 mg，酵素活性 69,000–90,000 U/天。對象是 10 歲以上，不含孕婦與哺乳婦女。製劑不要做成腸溶或其他耐胃酸形式。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "serratiopeptidase",
+          "images": [],
+          "literature": {
+            "note": "EFSA 意見明確不評估功效。新聞提到的 850 人研究這次沒有打開，所以不標證據等級，也不把抗發炎寫成已核對的臨床結論。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "serratiopeptidase",
+            "commonZh": "沙雷肽酶（鋸齒肽酶）",
+            "scientific": "不適用植物學名。酵素由非基因改造的黏質沙雷氏菌 Serratia marcescens 菌株 NPSC 發酵製得。EFSA 寫這株最初從蠶的腸道細菌分離。成品還有麥芽糊精，最多約佔 12%。",
+            "trade": "無獨立商品名。EFSA 意見與 OpenEFSA 卷宗寫的是 serratiopeptidase，申請人 Advanced Enzyme Technologies Ltd.，生產菌是 Serratia marcescens NPSC。不是崴達與生資頁的 Serrazimes。"
+          },
+          "patent": {
+            "note": "2026-12-14 打開的 EFSA 意見與新聞沒有寫專利號。沒有另核到一件把權利範圍寫成這株 NPSC 新型食品的專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-14",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "EFSA backs safety of serratiopeptidase for food supplements",
+              "url": "https://www.nutraingredients.com/Article/2026/12/08/efsa-backs-safety-of-serratiopeptidase-for-food-supplements/",
+              "whatItContributes": "2026-12-08 報導 EFSA 的正面安全意見、30 mg、10 歲以上不含孕婦與哺乳，以及尚未取得歐盟上市授權、沒有健康宣稱。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "paper",
+              "publisher": "EFSA Journal",
+              "title": "Safety of serratiopeptidase from Serratia marcescens NPSC as a novel food",
+              "url": "https://doi.org/10.2903/j.efsa.2026.10425",
+              "whatItContributes": "申請人 Advanced Enzyme Technologies Ltd.、菌株 NPSC、麥芽糊精、30 mg 與 69,000–90,000 U/天，以及這不是功效評估。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "other",
+              "publisher": "台灣荃新",
+              "title": "Serratiopeptidase",
+              "url": "https://newin.com.tw/en/pharmaceuticals/5810/",
+              "whatItContributes": "台灣頁把這個化合物放在藥品原料，CAS 37312-62-2，寫美國 DMF。沒有寫 Advanced Enzyme。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "other",
+              "publisher": "崴達國際",
+              "title": "Serrazimes",
+              "url": "https://www.wedar.com/product/serrazimes",
+              "whatItContributes": "該公司自述獨家代理的是真菌來源的 Serrazimes，並寫它不是細菌來源的鋸齒酵素。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-14 以 serratiopeptidase、serrapeptase、沙雷肽酶、舍雷肽酶、鋸齒酵素、鋸齒肽酶、Advanced Enzyme，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開頁面。荃新英文頁把 Serratiopeptidase 放在 pharmaceuticals，CAS 37312-62-2，並寫美國 DMF，沒有出現 Advanced Enzyme 或 NPSC。崴達頁自述獨家代理 ADM Deerland 的 Serrazimes，並寫它是食品級真菌發酵、用來替代細菌來源的鋸齒酵素，活性 600,000 U/g。生資頁同樣寫 Serrazimes 來自 Aspergillus，不是黏質沙雷氏菌。雙隆貿易的衛署藥輸字第 023295 號原料藥「太平洋鋸齒酵素」登記為已於 2010-05-31 註銷。沒有看到把這件歐盟新型食品申請寫成台灣代理的頁。查核日 2026-12-14。",
+            "supplierCountry": "印度。公司首頁地址寫 Thane (W) 400 604, India。",
+            "supplierName": "Advanced Enzyme Technologies Ltd.",
+            "taiwanPartyName": "台灣荃新（藥品原料頁列出這個化合物，沒有寫 Advanced Enzyme）；崴達與生資（Serrazimes，頁面寫不是細菌來源）；雙隆貿易的原料藥許可證已註銷"
+          },
+          "tfda": {
+            "evidenceNotes": "serratiopeptidase、serrapeptase、Serratia、沙雷肽酶、鋸齒酵素在原料與添加物都是 0 筆，也沒有落在未確認分類。查無不是核准。EFSA 的 30 mg 是歐盟申請劑量，不是台灣平台上的句子。印度把 5 mg、10 mg 錠劑當藥核准，那也不是這一筆。",
+            "lookupDate": "2026-12-14",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-14 兩個官方頁的 curl 都是 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。原料與添加物的 0 筆依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。查無資料不是列名。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "serratiopeptidase",
+                "matchedName": "",
+                "note": "serrapeptase、Serratia、沙雷肽酶、舍雷肽酶、鋸齒酵素、黏質沙雷都是 0 筆。沒有看到未確認分類的同名列。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "serratiopeptidase",
+                "matchedName": "",
+                "note": "serrapeptase、鋸齒酵素在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "serratiopeptidase",
+                "matchedName": "",
+                "note": "2026-12-14 06:15 的更新歷程沒有 serratiopeptidase 或鋸齒酵素。當日原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 的 OmniActive 展商頁進入產品頁。展商頁把植物寫成 Alpina Galanga。同頁的 Lutemax 2020 已經收錄，沒有放進這張卡。來裕的化妝品根莖提取物與台東南薑粉都不是這個商品名。",
+            "scoutDate": "2026-12-14"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "OmniActive 產品頁：Alpinia galanga 萃取，不含咖啡因。頁上寫 300 mg 可支持注意力、警覺與最長約 5 小時的精神能量，並寫對心率、血壓與睡眠沒有負面影響。這些是供應商頁的句子。",
+              "Srivastava、Mennemeier、Pimple，Journal of the American College of Nutrition，2017：隨機雙盲交叉，59 人、18–40 歲、有咖啡因飲用習慣。專有萃取寫成 E-AG-01，文末寫市售名是 EnXtra。E-AG-01 組的警覺分數在 1、3、5 小時比基線增加 11.65±23.94、12.50±19.73、12.62±0.68 毫秒，其中 3 小時對安慰劑 p=0.042。與咖啡因合併的那一組，3 小時的平均反應時間少 15.55 毫秒（p=0.026）。這篇摘要沒有印出毫克。"
+            ],
+            "dosageNote": "300 mg 是供應商頁與漢馨頁的數字，不是平台上的上限，也不是這篇摘要裡的句子。平台沒有寫毫克，寫的是香辛調味、適量使用。把 300 mg 當成日常補充，和「僅以達香辛調味目的」不是同一句。",
+            "suggestedDosage": "OmniActive 頁與漢馨頁寫每天 300 mg。2017 年論文摘要沒有寫毫克。US10946059B2 請求項寫 100–900 mg 的水萃取。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "enxtra",
+          "images": [
+            {
+              "caption": "enxtra.com 官網上的 enXtra 圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://images.squarespace-cdn.com/content/v1/63976a44e846c93ad71459ad/52eb5dd1-4c87-45dc-ade3-5210cf0b86dc/Microsite+Images+-+enXtra.jpg"
+            }
+          ],
+          "literature": {
+            "note": "OmniActive 頁另列數篇臨床。這次打開的是 2017 年這篇，臨床等級只對到它。",
+            "refs": [
+              {
+                "note": "試驗由 Enovate Biolife 出資並提供樣品。作者寫 E-AG-01 的市售名是 EnXtra。摘要有 3 小時的組間差，沒有寫 300 mg。",
+                "title": "Srivastava 等，Alpinia galanga 與警覺、持續注意力，J Am Coll Nutr 2017;36(8):631-639",
+                "url": "https://doi.org/10.1080/07315724.2017.1342576"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "greater galangal rhizome extract",
+            "commonZh": "大高良薑根莖萃取（南薑）",
+            "scientific": "Alpinia galanga。漢馨產品頁寫栽種三年的成熟根莖、水萃取。enxtra.com 寫 root。平台部位是根莖。不是高良薑 Alpinia officinarum。",
+            "trade": "enXtra（OmniActive 的商品名。SupplySide 展商頁寫 enXtra Alpina Galanga，Alpina 是頁上的拼法）"
+          },
+          "patent": {
+            "note": "OmniActive 2021-02-16 新聞稿把公開號 US20180221430A1 的核准請求項寫成 enXtra 的用途專利，並與 Enovate Biolife 一起宣布。商標和受讓人要分開看。",
+            "refs": [
+              {
+                "note": "受讓人是 Enovate Biolife LLC，不是 OmniActive。請求項 1 是 100–900 mg、不含甲基丁香酚的 Alpinia galanga 水萃取，用來改善認知表現，並寫可溶於水、醇或兩者。請求項沒有出現 enXtra 這個商標。",
+                "title": "US10946059B2 Formulation containing an extract of Alpinia galanga",
+                "url": "https://patents.google.com/patent/US10946059B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-14",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global",
+              "title": "OmniActive Health Technologies，SupplySide Global 2026 展商頁",
+              "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=153205&FromPage=Exhibitors.aspx&IndexInList=914&ListByBooth=true&Nav=False&ParentBoothID=",
+              "whatItContributes": "攤位 5273。公司介紹把 enXtra 與能量、專注寫在一起，品牌列寫 enXtra Alpina Galanga。聯絡地在美國紐澤西 Bridgewater。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "supplier_site",
+              "publisher": "OmniActive",
+              "title": "enXtra",
+              "url": "https://omniactives.com/product/enxtra/",
+              "whatItContributes": "Alpinia galanga、300 mg、不含咖啡因，以及注意力與最長約 5 小時的供應商句子。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "other",
+              "publisher": "漢馨科技",
+              "title": "enXtra 南薑萃取物（香料）",
+              "url": "https://www.hansient.com.tw/product/enxtra-%e5%8d%97%e8%96%91%e8%90%83%e5%8f%96%e7%89%a9/",
+              "whatItContributes": "台灣頁販售這一支，寫原廠 OmniActive、產地印度、根莖、每天 300 mg、專利欄寫有。沒有寫代理。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "paper",
+              "publisher": "Journal of the American College of Nutrition",
+              "title": "Effect of Alpinia galanga on Mental Alertness and Sustained Attention With or Without Caffeine",
+              "url": "https://doi.org/10.1080/07315724.2017.1342576",
+              "whatItContributes": "交叉試驗的警覺分數，以及 E-AG-01 的市售名寫成 EnXtra。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-14 以 enXtra、南薑、大高良薑、Alpinia galanga、OmniActive，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開頁面。漢馨產品頁寫原廠 OmniActive、產地印度、專利欄寫有，分類是香料，沒有寫總代理或獨家。同站 OmniActive 供應商頁把 enXtra 列在品項下，也沒有寫代理。foodadditives.iwiki.tw 寫登錄碼 TFAB30000348676、英文名 enXtra Alpinia Galanga Extract，漢馨同時是輸入業與販售業，頁上寫更新於 2026-12-02；食藥署登錄原頁這次打不開，不把這組登錄碼升格成已核對的官方登記。來裕頁的原料廠牌是 DERMALAB、INCI 是根莖提取物，用途寫化妝品，不是 enXtra。香辛深淵賣台東產南薑粉，不是這一支萃取。查核日 2026-12-14。",
+            "supplierCountry": "展商頁聯絡地在美國紐澤西 Bridgewater。漢馨寫產地印度。2021 年新聞稿同時寫印度孟買與美國紐澤西 Morristown。三處都留下。",
+            "supplierName": "OmniActive Health Technologies。2021-02-16 新聞稿把專利與 Enovate Biolife 一起宣布。",
+            "taiwanPartyName": "漢馨科技有限公司（販售這一支）；來裕的大高良薑根莖提取物是 DERMALAB，不是 enXtra；香辛深淵賣的是台東南薑粉"
+          },
+          "tfda": {
+            "evidenceNotes": "大高良薑、南薑、Alpinia galanga 命中同一筆，部位根莖，不是未確認分類。次分類是供香辛調味使用，備註寫僅以達香辛調味目的、適量使用。沒有寫每日毫克上限。enXtra 這個商品名是 0 筆。搜高良薑會同時撞到高良薑 Alpinia officinarum。添加物規格是 0 筆。",
+            "lookupDate": "2026-12-14",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-14 兩個官方頁的 curl 都是 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。稍早原料平臺的未確認分類列表頁有打開，id 17227 的詳細頁隨後連線被中斷。筆數與內文依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "大高良薑",
+                "matchedName": "大高良薑；南薑",
+                "note": "項次 591，id 17227。學名 Alpinia galanga (L.), Languas galanga。外文名 Greater galangallongwas, Siameseginger。南薑、Alpinia galanga 命中同一筆。次分類是草、木本植物類(3)供香辛調味使用。",
+                "restrictionNote": "根莖。可作為賦予食品特殊香味或風味，惟該等品項僅以達香辛調味目的，適量使用為宜。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "enXtra",
+                "matchedName": "",
+                "note": "商品名沒有另列。對上的是植物列名。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "高良薑",
+                "matchedName": "高良薑；大高良薑；南薑",
+                "note": "兩筆都在可供食品使用之原料。大高良薑的中文名含有「高良薑」所以被一起搜到。不是益智 Alpinia oxyphylla，那一筆在未確認分類。",
+                "restrictionNote": "高良薑是 Alpinia officinarum 的根莖，同樣寫僅供香辛調味、適量使用。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "南薑",
+                "matchedName": "",
+                "note": "大高良薑、Alpinia galanga、enXtra、高良薑在添加物規格是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "大高良薑",
+                "matchedName": "",
+                "note": "助手資料檔的更新歷程從 2026-11-01 06:50 到 2026-12-14 06:15，共 44 筆，沒有大高良薑、南薑、enXtra 或 Alpinia galanga。原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02，詳細頁時間戳 2026-12-14 06:15。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Bharat Nutraverse Expo 2026 廠商目錄的 Chereso 段進入品牌頁。目錄裡的 Shoden、BCM-95 是別的學名，沒有放進這張卡。統園的 IGOB131 與宸品沒有寫品牌的種子萃取都不是 Furoslim。",
+            "scoutDate": "2026-12-14"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Chereso 品牌頁：Irvingia gabonensis，並寫支持代謝與能量消耗、脂聯素，以及減少碳水化合物吸收。頁上沒有寫毫克，也沒有寫白蛋白百分比。",
+              "Chereso 原料表與 CPHI 頁：種子萃取，商標 FUROSLIM，規格白蛋白 8%，用途寫體重與食慾。這是規格，不是試驗結果。"
+            ],
+            "dosageNote": "150 mg 的吃法若取上限，一天是 600 mg，高過平台寫的每日 300 mg。250 mg 低於這個上限。兩種吃法都是其他頁的句子，不是平台核准的療程。這次沒有打開一篇把材料寫成 Furoslim 的論文，所以不把 IGOB131 試驗的人數或體重差寫進來。",
+            "suggestedDosage": "Chereso 一份膠囊說明寫每顆 150 mg，一次 1–2 顆、一天兩次、餐前。Bioverve 的說明頁寫常見配方是每天 250 mg。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "furoslim",
+          "images": [
+            {
+              "caption": "Chereso 品牌頁上的 Furoslim 圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.chereso.net/wp-content/uploads/2022/03/furo.png"
+            }
+          ],
+          "literature": {
+            "note": "ClinicalTrials.gov NCT00645775 的材料名是 IGOB131，每天 250 mg，不是 Furoslim。不把那篇的體重句子算成這一支的臨床結果，也不標證據等級。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "African mango seed extract",
+            "commonZh": "非洲芒果種子萃取",
+            "scientific": "Irvingia gabonensis。Chereso 原料表寫種子，規格白蛋白 8%。不是愛文芒果 Mangifera indica，也不是統園頁的 IGOB131。",
+            "trade": "Furoslim（Chereso 的商品名。品牌頁與 CPHI 頁亦寫 FUROSLIM）"
+          },
+          "patent": {
+            "note": "Bharat Nutraverse 2026 廠商目錄寫 Chereso 的各品牌合計有 32 件專利、33 件商標，沒有把件號對到 Furoslim。2026-12-14 沒有另核到一件請求項寫著 Furoslim 的專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-14",
+              "channel": "exhibition",
+              "publisher": "Bharat Nutraverse",
+              "title": "Bharat Nutraverse Expo 2026 exhibitor directory",
+              "url": "https://bharatnutraverse.com/pdf/Exhibitor%20Directory.pdf",
+              "whatItContributes": "2026 年 9 月 7–9 日新德里展的廠商目錄。Chereso 段把 Furoslim 寫成 Irvingia gabonensis，並寫代謝與能量消耗。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "supplier_site",
+              "publisher": "Chereso",
+              "title": "Branded ingredients",
+              "url": "https://www.chereso.net/branded-ingredients/",
+              "whatItContributes": "Furoslim 的供應商句子：代謝、能量消耗、脂聯素，以及碳水化合物吸收。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "other",
+              "publisher": "CPHI Online / Chemical Resources",
+              "title": "Irvingia Gabonensis Extract (Furoslim)",
+              "url": "https://www.cphi-online.com/product/irvingia-gabonensis-extract-furoslim/",
+              "whatItContributes": "種子、白蛋白 8%、商標 FUROSLIM，公司在印度 Panchkula。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "other",
+              "publisher": "統園企業",
+              "title": "非洲芒果種子萃取物",
+              "url": "https://www.tyig.com.tw/web/product/product_in.jsp?dm_no=DM1585834353649&lang=tw&pdid=PD1587091011455&sub_no=DM1585834497190",
+              "whatItContributes": "該公司自述是 IGOB131 的台灣獨家授權代理。頁上沒有 Furoslim。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "other",
+              "publisher": "宸品",
+              "title": "非洲芒果種子萃取物",
+              "url": "https://www.champion-bio.com/tw/product-detail/african-mango-extract/",
+              "whatItContributes": "台灣頁販售印度來源的非洲芒果種子水萃，沒有寫 Furoslim 或 Chereso。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-14 以 Furoslim、FUROSLIM、Chereso、Chemical Resources、Irvingia、非洲芒果、非洲芒果種子，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開頁面。沒有看到把 Furoslim 或 Chereso 寫成台灣代理的公司頁。統園產品頁自述是美國 Gateway Health Alliances 的 IGOB131 台灣獨家授權代理，頁上沒有 Furoslim。會昌頁寫 IGOB131 由統園獨家代理，同樣沒有 Furoslim。宸品原料頁寫印度來源的非洲芒果種子水萃，沒有寫 Furoslim、Chereso 或白蛋白 8%。同植物不等於同品牌。查核日 2026-12-14。",
+            "supplierCountry": "印度。CPHI 寫 Panchkula，Haryana。",
+            "supplierName": "Chereso（Chemical Resources）。CPHI 頁的公司名是 Chemical Resources，地址在印度 Panchkula。",
+            "taiwanPartyName": "統園企業（該公司自述，對象是 IGOB131，不是 Furoslim）；會昌頁轉述統園；宸品股份有限公司（販售沒有寫品牌的非洲芒果種子萃取）"
+          },
+          "tfda": {
+            "evidenceNotes": "非洲芒果、Irvingia 命中同一筆，中文名就是非洲芒果種子萃取物，部位種子，不是未確認分類。備註寫每日食用限量 300 mg。Furoslim 這個商品名是 0 筆。添加物是 0 筆。",
+            "lookupDate": "2026-12-14",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-14 兩個官方頁的 curl 都是 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。id 17378 的詳細頁連線被中斷。筆數與內文依查詢助手。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "非洲芒果",
+                "matchedName": "非洲芒果種子萃取物",
+                "note": "項次 745，id 17378。學名 Irvingia gabonensis。外文名 Africa mango seed extract。次分類是草、木本植物類來源製取之原料。Irvingia 命中同一筆。",
+                "restrictionNote": "種子。每日食用限量為 300 mg。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Furoslim",
+                "matchedName": "",
+                "note": "商品名沒有另列。對上的是種子萃取物這一筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "非洲芒果",
+                "matchedName": "",
+                "note": "Irvingia、Furoslim 在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "非洲芒果",
+                "matchedName": "",
+                "note": "2026-12-14 06:15 的更新歷程沒有非洲芒果或 Irvingia。當日原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Bharat Nutraverse Expo 2026 目錄的 Arjuna Natural 段進入 Okravive 產品頁。同段的 Shoden 是南非醉茄、BCM-95 是薑黃，都已經有別的卡或同一學名，沒有放進這張卡。秋葵花那一筆未確認，這支寫的是果莢。",
+            "scoutDate": "2026-12-14"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Arjuna 產品頁：水溶性秋葵果莢萃取，並寫支持耐力、減輕疲勞。建議量寫 500–1000 mg。頁上沒有印多醣百分比。",
+              "WO2025202860A1：申請人 Arjuna Natural Pte Ltd。說明書把一種秋葵粉寫成多醣 5–50%，並描述休閒跑者 30 天、每天 500 mg 或 1000 mg 的跑步機距離。1000 mg 那一組的距離增幅寫成 62%。這是專利說明書裡的句子，這次沒有打開同內容的期刊論文。"
+            ],
+            "dosageNote": "500–1000 mg 是原廠頁的建議。800 mg 只出現在 Amita 的另一欄。平台果實這一筆沒有寫毫克上限。62% 只留在專利說明書，不把它寫成已發表的試驗結論。多醣至少 10% 是 Amita 頁的句子，原廠這次打開的說明頁沒有印這個百分比。",
+            "suggestedDosage": "原廠頁與 2025-05-15 說明頁寫 500–1000 mg。Amita 頁的成分表寫 500–1000 mg/天，同頁另一欄寫 800 mg、睡前一次。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "okravive",
+          "images": [
+            {
+              "caption": "Arjuna Natural 的 Okravive 產品頁圖片。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://arjunanatural.com/wp-content/uploads/2025/06/292x171-V2.jpg"
+            }
+          ],
+          "literature": {
+            "note": "專利說明書描述了跑者試驗。2026-12-14 沒有打開一篇期刊論文把材料寫成 Okravive，所以不標臨床證據等級。IHR 的原料目錄也寫這次沒有定位到已發表的人體研究，該頁不是試驗本身。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "okra pod extract",
+            "commonZh": "秋葵果莢萃取",
+            "scientific": "Abelmoschus esculentus。原廠頁與 2025-05-15 說明頁寫 okra pods。Amita 頁寫果莢萃取、多醣至少 10%（UV）。原廠說明頁沒有印這個百分比。平台果實這一筆可供食用；花是另一筆。不是百康的籽萃取 elastOKRA，也不是若亞方舟頁寫的全株、花及籽。",
+            "trade": "Okravive（Arjuna Natural 的商品名）"
+          },
+          "patent": {
+            "note": "原廠說明頁寫公司有 35 件以上國際專利，沒有把件號印在 Okravive 這一段。上面這件是這次對到秋葵耐力組成物的公開案。",
+            "refs": [
+              {
+                "note": "申請人 Arjuna Natural Pte Ltd。公開日 2025-10-02。摘要寫秋葵來源的粉末，多醣 5–50%，口服劑量範圍寫 100–2000 mg/天。說明書沒有出現 Okravive 這個商標。",
+                "title": "WO2025202860A1 A composition for enhancing endurance derived from okra",
+                "url": "https://patents.google.com/patent/WO2025202860A1/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-14",
+              "channel": "exhibition",
+              "publisher": "Bharat Nutraverse",
+              "title": "Bharat Nutraverse Expo 2026 exhibitor directory",
+              "url": "https://bharatnutraverse.com/pdf/Exhibitor%20Directory.pdf",
+              "whatItContributes": "2026 年 9 月 7–9 日新德里展。Arjuna Natural 段把 Okravive 寫成秋葵萃取，並寫耐力與疲勞。同段的 Oxystorm、Shoden、BCM-95 不是這張卡。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "supplier_site",
+              "publisher": "Arjuna Natural",
+              "title": "Okravive",
+              "url": "https://arjunanatural.com/okravive/",
+              "whatItContributes": "果莢、水溶性、500–1000 mg，以及耐力與疲勞的供應商句子。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "supplier_site",
+              "publisher": "Arjuna Natural",
+              "title": "Okravive leaflet",
+              "url": "https://arjunanatural.com/wp-content/uploads/2025/05/Okravive_Leaflet-Okra-Extract.pdf",
+              "whatItContributes": "果莢、多醣、劑量 500–1000 mg，以及印度 Kerala 與美國德州兩個地址。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "other",
+              "publisher": "漢馨科技",
+              "title": "Arjuna Natural",
+              "url": "https://www.hansient.com.tw/supplier/arjuna-natural/",
+              "whatItContributes": "台灣頁列出這家原廠的其他品牌，沒有 Okravive。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "other",
+              "publisher": "和司特",
+              "title": "秋葵萃取物",
+              "url": "https://healthtake.com.tw/catalog/weight-mgmt/okra-extract/",
+              "whatItContributes": "台灣頁販售秋葵萃取，學名與果實列名對得上，沒有寫 Okravive。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-14 以 Okravive、秋葵萃取、秋葵、Abelmoschus、okra extract、Arjuna Natural，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開頁面。漢馨的 Arjuna Natural 供應商頁列出 Amlamax、BosPure、OXYSTORM、Shoden，沒有 Okravive。同站另文自述是 BCM-95 的台灣唯一代理，那是薑黃，不是秋葵。和司特有秋葵萃取物頁，學名寫 Abelmoschus esculentus、部位對到果實，沒有寫 Okravive 或 Arjuna。會昌與普禾芬賣的是 Nexira 的 Okralin。百康賣日本兵庫的秋葵籽 elastOKRA。若亞方舟的 TG 頁寫萃取自全株、花及籽，花是另一筆未確認分類，而且不是這個商品名。查核日 2026-12-14。",
+            "supplierCountry": "印度 Kerala 的 Aluva，以及美國德州 Irving。兩處都留在說明頁上。",
+            "supplierName": "Arjuna Natural。說明頁同時印印度 Kerala 的 Arjuna Natural Pvt. Ltd. 與美國德州 Irving 的 Arjuna Natural LLC。",
+            "taiwanPartyName": "漢馨（Arjuna 的其他品牌，頁面沒有 Okravive）；和司特（秋葵萃取，沒有寫 Okravive）；會昌與普禾芬的 Okralin、百康的 elastOKRA、若亞方舟的秋葵萃取物 TG 都是別的貨"
+          },
+          "tfda": {
+            "evidenceNotes": "秋葵、Abelmoschus 命中兩筆。果實這一筆在可供食品使用之原料，備註空白，沒有寫每日毫克上限。花是另一筆，在未確認分類。Okravive 寫的是果莢，對到果實，不是花。商品名是 0 筆。添加物是 0 筆。",
+            "lookupDate": "2026-12-14",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-14 兩個官方頁的 curl 都是 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。詳細頁連線被中斷。果實與花分屬兩筆，依查詢助手。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "秋葵",
+                "matchedName": "秋葵",
+                "note": "果實是項次 575，id 17726，學名 Abelmoschus esculentus，外文名 Okra, Lady's-fingers，次分類可供直接食用。花是項次 1542，id 16397，同一學名，未確認安全性。這張卡的商品用果莢，不把花那一筆算進來。查詢的 unconfirmedSafety 對的是果實這一筆。",
+                "restrictionNote": "果實這一筆備註空白。花這一筆寫未經確認其食用安全性前，不得供為食品原料使用。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Okravive",
+                "matchedName": "",
+                "note": "商品名沒有另列。對上的是果實列名。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "秋葵",
+                "matchedName": "",
+                "note": "Abelmoschus、Okravive 在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "秋葵",
+                "matchedName": "",
+                "note": "2026-12-14 06:15 的更新歷程沒有秋葵或 Abelmoschus。當日原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Food Technology 2026-12-08 的適應原稿進入。稿點名的是 shilajit extract，沒有品牌。同段的蟲草菌絲體與絞股藍已經有別的卡。再對到 Natreon 的 PrimaVie 與 2016 年那篇用這個商品名的試驗。大醫生技的 Sensoril 是同一家公司的另一支原料。",
+            "scoutDate": "2026-12-14"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Food Technology 2026-12-08：適應原趨勢稿把 shilajit extract 寫成正在增加的原料，與蟲草菌絲體、絞股藍並列。沒有寫 PrimaVie，也沒有寫毫克。",
+              "Das 等，Journal of Medicinal Food，2016：過重或第一級肥胖成人，口服精製喜來芝。材料寫 Natreon 的 PrimaVie，每天 250 mg 兩次，先 8 週，再加 4 週併跑步機。8 週後肌肉裡一群細胞外基質基因上調。血糖、血脂、肌酸激酶與肌紅素沒有因補充而改變。論文寫標準化為富里酸當量不低於 60.3%（其中富里酸 50%，游離與結合的二苯并-α-吡喃酮 10.3%）。"
+            ],
+            "dosageNote": "250 mg 兩次是這篇論文的試驗劑量，不是平台上的數字，這次也沒有打開寫著建議攝取量的原廠規格頁。另一篇 2019 年皮膚轉錄組論文把 PrimaVie 寫成富里酸與當量至少 60%，和 60.3% 的拆法不完全相同，都留下。",
+            "suggestedDosage": "2016 年這篇用的是每天 250 mg、一天兩次，連續 8 週，其後 4 週同樣劑量並加上運動。US11077045 的皮膚試驗寫 125 mg 或 250 mg、一天兩次、14 週。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "primavie",
+          "images": [],
+          "literature": {
+            "note": "2019 年 Journal of the American College of Nutrition 的皮膚轉錄組（doi:10.1080/07315724.2018.1564088）也寫 PrimaVie，125 mg 或 250 mg、一天兩次、14 週。這次臨床等級對到 2016 年這篇已打開的全文；皮膚那篇的百分比只用來對規格。",
+            "refs": [
+              {
+                "note": "材料是 PrimaVie，250 mg、一天兩次。ClinicalTrials.gov 編號 NCT02026414。主要看到的是肌肉基因表現，不是體重。",
+                "title": "Das 等，口服喜來芝與骨骼肌轉錄組，J Med Food 2016;19(7):701-709",
+                "url": "https://doi.org/10.1089/jmf.2016.0010"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "purified shilajit",
+            "commonZh": "精製喜來芝",
+            "scientific": "不適用植物學名。2016 年 Journal of the International Society of Sports Nutrition 寫它是喜馬拉雅岩石滲出的礦物瀝青，由 Natreon 純化。不是同公司的南非醉茄 Sensoril，也不是餘甘子 Capros。",
+            "trade": "PrimaVie（Natreon 的精製喜來芝商品名。論文亦寫 PrimaVie Shilajit、PVS）"
+          },
+          "patent": {
+            "note": "2016 年肌肉論文把相關專利寫成 US 6,969,612、6,440,436、6,558,712、8,894,993 與 EP 1 387 614。6,969,612 和說明書裡的 6,869,612 差一位數，兩處都留下，不自行改號。",
+            "refs": [
+              {
+                "note": "受讓人 Natreon, Inc.。請求項是每天使用喜來芝或其成分以改善皮膚微灌流，人體劑量範圍寫約 20–2000 mg，另一項寫約 100–500 mg。說明書把 PrimaVie 寫成 US 6,869,612 與 US 6,558,712 所描述的精製萃取。",
+                "title": "US11077045B2 Blood microperfusion to skin by Shilajit",
+                "url": "https://patents.google.com/patent/US11077045B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-14",
+              "channel": "industry_report",
+              "publisher": "Food Technology / Institute of Food Technologists",
+              "title": "Keep Calm and Add Adaptogens",
+              "url": "https://www.ift.org/food-technology-magazine/keep-calm-and-add-adaptogens",
+              "whatItContributes": "2026-12-08 的適應原趨勢稿把 shilajit extract 列為正在增加的原料。沒有寫 PrimaVie。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "paper",
+              "publisher": "Journal of Medicinal Food",
+              "title": "The human skeletal muscle transcriptome in response to oral shilajit supplementation",
+              "url": "https://doi.org/10.1089/jmf.2016.0010",
+              "whatItContributes": "Natreon、PrimaVie、250 mg 一天兩次、富里酸當量 60.3%，以及 8 週的肌肉基因結果。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "patent",
+              "publisher": "USPTO / Google Patents",
+              "title": "US11077045B2 Blood microperfusion to skin by Shilajit",
+              "url": "https://patents.google.com/patent/US11077045B2/en",
+              "whatItContributes": "受讓人 Natreon，以及說明書把 PrimaVie 連到較早的兩件美國專利。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "other",
+              "publisher": "大醫生技",
+              "title": "Sensoril",
+              "url": "https://www.greencome.com.tw/Sensoril",
+              "whatItContributes": "該公司自述 Sensoril 來自 Natreon。頁面沒有 PrimaVie 或喜來芝。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-14 以 PrimaVie、shilajit、喜來芝、石蜜、Natreon，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各查一輪，並打開綠茵生技代理目錄、怡得原料表、生資原料列表、漢和原料頁與大醫生技的 Sensoril 頁。這些頁沒有把 PrimaVie 或喜來芝寫成在售原料。大醫生技頁自述 Sensoril 來自美國 Natreon，內文沒有 PrimaVie，所以不把南非醉茄的代理升格到喜來芝。2008 年 NutraIngredients 寫 Maypro 經銷 Natreon 的亞洲市場並點名 PrimaVie，沒有寫台灣公司，也不把 2008 年的協議當成現在的代理。這輪查完，這一支商品名本次查無台灣關聯廠商。查核日 2026-12-14。",
+            "supplierCountry": "美國。2016 年肌肉論文寫膠囊由 Natreon, Inc.（紐澤西 New Brunswick）提供。同篇有一位作者單位在印度加爾各答的 Natreon India。US11077045 的受讓人也是 Natreon, Inc.。",
+            "supplierName": "Natreon, Inc.",
+            "taiwanPartyName": "大醫生技（該公司自述代理的是 Natreon 的 Sensoril，頁面沒有 PrimaVie）"
+          },
+          "tfda": {
+            "evidenceNotes": "PrimaVie、shilajit、喜來芝在原料與添加物都是 0 筆，也沒有落在未確認分類。查無不是核准。論文裡的富里酸百分比與每日毫克都不是平台上的句子。",
+            "lookupDate": "2026-12-14",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-14 兩個官方頁的 curl 都是 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。原料與添加物的 0 筆依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。查無資料不是列名。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "喜來芝",
+                "matchedName": "",
+                "note": "shilajit、PrimaVie、石蜜都是 0 筆。沒有看到未確認分類的同名列。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "喜來芝",
+                "matchedName": "",
+                "note": "shilajit、PrimaVie 在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "喜來芝",
+                "matchedName": "",
+                "note": "2026-12-14 06:15 的更新歷程沒有喜來芝、shilajit 或 PrimaVie。當日原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-14 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-13",
       "example": false,
       "notes": "正式五筆。主管道：GS4 PLUS 為新聞；AMPAK 洋車前子殼、Givaudan 瓜拿納為展覽；Vegadelight、Purallis 為產業報導。未收未確認安全性項目：Novaberin 的印度小檗（Berberis aristata）、Fenavari 與 SRI-81 的總序天冬（Asparagus racemosus）、Sleeproot 的纈草（Valeriana officinalis）、TestFactor 的絨毛戴星草（Sphaeranthus indicus）、VeriPalmetto 的鋸棕櫚、NūGensia 的嗜粘蛋白阿克曼菌、富含生育三烯酚之棕櫚油萃取物（Elaeis guineensis，id 16416）、冰島地衣（Cetraria islandica，id 16105；不是 Vegadelight 的 Cladonia rangiferina）、秋葵花（id 16397；Digexin 的果實有列名，但複方含已收錄的南非醉茄）、葡萄糖胺硫酸鹽（id 16030，公告不以食品管理）。GS4 PLUS 不是綠茵目錄上沒寫品牌的武靴葉萃取粉。晶華自述 Sabinsa 獨家總代理，頁面沒有點名 GS4 PLUS。和司特的洋車前子殼頁沒有寫 AMPAK。聖馥欣的 22% 咖啡因規格沒有寫 Givaudan。恒宜寫西班牙，Givaudan 頁寫巴西。Biowell 的新聞稿是 Somato，不是 Vegadelight。Purallis 的台灣綠藻公司頁這次打不開，不把檢索裡的停產句寫成已核對。",
@@ -43054,6 +43779,167 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 的 OmniActive 展商頁進入產品頁。展商頁把植物寫成 Alpina Galanga。同頁的 Lutemax 2020 已經收錄，沒有放進這張卡。來裕的化妝品根莖提取物與台東南薑粉都不是這個商品名。",
+        "scoutDate": "2026-12-14"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "OmniActive 產品頁：Alpinia galanga 萃取，不含咖啡因。頁上寫 300 mg 可支持注意力、警覺與最長約 5 小時的精神能量，並寫對心率、血壓與睡眠沒有負面影響。這些是供應商頁的句子。",
+          "Srivastava、Mennemeier、Pimple，Journal of the American College of Nutrition，2017：隨機雙盲交叉，59 人、18–40 歲、有咖啡因飲用習慣。專有萃取寫成 E-AG-01，文末寫市售名是 EnXtra。E-AG-01 組的警覺分數在 1、3、5 小時比基線增加 11.65±23.94、12.50±19.73、12.62±0.68 毫秒，其中 3 小時對安慰劑 p=0.042。與咖啡因合併的那一組，3 小時的平均反應時間少 15.55 毫秒（p=0.026）。這篇摘要沒有印出毫克。"
+        ],
+        "dosageNote": "300 mg 是供應商頁與漢馨頁的數字，不是平台上的上限，也不是這篇摘要裡的句子。平台沒有寫毫克，寫的是香辛調味、適量使用。把 300 mg 當成日常補充，和「僅以達香辛調味目的」不是同一句。",
+        "suggestedDosage": "OmniActive 頁與漢馨頁寫每天 300 mg。2017 年論文摘要沒有寫毫克。US10946059B2 請求項寫 100–900 mg 的水萃取。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "enxtra",
+      "images": [
+        {
+          "caption": "enxtra.com 官網上的 enXtra 圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://images.squarespace-cdn.com/content/v1/63976a44e846c93ad71459ad/52eb5dd1-4c87-45dc-ade3-5210cf0b86dc/Microsite+Images+-+enXtra.jpg"
+        }
+      ],
+      "literature": {
+        "note": "OmniActive 頁另列數篇臨床。這次打開的是 2017 年這篇，臨床等級只對到它。",
+        "refs": [
+          {
+            "note": "試驗由 Enovate Biolife 出資並提供樣品。作者寫 E-AG-01 的市售名是 EnXtra。摘要有 3 小時的組間差，沒有寫 300 mg。",
+            "title": "Srivastava 等，Alpinia galanga 與警覺、持續注意力，J Am Coll Nutr 2017;36(8):631-639",
+            "url": "https://doi.org/10.1080/07315724.2017.1342576"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "greater galangal rhizome extract",
+        "commonZh": "大高良薑根莖萃取（南薑）",
+        "scientific": "Alpinia galanga。漢馨產品頁寫栽種三年的成熟根莖、水萃取。enxtra.com 寫 root。平台部位是根莖。不是高良薑 Alpinia officinarum。",
+        "trade": "enXtra（OmniActive 的商品名。SupplySide 展商頁寫 enXtra Alpina Galanga，Alpina 是頁上的拼法）"
+      },
+      "patent": {
+        "note": "OmniActive 2021-02-16 新聞稿把公開號 US20180221430A1 的核准請求項寫成 enXtra 的用途專利，並與 Enovate Biolife 一起宣布。商標和受讓人要分開看。",
+        "refs": [
+          {
+            "note": "受讓人是 Enovate Biolife LLC，不是 OmniActive。請求項 1 是 100–900 mg、不含甲基丁香酚的 Alpinia galanga 水萃取，用來改善認知表現，並寫可溶於水、醇或兩者。請求項沒有出現 enXtra 這個商標。",
+            "title": "US10946059B2 Formulation containing an extract of Alpinia galanga",
+            "url": "https://patents.google.com/patent/US10946059B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-14",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global",
+          "title": "OmniActive Health Technologies，SupplySide Global 2026 展商頁",
+          "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=153205&FromPage=Exhibitors.aspx&IndexInList=914&ListByBooth=true&Nav=False&ParentBoothID=",
+          "whatItContributes": "攤位 5273。公司介紹把 enXtra 與能量、專注寫在一起，品牌列寫 enXtra Alpina Galanga。聯絡地在美國紐澤西 Bridgewater。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "supplier_site",
+          "publisher": "OmniActive",
+          "title": "enXtra",
+          "url": "https://omniactives.com/product/enxtra/",
+          "whatItContributes": "Alpinia galanga、300 mg、不含咖啡因，以及注意力與最長約 5 小時的供應商句子。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "other",
+          "publisher": "漢馨科技",
+          "title": "enXtra 南薑萃取物（香料）",
+          "url": "https://www.hansient.com.tw/product/enxtra-%e5%8d%97%e8%96%91%e8%90%83%e5%8f%96%e7%89%a9/",
+          "whatItContributes": "台灣頁販售這一支，寫原廠 OmniActive、產地印度、根莖、每天 300 mg、專利欄寫有。沒有寫代理。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "paper",
+          "publisher": "Journal of the American College of Nutrition",
+          "title": "Effect of Alpinia galanga on Mental Alertness and Sustained Attention With or Without Caffeine",
+          "url": "https://doi.org/10.1080/07315724.2017.1342576",
+          "whatItContributes": "交叉試驗的警覺分數，以及 E-AG-01 的市售名寫成 EnXtra。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-14 以 enXtra、南薑、大高良薑、Alpinia galanga、OmniActive，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開頁面。漢馨產品頁寫原廠 OmniActive、產地印度、專利欄寫有，分類是香料，沒有寫總代理或獨家。同站 OmniActive 供應商頁把 enXtra 列在品項下，也沒有寫代理。foodadditives.iwiki.tw 寫登錄碼 TFAB30000348676、英文名 enXtra Alpinia Galanga Extract，漢馨同時是輸入業與販售業，頁上寫更新於 2026-12-02；食藥署登錄原頁這次打不開，不把這組登錄碼升格成已核對的官方登記。來裕頁的原料廠牌是 DERMALAB、INCI 是根莖提取物，用途寫化妝品，不是 enXtra。香辛深淵賣台東產南薑粉，不是這一支萃取。查核日 2026-12-14。",
+        "supplierCountry": "展商頁聯絡地在美國紐澤西 Bridgewater。漢馨寫產地印度。2021 年新聞稿同時寫印度孟買與美國紐澤西 Morristown。三處都留下。",
+        "supplierName": "OmniActive Health Technologies。2021-02-16 新聞稿把專利與 Enovate Biolife 一起宣布。",
+        "taiwanPartyName": "漢馨科技有限公司（販售這一支）；來裕的大高良薑根莖提取物是 DERMALAB，不是 enXtra；香辛深淵賣的是台東南薑粉"
+      },
+      "tfda": {
+        "evidenceNotes": "大高良薑、南薑、Alpinia galanga 命中同一筆，部位根莖，不是未確認分類。次分類是供香辛調味使用，備註寫僅以達香辛調味目的、適量使用。沒有寫每日毫克上限。enXtra 這個商品名是 0 筆。搜高良薑會同時撞到高良薑 Alpinia officinarum。添加物規格是 0 筆。",
+        "lookupDate": "2026-12-14",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-14 兩個官方頁的 curl 都是 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。稍早原料平臺的未確認分類列表頁有打開，id 17227 的詳細頁隨後連線被中斷。筆數與內文依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "大高良薑",
+            "matchedName": "大高良薑；南薑",
+            "note": "項次 591，id 17227。學名 Alpinia galanga (L.), Languas galanga。外文名 Greater galangallongwas, Siameseginger。南薑、Alpinia galanga 命中同一筆。次分類是草、木本植物類(3)供香辛調味使用。",
+            "restrictionNote": "根莖。可作為賦予食品特殊香味或風味，惟該等品項僅以達香辛調味目的，適量使用為宜。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "enXtra",
+            "matchedName": "",
+            "note": "商品名沒有另列。對上的是植物列名。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "高良薑",
+            "matchedName": "高良薑；大高良薑；南薑",
+            "note": "兩筆都在可供食品使用之原料。大高良薑的中文名含有「高良薑」所以被一起搜到。不是益智 Alpinia oxyphylla，那一筆在未確認分類。",
+            "restrictionNote": "高良薑是 Alpinia officinarum 的根莖，同樣寫僅供香辛調味、適量使用。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "南薑",
+            "matchedName": "",
+            "note": "大高良薑、Alpinia galanga、enXtra、高良薑在添加物規格是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "大高良薑",
+            "matchedName": "",
+            "note": "助手資料檔的更新歷程從 2026-11-01 06:50 到 2026-12-14 06:15，共 44 筆，沒有大高良薑、南薑、enXtra 或 Alpinia galanga。原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02，詳細頁時間戳 2026-12-14 06:15。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "news",
         "notes": "從 NutraIngredients 2026-10-09 的代謝科學彙整進入 Epax NovusLipid 頁、British Journal of Nutrition 與挪威專利 NO348700，再對原廠經銷名單、韋鎮、綠茵、會昌與誠鴻。誠鴻的 CETO3 是 Grøntvedt，沒有併成這支。黍鯡沒有拿來當成鯡魚。",
         "scoutDate": "2026-11-22"
@@ -44724,6 +45610,151 @@ window.INGREDIENT_CATALOG = {
             "keyword": "毛喉",
             "matchedName": "",
             "note": "助手更新歷程（2026-11-01 至 2026-11-14）沒有這筆異動。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Bharat Nutraverse Expo 2026 廠商目錄的 Chereso 段進入品牌頁。目錄裡的 Shoden、BCM-95 是別的學名，沒有放進這張卡。統園的 IGOB131 與宸品沒有寫品牌的種子萃取都不是 Furoslim。",
+        "scoutDate": "2026-12-14"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Chereso 品牌頁：Irvingia gabonensis，並寫支持代謝與能量消耗、脂聯素，以及減少碳水化合物吸收。頁上沒有寫毫克，也沒有寫白蛋白百分比。",
+          "Chereso 原料表與 CPHI 頁：種子萃取，商標 FUROSLIM，規格白蛋白 8%，用途寫體重與食慾。這是規格，不是試驗結果。"
+        ],
+        "dosageNote": "150 mg 的吃法若取上限，一天是 600 mg，高過平台寫的每日 300 mg。250 mg 低於這個上限。兩種吃法都是其他頁的句子，不是平台核准的療程。這次沒有打開一篇把材料寫成 Furoslim 的論文，所以不把 IGOB131 試驗的人數或體重差寫進來。",
+        "suggestedDosage": "Chereso 一份膠囊說明寫每顆 150 mg，一次 1–2 顆、一天兩次、餐前。Bioverve 的說明頁寫常見配方是每天 250 mg。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "furoslim",
+      "images": [
+        {
+          "caption": "Chereso 品牌頁上的 Furoslim 圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.chereso.net/wp-content/uploads/2022/03/furo.png"
+        }
+      ],
+      "literature": {
+        "note": "ClinicalTrials.gov NCT00645775 的材料名是 IGOB131，每天 250 mg，不是 Furoslim。不把那篇的體重句子算成這一支的臨床結果，也不標證據等級。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "African mango seed extract",
+        "commonZh": "非洲芒果種子萃取",
+        "scientific": "Irvingia gabonensis。Chereso 原料表寫種子，規格白蛋白 8%。不是愛文芒果 Mangifera indica，也不是統園頁的 IGOB131。",
+        "trade": "Furoslim（Chereso 的商品名。品牌頁與 CPHI 頁亦寫 FUROSLIM）"
+      },
+      "patent": {
+        "note": "Bharat Nutraverse 2026 廠商目錄寫 Chereso 的各品牌合計有 32 件專利、33 件商標，沒有把件號對到 Furoslim。2026-12-14 沒有另核到一件請求項寫著 Furoslim 的專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-14",
+          "channel": "exhibition",
+          "publisher": "Bharat Nutraverse",
+          "title": "Bharat Nutraverse Expo 2026 exhibitor directory",
+          "url": "https://bharatnutraverse.com/pdf/Exhibitor%20Directory.pdf",
+          "whatItContributes": "2026 年 9 月 7–9 日新德里展的廠商目錄。Chereso 段把 Furoslim 寫成 Irvingia gabonensis，並寫代謝與能量消耗。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "supplier_site",
+          "publisher": "Chereso",
+          "title": "Branded ingredients",
+          "url": "https://www.chereso.net/branded-ingredients/",
+          "whatItContributes": "Furoslim 的供應商句子：代謝、能量消耗、脂聯素，以及碳水化合物吸收。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "other",
+          "publisher": "CPHI Online / Chemical Resources",
+          "title": "Irvingia Gabonensis Extract (Furoslim)",
+          "url": "https://www.cphi-online.com/product/irvingia-gabonensis-extract-furoslim/",
+          "whatItContributes": "種子、白蛋白 8%、商標 FUROSLIM，公司在印度 Panchkula。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "other",
+          "publisher": "統園企業",
+          "title": "非洲芒果種子萃取物",
+          "url": "https://www.tyig.com.tw/web/product/product_in.jsp?dm_no=DM1585834353649&lang=tw&pdid=PD1587091011455&sub_no=DM1585834497190",
+          "whatItContributes": "該公司自述是 IGOB131 的台灣獨家授權代理。頁上沒有 Furoslim。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "other",
+          "publisher": "宸品",
+          "title": "非洲芒果種子萃取物",
+          "url": "https://www.champion-bio.com/tw/product-detail/african-mango-extract/",
+          "whatItContributes": "台灣頁販售印度來源的非洲芒果種子水萃，沒有寫 Furoslim 或 Chereso。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-14 以 Furoslim、FUROSLIM、Chereso、Chemical Resources、Irvingia、非洲芒果、非洲芒果種子，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開頁面。沒有看到把 Furoslim 或 Chereso 寫成台灣代理的公司頁。統園產品頁自述是美國 Gateway Health Alliances 的 IGOB131 台灣獨家授權代理，頁上沒有 Furoslim。會昌頁寫 IGOB131 由統園獨家代理，同樣沒有 Furoslim。宸品原料頁寫印度來源的非洲芒果種子水萃，沒有寫 Furoslim、Chereso 或白蛋白 8%。同植物不等於同品牌。查核日 2026-12-14。",
+        "supplierCountry": "印度。CPHI 寫 Panchkula，Haryana。",
+        "supplierName": "Chereso（Chemical Resources）。CPHI 頁的公司名是 Chemical Resources，地址在印度 Panchkula。",
+        "taiwanPartyName": "統園企業（該公司自述，對象是 IGOB131，不是 Furoslim）；會昌頁轉述統園；宸品股份有限公司（販售沒有寫品牌的非洲芒果種子萃取）"
+      },
+      "tfda": {
+        "evidenceNotes": "非洲芒果、Irvingia 命中同一筆，中文名就是非洲芒果種子萃取物，部位種子，不是未確認分類。備註寫每日食用限量 300 mg。Furoslim 這個商品名是 0 筆。添加物是 0 筆。",
+        "lookupDate": "2026-12-14",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-14 兩個官方頁的 curl 都是 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。id 17378 的詳細頁連線被中斷。筆數與內文依查詢助手。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "非洲芒果",
+            "matchedName": "非洲芒果種子萃取物",
+            "note": "項次 745，id 17378。學名 Irvingia gabonensis。外文名 Africa mango seed extract。次分類是草、木本植物類來源製取之原料。Irvingia 命中同一筆。",
+            "restrictionNote": "種子。每日食用限量為 300 mg。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Furoslim",
+            "matchedName": "",
+            "note": "商品名沒有另列。對上的是種子萃取物這一筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "非洲芒果",
+            "matchedName": "",
+            "note": "Irvingia、Furoslim 在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "非洲芒果",
+            "matchedName": "",
+            "note": "2026-12-14 06:15 的更新歷程沒有非洲芒果或 Irvingia。當日原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -56974,6 +58005,157 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Bharat Nutraverse Expo 2026 目錄的 Arjuna Natural 段進入 Okravive 產品頁。同段的 Shoden 是南非醉茄、BCM-95 是薑黃，都已經有別的卡或同一學名，沒有放進這張卡。秋葵花那一筆未確認，這支寫的是果莢。",
+        "scoutDate": "2026-12-14"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Arjuna 產品頁：水溶性秋葵果莢萃取，並寫支持耐力、減輕疲勞。建議量寫 500–1000 mg。頁上沒有印多醣百分比。",
+          "WO2025202860A1：申請人 Arjuna Natural Pte Ltd。說明書把一種秋葵粉寫成多醣 5–50%，並描述休閒跑者 30 天、每天 500 mg 或 1000 mg 的跑步機距離。1000 mg 那一組的距離增幅寫成 62%。這是專利說明書裡的句子，這次沒有打開同內容的期刊論文。"
+        ],
+        "dosageNote": "500–1000 mg 是原廠頁的建議。800 mg 只出現在 Amita 的另一欄。平台果實這一筆沒有寫毫克上限。62% 只留在專利說明書，不把它寫成已發表的試驗結論。多醣至少 10% 是 Amita 頁的句子，原廠這次打開的說明頁沒有印這個百分比。",
+        "suggestedDosage": "原廠頁與 2025-05-15 說明頁寫 500–1000 mg。Amita 頁的成分表寫 500–1000 mg/天，同頁另一欄寫 800 mg、睡前一次。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "okravive",
+      "images": [
+        {
+          "caption": "Arjuna Natural 的 Okravive 產品頁圖片。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://arjunanatural.com/wp-content/uploads/2025/06/292x171-V2.jpg"
+        }
+      ],
+      "literature": {
+        "note": "專利說明書描述了跑者試驗。2026-12-14 沒有打開一篇期刊論文把材料寫成 Okravive，所以不標臨床證據等級。IHR 的原料目錄也寫這次沒有定位到已發表的人體研究，該頁不是試驗本身。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "okra pod extract",
+        "commonZh": "秋葵果莢萃取",
+        "scientific": "Abelmoschus esculentus。原廠頁與 2025-05-15 說明頁寫 okra pods。Amita 頁寫果莢萃取、多醣至少 10%（UV）。原廠說明頁沒有印這個百分比。平台果實這一筆可供食用；花是另一筆。不是百康的籽萃取 elastOKRA，也不是若亞方舟頁寫的全株、花及籽。",
+        "trade": "Okravive（Arjuna Natural 的商品名）"
+      },
+      "patent": {
+        "note": "原廠說明頁寫公司有 35 件以上國際專利，沒有把件號印在 Okravive 這一段。上面這件是這次對到秋葵耐力組成物的公開案。",
+        "refs": [
+          {
+            "note": "申請人 Arjuna Natural Pte Ltd。公開日 2025-10-02。摘要寫秋葵來源的粉末，多醣 5–50%，口服劑量範圍寫 100–2000 mg/天。說明書沒有出現 Okravive 這個商標。",
+            "title": "WO2025202860A1 A composition for enhancing endurance derived from okra",
+            "url": "https://patents.google.com/patent/WO2025202860A1/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-14",
+          "channel": "exhibition",
+          "publisher": "Bharat Nutraverse",
+          "title": "Bharat Nutraverse Expo 2026 exhibitor directory",
+          "url": "https://bharatnutraverse.com/pdf/Exhibitor%20Directory.pdf",
+          "whatItContributes": "2026 年 9 月 7–9 日新德里展。Arjuna Natural 段把 Okravive 寫成秋葵萃取，並寫耐力與疲勞。同段的 Oxystorm、Shoden、BCM-95 不是這張卡。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "supplier_site",
+          "publisher": "Arjuna Natural",
+          "title": "Okravive",
+          "url": "https://arjunanatural.com/okravive/",
+          "whatItContributes": "果莢、水溶性、500–1000 mg，以及耐力與疲勞的供應商句子。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "supplier_site",
+          "publisher": "Arjuna Natural",
+          "title": "Okravive leaflet",
+          "url": "https://arjunanatural.com/wp-content/uploads/2025/05/Okravive_Leaflet-Okra-Extract.pdf",
+          "whatItContributes": "果莢、多醣、劑量 500–1000 mg，以及印度 Kerala 與美國德州兩個地址。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "other",
+          "publisher": "漢馨科技",
+          "title": "Arjuna Natural",
+          "url": "https://www.hansient.com.tw/supplier/arjuna-natural/",
+          "whatItContributes": "台灣頁列出這家原廠的其他品牌，沒有 Okravive。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "other",
+          "publisher": "和司特",
+          "title": "秋葵萃取物",
+          "url": "https://healthtake.com.tw/catalog/weight-mgmt/okra-extract/",
+          "whatItContributes": "台灣頁販售秋葵萃取，學名與果實列名對得上，沒有寫 Okravive。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-14 以 Okravive、秋葵萃取、秋葵、Abelmoschus、okra extract、Arjuna Natural，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開頁面。漢馨的 Arjuna Natural 供應商頁列出 Amlamax、BosPure、OXYSTORM、Shoden，沒有 Okravive。同站另文自述是 BCM-95 的台灣唯一代理，那是薑黃，不是秋葵。和司特有秋葵萃取物頁，學名寫 Abelmoschus esculentus、部位對到果實，沒有寫 Okravive 或 Arjuna。會昌與普禾芬賣的是 Nexira 的 Okralin。百康賣日本兵庫的秋葵籽 elastOKRA。若亞方舟的 TG 頁寫萃取自全株、花及籽，花是另一筆未確認分類，而且不是這個商品名。查核日 2026-12-14。",
+        "supplierCountry": "印度 Kerala 的 Aluva，以及美國德州 Irving。兩處都留在說明頁上。",
+        "supplierName": "Arjuna Natural。說明頁同時印印度 Kerala 的 Arjuna Natural Pvt. Ltd. 與美國德州 Irving 的 Arjuna Natural LLC。",
+        "taiwanPartyName": "漢馨（Arjuna 的其他品牌，頁面沒有 Okravive）；和司特（秋葵萃取，沒有寫 Okravive）；會昌與普禾芬的 Okralin、百康的 elastOKRA、若亞方舟的秋葵萃取物 TG 都是別的貨"
+      },
+      "tfda": {
+        "evidenceNotes": "秋葵、Abelmoschus 命中兩筆。果實這一筆在可供食品使用之原料，備註空白，沒有寫每日毫克上限。花是另一筆，在未確認分類。Okravive 寫的是果莢，對到果實，不是花。商品名是 0 筆。添加物是 0 筆。",
+        "lookupDate": "2026-12-14",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-14 兩個官方頁的 curl 都是 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。詳細頁連線被中斷。果實與花分屬兩筆，依查詢助手。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "秋葵",
+            "matchedName": "秋葵",
+            "note": "果實是項次 575，id 17726，學名 Abelmoschus esculentus，外文名 Okra, Lady's-fingers，次分類可供直接食用。花是項次 1542，id 16397，同一學名，未確認安全性。這張卡的商品用果莢，不把花那一筆算進來。查詢的 unconfirmedSafety 對的是果實這一筆。",
+            "restrictionNote": "果實這一筆備註空白。花這一筆寫未經確認其食用安全性前，不得供為食品原料使用。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Okravive",
+            "matchedName": "",
+            "note": "商品名沒有另列。對上的是果實列名。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "秋葵",
+            "matchedName": "",
+            "note": "Abelmoschus、Okravive 在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "秋葵",
+            "matchedName": "",
+            "note": "2026-12-14 06:15 的更新歷程沒有秋葵或 Abelmoschus。當日原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "news",
         "notes": "從 NutraIngredients 2026-09-16 獲獎新聞進入，再對 Puredia 產品頁、2023 年論文與 2008 年 Yang 論文。台灣關聯用 Omegia、可麗妍、沙棘油搭配代理、經銷；官網當天打不開，改開 Wayback 2025-02-09 的麥司克目錄。",
         "scoutDate": "2026-11-14"
@@ -59253,6 +60435,140 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 Food Technology 2026-12-08 的適應原稿進入。稿點名的是 shilajit extract，沒有品牌。同段的蟲草菌絲體與絞股藍已經有別的卡。再對到 Natreon 的 PrimaVie 與 2016 年那篇用這個商品名的試驗。大醫生技的 Sensoril 是同一家公司的另一支原料。",
+        "scoutDate": "2026-12-14"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Food Technology 2026-12-08：適應原趨勢稿把 shilajit extract 寫成正在增加的原料，與蟲草菌絲體、絞股藍並列。沒有寫 PrimaVie，也沒有寫毫克。",
+          "Das 等，Journal of Medicinal Food，2016：過重或第一級肥胖成人，口服精製喜來芝。材料寫 Natreon 的 PrimaVie，每天 250 mg 兩次，先 8 週，再加 4 週併跑步機。8 週後肌肉裡一群細胞外基質基因上調。血糖、血脂、肌酸激酶與肌紅素沒有因補充而改變。論文寫標準化為富里酸當量不低於 60.3%（其中富里酸 50%，游離與結合的二苯并-α-吡喃酮 10.3%）。"
+        ],
+        "dosageNote": "250 mg 兩次是這篇論文的試驗劑量，不是平台上的數字，這次也沒有打開寫著建議攝取量的原廠規格頁。另一篇 2019 年皮膚轉錄組論文把 PrimaVie 寫成富里酸與當量至少 60%，和 60.3% 的拆法不完全相同，都留下。",
+        "suggestedDosage": "2016 年這篇用的是每天 250 mg、一天兩次，連續 8 週，其後 4 週同樣劑量並加上運動。US11077045 的皮膚試驗寫 125 mg 或 250 mg、一天兩次、14 週。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "primavie",
+      "images": [],
+      "literature": {
+        "note": "2019 年 Journal of the American College of Nutrition 的皮膚轉錄組（doi:10.1080/07315724.2018.1564088）也寫 PrimaVie，125 mg 或 250 mg、一天兩次、14 週。這次臨床等級對到 2016 年這篇已打開的全文；皮膚那篇的百分比只用來對規格。",
+        "refs": [
+          {
+            "note": "材料是 PrimaVie，250 mg、一天兩次。ClinicalTrials.gov 編號 NCT02026414。主要看到的是肌肉基因表現，不是體重。",
+            "title": "Das 等，口服喜來芝與骨骼肌轉錄組，J Med Food 2016;19(7):701-709",
+            "url": "https://doi.org/10.1089/jmf.2016.0010"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "purified shilajit",
+        "commonZh": "精製喜來芝",
+        "scientific": "不適用植物學名。2016 年 Journal of the International Society of Sports Nutrition 寫它是喜馬拉雅岩石滲出的礦物瀝青，由 Natreon 純化。不是同公司的南非醉茄 Sensoril，也不是餘甘子 Capros。",
+        "trade": "PrimaVie（Natreon 的精製喜來芝商品名。論文亦寫 PrimaVie Shilajit、PVS）"
+      },
+      "patent": {
+        "note": "2016 年肌肉論文把相關專利寫成 US 6,969,612、6,440,436、6,558,712、8,894,993 與 EP 1 387 614。6,969,612 和說明書裡的 6,869,612 差一位數，兩處都留下，不自行改號。",
+        "refs": [
+          {
+            "note": "受讓人 Natreon, Inc.。請求項是每天使用喜來芝或其成分以改善皮膚微灌流，人體劑量範圍寫約 20–2000 mg，另一項寫約 100–500 mg。說明書把 PrimaVie 寫成 US 6,869,612 與 US 6,558,712 所描述的精製萃取。",
+            "title": "US11077045B2 Blood microperfusion to skin by Shilajit",
+            "url": "https://patents.google.com/patent/US11077045B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-14",
+          "channel": "industry_report",
+          "publisher": "Food Technology / Institute of Food Technologists",
+          "title": "Keep Calm and Add Adaptogens",
+          "url": "https://www.ift.org/food-technology-magazine/keep-calm-and-add-adaptogens",
+          "whatItContributes": "2026-12-08 的適應原趨勢稿把 shilajit extract 列為正在增加的原料。沒有寫 PrimaVie。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "paper",
+          "publisher": "Journal of Medicinal Food",
+          "title": "The human skeletal muscle transcriptome in response to oral shilajit supplementation",
+          "url": "https://doi.org/10.1089/jmf.2016.0010",
+          "whatItContributes": "Natreon、PrimaVie、250 mg 一天兩次、富里酸當量 60.3%，以及 8 週的肌肉基因結果。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "patent",
+          "publisher": "USPTO / Google Patents",
+          "title": "US11077045B2 Blood microperfusion to skin by Shilajit",
+          "url": "https://patents.google.com/patent/US11077045B2/en",
+          "whatItContributes": "受讓人 Natreon，以及說明書把 PrimaVie 連到較早的兩件美國專利。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "other",
+          "publisher": "大醫生技",
+          "title": "Sensoril",
+          "url": "https://www.greencome.com.tw/Sensoril",
+          "whatItContributes": "該公司自述 Sensoril 來自 Natreon。頁面沒有 PrimaVie 或喜來芝。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-14 以 PrimaVie、shilajit、喜來芝、石蜜、Natreon，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各查一輪，並打開綠茵生技代理目錄、怡得原料表、生資原料列表、漢和原料頁與大醫生技的 Sensoril 頁。這些頁沒有把 PrimaVie 或喜來芝寫成在售原料。大醫生技頁自述 Sensoril 來自美國 Natreon，內文沒有 PrimaVie，所以不把南非醉茄的代理升格到喜來芝。2008 年 NutraIngredients 寫 Maypro 經銷 Natreon 的亞洲市場並點名 PrimaVie，沒有寫台灣公司，也不把 2008 年的協議當成現在的代理。這輪查完，這一支商品名本次查無台灣關聯廠商。查核日 2026-12-14。",
+        "supplierCountry": "美國。2016 年肌肉論文寫膠囊由 Natreon, Inc.（紐澤西 New Brunswick）提供。同篇有一位作者單位在印度加爾各答的 Natreon India。US11077045 的受讓人也是 Natreon, Inc.。",
+        "supplierName": "Natreon, Inc.",
+        "taiwanPartyName": "大醫生技（該公司自述代理的是 Natreon 的 Sensoril，頁面沒有 PrimaVie）"
+      },
+      "tfda": {
+        "evidenceNotes": "PrimaVie、shilajit、喜來芝在原料與添加物都是 0 筆，也沒有落在未確認分類。查無不是核准。論文裡的富里酸百分比與每日毫克都不是平台上的句子。",
+        "lookupDate": "2026-12-14",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-14 兩個官方頁的 curl 都是 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。原料與添加物的 0 筆依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。查無資料不是列名。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "喜來芝",
+            "matchedName": "",
+            "note": "shilajit、PrimaVie、石蜜都是 0 筆。沒有看到未確認分類的同名列。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "喜來芝",
+            "matchedName": "",
+            "note": "shilajit、PrimaVie 在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "喜來芝",
+            "matchedName": "",
+            "note": "2026-12-14 06:15 的更新歷程沒有喜來芝、shilajit 或 PrimaVie。當日原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
       }
     },
     {
@@ -62273,6 +63589,126 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2026-12-08 的 EFSA 報導進入意見全文。新聞沒有給商品名。崴達的 Serrazimes 與已註銷的雙隆原料藥都不是這株 NPSC。",
+        "scoutDate": "2026-12-14"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "EFSA Journal 2026; 意見 10.2903/j.efsa.2026.10425：這份評估的是安全性，不是功效。新型食品以沙雷肽酶為主，穩定劑是麥芽糊精，擬用於沒有腸溶或耐胃酸設計的食品補充品。",
+          "NutraIngredients 2026-12-08：報導引述研究，認為鋸齒肽酶可能減輕組織腫脹與不適。同則寫歐盟目前沒有已核准或懸置的健康宣稱，所以就算日後核准，也不能用補充品廣告講功效。850 人的那項研究這次沒有打開，數字只留在新聞句。"
+        ],
+        "dosageNote": "30 mg 是歐盟申請書裡的上限，意見結論是這個條件下沒有安全疑慮，不是台灣的核准劑量，也不是功效劑量。EFSA 另寫印度 CDSCO 曾把 5 mg 與 10 mg 錠劑當藥核准。那是藥品劑量，不是這份新型食品的 30 mg。",
+        "suggestedDosage": "EFSA 意見寫申請的最高每日 30 mg，酵素活性 69,000–90,000 U/天。對象是 10 歲以上，不含孕婦與哺乳婦女。製劑不要做成腸溶或其他耐胃酸形式。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "serratiopeptidase",
+      "images": [],
+      "literature": {
+        "note": "EFSA 意見明確不評估功效。新聞提到的 850 人研究這次沒有打開，所以不標證據等級，也不把抗發炎寫成已核對的臨床結論。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "serratiopeptidase",
+        "commonZh": "沙雷肽酶（鋸齒肽酶）",
+        "scientific": "不適用植物學名。酵素由非基因改造的黏質沙雷氏菌 Serratia marcescens 菌株 NPSC 發酵製得。EFSA 寫這株最初從蠶的腸道細菌分離。成品還有麥芽糊精，最多約佔 12%。",
+        "trade": "無獨立商品名。EFSA 意見與 OpenEFSA 卷宗寫的是 serratiopeptidase，申請人 Advanced Enzyme Technologies Ltd.，生產菌是 Serratia marcescens NPSC。不是崴達與生資頁的 Serrazimes。"
+      },
+      "patent": {
+        "note": "2026-12-14 打開的 EFSA 意見與新聞沒有寫專利號。沒有另核到一件把權利範圍寫成這株 NPSC 新型食品的專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-14",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "EFSA backs safety of serratiopeptidase for food supplements",
+          "url": "https://www.nutraingredients.com/Article/2026/12/08/efsa-backs-safety-of-serratiopeptidase-for-food-supplements/",
+          "whatItContributes": "2026-12-08 報導 EFSA 的正面安全意見、30 mg、10 歲以上不含孕婦與哺乳，以及尚未取得歐盟上市授權、沒有健康宣稱。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "paper",
+          "publisher": "EFSA Journal",
+          "title": "Safety of serratiopeptidase from Serratia marcescens NPSC as a novel food",
+          "url": "https://doi.org/10.2903/j.efsa.2026.10425",
+          "whatItContributes": "申請人 Advanced Enzyme Technologies Ltd.、菌株 NPSC、麥芽糊精、30 mg 與 69,000–90,000 U/天，以及這不是功效評估。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "other",
+          "publisher": "台灣荃新",
+          "title": "Serratiopeptidase",
+          "url": "https://newin.com.tw/en/pharmaceuticals/5810/",
+          "whatItContributes": "台灣頁把這個化合物放在藥品原料，CAS 37312-62-2，寫美國 DMF。沒有寫 Advanced Enzyme。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "other",
+          "publisher": "崴達國際",
+          "title": "Serrazimes",
+          "url": "https://www.wedar.com/product/serrazimes",
+          "whatItContributes": "該公司自述獨家代理的是真菌來源的 Serrazimes，並寫它不是細菌來源的鋸齒酵素。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-14 以 serratiopeptidase、serrapeptase、沙雷肽酶、舍雷肽酶、鋸齒酵素、鋸齒肽酶、Advanced Enzyme，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開頁面。荃新英文頁把 Serratiopeptidase 放在 pharmaceuticals，CAS 37312-62-2，並寫美國 DMF，沒有出現 Advanced Enzyme 或 NPSC。崴達頁自述獨家代理 ADM Deerland 的 Serrazimes，並寫它是食品級真菌發酵、用來替代細菌來源的鋸齒酵素，活性 600,000 U/g。生資頁同樣寫 Serrazimes 來自 Aspergillus，不是黏質沙雷氏菌。雙隆貿易的衛署藥輸字第 023295 號原料藥「太平洋鋸齒酵素」登記為已於 2010-05-31 註銷。沒有看到把這件歐盟新型食品申請寫成台灣代理的頁。查核日 2026-12-14。",
+        "supplierCountry": "印度。公司首頁地址寫 Thane (W) 400 604, India。",
+        "supplierName": "Advanced Enzyme Technologies Ltd.",
+        "taiwanPartyName": "台灣荃新（藥品原料頁列出這個化合物，沒有寫 Advanced Enzyme）；崴達與生資（Serrazimes，頁面寫不是細菌來源）；雙隆貿易的原料藥許可證已註銷"
+      },
+      "tfda": {
+        "evidenceNotes": "serratiopeptidase、serrapeptase、Serratia、沙雷肽酶、鋸齒酵素在原料與添加物都是 0 筆，也沒有落在未確認分類。查無不是核准。EFSA 的 30 mg 是歐盟申請劑量，不是台灣平台上的句子。印度把 5 mg、10 mg 錠劑當藥核准，那也不是這一筆。",
+        "lookupDate": "2026-12-14",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-14 兩個官方頁的 curl 都是 OpenSSL SSL_connect: SSL_ERROR_SYSCALL。原料與添加物的 0 筆依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。查無資料不是列名。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "serratiopeptidase",
+            "matchedName": "",
+            "note": "serrapeptase、Serratia、沙雷肽酶、舍雷肽酶、鋸齒酵素、黏質沙雷都是 0 筆。沒有看到未確認分類的同名列。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "serratiopeptidase",
+            "matchedName": "",
+            "note": "serrapeptase、鋸齒酵素在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "serratiopeptidase",
+            "matchedName": "",
+            "note": "2026-12-14 06:15 的更新歷程沒有 serratiopeptidase 或鋸齒酵素。當日原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
       }
     },
     {

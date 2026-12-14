@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-15",
+  "example": false,
+  "title": "2026-12-15 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：LP815 為新聞；Layn 枸杞萃取、SOLVIQA 舞茸、Givaudan 馬黛為展覽；Pines 小麥草為產業報導。未收未確認安全性項目：心葉青牛膽（id 16363）、臘腸樹（id 16685）、四甲基尿酸（id 16561）、菸醯胺單核苷酸（id 16552）、吡咯喹啉醌二鈉鹽（id 17743）、瓜胺酸（id 16539）、東革阿里（id 16155）、五層龍（id 16317）。英文 Wheatgrass 命中的中間偃麥草（id 16357）不是 Pines。黑枸杞（id 16215）不是 Layn 的果實。LP815 不是 PharmaGABA，也不是 LBR-6108。SOLVIQA 不是猴頭或赤芝。Givaudan 馬黛不是瓜拿納，也不是韋鎮的 MATESOL。",
+  "picks": [
+    "lp815",
+    "layn-goji",
+    "solviqa-maitake",
+    "givaudan-yerba-mate",
+    "pines-wheatgrass"
+  ]
+}

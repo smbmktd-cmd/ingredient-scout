@@ -1,0 +1,151 @@
+{
+  "id": "pines-wheatgrass",
+  "example": false,
+  "names": {
+    "commonZh": "小麥草粉（嫩葉）",
+    "commonEn": "wheatgrass powder (young aerial leaf)",
+    "trade": "Pines Organic Wheat Grass Powder（Pines International 規格單的品名。品項寫 Item 000304，規格段亦寫 Item 304）",
+    "scientific": "Triticum aestivum。規格單寫 aerial young leaf，並寫植物對粉末比 10:1。平台小麥草的部位是嫩莖、嫩葉。不是未確認的中間偃麥草 Thinopyrum intermedium，也不是小麥胚芽油。"
+  },
+  "supply": {
+    "supplierName": "Pines International, Inc.",
+    "supplierCountry": "美國。規格單地址在堪薩斯 Lawrence，並寫美國栽種。",
+    "relationship": "unknown",
+    "taiwanPartyName": "新樂康有限公司（販售小麥草粉，規格寫 200 mesh、國別中國，沒有寫 Pines）",
+    "relationshipNote": "2026-12-15 以 Pines、Pines International、wheatgrass、wheat grass、小麥草、小麥草粉，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開新樂康的植物草粉表。HA0010 是小麥草粉、200 mesh、中國，沒有 Pines、堪薩斯或 10:1。同表的大麥草粉是另一列。沒有打開到把 Pines 寫成台灣代理的公司頁。發布前再以「Pines 小麥草 台灣 代理」複查，仍然沒有這一支的代理頁。查核日 2026-12-15。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "小麥草命中一筆（id 17024），學名 Triticum aestivum，部位嫩莖、嫩葉，在可供直接食用，沒有未確認句，也沒有每日公克。英文 Wheatgrass 另命中未確認的中間偃麥草 Thinopyrum intermedium（id 16357），那不是這個種。Triticum aestivum 還會碰到小麥胚芽油。添加物的小麥草是 0 筆。",
+    "lookupDate": "2026-12-15",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "小麥草",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "小麥草",
+        "restrictionNote": "id 17024，項次 378。外文名 Wheat。學名 Triticum aestivum L.。部位嫩莖、嫩葉。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "次分類是草、木本植物類(2)可供直接食用。Pines、Item 304 是 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Wheatgrass",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "中間偃麥草",
+        "restrictionNote": "id 16357。學名 Thinopyrum intermedium。大分類是未確認安全性尚不得使用之原料。備註：未經確認其食用安全性前，不得供為食品原料使用。",
+        "unconfirmedSafety": true,
+        "note": "這個英文詞命中的是另一個種。Triticum aestivum 的小麥草外文名是 Wheat，不會被 Wheatgrass 這串搜到。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Triticum aestivum",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "小麥草",
+        "restrictionNote": "id 17024 部位嫩莖、嫩葉。id 17398 是小麥胚芽油，部位胚芽。兩筆都在可供食品使用之原料。",
+        "unconfirmedSafety": false,
+        "note": "關鍵字小麥是 4 筆，另外還有由小麥等穀物製取的 β-聚葡萄糖與膳食纖維。那些不是嫩葉粉。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "小麥草",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Wheatgrass、Triticum 在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "小麥草",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 至 2026-12-14 06:15 的更新歷程沒有小麥草或 Wheatgrass。原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-15 對 id 17024 與 id 16357 詳細頁、以及添加物列表頁的 curl 沒有拿到 HTTP 標頭。分類依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。中間偃麥草維持未確認，不併進小麥草。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Nutraceuticals World 2026-12-02 引 ABC 草本市場報告：主流與天然通路的小麥草／大麥草銷售都比 2024 年明顯下降。報告沒有寫品牌、公克或功效數字。",
+      "Kumar 與 Iyer，Journal of Dietary Supplements，2017：高血脂南亞女性，29 人每天 3.5 g 冷凍乾燥小麥草粉、10 週，對照 30 人沒有介入。總膽固醇降 5.4%、低密度脂蛋白膽固醇降 4.4%、三酸甘油酯降 9.5%，高密度脂蛋白膽固醇也降 6%。材料沒有寫 Pines。"
+    ],
+    "suggestedDosage": "Pines 規格單沒有寫每日公克。2017 年這篇用的是每天 3.5 g 冷凍乾燥粉、10 週。規格單寫的是植物對粉末 10:1，蛋白 22.66 g／100 g。",
+    "dosageNote": "3.5 g 是那篇試驗的劑量，對照組沒有吃安慰劑。10:1 是規格單的比例，不是建議食用量。平台沒有寫公克上限。規格單的製程是收割後脫水、打成粒、再磨粉，和試驗寫的冷凍乾燥不是同一句。US5820916 要求蛋白至少 40%，和這張規格單的 22.66 g／100 g 對不上，而且受讓人不是 Pines。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "規格單寫 no patent liability can be assumed，沒有列出 Pines 的專利號。US5820916 的受讓人是個人，請求項是蛋白至少 40% 的小麥草汁冷凍乾燥粉，和這張 22.66 g／100 g 的脫水磨粉不是同一規格。不把那一件算成這支的專利，也還沒把「沒有」寫死。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Kumar、Iyer，小麥草與高血脂女性的脂蛋白，J Diet Suppl 2017",
+        "url": "https://doi.org/10.1080/19390211.2016.1267063",
+        "note": "每天 3.5 g 冷凍乾燥粉、10 週。對照是不介入，不是安慰劑。沒有寫 Pines。"
+      },
+      {
+        "title": "Demirag 等，小麥草汁粉的植化、模擬與體外，Sci Rep 2026",
+        "url": "https://doi.org/10.1038/s41598-026-36596-x",
+        "note": "HPLC-DAD、DPPH、總酚，以及 MCF-7 的 MTT。另有分子嵌合。沒有寫人體劑量，也沒有寫 Pines。"
+      }
+    ],
+    "note": "臨床等級只對到 2017 年那篇。2026 年這篇是體外與細胞，分子嵌合不另算一個證據等級。"
+  },
+  "evidenceLevels": ["in_vitro", "cell", "clinical"],
+  "images": [],
+  "sources": [
+    {
+      "title": "U.S. Herbal Supplement Sales Increased 7% to Pass $14 Billion in 2025",
+      "url": "https://www.nutraceuticalsworld.com/breaking-news/u-s-herbal-supplement-sales-increased-7-to-pass-14-billion-in-2025-abcs-herb-market-report/",
+      "publisher": "Nutraceuticals World",
+      "channel": "industry_report",
+      "accessed": "2026-12-15",
+      "whatItContributes": "2026-12-02。ABC 2025 草本市場報告寫小麥草／大麥草銷售下降。沒有寫 Pines。同稿的水飛薊、鋸棕櫚是未確認分類，沒有收。"
+    },
+    {
+      "title": "Pines International product data sheet, organic wheat grass powder item 000304",
+      "url": "https://www.kansaswheatgrass.com/_files/ugd/b9b919_d309fadf05794d1184455021dda8f800.pdf",
+      "publisher": "Pines International",
+      "channel": "supplier_site",
+      "accessed": "2026-12-15",
+      "whatItContributes": "Triticum aestivum、嫩葉、10:1、蛋白 22.66 g／100 g、麩質低於 20 ppm、美國堪薩斯。資料頁寫 2023-02 的產品資料。"
+    },
+    {
+      "title": "Impact of Wheatgrass Supplementation on Atherogenic Lipoproteins and Menopausal Symptoms",
+      "url": "https://doi.org/10.1080/19390211.2016.1267063",
+      "publisher": "Journal of Dietary Supplements",
+      "channel": "paper",
+      "accessed": "2026-12-15",
+      "whatItContributes": "3.5 g、10 週的脂蛋白結果。沒有寫 Pines。"
+    },
+    {
+      "title": "植物草粉",
+      "url": "https://www.bio-true.com.tw/%E5%8E%9F%E6%96%99%E5%88%86%E9%A1%9E-%E5%81%A5%E5%BA%B7-%E6%A4%8D%E7%89%A9%E8%8D%89%E7%B2%89",
+      "publisher": "新樂康",
+      "channel": "other",
+      "accessed": "2026-12-15",
+      "whatItContributes": "台灣原料表有小麥草粉 200 mesh、國別中國。沒有 Pines。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-15",
+    "notes": "從 Nutraceuticals World 2026-12-02 引述的 ABC 報告進入。報告把小麥草與大麥草寫在一起，這張卡只做 Triticum aestivum 的嫩葉粉。英文 Wheatgrass 會搜到未確認的中間偃麥草，沒有收。新樂康的中國小麥草粉不是 Pines。"
+  }
+}

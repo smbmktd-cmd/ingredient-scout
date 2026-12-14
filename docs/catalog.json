@@ -6,6 +6,772 @@
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-15",
+      "example": false,
+      "notes": "正式五筆。主管道：LP815 為新聞；Layn 枸杞萃取、SOLVIQA 舞茸、Givaudan 馬黛為展覽；Pines 小麥草為產業報導。未收未確認安全性項目：心葉青牛膽（id 16363）、臘腸樹（id 16685）、四甲基尿酸（id 16561）、菸醯胺單核苷酸（id 16552）、吡咯喹啉醌二鈉鹽（id 17743）、瓜胺酸（id 16539）、東革阿里（id 16155）、五層龍（id 16317）。英文 Wheatgrass 命中的中間偃麥草（id 16357）不是 Pines。黑枸杞（id 16215）不是 Layn 的果實。LP815 不是 PharmaGABA，也不是 LBR-6108。SOLVIQA 不是猴頭或赤芝。Givaudan 馬黛不是瓜拿納，也不是韋鎮的 MATESOL。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2026-12-10 的微生物組產品稿進入。稿裡的 CORE7 還點了 HN019、猴頭菇、茶胺酸與 VitaCholine，那些不是這張卡。再對到 Verb 的 LP815 頁與 2026 年用這個菌株名的睡眠試驗。同公司的 Keystone 與 LX03 已經收錄。",
+            "scoutDate": "2026-12-15"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Verb Biotics 產品頁：LP815 是會在腸道產生 GABA 的 Lactiplantibacillus plantarum，用來支持情緒、壓力與睡眠。頁上寫臨床有效劑量是 5 billion CFU，並寫這個劑量會產生 50 mg GABA。這些是供應商頁的句子。",
+              "Grant 等，Scientific Reports，2026：分散式、雙盲、隨機、安慰劑對照。139 人評估（LP815 70 人、安慰劑 69 人），每天 5 billion CFU 或安慰劑、6 週。第 6 週失眠嚴重度指數 9.31±4.58 對 12.0±5.78（p=0.01）。指數下降至少 4 分的人，LP815 是 77.3%，安慰劑是 57.8%（p=0.02）。尿液 GABA 的子群是 17 人。"
+            ],
+            "dosageNote": "5 billion CFU 同時出現在供應商頁與 Scientific Reports。50 mg GABA 只出現在供應商頁，這篇摘要沒有寫 50 mg。平台乳酸菌那一筆沒有 CFU，也沒有毫克。口服 GABA 的藥品或食品原料限制是另一張卡，不能把這支菌株的 CFU 當成那個化合物的核准劑量。供應商頁把睡眠試驗的 77.3% 與 57.8% 寫成 77% 與 58%，這裡留下論文的數字。",
+            "suggestedDosage": "產品頁與 2026 年這篇都是每天 5 billion CFU。產品頁另寫這個 CFU 對應 50 mg GABA。寵物頁寫的是狗的 1 billion CFU，不是這張卡的人用劑量。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "lp815",
+          "images": [
+            {
+              "caption": "verbbiotics.com 的 LP815 產品頁頁面圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://verbbiotics.com/wp-content/uploads/2024/02/VerbBiotics_GABA-Section-2-Lifestyle-2.png"
+            }
+          ],
+          "literature": {
+            "note": "產品頁另把壓力試驗寫成 Beneficial Microbes 2025, 16(5):521-532，83 名輕中度焦慮成人、5 billion CFU、6 週。這次沒有打開那一篇全文，臨床等級只對到已打開的 2026 年睡眠試驗。",
+            "refs": [
+              {
+                "note": "每天 5 billion CFU、6 週。ClinicalTrials.gov NCT06789718。作者單位含 Verb Biotics。尿液 GABA 只有 17 人的子群。",
+                "title": "Grant 等，Lp815 與睡眠、尿液 GABA，Sci Rep 16, 644 (2026)",
+                "url": "https://doi.org/10.1038/s41598-025-27861-6"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "GABA-producing Lactiplantibacillus plantarum LP815",
+            "commonZh": "植物乳植桿菌 LP815（產 GABA）",
+            "scientific": "Lactiplantibacillus plantarum LP815。US20260263543A1 請求項 1 寫寄存編號 NRRL Deposit No. B-68326。不是已收錄的植物乳植桿菌 299v（DSM 9843），也不是熱處理的 L-137，更不是產 GABA 的短乳桿菌 LBR-6108。成品不是 γ-胺基丁酸這個化合物。",
+            "trade": "LP815（Verb Biotics 的商品名。產品頁亦寫 GABA Probiotic、LP815）"
+          },
+          "patent": {
+            "note": "產品頁沒有印專利號。這一號是用菌株名與申請人查到的公開申請。",
+            "refs": [
+              {
+                "note": "公開日 2026-09-10，申請日 2026-04-24，申請號 19/658,073。受讓人 Verb Biotics。請求項 1 是寄存為 NRRL B-68326 的 Lactiplantibacillus plantarum Lp815。這是公開申請，不是這次讀到的核准公告。",
+                "title": "US20260263543A1 Compositions and methods to increase production of gamma-aminobutyric acid",
+                "url": "https://patents.justia.com/patent/20260263543"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-15",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "Novel formats, metabolic benefits dominate new microbiome product launches",
+              "url": "https://www.nutraingredients.com/Article/2026/12/10/novel-formats-metabolic-benefits-dominate-new-microbiome-product-launches/",
+              "whatItContributes": "2026-12-10 的產品稿寫 CORE7 for Kids 含 Lactiplantibacillus plantarum Lp815，並寫這株在腸道產生 GABA。沒有寫 CFU。"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "supplier_site",
+              "publisher": "Verb Biotics",
+              "title": "GABA Probiotic, LP815",
+              "url": "https://verbbiotics.com/solutions/gaba-probiotic/",
+              "whatItContributes": "商品名、5 billion CFU、50 mg GABA 的供應商句子，以及睡眠試驗出處。"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "paper",
+              "publisher": "Scientific Reports",
+              "title": "Lactiplantibacillus plantarum Lp815 improves sleep and increases urinary GABA",
+              "url": "https://doi.org/10.1038/s41598-025-27861-6",
+              "whatItContributes": "6 週、5 billion CFU 的失眠嚴重度指數與 77.3% 對 57.8%。"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "patent",
+              "publisher": "Justia / USPTO",
+              "title": "US20260263543A1",
+              "url": "https://patents.justia.com/patent/20260263543",
+              "whatItContributes": "受讓人 Verb Biotics，以及 NRRL B-68326。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-15 以 LP815、Lp815、GABA Probiotic、Verb Biotics、Lactiplantibacillus plantarum、植物乳植桿菌，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 verbbiotics.com 的 LP815 產品頁與解決方案頁。這兩頁沒有台灣公司。2025-09-05 的公司貼文寫 Blue Dot Ingredient Solutions 的 Steve Quinn 會在 Vitafoods Asia 代表 Verb，地點是該展，不是台灣公司，也不把展會代表寫成台灣代理。沒有打開到把 LP815 寫成在售原料的 .tw 產品頁。發布前再以「LP815 台灣」「Verb Biotics 代理」獨立複查，仍然沒有原始頁。這一支菌株本次查無台灣關聯廠商。查核日 2026-12-15。",
+            "supplierCountry": "美國。專利申請把受讓人 Verb Biotics 寫在麻薩諸塞波士頓。產品頁常見問答寫 Made in the U.S.。",
+            "supplierName": "Verb Biotics",
+            "taiwanPartyName": "本次查無台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "LP815 這個商品名在原料與添加物都是 0 筆。Lactiplantibacillus plantarum 命中乳酸菌（id 17518），學名同時寫 Lactobacillus plantarum，部位菌體，備註是可供食品原料或加工使用，沒有未確認句，也沒有菌株編號。Lactobacillus plantarum 這串再多命中亞種那一筆（id 17603）。單獨搜 plantarum 還會碰到 Lactobacillus paraplantarum（id 17552），那是另一個種名。添加物的 plantarum 是 0 筆。",
+            "lookupDate": "2026-12-15",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-15 對 id 17518 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。筆數與內文依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。列名的是這個種的乳酸菌，不是 LP815 這個商品名。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "LP815",
+                "matchedName": "",
+                "note": "Lp815、GABA Probiotic 也是 0 筆。商品名沒有另列。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Lactiplantibacillus plantarum",
+                "matchedName": "乳酸菌",
+                "note": "現用學名這一筆。沒有寫 LP815 或 NRRL B-68326。",
+                "restrictionNote": "id 17518，項次 938。學名 Lactobacillus plantarum, Lactiplantibacillus plantarum。部位菌體。備註：可供為食品原料或食品加工使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Lactobacillus plantarum",
+                "matchedName": "乳酸菌",
+                "note": "關鍵字改成 plantarum 是 3 筆，多出來的是 id 17552 Lactobacillus paraplantarum。中文「植物乳植桿菌」是 0 筆。",
+                "restrictionNote": "id 17518 含 Lactobacillus plantarum 與 Lactiplantibacillus plantarum。id 17603 學名 Lactobacillus plantarum subsp. Plantarum。兩筆都寫可供食品原料或加工使用。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "LP815",
+                "matchedName": "",
+                "note": "Lactiplantibacillus、Lactobacillus plantarum、plantarum 在添加物都是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "LP815",
+                "matchedName": "",
+                "note": "更新歷程從 2026-11-01 06:50 到 2026-12-14 06:15，沒有 LP815 或 plantarum。當日原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02，詳細頁時間戳 2026-12-14 06:15。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Layn 邀約 Fi Europe 2026 的枸杞帖進入，再對到 layncorp.com 清單上的 Goji Extract。同公司的羅漢果水煎已經收錄。生資與綠茵賣的枸杞萃取沒有寫這個供應商。黑枸杞是另一筆未確認分類，沒有放進這張卡。",
+            "scoutDate": "2026-12-15"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Layn 2026-11-03 的公司帖：枸杞（Lycium barbarum L.）水萃取，標準化多醣至少 40%，並寫可用於膠囊、錠劑、軟糖、果凍、機能飲與粉狀飲品。帖上沒有寫每日毫克，也沒有寫臨床人數。",
+              "Mehdikhanloo 等，Tissue and Cell，2026：精索靜脈曲張患者，雙盲，80 人分成 40 與 40。介入組口服 400 mg 枸杞萃取、兩個月，對照是安慰劑。摘要寫抗氧化酶活性上升、丙二醛下降，睪固酮與精子數、活動力、型態改善，精液量除外。材料沒有寫 Layn。"
+            ],
+            "dosageNote": "至少 40% 多醣是公司帖的規格，不是食用量，也不是平台上的上限。400 mg 是這篇試驗的數字，摘要沒有寫多醣百分比，不能把它當成 Layn 40% 規格的建議劑量。摘要有一句把組間無差異和 P\u003c0.05 寫在一起，數字沒有改寫。",
+            "suggestedDosage": "Layn 這次打開的帖與產品清單沒有寫每日毫克。2026 年這篇用的是每天 400 mg 枸杞萃取、兩個月。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "layn-goji",
+          "images": [],
+          "literature": {
+            "note": "臨床等級只對到這一篇已讀到的摘要。它不是 Layn 批次的試驗。",
+            "refs": [
+              {
+                "note": "400 mg、兩個月、80 人。標題寫 polysaccharide，方法段寫 Lycium barbarum extract。沒有寫 Layn 或 40%。",
+                "title": "Mehdikhanloo 等，枸杞多醣與精索靜脈曲張的氧化壓力、精子，Tissue Cell 2026",
+                "url": "https://doi.org/10.1016/j.tice.2025.103160"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "goji (wolfberry) fruit extract",
+            "commonZh": "枸杞果實萃取（多醣）",
+            "scientific": "Lycium barbarum L.。公司帖寫 goji berries，並寫水萃取、多醣至少 40%。平台果實那一筆同時列 Lycium chinense Mill. 與 Lycium halimifolium Mill.。不是未確認的黑枸杞 Lycium ruthenicum，也不是枝、葉、根皮（地骨皮）那一筆，更不是枸杞種籽油。",
+            "trade": "無另一個商標。Layn 2026-11-03 的公司帖寫 Layn Goji (Wolfberry) Extract。layncorp.com 的產品清單寫 Goji Extract。"
+          },
+          "patent": {
+            "note": "這次沒有打開到受讓人是 Layn、請求項寫枸杞果實水萃且多醣至少 40% 的專利。查不到不寫成沒有。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-15",
+              "channel": "exhibition",
+              "publisher": "Layn Natural Ingredients",
+              "title": "Layn：More than just Goji powder",
+              "url": "https://www.linkedin.com/posts/layn-natural-ingredients-_layneurope-gojiberry-botanicalextracts-activity-7523373420022190080-i-cI",
+              "whatItContributes": "2026-11-03 的公司帖寫 Lycium barbarum 水萃取、多醣至少 40%，並邀請到 Food Ingredients Europe 2026 看這一支。沒有寫攤位號或每日毫克。"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "supplier_site",
+              "publisher": "Layn",
+              "title": "Layn Product List with Functionalities",
+              "url": "https://layncorp.com/wp-content/uploads/2023/11/Layn-Product-List-with-Functionality-V3.0-compressed-4.pdf",
+              "whatItContributes": "產品清單有 Goji Extract，並寫萃取原料除了標成油的以外是粉末。清單沒有寫 40% 或多醣。"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "paper",
+              "publisher": "Tissue and Cell",
+              "title": "The effects of Lycium barbarum polysaccharide on oxidative stress and sperm health in varicocele patients",
+              "url": "https://doi.org/10.1016/j.tice.2025.103160",
+              "whatItContributes": "400 mg、兩個月的人體試驗。沒有寫 Layn。"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "other",
+              "publisher": "生資有限公司",
+              "title": "枸杞萃取物",
+              "url": "https://www.nutrisense.com.tw/ingredients/lycium-extract/",
+              "whatItContributes": "台灣頁販售產地中國、多醣 UV 至少 40% 的枸杞萃取，沒有寫 Layn。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-15 以 Layn Goji、Goji Extract、Wolfberry、枸杞萃取、枸杞多醣、Lycium barbarum、萊茵生物、桂林萊茵，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開生資與綠茵的頁。生資頁寫產地中國、多醣（UV）一處寫≧40%、另一處寫大於 40%，沒有出現 Layn、萊茵或果實／葉。同百分比不是同品牌。綠茵頁的標題是枸杞萃取粉50%，打開的內文是洽詢表，沒有原廠、部位或 40%。華諾頁寫的是枸杞籽與 50% 多醣，和公司帖的果實水萃不是同一句。Layn 的枸杞帖與產品清單沒有點名台灣公司。發布前再以「萊茵 枸杞 台灣 代理」複查，沒有打開到把這一支寫成代理的頁。查核日 2026-12-15。",
+            "supplierCountry": "中國。layncorp.com 把製造據點電話寫在桂林，全球創新中心另寫中國，美國 Irvine 與歐洲 Layn Europe 是銷售據點。這次打開的枸杞帖沒有單獨寫這一支的工廠地址。",
+            "supplierName": "Layn Natural Ingredients（桂林萊茵生物）",
+            "taiwanPartyName": "生資有限公司（販售沒有寫品牌的枸杞萃取）；綠茵生技（頁名是枸杞萃取粉 50%，內文沒有寫 Layn）"
+          },
+          "tfda": {
+            "evidenceNotes": "枸杞這個詞在原料是 4 筆。果實那一筆（id 16952）在可供直接食用，學名含 Lycium barbarum，沒有未確認句，也沒有每日毫克。同一詞還會碰到枝、葉、根皮，枸杞種籽油，以及未確認的黑枸杞。Goji、Wolfberry 是 0 筆。添加物是 0 筆。這張卡對的是果實萃取，不是黑枸杞。",
+            "lookupDate": "2026-12-15",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-15 對 id 16952 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。四筆的分類依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。黑枸杞仍在未確認分類，不併進果實這一筆。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "枸杞",
+                "matchedName": "枸杞",
+                "note": "四筆裡只有黑枸杞標成未確認。果實這一筆不是。",
+                "restrictionNote": "果實 id 16952，項次 306，學名 Lycium chinense Mill., Lycium barbarum L., Lycium halimifolium Mill.，備註空白。枝、葉、根皮是 id 16747。種籽油是 id 17358。黑枸杞 id 16215 在未確認分類。",
+                "resultCount": 4,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Lycium barbarum",
+                "matchedName": "枸杞",
+                "note": "公司帖寫的是漿果。葉與根皮是另一筆。Goji、Wolfberry、Layn 是 0 筆。",
+                "restrictionNote": "id 16952 部位果實。id 16747 部位枝、葉、根皮（地骨皮）。兩筆都在可供食品使用之原料。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "枸杞",
+                "matchedName": "",
+                "note": "Lycium、Goji 在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "枸杞",
+                "matchedName": "",
+                "note": "2026-11-01 至 2026-12-14 06:15 的更新歷程沒有枸杞、Lycium 或 Goji。原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Fi Europe 2026 的 SOLVIQA 展前稿進入產品頁。稿上同時列出的猴頭與靈芝已經有別的卡。韋鎮的 SX-fraction 是另一支舞茸。規格單把子實體寫成仍在查證，產品頁則直接寫 fruiting body。",
+            "scoutDate": "2026-12-15"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "MUSHEEZ 產品頁：這支是有機舞茸子實體的 1:1 粉末，乾燥粉再經蒸氣處理後重新乾燥，並列入 SOLVIQA，給食品與飲料。頁上寫蒸氣處理是為了加工時好操作、削弱細胞壁，可能提高部分成分的可及性。規格單寫 β-葡聚醣大於 18%、多醣大於 5%、蛋白質大於 25%。",
+              "Jogi 等，Journal of Nutritional Science and Vitaminology，2026：健康、60 歲以上日本人 47 人，18 週，雙盲。三組吃的是含 50 g 舞茸菌株 Y10M 的麵包、含 50 g 菌株 C5304 的麵包，或沒有舞茸的麵包。Y10M 組的 MoCA-J 比安慰劑組改善，C5304 組沒有看到同樣的差。這篇沒有寫 MUSHEEZ 或 1:1 粉。"
+            ],
+            "dosageNote": "大於 18% 的 β-葡聚醣是規格單的標記，不是食用量。50 g 是那篇麵包試驗的蘑菇重量，不是這支粉末的建議量。平台舞茸沒有寫公克上限。成分頁另寫 1:1 不應理解成比原來的菇更濃縮；產品頁仍把品名寫成 1:1 extract powder。兩句都留下。",
+            "suggestedDosage": "產品頁與 2026-10 規格單沒有寫每日公克。2026 年這篇用的是麵包裡 50 g 的 Y10M 或 C5304，連續 18 週。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "solviqa-maitake",
+          "images": [
+            {
+              "caption": "MUSHEEZ 產品頁上的 PureMaitake 有機 1:1 蒸氣處理粉末包裝圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://musheez.eu/wp-content/uploads/2026/11/MUSHEEZ_5kg_PureMaitake_Organic_Steam_Treated_Powder_1-1_750px.png"
+            }
+          ],
+          "literature": {
+            "note": "臨床等級只對到這一篇。菌株和加工都和 MUSHEEZ 規格單不同。",
+            "refs": [
+              {
+                "note": "麵包裡 50 g 的 Y10M 或 C5304，18 週，47 人。只有 Y10M 組的 MoCA-J 比安慰劑組有差。不是 SOLVIQA 的 1:1 粉。",
+                "title": "Jogi 等，舞茸與健康老年人認知，J Nutr Sci Vitaminol 2026",
+                "url": "https://doi.org/10.3177/jnsv.72.163"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "maitake fruiting-body powder (steam-treated)",
+            "commonZh": "舞茸子實體粉末（蒸氣處理）",
+            "scientific": "Grifola frondosa。產品頁寫子實體。2026-10 規格單的部位欄寫 Fruiting body. Verification in progress。兩處都留下。不是猴頭菇 Hericium erinaceus，也不是赤芝 Ganoderma lucidum。平台舞茸的部位是子實體。",
+            "trade": "PureMaitake 與 SOLVIQA Maitake（MUSHEEZ 的兩個平台名。1:1 規格寫兩者都指這支）"
+          },
+          "patent": {
+            "note": "韋鎮頁寫 SX-fraction 有多國專利，沒有給號碼，而且那不是這支。SOLVIQA 與 PureMaitake 這次沒有打開到專利號。查不到不寫成沒有。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-15",
+              "channel": "exhibition",
+              "publisher": "Ingredients Network",
+              "title": "MUSHEEZ to launch SOLVIQA at Fi Europe 2026",
+              "url": "https://www.ingredientsnetwork.com/musheez-to-launch-solviqa-at-fi-europe-2026-news130051.html",
+              "whatItContributes": "2026-09-25 的展前稿寫 SOLVIQA 在 Fi Europe 2026（11 月 17–19 日、攤位 51SU33）推出，首批含舞茸。同列還有猴頭、靈芝與香菇，那三支不是這張卡。"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "supplier_site",
+              "publisher": "MUSHEEZ",
+              "title": "PureMaitake Organic 1:1 Extract Powder",
+              "url": "https://musheez.eu/product/organic-maitake-11-extract-powder-bulk/",
+              "whatItContributes": "子實體、蒸氣處理後再乾燥、SOLVIQA 與 PureMaitake 兩個名字，以及 5 公斤包裝。"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "supplier_site",
+              "publisher": "MUSHEEZ / Natural Chaga OÜ",
+              "title": "Specification sheet, Organic Maitake 1:1 Steam-Treated Powder",
+              "url": "https://musheez.eu/wp-content/uploads/2026/10/organic-maitake-1-1-extract-specification.pdf",
+              "whatItContributes": "2026-10 更新。產地中國、β-葡聚醣大於 18%、多醣大於 5%、蛋白質大於 25%，部位欄寫仍在查證。"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "paper",
+              "publisher": "Journal of Nutritional Science and Vitaminology",
+              "title": "Maitake Mushroom (Grifola frondosa) Enhances Cognitive Function in Healthy Older Japanese",
+              "url": "https://doi.org/10.3177/jnsv.72.163",
+              "whatItContributes": "50 g 的 Y10M 與 C5304 麵包試驗。沒有寫 SOLVIQA。"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "other",
+              "publisher": "韋鎮實業",
+              "title": "舞茸萃取物 SX-fraction",
+              "url": "https://www.phfcorp.com.tw/page/product/show.aspx?num=76",
+              "whatItContributes": "台灣頁販售的是美國原廠的 SX-fraction，不是這支。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-15 以 SOLVIQA、PureMaitake、MUSHEEZ、舞茸萃取、舞菇、Grifola、maitake extract，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開韋鎮的舞茸頁。那一頁的商品是 SX-fraction，寫美國原廠、1991 年成立，沒有 MUSHEEZ、SOLVIQA、PureMaitake 或愛沙尼亞。同菇不同品牌。MUSHEEZ 產品頁與規格單沒有點名台灣公司。發布前再以「SOLVIQA 台灣」「PureMaitake 代理」複查，沒有打開到把這兩個名字寫成代理的頁。查核日 2026-12-15。",
+            "supplierCountry": "愛沙尼亞（文件由 Natural Chaga OÜ 簽署）。規格單寫原料產地中國。基質寫木屑、有機小麥麩、有機米與石膏。",
+            "supplierName": "MUSHEEZ（Natural Chaga OÜ）",
+            "taiwanPartyName": "韋鎮實業有限公司（販售 SX-fraction，頁面寫美國原廠，不是 SOLVIQA 或 PureMaitake）"
+          },
+          "tfda": {
+            "evidenceNotes": "舞茸、舞菇、Grifola、Maitake 都命中同一筆（id 17449），在菇蕈類可供食品使用之原料，部位子實體，沒有未確認句，也沒有每日公克。SOLVIQA 與 PureMaitake 是 0 筆。添加物是 0 筆。規格單把部位寫成仍在查證，和平台的子實體列名不是同一句。",
+            "lookupDate": "2026-12-15",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-15 對 id 17449 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。單筆內文依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "舞茸",
+                "matchedName": "舞茸；舞菇",
+                "note": "舞菇、Grifola、Maitake 命中同一筆。次分類是菇蕈類及其來源製取之原料。",
+                "restrictionNote": "id 17449，項次 866。學名 Grifola frondosa (Dicks : Fr. ) S. F. Gray。部位子實體。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "SOLVIQA",
+                "matchedName": "",
+                "note": "PureMaitake、MUSHEEZ 也是 0 筆。商品名沒有另列。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "舞茸",
+                "matchedName": "",
+                "note": "Grifola、Maitake、SOLVIQA 在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "舞茸",
+                "matchedName": "",
+                "note": "2026-11-01 至 2026-12-14 06:15 的更新歷程沒有舞茸、Grifola 或 SOLVIQA。原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 NutraIngredients 的 Fi Europe 2026 展前記進入 Givaudan 的瑪黛頁。展前記把瓜拿納和馬黛列在同一段，瓜拿納已經收錄。韋鎮的 MATESOL 是日本原廠的另一支。",
+            "scoutDate": "2026-12-15"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Givaudan 瑪黛頁：把馬黛寫成含天然咖啡因的能量原料，有萃取與濃縮浸液，浸液是水萃取。綠馬黛寫蜂蜜與花香，焙火寫焦糖香。頁上沒有寫每日毫克或咖啡因百分比。",
+              "Gebara 等，Nutrients，2020：34 名 45–65 歲男性，交叉、雙盲、安慰劑。乾燥瑪黛萃取四週，每天 580 mg caffeoyl quinic acid derivatives，中間洗脫兩週。預先列出的那些心血管與血糖指標沒有看到處理效應。只有瑪黛組的空腹血糖在第 0 天到第 28 天下降 0.57±0.11 mmol/L。這篇沒有寫 Givaudan。"
+            ],
+            "dosageNote": "580 mg 是該試驗的咖啡醯奎寧酸衍生物量，不是平台上的句子，也不是 Givaudan 頁的建議劑量。平台沒有寫咖啡因上限。韋鎮的 MATESOL 寫低咖啡因，和這一頁的天然咖啡因賣點不是同一支。",
+            "suggestedDosage": "Givaudan 這次打開的頁沒有寫每日毫克，只寫可以依應用調整活性含量。2020 年這篇用的是每天 580 mg 咖啡醯奎寧酸衍生物、四週。摘要沒有寫粉末總重。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "givaudan-yerba-mate",
+          "images": [
+            {
+              "caption": "Givaudan Health and Nutrition 馬黛頁的頁面圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://cdn.prod.website-files.com/650c62b48f3a81f4bf41b59f/67533b5ee40f10cd379fef7e_d_Z9XVg71oeKyz1Ta6kTSXkO-mLQR1__oyVQV33n9q0-p-500.avif"
+            }
+          ],
+          "literature": {
+            "note": "另有把馬黛、白桑與吡啶甲酸鉻包在同一錠的試驗。那是複方，不拿來當這一支葉萃取的臨床等級。",
+            "refs": [
+              {
+                "note": "每天 580 mg caffeoyl quinic acid derivatives、四週、34 名男性。主要指標沒有處理效應。沒有寫 Givaudan。",
+                "title": "Gebara 等，標準化瑪黛萃取的交叉試驗，Nutrients 2020;13(1):14",
+                "url": "https://doi.org/10.3390/nu13010014"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "yerba mate leaf extract",
+            "commonZh": "馬黛茶葉萃取",
+            "scientific": "Ilex paraguariensis。平台寫 Ilex paraguariensis Saint Hilaire，外文名含 Mate tea、Yerba mat's、Paraguay tea、Brazilian tea，部位葉。不是已收錄的瓜拿納 Paullinia cupana，也不是冬青 Ilex guayusa。",
+            "trade": "無獨立商品名。Givaudan 產品頁以 Yerba Mate extracts 與 concentrated infusions 供應。"
+          },
+          "patent": {
+            "note": "Givaudan 瑪黛頁沒有專利號。韋鎮頁寫 MATESOL 有日本、歐洲與世界專利，沒有給號碼，而且那不是 Givaudan。這一支查到這裡，不寫成沒有專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-15",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "Supplement industry must-sees at Fi Europe 2026",
+              "url": "https://www.nutraingredients.com/Article/2026/11/17/supplement-industry-must-sees-at-fi-europe-2026/",
+              "whatItContributes": "2026-11-17 的展前記寫 Givaudan 攤位 31K36 會展出含 yerba mate 的植物組合。同段還有瓜拿納、洋甘菊、香蜂草、抹茶與薑。瓜拿納已經有別的卡。"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "supplier_site",
+              "publisher": "Givaudan",
+              "title": "Yerba mate",
+              "url": "https://healthnutritionhub.givaudan.com/food-beverage/yerba-mate",
+              "whatItContributes": "萃取與水萃取濃縮浸液、天然咖啡因，以及綠與焙火兩種風味。沒有寫毫克。"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "paper",
+              "publisher": "Nutrients",
+              "title": "A Randomized Crossover Intervention Study on the Effect of a Standardized Maté Extract",
+              "url": "https://doi.org/10.3390/nu13010014",
+              "whatItContributes": "每天 580 mg 咖啡醯奎寧酸衍生物、四週的交叉試驗。"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "other",
+              "publisher": "韋鎮實業",
+              "title": "MATESOL 專利瑪黛萃取物",
+              "url": "https://www.phfcorp.com.tw/page/product/show.aspx?num=237",
+              "whatItContributes": "台灣頁的瑪黛萃取寫日本原廠、葉、低咖啡因。不是 Givaudan。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-15 以 yerba mate、Yerba Maté、馬黛、瑪黛、Ilex paraguariensis、Givaudan、Naturex、MATESOL，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開韋鎮的 MATESOL 頁。那一頁寫原廠日本、學名 Ilex paraguariensis、部位葉、標準化綠原酸、低咖啡因。商品文字沒有寫 Givaudan、Naturex 或總代理。網站分類有「獨家代理產品」，這則商品內文沒有把自己放進那一句，所以不升格。Givaudan 瑪黛頁沒有點名台灣公司。發布前再以「Givaudan 馬黛 台灣」複查，沒有打開到這一支的代理頁。查核日 2026-12-15。",
+            "supplierCountry": "這次打開的瑪黛頁沒有寫工廠國別。Givaudan 是瑞士公司。不把沒有在這一頁出現的產地寫成已核對。",
+            "supplierName": "Givaudan",
+            "taiwanPartyName": "韋鎮實業有限公司（販售 MATESOL，頁面寫日本原廠，不是 Givaudan）"
+          },
+          "tfda": {
+            "evidenceNotes": "馬黛、瑪黛、Yerba、Ilex paraguariensis 都命中同一筆（id 16939），在可供直接食用，部位葉，沒有未確認句，也沒有咖啡因上限。Givaudan 與 MATESOL 是 0 筆。添加物是 0 筆。列名不是這一頁建議劑量的核准。",
+            "lookupDate": "2026-12-15",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-15 對 id 16939 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。單筆內文依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "馬黛",
+                "matchedName": "馬黛茶；瑪黛茶",
+                "note": "瑪黛、Yerba、Ilex paraguariensis 命中同一筆。次分類是草、木本植物類(2)可供直接食用。",
+                "restrictionNote": "id 16939，項次 293。學名 Ilex paraguariensis Saint Hilaire。部位葉。外文名 Mate tea, Yerba mat's, Paraguay tea, Brazilian tea。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Givaudan",
+                "matchedName": "",
+                "note": "商品名沒有另列。MATESOL、Naturex 也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "馬黛",
+                "matchedName": "",
+                "note": "瑪黛、Yerba、Ilex paraguariensis 在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "馬黛",
+                "matchedName": "",
+                "note": "2026-11-01 至 2026-12-14 06:15 的更新歷程沒有馬黛或 Ilex paraguariensis。原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Nutraceuticals World 2026-12-02 引述的 ABC 報告進入。報告把小麥草與大麥草寫在一起，這張卡只做 Triticum aestivum 的嫩葉粉。英文 Wheatgrass 會搜到未確認的中間偃麥草，沒有收。新樂康的中國小麥草粉不是 Pines。",
+            "scoutDate": "2026-12-15"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Nutraceuticals World 2026-12-02 引 ABC 草本市場報告：主流與天然通路的小麥草／大麥草銷售都比 2024 年明顯下降。報告沒有寫品牌、公克或功效數字。",
+              "Kumar 與 Iyer，Journal of Dietary Supplements，2017：高血脂南亞女性，29 人每天 3.5 g 冷凍乾燥小麥草粉、10 週，對照 30 人沒有介入。總膽固醇降 5.4%、低密度脂蛋白膽固醇降 4.4%、三酸甘油酯降 9.5%，高密度脂蛋白膽固醇也降 6%。材料沒有寫 Pines。"
+            ],
+            "dosageNote": "3.5 g 是那篇試驗的劑量，對照組沒有吃安慰劑。10:1 是規格單的比例，不是建議食用量。平台沒有寫公克上限。規格單的製程是收割後脫水、打成粒、再磨粉，和試驗寫的冷凍乾燥不是同一句。US5820916 要求蛋白至少 40%，和這張規格單的 22.66 g／100 g 對不上，而且受讓人不是 Pines。",
+            "suggestedDosage": "Pines 規格單沒有寫每日公克。2017 年這篇用的是每天 3.5 g 冷凍乾燥粉、10 週。規格單寫的是植物對粉末 10:1，蛋白 22.66 g／100 g。"
+          },
+          "evidenceLevels": [
+            "in_vitro",
+            "cell",
+            "clinical"
+          ],
+          "example": false,
+          "id": "pines-wheatgrass",
+          "images": [],
+          "literature": {
+            "note": "臨床等級只對到 2017 年那篇。2026 年這篇是體外與細胞，分子嵌合不另算一個證據等級。",
+            "refs": [
+              {
+                "note": "每天 3.5 g 冷凍乾燥粉、10 週。對照是不介入，不是安慰劑。沒有寫 Pines。",
+                "title": "Kumar、Iyer，小麥草與高血脂女性的脂蛋白，J Diet Suppl 2017",
+                "url": "https://doi.org/10.1080/19390211.2016.1267063"
+              },
+              {
+                "note": "HPLC-DAD、DPPH、總酚，以及 MCF-7 的 MTT。另有分子嵌合。沒有寫人體劑量，也沒有寫 Pines。",
+                "title": "Demirag 等，小麥草汁粉的植化、模擬與體外，Sci Rep 2026",
+                "url": "https://doi.org/10.1038/s41598-026-36596-x"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "wheatgrass powder (young aerial leaf)",
+            "commonZh": "小麥草粉（嫩葉）",
+            "scientific": "Triticum aestivum。規格單寫 aerial young leaf，並寫植物對粉末比 10:1。平台小麥草的部位是嫩莖、嫩葉。不是未確認的中間偃麥草 Thinopyrum intermedium，也不是小麥胚芽油。",
+            "trade": "Pines Organic Wheat Grass Powder（Pines International 規格單的品名。品項寫 Item 000304，規格段亦寫 Item 304）"
+          },
+          "patent": {
+            "note": "規格單寫 no patent liability can be assumed，沒有列出 Pines 的專利號。US5820916 的受讓人是個人，請求項是蛋白至少 40% 的小麥草汁冷凍乾燥粉，和這張 22.66 g／100 g 的脫水磨粉不是同一規格。不把那一件算成這支的專利，也還沒把「沒有」寫死。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-15",
+              "channel": "industry_report",
+              "publisher": "Nutraceuticals World",
+              "title": "U.S. Herbal Supplement Sales Increased 7% to Pass $14 Billion in 2025",
+              "url": "https://www.nutraceuticalsworld.com/breaking-news/u-s-herbal-supplement-sales-increased-7-to-pass-14-billion-in-2025-abcs-herb-market-report/",
+              "whatItContributes": "2026-12-02。ABC 2025 草本市場報告寫小麥草／大麥草銷售下降。沒有寫 Pines。同稿的水飛薊、鋸棕櫚是未確認分類，沒有收。"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "supplier_site",
+              "publisher": "Pines International",
+              "title": "Pines International product data sheet, organic wheat grass powder item 000304",
+              "url": "https://www.kansaswheatgrass.com/_files/ugd/b9b919_d309fadf05794d1184455021dda8f800.pdf",
+              "whatItContributes": "Triticum aestivum、嫩葉、10:1、蛋白 22.66 g／100 g、麩質低於 20 ppm、美國堪薩斯。資料頁寫 2023-02 的產品資料。"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "paper",
+              "publisher": "Journal of Dietary Supplements",
+              "title": "Impact of Wheatgrass Supplementation on Atherogenic Lipoproteins and Menopausal Symptoms",
+              "url": "https://doi.org/10.1080/19390211.2016.1267063",
+              "whatItContributes": "3.5 g、10 週的脂蛋白結果。沒有寫 Pines。"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "other",
+              "publisher": "新樂康",
+              "title": "植物草粉",
+              "url": "https://www.bio-true.com.tw/%E5%8E%9F%E6%96%99%E5%88%86%E9%A1%9E-%E5%81%A5%E5%BA%B7-%E6%A4%8D%E7%89%A9%E8%8D%89%E7%B2%89",
+              "whatItContributes": "台灣原料表有小麥草粉 200 mesh、國別中國。沒有 Pines。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-15 以 Pines、Pines International、wheatgrass、wheat grass、小麥草、小麥草粉，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開新樂康的植物草粉表。HA0010 是小麥草粉、200 mesh、中國，沒有 Pines、堪薩斯或 10:1。同表的大麥草粉是另一列。沒有打開到把 Pines 寫成台灣代理的公司頁。發布前再以「Pines 小麥草 台灣 代理」複查，仍然沒有這一支的代理頁。查核日 2026-12-15。",
+            "supplierCountry": "美國。規格單地址在堪薩斯 Lawrence，並寫美國栽種。",
+            "supplierName": "Pines International, Inc.",
+            "taiwanPartyName": "新樂康有限公司（販售小麥草粉，規格寫 200 mesh、國別中國，沒有寫 Pines）"
+          },
+          "tfda": {
+            "evidenceNotes": "小麥草命中一筆（id 17024），學名 Triticum aestivum，部位嫩莖、嫩葉，在可供直接食用，沒有未確認句，也沒有每日公克。英文 Wheatgrass 另命中未確認的中間偃麥草 Thinopyrum intermedium（id 16357），那不是這個種。Triticum aestivum 還會碰到小麥胚芽油。添加物的小麥草是 0 筆。",
+            "lookupDate": "2026-12-15",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-15 對 id 17024 與 id 16357 詳細頁、以及添加物列表頁的 curl 沒有拿到 HTTP 標頭。分類依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。中間偃麥草維持未確認，不併進小麥草。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "小麥草",
+                "matchedName": "小麥草",
+                "note": "次分類是草、木本植物類(2)可供直接食用。Pines、Item 304 是 0 筆。",
+                "restrictionNote": "id 17024，項次 378。外文名 Wheat。學名 Triticum aestivum L.。部位嫩莖、嫩葉。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Wheatgrass",
+                "matchedName": "中間偃麥草",
+                "note": "這個英文詞命中的是另一個種。Triticum aestivum 的小麥草外文名是 Wheat，不會被 Wheatgrass 這串搜到。",
+                "restrictionNote": "id 16357。學名 Thinopyrum intermedium。大分類是未確認安全性尚不得使用之原料。備註：未經確認其食用安全性前，不得供為食品原料使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "Triticum aestivum",
+                "matchedName": "小麥草",
+                "note": "關鍵字小麥是 4 筆，另外還有由小麥等穀物製取的 β-聚葡萄糖與膳食纖維。那些不是嫩葉粉。",
+                "restrictionNote": "id 17024 部位嫩莖、嫩葉。id 17398 是小麥胚芽油，部位胚芽。兩筆都在可供食品使用之原料。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "小麥草",
+                "matchedName": "",
+                "note": "Wheatgrass、Triticum 在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "小麥草",
+                "matchedName": "",
+                "note": "2026-11-01 至 2026-12-14 06:15 的更新歷程沒有小麥草或 Wheatgrass。原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-15 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-14",
       "example": false,
       "notes": "正式五筆。主管道：沙雷肽酶為新聞；enXtra、Furoslim、Okravive 為展覽；PrimaVie 為產業報導。未收未確認安全性項目：TetraSOD 的周氏扁藻（Tetraselmis chuii，項次 1575）、EstroG-100 的糙蘇（Phlomis umbrosa，項次 1413）與韓國當歸（Angelica gigas，項次 1205）、Zembrin 的松葉菊（Sceletium tortuosum，項次 1478）、Pomanox 的全果（石榴的花、葉、果皮，項次 1655）、ABC 市場報告裡的水飛薊（Silybum marianum，項次 1181）與鋸棕櫚（項次 1482）、DiosVein Forte 裡的橙皮苷（柑果苷，項次 1687）、Novaberin 的印度小檗（項次 1231）、含銀杏葉的管花肉蓯蓉複方（銀杏葉，項次 1182）、假馬齒莧（項次 1225）、RipFACTOR 的绒毛戴星草（項次 1490）、芒果葉（項次 1368）。enXtra 不是來裕的 DERMALAB，也不是台東南薑粉。Furoslim 不是 IGOB131。Okravive 的果莢不是秋葵花，也不是若亞方舟頁寫的全株、花及籽。沙雷肽酶不是 Serrazimes。PrimaVie 不是 Sensoril。",
@@ -671,10 +1437,10 @@
           ],
           "supply": {
             "relationship": "unknown",
-            "relationshipNote": "2026-12-14 以 PrimaVie、shilajit、喜來芝、石蜜、Natreon，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各查一輪，並打開綠茵生技代理目錄、怡得原料表、生資原料列表、漢和原料頁與大醫生技的 Sensoril 頁。這些頁沒有把 PrimaVie 或喜來芝寫成在售原料。大醫生技頁自述 Sensoril 來自美國 Natreon，內文沒有 PrimaVie，所以不把南非醉茄的代理升格到喜來芝。2008 年 NutraIngredients 寫 Maypro 經銷 Natreon 的亞洲市場並點名 PrimaVie，沒有寫台灣公司，也不把 2008 年的協議當成現在的代理。這輪查完，這一支商品名本次查無台灣關聯廠商。查核日 2026-12-14。",
+            "relationshipNote": "2026-12-14 以 PrimaVie、shilajit、喜來芝、石蜜、Natreon，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各查一輪，並打開綠茵生技代理目錄、怡得原料表、生資原料列表、漢和原料頁與大醫生技的 Sensoril 頁。這些頁沒有把 PrimaVie 或喜來芝寫成在售原料。大醫生技頁自述 Sensoril 來自美國 Natreon，內文沒有 PrimaVie，所以不把南非醉茄的代理升格到喜來芝。2008 年 NutraIngredients 寫 Maypro 經銷 Natreon 的亞洲市場並點名 PrimaVie，沒有寫台灣公司，也不把 2008 年的協議當成現在的代理。2026-12-15 另以 PrimaVie、喜來芝、shilajit、Natreon、Kerry 搭配台灣、臺灣、代理再查，並打開 NXT 的 Kerry／PrimaVie 頁、綠茵代理目錄與 2017-03-31 大紀元報導。NXT 頁把 PrimaVie 寫成 Kerry 的喜來芝萃取，聯絡地在美國佛羅里達，沒有台灣公司。綠茵目錄仍然沒有 PrimaVie。大紀元報導寫台灣喜來芝生技推的是不丹喜來芝，沒有出現 PrimaVie 或 Natreon，同名原料不是這一支商品。這一支商品名仍沒有打開到台灣代理頁。查核日 2026-12-14；複查日 2026-12-15。",
             "supplierCountry": "美國。2016 年肌肉論文寫膠囊由 Natreon, Inc.（紐澤西 New Brunswick）提供。同篇有一位作者單位在印度加爾各答的 Natreon India。US11077045 的受讓人也是 Natreon, Inc.。",
             "supplierName": "Natreon, Inc.",
-            "taiwanPartyName": "大醫生技（該公司自述代理的是 Natreon 的 Sensoril，頁面沒有 PrimaVie）"
+            "taiwanPartyName": "大醫生技（該公司自述代理的是 Natreon 的 Sensoril，頁面沒有 PrimaVie）；台灣喜來芝生技（2017 年報導寫的是不丹喜來芝，不是 PrimaVie）"
           },
           "tfda": {
             "evidenceNotes": "PrimaVie、shilajit、喜來芝在原料與添加物都是 0 筆，也沒有落在未確認分類。查無不是核准。論文裡的富里酸百分比與每日毫克都不是平台上的句子。",
@@ -46094,6 +46860,151 @@
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 NutraIngredients 的 Fi Europe 2026 展前記進入 Givaudan 的瑪黛頁。展前記把瓜拿納和馬黛列在同一段，瓜拿納已經收錄。韋鎮的 MATESOL 是日本原廠的另一支。",
+        "scoutDate": "2026-12-15"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Givaudan 瑪黛頁：把馬黛寫成含天然咖啡因的能量原料，有萃取與濃縮浸液，浸液是水萃取。綠馬黛寫蜂蜜與花香，焙火寫焦糖香。頁上沒有寫每日毫克或咖啡因百分比。",
+          "Gebara 等，Nutrients，2020：34 名 45–65 歲男性，交叉、雙盲、安慰劑。乾燥瑪黛萃取四週，每天 580 mg caffeoyl quinic acid derivatives，中間洗脫兩週。預先列出的那些心血管與血糖指標沒有看到處理效應。只有瑪黛組的空腹血糖在第 0 天到第 28 天下降 0.57±0.11 mmol/L。這篇沒有寫 Givaudan。"
+        ],
+        "dosageNote": "580 mg 是該試驗的咖啡醯奎寧酸衍生物量，不是平台上的句子，也不是 Givaudan 頁的建議劑量。平台沒有寫咖啡因上限。韋鎮的 MATESOL 寫低咖啡因，和這一頁的天然咖啡因賣點不是同一支。",
+        "suggestedDosage": "Givaudan 這次打開的頁沒有寫每日毫克，只寫可以依應用調整活性含量。2020 年這篇用的是每天 580 mg 咖啡醯奎寧酸衍生物、四週。摘要沒有寫粉末總重。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "givaudan-yerba-mate",
+      "images": [
+        {
+          "caption": "Givaudan Health and Nutrition 馬黛頁的頁面圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://cdn.prod.website-files.com/650c62b48f3a81f4bf41b59f/67533b5ee40f10cd379fef7e_d_Z9XVg71oeKyz1Ta6kTSXkO-mLQR1__oyVQV33n9q0-p-500.avif"
+        }
+      ],
+      "literature": {
+        "note": "另有把馬黛、白桑與吡啶甲酸鉻包在同一錠的試驗。那是複方，不拿來當這一支葉萃取的臨床等級。",
+        "refs": [
+          {
+            "note": "每天 580 mg caffeoyl quinic acid derivatives、四週、34 名男性。主要指標沒有處理效應。沒有寫 Givaudan。",
+            "title": "Gebara 等，標準化瑪黛萃取的交叉試驗，Nutrients 2020;13(1):14",
+            "url": "https://doi.org/10.3390/nu13010014"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "yerba mate leaf extract",
+        "commonZh": "馬黛茶葉萃取",
+        "scientific": "Ilex paraguariensis。平台寫 Ilex paraguariensis Saint Hilaire，外文名含 Mate tea、Yerba mat's、Paraguay tea、Brazilian tea，部位葉。不是已收錄的瓜拿納 Paullinia cupana，也不是冬青 Ilex guayusa。",
+        "trade": "無獨立商品名。Givaudan 產品頁以 Yerba Mate extracts 與 concentrated infusions 供應。"
+      },
+      "patent": {
+        "note": "Givaudan 瑪黛頁沒有專利號。韋鎮頁寫 MATESOL 有日本、歐洲與世界專利，沒有給號碼，而且那不是 Givaudan。這一支查到這裡，不寫成沒有專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-15",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "Supplement industry must-sees at Fi Europe 2026",
+          "url": "https://www.nutraingredients.com/Article/2026/11/17/supplement-industry-must-sees-at-fi-europe-2026/",
+          "whatItContributes": "2026-11-17 的展前記寫 Givaudan 攤位 31K36 會展出含 yerba mate 的植物組合。同段還有瓜拿納、洋甘菊、香蜂草、抹茶與薑。瓜拿納已經有別的卡。"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "supplier_site",
+          "publisher": "Givaudan",
+          "title": "Yerba mate",
+          "url": "https://healthnutritionhub.givaudan.com/food-beverage/yerba-mate",
+          "whatItContributes": "萃取與水萃取濃縮浸液、天然咖啡因，以及綠與焙火兩種風味。沒有寫毫克。"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "paper",
+          "publisher": "Nutrients",
+          "title": "A Randomized Crossover Intervention Study on the Effect of a Standardized Maté Extract",
+          "url": "https://doi.org/10.3390/nu13010014",
+          "whatItContributes": "每天 580 mg 咖啡醯奎寧酸衍生物、四週的交叉試驗。"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "other",
+          "publisher": "韋鎮實業",
+          "title": "MATESOL 專利瑪黛萃取物",
+          "url": "https://www.phfcorp.com.tw/page/product/show.aspx?num=237",
+          "whatItContributes": "台灣頁的瑪黛萃取寫日本原廠、葉、低咖啡因。不是 Givaudan。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-15 以 yerba mate、Yerba Maté、馬黛、瑪黛、Ilex paraguariensis、Givaudan、Naturex、MATESOL，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開韋鎮的 MATESOL 頁。那一頁寫原廠日本、學名 Ilex paraguariensis、部位葉、標準化綠原酸、低咖啡因。商品文字沒有寫 Givaudan、Naturex 或總代理。網站分類有「獨家代理產品」，這則商品內文沒有把自己放進那一句，所以不升格。Givaudan 瑪黛頁沒有點名台灣公司。發布前再以「Givaudan 馬黛 台灣」複查，沒有打開到這一支的代理頁。查核日 2026-12-15。",
+        "supplierCountry": "這次打開的瑪黛頁沒有寫工廠國別。Givaudan 是瑞士公司。不把沒有在這一頁出現的產地寫成已核對。",
+        "supplierName": "Givaudan",
+        "taiwanPartyName": "韋鎮實業有限公司（販售 MATESOL，頁面寫日本原廠，不是 Givaudan）"
+      },
+      "tfda": {
+        "evidenceNotes": "馬黛、瑪黛、Yerba、Ilex paraguariensis 都命中同一筆（id 16939），在可供直接食用，部位葉，沒有未確認句，也沒有咖啡因上限。Givaudan 與 MATESOL 是 0 筆。添加物是 0 筆。列名不是這一頁建議劑量的核准。",
+        "lookupDate": "2026-12-15",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-15 對 id 16939 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。單筆內文依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "馬黛",
+            "matchedName": "馬黛茶；瑪黛茶",
+            "note": "瑪黛、Yerba、Ilex paraguariensis 命中同一筆。次分類是草、木本植物類(2)可供直接食用。",
+            "restrictionNote": "id 16939，項次 293。學名 Ilex paraguariensis Saint Hilaire。部位葉。外文名 Mate tea, Yerba mat's, Paraguay tea, Brazilian tea。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Givaudan",
+            "matchedName": "",
+            "note": "商品名沒有另列。MATESOL、Naturex 也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "馬黛",
+            "matchedName": "",
+            "note": "瑪黛、Yerba、Ilex paraguariensis 在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "馬黛",
+            "matchedName": "",
+            "note": "2026-11-01 至 2026-12-14 06:15 的更新歷程沒有馬黛或 Ilex paraguariensis。原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "industry_report",
         "notes": "從 Nutraceuticals World 2026-10-22 認知類產業報導的猴頭菇成長數據進入，追到 NutraIngredients 2026-06-04 ErinaPrime 新聞，確認原料為台灣葡萄王 GK Heripene，再對 SNQ 頁與 PubMed。台灣關聯以「GK Heripene／ErinaPrime／猴頭菇菌絲體／Hericium erinaceus mycelium／葡萄王」搭配台灣、代理、經銷交叉搜尋，供應商本身在台灣。TFDA 對猴頭菇菌絲體。",
         "scoutDate": "2026-11-11"
@@ -50888,6 +51799,144 @@
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Layn 邀約 Fi Europe 2026 的枸杞帖進入，再對到 layncorp.com 清單上的 Goji Extract。同公司的羅漢果水煎已經收錄。生資與綠茵賣的枸杞萃取沒有寫這個供應商。黑枸杞是另一筆未確認分類，沒有放進這張卡。",
+        "scoutDate": "2026-12-15"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Layn 2026-11-03 的公司帖：枸杞（Lycium barbarum L.）水萃取，標準化多醣至少 40%，並寫可用於膠囊、錠劑、軟糖、果凍、機能飲與粉狀飲品。帖上沒有寫每日毫克，也沒有寫臨床人數。",
+          "Mehdikhanloo 等，Tissue and Cell，2026：精索靜脈曲張患者，雙盲，80 人分成 40 與 40。介入組口服 400 mg 枸杞萃取、兩個月，對照是安慰劑。摘要寫抗氧化酶活性上升、丙二醛下降，睪固酮與精子數、活動力、型態改善，精液量除外。材料沒有寫 Layn。"
+        ],
+        "dosageNote": "至少 40% 多醣是公司帖的規格，不是食用量，也不是平台上的上限。400 mg 是這篇試驗的數字，摘要沒有寫多醣百分比，不能把它當成 Layn 40% 規格的建議劑量。摘要有一句把組間無差異和 P\u003c0.05 寫在一起，數字沒有改寫。",
+        "suggestedDosage": "Layn 這次打開的帖與產品清單沒有寫每日毫克。2026 年這篇用的是每天 400 mg 枸杞萃取、兩個月。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "layn-goji",
+      "images": [],
+      "literature": {
+        "note": "臨床等級只對到這一篇已讀到的摘要。它不是 Layn 批次的試驗。",
+        "refs": [
+          {
+            "note": "400 mg、兩個月、80 人。標題寫 polysaccharide，方法段寫 Lycium barbarum extract。沒有寫 Layn 或 40%。",
+            "title": "Mehdikhanloo 等，枸杞多醣與精索靜脈曲張的氧化壓力、精子，Tissue Cell 2026",
+            "url": "https://doi.org/10.1016/j.tice.2025.103160"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "goji (wolfberry) fruit extract",
+        "commonZh": "枸杞果實萃取（多醣）",
+        "scientific": "Lycium barbarum L.。公司帖寫 goji berries，並寫水萃取、多醣至少 40%。平台果實那一筆同時列 Lycium chinense Mill. 與 Lycium halimifolium Mill.。不是未確認的黑枸杞 Lycium ruthenicum，也不是枝、葉、根皮（地骨皮）那一筆，更不是枸杞種籽油。",
+        "trade": "無另一個商標。Layn 2026-11-03 的公司帖寫 Layn Goji (Wolfberry) Extract。layncorp.com 的產品清單寫 Goji Extract。"
+      },
+      "patent": {
+        "note": "這次沒有打開到受讓人是 Layn、請求項寫枸杞果實水萃且多醣至少 40% 的專利。查不到不寫成沒有。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-15",
+          "channel": "exhibition",
+          "publisher": "Layn Natural Ingredients",
+          "title": "Layn：More than just Goji powder",
+          "url": "https://www.linkedin.com/posts/layn-natural-ingredients-_layneurope-gojiberry-botanicalextracts-activity-7523373420022190080-i-cI",
+          "whatItContributes": "2026-11-03 的公司帖寫 Lycium barbarum 水萃取、多醣至少 40%，並邀請到 Food Ingredients Europe 2026 看這一支。沒有寫攤位號或每日毫克。"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "supplier_site",
+          "publisher": "Layn",
+          "title": "Layn Product List with Functionalities",
+          "url": "https://layncorp.com/wp-content/uploads/2023/11/Layn-Product-List-with-Functionality-V3.0-compressed-4.pdf",
+          "whatItContributes": "產品清單有 Goji Extract，並寫萃取原料除了標成油的以外是粉末。清單沒有寫 40% 或多醣。"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "paper",
+          "publisher": "Tissue and Cell",
+          "title": "The effects of Lycium barbarum polysaccharide on oxidative stress and sperm health in varicocele patients",
+          "url": "https://doi.org/10.1016/j.tice.2025.103160",
+          "whatItContributes": "400 mg、兩個月的人體試驗。沒有寫 Layn。"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "other",
+          "publisher": "生資有限公司",
+          "title": "枸杞萃取物",
+          "url": "https://www.nutrisense.com.tw/ingredients/lycium-extract/",
+          "whatItContributes": "台灣頁販售產地中國、多醣 UV 至少 40% 的枸杞萃取，沒有寫 Layn。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-15 以 Layn Goji、Goji Extract、Wolfberry、枸杞萃取、枸杞多醣、Lycium barbarum、萊茵生物、桂林萊茵，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開生資與綠茵的頁。生資頁寫產地中國、多醣（UV）一處寫≧40%、另一處寫大於 40%，沒有出現 Layn、萊茵或果實／葉。同百分比不是同品牌。綠茵頁的標題是枸杞萃取粉50%，打開的內文是洽詢表，沒有原廠、部位或 40%。華諾頁寫的是枸杞籽與 50% 多醣，和公司帖的果實水萃不是同一句。Layn 的枸杞帖與產品清單沒有點名台灣公司。發布前再以「萊茵 枸杞 台灣 代理」複查，沒有打開到把這一支寫成代理的頁。查核日 2026-12-15。",
+        "supplierCountry": "中國。layncorp.com 把製造據點電話寫在桂林，全球創新中心另寫中國，美國 Irvine 與歐洲 Layn Europe 是銷售據點。這次打開的枸杞帖沒有單獨寫這一支的工廠地址。",
+        "supplierName": "Layn Natural Ingredients（桂林萊茵生物）",
+        "taiwanPartyName": "生資有限公司（販售沒有寫品牌的枸杞萃取）；綠茵生技（頁名是枸杞萃取粉 50%，內文沒有寫 Layn）"
+      },
+      "tfda": {
+        "evidenceNotes": "枸杞這個詞在原料是 4 筆。果實那一筆（id 16952）在可供直接食用，學名含 Lycium barbarum，沒有未確認句，也沒有每日毫克。同一詞還會碰到枝、葉、根皮，枸杞種籽油，以及未確認的黑枸杞。Goji、Wolfberry 是 0 筆。添加物是 0 筆。這張卡對的是果實萃取，不是黑枸杞。",
+        "lookupDate": "2026-12-15",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-15 對 id 16952 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。四筆的分類依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。黑枸杞仍在未確認分類，不併進果實這一筆。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "枸杞",
+            "matchedName": "枸杞",
+            "note": "四筆裡只有黑枸杞標成未確認。果實這一筆不是。",
+            "restrictionNote": "果實 id 16952，項次 306，學名 Lycium chinense Mill., Lycium barbarum L., Lycium halimifolium Mill.，備註空白。枝、葉、根皮是 id 16747。種籽油是 id 17358。黑枸杞 id 16215 在未確認分類。",
+            "resultCount": 4,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Lycium barbarum",
+            "matchedName": "枸杞",
+            "note": "公司帖寫的是漿果。葉與根皮是另一筆。Goji、Wolfberry、Layn 是 0 筆。",
+            "restrictionNote": "id 16952 部位果實。id 16747 部位枝、葉、根皮（地骨皮）。兩筆都在可供食品使用之原料。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "枸杞",
+            "matchedName": "",
+            "note": "Lycium、Goji 在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "枸杞",
+            "matchedName": "",
+            "note": "2026-11-01 至 2026-12-14 06:15 的更新歷程沒有枸杞、Lycium 或 Goji。原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "news",
         "notes": "從 6 月的水煎規格新聞進到 Layn 羅漢果頁、SupplySide 預告、聚瀚與恒宜。同一攤的 NMN 在平台是未確認純化物，沒有收。甜菊醣苷是另一筆添加物，沒有併進來。",
         "scoutDate": "2026-12-03"
@@ -52366,6 +53415,167 @@
             "keyword": "plantarum",
             "matchedName": "",
             "note": "助手更新歷程（2026-11-01 至 2026-11-24）沒有這組字的異動。資料時間戳 2026-11-24 06:17。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2026-12-10 的微生物組產品稿進入。稿裡的 CORE7 還點了 HN019、猴頭菇、茶胺酸與 VitaCholine，那些不是這張卡。再對到 Verb 的 LP815 頁與 2026 年用這個菌株名的睡眠試驗。同公司的 Keystone 與 LX03 已經收錄。",
+        "scoutDate": "2026-12-15"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Verb Biotics 產品頁：LP815 是會在腸道產生 GABA 的 Lactiplantibacillus plantarum，用來支持情緒、壓力與睡眠。頁上寫臨床有效劑量是 5 billion CFU，並寫這個劑量會產生 50 mg GABA。這些是供應商頁的句子。",
+          "Grant 等，Scientific Reports，2026：分散式、雙盲、隨機、安慰劑對照。139 人評估（LP815 70 人、安慰劑 69 人），每天 5 billion CFU 或安慰劑、6 週。第 6 週失眠嚴重度指數 9.31±4.58 對 12.0±5.78（p=0.01）。指數下降至少 4 分的人，LP815 是 77.3%，安慰劑是 57.8%（p=0.02）。尿液 GABA 的子群是 17 人。"
+        ],
+        "dosageNote": "5 billion CFU 同時出現在供應商頁與 Scientific Reports。50 mg GABA 只出現在供應商頁，這篇摘要沒有寫 50 mg。平台乳酸菌那一筆沒有 CFU，也沒有毫克。口服 GABA 的藥品或食品原料限制是另一張卡，不能把這支菌株的 CFU 當成那個化合物的核准劑量。供應商頁把睡眠試驗的 77.3% 與 57.8% 寫成 77% 與 58%，這裡留下論文的數字。",
+        "suggestedDosage": "產品頁與 2026 年這篇都是每天 5 billion CFU。產品頁另寫這個 CFU 對應 50 mg GABA。寵物頁寫的是狗的 1 billion CFU，不是這張卡的人用劑量。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "lp815",
+      "images": [
+        {
+          "caption": "verbbiotics.com 的 LP815 產品頁頁面圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://verbbiotics.com/wp-content/uploads/2024/02/VerbBiotics_GABA-Section-2-Lifestyle-2.png"
+        }
+      ],
+      "literature": {
+        "note": "產品頁另把壓力試驗寫成 Beneficial Microbes 2025, 16(5):521-532，83 名輕中度焦慮成人、5 billion CFU、6 週。這次沒有打開那一篇全文，臨床等級只對到已打開的 2026 年睡眠試驗。",
+        "refs": [
+          {
+            "note": "每天 5 billion CFU、6 週。ClinicalTrials.gov NCT06789718。作者單位含 Verb Biotics。尿液 GABA 只有 17 人的子群。",
+            "title": "Grant 等，Lp815 與睡眠、尿液 GABA，Sci Rep 16, 644 (2026)",
+            "url": "https://doi.org/10.1038/s41598-025-27861-6"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "GABA-producing Lactiplantibacillus plantarum LP815",
+        "commonZh": "植物乳植桿菌 LP815（產 GABA）",
+        "scientific": "Lactiplantibacillus plantarum LP815。US20260263543A1 請求項 1 寫寄存編號 NRRL Deposit No. B-68326。不是已收錄的植物乳植桿菌 299v（DSM 9843），也不是熱處理的 L-137，更不是產 GABA 的短乳桿菌 LBR-6108。成品不是 γ-胺基丁酸這個化合物。",
+        "trade": "LP815（Verb Biotics 的商品名。產品頁亦寫 GABA Probiotic、LP815）"
+      },
+      "patent": {
+        "note": "產品頁沒有印專利號。這一號是用菌株名與申請人查到的公開申請。",
+        "refs": [
+          {
+            "note": "公開日 2026-09-10，申請日 2026-04-24，申請號 19/658,073。受讓人 Verb Biotics。請求項 1 是寄存為 NRRL B-68326 的 Lactiplantibacillus plantarum Lp815。這是公開申請，不是這次讀到的核准公告。",
+            "title": "US20260263543A1 Compositions and methods to increase production of gamma-aminobutyric acid",
+            "url": "https://patents.justia.com/patent/20260263543"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-15",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "Novel formats, metabolic benefits dominate new microbiome product launches",
+          "url": "https://www.nutraingredients.com/Article/2026/12/10/novel-formats-metabolic-benefits-dominate-new-microbiome-product-launches/",
+          "whatItContributes": "2026-12-10 的產品稿寫 CORE7 for Kids 含 Lactiplantibacillus plantarum Lp815，並寫這株在腸道產生 GABA。沒有寫 CFU。"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "supplier_site",
+          "publisher": "Verb Biotics",
+          "title": "GABA Probiotic, LP815",
+          "url": "https://verbbiotics.com/solutions/gaba-probiotic/",
+          "whatItContributes": "商品名、5 billion CFU、50 mg GABA 的供應商句子，以及睡眠試驗出處。"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "paper",
+          "publisher": "Scientific Reports",
+          "title": "Lactiplantibacillus plantarum Lp815 improves sleep and increases urinary GABA",
+          "url": "https://doi.org/10.1038/s41598-025-27861-6",
+          "whatItContributes": "6 週、5 billion CFU 的失眠嚴重度指數與 77.3% 對 57.8%。"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "patent",
+          "publisher": "Justia / USPTO",
+          "title": "US20260263543A1",
+          "url": "https://patents.justia.com/patent/20260263543",
+          "whatItContributes": "受讓人 Verb Biotics，以及 NRRL B-68326。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-15 以 LP815、Lp815、GABA Probiotic、Verb Biotics、Lactiplantibacillus plantarum、植物乳植桿菌，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 verbbiotics.com 的 LP815 產品頁與解決方案頁。這兩頁沒有台灣公司。2025-09-05 的公司貼文寫 Blue Dot Ingredient Solutions 的 Steve Quinn 會在 Vitafoods Asia 代表 Verb，地點是該展，不是台灣公司，也不把展會代表寫成台灣代理。沒有打開到把 LP815 寫成在售原料的 .tw 產品頁。發布前再以「LP815 台灣」「Verb Biotics 代理」獨立複查，仍然沒有原始頁。這一支菌株本次查無台灣關聯廠商。查核日 2026-12-15。",
+        "supplierCountry": "美國。專利申請把受讓人 Verb Biotics 寫在麻薩諸塞波士頓。產品頁常見問答寫 Made in the U.S.。",
+        "supplierName": "Verb Biotics",
+        "taiwanPartyName": "本次查無台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "LP815 這個商品名在原料與添加物都是 0 筆。Lactiplantibacillus plantarum 命中乳酸菌（id 17518），學名同時寫 Lactobacillus plantarum，部位菌體，備註是可供食品原料或加工使用，沒有未確認句，也沒有菌株編號。Lactobacillus plantarum 這串再多命中亞種那一筆（id 17603）。單獨搜 plantarum 還會碰到 Lactobacillus paraplantarum（id 17552），那是另一個種名。添加物的 plantarum 是 0 筆。",
+        "lookupDate": "2026-12-15",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-15 對 id 17518 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。筆數與內文依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。列名的是這個種的乳酸菌，不是 LP815 這個商品名。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "LP815",
+            "matchedName": "",
+            "note": "Lp815、GABA Probiotic 也是 0 筆。商品名沒有另列。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Lactiplantibacillus plantarum",
+            "matchedName": "乳酸菌",
+            "note": "現用學名這一筆。沒有寫 LP815 或 NRRL B-68326。",
+            "restrictionNote": "id 17518，項次 938。學名 Lactobacillus plantarum, Lactiplantibacillus plantarum。部位菌體。備註：可供為食品原料或食品加工使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Lactobacillus plantarum",
+            "matchedName": "乳酸菌",
+            "note": "關鍵字改成 plantarum 是 3 筆，多出來的是 id 17552 Lactobacillus paraplantarum。中文「植物乳植桿菌」是 0 筆。",
+            "restrictionNote": "id 17518 含 Lactobacillus plantarum 與 Lactiplantibacillus plantarum。id 17603 學名 Lactobacillus plantarum subsp. Plantarum。兩筆都寫可供食品原料或加工使用。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "LP815",
+            "matchedName": "",
+            "note": "Lactiplantibacillus、Lactobacillus plantarum、plantarum 在添加物都是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "LP815",
+            "matchedName": "",
+            "note": "更新歷程從 2026-11-01 06:50 到 2026-12-14 06:15，沒有 LP815 或 plantarum。當日原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02，詳細頁時間戳 2026-12-14 06:15。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -60246,6 +61456,161 @@
     },
     {
       "discovery": {
+        "channel": "industry_report",
+        "notes": "從 Nutraceuticals World 2026-12-02 引述的 ABC 報告進入。報告把小麥草與大麥草寫在一起，這張卡只做 Triticum aestivum 的嫩葉粉。英文 Wheatgrass 會搜到未確認的中間偃麥草，沒有收。新樂康的中國小麥草粉不是 Pines。",
+        "scoutDate": "2026-12-15"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Nutraceuticals World 2026-12-02 引 ABC 草本市場報告：主流與天然通路的小麥草／大麥草銷售都比 2024 年明顯下降。報告沒有寫品牌、公克或功效數字。",
+          "Kumar 與 Iyer，Journal of Dietary Supplements，2017：高血脂南亞女性，29 人每天 3.5 g 冷凍乾燥小麥草粉、10 週，對照 30 人沒有介入。總膽固醇降 5.4%、低密度脂蛋白膽固醇降 4.4%、三酸甘油酯降 9.5%，高密度脂蛋白膽固醇也降 6%。材料沒有寫 Pines。"
+        ],
+        "dosageNote": "3.5 g 是那篇試驗的劑量，對照組沒有吃安慰劑。10:1 是規格單的比例，不是建議食用量。平台沒有寫公克上限。規格單的製程是收割後脫水、打成粒、再磨粉，和試驗寫的冷凍乾燥不是同一句。US5820916 要求蛋白至少 40%，和這張規格單的 22.66 g／100 g 對不上，而且受讓人不是 Pines。",
+        "suggestedDosage": "Pines 規格單沒有寫每日公克。2017 年這篇用的是每天 3.5 g 冷凍乾燥粉、10 週。規格單寫的是植物對粉末 10:1，蛋白 22.66 g／100 g。"
+      },
+      "evidenceLevels": [
+        "in_vitro",
+        "cell",
+        "clinical"
+      ],
+      "example": false,
+      "id": "pines-wheatgrass",
+      "images": [],
+      "literature": {
+        "note": "臨床等級只對到 2017 年那篇。2026 年這篇是體外與細胞，分子嵌合不另算一個證據等級。",
+        "refs": [
+          {
+            "note": "每天 3.5 g 冷凍乾燥粉、10 週。對照是不介入，不是安慰劑。沒有寫 Pines。",
+            "title": "Kumar、Iyer，小麥草與高血脂女性的脂蛋白，J Diet Suppl 2017",
+            "url": "https://doi.org/10.1080/19390211.2016.1267063"
+          },
+          {
+            "note": "HPLC-DAD、DPPH、總酚，以及 MCF-7 的 MTT。另有分子嵌合。沒有寫人體劑量，也沒有寫 Pines。",
+            "title": "Demirag 等，小麥草汁粉的植化、模擬與體外，Sci Rep 2026",
+            "url": "https://doi.org/10.1038/s41598-026-36596-x"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "wheatgrass powder (young aerial leaf)",
+        "commonZh": "小麥草粉（嫩葉）",
+        "scientific": "Triticum aestivum。規格單寫 aerial young leaf，並寫植物對粉末比 10:1。平台小麥草的部位是嫩莖、嫩葉。不是未確認的中間偃麥草 Thinopyrum intermedium，也不是小麥胚芽油。",
+        "trade": "Pines Organic Wheat Grass Powder（Pines International 規格單的品名。品項寫 Item 000304，規格段亦寫 Item 304）"
+      },
+      "patent": {
+        "note": "規格單寫 no patent liability can be assumed，沒有列出 Pines 的專利號。US5820916 的受讓人是個人，請求項是蛋白至少 40% 的小麥草汁冷凍乾燥粉，和這張 22.66 g／100 g 的脫水磨粉不是同一規格。不把那一件算成這支的專利，也還沒把「沒有」寫死。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-15",
+          "channel": "industry_report",
+          "publisher": "Nutraceuticals World",
+          "title": "U.S. Herbal Supplement Sales Increased 7% to Pass $14 Billion in 2025",
+          "url": "https://www.nutraceuticalsworld.com/breaking-news/u-s-herbal-supplement-sales-increased-7-to-pass-14-billion-in-2025-abcs-herb-market-report/",
+          "whatItContributes": "2026-12-02。ABC 2025 草本市場報告寫小麥草／大麥草銷售下降。沒有寫 Pines。同稿的水飛薊、鋸棕櫚是未確認分類，沒有收。"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "supplier_site",
+          "publisher": "Pines International",
+          "title": "Pines International product data sheet, organic wheat grass powder item 000304",
+          "url": "https://www.kansaswheatgrass.com/_files/ugd/b9b919_d309fadf05794d1184455021dda8f800.pdf",
+          "whatItContributes": "Triticum aestivum、嫩葉、10:1、蛋白 22.66 g／100 g、麩質低於 20 ppm、美國堪薩斯。資料頁寫 2023-02 的產品資料。"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "paper",
+          "publisher": "Journal of Dietary Supplements",
+          "title": "Impact of Wheatgrass Supplementation on Atherogenic Lipoproteins and Menopausal Symptoms",
+          "url": "https://doi.org/10.1080/19390211.2016.1267063",
+          "whatItContributes": "3.5 g、10 週的脂蛋白結果。沒有寫 Pines。"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "other",
+          "publisher": "新樂康",
+          "title": "植物草粉",
+          "url": "https://www.bio-true.com.tw/%E5%8E%9F%E6%96%99%E5%88%86%E9%A1%9E-%E5%81%A5%E5%BA%B7-%E6%A4%8D%E7%89%A9%E8%8D%89%E7%B2%89",
+          "whatItContributes": "台灣原料表有小麥草粉 200 mesh、國別中國。沒有 Pines。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-15 以 Pines、Pines International、wheatgrass、wheat grass、小麥草、小麥草粉，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開新樂康的植物草粉表。HA0010 是小麥草粉、200 mesh、中國，沒有 Pines、堪薩斯或 10:1。同表的大麥草粉是另一列。沒有打開到把 Pines 寫成台灣代理的公司頁。發布前再以「Pines 小麥草 台灣 代理」複查，仍然沒有這一支的代理頁。查核日 2026-12-15。",
+        "supplierCountry": "美國。規格單地址在堪薩斯 Lawrence，並寫美國栽種。",
+        "supplierName": "Pines International, Inc.",
+        "taiwanPartyName": "新樂康有限公司（販售小麥草粉，規格寫 200 mesh、國別中國，沒有寫 Pines）"
+      },
+      "tfda": {
+        "evidenceNotes": "小麥草命中一筆（id 17024），學名 Triticum aestivum，部位嫩莖、嫩葉，在可供直接食用，沒有未確認句，也沒有每日公克。英文 Wheatgrass 另命中未確認的中間偃麥草 Thinopyrum intermedium（id 16357），那不是這個種。Triticum aestivum 還會碰到小麥胚芽油。添加物的小麥草是 0 筆。",
+        "lookupDate": "2026-12-15",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-15 對 id 17024 與 id 16357 詳細頁、以及添加物列表頁的 curl 沒有拿到 HTTP 標頭。分類依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。中間偃麥草維持未確認，不併進小麥草。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "小麥草",
+            "matchedName": "小麥草",
+            "note": "次分類是草、木本植物類(2)可供直接食用。Pines、Item 304 是 0 筆。",
+            "restrictionNote": "id 17024，項次 378。外文名 Wheat。學名 Triticum aestivum L.。部位嫩莖、嫩葉。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Wheatgrass",
+            "matchedName": "中間偃麥草",
+            "note": "這個英文詞命中的是另一個種。Triticum aestivum 的小麥草外文名是 Wheat，不會被 Wheatgrass 這串搜到。",
+            "restrictionNote": "id 16357。學名 Thinopyrum intermedium。大分類是未確認安全性尚不得使用之原料。備註：未經確認其食用安全性前，不得供為食品原料使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "Triticum aestivum",
+            "matchedName": "小麥草",
+            "note": "關鍵字小麥是 4 筆，另外還有由小麥等穀物製取的 β-聚葡萄糖與膳食纖維。那些不是嫩葉粉。",
+            "restrictionNote": "id 17024 部位嫩莖、嫩葉。id 17398 是小麥胚芽油，部位胚芽。兩筆都在可供食品使用之原料。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "小麥草",
+            "matchedName": "",
+            "note": "Wheatgrass、Triticum 在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "小麥草",
+            "matchedName": "",
+            "note": "2026-11-01 至 2026-12-14 06:15 的更新歷程沒有小麥草或 Wheatgrass。原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "exhibition",
         "notes": "從 SupplySide Global 2026 展前稿的 Concordix BeautyBiotic 進入 Kerry 消化健康頁、PMC6081609，以及呈定與荃新的台灣頁。K-1 沒有升格成 Plenibiotic 的原廠代理。酪蛋白沒有併進乳酸菌列。",
         "scoutDate": "2026-11-29"
@@ -60520,10 +61885,10 @@
       ],
       "supply": {
         "relationship": "unknown",
-        "relationshipNote": "2026-12-14 以 PrimaVie、shilajit、喜來芝、石蜜、Natreon，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各查一輪，並打開綠茵生技代理目錄、怡得原料表、生資原料列表、漢和原料頁與大醫生技的 Sensoril 頁。這些頁沒有把 PrimaVie 或喜來芝寫成在售原料。大醫生技頁自述 Sensoril 來自美國 Natreon，內文沒有 PrimaVie，所以不把南非醉茄的代理升格到喜來芝。2008 年 NutraIngredients 寫 Maypro 經銷 Natreon 的亞洲市場並點名 PrimaVie，沒有寫台灣公司，也不把 2008 年的協議當成現在的代理。這輪查完，這一支商品名本次查無台灣關聯廠商。查核日 2026-12-14。",
+        "relationshipNote": "2026-12-14 以 PrimaVie、shilajit、喜來芝、石蜜、Natreon，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商各查一輪，並打開綠茵生技代理目錄、怡得原料表、生資原料列表、漢和原料頁與大醫生技的 Sensoril 頁。這些頁沒有把 PrimaVie 或喜來芝寫成在售原料。大醫生技頁自述 Sensoril 來自美國 Natreon，內文沒有 PrimaVie，所以不把南非醉茄的代理升格到喜來芝。2008 年 NutraIngredients 寫 Maypro 經銷 Natreon 的亞洲市場並點名 PrimaVie，沒有寫台灣公司，也不把 2008 年的協議當成現在的代理。2026-12-15 另以 PrimaVie、喜來芝、shilajit、Natreon、Kerry 搭配台灣、臺灣、代理再查，並打開 NXT 的 Kerry／PrimaVie 頁、綠茵代理目錄與 2017-03-31 大紀元報導。NXT 頁把 PrimaVie 寫成 Kerry 的喜來芝萃取，聯絡地在美國佛羅里達，沒有台灣公司。綠茵目錄仍然沒有 PrimaVie。大紀元報導寫台灣喜來芝生技推的是不丹喜來芝，沒有出現 PrimaVie 或 Natreon，同名原料不是這一支商品。這一支商品名仍沒有打開到台灣代理頁。查核日 2026-12-14；複查日 2026-12-15。",
         "supplierCountry": "美國。2016 年肌肉論文寫膠囊由 Natreon, Inc.（紐澤西 New Brunswick）提供。同篇有一位作者單位在印度加爾各答的 Natreon India。US11077045 的受讓人也是 Natreon, Inc.。",
         "supplierName": "Natreon, Inc.",
-        "taiwanPartyName": "大醫生技（該公司自述代理的是 Natreon 的 Sensoril，頁面沒有 PrimaVie）"
+        "taiwanPartyName": "大醫生技（該公司自述代理的是 Natreon 的 Sensoril，頁面沒有 PrimaVie）；台灣喜來芝生技（2017 年報導寫的是不丹喜來芝，不是 PrimaVie）"
       },
       "tfda": {
         "evidenceNotes": "PrimaVie、shilajit、喜來芝在原料與添加物都是 0 筆，也沒有落在未確認分類。查無不是核准。論文裡的富里酸百分比與每日毫克都不是平台上的句子。",
@@ -64395,6 +65760,159 @@
           }
         ],
         "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Fi Europe 2026 的 SOLVIQA 展前稿進入產品頁。稿上同時列出的猴頭與靈芝已經有別的卡。韋鎮的 SX-fraction 是另一支舞茸。規格單把子實體寫成仍在查證，產品頁則直接寫 fruiting body。",
+        "scoutDate": "2026-12-15"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "MUSHEEZ 產品頁：這支是有機舞茸子實體的 1:1 粉末，乾燥粉再經蒸氣處理後重新乾燥，並列入 SOLVIQA，給食品與飲料。頁上寫蒸氣處理是為了加工時好操作、削弱細胞壁，可能提高部分成分的可及性。規格單寫 β-葡聚醣大於 18%、多醣大於 5%、蛋白質大於 25%。",
+          "Jogi 等，Journal of Nutritional Science and Vitaminology，2026：健康、60 歲以上日本人 47 人，18 週，雙盲。三組吃的是含 50 g 舞茸菌株 Y10M 的麵包、含 50 g 菌株 C5304 的麵包，或沒有舞茸的麵包。Y10M 組的 MoCA-J 比安慰劑組改善，C5304 組沒有看到同樣的差。這篇沒有寫 MUSHEEZ 或 1:1 粉。"
+        ],
+        "dosageNote": "大於 18% 的 β-葡聚醣是規格單的標記，不是食用量。50 g 是那篇麵包試驗的蘑菇重量，不是這支粉末的建議量。平台舞茸沒有寫公克上限。成分頁另寫 1:1 不應理解成比原來的菇更濃縮；產品頁仍把品名寫成 1:1 extract powder。兩句都留下。",
+        "suggestedDosage": "產品頁與 2026-10 規格單沒有寫每日公克。2026 年這篇用的是麵包裡 50 g 的 Y10M 或 C5304，連續 18 週。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "solviqa-maitake",
+      "images": [
+        {
+          "caption": "MUSHEEZ 產品頁上的 PureMaitake 有機 1:1 蒸氣處理粉末包裝圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://musheez.eu/wp-content/uploads/2026/11/MUSHEEZ_5kg_PureMaitake_Organic_Steam_Treated_Powder_1-1_750px.png"
+        }
+      ],
+      "literature": {
+        "note": "臨床等級只對到這一篇。菌株和加工都和 MUSHEEZ 規格單不同。",
+        "refs": [
+          {
+            "note": "麵包裡 50 g 的 Y10M 或 C5304，18 週，47 人。只有 Y10M 組的 MoCA-J 比安慰劑組有差。不是 SOLVIQA 的 1:1 粉。",
+            "title": "Jogi 等，舞茸與健康老年人認知，J Nutr Sci Vitaminol 2026",
+            "url": "https://doi.org/10.3177/jnsv.72.163"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "maitake fruiting-body powder (steam-treated)",
+        "commonZh": "舞茸子實體粉末（蒸氣處理）",
+        "scientific": "Grifola frondosa。產品頁寫子實體。2026-10 規格單的部位欄寫 Fruiting body. Verification in progress。兩處都留下。不是猴頭菇 Hericium erinaceus，也不是赤芝 Ganoderma lucidum。平台舞茸的部位是子實體。",
+        "trade": "PureMaitake 與 SOLVIQA Maitake（MUSHEEZ 的兩個平台名。1:1 規格寫兩者都指這支）"
+      },
+      "patent": {
+        "note": "韋鎮頁寫 SX-fraction 有多國專利，沒有給號碼，而且那不是這支。SOLVIQA 與 PureMaitake 這次沒有打開到專利號。查不到不寫成沒有。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-15",
+          "channel": "exhibition",
+          "publisher": "Ingredients Network",
+          "title": "MUSHEEZ to launch SOLVIQA at Fi Europe 2026",
+          "url": "https://www.ingredientsnetwork.com/musheez-to-launch-solviqa-at-fi-europe-2026-news130051.html",
+          "whatItContributes": "2026-09-25 的展前稿寫 SOLVIQA 在 Fi Europe 2026（11 月 17–19 日、攤位 51SU33）推出，首批含舞茸。同列還有猴頭、靈芝與香菇，那三支不是這張卡。"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "supplier_site",
+          "publisher": "MUSHEEZ",
+          "title": "PureMaitake Organic 1:1 Extract Powder",
+          "url": "https://musheez.eu/product/organic-maitake-11-extract-powder-bulk/",
+          "whatItContributes": "子實體、蒸氣處理後再乾燥、SOLVIQA 與 PureMaitake 兩個名字，以及 5 公斤包裝。"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "supplier_site",
+          "publisher": "MUSHEEZ / Natural Chaga OÜ",
+          "title": "Specification sheet, Organic Maitake 1:1 Steam-Treated Powder",
+          "url": "https://musheez.eu/wp-content/uploads/2026/10/organic-maitake-1-1-extract-specification.pdf",
+          "whatItContributes": "2026-10 更新。產地中國、β-葡聚醣大於 18%、多醣大於 5%、蛋白質大於 25%，部位欄寫仍在查證。"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "paper",
+          "publisher": "Journal of Nutritional Science and Vitaminology",
+          "title": "Maitake Mushroom (Grifola frondosa) Enhances Cognitive Function in Healthy Older Japanese",
+          "url": "https://doi.org/10.3177/jnsv.72.163",
+          "whatItContributes": "50 g 的 Y10M 與 C5304 麵包試驗。沒有寫 SOLVIQA。"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "other",
+          "publisher": "韋鎮實業",
+          "title": "舞茸萃取物 SX-fraction",
+          "url": "https://www.phfcorp.com.tw/page/product/show.aspx?num=76",
+          "whatItContributes": "台灣頁販售的是美國原廠的 SX-fraction，不是這支。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-15 以 SOLVIQA、PureMaitake、MUSHEEZ、舞茸萃取、舞菇、Grifola、maitake extract，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開韋鎮的舞茸頁。那一頁的商品是 SX-fraction，寫美國原廠、1991 年成立，沒有 MUSHEEZ、SOLVIQA、PureMaitake 或愛沙尼亞。同菇不同品牌。MUSHEEZ 產品頁與規格單沒有點名台灣公司。發布前再以「SOLVIQA 台灣」「PureMaitake 代理」複查，沒有打開到把這兩個名字寫成代理的頁。查核日 2026-12-15。",
+        "supplierCountry": "愛沙尼亞（文件由 Natural Chaga OÜ 簽署）。規格單寫原料產地中國。基質寫木屑、有機小麥麩、有機米與石膏。",
+        "supplierName": "MUSHEEZ（Natural Chaga OÜ）",
+        "taiwanPartyName": "韋鎮實業有限公司（販售 SX-fraction，頁面寫美國原廠，不是 SOLVIQA 或 PureMaitake）"
+      },
+      "tfda": {
+        "evidenceNotes": "舞茸、舞菇、Grifola、Maitake 都命中同一筆（id 17449），在菇蕈類可供食品使用之原料，部位子實體，沒有未確認句，也沒有每日公克。SOLVIQA 與 PureMaitake 是 0 筆。添加物是 0 筆。規格單把部位寫成仍在查證，和平台的子實體列名不是同一句。",
+        "lookupDate": "2026-12-15",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-15 對 id 17449 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。單筆內文依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "舞茸",
+            "matchedName": "舞茸；舞菇",
+            "note": "舞菇、Grifola、Maitake 命中同一筆。次分類是菇蕈類及其來源製取之原料。",
+            "restrictionNote": "id 17449，項次 866。學名 Grifola frondosa (Dicks : Fr. ) S. F. Gray。部位子實體。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "SOLVIQA",
+            "matchedName": "",
+            "note": "PureMaitake、MUSHEEZ 也是 0 筆。商品名沒有另列。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "舞茸",
+            "matchedName": "",
+            "note": "Grifola、Maitake、SOLVIQA 在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "舞茸",
+            "matchedName": "",
+            "note": "2026-11-01 至 2026-12-14 06:15 的更新歷程沒有舞茸、Grifola 或 SOLVIQA。原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
       }
     },
     {

@@ -1,0 +1,143 @@
+{
+  "id": "givaudan-yerba-mate",
+  "example": false,
+  "names": {
+    "commonZh": "馬黛茶葉萃取",
+    "commonEn": "yerba mate leaf extract",
+    "trade": "無獨立商品名。Givaudan 產品頁以 Yerba Mate extracts 與 concentrated infusions 供應。",
+    "scientific": "Ilex paraguariensis。平台寫 Ilex paraguariensis Saint Hilaire，外文名含 Mate tea、Yerba mat's、Paraguay tea、Brazilian tea，部位葉。不是已收錄的瓜拿納 Paullinia cupana，也不是冬青 Ilex guayusa。"
+  },
+  "supply": {
+    "supplierName": "Givaudan",
+    "supplierCountry": "這次打開的瑪黛頁沒有寫工廠國別。Givaudan 是瑞士公司。不把沒有在這一頁出現的產地寫成已核對。",
+    "relationship": "unknown",
+    "taiwanPartyName": "韋鎮實業有限公司（販售 MATESOL，頁面寫日本原廠，不是 Givaudan）",
+    "relationshipNote": "2026-12-15 以 yerba mate、Yerba Maté、馬黛、瑪黛、Ilex paraguariensis、Givaudan、Naturex、MATESOL，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開韋鎮的 MATESOL 頁。那一頁寫原廠日本、學名 Ilex paraguariensis、部位葉、標準化綠原酸、低咖啡因。商品文字沒有寫 Givaudan、Naturex 或總代理。網站分類有「獨家代理產品」，這則商品內文沒有把自己放進那一句，所以不升格。Givaudan 瑪黛頁沒有點名台灣公司。發布前再以「Givaudan 馬黛 台灣」複查，沒有打開到這一支的代理頁。查核日 2026-12-15。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "馬黛、瑪黛、Yerba、Ilex paraguariensis 都命中同一筆（id 16939），在可供直接食用，部位葉，沒有未確認句，也沒有咖啡因上限。Givaudan 與 MATESOL 是 0 筆。添加物是 0 筆。列名不是這一頁建議劑量的核准。",
+    "lookupDate": "2026-12-15",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "馬黛",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "馬黛茶；瑪黛茶",
+        "restrictionNote": "id 16939，項次 293。學名 Ilex paraguariensis Saint Hilaire。部位葉。外文名 Mate tea, Yerba mat's, Paraguay tea, Brazilian tea。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "瑪黛、Yerba、Ilex paraguariensis 命中同一筆。次分類是草、木本植物類(2)可供直接食用。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Givaudan",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名沒有另列。MATESOL、Naturex 也是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "馬黛",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "瑪黛、Yerba、Ilex paraguariensis 在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "馬黛",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 至 2026-12-14 06:15 的更新歷程沒有馬黛或 Ilex paraguariensis。原料 1709 筆、添加物 804 筆。fetched 2026-12-14 06:02。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-15 對 id 16939 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。單筆內文依查詢助手 data.json。詳細頁時間戳 2026-12-14 06:15，開放資料 fetched 2026-12-14 06:02。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Givaudan 瑪黛頁：把馬黛寫成含天然咖啡因的能量原料，有萃取與濃縮浸液，浸液是水萃取。綠馬黛寫蜂蜜與花香，焙火寫焦糖香。頁上沒有寫每日毫克或咖啡因百分比。",
+      "Gebara 等，Nutrients，2020：34 名 45–65 歲男性，交叉、雙盲、安慰劑。乾燥瑪黛萃取四週，每天 580 mg caffeoyl quinic acid derivatives，中間洗脫兩週。預先列出的那些心血管與血糖指標沒有看到處理效應。只有瑪黛組的空腹血糖在第 0 天到第 28 天下降 0.57±0.11 mmol/L。這篇沒有寫 Givaudan。"
+    ],
+    "suggestedDosage": "Givaudan 這次打開的頁沒有寫每日毫克，只寫可以依應用調整活性含量。2020 年這篇用的是每天 580 mg 咖啡醯奎寧酸衍生物、四週。摘要沒有寫粉末總重。",
+    "dosageNote": "580 mg 是該試驗的咖啡醯奎寧酸衍生物量，不是平台上的句子，也不是 Givaudan 頁的建議劑量。平台沒有寫咖啡因上限。韋鎮的 MATESOL 寫低咖啡因，和這一頁的天然咖啡因賣點不是同一支。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "Givaudan 瑪黛頁沒有專利號。韋鎮頁寫 MATESOL 有日本、歐洲與世界專利，沒有給號碼，而且那不是 Givaudan。這一支查到這裡，不寫成沒有專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Gebara 等，標準化瑪黛萃取的交叉試驗，Nutrients 2020;13(1):14",
+        "url": "https://doi.org/10.3390/nu13010014",
+        "note": "每天 580 mg caffeoyl quinic acid derivatives、四週、34 名男性。主要指標沒有處理效應。沒有寫 Givaudan。"
+      }
+    ],
+    "note": "另有把馬黛、白桑與吡啶甲酸鉻包在同一錠的試驗。那是複方，不拿來當這一支葉萃取的臨床等級。"
+  },
+  "evidenceLevels": ["clinical"],
+  "images": [
+    {
+      "url": "https://cdn.prod.website-files.com/650c62b48f3a81f4bf41b59f/67533b5ee40f10cd379fef7e_d_Z9XVg71oeKyz1Ta6kTSXkO-mLQR1__oyVQV33n9q0-p-500.avif",
+      "localPath": "",
+      "caption": "Givaudan Health and Nutrition 馬黛頁的頁面圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Supplement industry must-sees at Fi Europe 2026",
+      "url": "https://www.nutraingredients.com/Article/2026/11/17/supplement-industry-must-sees-at-fi-europe-2026/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-12-15",
+      "whatItContributes": "2026-11-17 的展前記寫 Givaudan 攤位 31K36 會展出含 yerba mate 的植物組合。同段還有瓜拿納、洋甘菊、香蜂草、抹茶與薑。瓜拿納已經有別的卡。"
+    },
+    {
+      "title": "Yerba mate",
+      "url": "https://healthnutritionhub.givaudan.com/food-beverage/yerba-mate",
+      "publisher": "Givaudan",
+      "channel": "supplier_site",
+      "accessed": "2026-12-15",
+      "whatItContributes": "萃取與水萃取濃縮浸液、天然咖啡因，以及綠與焙火兩種風味。沒有寫毫克。"
+    },
+    {
+      "title": "A Randomized Crossover Intervention Study on the Effect of a Standardized Maté Extract",
+      "url": "https://doi.org/10.3390/nu13010014",
+      "publisher": "Nutrients",
+      "channel": "paper",
+      "accessed": "2026-12-15",
+      "whatItContributes": "每天 580 mg 咖啡醯奎寧酸衍生物、四週的交叉試驗。"
+    },
+    {
+      "title": "MATESOL 專利瑪黛萃取物",
+      "url": "https://www.phfcorp.com.tw/page/product/show.aspx?num=237",
+      "publisher": "韋鎮實業",
+      "channel": "other",
+      "accessed": "2026-12-15",
+      "whatItContributes": "台灣頁的瑪黛萃取寫日本原廠、葉、低咖啡因。不是 Givaudan。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-15",
+    "notes": "從 NutraIngredients 的 Fi Europe 2026 展前記進入 Givaudan 的瑪黛頁。展前記把瓜拿納和馬黛列在同一段，瓜拿納已經收錄。韋鎮的 MATESOL 是日本原廠的另一支。"
+  }
+}

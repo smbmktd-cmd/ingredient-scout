@@ -1,0 +1,157 @@
+{
+  "id": "ta-foods-flax-oil",
+  "example": false,
+  "names": {
+    "commonZh": "亞麻仁油（α-次亞麻油酸）",
+    "commonEn": "flaxseed oil (alpha-linolenic acid)",
+    "trade": "無獨立商標。宸品頁把供應商寫成 TA Foods Ltd. 的亞麻籽、磨製亞麻籽與亞麻籽油。",
+    "scientific": "Linum usitatissimum。平台種子那一筆與油那一筆的學名都是 Linum usitatissimum L.。這張卡是種子製成的油，不是種子本身，也不是亞麻薺 Camelina sativa 的油。"
+  },
+  "supply": {
+    "supplierName": "TA Foods Ltd.",
+    "supplierCountry": "加拿大。宸品英文頁寫 The Canadian firm。中文頁沒有把國家再寫一次，只寫與最大亞麻種植區的種植者合作。",
+    "relationship": "unknown",
+    "taiwanPartyName": "宸品股份有限公司（販售 TA Foods 的亞麻籽油；頁面沒有寫代理或總代理）",
+    "relationshipNote": "2026-12-16 以 TA Foods、flaxseed oil、flax oil、linseed、ALA、亞麻仁油、亞麻籽油、亞麻仁，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開宸品中文頁與英文頁。兩頁都把 TA Foods Ltd. 寫成亞麻籽油的供應來源，並寫宸品提供散裝與 OEM。沒有「代理」「總代理」或「獨家」。英文頁寫加拿大公司。沒有打開到 TA Foods 官網把宸品列進經銷名單，所以不把販售寫成原廠證實的代理。發布前再以「TA Foods 台灣 總代理」複查，打開的仍是宸品這兩頁。查核日 2026-12-16。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "亞麻仁是 1 筆（id 16950），學名 Linum usitatissimum L.，部位種子，在可供直接食用，備註空白。亞麻仁油是另一筆（id 17305），同一學名，部位種子，在草木本植物類來源製取之原料，備註也空白。兩筆都沒有未確認句，也沒有每日公克。添加物打亞麻仁或 Linum 是 0 筆；打「亞麻」會命中亞麻油二烯酸甘油酯，那是另一個品名。這張卡對的是油，不是種子，也不是那個甘油酯。",
+    "lookupDate": "2026-12-16",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "亞麻仁油",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "亞麻仁油",
+        "restrictionNote": "id 17305，項次 676。外文名 Flax seed oil。學名 Linum usitatissimum L.。部位種子。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "關鍵字亞麻仁是 2 筆。另一筆是 id 16950 亞麻仁，項次 304，部位種子，可供直接食用。TA Foods、ALA 是 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Linum usitatissimum",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "亞麻仁油",
+        "restrictionNote": "id 17305 油。id 16950 種子。兩筆都在可供食品使用之原料。",
+        "unconfirmedSafety": false,
+        "note": "flax 這個英文字也只命中這兩筆。亞麻薺是 Camelina sativa，不會被這個學名搜到。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "亞麻仁",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Linum、flaxseed 在添加物是 0 筆。關鍵字只打亞麻會命中亞麻油二烯酸甘油酯 1 筆，不是亞麻仁油。"
+      },
+      {
+        "tab": "history",
+        "keyword": "亞麻仁",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-15 06:19 的更新歷程沒有亞麻仁或 Linum。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-15 06:06。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-16 對 id 17305、id 16950 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。分類依查詢助手 data.json。詳細頁時間戳 2026-12-15 06:19，開放資料 fetched 2026-12-15 06:06。種子與油分列，這張卡只對油。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "HerbalGram 148（2026）引 SPINS：主流通路 2025 年亞麻仁／亞麻仁油銷售 16,742,419 美元，比修正後的 2024 年減 5.5%，與番瀉同列時排在第 21。天然擴張通路 10,504,918 美元、減 7.4%，排名第 11。報告沒有寫 TA Foods 或 α-次亞麻油酸百分比。",
+      "宸品頁：冷壓亞麻籽油的 α-次亞麻油酸高於 50%，並寫可做軟膠囊、滴劑或直接拌食。這是販售頁的句子。",
+      "European Journal of Clinical Nutrition，2007 的 PubMed 摘要（17268413）：中年高血脂男性，12 週。亞麻仁油組 59 人，摘要寫富含 α-次亞麻油酸、每天 8 g；對照是紅花籽油、亞油酸每天 11 g、28 人。收縮壓與舒張壓較對照低（P=0.016 與 P=0.011）。沒有寫 TA Foods。"
+    ],
+    "suggestedDosage": "宸品頁沒有寫每日公克。2007 年摘要的寫法是每天 8 g α-次亞麻油酸、12 週。2018 年另一篇用的是每天 10 g 精製冷壓亞麻仁油，約 4.7 g α-次亞麻油酸。",
+    "dosageNote": "高於 50% 是宸品頁的成分句，不是食用量，也不是平台上限。平台兩筆都沒有公克。TQF-FQS-101(2)（2026-06）把該驗證方案裡的亞麻仁油 α-次亞麻油酸規格寫成至少 40%，並依國健署 2022 年膳食營養素參考攝取量，以 2000 kcal 把 omega-3 的 AMDR 0.6–1.2% 換算成約每天 1.3–2.7 g。那是品質基準的換算，不是 TA Foods 的建議食用量。2018 年 Pieters 等的 24 小時血壓沒有顯著差異，和 2007 年這篇方向不同，兩篇都留下。兩篇都沒有寫 TA Foods。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "宸品頁與 HerbalGram 這段都沒有寫專利號。這次沒有打開到受讓人是 TA Foods、請求項寫冷壓亞麻仁油的專利。查不到不寫成沒有。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "亞麻仁油與高血脂男性的血壓，Eur J Clin Nutr 2007",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17268413/",
+        "note": "讀到的是 PubMed 摘要。每天 8 g α-次亞麻油酸、12 週、59 對 28。沒有寫 TA Foods。"
+      },
+      {
+        "title": "Pieters 與 Mensink，α-次亞麻油酸與 24 小時血壓，Br J Nutr 2019",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30392473/",
+        "note": "每天 10 g 亞麻仁油、約 4.7 g α-次亞麻油酸、12 週、29 對 30。24 小時血壓與對照的差異沒有統計意義。"
+      }
+    ],
+    "note": "臨床等級對到這兩篇摘要。方向不一致，沒有併成一個結論。都不是 TA Foods 批次的試驗。"
+  },
+  "evidenceLevels": ["clinical"],
+  "images": [
+    {
+      "url": "https://www.champion-bio.com/upload/catalog_list_pic/twL_catalog_23J18_jvzd9cw9ar.webp",
+      "localPath": "",
+      "caption": "宸品亞麻籽油原料頁的頁面圖。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "US Sales of Herbal Supplements Increase 7% in 2025",
+      "url": "https://umb.herbalgram.org/media/hmidy3f3/hg148-hmr.pdf",
+      "publisher": "HerbalGram / American Botanical Council",
+      "channel": "industry_report",
+      "accessed": "2026-12-16",
+      "whatItContributes": "HerbalGram 148（2026）。SPINS 把亞麻仁與亞麻仁油寫在同一列。主流 16,742,419 美元、−5.5%；天然擴張通路 10,504,918 美元、−7.4%。沒有寫 TA Foods。"
+    },
+    {
+      "title": "亞麻籽油",
+      "url": "https://www.champion-bio.com/tw/product-detail/flaxseed_oil__1/",
+      "publisher": "宸品",
+      "channel": "other",
+      "accessed": "2026-12-16",
+      "whatItContributes": "台灣頁販售 TA Foods 的冷壓亞麻籽油，並寫 α-次亞麻油酸高於 50%。沒有寫代理。"
+    },
+    {
+      "title": "Flaxseed Oil",
+      "url": "https://www.champion-bio.com/product-detail/flaxseed_oil__1/",
+      "publisher": "Champion",
+      "channel": "supplier_site",
+      "accessed": "2026-12-16",
+      "whatItContributes": "英文頁把 TA Foods 寫成加拿大公司，並寫散裝亞麻籽油由宸品與 TA Foods 一起提供。"
+    },
+    {
+      "title": "Dietary supplementation with flaxseed oil lowers blood pressure in dyslipidaemic patients",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17268413/",
+      "publisher": "European Journal of Clinical Nutrition",
+      "channel": "paper",
+      "accessed": "2026-12-16",
+      "whatItContributes": "每天 8 g α-次亞麻油酸、12 週的血壓摘要。沒有寫 TA Foods。"
+    },
+    {
+      "title": "Effect of α-linolenic acid on 24-h ambulatory blood pressure",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30392473/",
+      "publisher": "British Journal of Nutrition",
+      "channel": "paper",
+      "accessed": "2026-12-16",
+      "whatItContributes": "每天 10 g 油、約 4.7 g α-次亞麻油酸、12 週，24 小時血壓沒有顯著差異。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-16",
+    "notes": "從 HerbalGram 148 把亞麻仁與亞麻仁油寫在同一列的銷售進入。這張卡只做油。再對到宸品頁上的 TA Foods。種子那一筆平台另列。亞麻薺油不是這個學名。2018 年沒有看到血壓差異的那一篇一併留下。"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "flavex-oregano",
+  "example": false,
+  "names": {
+    "commonZh": "奧勒岡草葉二氧化碳萃取（香荊芥酚型）",
+    "commonEn": "oregano leaf CO2 extract (phenol type)",
+    "trade": "無另一個商標。FLAVEX 規格單的品名是 Oregano Leaf CO2-to extract (organic), Phenol Type，型號 103.024。",
+    "scientific": "Origanum vulgare。規格單寫有機乾燥葉，超臨界二氧化碳萃取。平台有兩筆奧勒岡草，學名都是 Origanum vulgare L.。不是馬郁蘭 Origanum majorana，也不是香辛欄那位牛至。"
+  },
+  "supply": {
+    "supplierName": "FLAVEX Naturextrakte GmbH",
+    "supplierCountry": "德國。規格單地址寫 Rehlingen，Nordstr. 7, D-66780。有機認證編號 DE-ÖKO-013。",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "嘉誠化學股份有限公司（該公司沿革自述 2010 年取得 Flavex 台灣總代理）；good-sa.com.tw 潭子頁（販售 10:1 中國奧勒岡草萃取，沒有寫 FLAVEX）",
+    "relationshipNote": "2026-12-16 以 FLAVEX、Flavex、103.024、oregano CO2、carvacrol、奧勒岡、牛至、Origanum vulgare，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開嘉誠化學的關於我們頁與 good-sa 的原料表。嘉誠沿革在 2010 年寫「順利取得 CRM International、BK Giulini、Javenech、SEDNA、Flavex 等國外原廠正式台灣總代理」。這是該公司自述，頁面其餘內容是化妝品原料，沒有列出 103.024 或奧勒岡葉。沒有打開到 FLAVEX 官網把嘉誠寫進經銷名單，不能把它升格成原廠證實或這一支的獨家食品代理。good-sa 頁的品名是 Oregon grass 奧勒岡草萃取物、規格 10:1、產地中國，地址在台中市潭子區崇德路五段 168 號。10:1 水或溶媒萃取和 38–48% 香荊芥酚的二氧化碳萃取不是同一規格。FLAVEX 產品頁沒有點名台灣公司。查核日 2026-12-16。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "奧勒岡草是 2 筆，學名都是 Origanum vulgare L.，都在可供食品使用之原料，沒有未確認句。id 17716 部位全草，次分類是供茶包、膳食調理包或萃取後作為原料，備註空白。id 17738 部位葉、花，次分類是供香辛調味，備註寫僅以達香辛調味目的、適量使用。這一支是葉的二氧化碳萃取，對到的是可萃取後使用的那一筆，不是香辛那一筆。Origanum 這個屬名還會碰到馬郁蘭。添加物是 0 筆。",
+    "lookupDate": "2026-12-16",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "奧勒岡",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "奧勒岡草",
+        "restrictionNote": "id 17716，項次 202，部位全草，次分類供茶包、膳食調理包或萃取後作為原料，備註空白。id 17738，項次 642，部位葉、花，次分類供香辛調味使用，備註：可作為賦予食品特殊香味或風味，惟該等品項僅以達香辛調味目的，適量使用為宜。",
+        "unconfirmedSafety": false,
+        "note": "兩筆學名都是 Origanum vulgare L.。外文都寫 Oregano, Origanum。FLAVEX、103.024 是 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Origanum vulgare",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "奧勒岡草",
+        "restrictionNote": "同上兩筆。",
+        "unconfirmedSafety": false,
+        "note": "關鍵字放寬成 Origanum 是 4 筆。多出來的是馬郁蘭（Majorana hortensis，亦寫 Origanum majorana）兩列，一列供萃取，一列供香辛。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "奧勒岡",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Origanum、carvacrol、oregano 在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "奧勒岡",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-15 06:19 的更新歷程沒有奧勒岡或 Origanum。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-15 06:06。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-16 對 id 17716、id 17738 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。兩筆分類依查詢助手 data.json。詳細頁時間戳 2026-12-15 06:19，開放資料 fetched 2026-12-15 06:06。香辛調味那一筆不併進萃取用途。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "HerbalGram 148（2026）引 SPINS：天然擴張通路 2025 年奧勒岡草銷售 18,953,149 美元，比修正後的 2024 年增 28.3%，排名第 5。註解寫這列包含標成奧勒岡油與葉酊的產品。報告沒有寫 FLAVEX、香荊芥酚百分比或每日公克。",
+      "Phytotherapy Research，2021 的 PubMed 摘要（33773189）：中度氣喘，隨機雙盲安慰劑對照。香荊芥酚組 17 人、1.2 mg/kg/日，安慰劑 16 人，兩個月，並併用常規藥物。摘要寫呼吸症狀、肺功能與多數氧化指標較介入前改善，安慰劑組沒有同樣變化。材料是香荊芥酚膠囊，不是 FLAVEX 的葉萃取。"
+    ],
+    "suggestedDosage": "FLAVEX 規格單沒有寫每日公克，並寫濃縮萃取不供直接食用，也不供直接上皮膚。2021 年這篇的 1.2 mg/kg/日是純化香荊芥酚，不是 103.024 的食用量。",
+    "dosageNote": "規格單寫 17–20 公斤乾葉做成 1 公斤萃取，精油 45–55%，其中香荊芥酚占萃取物的 38–48%（絕對量），百里酚是少量。這些是成分規格。食品申報可寫 flavouring preparation、spice extract 或 oregano extract；食品補充品申報寫 oregano extract。歐盟香料法規附錄三對甲基丁香酚另有限制，規格單要讀者去看 SIDI 的數值，這次沒有打開那個數值。氣喘試驗的每公斤劑量不能換算成這一支的每日公克。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "規格單與產品頁沒有寫專利號。US6322825B1 是百里酚與香荊芥酚組成物的方法專利，植物寫法是 Origanum vulgaris，受讓人不是 FLAVEX。不把那一件算成 103.024 的專利，也還沒把「沒有」寫死。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "香荊芥酚與中度氣喘，Phytother Res 2021",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33773189/",
+        "note": "讀到的是 PubMed 摘要。1.2 mg/kg/日、兩個月、17 對 16。不是 FLAVEX，也不是葉萃取。"
+      }
+    ],
+    "note": "臨床等級只對到這篇純化香荊芥酚的摘要。它不能當成 103.024 的人體試驗。"
+  },
+  "evidenceLevels": ["clinical"],
+  "images": [
+    {
+      "url": "https://www.flavex.com/wp-content/uploads/2021/01/Oregano.jpg",
+      "localPath": "",
+      "caption": "flavex.com 奧勒岡葉二氧化碳萃取產品頁的頁面圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "US Sales of Herbal Supplements Increase 7% in 2025",
+      "url": "https://umb.herbalgram.org/media/hmidy3f3/hg148-hmr.pdf",
+      "publisher": "HerbalGram / American Botanical Council",
+      "channel": "industry_report",
+      "accessed": "2026-12-16",
+      "whatItContributes": "HerbalGram 148（2026）。SPINS 52 週至 2025-12-28。天然擴張通路奧勒岡草 18,953,149 美元、+28.3%。註解包含油與葉酊。沒有寫品牌。"
+    },
+    {
+      "title": "Oregano Leaf CO2-to extract, type 103.024",
+      "url": "https://www.flavex.com/wp-content/uploads/2021/Spezi/EN_Spezi_Oregano_Leaf_CO2-to_extract_organic_103_024.pdf",
+      "publisher": "FLAVEX Naturextrakte",
+      "channel": "supplier_site",
+      "accessed": "2026-12-16",
+      "whatItContributes": "Origanum vulgare 有機葉、17–20:1、精油 45–55%、香荊芥酚 38–48%、德國 Rehlingen。版本 103.024_04_S，日期 2023-01-24。寫明不供直接食用。"
+    },
+    {
+      "title": "Carvacrol improves pulmonary function tests in asthmatic patients",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33773189/",
+      "publisher": "Phytotherapy Research",
+      "channel": "paper",
+      "accessed": "2026-12-16",
+      "whatItContributes": "純化香荊芥酚 1.2 mg/kg/日、兩個月的氣喘摘要。沒有寫 FLAVEX。"
+    },
+    {
+      "title": "嘉誠化學關於我們",
+      "url": "https://honorchem.com/aboutus.php?ms=aWZfSUQ9Mg%3D%3D&rd=1",
+      "publisher": "嘉誠化學",
+      "channel": "other",
+      "accessed": "2026-12-16",
+      "whatItContributes": "2010 年沿革自述取得 Flavex 正式台灣總代理。頁面是化妝品原料，沒有列出 103.024。"
+    },
+    {
+      "title": "保健原料表",
+      "url": "https://www.good-sa.com.tw/25.html",
+      "publisher": "good-sa.com.tw",
+      "channel": "other",
+      "accessed": "2026-12-16",
+      "whatItContributes": "台灣頁有奧勒岡草萃取物 10:1、產地中國。沒有 FLAVEX。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-16",
+    "notes": "從 HerbalGram 148 天然通路奧勒岡草銷售進入。報告把油和葉酊算在同一列，這張卡只做 FLAVEX 103.024 的有機葉二氧化碳萃取。香辛調味那一筆和馬郁蘭分開。嘉誠的總代理是該公司自述。good-sa 的 10:1 不是這一支。"
+  }
+}

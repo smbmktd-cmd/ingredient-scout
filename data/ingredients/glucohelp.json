@@ -1,0 +1,140 @@
+{
+  "id": "glucohelp",
+  "example": false,
+  "names": {
+    "commonZh": "巴拿巴葉萃取（科羅索酸）",
+    "commonEn": "banaba leaf extract (corosolic acid)",
+    "trade": "GlucoHelp（Soft Gel Technologies 手冊的商品名。手冊另寫舊規格 GlucoFit 是 1% 科羅索酸。US6784206B2 的商標寫 Glucosol，不是這兩個名字）",
+    "scientific": "Lagerstroemia speciosa。手冊與專利都寫葉。平台學名寫 Lagerstroemia speciosa Pars.，部位葉，備註限萃取使用。不是大花紫薇以外的紫薇屬，這次用這個學名只命中這一筆。"
+  },
+  "supply": {
+    "supplierName": "Soft Gel Technologies, Inc.",
+    "supplierCountry": "美國。US6784206B2 把公司寫在加州洛杉磯。2019 年 10 月的手冊寫這一支在日本製造。兩處都留下。",
+    "relationship": "unknown",
+    "taiwanPartyName": "漢和健康事業（販售印度巴拿巴葉萃取，科羅索酸 1% 與 2%，沒有寫 GlucoHelp）",
+    "relationshipNote": "2026-12-16 以 GlucoHelp、Glucosol、GlucoFit、Banaba、corosolic acid、巴拿巴、科羅索酸、Lagerstroemia speciosa、Soft Gel，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開漢和的保健食品原料頁。該頁「纖力暢系列」寫巴拿巴葉萃取物、Corosolic acid 1%、2%、產地印度，沒有 Soft Gel、GlucoHelp、18% 或日本。同植物、不同百分比不是同品牌。Soft Gel 手冊與 SupplySide 的巴拿巴葉參展類別沒有點名台灣公司。發布前再以「GlucoHelp 台灣 代理」複查，沒有打開到把 18% 這一支寫成代理的頁。查核日 2026-12-16。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "巴拿巴葉萃取物命中 1 筆（id 17281），學名 Lagerstroemia speciosa Pars.，部位葉，在草木本植物類來源製取之原料，備註是限萃取使用，沒有未確認句，也沒有每日毫克。GlucoHelp、corosolic、科羅索酸是 0 筆。添加物的巴拿巴與 Lagerstroemia 是 0 筆。這張卡是葉萃取，對得上「限萃取使用」。",
+    "lookupDate": "2026-12-16",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "巴拿巴",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "巴拿巴葉萃取物",
+        "restrictionNote": "id 17281，項次 652。外文名 Banaba Leaves Extract。學名 Lagerstroemia speciosa Pars.。部位葉。備註：限萃取使用。",
+        "unconfirmedSafety": false,
+        "note": "Lagerstroemia 也是這 1 筆。GlucoHelp、Glucosol、corosolic、科羅索酸是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "巴拿巴",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Lagerstroemia、corosolic、GlucoHelp 在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "巴拿巴",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-15 06:19 的更新歷程沒有巴拿巴或 Lagerstroemia。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-15 06:06。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-16 對 id 17281 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。分類與「限萃取使用」依查詢助手 data.json。詳細頁時間戳 2026-12-15 06:19，開放資料 fetched 2026-12-15 06:06。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Soft Gel 手冊：GlucoHelp 是巴拿巴葉萃取，標準化科羅索酸 18%，在日本製造。手冊把臨床寫成一顆軟膠囊提供 10 mg 科羅索酸。這些是供應商手冊的句子。",
+      "日本綜合食生活研究會誌，2006：12 人（男 7、女 5），每天一顆含 56 mg 巴拿巴萃取的軟膠囊、兩週。文中寫這顆含 18% 科羅索酸、約 10 mg，並寫軟膠囊由美國 Soft Gel 製造。空腹與澱粉餐後 30、60、120 分鐘的血糖在一週時已低於介入前。沒有安慰劑組。手冊把同一篇的兩週空腹值寫成 104.25±10.02 降到 91.91±10.02 mg/dL。"
+    ],
+    "suggestedDosage": "手冊與 2006 年這篇都是每天一顆、10 mg 科羅索酸，萃取物重量是 56 mg。手冊另描述第二個 30 天、100 人的對照試驗也用這個每日量。這次沒有打開那一篇的期刊全文。",
+    "dosageNote": "18% 是手冊的規格，不是食用量。平台只寫限萃取使用，沒有毫克。手冊裡 1% 的 GlucoFit，以及專利裡的 Glucosol，都不是這張 18% 的規格。漢和頁的 1% 與 2% 也不能換成 10 mg 這一句。手冊第二個試驗的表格寫 30 天後空腹由 164.52±59.76 到 141.84±43.02 mg/dL，對照由 166.25±61.92 到 162.54±59.22；餐後兩小時由 266.22±79.56 到 232.56±63.36，對照由 272.16±102.78 到 267.66±101.52。這些數字只出現在手冊。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US6784206B2 Corosolic acid formulation and its application for weight-loss management and blood sugar balance",
+        "url": "https://patents.google.com/patent/US6784206B2/en",
+        "note": "受讓人 Soft Gel Technologies Inc。專利頁的商標是 Glucosol，不是 GlucoHelp。請求項是科羅索酸的軟膠囊配方。Google Patents 的同族列把這一件的日期寫到 2010-05-11。"
+      }
+    ],
+    "note": "手冊沒有印這一號。專利保護的是同一公司的科羅索酸軟膠囊，商標寫 Glucosol。不把 Glucosol、GlucoFit、GlucoHelp 合成同一規格。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "巴拿巴萃取軟膠囊與餐後血糖，日本綜合食生活研究會誌 2006",
+        "url": "https://doi.org/10.2740/jisdh.17.255",
+        "note": "12 人、兩週、沒有安慰劑。56 mg 萃取、18%、約 10 mg 科羅索酸。文中寫軟膠囊由美國 Soft Gel 製造。"
+      }
+    ],
+    "note": "臨床等級只對到這一篇已讀到的摘要與方法段。它不是隨機安慰劑對照。手冊的 100 人試驗沒有另開期刊全文，不計成第二個文獻出處。"
+  },
+  "evidenceLevels": ["clinical"],
+  "images": [],
+  "sources": [
+    {
+      "title": "SupplySide Global 2026 exhibitors, banaba leaf",
+      "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/Exhibitors.aspx?SubCatID=1692",
+      "publisher": "SupplySide Global",
+      "channel": "exhibition",
+      "accessed": "2026-12-16",
+      "whatItContributes": "巴拿巴葉這個參展類別列出 Soft Gel Technologies, Inc.，攤位 5845。名錄沒有寫 18% 或 GlucoHelp。"
+    },
+    {
+      "title": "GlucoHelp brochure",
+      "url": "https://www.soft-gel.com/wp-content/uploads/2019/10/SGTI_GlucoHelp-Brochure.pdf",
+      "publisher": "Soft Gel Technologies",
+      "channel": "supplier_site",
+      "accessed": "2026-12-16",
+      "whatItContributes": "18% 科羅索酸、日本製造、每顆 10 mg，以及手冊裡 12 人與 100 人兩組表格。檔案最後修改時間是 2020-05-08。"
+    },
+    {
+      "title": "An inhibitory effect on the increase in the postprandial blood glucose by Banaba extract capsule enriched corosolic acid",
+      "url": "https://doi.org/10.2740/jisdh.17.255",
+      "publisher": "Journal for the Integrated Study of Dietary Habits",
+      "channel": "paper",
+      "accessed": "2026-12-16",
+      "whatItContributes": "56 mg、18%、10 mg、12 人、兩週，以及 Soft Gel 製造這句。"
+    },
+    {
+      "title": "US6784206B2",
+      "url": "https://patents.google.com/patent/US6784206B2/en",
+      "publisher": "Google Patents / USPTO",
+      "channel": "patent",
+      "accessed": "2026-12-16",
+      "whatItContributes": "受讓人 Soft Gel Technologies。商標寫的是 Glucosol。"
+    },
+    {
+      "title": "保健食品原料",
+      "url": "https://www.kanwa.com.tw/pages/functional-food-materials",
+      "publisher": "漢和健康事業",
+      "channel": "other",
+      "accessed": "2026-12-16",
+      "whatItContributes": "台灣頁販售產地印度、科羅索酸 1% 與 2% 的巴拿巴葉萃取。沒有寫 GlucoHelp。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-16",
+    "notes": "從 SupplySide Global 2026 巴拿巴葉參展類別的 Soft Gel 攤位進入，再對到手冊上的 GlucoHelp。同名錄還有其他巴拿巴參展商，這張卡只做 Soft Gel 的 18% 規格。漢和的 1% 與 2% 不是這一支。專利裡的 Glucosol 也分開寫。"
+  }
+}

@@ -7,6 +7,749 @@ window.INGREDIENT_CATALOG = {
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-16",
+      "example": false,
+      "notes": "正式五筆。主管道：Perica VG 為新聞；GlucoHelp 為展覽；FLAVEX 奧勒岡、ACTIValoe 蘆薈、TA Foods 亞麻仁油為產業報導。未收未確認安全性項目：納豆激酶（id 16424，NSK-SD120）、嗜粘蛋白阿克曼菌（id 16441）、總序天冬（id 16069；SRI-81、aspurūs，以及 Fenavari 的 shatavari）、心葉青牛膽（id 16363，AuraFen）、臘腸樹（id 16685，CaFi）、常春藤（id 16170）、黑升麻（id 16150）、裸藻（id 16426）、麥角硫因純化物（id 17744）。蘆薈苦素（id 16420）不是去皮葉肉。漢和的 1% 與 2% 不是 GlucoHelp。登盛等輸入的是海藻酸鈉，不是 Perica。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2026-12-14 的包衣新聞進入，再對到 bestpharma.pl 的 Perica VG 頁。開放資料裡的海藻酸鈉許可沒有這個商品名。Perica MA 不是這張卡。",
+            "scoutDate": "2026-12-16"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Bestpharma 產品頁：Perica VG 是褐藻來源海藻酸鈉的腸溶包衣，在胃酸中變成不溶的海藻酸、保護錠芯，腸道 pH 較高時溶開。頁上寫不含蟲膠、甲基丙烯酸酯共聚物與酞酸酯，並寫成分都有食品用 E 編號、不含二氧化鈦。這些是供應商頁的句子，不是健康功效試驗。",
+              "NutraIngredients 2026-12-14：執行長在 Remedy Nutrafoods CDMO Conference 說，這個包衣已試在消化酵素、魚油與藻油、氣味重的萃取，以及可能刺激胃的成分上，並寫至少八個月的架上測試仍有效，更長的測試還在做。稿上沒有寫包衣增重的百分比。"
+            ],
+            "dosageNote": "頁上寫技術人員會依錠芯選噴霧條件與 mass gain，沒有給數字。10 g/kg 不能換成每顆錠的包衣重量。Perica MA 是頁上寫給藥品的另一支，沒有併進來。",
+            "suggestedDosage": "產品頁與 2026-12-14 的新聞都沒有寫每日公克，也沒有寫包衣占錠重的比例。添加物列的 10 g/kg 是海藻酸鈉在各類食品的用量上限，不是這一支的建議包覆量。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "perica-vg",
+          "images": [],
+          "literature": {
+            "note": "2026-12-14 的新聞寫了八個月架上測試，沒有寫期刊、人數或對照設計。這次沒有打開到以 Perica VG 為材料的同儕論文。不把海藻酸鈉的一般食品文獻算成這一支的試驗。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "sodium alginate enteric coating (from brown algae)",
+            "commonZh": "海藻酸鈉腸溶包衣（褐藻多醣）",
+            "scientific": "不適用單一藻種學名。產品頁寫成膜成分是褐藻來源的海藻酸鈉，並寫歐盟編號 E 401。沒有寫到種。不是已收錄的鈣化紅藻、墨角藻多酚或裙帶菜褐藻糖膠。",
+            "trade": "Perica VG（Bestpharma 的商品名。頁上寫 Perica™ VG。同平台的 Perica MA 是藥品用的另一支，不是這張卡）"
+          },
+          "patent": {
+            "note": "產品頁與 2026-12-14 的新聞都沒有寫專利號。這次沒有打開到受讓人是 Bestpharma、請求項寫 Perica VG 或褐藻海藻酸鈉腸溶包衣的專利。查不到不寫成沒有。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-16",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "BestPharma reveals vegan enteric coating derived from algae",
+              "url": "https://www.nutraingredients.com/Article/2026/12/14/bestpharma-reveals-vegan-enteric-coating-derived-from-algae/",
+              "whatItContributes": "2026-12-14。波蘭 BestPharma 推出褐藻來源、海藻酸鈉的純素腸溶包衣 Perica VG，以及八個月架上測試這句。沒有寫公克或專利號。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "supplier_site",
+              "publisher": "Bestpharma",
+              "title": "Perica VG",
+              "url": "https://bestpharma.pl/en/products/people/prod/perica-vg-en",
+              "whatItContributes": "E 401、胃酸中轉成海藻酸、腸道釋放、不含蟲膠與二氧化鈦、華沙地址。同頁把 Perica MA 寫成藥品用的另一支。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "other",
+              "publisher": "食藥署開放資料",
+              "title": "食品添加物許可資料集",
+              "url": "https://data.fda.gov.tw/data/opendata/export/3/csv",
+              "whatItContributes": "登盛、久醇、信意等海藻酸鈉輸入許可。列上沒有 Perica 或 Bestpharma。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-16 以 Perica、Perica VG、Bestpharma、BestPharma、sodium alginate、海藻酸鈉、褐藻，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 bestpharma.pl 的 Perica VG 英文頁。該頁沒有台灣公司。食藥署食品添加物許可開放資料（dataset 3）有多筆海藻酸鈉輸入或製造許可，申請商含登盛（衛部添輸字 012743，中國）、久醇（衛部添輸字 012751，中國）、信意（衛部添輸字 015061，西班牙，品名寫 CEAMTEX FF 93-572）。這些列沒有寫 Perica、Bestpharma 或腸溶包衣。同化合物的添加物許可不是這個塗層系統的代理。發布前再以「Perica 台灣 代理」「Bestpharma 台灣」複查，沒有打開到把這一支寫成代理的頁。查核日 2026-12-16。",
+            "supplierCountry": "波蘭。產品頁地址寫華沙 Targowa 67/6a。",
+            "supplierName": "Bestpharma Sp. z o.o.",
+            "taiwanPartyName": "登盛企業股份有限公司、久醇食品有限公司、信意企業股份有限公司（食品添加物輸入許可的海藻酸鈉，不是 Perica）"
+          },
+          "tfda": {
+            "evidenceNotes": "Perica、Bestpharma 在添加物是 0 筆。原料分頁打 Perica 會碰到 2 筆，是陳皮與青皮的外文 Pericarpium，不是這個包衣。海藻酸鈉在添加物是 1 筆，類別粘稠劑（糊料），各類食品用量 10 g/kg 以下。同一串「海藻酸」還有海藻酸、鉀鹽、鈣鹽、銨鹽與丙二醇酯，共 6 筆。原料分頁的海藻酸與 alginate 是 0 筆。",
+            "lookupDate": "2026-12-16",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-16 對添加物列表頁與原料詳細頁的 curl 沒有拿到 HTTP 標頭。海藻酸鈉的類別與 10 g/kg 依查詢助手 data.json。詳細頁時間戳 2026-12-15 06:19，開放資料 fetched 2026-12-15 06:06。列名的是添加物海藻酸鈉，不是 Perica VG 這個商品名。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Perica",
+                "matchedName": "陳皮；青皮",
+                "note": "字串落在果皮的 pericarpium，不是 Perica VG。Bestpharma、VG 是 0 筆。",
+                "restrictionNote": "外文分別含 Citri Reticulatae Pericarpium 與 Citri Reticulatae Viride Pericarpium。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "海藻酸鈉",
+                "matchedName": "",
+                "note": "海藻酸、alginate、sodium alginate 在原料也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "海藻酸鈉",
+                "matchedName": "海藻酸鈉",
+                "note": "Sodium Alginate 也是這 1 筆。關鍵字改成海藻酸是 6 筆，另含海藻酸、海藻酸鉀、海藻酸鈣、海藻酸銨、海藻酸丙二醇。",
+                "restrictionNote": "類別（十二）粘稠劑（糊料）。英文 Sodium Alginate。使用範圍及限量：本品可使用於各類食品；用量為 10 g/kg 以下。規格欄這次是空的。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "海藻酸鈉",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-15 06:19 的更新歷程沒有海藻酸鈉、Perica 或 alginate。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-15 06:06。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_additive"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 巴拿巴葉參展類別的 Soft Gel 攤位進入，再對到手冊上的 GlucoHelp。同名錄還有其他巴拿巴參展商，這張卡只做 Soft Gel 的 18% 規格。漢和的 1% 與 2% 不是這一支。專利裡的 Glucosol 也分開寫。",
+            "scoutDate": "2026-12-16"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Soft Gel 手冊：GlucoHelp 是巴拿巴葉萃取，標準化科羅索酸 18%，在日本製造。手冊把臨床寫成一顆軟膠囊提供 10 mg 科羅索酸。這些是供應商手冊的句子。",
+              "日本綜合食生活研究會誌，2006：12 人（男 7、女 5），每天一顆含 56 mg 巴拿巴萃取的軟膠囊、兩週。文中寫這顆含 18% 科羅索酸、約 10 mg，並寫軟膠囊由美國 Soft Gel 製造。空腹與澱粉餐後 30、60、120 分鐘的血糖在一週時已低於介入前。沒有安慰劑組。手冊把同一篇的兩週空腹值寫成 104.25±10.02 降到 91.91±10.02 mg/dL。"
+            ],
+            "dosageNote": "18% 是手冊的規格，不是食用量。平台只寫限萃取使用，沒有毫克。手冊裡 1% 的 GlucoFit，以及專利裡的 Glucosol，都不是這張 18% 的規格。漢和頁的 1% 與 2% 也不能換成 10 mg 這一句。手冊第二個試驗的表格寫 30 天後空腹由 164.52±59.76 到 141.84±43.02 mg/dL，對照由 166.25±61.92 到 162.54±59.22；餐後兩小時由 266.22±79.56 到 232.56±63.36，對照由 272.16±102.78 到 267.66±101.52。這些數字只出現在手冊。",
+            "suggestedDosage": "手冊與 2006 年這篇都是每天一顆、10 mg 科羅索酸，萃取物重量是 56 mg。手冊另描述第二個 30 天、100 人的對照試驗也用這個每日量。這次沒有打開那一篇的期刊全文。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "glucohelp",
+          "images": [],
+          "literature": {
+            "note": "臨床等級只對到這一篇已讀到的摘要與方法段。它不是隨機安慰劑對照。手冊的 100 人試驗沒有另開期刊全文，不計成第二個文獻出處。",
+            "refs": [
+              {
+                "note": "12 人、兩週、沒有安慰劑。56 mg 萃取、18%、約 10 mg 科羅索酸。文中寫軟膠囊由美國 Soft Gel 製造。",
+                "title": "巴拿巴萃取軟膠囊與餐後血糖，日本綜合食生活研究會誌 2006",
+                "url": "https://doi.org/10.2740/jisdh.17.255"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "banaba leaf extract (corosolic acid)",
+            "commonZh": "巴拿巴葉萃取（科羅索酸）",
+            "scientific": "Lagerstroemia speciosa。手冊與專利都寫葉。平台學名寫 Lagerstroemia speciosa Pars.，部位葉，備註限萃取使用。不是大花紫薇以外的紫薇屬，這次用這個學名只命中這一筆。",
+            "trade": "GlucoHelp（Soft Gel Technologies 手冊的商品名。手冊另寫舊規格 GlucoFit 是 1% 科羅索酸。US6784206B2 的商標寫 Glucosol，不是這兩個名字）"
+          },
+          "patent": {
+            "note": "手冊沒有印這一號。專利保護的是同一公司的科羅索酸軟膠囊，商標寫 Glucosol。不把 Glucosol、GlucoFit、GlucoHelp 合成同一規格。",
+            "refs": [
+              {
+                "note": "受讓人 Soft Gel Technologies Inc。專利頁的商標是 Glucosol，不是 GlucoHelp。請求項是科羅索酸的軟膠囊配方。Google Patents 的同族列把這一件的日期寫到 2010-05-11。",
+                "title": "US6784206B2 Corosolic acid formulation and its application for weight-loss management and blood sugar balance",
+                "url": "https://patents.google.com/patent/US6784206B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-16",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global",
+              "title": "SupplySide Global 2026 exhibitors, banaba leaf",
+              "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/Exhibitors.aspx?SubCatID=1692",
+              "whatItContributes": "巴拿巴葉這個參展類別列出 Soft Gel Technologies, Inc.，攤位 5845。名錄沒有寫 18% 或 GlucoHelp。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "supplier_site",
+              "publisher": "Soft Gel Technologies",
+              "title": "GlucoHelp brochure",
+              "url": "https://www.soft-gel.com/wp-content/uploads/2019/10/SGTI_GlucoHelp-Brochure.pdf",
+              "whatItContributes": "18% 科羅索酸、日本製造、每顆 10 mg，以及手冊裡 12 人與 100 人兩組表格。檔案最後修改時間是 2020-05-08。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "paper",
+              "publisher": "Journal for the Integrated Study of Dietary Habits",
+              "title": "An inhibitory effect on the increase in the postprandial blood glucose by Banaba extract capsule enriched corosolic acid",
+              "url": "https://doi.org/10.2740/jisdh.17.255",
+              "whatItContributes": "56 mg、18%、10 mg、12 人、兩週，以及 Soft Gel 製造這句。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "patent",
+              "publisher": "Google Patents / USPTO",
+              "title": "US6784206B2",
+              "url": "https://patents.google.com/patent/US6784206B2/en",
+              "whatItContributes": "受讓人 Soft Gel Technologies。商標寫的是 Glucosol。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "other",
+              "publisher": "漢和健康事業",
+              "title": "保健食品原料",
+              "url": "https://www.kanwa.com.tw/pages/functional-food-materials",
+              "whatItContributes": "台灣頁販售產地印度、科羅索酸 1% 與 2% 的巴拿巴葉萃取。沒有寫 GlucoHelp。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-16 以 GlucoHelp、Glucosol、GlucoFit、Banaba、corosolic acid、巴拿巴、科羅索酸、Lagerstroemia speciosa、Soft Gel，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開漢和的保健食品原料頁。該頁「纖力暢系列」寫巴拿巴葉萃取物、Corosolic acid 1%、2%、產地印度，沒有 Soft Gel、GlucoHelp、18% 或日本。同植物、不同百分比不是同品牌。Soft Gel 手冊與 SupplySide 的巴拿巴葉參展類別沒有點名台灣公司。發布前再以「GlucoHelp 台灣 代理」複查，沒有打開到把 18% 這一支寫成代理的頁。查核日 2026-12-16。",
+            "supplierCountry": "美國。US6784206B2 把公司寫在加州洛杉磯。2019 年 10 月的手冊寫這一支在日本製造。兩處都留下。",
+            "supplierName": "Soft Gel Technologies, Inc.",
+            "taiwanPartyName": "漢和健康事業（販售印度巴拿巴葉萃取，科羅索酸 1% 與 2%，沒有寫 GlucoHelp）"
+          },
+          "tfda": {
+            "evidenceNotes": "巴拿巴葉萃取物命中 1 筆（id 17281），學名 Lagerstroemia speciosa Pars.，部位葉，在草木本植物類來源製取之原料，備註是限萃取使用，沒有未確認句，也沒有每日毫克。GlucoHelp、corosolic、科羅索酸是 0 筆。添加物的巴拿巴與 Lagerstroemia 是 0 筆。這張卡是葉萃取，對得上「限萃取使用」。",
+            "lookupDate": "2026-12-16",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-16 對 id 17281 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。分類與「限萃取使用」依查詢助手 data.json。詳細頁時間戳 2026-12-15 06:19，開放資料 fetched 2026-12-15 06:06。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "巴拿巴",
+                "matchedName": "巴拿巴葉萃取物",
+                "note": "Lagerstroemia 也是這 1 筆。GlucoHelp、Glucosol、corosolic、科羅索酸是 0 筆。",
+                "restrictionNote": "id 17281，項次 652。外文名 Banaba Leaves Extract。學名 Lagerstroemia speciosa Pars.。部位葉。備註：限萃取使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "巴拿巴",
+                "matchedName": "",
+                "note": "Lagerstroemia、corosolic、GlucoHelp 在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "巴拿巴",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-15 06:19 的更新歷程沒有巴拿巴或 Lagerstroemia。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-15 06:06。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 HerbalGram 148 天然通路奧勒岡草銷售進入。報告把油和葉酊算在同一列，這張卡只做 FLAVEX 103.024 的有機葉二氧化碳萃取。香辛調味那一筆和馬郁蘭分開。嘉誠的總代理是該公司自述。good-sa 的 10:1 不是這一支。",
+            "scoutDate": "2026-12-16"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "HerbalGram 148（2026）引 SPINS：天然擴張通路 2025 年奧勒岡草銷售 18,953,149 美元，比修正後的 2024 年增 28.3%，排名第 5。註解寫這列包含標成奧勒岡油與葉酊的產品。報告沒有寫 FLAVEX、香荊芥酚百分比或每日公克。",
+              "Phytotherapy Research，2021 的 PubMed 摘要（33773189）：中度氣喘，隨機雙盲安慰劑對照。香荊芥酚組 17 人、1.2 mg/kg/日，安慰劑 16 人，兩個月，並併用常規藥物。摘要寫呼吸症狀、肺功能與多數氧化指標較介入前改善，安慰劑組沒有同樣變化。材料是香荊芥酚膠囊，不是 FLAVEX 的葉萃取。"
+            ],
+            "dosageNote": "規格單寫 17–20 公斤乾葉做成 1 公斤萃取，精油 45–55%，其中香荊芥酚占萃取物的 38–48%（絕對量），百里酚是少量。這些是成分規格。食品申報可寫 flavouring preparation、spice extract 或 oregano extract；食品補充品申報寫 oregano extract。歐盟香料法規附錄三對甲基丁香酚另有限制，規格單要讀者去看 SIDI 的數值，這次沒有打開那個數值。氣喘試驗的每公斤劑量不能換算成這一支的每日公克。",
+            "suggestedDosage": "FLAVEX 規格單沒有寫每日公克，並寫濃縮萃取不供直接食用，也不供直接上皮膚。2021 年這篇的 1.2 mg/kg/日是純化香荊芥酚，不是 103.024 的食用量。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "flavex-oregano",
+          "images": [
+            {
+              "caption": "flavex.com 奧勒岡葉二氧化碳萃取產品頁的頁面圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.flavex.com/wp-content/uploads/2021/01/Oregano.jpg"
+            }
+          ],
+          "literature": {
+            "note": "臨床等級只對到這篇純化香荊芥酚的摘要。它不能當成 103.024 的人體試驗。",
+            "refs": [
+              {
+                "note": "讀到的是 PubMed 摘要。1.2 mg/kg/日、兩個月、17 對 16。不是 FLAVEX，也不是葉萃取。",
+                "title": "香荊芥酚與中度氣喘，Phytother Res 2021",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/33773189/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "oregano leaf CO2 extract (phenol type)",
+            "commonZh": "奧勒岡草葉二氧化碳萃取（香荊芥酚型）",
+            "scientific": "Origanum vulgare。規格單寫有機乾燥葉，超臨界二氧化碳萃取。平台有兩筆奧勒岡草，學名都是 Origanum vulgare L.。不是馬郁蘭 Origanum majorana，也不是香辛欄那位牛至。",
+            "trade": "無另一個商標。FLAVEX 規格單的品名是 Oregano Leaf CO2-to extract (organic), Phenol Type，型號 103.024。"
+          },
+          "patent": {
+            "note": "規格單與產品頁沒有寫專利號。US6322825B1 是百里酚與香荊芥酚組成物的方法專利，植物寫法是 Origanum vulgaris，受讓人不是 FLAVEX。不把那一件算成 103.024 的專利，也還沒把「沒有」寫死。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-16",
+              "channel": "industry_report",
+              "publisher": "HerbalGram / American Botanical Council",
+              "title": "US Sales of Herbal Supplements Increase 7% in 2025",
+              "url": "https://umb.herbalgram.org/media/hmidy3f3/hg148-hmr.pdf",
+              "whatItContributes": "HerbalGram 148（2026）。SPINS 52 週至 2025-12-28。天然擴張通路奧勒岡草 18,953,149 美元、+28.3%。註解包含油與葉酊。沒有寫品牌。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "supplier_site",
+              "publisher": "FLAVEX Naturextrakte",
+              "title": "Oregano Leaf CO2-to extract, type 103.024",
+              "url": "https://www.flavex.com/wp-content/uploads/2021/Spezi/EN_Spezi_Oregano_Leaf_CO2-to_extract_organic_103_024.pdf",
+              "whatItContributes": "Origanum vulgare 有機葉、17–20:1、精油 45–55%、香荊芥酚 38–48%、德國 Rehlingen。版本 103.024_04_S，日期 2023-01-24。寫明不供直接食用。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "paper",
+              "publisher": "Phytotherapy Research",
+              "title": "Carvacrol improves pulmonary function tests in asthmatic patients",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/33773189/",
+              "whatItContributes": "純化香荊芥酚 1.2 mg/kg/日、兩個月的氣喘摘要。沒有寫 FLAVEX。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "other",
+              "publisher": "嘉誠化學",
+              "title": "嘉誠化學關於我們",
+              "url": "https://honorchem.com/aboutus.php?ms=aWZfSUQ9Mg%3D%3D&rd=1",
+              "whatItContributes": "2010 年沿革自述取得 Flavex 正式台灣總代理。頁面是化妝品原料，沒有列出 103.024。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "other",
+              "publisher": "good-sa.com.tw",
+              "title": "保健原料表",
+              "url": "https://www.good-sa.com.tw/25.html",
+              "whatItContributes": "台灣頁有奧勒岡草萃取物 10:1、產地中國。沒有 FLAVEX。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-16 以 FLAVEX、Flavex、103.024、oregano CO2、carvacrol、奧勒岡、牛至、Origanum vulgare，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開嘉誠化學的關於我們頁與 good-sa 的原料表。嘉誠沿革在 2010 年寫「順利取得 CRM International、BK Giulini、Javenech、SEDNA、Flavex 等國外原廠正式台灣總代理」。這是該公司自述，頁面其餘內容是化妝品原料，沒有列出 103.024 或奧勒岡葉。沒有打開到 FLAVEX 官網把嘉誠寫進經銷名單，不能把它升格成原廠證實或這一支的獨家食品代理。good-sa 頁的品名是 Oregon grass 奧勒岡草萃取物、規格 10:1、產地中國，地址在台中市潭子區崇德路五段 168 號。10:1 水或溶媒萃取和 38–48% 香荊芥酚的二氧化碳萃取不是同一規格。FLAVEX 產品頁沒有點名台灣公司。查核日 2026-12-16。",
+            "supplierCountry": "德國。規格單地址寫 Rehlingen，Nordstr. 7, D-66780。有機認證編號 DE-ÖKO-013。",
+            "supplierName": "FLAVEX Naturextrakte GmbH",
+            "taiwanPartyName": "嘉誠化學股份有限公司（該公司沿革自述 2010 年取得 Flavex 台灣總代理）；good-sa.com.tw 潭子頁（販售 10:1 中國奧勒岡草萃取，沒有寫 FLAVEX）"
+          },
+          "tfda": {
+            "evidenceNotes": "奧勒岡草是 2 筆，學名都是 Origanum vulgare L.，都在可供食品使用之原料，沒有未確認句。id 17716 部位全草，次分類是供茶包、膳食調理包或萃取後作為原料，備註空白。id 17738 部位葉、花，次分類是供香辛調味，備註寫僅以達香辛調味目的、適量使用。這一支是葉的二氧化碳萃取，對到的是可萃取後使用的那一筆，不是香辛那一筆。Origanum 這個屬名還會碰到馬郁蘭。添加物是 0 筆。",
+            "lookupDate": "2026-12-16",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-16 對 id 17716、id 17738 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。兩筆分類依查詢助手 data.json。詳細頁時間戳 2026-12-15 06:19，開放資料 fetched 2026-12-15 06:06。香辛調味那一筆不併進萃取用途。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "奧勒岡",
+                "matchedName": "奧勒岡草",
+                "note": "兩筆學名都是 Origanum vulgare L.。外文都寫 Oregano, Origanum。FLAVEX、103.024 是 0 筆。",
+                "restrictionNote": "id 17716，項次 202，部位全草，次分類供茶包、膳食調理包或萃取後作為原料，備註空白。id 17738，項次 642，部位葉、花，次分類供香辛調味使用，備註：可作為賦予食品特殊香味或風味，惟該等品項僅以達香辛調味目的，適量使用為宜。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Origanum vulgare",
+                "matchedName": "奧勒岡草",
+                "note": "關鍵字放寬成 Origanum 是 4 筆。多出來的是馬郁蘭（Majorana hortensis，亦寫 Origanum majorana）兩列，一列供萃取，一列供香辛。",
+                "restrictionNote": "同上兩筆。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "奧勒岡",
+                "matchedName": "",
+                "note": "Origanum、carvacrol、oregano 在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "奧勒岡",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-15 06:19 的更新歷程沒有奧勒岡或 Origanum。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-15 06:06。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 HerbalGram 148 的蘆薈銷售進入，再對到 Aloecorp 的去皮葉肉粉 AA8010XQ-80。報告沒有寫品牌。蘆薈苦素是另一筆未確認分類，沒有收。美安賣的是含這個商標的果汁，不是原料代理頁。Aloe ferox 出現在平台學名裡，規格單沒有寫這個種。",
+            "scoutDate": "2026-12-16"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "HerbalGram 148（2026）引 SPINS：主流通路 2025 年蘆薈銷售 19,322,289 美元，比修正後的 2024 年增 1.9%，排名第 18。天然擴張通路 14,201,075 美元、+3.4%，與洋車前子同列時排在第 7。報告沒有寫 Aloecorp、多醣百分比或每日毫克。",
+              "Planta Medica，2008 的會議摘要：代謝症候群 45 人，雙盲隨機安慰劑對照、8 週。AC952 是標準化多醣 10%、不含 chromone 的蘆薈凝膠葉肉粉，500 mg、一日兩次。糖化血色素較基線下降（p\u003c0.02）。致謝寫 Unigen 與 Aloecorp。摘要的代碼是 AC952，不是 AA8010XQ-80。"
+            ],
+            "dosageNote": "規格單寫去皮葉肉、200 倍濃縮、80 目、多醣以乾重計大於 10%、蘆薈素以乾重計低於 10 ppm。平台的 10 ppm 是食品原料上限；低於 1 ppm 才能免「孕婦忌食」。規格單沒有寫低於 1 ppm，所以免警語這一件對不上。200 倍是濃縮倍數，不是食用量。AC952 與 Qmatrix 代碼不同，500 mg 兩次不能直接寫成這一支的建議劑量。同公司 CERTIFIED PLUS 的多醣是不低於 5%，不是這張卡。",
+            "suggestedDosage": "Aloecorp 這次打開的規格單與產品頁沒有寫每日毫克。2008 年摘要裡 AC952 是 500 mg、一日兩次、8 週。美安成品頁寫的是果汁每份 300 mg，不是原料建議量。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "activaloe-qmatrix",
+          "images": [
+            {
+              "caption": "aloecorp.com 產品頁的去皮葉肉粉分類圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://aloecorp.com/wp-content/themes/aloecorp/assets/images/product-categories/purified-inner-leaf-fillet-powder.jpg"
+            }
+          ],
+          "literature": {
+            "note": "臨床等級只對到這篇摘要。Huseini 等 2012 的 300 mg、每 12 小時、兩個月，材料寫的是蘆薈葉凝膠，沒有寫 Aloecorp，不併進這一支的出處。",
+            "refs": [
+              {
+                "note": "讀到的是會議摘要。AC952：多醣 10% 的凝膠葉肉粉，500 mg、一日兩次、8 週、45 人。致謝含 Aloecorp。代碼不是 AA8010XQ-80。",
+                "title": "兩種蘆薈補充品與代謝症候群，Planta Med 2008",
+                "url": "https://doi.org/10.1055/s-0028-1083957"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "aloe inner-leaf fillet gel powder",
+            "commonZh": "蘆薈去皮葉肉凝膠粉",
+            "scientific": "規格單寫 Aloe barbadensis。平台蘆薈那一筆同時列 Aloe vera (L.) N.L.Burm 與括號裡的 Aloe barbadensis Mill.，也列 Aloe ferox Mill.。這一支規格單只寫 barbadensis 的去皮葉肉，不是 Aloe ferox，也不是未確認的蘆薈苦素。",
+            "trade": "ACTIValoe Aloe Vera Gel Qmatrix QM 200X（Aloecorp 的商品名。產品代碼 AA8010XQ-80。同頁的 CERTIFIED PLUS 多醣規格較低，不是這張卡）"
+          },
+          "patent": {
+            "note": "Aloecorp 製程頁寫 Qmatrix 是該公司的 patented technology，沒有給專利號。這次沒有打開到號碼可對上 AA8010XQ-80 的專利。有「專利」這兩個字，還不能填成已核到的專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-16",
+              "channel": "industry_report",
+              "publisher": "HerbalGram / American Botanical Council",
+              "title": "US Sales of Herbal Supplements Increase 7% in 2025",
+              "url": "https://umb.herbalgram.org/media/hmidy3f3/hg148-hmr.pdf",
+              "whatItContributes": "HerbalGram 148（2026）。主流通路蘆薈 19,322,289 美元、+1.9%；天然擴張通路 14,201,075 美元、+3.4%。沒有寫品牌。學名寫 Aloe vera。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "supplier_site",
+              "publisher": "Aloecorp（規格單轉載）",
+              "title": "ACTIValoe Aloe Vera Gel Qmatrix QM 200X specification",
+              "url": "https://www.essentialingredients.com/spec/ACTIValoe%20Aloe%20Vera%20Gel%20Qmatrix%20QM%20200X.pdf",
+              "whatItContributes": "代碼 AA8010XQ-80、Aloe barbadensis、去皮葉肉、多醣大於 10%、蘆薈素低於 10 ppm、200 倍、80 目。規格單日期 2015-12。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "supplier_site",
+              "publisher": "Aloecorp",
+              "title": "Purified Aloe Vera Gel, Leaf Liquid and Powder Products",
+              "url": "https://aloecorp.com/products-and-brands/",
+              "whatItContributes": "現行產品頁仍列 AA8010XQ-80，並寫多醣不低於 10%。同頁 CERTIFIED PLUS 是另一規格。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "paper",
+              "publisher": "Planta Medica",
+              "title": "A pilot randomized placebo controlled trial of 2 Aloe vera supplements",
+              "url": "https://doi.org/10.1055/s-0028-1083957",
+              "whatItContributes": "AC952、500 mg 一日兩次、8 週、糖化血色素。致謝含 Aloecorp。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "other",
+              "publisher": "美安台灣",
+              "title": "Ultimate Aloe",
+              "url": "https://www.markettaiwan.com.tw/pages/ultimate-aloe",
+              "whatItContributes": "台灣成品頁寫每份蘆薈汁含 300 毫克 ACTIValoe。沒有寫原料代理。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-16 以 ACTIValoe、ActivAloe、Qmatrix、Aloecorp、AA8010XQ、aloe vera gel、蘆薈凝膠、蘆薈、庫拉索蘆薈，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開美安台灣的 Ultimate Aloe 頁與 aloecorp.com 的產品頁。美安頁寫瓶裝蘆薈汁每份含 300 毫克 ACTIValoe 蘆薈精華，並寫 IASC 認證。這是成品採用，頁面沒有寫原料總代理或經銷契約。Aloecorp 產品頁沒有點名台灣公司。沒有打開到把 AA8010XQ-80 寫成在售原料的代理頁。發布前再以「ACTIValoe 台灣 總代理」「Aloecorp 代理」複查，仍然只有這類成品頁。查核日 2026-12-16。",
+            "supplierCountry": "規格單與產品頁這次沒有寫總部城市。Qmatrix 頁寫乾燥技術是該公司自己的製程。",
+            "supplierName": "Aloecorp",
+            "taiwanPartyName": "美安台灣（Market Taiwan 成品頁寫每份蘆薈汁含 300 毫克 ACTIValoe；沒有寫原料代理）"
+          },
+          "tfda": {
+            "evidenceNotes": "蘆薈這個詞在原料是 2 筆。葉那一筆（id 16856）在可供直接食用，學名含 Aloe vera 與 Aloe barbadensis，也含 Aloe ferox。備註要求完全去皮、蘆薈素 10 ppm 以下，並標「孕婦忌食」；檢附蘆薈素低於 1 ppm 的檢驗證明才可免這句警語。另一筆是未確認的蘆薈苦素（id 16420），由葉製取，整筆不收。添加物是 0 筆。ACTIValoe 這個商品名是 0 筆。",
+            "lookupDate": "2026-12-16",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-16 對 id 16856、id 16420 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。去皮、10 ppm 與孕婦忌食依查詢助手 data.json。詳細頁時間戳 2026-12-15 06:19，開放資料 fetched 2026-12-15 06:06。蘆薈苦素仍在未確認分類，不併進葉這一筆。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "蘆薈",
+                "matchedName": "蘆薈",
+                "note": "兩筆裡只有蘆薈苦素標成未確認。葉這一筆不是。Aloecorp、Qmatrix、ACTIValoe 是 0 筆。",
+                "restrictionNote": "葉 id 16856，項次 214。學名 Aloe ferox Mill., Aloe vera (L.) N.L.Burm (Aloe barbadensis Mill.)。部位葉。備註要求完全去皮、蘆薈素 10 ppm 以下，並標孕婦忌食；蘆薈素低於 1 ppm 且附檢驗證明者得免該警語。蘆薈苦素 id 16420，項次 1565，部位由蘆薈葉製取，備註：未經確認其食用安全性前，不得供為食品原料使用。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Aloe vera",
+                "matchedName": "蘆薈",
+                "note": "Aloe barbadensis 也落在這一筆的學名括號裡。Aloesin 要用中文或 Aloesin 才會命中 id 16420。",
+                "restrictionNote": "只命中 id 16856。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "蘆薈",
+                "matchedName": "",
+                "note": "Aloe、aloin、Aloesin 在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "蘆薈",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-15 06:19 的更新歷程沒有蘆薈或 Aloe。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-15 06:06。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 HerbalGram 148 把亞麻仁與亞麻仁油寫在同一列的銷售進入。這張卡只做油。再對到宸品頁上的 TA Foods。種子那一筆平台另列。亞麻薺油不是這個學名。2018 年沒有看到血壓差異的那一篇一併留下。",
+            "scoutDate": "2026-12-16"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "HerbalGram 148（2026）引 SPINS：主流通路 2025 年亞麻仁／亞麻仁油銷售 16,742,419 美元，比修正後的 2024 年減 5.5%，與番瀉同列時排在第 21。天然擴張通路 10,504,918 美元、減 7.4%，排名第 11。報告沒有寫 TA Foods 或 α-次亞麻油酸百分比。",
+              "宸品頁：冷壓亞麻籽油的 α-次亞麻油酸高於 50%，並寫可做軟膠囊、滴劑或直接拌食。這是販售頁的句子。",
+              "European Journal of Clinical Nutrition，2007 的 PubMed 摘要（17268413）：中年高血脂男性，12 週。亞麻仁油組 59 人，摘要寫富含 α-次亞麻油酸、每天 8 g；對照是紅花籽油、亞油酸每天 11 g、28 人。收縮壓與舒張壓較對照低（P=0.016 與 P=0.011）。沒有寫 TA Foods。"
+            ],
+            "dosageNote": "高於 50% 是宸品頁的成分句，不是食用量，也不是平台上限。平台兩筆都沒有公克。TQF-FQS-101(2)（2026-06）把該驗證方案裡的亞麻仁油 α-次亞麻油酸規格寫成至少 40%，並依國健署 2022 年膳食營養素參考攝取量，以 2000 kcal 把 omega-3 的 AMDR 0.6–1.2% 換算成約每天 1.3–2.7 g。那是品質基準的換算，不是 TA Foods 的建議食用量。2018 年 Pieters 等的 24 小時血壓沒有顯著差異，和 2007 年這篇方向不同，兩篇都留下。兩篇都沒有寫 TA Foods。",
+            "suggestedDosage": "宸品頁沒有寫每日公克。2007 年摘要的寫法是每天 8 g α-次亞麻油酸、12 週。2018 年另一篇用的是每天 10 g 精製冷壓亞麻仁油，約 4.7 g α-次亞麻油酸。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "ta-foods-flax-oil",
+          "images": [
+            {
+              "caption": "宸品亞麻籽油原料頁的頁面圖。",
+              "localPath": "",
+              "source": "other",
+              "url": "https://www.champion-bio.com/upload/catalog_list_pic/twL_catalog_23J18_jvzd9cw9ar.webp"
+            }
+          ],
+          "literature": {
+            "note": "臨床等級對到這兩篇摘要。方向不一致，沒有併成一個結論。都不是 TA Foods 批次的試驗。",
+            "refs": [
+              {
+                "note": "讀到的是 PubMed 摘要。每天 8 g α-次亞麻油酸、12 週、59 對 28。沒有寫 TA Foods。",
+                "title": "亞麻仁油與高血脂男性的血壓，Eur J Clin Nutr 2007",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/17268413/"
+              },
+              {
+                "note": "每天 10 g 亞麻仁油、約 4.7 g α-次亞麻油酸、12 週、29 對 30。24 小時血壓與對照的差異沒有統計意義。",
+                "title": "Pieters 與 Mensink，α-次亞麻油酸與 24 小時血壓，Br J Nutr 2019",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/30392473/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "flaxseed oil (alpha-linolenic acid)",
+            "commonZh": "亞麻仁油（α-次亞麻油酸）",
+            "scientific": "Linum usitatissimum。平台種子那一筆與油那一筆的學名都是 Linum usitatissimum L.。這張卡是種子製成的油，不是種子本身，也不是亞麻薺 Camelina sativa 的油。",
+            "trade": "無獨立商標。宸品頁把供應商寫成 TA Foods Ltd. 的亞麻籽、磨製亞麻籽與亞麻籽油。"
+          },
+          "patent": {
+            "note": "宸品頁與 HerbalGram 這段都沒有寫專利號。這次沒有打開到受讓人是 TA Foods、請求項寫冷壓亞麻仁油的專利。查不到不寫成沒有。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-16",
+              "channel": "industry_report",
+              "publisher": "HerbalGram / American Botanical Council",
+              "title": "US Sales of Herbal Supplements Increase 7% in 2025",
+              "url": "https://umb.herbalgram.org/media/hmidy3f3/hg148-hmr.pdf",
+              "whatItContributes": "HerbalGram 148（2026）。SPINS 把亞麻仁與亞麻仁油寫在同一列。主流 16,742,419 美元、−5.5%；天然擴張通路 10,504,918 美元、−7.4%。沒有寫 TA Foods。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "other",
+              "publisher": "宸品",
+              "title": "亞麻籽油",
+              "url": "https://www.champion-bio.com/tw/product-detail/flaxseed_oil__1/",
+              "whatItContributes": "台灣頁販售 TA Foods 的冷壓亞麻籽油，並寫 α-次亞麻油酸高於 50%。沒有寫代理。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "supplier_site",
+              "publisher": "Champion",
+              "title": "Flaxseed Oil",
+              "url": "https://www.champion-bio.com/product-detail/flaxseed_oil__1/",
+              "whatItContributes": "英文頁把 TA Foods 寫成加拿大公司，並寫散裝亞麻籽油由宸品與 TA Foods 一起提供。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "paper",
+              "publisher": "European Journal of Clinical Nutrition",
+              "title": "Dietary supplementation with flaxseed oil lowers blood pressure in dyslipidaemic patients",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/17268413/",
+              "whatItContributes": "每天 8 g α-次亞麻油酸、12 週的血壓摘要。沒有寫 TA Foods。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "paper",
+              "publisher": "British Journal of Nutrition",
+              "title": "Effect of α-linolenic acid on 24-h ambulatory blood pressure",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/30392473/",
+              "whatItContributes": "每天 10 g 油、約 4.7 g α-次亞麻油酸、12 週，24 小時血壓沒有顯著差異。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-16 以 TA Foods、flaxseed oil、flax oil、linseed、ALA、亞麻仁油、亞麻籽油、亞麻仁，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開宸品中文頁與英文頁。兩頁都把 TA Foods Ltd. 寫成亞麻籽油的供應來源，並寫宸品提供散裝與 OEM。沒有「代理」「總代理」或「獨家」。英文頁寫加拿大公司。沒有打開到 TA Foods 官網把宸品列進經銷名單，所以不把販售寫成原廠證實的代理。發布前再以「TA Foods 台灣 總代理」複查，打開的仍是宸品這兩頁。查核日 2026-12-16。",
+            "supplierCountry": "加拿大。宸品英文頁寫 The Canadian firm。中文頁沒有把國家再寫一次，只寫與最大亞麻種植區的種植者合作。",
+            "supplierName": "TA Foods Ltd.",
+            "taiwanPartyName": "宸品股份有限公司（販售 TA Foods 的亞麻籽油；頁面沒有寫代理或總代理）"
+          },
+          "tfda": {
+            "evidenceNotes": "亞麻仁是 1 筆（id 16950），學名 Linum usitatissimum L.，部位種子，在可供直接食用，備註空白。亞麻仁油是另一筆（id 17305），同一學名，部位種子，在草木本植物類來源製取之原料，備註也空白。兩筆都沒有未確認句，也沒有每日公克。添加物打亞麻仁或 Linum 是 0 筆；打「亞麻」會命中亞麻油二烯酸甘油酯，那是另一個品名。這張卡對的是油，不是種子，也不是那個甘油酯。",
+            "lookupDate": "2026-12-16",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-16 對 id 17305、id 16950 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。分類依查詢助手 data.json。詳細頁時間戳 2026-12-15 06:19，開放資料 fetched 2026-12-15 06:06。種子與油分列，這張卡只對油。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "亞麻仁油",
+                "matchedName": "亞麻仁油",
+                "note": "關鍵字亞麻仁是 2 筆。另一筆是 id 16950 亞麻仁，項次 304，部位種子，可供直接食用。TA Foods、ALA 是 0 筆。",
+                "restrictionNote": "id 17305，項次 676。外文名 Flax seed oil。學名 Linum usitatissimum L.。部位種子。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Linum usitatissimum",
+                "matchedName": "亞麻仁油",
+                "note": "flax 這個英文字也只命中這兩筆。亞麻薺是 Camelina sativa，不會被這個學名搜到。",
+                "restrictionNote": "id 17305 油。id 16950 種子。兩筆都在可供食品使用之原料。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "亞麻仁",
+                "matchedName": "",
+                "note": "Linum、flaxseed 在添加物是 0 筆。關鍵字只打亞麻會命中亞麻油二烯酸甘油酯 1 筆，不是亞麻仁油。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "亞麻仁",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-15 06:19 的更新歷程沒有亞麻仁或 Linum。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-15 06:06。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-16 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-15",
       "example": false,
       "notes": "正式五筆。主管道：LP815 為新聞；Layn 枸杞萃取、SOLVIQA 舞茸、Givaudan 馬黛為展覽；Pines 小麥草為產業報導。未收未確認安全性項目：心葉青牛膽（id 16363）、臘腸樹（id 16685）、四甲基尿酸（id 16561）、菸醯胺單核苷酸（id 16552）、吡咯喹啉醌二鈉鹽（id 17743）、瓜胺酸（id 16539）、東革阿里（id 16155）、五層龍（id 16317）。英文 Wheatgrass 命中的中間偃麥草（id 16357）不是 Pines。黑枸杞（id 16215）不是 Layn 的果實。LP815 不是 PharmaGABA，也不是 LBR-6108。SOLVIQA 不是猴頭或赤芝。Givaudan 馬黛不是瓜拿納，也不是韋鎮的 MATESOL。",
@@ -35768,6 +36511,159 @@ window.INGREDIENT_CATALOG = {
     {
       "discovery": {
         "channel": "industry_report",
+        "notes": "從 HerbalGram 148 的蘆薈銷售進入，再對到 Aloecorp 的去皮葉肉粉 AA8010XQ-80。報告沒有寫品牌。蘆薈苦素是另一筆未確認分類，沒有收。美安賣的是含這個商標的果汁，不是原料代理頁。Aloe ferox 出現在平台學名裡，規格單沒有寫這個種。",
+        "scoutDate": "2026-12-16"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "HerbalGram 148（2026）引 SPINS：主流通路 2025 年蘆薈銷售 19,322,289 美元，比修正後的 2024 年增 1.9%，排名第 18。天然擴張通路 14,201,075 美元、+3.4%，與洋車前子同列時排在第 7。報告沒有寫 Aloecorp、多醣百分比或每日毫克。",
+          "Planta Medica，2008 的會議摘要：代謝症候群 45 人，雙盲隨機安慰劑對照、8 週。AC952 是標準化多醣 10%、不含 chromone 的蘆薈凝膠葉肉粉，500 mg、一日兩次。糖化血色素較基線下降（p\u003c0.02）。致謝寫 Unigen 與 Aloecorp。摘要的代碼是 AC952，不是 AA8010XQ-80。"
+        ],
+        "dosageNote": "規格單寫去皮葉肉、200 倍濃縮、80 目、多醣以乾重計大於 10%、蘆薈素以乾重計低於 10 ppm。平台的 10 ppm 是食品原料上限；低於 1 ppm 才能免「孕婦忌食」。規格單沒有寫低於 1 ppm，所以免警語這一件對不上。200 倍是濃縮倍數，不是食用量。AC952 與 Qmatrix 代碼不同，500 mg 兩次不能直接寫成這一支的建議劑量。同公司 CERTIFIED PLUS 的多醣是不低於 5%，不是這張卡。",
+        "suggestedDosage": "Aloecorp 這次打開的規格單與產品頁沒有寫每日毫克。2008 年摘要裡 AC952 是 500 mg、一日兩次、8 週。美安成品頁寫的是果汁每份 300 mg，不是原料建議量。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "activaloe-qmatrix",
+      "images": [
+        {
+          "caption": "aloecorp.com 產品頁的去皮葉肉粉分類圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://aloecorp.com/wp-content/themes/aloecorp/assets/images/product-categories/purified-inner-leaf-fillet-powder.jpg"
+        }
+      ],
+      "literature": {
+        "note": "臨床等級只對到這篇摘要。Huseini 等 2012 的 300 mg、每 12 小時、兩個月，材料寫的是蘆薈葉凝膠，沒有寫 Aloecorp，不併進這一支的出處。",
+        "refs": [
+          {
+            "note": "讀到的是會議摘要。AC952：多醣 10% 的凝膠葉肉粉，500 mg、一日兩次、8 週、45 人。致謝含 Aloecorp。代碼不是 AA8010XQ-80。",
+            "title": "兩種蘆薈補充品與代謝症候群，Planta Med 2008",
+            "url": "https://doi.org/10.1055/s-0028-1083957"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "aloe inner-leaf fillet gel powder",
+        "commonZh": "蘆薈去皮葉肉凝膠粉",
+        "scientific": "規格單寫 Aloe barbadensis。平台蘆薈那一筆同時列 Aloe vera (L.) N.L.Burm 與括號裡的 Aloe barbadensis Mill.，也列 Aloe ferox Mill.。這一支規格單只寫 barbadensis 的去皮葉肉，不是 Aloe ferox，也不是未確認的蘆薈苦素。",
+        "trade": "ACTIValoe Aloe Vera Gel Qmatrix QM 200X（Aloecorp 的商品名。產品代碼 AA8010XQ-80。同頁的 CERTIFIED PLUS 多醣規格較低，不是這張卡）"
+      },
+      "patent": {
+        "note": "Aloecorp 製程頁寫 Qmatrix 是該公司的 patented technology，沒有給專利號。這次沒有打開到號碼可對上 AA8010XQ-80 的專利。有「專利」這兩個字，還不能填成已核到的專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-16",
+          "channel": "industry_report",
+          "publisher": "HerbalGram / American Botanical Council",
+          "title": "US Sales of Herbal Supplements Increase 7% in 2025",
+          "url": "https://umb.herbalgram.org/media/hmidy3f3/hg148-hmr.pdf",
+          "whatItContributes": "HerbalGram 148（2026）。主流通路蘆薈 19,322,289 美元、+1.9%；天然擴張通路 14,201,075 美元、+3.4%。沒有寫品牌。學名寫 Aloe vera。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "supplier_site",
+          "publisher": "Aloecorp（規格單轉載）",
+          "title": "ACTIValoe Aloe Vera Gel Qmatrix QM 200X specification",
+          "url": "https://www.essentialingredients.com/spec/ACTIValoe%20Aloe%20Vera%20Gel%20Qmatrix%20QM%20200X.pdf",
+          "whatItContributes": "代碼 AA8010XQ-80、Aloe barbadensis、去皮葉肉、多醣大於 10%、蘆薈素低於 10 ppm、200 倍、80 目。規格單日期 2015-12。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "supplier_site",
+          "publisher": "Aloecorp",
+          "title": "Purified Aloe Vera Gel, Leaf Liquid and Powder Products",
+          "url": "https://aloecorp.com/products-and-brands/",
+          "whatItContributes": "現行產品頁仍列 AA8010XQ-80，並寫多醣不低於 10%。同頁 CERTIFIED PLUS 是另一規格。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "paper",
+          "publisher": "Planta Medica",
+          "title": "A pilot randomized placebo controlled trial of 2 Aloe vera supplements",
+          "url": "https://doi.org/10.1055/s-0028-1083957",
+          "whatItContributes": "AC952、500 mg 一日兩次、8 週、糖化血色素。致謝含 Aloecorp。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "other",
+          "publisher": "美安台灣",
+          "title": "Ultimate Aloe",
+          "url": "https://www.markettaiwan.com.tw/pages/ultimate-aloe",
+          "whatItContributes": "台灣成品頁寫每份蘆薈汁含 300 毫克 ACTIValoe。沒有寫原料代理。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-16 以 ACTIValoe、ActivAloe、Qmatrix、Aloecorp、AA8010XQ、aloe vera gel、蘆薈凝膠、蘆薈、庫拉索蘆薈，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開美安台灣的 Ultimate Aloe 頁與 aloecorp.com 的產品頁。美安頁寫瓶裝蘆薈汁每份含 300 毫克 ACTIValoe 蘆薈精華，並寫 IASC 認證。這是成品採用，頁面沒有寫原料總代理或經銷契約。Aloecorp 產品頁沒有點名台灣公司。沒有打開到把 AA8010XQ-80 寫成在售原料的代理頁。發布前再以「ACTIValoe 台灣 總代理」「Aloecorp 代理」複查，仍然只有這類成品頁。查核日 2026-12-16。",
+        "supplierCountry": "規格單與產品頁這次沒有寫總部城市。Qmatrix 頁寫乾燥技術是該公司自己的製程。",
+        "supplierName": "Aloecorp",
+        "taiwanPartyName": "美安台灣（Market Taiwan 成品頁寫每份蘆薈汁含 300 毫克 ACTIValoe；沒有寫原料代理）"
+      },
+      "tfda": {
+        "evidenceNotes": "蘆薈這個詞在原料是 2 筆。葉那一筆（id 16856）在可供直接食用，學名含 Aloe vera 與 Aloe barbadensis，也含 Aloe ferox。備註要求完全去皮、蘆薈素 10 ppm 以下，並標「孕婦忌食」；檢附蘆薈素低於 1 ppm 的檢驗證明才可免這句警語。另一筆是未確認的蘆薈苦素（id 16420），由葉製取，整筆不收。添加物是 0 筆。ACTIValoe 這個商品名是 0 筆。",
+        "lookupDate": "2026-12-16",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-16 對 id 16856、id 16420 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。去皮、10 ppm 與孕婦忌食依查詢助手 data.json。詳細頁時間戳 2026-12-15 06:19，開放資料 fetched 2026-12-15 06:06。蘆薈苦素仍在未確認分類，不併進葉這一筆。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "蘆薈",
+            "matchedName": "蘆薈",
+            "note": "兩筆裡只有蘆薈苦素標成未確認。葉這一筆不是。Aloecorp、Qmatrix、ACTIValoe 是 0 筆。",
+            "restrictionNote": "葉 id 16856，項次 214。學名 Aloe ferox Mill., Aloe vera (L.) N.L.Burm (Aloe barbadensis Mill.)。部位葉。備註要求完全去皮、蘆薈素 10 ppm 以下，並標孕婦忌食；蘆薈素低於 1 ppm 且附檢驗證明者得免該警語。蘆薈苦素 id 16420，項次 1565，部位由蘆薈葉製取，備註：未經確認其食用安全性前，不得供為食品原料使用。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Aloe vera",
+            "matchedName": "蘆薈",
+            "note": "Aloe barbadensis 也落在這一筆的學名括號裡。Aloesin 要用中文或 Aloesin 才會命中 id 16420。",
+            "restrictionNote": "只命中 id 16856。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "蘆薈",
+            "matchedName": "",
+            "note": "Aloe、aloin、Aloesin 在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "蘆薈",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-15 06:19 的更新歷程沒有蘆薈或 Aloe。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-15 06:06。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
         "notes": "從 Food Technology 2026-12-08 的適應原趨勢進入 Saanroo 的 ActivAMP 頁、2023 年 Nutrients 與 BTC 專利。崴達的代理清單是該公司網站。同篇趨勢稿的白樺茸、南非醉茄與人參果實莖籽沒有放進這張卡。",
         "scoutDate": "2026-12-12"
       },
@@ -46015,6 +46911,159 @@ window.INGREDIENT_CATALOG = {
     {
       "discovery": {
         "channel": "industry_report",
+        "notes": "從 HerbalGram 148 天然通路奧勒岡草銷售進入。報告把油和葉酊算在同一列，這張卡只做 FLAVEX 103.024 的有機葉二氧化碳萃取。香辛調味那一筆和馬郁蘭分開。嘉誠的總代理是該公司自述。good-sa 的 10:1 不是這一支。",
+        "scoutDate": "2026-12-16"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "HerbalGram 148（2026）引 SPINS：天然擴張通路 2025 年奧勒岡草銷售 18,953,149 美元，比修正後的 2024 年增 28.3%，排名第 5。註解寫這列包含標成奧勒岡油與葉酊的產品。報告沒有寫 FLAVEX、香荊芥酚百分比或每日公克。",
+          "Phytotherapy Research，2021 的 PubMed 摘要（33773189）：中度氣喘，隨機雙盲安慰劑對照。香荊芥酚組 17 人、1.2 mg/kg/日，安慰劑 16 人，兩個月，並併用常規藥物。摘要寫呼吸症狀、肺功能與多數氧化指標較介入前改善，安慰劑組沒有同樣變化。材料是香荊芥酚膠囊，不是 FLAVEX 的葉萃取。"
+        ],
+        "dosageNote": "規格單寫 17–20 公斤乾葉做成 1 公斤萃取，精油 45–55%，其中香荊芥酚占萃取物的 38–48%（絕對量），百里酚是少量。這些是成分規格。食品申報可寫 flavouring preparation、spice extract 或 oregano extract；食品補充品申報寫 oregano extract。歐盟香料法規附錄三對甲基丁香酚另有限制，規格單要讀者去看 SIDI 的數值，這次沒有打開那個數值。氣喘試驗的每公斤劑量不能換算成這一支的每日公克。",
+        "suggestedDosage": "FLAVEX 規格單沒有寫每日公克，並寫濃縮萃取不供直接食用，也不供直接上皮膚。2021 年這篇的 1.2 mg/kg/日是純化香荊芥酚，不是 103.024 的食用量。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "flavex-oregano",
+      "images": [
+        {
+          "caption": "flavex.com 奧勒岡葉二氧化碳萃取產品頁的頁面圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.flavex.com/wp-content/uploads/2021/01/Oregano.jpg"
+        }
+      ],
+      "literature": {
+        "note": "臨床等級只對到這篇純化香荊芥酚的摘要。它不能當成 103.024 的人體試驗。",
+        "refs": [
+          {
+            "note": "讀到的是 PubMed 摘要。1.2 mg/kg/日、兩個月、17 對 16。不是 FLAVEX，也不是葉萃取。",
+            "title": "香荊芥酚與中度氣喘，Phytother Res 2021",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/33773189/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "oregano leaf CO2 extract (phenol type)",
+        "commonZh": "奧勒岡草葉二氧化碳萃取（香荊芥酚型）",
+        "scientific": "Origanum vulgare。規格單寫有機乾燥葉，超臨界二氧化碳萃取。平台有兩筆奧勒岡草，學名都是 Origanum vulgare L.。不是馬郁蘭 Origanum majorana，也不是香辛欄那位牛至。",
+        "trade": "無另一個商標。FLAVEX 規格單的品名是 Oregano Leaf CO2-to extract (organic), Phenol Type，型號 103.024。"
+      },
+      "patent": {
+        "note": "規格單與產品頁沒有寫專利號。US6322825B1 是百里酚與香荊芥酚組成物的方法專利，植物寫法是 Origanum vulgaris，受讓人不是 FLAVEX。不把那一件算成 103.024 的專利，也還沒把「沒有」寫死。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-16",
+          "channel": "industry_report",
+          "publisher": "HerbalGram / American Botanical Council",
+          "title": "US Sales of Herbal Supplements Increase 7% in 2025",
+          "url": "https://umb.herbalgram.org/media/hmidy3f3/hg148-hmr.pdf",
+          "whatItContributes": "HerbalGram 148（2026）。SPINS 52 週至 2025-12-28。天然擴張通路奧勒岡草 18,953,149 美元、+28.3%。註解包含油與葉酊。沒有寫品牌。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "supplier_site",
+          "publisher": "FLAVEX Naturextrakte",
+          "title": "Oregano Leaf CO2-to extract, type 103.024",
+          "url": "https://www.flavex.com/wp-content/uploads/2021/Spezi/EN_Spezi_Oregano_Leaf_CO2-to_extract_organic_103_024.pdf",
+          "whatItContributes": "Origanum vulgare 有機葉、17–20:1、精油 45–55%、香荊芥酚 38–48%、德國 Rehlingen。版本 103.024_04_S，日期 2023-01-24。寫明不供直接食用。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "paper",
+          "publisher": "Phytotherapy Research",
+          "title": "Carvacrol improves pulmonary function tests in asthmatic patients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33773189/",
+          "whatItContributes": "純化香荊芥酚 1.2 mg/kg/日、兩個月的氣喘摘要。沒有寫 FLAVEX。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "other",
+          "publisher": "嘉誠化學",
+          "title": "嘉誠化學關於我們",
+          "url": "https://honorchem.com/aboutus.php?ms=aWZfSUQ9Mg%3D%3D&rd=1",
+          "whatItContributes": "2010 年沿革自述取得 Flavex 正式台灣總代理。頁面是化妝品原料，沒有列出 103.024。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "other",
+          "publisher": "good-sa.com.tw",
+          "title": "保健原料表",
+          "url": "https://www.good-sa.com.tw/25.html",
+          "whatItContributes": "台灣頁有奧勒岡草萃取物 10:1、產地中國。沒有 FLAVEX。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-16 以 FLAVEX、Flavex、103.024、oregano CO2、carvacrol、奧勒岡、牛至、Origanum vulgare，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開嘉誠化學的關於我們頁與 good-sa 的原料表。嘉誠沿革在 2010 年寫「順利取得 CRM International、BK Giulini、Javenech、SEDNA、Flavex 等國外原廠正式台灣總代理」。這是該公司自述，頁面其餘內容是化妝品原料，沒有列出 103.024 或奧勒岡葉。沒有打開到 FLAVEX 官網把嘉誠寫進經銷名單，不能把它升格成原廠證實或這一支的獨家食品代理。good-sa 頁的品名是 Oregon grass 奧勒岡草萃取物、規格 10:1、產地中國，地址在台中市潭子區崇德路五段 168 號。10:1 水或溶媒萃取和 38–48% 香荊芥酚的二氧化碳萃取不是同一規格。FLAVEX 產品頁沒有點名台灣公司。查核日 2026-12-16。",
+        "supplierCountry": "德國。規格單地址寫 Rehlingen，Nordstr. 7, D-66780。有機認證編號 DE-ÖKO-013。",
+        "supplierName": "FLAVEX Naturextrakte GmbH",
+        "taiwanPartyName": "嘉誠化學股份有限公司（該公司沿革自述 2010 年取得 Flavex 台灣總代理）；good-sa.com.tw 潭子頁（販售 10:1 中國奧勒岡草萃取，沒有寫 FLAVEX）"
+      },
+      "tfda": {
+        "evidenceNotes": "奧勒岡草是 2 筆，學名都是 Origanum vulgare L.，都在可供食品使用之原料，沒有未確認句。id 17716 部位全草，次分類是供茶包、膳食調理包或萃取後作為原料，備註空白。id 17738 部位葉、花，次分類是供香辛調味，備註寫僅以達香辛調味目的、適量使用。這一支是葉的二氧化碳萃取，對到的是可萃取後使用的那一筆，不是香辛那一筆。Origanum 這個屬名還會碰到馬郁蘭。添加物是 0 筆。",
+        "lookupDate": "2026-12-16",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-16 對 id 17716、id 17738 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。兩筆分類依查詢助手 data.json。詳細頁時間戳 2026-12-15 06:19，開放資料 fetched 2026-12-15 06:06。香辛調味那一筆不併進萃取用途。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "奧勒岡",
+            "matchedName": "奧勒岡草",
+            "note": "兩筆學名都是 Origanum vulgare L.。外文都寫 Oregano, Origanum。FLAVEX、103.024 是 0 筆。",
+            "restrictionNote": "id 17716，項次 202，部位全草，次分類供茶包、膳食調理包或萃取後作為原料，備註空白。id 17738，項次 642，部位葉、花，次分類供香辛調味使用，備註：可作為賦予食品特殊香味或風味，惟該等品項僅以達香辛調味目的，適量使用為宜。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Origanum vulgare",
+            "matchedName": "奧勒岡草",
+            "note": "關鍵字放寬成 Origanum 是 4 筆。多出來的是馬郁蘭（Majorana hortensis，亦寫 Origanum majorana）兩列，一列供萃取，一列供香辛。",
+            "restrictionNote": "同上兩筆。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "奧勒岡",
+            "matchedName": "",
+            "note": "Origanum、carvacrol、oregano 在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "奧勒岡",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-15 06:19 的更新歷程沒有奧勒岡或 Origanum。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-15 06:06。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
         "notes": "從 Nutritional Outlook 2026-11-09 的抗糖化報導進到 Oryza 產品頁、2018 年試驗與 2025-05-10 的 Florabella 稿，再對菘珊目錄與林鼎開發頁。酸櫻桃沒有併進來。Maypro 頁的「顯著」與論文的組間結果不同，都留下。ENZAMIN 的總代理沒有套到這支。",
         "scoutDate": "2026-12-05"
       },
@@ -47171,6 +48220,148 @@ window.INGREDIENT_CATALOG = {
             "keyword": "猴頭菇",
             "matchedName": "",
             "note": "助手更新歷程（11/01–11/10）沒有這筆異動。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 巴拿巴葉參展類別的 Soft Gel 攤位進入，再對到手冊上的 GlucoHelp。同名錄還有其他巴拿巴參展商，這張卡只做 Soft Gel 的 18% 規格。漢和的 1% 與 2% 不是這一支。專利裡的 Glucosol 也分開寫。",
+        "scoutDate": "2026-12-16"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Soft Gel 手冊：GlucoHelp 是巴拿巴葉萃取，標準化科羅索酸 18%，在日本製造。手冊把臨床寫成一顆軟膠囊提供 10 mg 科羅索酸。這些是供應商手冊的句子。",
+          "日本綜合食生活研究會誌，2006：12 人（男 7、女 5），每天一顆含 56 mg 巴拿巴萃取的軟膠囊、兩週。文中寫這顆含 18% 科羅索酸、約 10 mg，並寫軟膠囊由美國 Soft Gel 製造。空腹與澱粉餐後 30、60、120 分鐘的血糖在一週時已低於介入前。沒有安慰劑組。手冊把同一篇的兩週空腹值寫成 104.25±10.02 降到 91.91±10.02 mg/dL。"
+        ],
+        "dosageNote": "18% 是手冊的規格，不是食用量。平台只寫限萃取使用，沒有毫克。手冊裡 1% 的 GlucoFit，以及專利裡的 Glucosol，都不是這張 18% 的規格。漢和頁的 1% 與 2% 也不能換成 10 mg 這一句。手冊第二個試驗的表格寫 30 天後空腹由 164.52±59.76 到 141.84±43.02 mg/dL，對照由 166.25±61.92 到 162.54±59.22；餐後兩小時由 266.22±79.56 到 232.56±63.36，對照由 272.16±102.78 到 267.66±101.52。這些數字只出現在手冊。",
+        "suggestedDosage": "手冊與 2006 年這篇都是每天一顆、10 mg 科羅索酸，萃取物重量是 56 mg。手冊另描述第二個 30 天、100 人的對照試驗也用這個每日量。這次沒有打開那一篇的期刊全文。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "glucohelp",
+      "images": [],
+      "literature": {
+        "note": "臨床等級只對到這一篇已讀到的摘要與方法段。它不是隨機安慰劑對照。手冊的 100 人試驗沒有另開期刊全文，不計成第二個文獻出處。",
+        "refs": [
+          {
+            "note": "12 人、兩週、沒有安慰劑。56 mg 萃取、18%、約 10 mg 科羅索酸。文中寫軟膠囊由美國 Soft Gel 製造。",
+            "title": "巴拿巴萃取軟膠囊與餐後血糖，日本綜合食生活研究會誌 2006",
+            "url": "https://doi.org/10.2740/jisdh.17.255"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "banaba leaf extract (corosolic acid)",
+        "commonZh": "巴拿巴葉萃取（科羅索酸）",
+        "scientific": "Lagerstroemia speciosa。手冊與專利都寫葉。平台學名寫 Lagerstroemia speciosa Pars.，部位葉，備註限萃取使用。不是大花紫薇以外的紫薇屬，這次用這個學名只命中這一筆。",
+        "trade": "GlucoHelp（Soft Gel Technologies 手冊的商品名。手冊另寫舊規格 GlucoFit 是 1% 科羅索酸。US6784206B2 的商標寫 Glucosol，不是這兩個名字）"
+      },
+      "patent": {
+        "note": "手冊沒有印這一號。專利保護的是同一公司的科羅索酸軟膠囊，商標寫 Glucosol。不把 Glucosol、GlucoFit、GlucoHelp 合成同一規格。",
+        "refs": [
+          {
+            "note": "受讓人 Soft Gel Technologies Inc。專利頁的商標是 Glucosol，不是 GlucoHelp。請求項是科羅索酸的軟膠囊配方。Google Patents 的同族列把這一件的日期寫到 2010-05-11。",
+            "title": "US6784206B2 Corosolic acid formulation and its application for weight-loss management and blood sugar balance",
+            "url": "https://patents.google.com/patent/US6784206B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-16",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global",
+          "title": "SupplySide Global 2026 exhibitors, banaba leaf",
+          "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/Exhibitors.aspx?SubCatID=1692",
+          "whatItContributes": "巴拿巴葉這個參展類別列出 Soft Gel Technologies, Inc.，攤位 5845。名錄沒有寫 18% 或 GlucoHelp。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "supplier_site",
+          "publisher": "Soft Gel Technologies",
+          "title": "GlucoHelp brochure",
+          "url": "https://www.soft-gel.com/wp-content/uploads/2019/10/SGTI_GlucoHelp-Brochure.pdf",
+          "whatItContributes": "18% 科羅索酸、日本製造、每顆 10 mg，以及手冊裡 12 人與 100 人兩組表格。檔案最後修改時間是 2020-05-08。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "paper",
+          "publisher": "Journal for the Integrated Study of Dietary Habits",
+          "title": "An inhibitory effect on the increase in the postprandial blood glucose by Banaba extract capsule enriched corosolic acid",
+          "url": "https://doi.org/10.2740/jisdh.17.255",
+          "whatItContributes": "56 mg、18%、10 mg、12 人、兩週，以及 Soft Gel 製造這句。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "patent",
+          "publisher": "Google Patents / USPTO",
+          "title": "US6784206B2",
+          "url": "https://patents.google.com/patent/US6784206B2/en",
+          "whatItContributes": "受讓人 Soft Gel Technologies。商標寫的是 Glucosol。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "other",
+          "publisher": "漢和健康事業",
+          "title": "保健食品原料",
+          "url": "https://www.kanwa.com.tw/pages/functional-food-materials",
+          "whatItContributes": "台灣頁販售產地印度、科羅索酸 1% 與 2% 的巴拿巴葉萃取。沒有寫 GlucoHelp。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-16 以 GlucoHelp、Glucosol、GlucoFit、Banaba、corosolic acid、巴拿巴、科羅索酸、Lagerstroemia speciosa、Soft Gel，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開漢和的保健食品原料頁。該頁「纖力暢系列」寫巴拿巴葉萃取物、Corosolic acid 1%、2%、產地印度，沒有 Soft Gel、GlucoHelp、18% 或日本。同植物、不同百分比不是同品牌。Soft Gel 手冊與 SupplySide 的巴拿巴葉參展類別沒有點名台灣公司。發布前再以「GlucoHelp 台灣 代理」複查，沒有打開到把 18% 這一支寫成代理的頁。查核日 2026-12-16。",
+        "supplierCountry": "美國。US6784206B2 把公司寫在加州洛杉磯。2019 年 10 月的手冊寫這一支在日本製造。兩處都留下。",
+        "supplierName": "Soft Gel Technologies, Inc.",
+        "taiwanPartyName": "漢和健康事業（販售印度巴拿巴葉萃取，科羅索酸 1% 與 2%，沒有寫 GlucoHelp）"
+      },
+      "tfda": {
+        "evidenceNotes": "巴拿巴葉萃取物命中 1 筆（id 17281），學名 Lagerstroemia speciosa Pars.，部位葉，在草木本植物類來源製取之原料，備註是限萃取使用，沒有未確認句，也沒有每日毫克。GlucoHelp、corosolic、科羅索酸是 0 筆。添加物的巴拿巴與 Lagerstroemia 是 0 筆。這張卡是葉萃取，對得上「限萃取使用」。",
+        "lookupDate": "2026-12-16",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-16 對 id 17281 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。分類與「限萃取使用」依查詢助手 data.json。詳細頁時間戳 2026-12-15 06:19，開放資料 fetched 2026-12-15 06:06。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "巴拿巴",
+            "matchedName": "巴拿巴葉萃取物",
+            "note": "Lagerstroemia 也是這 1 筆。GlucoHelp、Glucosol、corosolic、科羅索酸是 0 筆。",
+            "restrictionNote": "id 17281，項次 652。外文名 Banaba Leaves Extract。學名 Lagerstroemia speciosa Pars.。部位葉。備註：限萃取使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "巴拿巴",
+            "matchedName": "",
+            "note": "Lagerstroemia、corosolic、GlucoHelp 在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "巴拿巴",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-15 06:19 的更新歷程沒有巴拿巴或 Lagerstroemia。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-15 06:06。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -61084,6 +62275,128 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2026-12-14 的包衣新聞進入，再對到 bestpharma.pl 的 Perica VG 頁。開放資料裡的海藻酸鈉許可沒有這個商品名。Perica MA 不是這張卡。",
+        "scoutDate": "2026-12-16"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Bestpharma 產品頁：Perica VG 是褐藻來源海藻酸鈉的腸溶包衣，在胃酸中變成不溶的海藻酸、保護錠芯，腸道 pH 較高時溶開。頁上寫不含蟲膠、甲基丙烯酸酯共聚物與酞酸酯，並寫成分都有食品用 E 編號、不含二氧化鈦。這些是供應商頁的句子，不是健康功效試驗。",
+          "NutraIngredients 2026-12-14：執行長在 Remedy Nutrafoods CDMO Conference 說，這個包衣已試在消化酵素、魚油與藻油、氣味重的萃取，以及可能刺激胃的成分上，並寫至少八個月的架上測試仍有效，更長的測試還在做。稿上沒有寫包衣增重的百分比。"
+        ],
+        "dosageNote": "頁上寫技術人員會依錠芯選噴霧條件與 mass gain，沒有給數字。10 g/kg 不能換成每顆錠的包衣重量。Perica MA 是頁上寫給藥品的另一支，沒有併進來。",
+        "suggestedDosage": "產品頁與 2026-12-14 的新聞都沒有寫每日公克，也沒有寫包衣占錠重的比例。添加物列的 10 g/kg 是海藻酸鈉在各類食品的用量上限，不是這一支的建議包覆量。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "perica-vg",
+      "images": [],
+      "literature": {
+        "note": "2026-12-14 的新聞寫了八個月架上測試，沒有寫期刊、人數或對照設計。這次沒有打開到以 Perica VG 為材料的同儕論文。不把海藻酸鈉的一般食品文獻算成這一支的試驗。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "sodium alginate enteric coating (from brown algae)",
+        "commonZh": "海藻酸鈉腸溶包衣（褐藻多醣）",
+        "scientific": "不適用單一藻種學名。產品頁寫成膜成分是褐藻來源的海藻酸鈉，並寫歐盟編號 E 401。沒有寫到種。不是已收錄的鈣化紅藻、墨角藻多酚或裙帶菜褐藻糖膠。",
+        "trade": "Perica VG（Bestpharma 的商品名。頁上寫 Perica™ VG。同平台的 Perica MA 是藥品用的另一支，不是這張卡）"
+      },
+      "patent": {
+        "note": "產品頁與 2026-12-14 的新聞都沒有寫專利號。這次沒有打開到受讓人是 Bestpharma、請求項寫 Perica VG 或褐藻海藻酸鈉腸溶包衣的專利。查不到不寫成沒有。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-16",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "BestPharma reveals vegan enteric coating derived from algae",
+          "url": "https://www.nutraingredients.com/Article/2026/12/14/bestpharma-reveals-vegan-enteric-coating-derived-from-algae/",
+          "whatItContributes": "2026-12-14。波蘭 BestPharma 推出褐藻來源、海藻酸鈉的純素腸溶包衣 Perica VG，以及八個月架上測試這句。沒有寫公克或專利號。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "supplier_site",
+          "publisher": "Bestpharma",
+          "title": "Perica VG",
+          "url": "https://bestpharma.pl/en/products/people/prod/perica-vg-en",
+          "whatItContributes": "E 401、胃酸中轉成海藻酸、腸道釋放、不含蟲膠與二氧化鈦、華沙地址。同頁把 Perica MA 寫成藥品用的另一支。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "other",
+          "publisher": "食藥署開放資料",
+          "title": "食品添加物許可資料集",
+          "url": "https://data.fda.gov.tw/data/opendata/export/3/csv",
+          "whatItContributes": "登盛、久醇、信意等海藻酸鈉輸入許可。列上沒有 Perica 或 Bestpharma。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-16 以 Perica、Perica VG、Bestpharma、BestPharma、sodium alginate、海藻酸鈉、褐藻，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 bestpharma.pl 的 Perica VG 英文頁。該頁沒有台灣公司。食藥署食品添加物許可開放資料（dataset 3）有多筆海藻酸鈉輸入或製造許可，申請商含登盛（衛部添輸字 012743，中國）、久醇（衛部添輸字 012751，中國）、信意（衛部添輸字 015061，西班牙，品名寫 CEAMTEX FF 93-572）。這些列沒有寫 Perica、Bestpharma 或腸溶包衣。同化合物的添加物許可不是這個塗層系統的代理。發布前再以「Perica 台灣 代理」「Bestpharma 台灣」複查，沒有打開到把這一支寫成代理的頁。查核日 2026-12-16。",
+        "supplierCountry": "波蘭。產品頁地址寫華沙 Targowa 67/6a。",
+        "supplierName": "Bestpharma Sp. z o.o.",
+        "taiwanPartyName": "登盛企業股份有限公司、久醇食品有限公司、信意企業股份有限公司（食品添加物輸入許可的海藻酸鈉，不是 Perica）"
+      },
+      "tfda": {
+        "evidenceNotes": "Perica、Bestpharma 在添加物是 0 筆。原料分頁打 Perica 會碰到 2 筆，是陳皮與青皮的外文 Pericarpium，不是這個包衣。海藻酸鈉在添加物是 1 筆，類別粘稠劑（糊料），各類食品用量 10 g/kg 以下。同一串「海藻酸」還有海藻酸、鉀鹽、鈣鹽、銨鹽與丙二醇酯，共 6 筆。原料分頁的海藻酸與 alginate 是 0 筆。",
+        "lookupDate": "2026-12-16",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-16 對添加物列表頁與原料詳細頁的 curl 沒有拿到 HTTP 標頭。海藻酸鈉的類別與 10 g/kg 依查詢助手 data.json。詳細頁時間戳 2026-12-15 06:19，開放資料 fetched 2026-12-15 06:06。列名的是添加物海藻酸鈉，不是 Perica VG 這個商品名。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Perica",
+            "matchedName": "陳皮；青皮",
+            "note": "字串落在果皮的 pericarpium，不是 Perica VG。Bestpharma、VG 是 0 筆。",
+            "restrictionNote": "外文分別含 Citri Reticulatae Pericarpium 與 Citri Reticulatae Viride Pericarpium。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "海藻酸鈉",
+            "matchedName": "",
+            "note": "海藻酸、alginate、sodium alginate 在原料也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "海藻酸鈉",
+            "matchedName": "海藻酸鈉",
+            "note": "Sodium Alginate 也是這 1 筆。關鍵字改成海藻酸是 6 筆，另含海藻酸、海藻酸鉀、海藻酸鈣、海藻酸銨、海藻酸丙二醇。",
+            "restrictionNote": "類別（十二）粘稠劑（糊料）。英文 Sodium Alginate。使用範圍及限量：本品可使用於各類食品；用量為 10 g/kg 以下。規格欄這次是空的。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "海藻酸鈉",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-15 06:19 的更新歷程沒有海藻酸鈉、Perica 或 alginate。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-15 06:06。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_additive"
+      }
+    },
+    {
+      "discovery": {
         "channel": "exhibition",
         "notes": "從 PharmaGABA 的 Vitafoods Asia 2026 攤位稿開始，對官網的發酵製程與效益頁的毫克數，再看統園產品頁。該頁自稱為獨家代理，供應商頁沒有互指。TFDA 的菌種與每日 100 毫克是用助手同一筆原料抄的，沒有把 200 毫克寫成可用劑量。",
         "scoutDate": "2026-11-05"
@@ -66942,6 +68255,165 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 HerbalGram 148 把亞麻仁與亞麻仁油寫在同一列的銷售進入。這張卡只做油。再對到宸品頁上的 TA Foods。種子那一筆平台另列。亞麻薺油不是這個學名。2018 年沒有看到血壓差異的那一篇一併留下。",
+        "scoutDate": "2026-12-16"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "HerbalGram 148（2026）引 SPINS：主流通路 2025 年亞麻仁／亞麻仁油銷售 16,742,419 美元，比修正後的 2024 年減 5.5%，與番瀉同列時排在第 21。天然擴張通路 10,504,918 美元、減 7.4%，排名第 11。報告沒有寫 TA Foods 或 α-次亞麻油酸百分比。",
+          "宸品頁：冷壓亞麻籽油的 α-次亞麻油酸高於 50%，並寫可做軟膠囊、滴劑或直接拌食。這是販售頁的句子。",
+          "European Journal of Clinical Nutrition，2007 的 PubMed 摘要（17268413）：中年高血脂男性，12 週。亞麻仁油組 59 人，摘要寫富含 α-次亞麻油酸、每天 8 g；對照是紅花籽油、亞油酸每天 11 g、28 人。收縮壓與舒張壓較對照低（P=0.016 與 P=0.011）。沒有寫 TA Foods。"
+        ],
+        "dosageNote": "高於 50% 是宸品頁的成分句，不是食用量，也不是平台上限。平台兩筆都沒有公克。TQF-FQS-101(2)（2026-06）把該驗證方案裡的亞麻仁油 α-次亞麻油酸規格寫成至少 40%，並依國健署 2022 年膳食營養素參考攝取量，以 2000 kcal 把 omega-3 的 AMDR 0.6–1.2% 換算成約每天 1.3–2.7 g。那是品質基準的換算，不是 TA Foods 的建議食用量。2018 年 Pieters 等的 24 小時血壓沒有顯著差異，和 2007 年這篇方向不同，兩篇都留下。兩篇都沒有寫 TA Foods。",
+        "suggestedDosage": "宸品頁沒有寫每日公克。2007 年摘要的寫法是每天 8 g α-次亞麻油酸、12 週。2018 年另一篇用的是每天 10 g 精製冷壓亞麻仁油，約 4.7 g α-次亞麻油酸。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "ta-foods-flax-oil",
+      "images": [
+        {
+          "caption": "宸品亞麻籽油原料頁的頁面圖。",
+          "localPath": "",
+          "source": "other",
+          "url": "https://www.champion-bio.com/upload/catalog_list_pic/twL_catalog_23J18_jvzd9cw9ar.webp"
+        }
+      ],
+      "literature": {
+        "note": "臨床等級對到這兩篇摘要。方向不一致，沒有併成一個結論。都不是 TA Foods 批次的試驗。",
+        "refs": [
+          {
+            "note": "讀到的是 PubMed 摘要。每天 8 g α-次亞麻油酸、12 週、59 對 28。沒有寫 TA Foods。",
+            "title": "亞麻仁油與高血脂男性的血壓，Eur J Clin Nutr 2007",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/17268413/"
+          },
+          {
+            "note": "每天 10 g 亞麻仁油、約 4.7 g α-次亞麻油酸、12 週、29 對 30。24 小時血壓與對照的差異沒有統計意義。",
+            "title": "Pieters 與 Mensink，α-次亞麻油酸與 24 小時血壓，Br J Nutr 2019",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30392473/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "flaxseed oil (alpha-linolenic acid)",
+        "commonZh": "亞麻仁油（α-次亞麻油酸）",
+        "scientific": "Linum usitatissimum。平台種子那一筆與油那一筆的學名都是 Linum usitatissimum L.。這張卡是種子製成的油，不是種子本身，也不是亞麻薺 Camelina sativa 的油。",
+        "trade": "無獨立商標。宸品頁把供應商寫成 TA Foods Ltd. 的亞麻籽、磨製亞麻籽與亞麻籽油。"
+      },
+      "patent": {
+        "note": "宸品頁與 HerbalGram 這段都沒有寫專利號。這次沒有打開到受讓人是 TA Foods、請求項寫冷壓亞麻仁油的專利。查不到不寫成沒有。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-16",
+          "channel": "industry_report",
+          "publisher": "HerbalGram / American Botanical Council",
+          "title": "US Sales of Herbal Supplements Increase 7% in 2025",
+          "url": "https://umb.herbalgram.org/media/hmidy3f3/hg148-hmr.pdf",
+          "whatItContributes": "HerbalGram 148（2026）。SPINS 把亞麻仁與亞麻仁油寫在同一列。主流 16,742,419 美元、−5.5%；天然擴張通路 10,504,918 美元、−7.4%。沒有寫 TA Foods。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "other",
+          "publisher": "宸品",
+          "title": "亞麻籽油",
+          "url": "https://www.champion-bio.com/tw/product-detail/flaxseed_oil__1/",
+          "whatItContributes": "台灣頁販售 TA Foods 的冷壓亞麻籽油，並寫 α-次亞麻油酸高於 50%。沒有寫代理。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "supplier_site",
+          "publisher": "Champion",
+          "title": "Flaxseed Oil",
+          "url": "https://www.champion-bio.com/product-detail/flaxseed_oil__1/",
+          "whatItContributes": "英文頁把 TA Foods 寫成加拿大公司，並寫散裝亞麻籽油由宸品與 TA Foods 一起提供。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "paper",
+          "publisher": "European Journal of Clinical Nutrition",
+          "title": "Dietary supplementation with flaxseed oil lowers blood pressure in dyslipidaemic patients",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17268413/",
+          "whatItContributes": "每天 8 g α-次亞麻油酸、12 週的血壓摘要。沒有寫 TA Foods。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "paper",
+          "publisher": "British Journal of Nutrition",
+          "title": "Effect of α-linolenic acid on 24-h ambulatory blood pressure",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30392473/",
+          "whatItContributes": "每天 10 g 油、約 4.7 g α-次亞麻油酸、12 週，24 小時血壓沒有顯著差異。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-16 以 TA Foods、flaxseed oil、flax oil、linseed、ALA、亞麻仁油、亞麻籽油、亞麻仁，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開宸品中文頁與英文頁。兩頁都把 TA Foods Ltd. 寫成亞麻籽油的供應來源，並寫宸品提供散裝與 OEM。沒有「代理」「總代理」或「獨家」。英文頁寫加拿大公司。沒有打開到 TA Foods 官網把宸品列進經銷名單，所以不把販售寫成原廠證實的代理。發布前再以「TA Foods 台灣 總代理」複查，打開的仍是宸品這兩頁。查核日 2026-12-16。",
+        "supplierCountry": "加拿大。宸品英文頁寫 The Canadian firm。中文頁沒有把國家再寫一次，只寫與最大亞麻種植區的種植者合作。",
+        "supplierName": "TA Foods Ltd.",
+        "taiwanPartyName": "宸品股份有限公司（販售 TA Foods 的亞麻籽油；頁面沒有寫代理或總代理）"
+      },
+      "tfda": {
+        "evidenceNotes": "亞麻仁是 1 筆（id 16950），學名 Linum usitatissimum L.，部位種子，在可供直接食用，備註空白。亞麻仁油是另一筆（id 17305），同一學名，部位種子，在草木本植物類來源製取之原料，備註也空白。兩筆都沒有未確認句，也沒有每日公克。添加物打亞麻仁或 Linum 是 0 筆；打「亞麻」會命中亞麻油二烯酸甘油酯，那是另一個品名。這張卡對的是油，不是種子，也不是那個甘油酯。",
+        "lookupDate": "2026-12-16",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-16 對 id 17305、id 16950 詳細頁與添加物列表頁的 curl 沒有拿到 HTTP 標頭。分類依查詢助手 data.json。詳細頁時間戳 2026-12-15 06:19，開放資料 fetched 2026-12-15 06:06。種子與油分列，這張卡只對油。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "亞麻仁油",
+            "matchedName": "亞麻仁油",
+            "note": "關鍵字亞麻仁是 2 筆。另一筆是 id 16950 亞麻仁，項次 304，部位種子，可供直接食用。TA Foods、ALA 是 0 筆。",
+            "restrictionNote": "id 17305，項次 676。外文名 Flax seed oil。學名 Linum usitatissimum L.。部位種子。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Linum usitatissimum",
+            "matchedName": "亞麻仁油",
+            "note": "flax 這個英文字也只命中這兩筆。亞麻薺是 Camelina sativa，不會被這個學名搜到。",
+            "restrictionNote": "id 17305 油。id 16950 種子。兩筆都在可供食品使用之原料。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "亞麻仁",
+            "matchedName": "",
+            "note": "Linum、flaxseed 在添加物是 0 筆。關鍵字只打亞麻會命中亞麻油二烯酸甘油酯 1 筆，不是亞麻仁油。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "亞麻仁",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-15 06:19 的更新歷程沒有亞麻仁或 Linum。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-15 06:06。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
       }
     },
     {

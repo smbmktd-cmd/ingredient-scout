@@ -1,0 +1,122 @@
+{
+  "id": "perica-vg",
+  "example": false,
+  "names": {
+    "commonZh": "海藻酸鈉腸溶包衣（褐藻多醣）",
+    "commonEn": "sodium alginate enteric coating (from brown algae)",
+    "trade": "Perica VG（Bestpharma 的商品名。頁上寫 Perica™ VG。同平台的 Perica MA 是藥品用的另一支，不是這張卡）",
+    "scientific": "不適用單一藻種學名。產品頁寫成膜成分是褐藻來源的海藻酸鈉，並寫歐盟編號 E 401。沒有寫到種。不是已收錄的鈣化紅藻、墨角藻多酚或裙帶菜褐藻糖膠。"
+  },
+  "supply": {
+    "supplierName": "Bestpharma Sp. z o.o.",
+    "supplierCountry": "波蘭。產品頁地址寫華沙 Targowa 67/6a。",
+    "relationship": "unknown",
+    "taiwanPartyName": "登盛企業股份有限公司、久醇食品有限公司、信意企業股份有限公司（食品添加物輸入許可的海藻酸鈉，不是 Perica）",
+    "relationshipNote": "2026-12-16 以 Perica、Perica VG、Bestpharma、BestPharma、sodium alginate、海藻酸鈉、褐藻，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 bestpharma.pl 的 Perica VG 英文頁。該頁沒有台灣公司。食藥署食品添加物許可開放資料（dataset 3）有多筆海藻酸鈉輸入或製造許可，申請商含登盛（衛部添輸字 012743，中國）、久醇（衛部添輸字 012751，中國）、信意（衛部添輸字 015061，西班牙，品名寫 CEAMTEX FF 93-572）。這些列沒有寫 Perica、Bestpharma 或腸溶包衣。同化合物的添加物許可不是這個塗層系統的代理。發布前再以「Perica 台灣 代理」「Bestpharma 台灣」複查，沒有打開到把這一支寫成代理的頁。查核日 2026-12-16。"
+  },
+  "tfda": {
+    "usable": "listed_food_additive",
+    "evidenceNotes": "Perica、Bestpharma 在添加物是 0 筆。原料分頁打 Perica 會碰到 2 筆，是陳皮與青皮的外文 Pericarpium，不是這個包衣。海藻酸鈉在添加物是 1 筆，類別粘稠劑（糊料），各類食品用量 10 g/kg 以下。同一串「海藻酸」還有海藻酸、鉀鹽、鈣鹽、銨鹽與丙二醇酯，共 6 筆。原料分頁的海藻酸與 alginate 是 0 筆。",
+    "lookupDate": "2026-12-16",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Perica",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "陳皮；青皮",
+        "restrictionNote": "外文分別含 Citri Reticulatae Pericarpium 與 Citri Reticulatae Viride Pericarpium。",
+        "unconfirmedSafety": false,
+        "note": "字串落在果皮的 pericarpium，不是 Perica VG。Bestpharma、VG 是 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "海藻酸鈉",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "海藻酸、alginate、sodium alginate 在原料也是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "海藻酸鈉",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "海藻酸鈉",
+        "restrictionNote": "類別（十二）粘稠劑（糊料）。英文 Sodium Alginate。使用範圍及限量：本品可使用於各類食品；用量為 10 g/kg 以下。規格欄這次是空的。",
+        "unconfirmedSafety": false,
+        "note": "Sodium Alginate 也是這 1 筆。關鍵字改成海藻酸是 6 筆，另含海藻酸、海藻酸鉀、海藻酸鈣、海藻酸銨、海藻酸丙二醇。"
+      },
+      {
+        "tab": "history",
+        "keyword": "海藻酸鈉",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-15 06:19 的更新歷程沒有海藻酸鈉、Perica 或 alginate。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-15 06:06。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-16 對添加物列表頁與原料詳細頁的 curl 沒有拿到 HTTP 標頭。海藻酸鈉的類別與 10 g/kg 依查詢助手 data.json。詳細頁時間戳 2026-12-15 06:19，開放資料 fetched 2026-12-15 06:06。列名的是添加物海藻酸鈉，不是 Perica VG 這個商品名。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Bestpharma 產品頁：Perica VG 是褐藻來源海藻酸鈉的腸溶包衣，在胃酸中變成不溶的海藻酸、保護錠芯，腸道 pH 較高時溶開。頁上寫不含蟲膠、甲基丙烯酸酯共聚物與酞酸酯，並寫成分都有食品用 E 編號、不含二氧化鈦。這些是供應商頁的句子，不是健康功效試驗。",
+      "NutraIngredients 2026-12-14：執行長在 Remedy Nutrafoods CDMO Conference 說，這個包衣已試在消化酵素、魚油與藻油、氣味重的萃取，以及可能刺激胃的成分上，並寫至少八個月的架上測試仍有效，更長的測試還在做。稿上沒有寫包衣增重的百分比。"
+    ],
+    "suggestedDosage": "產品頁與 2026-12-14 的新聞都沒有寫每日公克，也沒有寫包衣占錠重的比例。添加物列的 10 g/kg 是海藻酸鈉在各類食品的用量上限，不是這一支的建議包覆量。",
+    "dosageNote": "頁上寫技術人員會依錠芯選噴霧條件與 mass gain，沒有給數字。10 g/kg 不能換成每顆錠的包衣重量。Perica MA 是頁上寫給藥品的另一支，沒有併進來。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "產品頁與 2026-12-14 的新聞都沒有寫專利號。這次沒有打開到受讓人是 Bestpharma、請求項寫 Perica VG 或褐藻海藻酸鈉腸溶包衣的專利。查不到不寫成沒有。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-14 的新聞寫了八個月架上測試，沒有寫期刊、人數或對照設計。這次沒有打開到以 Perica VG 為材料的同儕論文。不把海藻酸鈉的一般食品文獻算成這一支的試驗。"
+  },
+  "evidenceLevels": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "BestPharma reveals vegan enteric coating derived from algae",
+      "url": "https://www.nutraingredients.com/Article/2026/12/14/bestpharma-reveals-vegan-enteric-coating-derived-from-algae/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-16",
+      "whatItContributes": "2026-12-14。波蘭 BestPharma 推出褐藻來源、海藻酸鈉的純素腸溶包衣 Perica VG，以及八個月架上測試這句。沒有寫公克或專利號。"
+    },
+    {
+      "title": "Perica VG",
+      "url": "https://bestpharma.pl/en/products/people/prod/perica-vg-en",
+      "publisher": "Bestpharma",
+      "channel": "supplier_site",
+      "accessed": "2026-12-16",
+      "whatItContributes": "E 401、胃酸中轉成海藻酸、腸道釋放、不含蟲膠與二氧化鈦、華沙地址。同頁把 Perica MA 寫成藥品用的另一支。"
+    },
+    {
+      "title": "食品添加物許可資料集",
+      "url": "https://data.fda.gov.tw/data/opendata/export/3/csv",
+      "publisher": "食藥署開放資料",
+      "channel": "other",
+      "accessed": "2026-12-16",
+      "whatItContributes": "登盛、久醇、信意等海藻酸鈉輸入許可。列上沒有 Perica 或 Bestpharma。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-16",
+    "notes": "從 NutraIngredients 2026-12-14 的包衣新聞進入，再對到 bestpharma.pl 的 Perica VG 頁。開放資料裡的海藻酸鈉許可沒有這個商品名。Perica MA 不是這張卡。"
+  }
+}

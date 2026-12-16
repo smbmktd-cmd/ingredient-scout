@@ -7,6 +7,746 @@ window.INGREDIENT_CATALOG = {
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-17",
+      "example": false,
+      "notes": "正式五筆。主管道：HTB Activ 為新聞；Sabroxy、ginsEnerG、MaquiBright 為展覽；Oxystorm 為產業報導。未收未確認安全性項目：纈草（id 16033，Sleeproot）、槐樹的花與果實（id 16519，Quercefit）、泰國黑薑（id 16194，KPFORCE）、納豆激酶（id 16424，NSK-SD120）、印度小檗（id 16080，Novaberin）、總序天冬（id 16069，Fenavari）、菸醯胺單核苷酸（id 16552，Uthever）、四甲基尿酸（id 16561，TeaCrine）。芸香苷純化物（id 16034）不是苦蕎芽粉。人參的果實、莖、籽（id 16250）不是根。漢馨頁是 Oxystorm，不是甜菜。綠茵的智利酒果萃取沒有寫 MaquiBright。本土黃金蕎麥不是 HTB Activ。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 2026-12-10 的 Brain+ 拿鐵新聞進入，再對到公司研究頁與 medRxiv。平台列的是苦蕎種子。芸香苷純化物不是這張卡。本土黃金蕎麥也不是。",
+            "scoutDate": "2026-12-17"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Big Bold Health 研究頁：每日 18 g、12 週、662 人的隨機雙盲對照，並寫 90% 的人在認知、睡眠、情緒與疲勞有自評改變，認知能力有意義改善的比例比安慰劑高 31%。同頁註記主要分析是 Radicle Science 2026 的 PROMIS。這些是公司頁的句子。",
+              "medRxiv 預印本（2026-11-04）：主要終點 PROMIS Cognitive Function 的變化速度兩組沒有差別（p = .59）。Cognitive Abilities 名義上較快（p = .046），Bonferroni 校正後不算。有期末資料的 296 人裡，有意義改善的比例是 68.7% 對 52.5%（p = .003）。疲勞、睡眠相關障礙與憂鬱症狀兩組沒有差別。預印本不是期刊定稿。"
+            ],
+            "dosageNote": "18 g 是這一支芽粉的試驗用量，不是平台種子列的法定上限；那一列沒有毫克。公司頁的 90%、69%、63%、66% 沒有全部出現在預印本摘要。預印本寫副作用比例兩組相近。1 茶匙不能換成 18 g。",
+            "suggestedDosage": "預印本與公司研究頁的試驗劑量是每日 18 g 芽粉。BevNET 2026-12-10 的 Brain+ 拿鐵寫每包 9 g，兩包才是試驗的 18 g。Fullscript 成品頁寫每日 1 茶匙，沒有寫公克。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "htb-activ",
+          "images": [
+            {
+              "caption": "Big Bold Health 研究頁的頁面圖，是拿鐵成品的視覺，不是芽粉規格照。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://bigboldhealth.com/cdn/shop/files/Latte_Launch.webp?v=1794443068&width=535"
+            }
+          ],
+          "literature": {
+            "note": "讀的是預印本摘要與試驗品段落。公司頁把自評比例寫得比摘要更滿，兩邊都留下。不把另一篇與 HTB 無關的高多酚飲食 MRI 算進來；公司頁自己註明那篇沒有測 HTB Activ。",
+            "refs": [
+              {
+                "note": "medRxiv 預印本，2026-11-04。NCT07245784。848 人隨機、662 人納入分析。活性品每日 18 g。主要終點沒有差別。安慰劑是米粉加焦糖色。",
+                "title": "Himalayan Tartary Buckwheat Sprout Powder, Perceived Cognitive Abilities, and Objective Processing Speed",
+                "url": "https://doi.org/10.64898/2026.11.03.26367186"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Himalayan Tartary buckwheat sprout powder",
+            "commonZh": "苦蕎麥芽粉（喜馬拉雅韃靼蕎麥）",
+            "scientific": "Fagopyrum tataricum。試驗與官網寫的是發芽後的粉末。平台苦蕎麥列的部位是種子。不是普通蕎麥 Fagopyrum esculentum，也不是芸香苷這個純化物。",
+            "trade": "HTB Activ（Big Bold Health 的商品名。Fullscript 成品頁寫 HTB Sprout Powder (as HTB Activ)。Brain+ 拿鐵是用這支的飲品，不是另一個原料名）"
+          },
+          "patent": {
+            "note": "研究頁沒有印這個號碼。申請案的劑量表這次沒有逐格核對，不把說明書裡的範圍寫成每日公克。",
+            "refs": [
+              {
+                "note": "公開日 2026-06-11。申請人 Big Bold Health。請求項寫韃靼蕎麥在發芽階段處理、再微米化。這是公開申請案，這次沒有核對到核准公告。",
+                "title": "US20260158096A1",
+                "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260158096"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-17",
+              "channel": "news",
+              "publisher": "BevNET CPG Media",
+              "title": "Big Bold Health Introduces Brain+ Functional Latte for Cognitive Performance",
+              "url": "https://www.cpgmedia.com/newswire/2026/12/10/big-bold-health-introduces-brain-functional-latte-for-cognitive-performance",
+              "whatItContributes": "2026-12-10。Brain+ 用 HTB Activ，每包 9 g，兩包對到試驗的 18 g。662 名成人、12 週。沒有寫台灣公司。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "supplier_site",
+              "publisher": "Big Bold Health",
+              "title": "HTB Activ Study",
+              "url": "https://bigboldhealth.com/pages/research-htb-activ",
+              "whatItContributes": "18 g、662 人、公司頁的自評比例，以及芽粉相對普通蕎麥的多酚比較是實驗室分析、不是臨床終點。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "paper",
+              "publisher": "medRxiv",
+              "title": "medRxiv 10.64898/2026.11.03.26367186",
+              "url": "https://doi.org/10.64898/2026.11.03.26367186",
+              "whatItContributes": "主要終點沒有達標、次要終點的名義顯著與校正後結果、18 g 與安慰劑組成。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-17 以 HTB Activ、HTB、Big Bold Health、Himalayan Tartary Buckwheat、苦蕎、苦蕎麥、韃靼蕎麥、黃金蕎麥，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。打開的台灣頁是本土苦蕎食品：台灣黃金蕎麥有限公司寫契作、磨粉與麵食；宏捷食品頁寫苦蕎麥仁與苦蕎麥粉。兩頁都沒有 HTB Activ 或 Big Bold Health。Fullscript 是美國通路的成品頁，不是台灣公司。發布前再以「HTB Activ 台灣」「苦蕎芽 代理」複查，沒有打開到把這一支寫成代理的頁。查核日 2026-12-17。",
+            "supplierCountry": "美國。US20260158096A1 的受讓人地址寫華盛頓州 Bainbridge Island。研究頁這次沒有再印街道。",
+            "supplierName": "Big Bold Health",
+            "taiwanPartyName": "本次查無台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "苦蕎麥（id 17131）在原料是 1 筆，可供直接食用，學名 Fagopyrum tataricum，部位種子，備註空白。HTB Activ 是發芽後磨粉，不是平台那一列未發芽的種子。芸香苷（id 16034）是另一筆，寫未經確認其食用安全性前不得供為食品原料使用；這一支是芽粉，不是那個純化物。添加物沒有苦蕎或 Fagopyrum。",
+            "lookupDate": "2026-12-17",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-17 對原料詳細頁的 curl 沒有拿到 HTTP 標頭。苦蕎麥的部位與芸香苷的未確認句子依查詢助手 data.json，詳細頁 id 17131 與 16034。資料時間 2026-12-16 06:16。列名的是種子，不是 HTB Activ 這個芽粉商品名。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "苦蕎",
+                "matchedName": "苦蕎麥",
+                "note": "id 17131。部位是種子。商品是芽粉。",
+                "restrictionNote": "可供食品使用之原料。次分類草、木本植物類(2)可供直接食用。外文 Tartary buckwheat, green buckwheat。學名 Fagopyrum tataricum。部位種子。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "蕎麥",
+                "matchedName": "蕎麥；苦蕎麥",
+                "note": "普通蕎麥不是這張卡。",
+                "restrictionNote": "蕎麥（id 17130）學名 Fagopyrum esculentum，部位葉、種子。苦蕎麥是上一筆。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Fagopyrum tataricum",
+                "matchedName": "苦蕎麥",
+                "note": "兩個詞都要在索引裡。只有苦蕎麥同時有 Fagopyrum 與 tataricum。",
+                "restrictionNote": "部位種子。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "芸香苷",
+                "matchedName": "芸香苷；芸香素",
+                "note": "id 16034。Rutin 也是這 1 筆。芽粉裡含有芸香苷，不把純化物那一列當成這一支。",
+                "restrictionNote": "未確認安全性尚不得使用之原料。外文 Rutin。備註：未經確認其食用安全性前，不得供為食品原料使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "蕎麥",
+                "matchedName": "",
+                "note": "苦蕎、Fagopyrum、芸香苷、Rutin、HTB 在添加物也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "苦蕎",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-16 06:16 的更新歷程沒有苦蕎、蕎麥、芸香苷或 Fagopyrum。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-16 06:03。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 的 Sabinsa 展品頁進入，再對到 sabinsa.com 與 Frontiers。綠茵與和聚頁上的其他 Sabinsa 商品不是這張卡。樹皮在原料查詢是 0 筆。",
+            "scoutDate": "2026-12-17"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Sabinsa 產品頁：樹皮萃取，至少 10% oroxylin A、15% baicalein、6% chrysin，並寫記憶、專注與神經功能。這些是供應商頁的句子。",
+              "Frontiers in Aging Neuroscience（2021）：82 名自評有認知抱怨的較年長成人，每日兩次、每次 500 mg，12 週，對照安慰劑。情節記憶等電腦作業有組間差異；MoCA 總分與部分自評問卷沒有。論文寫甲醇萃取樹皮。"
+            ],
+            "dosageNote": "250 mg 兩次是供應商建議，約每日 500 mg。論文是每日 1 g。平台沒有這一列，沒有法定毫克可對。論文對象是自評認知抱怨的成人，不是疾病治療許可。",
+            "suggestedDosage": "產品頁與 FAQ 寫每日兩次、每次 250 mg。Frontiers 論文用的是每日兩次、每次 500 mg。兩處都留下。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "sabroxy",
+          "images": [
+            {
+              "caption": "Sabinsa 官網 Sabroxy 產品頁的橫幅圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://sabinsa.com/wp-content/uploads/2025/09/sabroxy-banner-02.webp"
+            }
+          ],
+          "literature": {
+            "note": "讀的是摘要與介入段。副作用寫輕微消化不適與頭痛的傾向較高。不把傳統阿育吠陀用途寫成這次試驗的終點。",
+            "refs": [
+              {
+                "note": "Frontiers in Aging Neuroscience，2021。隨機雙盲安慰劑對照、12 週。Sabroxy 500 mg，一日兩次。標準化寫成 10% oroxylin A、6% chrysin、15% baicalein。82 人接受分配。",
+                "title": "Effects of an Oroxylum indicum Extract (Sabroxy) on Cognitive Function",
+                "url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2021.728360/full"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Indian trumpet tree bark extract",
+            "commonZh": "木蝴蝶樹皮萃取（印度號角樹）",
+            "scientific": "Oroxylum indicum。官網、SupplySide 展品頁與 Frontiers 論文都寫乾燥樹皮的萃取。不是種子。平台這次沒有木蝴蝶或這個學名。",
+            "trade": "Sabroxy（Sabinsa 的商品名。產品代碼 1851。2019 年試驗裡的別名沒有另取）"
+          },
+          "patent": {
+            "note": "Sabinsa Asia 的表另把 US7855200、EP1986670 等列在 Sabroxy 底下。2018 年新聞稿寫那兩件是向 IICT 取得的行銷權，請求項分別是胃潰瘍與 α-葡萄糖苷酶，不是認知。這次沒有把那些用途寫成這一支的功效專利。號碼清單沒有逐件打開。",
+            "refs": [
+              {
+                "note": "受讓人 Sami-Sabinsa Group Limited。請求項寫從 Oroxylum indicum 樹皮萃取，組成範圍含 10–15% oroxylin A、10–25% baicalein、2–10% chrysin。核准日頁上寫 2024-12-25。產品頁的最低規格落在這個範圍裡，頁上沒有印這個號碼。",
+                "title": "EP3538089B1",
+                "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP3538089NWB1/document.html"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-17",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global 2026 展品頁",
+              "title": "Sabroxy",
+              "url": "https://attendees.supplysideshow.com/event/supplyside-global-2026-1/product/UHJvZHVjdF8xNTU4MDY3",
+              "whatItContributes": "Sabinsa 展出 Sabroxy。樹皮、至少 15% baicalein、10% oroxylin A、6% chrysin，並寫沒有另外添加刺激物。展會是 2026-10-28 至 10-30，攤位頁寫 4654。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "supplier_site",
+              "publisher": "Sabinsa",
+              "title": "Sabroxy",
+              "url": "https://sabinsa.com/brand/sabroxy",
+              "whatItContributes": "代碼 1851、野生採集、建議 250 mg 一日兩次、紐澤西地址、有專利但該頁沒有號碼。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "paper",
+              "publisher": "Frontiers in Aging Neuroscience",
+              "title": "Frontiers 10.3389/fnagi.2021.728360",
+              "url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2021.728360/full",
+              "whatItContributes": "人體試驗的劑量、週數、標準化與沒有達標的量表。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-17 以 Sabroxy、Oroxylum indicum、Indian trumpet tree、木蝴蝶、印度號角樹、破骨紙、千張紙，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 sabroxy.com 的聯絡頁。該頁的國家名單有美國、印度、澳洲、巴西、加拿大、中國、德國、日本、韓國、波蘭、南非、越南，沒有台灣。綠茵生技代理頁寫了 Sabinsa 的 BioPerine 與薑黃，沒有寫 Sabroxy。和聚在 2026 亞洲生技展的 Sabinsa 系列頁點名 C3、GarCitrin、Saberry、DigeZyme、BioPerine，也沒有 Sabroxy。同公司的其他商品不是這一支的代理。發布前再以「Sabroxy 台灣 代理」複查，沒有打開到把這一支寫成代理的頁。查核日 2026-12-17。",
+            "supplierCountry": "產品頁地址是美國紐澤西 East Windsor，20 Lake Drive。Sabinsa Asia 總部另寫印度班加羅爾 Sami-Sabinsa Group。兩處都留下。",
+            "supplierName": "Sabinsa Corporation",
+            "taiwanPartyName": "本次查無台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "木蝴蝶、千張紙、破骨紙、Oroxylum、印度號角樹、Sabroxy 在原料都是 0 筆。添加物用同樣的詞也是 0 筆。沒有看到「未確認安全性」那一句，所以不是未確認分類，是這次沒查到。樹皮萃取不能用別的植物列來補。",
+            "lookupDate": "2026-12-17",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-17 對原料平臺頁的 curl 沒有拿到 HTTP 標頭。0 筆是查詢助手 data.json 的索引結果，資料時間 2026-12-16 06:16。沒有列名可以核對部位。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "木蝴蝶",
+                "matchedName": "",
+                "note": "千張紙、破骨紙、Oroxylum、印度號角、號角樹、Sabroxy 也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Oroxylum indicum",
+                "matchedName": "",
+                "note": "學名兩個詞都沒有落在原料索引。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "木蝴蝶",
+                "matchedName": "",
+                "note": "Oroxylum、Sabroxy、黃芩素在添加物是 0 筆。黃芩素這個詞沒有拿來當成已經列名。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "木蝴蝶",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-16 06:16 的更新歷程沒有木蝴蝶、Oroxylum 或 Sabroxy。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-16 06:03。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Fi Europe 2026 的 CJ BIO 新聞稿進入營養區的黑參，再對到 cjbio.net 的 ginsEnerG 頁。人參果實、莖、籽是未確認，產品頁沒有寫部位。益生菌出口台灣不是這個原料。",
+            "scoutDate": "2026-12-17"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "CJ BIO 產品頁：重複蒸與乾燥後的韓國黑參，人參皂苷 Rg3、Rk1、Rg5 合計至少 7 mg/g，並寫能量、平衡與日常使用。頁上寫有藥物動力學比較，說吸收高於紅參，沒有給人數或期刊。",
+              "首爾經濟日報 2026-11-29：公司說法是九蒸九曝的黑參原料品牌，供美國、歐洲與泰國的食品與保健品廠。英文稿註明譯自韓文，引句未必是原話。沒有寫毫克以外的功效數據。"
+            ],
+            "dosageNote": "200 mg 是產品頁的一日份，不是試驗論文的劑量，這次也沒有打開到那篇藥物動力學原文。若對到的是人參根，平台寫不得單一原料使用；部位還沒對上之前，這句不能當成這一支已經符合。",
+            "suggestedDosage": "產品頁的 Serving Size 寫 200 mg/day。新聞稿與 Fi Europe 新聞稿都沒有另外的公克。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "ginsenerg",
+          "images": [],
+          "literature": {
+            "note": "產品頁寫臨床藥物動力學，沒有寫期刊、人數或對照。這次沒有打開到以 ginsEnerG 或這個規格為材料的論文。不把一般人參文獻算成這一支。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "black ginseng extract (steamed and dried ginseng)",
+            "commonZh": "黑參萃取（高麗參，九蒸九曝製程）",
+            "scientific": "產品頁寫 Panax ginseng C.A. Mey，沒有寫部位。首爾經濟日報英文稿引公司的話，說是人參九蒸九曝。平台人參根是另一列，果實、莖、籽是未確認的另一列。不是西洋參，也不是三七。",
+            "trade": "WellNrich ginsEnerG（CJ CheilJedang／CJ BIO 的商品名。頁上寫 WellNrich HERBAL ginsEnerG。韓方成品 Hanppuri 不是這張原料卡）"
+          },
+          "patent": {
+            "note": "產品頁與 2026-11-18 的 Fi Europe 新聞稿都沒有專利號。首爾經濟日報寫的是歐盟與美國的商標申請，不是專利。查不到不寫成沒有。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-17",
+              "channel": "exhibition",
+              "publisher": "PR Newswire",
+              "title": "CJ BIO to Showcase Next-Generation Taste & Nutrition Innovations at Fi Europe 2026",
+              "url": "https://www.prnewswire.com/news-releases/cj-bio-to-showcase-next-generation-taste--nutrition-innovations-at-fi-europe-2026-unveiling-tastenrich-harmony-koku-302938726.html",
+              "whatItContributes": "2026-11-18。Fi Europe 2026 法蘭克福，11 月 17–19 日，攤位 42G4。營養區首次展出黑參機能原料。稿上沒有寫商品名 ginsEnerG、劑量或部位。TasteNrich Harmony KOKU 是同一攤的調味料，不是這張卡。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "supplier_site",
+              "publisher": "CJ BIO",
+              "title": "WellNrich HERBAL Black Ginseng",
+              "url": "https://cjbio.net/wellnrich-herbal-black-ginseng",
+              "whatItContributes": "學名、Rg3＋Rk1＋Rg5 至少 7 mg/g、200 mg/日、首爾地址、NDIN 完成這句。沒有寫部位。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "news",
+              "publisher": "Seoul Economic Daily",
+              "title": "Korean Food and Beauty Firms Push Into Global Wellness Market",
+              "url": "https://en.sedaily.com/business/2026/11/29/korean-food-and-beauty-firms-push-into-global-wellness",
+              "whatItContributes": "2026-11-29。九蒸九曝、供貨美國歐洲泰國，以及出口台灣的是益生菌不是這一支。英文為 AI 翻譯。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-17 以 ginsEnerG、WellNrich、black ginseng、黑參、九蒸九曝、CJ BIO、希杰，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 cjbio.net 的產品頁。該頁沒有台灣公司。首爾經濟日報 2026-11-29 的英文稿寫目前供貨給美國、歐洲與泰國的食品與保健品廠；同一篇寫 7 月出口到台灣的是益生菌菌株，不是 ginsEnerG。稿末註明英文為韓文 AI 翻譯。米喬科技頁上的高研品人蔘是另一家韓國公司的成品，沒有 ginsEnerG。發布前再查，高麗紅蔘食品的 HongsamNara、韓森的高麗人蔘成品、許氏花旗參、長光的仙蔘精，都是別的人參成品或別的種，頁上沒有 ginsEnerG。查核日 2026-12-17。",
+            "supplierCountry": "韓國。產品頁地址寫首爾 CJ CheilJedang Center，330 Dongho-ro, Jung-gu。",
+            "supplierName": "CJ CheilJedang（CJ BIO）",
+            "taiwanPartyName": "本次查無台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "人參這個詞在原料是 7 筆。根（id 16974）可供直接食用，學名 Panax ginseng C.A. Meyer，部位根，備註不得單一原料使用。果實、莖、籽（id 16250）是未確認，不得當食品原料。花與葉（id 16761）是另一筆。產品頁只寫學名，沒有寫根或果實，所以不把根那一列直接套成這個黑參商品。添加物沒有人參。",
+            "lookupDate": "2026-12-17",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-17 對原料詳細頁的 curl 沒有拿到 HTTP 標頭。根與果實、莖、籽的句子依查詢助手 data.json，id 16974 與 16250。資料時間 2026-12-16 06:16。商品頁沒有寫部位，不能把「不得單一原料使用」直接換成這個黑參的許可。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "人參",
+                "matchedName": "人參花；人參葉；刺五加；人參；香瓜茄；刺人參；人參（果實、莖、籽）",
+                "note": "7 筆裡只有果實、莖、籽與刺人參、刺五加的莖是未確認。香瓜茄的中文別名含人參果，學名是 Solanum muricatum，不是高麗參。刺五加也不是這一支。",
+                "restrictionNote": "根那一筆（id 16974）備註：不得單一原料使用。果實、莖、籽（id 16250）備註：未經確認其食用安全性前，不得供為食品原料使用。",
+                "resultCount": 7,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "黑參",
+                "matchedName": "",
+                "note": "ginsEnerG、WellNrich、高麗參、紅參也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Panax ginseng",
+                "matchedName": "人參花葉；三七花葉；刺五加；人參；西洋參；人參果實莖籽；刺五加莖",
+                "note": "三七與西洋參不是這張卡。未確認的是人參果實、莖、籽，以及刺五加的莖。",
+                "restrictionNote": "助手把關鍵字拆成 panax 與 ginseng。notoginseng 因為含有 ginseng 這個字串也會進來。",
+                "resultCount": 7,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "人參",
+                "matchedName": "",
+                "note": "ginseng、黑參在添加物也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "人參",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-16 06:16 的更新歷程沒有人參、黑參或 ginseng。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-16 06:03。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Nutraceutical Business Review 2026-12-16 的配方稿進入，再對到 Arjuna 與 PLT。漢馨是台灣產品頁。彩葉莧列的是植株部位。不是已收錄的甜菜根 TruBeet。",
+            "scoutDate": "2026-12-17"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Arjuna 產品頁：莧屬硝酸鹽萃取，寫可支持一氧化氮、運動時的氧氣與疲勞。FAQ 寫硝酸鹽 9%（HPLC）、鉀 8–14%。這些是供應商頁的句子，頁上沒有寫試驗人數。",
+              "Nutraceutical Business Review 2026-12-16：寫紅菠菜來源、天然硝酸鹽 9%、水溶、沒有檢出草酸鹽，以及相對甜菜粉與甜菜汁的倍數。稿上沒有寫每日毫克，也沒有寫期刊名。"
+            ],
+            "dosageNote": "1000 mg 與 500–1000 mg 都留下，不取中間值。PLT 頁寫至少 9% 硝酸鹽（9000 mg/100 g），沒有寫每日公克。鉀含量：原廠 FAQ 是 8–14%，漢馨頁寫 13%。平台直接食用那一列沒有萃取限量。添加物的 0.07 g/kg 是肉品保色劑殘留，不是這一支。",
+            "suggestedDosage": "Arjuna 產品頁寫健康成人建議 1000 mg/日。2023-04 規格單寫 500–1000 mg/日。漢馨頁沒有寫毫克。NBR 稿也沒有。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "oxystorm",
+          "images": [
+            {
+              "caption": "Arjuna 官網 Oxystorm 頁的商品圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://arjunanatural.com/wp-content/uploads/2025/07/Oxy-350x350-1.jpg"
+            }
+          ],
+          "literature": {
+            "note": "NBR 寫有多篇臨床、登在高影響因子期刊，沒有寫篇名。Arjuna 頁寫 clinically studied，要另外索取。這次沒有打開到以 Oxystorm 為材料的論文，不把甜菜硝酸鹽試驗算進來。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "red spinach (Amaranthus) nitrate extract",
+            "commonZh": "彩葉莧萃取（紅莧菜，硝酸鹽）",
+            "scientific": "PLT 產品頁與漢馨產品頁寫 Amaranthus tricolor。Arjuna 2026 年打開的產品頁只寫 Amaranthus，沒有寫到種。不是甜菜 Beta vulgaris。",
+            "trade": "Oxystorm（Arjuna Natural 的商品名。頁上寫 Oxystorm、OXYSTORM。PLT Health 在北美銷售同一商品名）"
+          },
+          "patent": {
+            "note": "Arjuna 產品頁的數字寫 9 international patents，FAQ 寫 patented，都沒有號碼。PLT 頁寫 patent-pending。漢馨寫 9 項專利，也沒有號碼。這次沒有打開到請求項。有專利與申請中兩種說法都留下，不寫成已核准的號。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-17",
+              "channel": "industry_report",
+              "publisher": "Nutraceutical Business Review",
+              "title": "Oxystorm: next-generation nitrate innovation for food & beverage formulators",
+              "url": "https://www.nutraceuticalbusinessreview.com/oxystorm-next-generation-nitrate-innovation-for-food-1",
+              "whatItContributes": "2026-12-16。Arjuna 的紅菠菜硝酸鹽萃取、9% 硝酸鹽、水溶、未檢出草酸鹽。沒有每日毫克或專利號。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "supplier_site",
+              "publisher": "Arjuna Natural",
+              "title": "Oxystorm",
+              "url": "https://arjunanatural.com/oxystorm/",
+              "whatItContributes": "印度自有工廠、建議 1000 mg/日、硝酸鹽 9%（HPLC）、鉀 8–14%。頁上沒有寫到種。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "supplier_site",
+              "publisher": "PLT Health Solutions",
+              "title": "OXYSTORM Standardized Nitrate",
+              "url": "https://www.plthealth.com/product-catalog/oxystorm",
+              "whatItContributes": "學名 Amaranthus tricolor、至少 9% 硝酸鹽、patent-pending、印度南部契作。沒有台灣公司。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "other",
+              "publisher": "漢馨科技",
+              "title": "OXYSTORM 彩葉莧萃取物",
+              "url": "https://www.hansient.com.tw/product/oxystorm-%e7%b4%85%e8%8e%a7%e8%8f%9c/",
+              "whatItContributes": "台灣頁販售這一支，寫原廠 Arjuna、Amaranthus tricolor、9% 硝酸鹽與 13% 鉀。沒有寫總代理。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-17 以 Oxystorm、OXYSTORM、Arjuna、紅莧菜、彩葉莧、Amaranthus tricolor、red spinach，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 hansient.com.tw 的產品頁與首頁。產品頁沒有「總代理」或「獨家」。首頁有一句「漢馨代理世界頂尖保健原料」，是公司自述的總稱，不是這支的原廠證實。PLT 頁沒有台灣公司。發布前再以「Oxystorm 總代理 台灣」複查，沒有打開到原廠把漢馨寫成獨家代理的頁。查核日 2026-12-17。",
+            "supplierCountry": "印度。產品頁 FAQ 寫在印度自有工廠製造。2023-04 規格單地址寫 Kerala，Alwaye，Bank Road。PLT 是頁上寫的北美合作方，不是製造廠。",
+            "supplierName": "Arjuna Natural Pvt. Ltd.",
+            "taiwanPartyName": "漢馨科技有限公司（產品頁販售 OXYSTORM，寫原廠 Arjuna Natural。未見原廠經銷名單）"
+          },
+          "tfda": {
+            "evidenceNotes": "雁來紅；彩葉莧（id 16859）在原料是 1 筆，可供直接食用，學名 Amaranthus tricolor L.，部位莖、葉、花、種子，備註空白。Oxystorm 是標準化約 9% 硝酸鹽的萃取，不是那一列的整株直接食用。添加物搜「硝酸」有 7 筆，是肉品保色用的硝酸鹽、亞硝酸鹽，以及維生素 B1 與硝酸鉻，不是這個萃取。甜菜根是另一個學名。",
+            "lookupDate": "2026-12-17",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-17 對原料詳細頁的 curl 沒有拿到 HTTP 標頭。彩葉莧的部位依查詢助手 data.json，id 16859。資料時間 2026-12-16 06:16。列名的是植株部位，不是 9% 硝酸鹽萃取，也不是 Oxystorm 這個商品名。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "彩葉莧",
+                "matchedName": "雁來紅；彩葉莧",
+                "note": "id 16859。雁來紅也是這 1 筆。沒有寫硝酸鹽百分比。",
+                "restrictionNote": "可供食品使用之原料。次分類草、木本植物類(2)可供直接食用。學名 Amaranthus tricolor L.。部位莖、葉、花、種子。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Amaranthus",
+                "matchedName": "莧菜；剌莧；雁來紅；野莧菜；尾穗莧；千穗谷；西榖莧",
+                "note": "紅菠菜、Oxystorm 是 0 筆。tricolor 只落在雁來紅這一筆。",
+                "restrictionNote": "都是可供直接食用或種子。沒有未確認那一句。",
+                "resultCount": 7,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "硝酸",
+                "matchedName": "亞硝酸鉀；亞硝酸鈉；硝酸鉀；硝酸鈉；硝酸硫胺明；硝酸二硫胺；硝酸鉻",
+                "note": "這些鹽不是彩葉莧萃取。Oxystorm、莧、Amaranthus 在添加物是 0 筆。0.07 g/kg 不能換成這一支的每日毫克。",
+                "restrictionNote": "硝酸鉀、硝酸鈉是保色劑。肉製品及魚肉製品以 NO2 殘留量計 0.07 g/kg 以下。生鮮肉類、生鮮魚肉類及生鮮魚卵不得使用。",
+                "resultCount": 7,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "莧",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-16 06:16 的更新歷程沒有莧、Amaranthus 或硝酸鹽萃取。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-16 06:03。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 的 CK Ingredients 展品頁進入，再對到 MNL 與 2019 年論文。大自然頁把 Delphinol 寫在一起。綠茵的智利酒果萃取沒有這個商品名。果實列名沒有萃取限量。",
+            "scoutDate": "2026-12-17"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "MNL 產品頁：野生馬基莓萃取，飛燕草素至少 25%、總花青素至少 35%，並寫每日 60 mg、4 週後淚液比安慰劑多 25%。這是供應商頁的百分比。",
+              "Journal of Traditional and Complementary Medicine（Yamashita 等，2019）：74 名每日螢幕至少 4 小時、自覺眼乾與眼疲勞的成人，MaquiBright 60 mg 或安慰劑，4 週。用螢幕負荷前，兩眼平均淚液從 7.2 ± 1.2 mm 到 13.6 ± 8.4 mm，增加 6.4 ± 8.1 mm，對照安慰劑 p = 0.005。沒有不良事件報告。"
+            ],
+            "dosageNote": "60 mg 是這篇試驗的一日量。膠囊實際組成寫 60 mg MaquiBright 加 120 mg 糊精；其中總花青素 21 mg、總飛燕草素 15 mg、delphinidin-3,5-O-diglucoside 4 mg。供應商頁的「多 25%」和論文的毫米數不是同一種算法，都留下。膠囊由 Oryza Oil & Fat Chemical 提供，那是試驗用膠囊的供應，不是這次查到的台灣代理。",
+            "suggestedDosage": "論文與 MNL 頁的試驗劑量都是每日 60 mg、一顆。MNL 另寫 30 mg 的前驅試驗沒有同樣的淚液變化。平台果實列沒有毫克。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "maquibright",
+          "images": [
+            {
+              "caption": "MNL 官網 MaquiBright 頁的頁面圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.mnl-group.com/hubfs/dry-eye.webp"
+            }
+          ],
+          "literature": {
+            "note": "淚液增加是螢幕負荷前的 Schirmer。負荷後只有部分眼睛仍顯著。不把 MNL 頁的 25% 覆蓋掉論文的毫米數。",
+            "refs": [
+              {
+                "note": "J Tradit Complement Med. 2019；PMID 31193920。隨機雙盲安慰劑對照、4 週、74 人、60 mg/日。亦寫別名 BrightSight。讀的是摘要與膠囊製備段。",
+                "title": "Effects of MaquiBright on improving eye dryness and fatigue in humans",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/31193920/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "maqui berry extract",
+            "commonZh": "智利酒果萃取（馬基莓）",
+            "scientific": "Aristotelia chilensis。MNL 寫野生馬基莓果實。論文的膠囊寫 maqui berry extract。平台智利酒果的部位是果實。",
+            "trade": "MaquiBright（MNL Group 的商品名。2019 年論文亦寫 BrightSight。大自然頁把 Delphinol 寫在同一標題，MNL 另有 Delphinol 頁，不把兩個商標加成同一張規格單）"
+          },
+          "patent": {
+            "note": "SupplySide 展品頁只寫 patented formulation，沒有號碼。大自然頁只寫「專利」，沒有號碼。",
+            "refs": [
+              {
+                "note": "號碼印在 MNL 的 MaquiBright 頁，頁上寫 Dry Eye Treatment Composition。這次沒有打開專利全文，不轉述請求項。",
+                "title": "WO 2014/098092",
+                "url": "https://www.mnl-group.com/en/maquibright"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-17",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global 2026 展品頁",
+              "title": "MaquiBright - Healthy Eye Function",
+              "url": "https://attendees.supplysideshow.com/event/supplyside-global-2026-1/product/UHJvZHVjdF8xNTI1NDM4",
+              "whatItContributes": "CK Ingredients 攤位 3773 展出 MaquiBright。頁上寫標準化馬基莓萃取、專利配方、淚液，以及皮膚與血糖。沒有寫 60 mg 或台灣公司。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "supplier_site",
+              "publisher": "MNL Group",
+              "title": "MaquiBright",
+              "url": "https://www.mnl-group.com/en/maquibright",
+              "whatItContributes": "智利地址、飛燕草素至少 25%、總花青素至少 35%、60 mg、WO 2014/098092。25% 這句是頁上的算法。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "paper",
+              "publisher": "PubMed",
+              "title": "PubMed 31193920",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31193920/",
+              "whatItContributes": "4 週、60 mg、74 人、Schirmer 的毫米與 p 值，以及膠囊由 Oryza 提供。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "other",
+              "publisher": "大自然生技素材",
+              "title": "MaquiBright／Delphinol 智利酒果",
+              "url": "https://www.healthmate.com.tw/zh_TW/shop/maquiberry-extract-30",
+              "whatItContributes": "台灣產品頁同時寫兩個商品名，漿果智利、加工德國。沒有寫總代理，也沒有寫 60 mg。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-17 以 MaquiBright、Delphinol、BrightSight、maqui、智利酒果、馬基莓、Aristotelia，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 healthmate.com.tw 的產品頁與品牌分類。產品頁沒有寫總代理。MNL 的 find-products 這次沒有把大自然列成夥伴名單裡的一頁。綠茵代理頁有「智利酒果萃取」，沒有寫 MaquiBright 或 Delphinol。世恆生技頁是馬基莓萃取物（含花青素），也沒有這兩個商品名。同果實的一般萃取不是這個商標的代理。發布前再以「MaquiBright 總代理 台灣」複查，沒有打開到原廠證實的頁。查核日 2026-12-17。",
+            "supplierCountry": "智利。官網地址寫聖地牙哥 Huechuraba，Avenida del Valle 576。大自然頁寫漿果來自智利、在德國 GMP 工廠加工。兩處製造地用詞不同，都留下。",
+            "supplierName": "MNL Group（Maqui New Life）",
+            "taiwanPartyName": "大自然生技素材有限公司（產品頁販售 MaquiBright／Delphinol。未見原廠經銷名單或總代理字樣）"
+          },
+          "tfda": {
+            "evidenceNotes": "智利酒果（id 17048）在原料是 1 筆，可供直接食用，外文 Maqui berry，學名 Aristotelia chilensis，部位果實，備註空白。Maqui、Aristotelia 也是這一筆。商品是標準化果實萃取，不是整顆果。添加物沒有智利酒果或 maqui。沒有未確認那一句。",
+            "lookupDate": "2026-12-17",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-17 對原料詳細頁的 curl 沒有拿到 HTTP 標頭。果實與空白備註依查詢助手 data.json，id 17048。資料時間 2026-12-16 06:16。列名的是果實，不是 MaquiBright 這個商品名，也沒有萃取限量。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "智利酒果",
+                "matchedName": "智利酒果",
+                "note": "id 17048。沒有寫萃取倍率或每日毫克。",
+                "restrictionNote": "可供食品使用之原料。次分類草、木本植物類(2)可供直接食用。外文 Maqui berry。學名 Aristotelia chilensis。部位果實。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Aristotelia chilensis",
+                "matchedName": "智利酒果",
+                "note": "maqui 也是這 1 筆。MaquiBright、Delphinol 是 0 筆。",
+                "restrictionNote": "部位果實。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "智利酒果",
+                "matchedName": "",
+                "note": "maqui、Aristotelia、飛燕草素在添加物是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "智利酒果",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-16 06:16 的更新歷程沒有智利酒果、maqui 或 Aristotelia。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-16 06:03。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-17 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-16",
       "example": false,
       "notes": "正式五筆。主管道：Perica VG 為新聞；GlucoHelp 為展覽；FLAVEX 奧勒岡、ACTIValoe 蘆薈、TA Foods 亞麻仁油為產業報導。未收未確認安全性項目：納豆激酶（id 16424，NSK-SD120）、嗜粘蛋白阿克曼菌（id 16441）、總序天冬（id 16069；SRI-81、aspurūs，以及 Fenavari 的 shatavari）、心葉青牛膽（id 16363，AuraFen）、臘腸樹（id 16685，CaFi）、常春藤（id 16170）、黑升麻（id 16150）、裸藻（id 16426）、麥角硫因純化物（id 17744）。蘆薈苦素（id 16420）不是去皮葉肉。漢和的 1% 與 2% 不是 GlucoHelp。登盛等輸入的是海藻酸鈉，不是 Perica。",
@@ -47766,6 +48506,138 @@ window.INGREDIENT_CATALOG = {
     {
       "discovery": {
         "channel": "exhibition",
+        "notes": "從 Fi Europe 2026 的 CJ BIO 新聞稿進入營養區的黑參，再對到 cjbio.net 的 ginsEnerG 頁。人參果實、莖、籽是未確認，產品頁沒有寫部位。益生菌出口台灣不是這個原料。",
+        "scoutDate": "2026-12-17"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "CJ BIO 產品頁：重複蒸與乾燥後的韓國黑參，人參皂苷 Rg3、Rk1、Rg5 合計至少 7 mg/g，並寫能量、平衡與日常使用。頁上寫有藥物動力學比較，說吸收高於紅參，沒有給人數或期刊。",
+          "首爾經濟日報 2026-11-29：公司說法是九蒸九曝的黑參原料品牌，供美國、歐洲與泰國的食品與保健品廠。英文稿註明譯自韓文，引句未必是原話。沒有寫毫克以外的功效數據。"
+        ],
+        "dosageNote": "200 mg 是產品頁的一日份，不是試驗論文的劑量，這次也沒有打開到那篇藥物動力學原文。若對到的是人參根，平台寫不得單一原料使用；部位還沒對上之前，這句不能當成這一支已經符合。",
+        "suggestedDosage": "產品頁的 Serving Size 寫 200 mg/day。新聞稿與 Fi Europe 新聞稿都沒有另外的公克。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "ginsenerg",
+      "images": [],
+      "literature": {
+        "note": "產品頁寫臨床藥物動力學，沒有寫期刊、人數或對照。這次沒有打開到以 ginsEnerG 或這個規格為材料的論文。不把一般人參文獻算成這一支。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "black ginseng extract (steamed and dried ginseng)",
+        "commonZh": "黑參萃取（高麗參，九蒸九曝製程）",
+        "scientific": "產品頁寫 Panax ginseng C.A. Mey，沒有寫部位。首爾經濟日報英文稿引公司的話，說是人參九蒸九曝。平台人參根是另一列，果實、莖、籽是未確認的另一列。不是西洋參，也不是三七。",
+        "trade": "WellNrich ginsEnerG（CJ CheilJedang／CJ BIO 的商品名。頁上寫 WellNrich HERBAL ginsEnerG。韓方成品 Hanppuri 不是這張原料卡）"
+      },
+      "patent": {
+        "note": "產品頁與 2026-11-18 的 Fi Europe 新聞稿都沒有專利號。首爾經濟日報寫的是歐盟與美國的商標申請，不是專利。查不到不寫成沒有。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-17",
+          "channel": "exhibition",
+          "publisher": "PR Newswire",
+          "title": "CJ BIO to Showcase Next-Generation Taste & Nutrition Innovations at Fi Europe 2026",
+          "url": "https://www.prnewswire.com/news-releases/cj-bio-to-showcase-next-generation-taste--nutrition-innovations-at-fi-europe-2026-unveiling-tastenrich-harmony-koku-302938726.html",
+          "whatItContributes": "2026-11-18。Fi Europe 2026 法蘭克福，11 月 17–19 日，攤位 42G4。營養區首次展出黑參機能原料。稿上沒有寫商品名 ginsEnerG、劑量或部位。TasteNrich Harmony KOKU 是同一攤的調味料，不是這張卡。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "supplier_site",
+          "publisher": "CJ BIO",
+          "title": "WellNrich HERBAL Black Ginseng",
+          "url": "https://cjbio.net/wellnrich-herbal-black-ginseng",
+          "whatItContributes": "學名、Rg3＋Rk1＋Rg5 至少 7 mg/g、200 mg/日、首爾地址、NDIN 完成這句。沒有寫部位。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "news",
+          "publisher": "Seoul Economic Daily",
+          "title": "Korean Food and Beauty Firms Push Into Global Wellness Market",
+          "url": "https://en.sedaily.com/business/2026/11/29/korean-food-and-beauty-firms-push-into-global-wellness",
+          "whatItContributes": "2026-11-29。九蒸九曝、供貨美國歐洲泰國，以及出口台灣的是益生菌不是這一支。英文為 AI 翻譯。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-17 以 ginsEnerG、WellNrich、black ginseng、黑參、九蒸九曝、CJ BIO、希杰，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 cjbio.net 的產品頁。該頁沒有台灣公司。首爾經濟日報 2026-11-29 的英文稿寫目前供貨給美國、歐洲與泰國的食品與保健品廠；同一篇寫 7 月出口到台灣的是益生菌菌株，不是 ginsEnerG。稿末註明英文為韓文 AI 翻譯。米喬科技頁上的高研品人蔘是另一家韓國公司的成品，沒有 ginsEnerG。發布前再查，高麗紅蔘食品的 HongsamNara、韓森的高麗人蔘成品、許氏花旗參、長光的仙蔘精，都是別的人參成品或別的種，頁上沒有 ginsEnerG。查核日 2026-12-17。",
+        "supplierCountry": "韓國。產品頁地址寫首爾 CJ CheilJedang Center，330 Dongho-ro, Jung-gu。",
+        "supplierName": "CJ CheilJedang（CJ BIO）",
+        "taiwanPartyName": "本次查無台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "人參這個詞在原料是 7 筆。根（id 16974）可供直接食用，學名 Panax ginseng C.A. Meyer，部位根，備註不得單一原料使用。果實、莖、籽（id 16250）是未確認，不得當食品原料。花與葉（id 16761）是另一筆。產品頁只寫學名，沒有寫根或果實，所以不把根那一列直接套成這個黑參商品。添加物沒有人參。",
+        "lookupDate": "2026-12-17",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-17 對原料詳細頁的 curl 沒有拿到 HTTP 標頭。根與果實、莖、籽的句子依查詢助手 data.json，id 16974 與 16250。資料時間 2026-12-16 06:16。商品頁沒有寫部位，不能把「不得單一原料使用」直接換成這個黑參的許可。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "人參",
+            "matchedName": "人參花；人參葉；刺五加；人參；香瓜茄；刺人參；人參（果實、莖、籽）",
+            "note": "7 筆裡只有果實、莖、籽與刺人參、刺五加的莖是未確認。香瓜茄的中文別名含人參果，學名是 Solanum muricatum，不是高麗參。刺五加也不是這一支。",
+            "restrictionNote": "根那一筆（id 16974）備註：不得單一原料使用。果實、莖、籽（id 16250）備註：未經確認其食用安全性前，不得供為食品原料使用。",
+            "resultCount": 7,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "黑參",
+            "matchedName": "",
+            "note": "ginsEnerG、WellNrich、高麗參、紅參也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Panax ginseng",
+            "matchedName": "人參花葉；三七花葉；刺五加；人參；西洋參；人參果實莖籽；刺五加莖",
+            "note": "三七與西洋參不是這張卡。未確認的是人參果實、莖、籽，以及刺五加的莖。",
+            "restrictionNote": "助手把關鍵字拆成 panax 與 ginseng。notoginseng 因為含有 ginseng 這個字串也會進來。",
+            "resultCount": 7,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "人參",
+            "matchedName": "",
+            "note": "ginseng、黑參在添加物也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "人參",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-16 06:16 的更新歷程沒有人參、黑參或 ginseng。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-16 06:03。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
         "notes": "從 NutraIngredients 的 Fi Europe 2026 預告進入 Givaudan 活動頁與保健營養的瓜拿納頁。RitualEssenz 是保養品線。恒宜寫西班牙，聖馥欣寫法商與 22%，都沒有寫 Givaudan。",
         "scoutDate": "2026-12-13"
       },
@@ -50237,6 +51109,169 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 2026-12-10 的 Brain+ 拿鐵新聞進入，再對到公司研究頁與 medRxiv。平台列的是苦蕎種子。芸香苷純化物不是這張卡。本土黃金蕎麥也不是。",
+        "scoutDate": "2026-12-17"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Big Bold Health 研究頁：每日 18 g、12 週、662 人的隨機雙盲對照，並寫 90% 的人在認知、睡眠、情緒與疲勞有自評改變，認知能力有意義改善的比例比安慰劑高 31%。同頁註記主要分析是 Radicle Science 2026 的 PROMIS。這些是公司頁的句子。",
+          "medRxiv 預印本（2026-11-04）：主要終點 PROMIS Cognitive Function 的變化速度兩組沒有差別（p = .59）。Cognitive Abilities 名義上較快（p = .046），Bonferroni 校正後不算。有期末資料的 296 人裡，有意義改善的比例是 68.7% 對 52.5%（p = .003）。疲勞、睡眠相關障礙與憂鬱症狀兩組沒有差別。預印本不是期刊定稿。"
+        ],
+        "dosageNote": "18 g 是這一支芽粉的試驗用量，不是平台種子列的法定上限；那一列沒有毫克。公司頁的 90%、69%、63%、66% 沒有全部出現在預印本摘要。預印本寫副作用比例兩組相近。1 茶匙不能換成 18 g。",
+        "suggestedDosage": "預印本與公司研究頁的試驗劑量是每日 18 g 芽粉。BevNET 2026-12-10 的 Brain+ 拿鐵寫每包 9 g，兩包才是試驗的 18 g。Fullscript 成品頁寫每日 1 茶匙，沒有寫公克。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "htb-activ",
+      "images": [
+        {
+          "caption": "Big Bold Health 研究頁的頁面圖，是拿鐵成品的視覺，不是芽粉規格照。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://bigboldhealth.com/cdn/shop/files/Latte_Launch.webp?v=1794443068&width=535"
+        }
+      ],
+      "literature": {
+        "note": "讀的是預印本摘要與試驗品段落。公司頁把自評比例寫得比摘要更滿，兩邊都留下。不把另一篇與 HTB 無關的高多酚飲食 MRI 算進來；公司頁自己註明那篇沒有測 HTB Activ。",
+        "refs": [
+          {
+            "note": "medRxiv 預印本，2026-11-04。NCT07245784。848 人隨機、662 人納入分析。活性品每日 18 g。主要終點沒有差別。安慰劑是米粉加焦糖色。",
+            "title": "Himalayan Tartary Buckwheat Sprout Powder, Perceived Cognitive Abilities, and Objective Processing Speed",
+            "url": "https://doi.org/10.64898/2026.11.03.26367186"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Himalayan Tartary buckwheat sprout powder",
+        "commonZh": "苦蕎麥芽粉（喜馬拉雅韃靼蕎麥）",
+        "scientific": "Fagopyrum tataricum。試驗與官網寫的是發芽後的粉末。平台苦蕎麥列的部位是種子。不是普通蕎麥 Fagopyrum esculentum，也不是芸香苷這個純化物。",
+        "trade": "HTB Activ（Big Bold Health 的商品名。Fullscript 成品頁寫 HTB Sprout Powder (as HTB Activ)。Brain+ 拿鐵是用這支的飲品，不是另一個原料名）"
+      },
+      "patent": {
+        "note": "研究頁沒有印這個號碼。申請案的劑量表這次沒有逐格核對，不把說明書裡的範圍寫成每日公克。",
+        "refs": [
+          {
+            "note": "公開日 2026-06-11。申請人 Big Bold Health。請求項寫韃靼蕎麥在發芽階段處理、再微米化。這是公開申請案，這次沒有核對到核准公告。",
+            "title": "US20260158096A1",
+            "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260158096"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-17",
+          "channel": "news",
+          "publisher": "BevNET CPG Media",
+          "title": "Big Bold Health Introduces Brain+ Functional Latte for Cognitive Performance",
+          "url": "https://www.cpgmedia.com/newswire/2026/12/10/big-bold-health-introduces-brain-functional-latte-for-cognitive-performance",
+          "whatItContributes": "2026-12-10。Brain+ 用 HTB Activ，每包 9 g，兩包對到試驗的 18 g。662 名成人、12 週。沒有寫台灣公司。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "supplier_site",
+          "publisher": "Big Bold Health",
+          "title": "HTB Activ Study",
+          "url": "https://bigboldhealth.com/pages/research-htb-activ",
+          "whatItContributes": "18 g、662 人、公司頁的自評比例，以及芽粉相對普通蕎麥的多酚比較是實驗室分析、不是臨床終點。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "paper",
+          "publisher": "medRxiv",
+          "title": "medRxiv 10.64898/2026.11.03.26367186",
+          "url": "https://doi.org/10.64898/2026.11.03.26367186",
+          "whatItContributes": "主要終點沒有達標、次要終點的名義顯著與校正後結果、18 g 與安慰劑組成。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-17 以 HTB Activ、HTB、Big Bold Health、Himalayan Tartary Buckwheat、苦蕎、苦蕎麥、韃靼蕎麥、黃金蕎麥，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。打開的台灣頁是本土苦蕎食品：台灣黃金蕎麥有限公司寫契作、磨粉與麵食；宏捷食品頁寫苦蕎麥仁與苦蕎麥粉。兩頁都沒有 HTB Activ 或 Big Bold Health。Fullscript 是美國通路的成品頁，不是台灣公司。發布前再以「HTB Activ 台灣」「苦蕎芽 代理」複查，沒有打開到把這一支寫成代理的頁。查核日 2026-12-17。",
+        "supplierCountry": "美國。US20260158096A1 的受讓人地址寫華盛頓州 Bainbridge Island。研究頁這次沒有再印街道。",
+        "supplierName": "Big Bold Health",
+        "taiwanPartyName": "本次查無台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "苦蕎麥（id 17131）在原料是 1 筆，可供直接食用，學名 Fagopyrum tataricum，部位種子，備註空白。HTB Activ 是發芽後磨粉，不是平台那一列未發芽的種子。芸香苷（id 16034）是另一筆，寫未經確認其食用安全性前不得供為食品原料使用；這一支是芽粉，不是那個純化物。添加物沒有苦蕎或 Fagopyrum。",
+        "lookupDate": "2026-12-17",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-17 對原料詳細頁的 curl 沒有拿到 HTTP 標頭。苦蕎麥的部位與芸香苷的未確認句子依查詢助手 data.json，詳細頁 id 17131 與 16034。資料時間 2026-12-16 06:16。列名的是種子，不是 HTB Activ 這個芽粉商品名。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "苦蕎",
+            "matchedName": "苦蕎麥",
+            "note": "id 17131。部位是種子。商品是芽粉。",
+            "restrictionNote": "可供食品使用之原料。次分類草、木本植物類(2)可供直接食用。外文 Tartary buckwheat, green buckwheat。學名 Fagopyrum tataricum。部位種子。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "蕎麥",
+            "matchedName": "蕎麥；苦蕎麥",
+            "note": "普通蕎麥不是這張卡。",
+            "restrictionNote": "蕎麥（id 17130）學名 Fagopyrum esculentum，部位葉、種子。苦蕎麥是上一筆。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Fagopyrum tataricum",
+            "matchedName": "苦蕎麥",
+            "note": "兩個詞都要在索引裡。只有苦蕎麥同時有 Fagopyrum 與 tataricum。",
+            "restrictionNote": "部位種子。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "芸香苷",
+            "matchedName": "芸香苷；芸香素",
+            "note": "id 16034。Rutin 也是這 1 筆。芽粉裡含有芸香苷，不把純化物那一列當成這一支。",
+            "restrictionNote": "未確認安全性尚不得使用之原料。外文 Rutin。備註：未經確認其食用安全性前，不得供為食品原料使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "蕎麥",
+            "matchedName": "",
+            "note": "苦蕎、Fagopyrum、芸香苷、Rutin、HTB 在添加物也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "苦蕎",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-16 06:16 的更新歷程沒有苦蕎、蕎麥、芸香苷或 Fagopyrum。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-16 06:03。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
       }
     },
     {
@@ -55980,6 +57015,157 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 的 CK Ingredients 展品頁進入，再對到 MNL 與 2019 年論文。大自然頁把 Delphinol 寫在一起。綠茵的智利酒果萃取沒有這個商品名。果實列名沒有萃取限量。",
+        "scoutDate": "2026-12-17"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "MNL 產品頁：野生馬基莓萃取，飛燕草素至少 25%、總花青素至少 35%，並寫每日 60 mg、4 週後淚液比安慰劑多 25%。這是供應商頁的百分比。",
+          "Journal of Traditional and Complementary Medicine（Yamashita 等，2019）：74 名每日螢幕至少 4 小時、自覺眼乾與眼疲勞的成人，MaquiBright 60 mg 或安慰劑，4 週。用螢幕負荷前，兩眼平均淚液從 7.2 ± 1.2 mm 到 13.6 ± 8.4 mm，增加 6.4 ± 8.1 mm，對照安慰劑 p = 0.005。沒有不良事件報告。"
+        ],
+        "dosageNote": "60 mg 是這篇試驗的一日量。膠囊實際組成寫 60 mg MaquiBright 加 120 mg 糊精；其中總花青素 21 mg、總飛燕草素 15 mg、delphinidin-3,5-O-diglucoside 4 mg。供應商頁的「多 25%」和論文的毫米數不是同一種算法，都留下。膠囊由 Oryza Oil & Fat Chemical 提供，那是試驗用膠囊的供應，不是這次查到的台灣代理。",
+        "suggestedDosage": "論文與 MNL 頁的試驗劑量都是每日 60 mg、一顆。MNL 另寫 30 mg 的前驅試驗沒有同樣的淚液變化。平台果實列沒有毫克。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "maquibright",
+      "images": [
+        {
+          "caption": "MNL 官網 MaquiBright 頁的頁面圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.mnl-group.com/hubfs/dry-eye.webp"
+        }
+      ],
+      "literature": {
+        "note": "淚液增加是螢幕負荷前的 Schirmer。負荷後只有部分眼睛仍顯著。不把 MNL 頁的 25% 覆蓋掉論文的毫米數。",
+        "refs": [
+          {
+            "note": "J Tradit Complement Med. 2019；PMID 31193920。隨機雙盲安慰劑對照、4 週、74 人、60 mg/日。亦寫別名 BrightSight。讀的是摘要與膠囊製備段。",
+            "title": "Effects of MaquiBright on improving eye dryness and fatigue in humans",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31193920/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "maqui berry extract",
+        "commonZh": "智利酒果萃取（馬基莓）",
+        "scientific": "Aristotelia chilensis。MNL 寫野生馬基莓果實。論文的膠囊寫 maqui berry extract。平台智利酒果的部位是果實。",
+        "trade": "MaquiBright（MNL Group 的商品名。2019 年論文亦寫 BrightSight。大自然頁把 Delphinol 寫在同一標題，MNL 另有 Delphinol 頁，不把兩個商標加成同一張規格單）"
+      },
+      "patent": {
+        "note": "SupplySide 展品頁只寫 patented formulation，沒有號碼。大自然頁只寫「專利」，沒有號碼。",
+        "refs": [
+          {
+            "note": "號碼印在 MNL 的 MaquiBright 頁，頁上寫 Dry Eye Treatment Composition。這次沒有打開專利全文，不轉述請求項。",
+            "title": "WO 2014/098092",
+            "url": "https://www.mnl-group.com/en/maquibright"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-17",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global 2026 展品頁",
+          "title": "MaquiBright - Healthy Eye Function",
+          "url": "https://attendees.supplysideshow.com/event/supplyside-global-2026-1/product/UHJvZHVjdF8xNTI1NDM4",
+          "whatItContributes": "CK Ingredients 攤位 3773 展出 MaquiBright。頁上寫標準化馬基莓萃取、專利配方、淚液，以及皮膚與血糖。沒有寫 60 mg 或台灣公司。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "supplier_site",
+          "publisher": "MNL Group",
+          "title": "MaquiBright",
+          "url": "https://www.mnl-group.com/en/maquibright",
+          "whatItContributes": "智利地址、飛燕草素至少 25%、總花青素至少 35%、60 mg、WO 2014/098092。25% 這句是頁上的算法。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "paper",
+          "publisher": "PubMed",
+          "title": "PubMed 31193920",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31193920/",
+          "whatItContributes": "4 週、60 mg、74 人、Schirmer 的毫米與 p 值，以及膠囊由 Oryza 提供。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "other",
+          "publisher": "大自然生技素材",
+          "title": "MaquiBright／Delphinol 智利酒果",
+          "url": "https://www.healthmate.com.tw/zh_TW/shop/maquiberry-extract-30",
+          "whatItContributes": "台灣產品頁同時寫兩個商品名，漿果智利、加工德國。沒有寫總代理，也沒有寫 60 mg。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-17 以 MaquiBright、Delphinol、BrightSight、maqui、智利酒果、馬基莓、Aristotelia，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 healthmate.com.tw 的產品頁與品牌分類。產品頁沒有寫總代理。MNL 的 find-products 這次沒有把大自然列成夥伴名單裡的一頁。綠茵代理頁有「智利酒果萃取」，沒有寫 MaquiBright 或 Delphinol。世恆生技頁是馬基莓萃取物（含花青素），也沒有這兩個商品名。同果實的一般萃取不是這個商標的代理。發布前再以「MaquiBright 總代理 台灣」複查，沒有打開到原廠證實的頁。查核日 2026-12-17。",
+        "supplierCountry": "智利。官網地址寫聖地牙哥 Huechuraba，Avenida del Valle 576。大自然頁寫漿果來自智利、在德國 GMP 工廠加工。兩處製造地用詞不同，都留下。",
+        "supplierName": "MNL Group（Maqui New Life）",
+        "taiwanPartyName": "大自然生技素材有限公司（產品頁販售 MaquiBright／Delphinol。未見原廠經銷名單或總代理字樣）"
+      },
+      "tfda": {
+        "evidenceNotes": "智利酒果（id 17048）在原料是 1 筆，可供直接食用，外文 Maqui berry，學名 Aristotelia chilensis，部位果實，備註空白。Maqui、Aristotelia 也是這一筆。商品是標準化果實萃取，不是整顆果。添加物沒有智利酒果或 maqui。沒有未確認那一句。",
+        "lookupDate": "2026-12-17",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-17 對原料詳細頁的 curl 沒有拿到 HTTP 標頭。果實與空白備註依查詢助手 data.json，id 17048。資料時間 2026-12-16 06:16。列名的是果實，不是 MaquiBright 這個商品名，也沒有萃取限量。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "智利酒果",
+            "matchedName": "智利酒果",
+            "note": "id 17048。沒有寫萃取倍率或每日毫克。",
+            "restrictionNote": "可供食品使用之原料。次分類草、木本植物類(2)可供直接食用。外文 Maqui berry。學名 Aristotelia chilensis。部位果實。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Aristotelia chilensis",
+            "matchedName": "智利酒果",
+            "note": "maqui 也是這 1 筆。MaquiBright、Delphinol 是 0 筆。",
+            "restrictionNote": "部位果實。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "智利酒果",
+            "matchedName": "",
+            "note": "maqui、Aristotelia、飛燕草素在添加物是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "智利酒果",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-16 06:16 的更新歷程沒有智利酒果、maqui 或 Aristotelia。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-16 06:03。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "industry_report",
         "notes": "從 Future Market Insights 2026-11-18 更新的褐藻糖膠市場頁點名的 Marinova 進入 Maritech Undaria 產品頁、GRN 565 與 PMC5950942，再打開翰新、宸品與登盛。墨角藻規格與 Mozuku 沒有併進這張卡。InSea2 的多酚也不是這支。",
         "scoutDate": "2026-11-23"
@@ -61203,6 +62389,143 @@ window.INGREDIENT_CATALOG = {
     {
       "discovery": {
         "channel": "industry_report",
+        "notes": "從 Nutraceutical Business Review 2026-12-16 的配方稿進入，再對到 Arjuna 與 PLT。漢馨是台灣產品頁。彩葉莧列的是植株部位。不是已收錄的甜菜根 TruBeet。",
+        "scoutDate": "2026-12-17"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Arjuna 產品頁：莧屬硝酸鹽萃取，寫可支持一氧化氮、運動時的氧氣與疲勞。FAQ 寫硝酸鹽 9%（HPLC）、鉀 8–14%。這些是供應商頁的句子，頁上沒有寫試驗人數。",
+          "Nutraceutical Business Review 2026-12-16：寫紅菠菜來源、天然硝酸鹽 9%、水溶、沒有檢出草酸鹽，以及相對甜菜粉與甜菜汁的倍數。稿上沒有寫每日毫克，也沒有寫期刊名。"
+        ],
+        "dosageNote": "1000 mg 與 500–1000 mg 都留下，不取中間值。PLT 頁寫至少 9% 硝酸鹽（9000 mg/100 g），沒有寫每日公克。鉀含量：原廠 FAQ 是 8–14%，漢馨頁寫 13%。平台直接食用那一列沒有萃取限量。添加物的 0.07 g/kg 是肉品保色劑殘留，不是這一支。",
+        "suggestedDosage": "Arjuna 產品頁寫健康成人建議 1000 mg/日。2023-04 規格單寫 500–1000 mg/日。漢馨頁沒有寫毫克。NBR 稿也沒有。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "oxystorm",
+      "images": [
+        {
+          "caption": "Arjuna 官網 Oxystorm 頁的商品圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://arjunanatural.com/wp-content/uploads/2025/07/Oxy-350x350-1.jpg"
+        }
+      ],
+      "literature": {
+        "note": "NBR 寫有多篇臨床、登在高影響因子期刊，沒有寫篇名。Arjuna 頁寫 clinically studied，要另外索取。這次沒有打開到以 Oxystorm 為材料的論文，不把甜菜硝酸鹽試驗算進來。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "red spinach (Amaranthus) nitrate extract",
+        "commonZh": "彩葉莧萃取（紅莧菜，硝酸鹽）",
+        "scientific": "PLT 產品頁與漢馨產品頁寫 Amaranthus tricolor。Arjuna 2026 年打開的產品頁只寫 Amaranthus，沒有寫到種。不是甜菜 Beta vulgaris。",
+        "trade": "Oxystorm（Arjuna Natural 的商品名。頁上寫 Oxystorm、OXYSTORM。PLT Health 在北美銷售同一商品名）"
+      },
+      "patent": {
+        "note": "Arjuna 產品頁的數字寫 9 international patents，FAQ 寫 patented，都沒有號碼。PLT 頁寫 patent-pending。漢馨寫 9 項專利，也沒有號碼。這次沒有打開到請求項。有專利與申請中兩種說法都留下，不寫成已核准的號。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-17",
+          "channel": "industry_report",
+          "publisher": "Nutraceutical Business Review",
+          "title": "Oxystorm: next-generation nitrate innovation for food & beverage formulators",
+          "url": "https://www.nutraceuticalbusinessreview.com/oxystorm-next-generation-nitrate-innovation-for-food-1",
+          "whatItContributes": "2026-12-16。Arjuna 的紅菠菜硝酸鹽萃取、9% 硝酸鹽、水溶、未檢出草酸鹽。沒有每日毫克或專利號。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "supplier_site",
+          "publisher": "Arjuna Natural",
+          "title": "Oxystorm",
+          "url": "https://arjunanatural.com/oxystorm/",
+          "whatItContributes": "印度自有工廠、建議 1000 mg/日、硝酸鹽 9%（HPLC）、鉀 8–14%。頁上沒有寫到種。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "supplier_site",
+          "publisher": "PLT Health Solutions",
+          "title": "OXYSTORM Standardized Nitrate",
+          "url": "https://www.plthealth.com/product-catalog/oxystorm",
+          "whatItContributes": "學名 Amaranthus tricolor、至少 9% 硝酸鹽、patent-pending、印度南部契作。沒有台灣公司。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "other",
+          "publisher": "漢馨科技",
+          "title": "OXYSTORM 彩葉莧萃取物",
+          "url": "https://www.hansient.com.tw/product/oxystorm-%e7%b4%85%e8%8e%a7%e8%8f%9c/",
+          "whatItContributes": "台灣頁販售這一支，寫原廠 Arjuna、Amaranthus tricolor、9% 硝酸鹽與 13% 鉀。沒有寫總代理。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-17 以 Oxystorm、OXYSTORM、Arjuna、紅莧菜、彩葉莧、Amaranthus tricolor、red spinach，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 hansient.com.tw 的產品頁與首頁。產品頁沒有「總代理」或「獨家」。首頁有一句「漢馨代理世界頂尖保健原料」，是公司自述的總稱，不是這支的原廠證實。PLT 頁沒有台灣公司。發布前再以「Oxystorm 總代理 台灣」複查，沒有打開到原廠把漢馨寫成獨家代理的頁。查核日 2026-12-17。",
+        "supplierCountry": "印度。產品頁 FAQ 寫在印度自有工廠製造。2023-04 規格單地址寫 Kerala，Alwaye，Bank Road。PLT 是頁上寫的北美合作方，不是製造廠。",
+        "supplierName": "Arjuna Natural Pvt. Ltd.",
+        "taiwanPartyName": "漢馨科技有限公司（產品頁販售 OXYSTORM，寫原廠 Arjuna Natural。未見原廠經銷名單）"
+      },
+      "tfda": {
+        "evidenceNotes": "雁來紅；彩葉莧（id 16859）在原料是 1 筆，可供直接食用，學名 Amaranthus tricolor L.，部位莖、葉、花、種子，備註空白。Oxystorm 是標準化約 9% 硝酸鹽的萃取，不是那一列的整株直接食用。添加物搜「硝酸」有 7 筆，是肉品保色用的硝酸鹽、亞硝酸鹽，以及維生素 B1 與硝酸鉻，不是這個萃取。甜菜根是另一個學名。",
+        "lookupDate": "2026-12-17",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-17 對原料詳細頁的 curl 沒有拿到 HTTP 標頭。彩葉莧的部位依查詢助手 data.json，id 16859。資料時間 2026-12-16 06:16。列名的是植株部位，不是 9% 硝酸鹽萃取，也不是 Oxystorm 這個商品名。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "彩葉莧",
+            "matchedName": "雁來紅；彩葉莧",
+            "note": "id 16859。雁來紅也是這 1 筆。沒有寫硝酸鹽百分比。",
+            "restrictionNote": "可供食品使用之原料。次分類草、木本植物類(2)可供直接食用。學名 Amaranthus tricolor L.。部位莖、葉、花、種子。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Amaranthus",
+            "matchedName": "莧菜；剌莧；雁來紅；野莧菜；尾穗莧；千穗谷；西榖莧",
+            "note": "紅菠菜、Oxystorm 是 0 筆。tricolor 只落在雁來紅這一筆。",
+            "restrictionNote": "都是可供直接食用或種子。沒有未確認那一句。",
+            "resultCount": 7,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "硝酸",
+            "matchedName": "亞硝酸鉀；亞硝酸鈉；硝酸鉀；硝酸鈉；硝酸硫胺明；硝酸二硫胺；硝酸鉻",
+            "note": "這些鹽不是彩葉莧萃取。Oxystorm、莧、Amaranthus 在添加物是 0 筆。0.07 g/kg 不能換成這一支的每日毫克。",
+            "restrictionNote": "硝酸鉀、硝酸鈉是保色劑。肉製品及魚肉製品以 NO2 殘留量計 0.07 g/kg 以下。生鮮肉類、生鮮魚肉類及生鮮魚卵不得使用。",
+            "resultCount": 7,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "莧",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-16 06:16 的更新歷程沒有莧、Amaranthus 或硝酸鹽萃取。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-16 06:03。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
         "notes": "從 Nutrition Insight 2026-03-05 的 Expo West 報導進入 Palatinose，再對 BENEO 產品頁與 PubMed 31590285。添加物命中的是氫化巴糖醇，與雙糖分開記。台灣關聯對過大昌華嘉 2022 新聞與 2026 原料頁，獨家只保留該公司自述。",
         "scoutDate": "2026-11-18"
       },
@@ -65764,6 +67087,149 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 的 Sabinsa 展品頁進入，再對到 sabinsa.com 與 Frontiers。綠茵與和聚頁上的其他 Sabinsa 商品不是這張卡。樹皮在原料查詢是 0 筆。",
+        "scoutDate": "2026-12-17"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Sabinsa 產品頁：樹皮萃取，至少 10% oroxylin A、15% baicalein、6% chrysin，並寫記憶、專注與神經功能。這些是供應商頁的句子。",
+          "Frontiers in Aging Neuroscience（2021）：82 名自評有認知抱怨的較年長成人，每日兩次、每次 500 mg，12 週，對照安慰劑。情節記憶等電腦作業有組間差異；MoCA 總分與部分自評問卷沒有。論文寫甲醇萃取樹皮。"
+        ],
+        "dosageNote": "250 mg 兩次是供應商建議，約每日 500 mg。論文是每日 1 g。平台沒有這一列，沒有法定毫克可對。論文對象是自評認知抱怨的成人，不是疾病治療許可。",
+        "suggestedDosage": "產品頁與 FAQ 寫每日兩次、每次 250 mg。Frontiers 論文用的是每日兩次、每次 500 mg。兩處都留下。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "sabroxy",
+      "images": [
+        {
+          "caption": "Sabinsa 官網 Sabroxy 產品頁的橫幅圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://sabinsa.com/wp-content/uploads/2025/09/sabroxy-banner-02.webp"
+        }
+      ],
+      "literature": {
+        "note": "讀的是摘要與介入段。副作用寫輕微消化不適與頭痛的傾向較高。不把傳統阿育吠陀用途寫成這次試驗的終點。",
+        "refs": [
+          {
+            "note": "Frontiers in Aging Neuroscience，2021。隨機雙盲安慰劑對照、12 週。Sabroxy 500 mg，一日兩次。標準化寫成 10% oroxylin A、6% chrysin、15% baicalein。82 人接受分配。",
+            "title": "Effects of an Oroxylum indicum Extract (Sabroxy) on Cognitive Function",
+            "url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2021.728360/full"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Indian trumpet tree bark extract",
+        "commonZh": "木蝴蝶樹皮萃取（印度號角樹）",
+        "scientific": "Oroxylum indicum。官網、SupplySide 展品頁與 Frontiers 論文都寫乾燥樹皮的萃取。不是種子。平台這次沒有木蝴蝶或這個學名。",
+        "trade": "Sabroxy（Sabinsa 的商品名。產品代碼 1851。2019 年試驗裡的別名沒有另取）"
+      },
+      "patent": {
+        "note": "Sabinsa Asia 的表另把 US7855200、EP1986670 等列在 Sabroxy 底下。2018 年新聞稿寫那兩件是向 IICT 取得的行銷權，請求項分別是胃潰瘍與 α-葡萄糖苷酶，不是認知。這次沒有把那些用途寫成這一支的功效專利。號碼清單沒有逐件打開。",
+        "refs": [
+          {
+            "note": "受讓人 Sami-Sabinsa Group Limited。請求項寫從 Oroxylum indicum 樹皮萃取，組成範圍含 10–15% oroxylin A、10–25% baicalein、2–10% chrysin。核准日頁上寫 2024-12-25。產品頁的最低規格落在這個範圍裡，頁上沒有印這個號碼。",
+            "title": "EP3538089B1",
+            "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP3538089NWB1/document.html"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-17",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global 2026 展品頁",
+          "title": "Sabroxy",
+          "url": "https://attendees.supplysideshow.com/event/supplyside-global-2026-1/product/UHJvZHVjdF8xNTU4MDY3",
+          "whatItContributes": "Sabinsa 展出 Sabroxy。樹皮、至少 15% baicalein、10% oroxylin A、6% chrysin，並寫沒有另外添加刺激物。展會是 2026-10-28 至 10-30，攤位頁寫 4654。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "supplier_site",
+          "publisher": "Sabinsa",
+          "title": "Sabroxy",
+          "url": "https://sabinsa.com/brand/sabroxy",
+          "whatItContributes": "代碼 1851、野生採集、建議 250 mg 一日兩次、紐澤西地址、有專利但該頁沒有號碼。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "paper",
+          "publisher": "Frontiers in Aging Neuroscience",
+          "title": "Frontiers 10.3389/fnagi.2021.728360",
+          "url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2021.728360/full",
+          "whatItContributes": "人體試驗的劑量、週數、標準化與沒有達標的量表。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-17 以 Sabroxy、Oroxylum indicum、Indian trumpet tree、木蝴蝶、印度號角樹、破骨紙、千張紙，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 sabroxy.com 的聯絡頁。該頁的國家名單有美國、印度、澳洲、巴西、加拿大、中國、德國、日本、韓國、波蘭、南非、越南，沒有台灣。綠茵生技代理頁寫了 Sabinsa 的 BioPerine 與薑黃，沒有寫 Sabroxy。和聚在 2026 亞洲生技展的 Sabinsa 系列頁點名 C3、GarCitrin、Saberry、DigeZyme、BioPerine，也沒有 Sabroxy。同公司的其他商品不是這一支的代理。發布前再以「Sabroxy 台灣 代理」複查，沒有打開到把這一支寫成代理的頁。查核日 2026-12-17。",
+        "supplierCountry": "產品頁地址是美國紐澤西 East Windsor，20 Lake Drive。Sabinsa Asia 總部另寫印度班加羅爾 Sami-Sabinsa Group。兩處都留下。",
+        "supplierName": "Sabinsa Corporation",
+        "taiwanPartyName": "本次查無台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "木蝴蝶、千張紙、破骨紙、Oroxylum、印度號角樹、Sabroxy 在原料都是 0 筆。添加物用同樣的詞也是 0 筆。沒有看到「未確認安全性」那一句，所以不是未確認分類，是這次沒查到。樹皮萃取不能用別的植物列來補。",
+        "lookupDate": "2026-12-17",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-17 對原料平臺頁的 curl 沒有拿到 HTTP 標頭。0 筆是查詢助手 data.json 的索引結果，資料時間 2026-12-16 06:16。沒有列名可以核對部位。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "木蝴蝶",
+            "matchedName": "",
+            "note": "千張紙、破骨紙、Oroxylum、印度號角、號角樹、Sabroxy 也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Oroxylum indicum",
+            "matchedName": "",
+            "note": "學名兩個詞都沒有落在原料索引。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "木蝴蝶",
+            "matchedName": "",
+            "note": "Oroxylum、Sabroxy、黃芩素在添加物是 0 筆。黃芩素這個詞沒有拿來當成已經列名。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "木蝴蝶",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-16 06:16 的更新歷程沒有木蝴蝶、Oroxylum 或 Sabroxy。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-16 06:03。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
       }
     },
     {

@@ -1,0 +1,137 @@
+{
+  "id": "oxystorm",
+  "example": false,
+  "names": {
+    "commonZh": "彩葉莧萃取（紅莧菜，硝酸鹽）",
+    "commonEn": "red spinach (Amaranthus) nitrate extract",
+    "trade": "Oxystorm（Arjuna Natural 的商品名。頁上寫 Oxystorm、OXYSTORM。PLT Health 在北美銷售同一商品名）",
+    "scientific": "PLT 產品頁與漢馨產品頁寫 Amaranthus tricolor。Arjuna 2026 年打開的產品頁只寫 Amaranthus，沒有寫到種。不是甜菜 Beta vulgaris。"
+  },
+  "supply": {
+    "supplierName": "Arjuna Natural Pvt. Ltd.",
+    "supplierCountry": "印度。產品頁 FAQ 寫在印度自有工廠製造。2023-04 規格單地址寫 Kerala，Alwaye，Bank Road。PLT 是頁上寫的北美合作方，不是製造廠。",
+    "relationship": "unknown",
+    "taiwanPartyName": "漢馨科技有限公司（產品頁販售 OXYSTORM，寫原廠 Arjuna Natural。未見原廠經銷名單）",
+    "relationshipNote": "2026-12-17 以 Oxystorm、OXYSTORM、Arjuna、紅莧菜、彩葉莧、Amaranthus tricolor、red spinach，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 hansient.com.tw 的產品頁與首頁。產品頁沒有「總代理」或「獨家」。首頁有一句「漢馨代理世界頂尖保健原料」，是公司自述的總稱，不是這支的原廠證實。PLT 頁沒有台灣公司。發布前再以「Oxystorm 總代理 台灣」複查，沒有打開到原廠把漢馨寫成獨家代理的頁。查核日 2026-12-17。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "雁來紅；彩葉莧（id 16859）在原料是 1 筆，可供直接食用，學名 Amaranthus tricolor L.，部位莖、葉、花、種子，備註空白。Oxystorm 是標準化約 9% 硝酸鹽的萃取，不是那一列的整株直接食用。添加物搜「硝酸」有 7 筆，是肉品保色用的硝酸鹽、亞硝酸鹽，以及維生素 B1 與硝酸鉻，不是這個萃取。甜菜根是另一個學名。",
+    "lookupDate": "2026-12-17",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "彩葉莧",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "雁來紅；彩葉莧",
+        "restrictionNote": "可供食品使用之原料。次分類草、木本植物類(2)可供直接食用。學名 Amaranthus tricolor L.。部位莖、葉、花、種子。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "id 16859。雁來紅也是這 1 筆。沒有寫硝酸鹽百分比。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Amaranthus",
+        "category": "",
+        "resultCount": 7,
+        "matchedName": "莧菜；剌莧；雁來紅；野莧菜；尾穗莧；千穗谷；西榖莧",
+        "restrictionNote": "都是可供直接食用或種子。沒有未確認那一句。",
+        "unconfirmedSafety": false,
+        "note": "紅菠菜、Oxystorm 是 0 筆。tricolor 只落在雁來紅這一筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "硝酸",
+        "category": "",
+        "resultCount": 7,
+        "matchedName": "亞硝酸鉀；亞硝酸鈉；硝酸鉀；硝酸鈉；硝酸硫胺明；硝酸二硫胺；硝酸鉻",
+        "restrictionNote": "硝酸鉀、硝酸鈉是保色劑。肉製品及魚肉製品以 NO2 殘留量計 0.07 g/kg 以下。生鮮肉類、生鮮魚肉類及生鮮魚卵不得使用。",
+        "unconfirmedSafety": false,
+        "note": "這些鹽不是彩葉莧萃取。Oxystorm、莧、Amaranthus 在添加物是 0 筆。0.07 g/kg 不能換成這一支的每日毫克。"
+      },
+      {
+        "tab": "history",
+        "keyword": "莧",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-16 06:16 的更新歷程沒有莧、Amaranthus 或硝酸鹽萃取。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-16 06:03。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-17 對原料詳細頁的 curl 沒有拿到 HTTP 標頭。彩葉莧的部位依查詢助手 data.json，id 16859。資料時間 2026-12-16 06:16。列名的是植株部位，不是 9% 硝酸鹽萃取，也不是 Oxystorm 這個商品名。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Arjuna 產品頁：莧屬硝酸鹽萃取，寫可支持一氧化氮、運動時的氧氣與疲勞。FAQ 寫硝酸鹽 9%（HPLC）、鉀 8–14%。這些是供應商頁的句子，頁上沒有寫試驗人數。",
+      "Nutraceutical Business Review 2026-12-16：寫紅菠菜來源、天然硝酸鹽 9%、水溶、沒有檢出草酸鹽，以及相對甜菜粉與甜菜汁的倍數。稿上沒有寫每日毫克，也沒有寫期刊名。"
+    ],
+    "suggestedDosage": "Arjuna 產品頁寫健康成人建議 1000 mg/日。2023-04 規格單寫 500–1000 mg/日。漢馨頁沒有寫毫克。NBR 稿也沒有。",
+    "dosageNote": "1000 mg 與 500–1000 mg 都留下，不取中間值。PLT 頁寫至少 9% 硝酸鹽（9000 mg/100 g），沒有寫每日公克。鉀含量：原廠 FAQ 是 8–14%，漢馨頁寫 13%。平台直接食用那一列沒有萃取限量。添加物的 0.07 g/kg 是肉品保色劑殘留，不是這一支。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "Arjuna 產品頁的數字寫 9 international patents，FAQ 寫 patented，都沒有號碼。PLT 頁寫 patent-pending。漢馨寫 9 項專利，也沒有號碼。這次沒有打開到請求項。有專利與申請中兩種說法都留下，不寫成已核准的號。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "NBR 寫有多篇臨床、登在高影響因子期刊，沒有寫篇名。Arjuna 頁寫 clinically studied，要另外索取。這次沒有打開到以 Oxystorm 為材料的論文，不把甜菜硝酸鹽試驗算進來。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://arjunanatural.com/wp-content/uploads/2025/07/Oxy-350x350-1.jpg",
+      "localPath": "",
+      "caption": "Arjuna 官網 Oxystorm 頁的商品圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Oxystorm: next-generation nitrate innovation for food & beverage formulators",
+      "url": "https://www.nutraceuticalbusinessreview.com/oxystorm-next-generation-nitrate-innovation-for-food-1",
+      "publisher": "Nutraceutical Business Review",
+      "channel": "industry_report",
+      "accessed": "2026-12-17",
+      "whatItContributes": "2026-12-16。Arjuna 的紅菠菜硝酸鹽萃取、9% 硝酸鹽、水溶、未檢出草酸鹽。沒有每日毫克或專利號。"
+    },
+    {
+      "title": "Oxystorm",
+      "url": "https://arjunanatural.com/oxystorm/",
+      "publisher": "Arjuna Natural",
+      "channel": "supplier_site",
+      "accessed": "2026-12-17",
+      "whatItContributes": "印度自有工廠、建議 1000 mg/日、硝酸鹽 9%（HPLC）、鉀 8–14%。頁上沒有寫到種。"
+    },
+    {
+      "title": "OXYSTORM Standardized Nitrate",
+      "url": "https://www.plthealth.com/product-catalog/oxystorm",
+      "publisher": "PLT Health Solutions",
+      "channel": "supplier_site",
+      "accessed": "2026-12-17",
+      "whatItContributes": "學名 Amaranthus tricolor、至少 9% 硝酸鹽、patent-pending、印度南部契作。沒有台灣公司。"
+    },
+    {
+      "title": "OXYSTORM 彩葉莧萃取物",
+      "url": "https://www.hansient.com.tw/product/oxystorm-%e7%b4%85%e8%8e%a7%e8%8f%9c/",
+      "publisher": "漢馨科技",
+      "channel": "other",
+      "accessed": "2026-12-17",
+      "whatItContributes": "台灣頁販售這一支，寫原廠 Arjuna、Amaranthus tricolor、9% 硝酸鹽與 13% 鉀。沒有寫總代理。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-17",
+    "notes": "從 Nutraceutical Business Review 2026-12-16 的配方稿進入，再對到 Arjuna 與 PLT。漢馨是台灣產品頁。彩葉莧列的是植株部位。不是已收錄的甜菜根 TruBeet。"
+  }
+}

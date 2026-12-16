@@ -1,0 +1,163 @@
+{
+  "id": "htb-activ",
+  "example": false,
+  "names": {
+    "commonZh": "苦蕎麥芽粉（喜馬拉雅韃靼蕎麥）",
+    "commonEn": "Himalayan Tartary buckwheat sprout powder",
+    "trade": "HTB Activ（Big Bold Health 的商品名。Fullscript 成品頁寫 HTB Sprout Powder (as HTB Activ)。Brain+ 拿鐵是用這支的飲品，不是另一個原料名）",
+    "scientific": "Fagopyrum tataricum。試驗與官網寫的是發芽後的粉末。平台苦蕎麥列的部位是種子。不是普通蕎麥 Fagopyrum esculentum，也不是芸香苷這個純化物。"
+  },
+  "supply": {
+    "supplierName": "Big Bold Health",
+    "supplierCountry": "美國。US20260158096A1 的受讓人地址寫華盛頓州 Bainbridge Island。研究頁這次沒有再印街道。",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無台灣關聯廠商",
+    "relationshipNote": "2026-12-17 以 HTB Activ、HTB、Big Bold Health、Himalayan Tartary Buckwheat、苦蕎、苦蕎麥、韃靼蕎麥、黃金蕎麥，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。打開的台灣頁是本土苦蕎食品：台灣黃金蕎麥有限公司寫契作、磨粉與麵食；宏捷食品頁寫苦蕎麥仁與苦蕎麥粉。兩頁都沒有 HTB Activ 或 Big Bold Health。Fullscript 是美國通路的成品頁，不是台灣公司。發布前再以「HTB Activ 台灣」「苦蕎芽 代理」複查，沒有打開到把這一支寫成代理的頁。查核日 2026-12-17。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "苦蕎麥（id 17131）在原料是 1 筆，可供直接食用，學名 Fagopyrum tataricum，部位種子，備註空白。HTB Activ 是發芽後磨粉，不是平台那一列未發芽的種子。芸香苷（id 16034）是另一筆，寫未經確認其食用安全性前不得供為食品原料使用；這一支是芽粉，不是那個純化物。添加物沒有苦蕎或 Fagopyrum。",
+    "lookupDate": "2026-12-17",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "苦蕎",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "苦蕎麥",
+        "restrictionNote": "可供食品使用之原料。次分類草、木本植物類(2)可供直接食用。外文 Tartary buckwheat, green buckwheat。學名 Fagopyrum tataricum。部位種子。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "id 17131。部位是種子。商品是芽粉。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "蕎麥",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "蕎麥；苦蕎麥",
+        "restrictionNote": "蕎麥（id 17130）學名 Fagopyrum esculentum，部位葉、種子。苦蕎麥是上一筆。",
+        "unconfirmedSafety": false,
+        "note": "普通蕎麥不是這張卡。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Fagopyrum tataricum",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "苦蕎麥",
+        "restrictionNote": "部位種子。",
+        "unconfirmedSafety": false,
+        "note": "兩個詞都要在索引裡。只有苦蕎麥同時有 Fagopyrum 與 tataricum。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "芸香苷",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "芸香苷；芸香素",
+        "restrictionNote": "未確認安全性尚不得使用之原料。外文 Rutin。備註：未經確認其食用安全性前，不得供為食品原料使用。",
+        "unconfirmedSafety": true,
+        "note": "id 16034。Rutin 也是這 1 筆。芽粉裡含有芸香苷，不把純化物那一列當成這一支。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "蕎麥",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "苦蕎、Fagopyrum、芸香苷、Rutin、HTB 在添加物也是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "苦蕎",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-16 06:16 的更新歷程沒有苦蕎、蕎麥、芸香苷或 Fagopyrum。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-16 06:03。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-17 對原料詳細頁的 curl 沒有拿到 HTTP 標頭。苦蕎麥的部位與芸香苷的未確認句子依查詢助手 data.json，詳細頁 id 17131 與 16034。資料時間 2026-12-16 06:16。列名的是種子，不是 HTB Activ 這個芽粉商品名。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Big Bold Health 研究頁：每日 18 g、12 週、662 人的隨機雙盲對照，並寫 90% 的人在認知、睡眠、情緒與疲勞有自評改變，認知能力有意義改善的比例比安慰劑高 31%。同頁註記主要分析是 Radicle Science 2026 的 PROMIS。這些是公司頁的句子。",
+      "medRxiv 預印本（2026-11-04）：主要終點 PROMIS Cognitive Function 的變化速度兩組沒有差別（p = .59）。Cognitive Abilities 名義上較快（p = .046），Bonferroni 校正後不算。有期末資料的 296 人裡，有意義改善的比例是 68.7% 對 52.5%（p = .003）。疲勞、睡眠相關障礙與憂鬱症狀兩組沒有差別。預印本不是期刊定稿。"
+    ],
+    "suggestedDosage": "預印本與公司研究頁的試驗劑量是每日 18 g 芽粉。BevNET 2026-12-10 的 Brain+ 拿鐵寫每包 9 g，兩包才是試驗的 18 g。Fullscript 成品頁寫每日 1 茶匙，沒有寫公克。",
+    "dosageNote": "18 g 是這一支芽粉的試驗用量，不是平台種子列的法定上限；那一列沒有毫克。公司頁的 90%、69%、63%、66% 沒有全部出現在預印本摘要。預印本寫副作用比例兩組相近。1 茶匙不能換成 18 g。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US20260158096A1",
+        "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260158096",
+        "note": "公開日 2026-06-11。申請人 Big Bold Health。請求項寫韃靼蕎麥在發芽階段處理、再微米化。這是公開申請案，這次沒有核對到核准公告。"
+      }
+    ],
+    "note": "研究頁沒有印這個號碼。申請案的劑量表這次沒有逐格核對，不把說明書裡的範圍寫成每日公克。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Himalayan Tartary Buckwheat Sprout Powder, Perceived Cognitive Abilities, and Objective Processing Speed",
+        "url": "https://doi.org/10.64898/2026.11.03.26367186",
+        "note": "medRxiv 預印本，2026-11-04。NCT07245784。848 人隨機、662 人納入分析。活性品每日 18 g。主要終點沒有差別。安慰劑是米粉加焦糖色。"
+      }
+    ],
+    "note": "讀的是預印本摘要與試驗品段落。公司頁把自評比例寫得比摘要更滿，兩邊都留下。不把另一篇與 HTB 無關的高多酚飲食 MRI 算進來；公司頁自己註明那篇沒有測 HTB Activ。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://bigboldhealth.com/cdn/shop/files/Latte_Launch.webp?v=1794443068&width=535",
+      "localPath": "",
+      "caption": "Big Bold Health 研究頁的頁面圖，是拿鐵成品的視覺，不是芽粉規格照。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Big Bold Health Introduces Brain+ Functional Latte for Cognitive Performance",
+      "url": "https://www.cpgmedia.com/newswire/2026/12/10/big-bold-health-introduces-brain-functional-latte-for-cognitive-performance",
+      "publisher": "BevNET CPG Media",
+      "channel": "news",
+      "accessed": "2026-12-17",
+      "whatItContributes": "2026-12-10。Brain+ 用 HTB Activ，每包 9 g，兩包對到試驗的 18 g。662 名成人、12 週。沒有寫台灣公司。"
+    },
+    {
+      "title": "HTB Activ Study",
+      "url": "https://bigboldhealth.com/pages/research-htb-activ",
+      "publisher": "Big Bold Health",
+      "channel": "supplier_site",
+      "accessed": "2026-12-17",
+      "whatItContributes": "18 g、662 人、公司頁的自評比例，以及芽粉相對普通蕎麥的多酚比較是實驗室分析、不是臨床終點。"
+    },
+    {
+      "title": "medRxiv 10.64898/2026.11.03.26367186",
+      "url": "https://doi.org/10.64898/2026.11.03.26367186",
+      "publisher": "medRxiv",
+      "channel": "paper",
+      "accessed": "2026-12-17",
+      "whatItContributes": "主要終點沒有達標、次要終點的名義顯著與校正後結果、18 g 與安慰劑組成。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-17",
+    "notes": "從 2026-12-10 的 Brain+ 拿鐵新聞進入，再對到公司研究頁與 medRxiv。平台列的是苦蕎種子。芸香苷純化物不是這張卡。本土黃金蕎麥也不是。"
+  }
+}

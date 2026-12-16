@@ -1,0 +1,143 @@
+{
+  "id": "sabroxy",
+  "example": false,
+  "names": {
+    "commonZh": "木蝴蝶樹皮萃取（印度號角樹）",
+    "commonEn": "Indian trumpet tree bark extract",
+    "trade": "Sabroxy（Sabinsa 的商品名。產品代碼 1851。2019 年試驗裡的別名沒有另取）",
+    "scientific": "Oroxylum indicum。官網、SupplySide 展品頁與 Frontiers 論文都寫乾燥樹皮的萃取。不是種子。平台這次沒有木蝴蝶或這個學名。"
+  },
+  "supply": {
+    "supplierName": "Sabinsa Corporation",
+    "supplierCountry": "產品頁地址是美國紐澤西 East Windsor，20 Lake Drive。Sabinsa Asia 總部另寫印度班加羅爾 Sami-Sabinsa Group。兩處都留下。",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無台灣關聯廠商",
+    "relationshipNote": "2026-12-17 以 Sabroxy、Oroxylum indicum、Indian trumpet tree、木蝴蝶、印度號角樹、破骨紙、千張紙，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 sabroxy.com 的聯絡頁。該頁的國家名單有美國、印度、澳洲、巴西、加拿大、中國、德國、日本、韓國、波蘭、南非、越南，沒有台灣。綠茵生技代理頁寫了 Sabinsa 的 BioPerine 與薑黃，沒有寫 Sabroxy。和聚在 2026 亞洲生技展的 Sabinsa 系列頁點名 C3、GarCitrin、Saberry、DigeZyme、BioPerine，也沒有 Sabroxy。同公司的其他商品不是這一支的代理。發布前再以「Sabroxy 台灣 代理」複查，沒有打開到把這一支寫成代理的頁。查核日 2026-12-17。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "木蝴蝶、千張紙、破骨紙、Oroxylum、印度號角樹、Sabroxy 在原料都是 0 筆。添加物用同樣的詞也是 0 筆。沒有看到「未確認安全性」那一句，所以不是未確認分類，是這次沒查到。樹皮萃取不能用別的植物列來補。",
+    "lookupDate": "2026-12-17",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "木蝴蝶",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "千張紙、破骨紙、Oroxylum、印度號角、號角樹、Sabroxy 也是 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Oroxylum indicum",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "學名兩個詞都沒有落在原料索引。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "木蝴蝶",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Oroxylum、Sabroxy、黃芩素在添加物是 0 筆。黃芩素這個詞沒有拿來當成已經列名。"
+      },
+      {
+        "tab": "history",
+        "keyword": "木蝴蝶",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-16 06:16 的更新歷程沒有木蝴蝶、Oroxylum 或 Sabroxy。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-16 06:03。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-17 對原料平臺頁的 curl 沒有拿到 HTTP 標頭。0 筆是查詢助手 data.json 的索引結果，資料時間 2026-12-16 06:16。沒有列名可以核對部位。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Sabinsa 產品頁：樹皮萃取，至少 10% oroxylin A、15% baicalein、6% chrysin，並寫記憶、專注與神經功能。這些是供應商頁的句子。",
+      "Frontiers in Aging Neuroscience（2021）：82 名自評有認知抱怨的較年長成人，每日兩次、每次 500 mg，12 週，對照安慰劑。情節記憶等電腦作業有組間差異；MoCA 總分與部分自評問卷沒有。論文寫甲醇萃取樹皮。"
+    ],
+    "suggestedDosage": "產品頁與 FAQ 寫每日兩次、每次 250 mg。Frontiers 論文用的是每日兩次、每次 500 mg。兩處都留下。",
+    "dosageNote": "250 mg 兩次是供應商建議，約每日 500 mg。論文是每日 1 g。平台沒有這一列，沒有法定毫克可對。論文對象是自評認知抱怨的成人，不是疾病治療許可。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "EP3538089B1",
+        "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP3538089NWB1/document.html",
+        "note": "受讓人 Sami-Sabinsa Group Limited。請求項寫從 Oroxylum indicum 樹皮萃取，組成範圍含 10–15% oroxylin A、10–25% baicalein、2–10% chrysin。核准日頁上寫 2024-12-25。產品頁的最低規格落在這個範圍裡，頁上沒有印這個號碼。"
+      }
+    ],
+    "note": "Sabinsa Asia 的表另把 US7855200、EP1986670 等列在 Sabroxy 底下。2018 年新聞稿寫那兩件是向 IICT 取得的行銷權，請求項分別是胃潰瘍與 α-葡萄糖苷酶，不是認知。這次沒有把那些用途寫成這一支的功效專利。號碼清單沒有逐件打開。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effects of an Oroxylum indicum Extract (Sabroxy) on Cognitive Function",
+        "url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2021.728360/full",
+        "note": "Frontiers in Aging Neuroscience，2021。隨機雙盲安慰劑對照、12 週。Sabroxy 500 mg，一日兩次。標準化寫成 10% oroxylin A、6% chrysin、15% baicalein。82 人接受分配。"
+      }
+    ],
+    "note": "讀的是摘要與介入段。副作用寫輕微消化不適與頭痛的傾向較高。不把傳統阿育吠陀用途寫成這次試驗的終點。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://sabinsa.com/wp-content/uploads/2025/09/sabroxy-banner-02.webp",
+      "localPath": "",
+      "caption": "Sabinsa 官網 Sabroxy 產品頁的橫幅圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sabroxy",
+      "url": "https://attendees.supplysideshow.com/event/supplyside-global-2026-1/product/UHJvZHVjdF8xNTU4MDY3",
+      "publisher": "SupplySide Global 2026 展品頁",
+      "channel": "exhibition",
+      "accessed": "2026-12-17",
+      "whatItContributes": "Sabinsa 展出 Sabroxy。樹皮、至少 15% baicalein、10% oroxylin A、6% chrysin，並寫沒有另外添加刺激物。展會是 2026-10-28 至 10-30，攤位頁寫 4654。"
+    },
+    {
+      "title": "Sabroxy",
+      "url": "https://sabinsa.com/brand/sabroxy",
+      "publisher": "Sabinsa",
+      "channel": "supplier_site",
+      "accessed": "2026-12-17",
+      "whatItContributes": "代碼 1851、野生採集、建議 250 mg 一日兩次、紐澤西地址、有專利但該頁沒有號碼。"
+    },
+    {
+      "title": "Frontiers 10.3389/fnagi.2021.728360",
+      "url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2021.728360/full",
+      "publisher": "Frontiers in Aging Neuroscience",
+      "channel": "paper",
+      "accessed": "2026-12-17",
+      "whatItContributes": "人體試驗的劑量、週數、標準化與沒有達標的量表。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-17",
+    "notes": "從 SupplySide Global 2026 的 Sabinsa 展品頁進入，再對到 sabinsa.com 與 Frontiers。綠茵與和聚頁上的其他 Sabinsa 商品不是這張卡。樹皮在原料查詢是 0 筆。"
+  }
+}

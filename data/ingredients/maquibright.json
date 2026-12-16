@@ -1,0 +1,151 @@
+{
+  "id": "maquibright",
+  "example": false,
+  "names": {
+    "commonZh": "智利酒果萃取（馬基莓）",
+    "commonEn": "maqui berry extract",
+    "trade": "MaquiBright（MNL Group 的商品名。2019 年論文亦寫 BrightSight。大自然頁把 Delphinol 寫在同一標題，MNL 另有 Delphinol 頁，不把兩個商標加成同一張規格單）",
+    "scientific": "Aristotelia chilensis。MNL 寫野生馬基莓果實。論文的膠囊寫 maqui berry extract。平台智利酒果的部位是果實。"
+  },
+  "supply": {
+    "supplierName": "MNL Group（Maqui New Life）",
+    "supplierCountry": "智利。官網地址寫聖地牙哥 Huechuraba，Avenida del Valle 576。大自然頁寫漿果來自智利、在德國 GMP 工廠加工。兩處製造地用詞不同，都留下。",
+    "relationship": "unknown",
+    "taiwanPartyName": "大自然生技素材有限公司（產品頁販售 MaquiBright／Delphinol。未見原廠經銷名單或總代理字樣）",
+    "relationshipNote": "2026-12-17 以 MaquiBright、Delphinol、BrightSight、maqui、智利酒果、馬基莓、Aristotelia，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 healthmate.com.tw 的產品頁與品牌分類。產品頁沒有寫總代理。MNL 的 find-products 這次沒有把大自然列成夥伴名單裡的一頁。綠茵代理頁有「智利酒果萃取」，沒有寫 MaquiBright 或 Delphinol。世恆生技頁是馬基莓萃取物（含花青素），也沒有這兩個商品名。同果實的一般萃取不是這個商標的代理。發布前再以「MaquiBright 總代理 台灣」複查，沒有打開到原廠證實的頁。查核日 2026-12-17。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "智利酒果（id 17048）在原料是 1 筆，可供直接食用，外文 Maqui berry，學名 Aristotelia chilensis，部位果實，備註空白。Maqui、Aristotelia 也是這一筆。商品是標準化果實萃取，不是整顆果。添加物沒有智利酒果或 maqui。沒有未確認那一句。",
+    "lookupDate": "2026-12-17",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "智利酒果",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "智利酒果",
+        "restrictionNote": "可供食品使用之原料。次分類草、木本植物類(2)可供直接食用。外文 Maqui berry。學名 Aristotelia chilensis。部位果實。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "id 17048。沒有寫萃取倍率或每日毫克。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Aristotelia chilensis",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "智利酒果",
+        "restrictionNote": "部位果實。",
+        "unconfirmedSafety": false,
+        "note": "maqui 也是這 1 筆。MaquiBright、Delphinol 是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "智利酒果",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "maqui、Aristotelia、飛燕草素在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "智利酒果",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-16 06:16 的更新歷程沒有智利酒果、maqui 或 Aristotelia。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-16 06:03。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-17 對原料詳細頁的 curl 沒有拿到 HTTP 標頭。果實與空白備註依查詢助手 data.json，id 17048。資料時間 2026-12-16 06:16。列名的是果實，不是 MaquiBright 這個商品名，也沒有萃取限量。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "MNL 產品頁：野生馬基莓萃取，飛燕草素至少 25%、總花青素至少 35%，並寫每日 60 mg、4 週後淚液比安慰劑多 25%。這是供應商頁的百分比。",
+      "Journal of Traditional and Complementary Medicine（Yamashita 等，2019）：74 名每日螢幕至少 4 小時、自覺眼乾與眼疲勞的成人，MaquiBright 60 mg 或安慰劑，4 週。用螢幕負荷前，兩眼平均淚液從 7.2 ± 1.2 mm 到 13.6 ± 8.4 mm，增加 6.4 ± 8.1 mm，對照安慰劑 p = 0.005。沒有不良事件報告。"
+    ],
+    "suggestedDosage": "論文與 MNL 頁的試驗劑量都是每日 60 mg、一顆。MNL 另寫 30 mg 的前驅試驗沒有同樣的淚液變化。平台果實列沒有毫克。",
+    "dosageNote": "60 mg 是這篇試驗的一日量。膠囊實際組成寫 60 mg MaquiBright 加 120 mg 糊精；其中總花青素 21 mg、總飛燕草素 15 mg、delphinidin-3,5-O-diglucoside 4 mg。供應商頁的「多 25%」和論文的毫米數不是同一種算法，都留下。膠囊由 Oryza Oil & Fat Chemical 提供，那是試驗用膠囊的供應，不是這次查到的台灣代理。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "WO 2014/098092",
+        "url": "https://www.mnl-group.com/en/maquibright",
+        "note": "號碼印在 MNL 的 MaquiBright 頁，頁上寫 Dry Eye Treatment Composition。這次沒有打開專利全文，不轉述請求項。"
+      }
+    ],
+    "note": "SupplySide 展品頁只寫 patented formulation，沒有號碼。大自然頁只寫「專利」，沒有號碼。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effects of MaquiBright on improving eye dryness and fatigue in humans",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31193920/",
+        "note": "J Tradit Complement Med. 2019；PMID 31193920。隨機雙盲安慰劑對照、4 週、74 人、60 mg/日。亦寫別名 BrightSight。讀的是摘要與膠囊製備段。"
+      }
+    ],
+    "note": "淚液增加是螢幕負荷前的 Schirmer。負荷後只有部分眼睛仍顯著。不把 MNL 頁的 25% 覆蓋掉論文的毫米數。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.mnl-group.com/hubfs/dry-eye.webp",
+      "localPath": "",
+      "caption": "MNL 官網 MaquiBright 頁的頁面圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MaquiBright - Healthy Eye Function",
+      "url": "https://attendees.supplysideshow.com/event/supplyside-global-2026-1/product/UHJvZHVjdF8xNTI1NDM4",
+      "publisher": "SupplySide Global 2026 展品頁",
+      "channel": "exhibition",
+      "accessed": "2026-12-17",
+      "whatItContributes": "CK Ingredients 攤位 3773 展出 MaquiBright。頁上寫標準化馬基莓萃取、專利配方、淚液，以及皮膚與血糖。沒有寫 60 mg 或台灣公司。"
+    },
+    {
+      "title": "MaquiBright",
+      "url": "https://www.mnl-group.com/en/maquibright",
+      "publisher": "MNL Group",
+      "channel": "supplier_site",
+      "accessed": "2026-12-17",
+      "whatItContributes": "智利地址、飛燕草素至少 25%、總花青素至少 35%、60 mg、WO 2014/098092。25% 這句是頁上的算法。"
+    },
+    {
+      "title": "PubMed 31193920",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31193920/",
+      "publisher": "PubMed",
+      "channel": "paper",
+      "accessed": "2026-12-17",
+      "whatItContributes": "4 週、60 mg、74 人、Schirmer 的毫米與 p 值，以及膠囊由 Oryza 提供。"
+    },
+    {
+      "title": "MaquiBright／Delphinol 智利酒果",
+      "url": "https://www.healthmate.com.tw/zh_TW/shop/maquiberry-extract-30",
+      "publisher": "大自然生技素材",
+      "channel": "other",
+      "accessed": "2026-12-17",
+      "whatItContributes": "台灣產品頁同時寫兩個商品名，漿果智利、加工德國。沒有寫總代理，也沒有寫 60 mg。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-17",
+    "notes": "從 SupplySide Global 2026 的 CK Ingredients 展品頁進入，再對到 MNL 與 2019 年論文。大自然頁把 Delphinol 寫在一起。綠茵的智利酒果萃取沒有這個商品名。果實列名沒有萃取限量。"
+  }
+}

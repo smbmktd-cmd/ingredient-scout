@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-17",
+  "example": false,
+  "title": "2026-12-17 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：HTB Activ 為新聞；Sabroxy、ginsEnerG、MaquiBright 為展覽；Oxystorm 為產業報導。未收未確認安全性項目：纈草（id 16033，Sleeproot）、槐樹的花與果實（id 16519，Quercefit）、泰國黑薑（id 16194，KPFORCE）、納豆激酶（id 16424，NSK-SD120）、印度小檗（id 16080，Novaberin）、總序天冬（id 16069，Fenavari）、菸醯胺單核苷酸（id 16552，Uthever）、四甲基尿酸（id 16561，TeaCrine）。芸香苷純化物（id 16034）不是苦蕎芽粉。人參的果實、莖、籽（id 16250）不是根。漢馨頁是 Oxystorm，不是甜菜。綠茵的智利酒果萃取沒有寫 MaquiBright。本土黃金蕎麥不是 HTB Activ。",
+  "picks": [
+    "htb-activ",
+    "sabroxy",
+    "ginsenerg",
+    "oxystorm",
+    "maquibright"
+  ]
+}

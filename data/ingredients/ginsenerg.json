@@ -1,0 +1,132 @@
+{
+  "id": "ginsenerg",
+  "example": false,
+  "names": {
+    "commonZh": "黑參萃取（高麗參，九蒸九曝製程）",
+    "commonEn": "black ginseng extract (steamed and dried ginseng)",
+    "trade": "WellNrich ginsEnerG（CJ CheilJedang／CJ BIO 的商品名。頁上寫 WellNrich HERBAL ginsEnerG。韓方成品 Hanppuri 不是這張原料卡）",
+    "scientific": "產品頁寫 Panax ginseng C.A. Mey，沒有寫部位。首爾經濟日報英文稿引公司的話，說是人參九蒸九曝。平台人參根是另一列，果實、莖、籽是未確認的另一列。不是西洋參，也不是三七。"
+  },
+  "supply": {
+    "supplierName": "CJ CheilJedang（CJ BIO）",
+    "supplierCountry": "韓國。產品頁地址寫首爾 CJ CheilJedang Center，330 Dongho-ro, Jung-gu。",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無台灣關聯廠商",
+    "relationshipNote": "2026-12-17 以 ginsEnerG、WellNrich、black ginseng、黑參、九蒸九曝、CJ BIO、希杰，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 cjbio.net 的產品頁。該頁沒有台灣公司。首爾經濟日報 2026-11-29 的英文稿寫目前供貨給美國、歐洲與泰國的食品與保健品廠；同一篇寫 7 月出口到台灣的是益生菌菌株，不是 ginsEnerG。稿末註明英文為韓文 AI 翻譯。米喬科技頁上的高研品人蔘是另一家韓國公司的成品，沒有 ginsEnerG。發布前再查，高麗紅蔘食品的 HongsamNara、韓森的高麗人蔘成品、許氏花旗參、長光的仙蔘精，都是別的人參成品或別的種，頁上沒有 ginsEnerG。查核日 2026-12-17。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "人參這個詞在原料是 7 筆。根（id 16974）可供直接食用，學名 Panax ginseng C.A. Meyer，部位根，備註不得單一原料使用。果實、莖、籽（id 16250）是未確認，不得當食品原料。花與葉（id 16761）是另一筆。產品頁只寫學名，沒有寫根或果實，所以不把根那一列直接套成這個黑參商品。添加物沒有人參。",
+    "lookupDate": "2026-12-17",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "人參",
+        "category": "",
+        "resultCount": 7,
+        "matchedName": "人參花；人參葉；刺五加；人參；香瓜茄；刺人參；人參（果實、莖、籽）",
+        "restrictionNote": "根那一筆（id 16974）備註：不得單一原料使用。果實、莖、籽（id 16250）備註：未經確認其食用安全性前，不得供為食品原料使用。",
+        "unconfirmedSafety": true,
+        "note": "7 筆裡只有果實、莖、籽與刺人參、刺五加的莖是未確認。香瓜茄的中文別名含人參果，學名是 Solanum muricatum，不是高麗參。刺五加也不是這一支。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "黑參",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "ginsEnerG、WellNrich、高麗參、紅參也是 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Panax ginseng",
+        "category": "",
+        "resultCount": 7,
+        "matchedName": "人參花葉；三七花葉；刺五加；人參；西洋參；人參果實莖籽；刺五加莖",
+        "restrictionNote": "助手把關鍵字拆成 panax 與 ginseng。notoginseng 因為含有 ginseng 這個字串也會進來。",
+        "unconfirmedSafety": true,
+        "note": "三七與西洋參不是這張卡。未確認的是人參果實、莖、籽，以及刺五加的莖。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "人參",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "ginseng、黑參在添加物也是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "人參",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-16 06:16 的更新歷程沒有人參、黑參或 ginseng。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-16 06:03。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-17 對原料詳細頁的 curl 沒有拿到 HTTP 標頭。根與果實、莖、籽的句子依查詢助手 data.json，id 16974 與 16250。資料時間 2026-12-16 06:16。商品頁沒有寫部位，不能把「不得單一原料使用」直接換成這個黑參的許可。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "CJ BIO 產品頁：重複蒸與乾燥後的韓國黑參，人參皂苷 Rg3、Rk1、Rg5 合計至少 7 mg/g，並寫能量、平衡與日常使用。頁上寫有藥物動力學比較，說吸收高於紅參，沒有給人數或期刊。",
+      "首爾經濟日報 2026-11-29：公司說法是九蒸九曝的黑參原料品牌，供美國、歐洲與泰國的食品與保健品廠。英文稿註明譯自韓文，引句未必是原話。沒有寫毫克以外的功效數據。"
+    ],
+    "suggestedDosage": "產品頁的 Serving Size 寫 200 mg/day。新聞稿與 Fi Europe 新聞稿都沒有另外的公克。",
+    "dosageNote": "200 mg 是產品頁的一日份，不是試驗論文的劑量，這次也沒有打開到那篇藥物動力學原文。若對到的是人參根，平台寫不得單一原料使用；部位還沒對上之前，這句不能當成這一支已經符合。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "產品頁與 2026-11-18 的 Fi Europe 新聞稿都沒有專利號。首爾經濟日報寫的是歐盟與美國的商標申請，不是專利。查不到不寫成沒有。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "產品頁寫臨床藥物動力學，沒有寫期刊、人數或對照。這次沒有打開到以 ginsEnerG 或這個規格為材料的論文。不把一般人參文獻算成這一支。"
+  },
+  "evidenceLevels": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "CJ BIO to Showcase Next-Generation Taste & Nutrition Innovations at Fi Europe 2026",
+      "url": "https://www.prnewswire.com/news-releases/cj-bio-to-showcase-next-generation-taste--nutrition-innovations-at-fi-europe-2026-unveiling-tastenrich-harmony-koku-302938726.html",
+      "publisher": "PR Newswire",
+      "channel": "exhibition",
+      "accessed": "2026-12-17",
+      "whatItContributes": "2026-11-18。Fi Europe 2026 法蘭克福，11 月 17–19 日，攤位 42G4。營養區首次展出黑參機能原料。稿上沒有寫商品名 ginsEnerG、劑量或部位。TasteNrich Harmony KOKU 是同一攤的調味料，不是這張卡。"
+    },
+    {
+      "title": "WellNrich HERBAL Black Ginseng",
+      "url": "https://cjbio.net/wellnrich-herbal-black-ginseng",
+      "publisher": "CJ BIO",
+      "channel": "supplier_site",
+      "accessed": "2026-12-17",
+      "whatItContributes": "學名、Rg3＋Rk1＋Rg5 至少 7 mg/g、200 mg/日、首爾地址、NDIN 完成這句。沒有寫部位。"
+    },
+    {
+      "title": "Korean Food and Beauty Firms Push Into Global Wellness Market",
+      "url": "https://en.sedaily.com/business/2026/11/29/korean-food-and-beauty-firms-push-into-global-wellness",
+      "publisher": "Seoul Economic Daily",
+      "channel": "news",
+      "accessed": "2026-12-17",
+      "whatItContributes": "2026-11-29。九蒸九曝、供貨美國歐洲泰國，以及出口台灣的是益生菌不是這一支。英文為 AI 翻譯。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-17",
+    "notes": "從 Fi Europe 2026 的 CJ BIO 新聞稿進入營養區的黑參，再對到 cjbio.net 的 ginsEnerG 頁。人參果實、莖、籽是未確認，產品頁沒有寫部位。益生菌出口台灣不是這個原料。"
+  }
+}

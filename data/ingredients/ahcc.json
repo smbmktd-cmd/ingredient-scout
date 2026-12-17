@@ -1,0 +1,154 @@
+{
+  "id": "ahcc",
+  "example": false,
+  "names": {
+    "commonZh": "香菇菌絲體培養萃取物",
+    "commonEn": "cultured shiitake mycelia extract",
+    "trade": "AHCC（Amino Up 的商品名。頁上亦寫 Active Hexose Correlated Compound。華聯成品頁寫活力好 AHCC，那是成品名，不是另一個原料名）",
+    "scientific": "Lentinula edodes 的培養菌絲體。Amino Up 產品頁寫 shiitake mycelia。平台香菇這一筆同時寫 Lentinus edodes（Berk.）Sing 與 Lentinula edodes，部位含子實體與菌絲體。不是潔麗香菇 Lentinus lepideus。"
+  },
+  "supply": {
+    "supplierName": "Amino Up Co., Ltd.（株式会社アミノアップ）",
+    "supplierCountry": "日本。產品頁寫全部原料粉末只在札幌的工廠製造。",
+    "relationship": "taiwan_distributor",
+    "taiwanPartyName": "統園企業股份有限公司（Toong Yeuan Enterprise Co., Ltd.）。華聯科技事業有限公司另以成品頁自述總經銷，不是這張原料卡的原廠原料名單。",
+    "relationshipNote": "Amino Up 2026 年版經銷頁把統園列在 Exclusive Distributors，括號寫 Raw material。統園自己的機能性素材頁列了「香蕈菌絲體發酵萃取物 AHCC®」，該段沒有再寫獨家。華聯 iahcc.com.tw 寫自己是活力好 AHCC 的台灣總經銷，成分寫 AHCC 香蕈菌絲體發酵萃取物，並寫每日 3 g；那是成品頁的自述，不能升格成原料獨家。查核日 2026-12-18。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "香菇（id 17455）在原料是可用的 1 筆，學名含 Lentinula edodes，部位是子實體、菌絲體，備註空白。AHCC 是香菇菌絲體的培養萃取，落在這一筆的部位裡。另一筆潔麗香菇（id 17456）是 Lentinus lepideus 的子實體，不是這支。添加物沒有香菇、Lentinula 或 AHCC。",
+    "lookupDate": "2026-12-18",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "香菇",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "香菇；香蕈",
+        "restrictionNote": "id 17455。可供食品使用之原料。次分類菇蕈類及其來源製取之原料。外文 Shiitake mushroom。學名 Lentinus edodes （Berk.）Sing, Lentinula edodes。部位子實體、菌絲體。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "同一關鍵字另有 id 17456 太歲食用菌；潔麗香菇，學名 Lentinus lepideus，部位子實體。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Lentinula",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "香菇；香蕈",
+        "restrictionNote": "部位含子實體與菌絲體。",
+        "unconfirmedSafety": false,
+        "note": "AHCC、菌絲體這兩個詞在原料索引是 0 筆。商品名不在平台上。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "香菇",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "AHCC、Lentinula 在添加物也是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "香菇",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-18 06:19 的更新歷程沒有香菇、Lentinula 或 AHCC。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-18 06:06。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-18 對詳細頁 id 17383 的直接連線沒有拿到回應，香菇詳細頁同樣沒有另開成功。香菇的部位依查詢助手 data.json 的詳細頁，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17455 。資料時間 2026-12-18 06:19。列名的是香菇子實體與菌絲體，不是 AHCC 這個商品名。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Amino Up 產品頁：標準化的香菇菌絲體培養萃取，以乙醯化 α-1,4 葡聚醣區別於一般菇類的 β-葡聚醣；1989 年推出後，頁上寫全球已有超過 100 篇論文。這些是公司頁的句子。",
+      "2019 年 Journal of Immunology Research 綜述：口服 AHCC 的人體研究常見每日 3 g，並整理它對自然殺手細胞與 T 細胞的人體與動物、體外資料。健康成人 3 g、4 週的一小項對照裡，自然殺手細胞活性與安慰劑沒有顯著差別。",
+      "Japan Forward 2026-12-10（頁首標 Amino Up 贊助）引關西醫大在 ICNIM 2026 發表的第二期試驗：可切除或邊界可切除胰臟癌 230 人，雙盲隨機。文中寫手術後整體存活 AHCC 組尚未到達、安慰劑組 38.8 個月（P = 0.039）；135 名復發者的存活 36.3 個月對 19.9 個月（P = 0.008）。同文寫論文尚未刊出。Amino Up 2026-06-04 的英文稿只寫有這項試驗，沒有印這些存活數字。"
+    ],
+    "suggestedDosage": "華聯成品頁寫每日 3 g。2019 年綜述寫人體研究常見每日 3 g，並把 1–3 g 寫成對應 60 公斤成人的範圍。2026 年胰臟癌試驗的每日公克，Japan Forward 與原廠 6 月 4 日稿這次都沒有寫。",
+    "dosageNote": "3 g 是成品頁與綜述裡的研究用量，不是平台香菇列的法定上限；那一列沒有毫克。胰臟癌試驗的存活差是贊助報導裡的會議數字，不是這次讀到的期刊全文。不能把 3 g 套進那項還沒寫出劑量的試驗。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US20110065629A1",
+        "url": "https://patents.google.com/patent/US20110065629A1/en",
+        "note": "公開日 2011-03-17。受讓人 Amino Up Chemical Co., Ltd.。請求項寫含擔子菌菌絲體培養所得 active hexose correlated compound 的腸道營養劑，並點名 AHCC。這是公開申請案。品牌頁寫培養製程已取得專利，這次打開的頁沒有再印另一個核准號。"
+      }
+    ],
+    "note": "申請案講的是含 AHCC 的營養劑，不是這次核到的製程核准公告。沒有把說明書裡的菌種清單加成這張卡的原料組成。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "The Effects of AHCC, a Standardized Extract of Cultured Lentinula edodes Mycelia, on Natural Killer and T Cells in Health and Disease",
+        "url": "https://doi.org/10.1155/2019/3758576",
+        "note": "Journal of Immunology Research，2019。綜述。人體研究常見每日 3 g。健康志願者 3 g、4 週的自然殺手細胞活性沒有顯著差別。動物與體外資料同一篇一起整理。"
+      }
+    ],
+    "note": "2026 年胰臟癌第二期試驗在 Japan Forward 與原廠稿都寫論文尚未發表，所以不放進文獻出處，只留在新聞來源。綜述不是那項新試驗。"
+  },
+  "evidenceLevels": [
+    "in_vitro",
+    "animal",
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.aminoup.jp/en/wp-content/uploads/2018/07/AHCC_Powder_edited.jpg",
+      "localPath": "",
+      "caption": "Amino Up 英文產品頁的 AHCC_Powder 圖檔。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Latest Research on Integrative Medicine and Functional Foods Explored at ICNIM 2026",
+      "url": "https://japan-forward.com/research-integrative-medicine-and-functional-food-icnim-2026/",
+      "publisher": "Japan Forward",
+      "channel": "news",
+      "accessed": "2026-12-18",
+      "whatItContributes": "2026-12-10。頁首寫 Amino Up 贊助。230 人胰臟癌第二期試驗的存活數字、P 值，以及論文尚未刊出。沒有寫每日公克，也沒有寫台灣公司。"
+    },
+    {
+      "title": "AHCC Immune modulator derived from Cultured Mushroom Mycelia",
+      "url": "https://www.aminoup.jp/en/products/ahcc/",
+      "publisher": "Amino Up",
+      "channel": "supplier_site",
+      "accessed": "2026-12-18",
+      "whatItContributes": "香菇菌絲體、札幌製造、乙醯化 α-葡聚醣，以及超過 100 篇論文的公司說法。"
+    },
+    {
+      "title": "AHCC Distributors",
+      "url": "https://www.aminoup.jp/en/products/ahcc/ahcc-distributor/",
+      "publisher": "Amino Up",
+      "channel": "supplier_site",
+      "accessed": "2026-12-18",
+      "whatItContributes": "台灣原料經銷寫統園企業，標成 Raw material，放在 Exclusive Distributors 標題下。"
+    },
+    {
+      "title": "Journal of Immunology Research 10.1155/2019/3758576",
+      "url": "https://doi.org/10.1155/2019/3758576",
+      "publisher": "Journal of Immunology Research",
+      "channel": "paper",
+      "accessed": "2026-12-18",
+      "whatItContributes": "人體 3 g、動物與體外資料的綜述範圍，以及健康成人小樣本沒有顯著差別的那一句。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-18",
+    "notes": "從 2026-12-10 的 Japan Forward 會議報導進入，再對到原廠產品頁、經銷頁、2019 年綜述與 US20110065629A1。統園頁自己也列了 AHCC。華聯是成品。潔麗香菇不是這張卡。"
+  }
+}

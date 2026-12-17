@@ -1,0 +1,159 @@
+{
+  "id": "citrapeak",
+  "example": false,
+  "names": {
+    "commonZh": "α-醣化橙皮苷（單葡糖基橙皮苷）",
+    "commonEn": "alpha-glycosyl hesperidin (monoglucosyl hesperidin)",
+    "trade": "CITRAPEAK（台灣長瀨頁寫 CITRAPEAK。Nutritional Outlook 寫 CitraPeak、Citrapeak。幾種大小寫都留下）",
+    "scientific": "不適用單一植物學名。長瀨頁寫主成分是單葡糖基橙皮苷，由柑橘的橙皮苷再以酵素接上葡萄糖。平台製作說明寫柑橘類果皮、果汁或種子經鹼性水溶液取得橙皮苷，再以環狀糊精葡萄糖基轉移酶反應。不是未確認的橙皮苷純化物，也不是添加物甲基柑果苷。"
+  },
+  "supply": {
+    "supplierName": "長瀨微態生物科技株式會社（ナガセヴィータ。台灣長瀨頁寫原公司名株式會社林原）。歐洲上市稿的銷售方寫 Prinova。",
+    "supplierCountry": "日本。規格頁的製造元寫ナガセヴィータ株式会社。台灣頁的著作權人是 Nagase Taiwan Co., Ltd.",
+    "relationship": "direct",
+    "taiwanPartyName": "台灣長瀨（Nagase Taiwan Co., Ltd.）。漢馨科技有限公司的產品頁另列同一商品名。",
+    "relationshipNote": "台灣長瀨官網自己放了 CITRAPEAK 產品頁，著作權寫 NAGASE TAIWAN CO., LTD.。漢馨產品頁把原廠寫成 Nagase、產地日本，並在專利欄寫「無」，沒有寫代理、總代理或獨家。兩頁並存，不把漢馨升格為原廠經銷，也不把長瀨台灣頁寫成獨家。查核日 2026-12-18。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "α-醣化橙皮苷（id 17381）列為可用原料，含量要 30% 以上，水溶液要澄清，每日以 α-醣化橙皮苷計 450 mg。用 hesperidin 搜還會命中未確認的橙皮苷純化物（id 16545，尚不得用於食品），以及添加物甲基柑果苷（id 207）。這張卡是醣化型，不是那兩筆。長瀨規格寫單葡糖基橙皮苷 75.0–85.0%。",
+    "lookupDate": "2026-12-18",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "醣化橙皮苷",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "α-醣化橙皮苷；α-醣化柑果苷",
+        "restrictionNote": "id 17381。可供食品使用之原料。外文 α-glycosyl hesperidin。須由柑橘類果皮、果汁或種子經鹼性水溶液取得橙皮苷，再以環狀糊精葡萄糖基轉移酶反應，製成淡黃至黃褐色粉末。含量 30% 以上。0.5 公克溶於 100 毫升水應澄清。重金屬（以鉛計）20 微克/公克以下，鉛 10 微克/公克以下，砷（以 As2O3 計）2.0 微克/公克以下。每日食用限量以 α-醣化橙皮苷計 450 毫克。",
+        "unconfirmedSafety": false,
+        "note": "公告字號衛授食字第1131301534號，113 年 7 月 11 日。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "hesperidin",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "α-醣化橙皮苷；柑果苷；橙皮苷",
+        "restrictionNote": "id 16545 柑果苷；橙皮苷，外文 Hesperidin，部位純化物，大分類未確認安全性尚不得使用之原料。備註：非屬准用之食品添加物或可供食品使用之原料，尚不得用於食品。",
+        "unconfirmedSafety": true,
+        "note": "未確認的是純化物那一筆。CITRAPEAK 這個商品名在原料是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "hesperidin",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "甲基柑果苷（維生素P）",
+        "restrictionNote": "id 207。外文 Methyl Hesperidin。本品可於各類食品中視實際需要適量使用。",
+        "unconfirmedSafety": false,
+        "note": "甲基柑果苷不是 α-醣化橙皮苷。橙皮苷、醣化在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "橙皮苷",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-18 06:19 的更新歷程沒有橙皮苷、hesperidin 或 CITRAPEAK。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-18 06:06。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-18 對 consumer.fda.gov.tw 詳細頁的直接連線沒有拿到回應。限制原文另見行政院公報所載衛授食字第1131301534號的 α-醣化橙皮苷專則，每日 450 毫克與查詢助手一致。資料時間 2026-12-18 06:19。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "台灣長瀨頁：酵素把橙皮苷與葡萄糖接在一起，主成分是單葡糖基橙皮苷，水溶性寫成原來的 10 萬倍。日本規格頁寫總橙皮素配糖體 85.0% 以上、單葡糖基橙皮苷 75.0–85.0%。",
+      "Nutritional Outlook 2025-05-21 引 Prinova 新聞稿：把 hesperidin 接在木薯澱粉上，並寫溶解度是一般橙皮苷的 10 萬倍、生物利用度 347 倍，定位運動前。長瀨自己的頁寫的是酵素接葡萄糖，沒有寫木薯澱粉。兩種製程句子都留下。",
+      "2004 年 Journal of Nutritional Science and Vitaminology 摘要：葡糖基橙皮苷 100 或 500 mg／日、6 週。高三酸甘油酯類型的血清三酸甘油酯下降；膽固醇幾乎沒變。論文用的名稱是 G-hesperidin，沒有寫 CITRAPEAK。2016 年另一篇摘要寫林原提供的原料含單葡糖基橙皮苷超過 75%，並寫單獨或併用咖啡因對血清三酸甘油酯相對安慰劑沒有差別。"
+    ],
+    "suggestedDosage": "平台每日上限是 450 mg，以 α-醣化橙皮苷計。2004 年研究用 100 或 500 mg／日；500 mg 超過這個上限。長瀨規格頁與 Nutritional Outlook 這次讀到的段落都沒有另寫建議食用量。",
+    "dosageNote": "450 mg 是原料公告的每日上限，不是供應商建議。500 mg 的研究劑量不能直接當成台灣可用劑量。2016 年脂肪面積的顯著差異出現在葡糖基橙皮苷再加 50 或 75 mg 咖啡因的組，不是這張卡的單獨原料。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "漢馨產品頁的專利欄寫「無」。長瀨台灣頁、日本規格頁與 Nutritional Outlook 這次打開的段落都沒有印專利號。沒有把漢馨的「無」當成專利資料庫已經查完。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effects of Glucosyl Hesperidin on Serum Lipids in Hyperlipidemic Subjects",
+        "url": "https://doi.org/10.3177/jnsv.50.211",
+        "note": "Journal of Nutritional Science and Vitaminology，2004。100 或 500 mg／日、6 週。高三酸甘油酯亞組的三酸甘油酯下降。讀的是摘要。名稱是 G-hesperidin。"
+      },
+      {
+        "title": "Oral intake of a combination of glucosyl hesperidin and caffeine elicits an anti-obesity effect",
+        "url": "https://doi.org/10.1186/s12937-016-0123-7",
+        "note": "Nutrition Journal，2016。原料由林原提供，單葡糖基橙皮苷超過 75%。摘要寫血清三酸甘油酯相對安慰劑沒有差別。脂肪面積的顯著結果在併用咖啡因的組。"
+      }
+    ],
+    "note": "兩篇都沒有使用 CITRAPEAK 這個商標。2004 年與 2016 年對三酸甘油酯的句子不一致，都留下。Nutritional Outlook 引用的大鼠生物利用度與體表溫度論文這次沒有打開。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://group.nagase.com/tw/images/pro002-28.jpg",
+      "localPath": "",
+      "caption": "台灣長瀨 CITRAPEAK 產品頁的頁面圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Prinova launches CitraPeak in the European marketplace",
+      "url": "https://www.nutritionaloutlook.com/view/prinova-launches-citrapeak-in-the-european-marketplace",
+      "publisher": "Nutritional Outlook",
+      "channel": "industry_report",
+      "accessed": "2026-12-18",
+      "whatItContributes": "2025-05-21。Prinova 在歐洲推出，並寫 Vitafoods Europe 2025 攤位 CC.B38。溶解度、347 倍與木薯澱粉是新聞稿轉述。"
+    },
+    {
+      "title": "CITRAPEAK α醣化橙皮苷",
+      "url": "https://group.nagase.com/tw/business/life/5.html",
+      "publisher": "台灣長瀨",
+      "channel": "supplier_site",
+      "accessed": "2026-12-18",
+      "whatItContributes": "商品名、單葡糖基橙皮苷、酵素接葡萄糖，以及水溶性 10 萬倍的公司句子。"
+    },
+    {
+      "title": "シトラピーク",
+      "url": "https://www.nagase.com/jp/ja/products/food-nutrition-citrapeak",
+      "publisher": "NAGASE",
+      "channel": "supplier_site",
+      "accessed": "2026-12-18",
+      "whatItContributes": "製造元ナガセヴィータ。單葡糖基橙皮苷 75.0–85.0%，總橙皮素配糖體 85.0% 以上。沒有寫木薯澱粉。"
+    },
+    {
+      "title": "What are nutraceutical suppliers showcasing at FiE 2026?",
+      "url": "https://www.nutraingredients.com/Article/2026/11/17/supplement-industry-must-sees-at-fi-europe-2026/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-12-18",
+      "whatItContributes": "2026-11-17。Prinova 攤位 31G32 的 Citrus Blast 樣品寫了 Citrapeak hesperidin，同時列了 L-瓜胺酸、B 群與咖啡因。瓜胺酸純化物不是這張卡。"
+    },
+    {
+      "title": "Journal of Nutritional Science and Vitaminology 10.3177/jnsv.50.211",
+      "url": "https://doi.org/10.3177/jnsv.50.211",
+      "publisher": "Journal of Nutritional Science and Vitaminology",
+      "channel": "paper",
+      "accessed": "2026-12-18",
+      "whatItContributes": "100 與 500 mg／日、6 週，以及高三酸甘油酯亞組的方向。500 mg 超過台灣 450 mg 上限。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-18",
+    "notes": "從 Nutritional Outlook 2025-05-21 的 CitraPeak 歐洲上市稿進入，再對到台灣長瀨、日本規格頁、漢馨產品頁與兩篇葡糖基橙皮苷摘要。Fi Europe 2026 的預告把 Citrapeak 寫進含 L-瓜胺酸的樣品飲料；瓜胺酸純化物是另一筆未確認原料，不是這張卡。橙皮苷純化物也不是。"
+  }
+}

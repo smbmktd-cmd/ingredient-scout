@@ -6,6 +6,743 @@
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-18",
+      "example": false,
+      "notes": "正式五筆。主管道：AHCC 為新聞；NIROX、AyuFlex 為展覽；CitraPeak 為產業報導；富味鄉芝麻素從製造商規格頁進入。未收未確認項目：鋸棕櫚、假馬齒莧、芒果葉、吡咯喹啉醌、水飛薊、瓜胺酸純化物、棕櫚生育三烯酚、短柄野芝麻、橙皮苷純化物。高仲的迷迭香萃取沒有寫 NIROX。漢馨寫專利無。10% 芝麻素低於含量下限。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 2026-12-10 的 Japan Forward 會議報導進入，再對到原廠產品頁、經銷頁、2019 年綜述與 US20110065629A1。統園頁自己也列了 AHCC。華聯是成品。潔麗香菇不是這張卡。",
+            "scoutDate": "2026-12-18"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Amino Up 產品頁：標準化的香菇菌絲體培養萃取，以乙醯化 α-1,4 葡聚醣區別於一般菇類的 β-葡聚醣；1989 年推出後，頁上寫全球已有超過 100 篇論文。這些是公司頁的句子。",
+              "2019 年 Journal of Immunology Research 綜述：口服 AHCC 的人體研究常見每日 3 g，並整理它對自然殺手細胞與 T 細胞的人體與動物、體外資料。健康成人 3 g、4 週的一小項對照裡，自然殺手細胞活性與安慰劑沒有顯著差別。",
+              "Japan Forward 2026-12-10（頁首標 Amino Up 贊助）引關西醫大在 ICNIM 2026 發表的第二期試驗：可切除或邊界可切除胰臟癌 230 人，雙盲隨機。文中寫手術後整體存活 AHCC 組尚未到達、安慰劑組 38.8 個月（P = 0.039）；135 名復發者的存活 36.3 個月對 19.9 個月（P = 0.008）。同文寫論文尚未刊出。Amino Up 2026-06-04 的英文稿只寫有這項試驗，沒有印這些存活數字。"
+            ],
+            "dosageNote": "3 g 是成品頁與綜述裡的研究用量，不是平台香菇列的法定上限；那一列沒有毫克。胰臟癌試驗的存活差是贊助報導裡的會議數字，不是這次讀到的期刊全文。不能把 3 g 套進那項還沒寫出劑量的試驗。",
+            "suggestedDosage": "華聯成品頁寫每日 3 g。2019 年綜述寫人體研究常見每日 3 g，並把 1–3 g 寫成對應 60 公斤成人的範圍。2026 年胰臟癌試驗的每日公克，Japan Forward 與原廠 6 月 4 日稿這次都沒有寫。"
+          },
+          "evidenceLevels": [
+            "in_vitro",
+            "animal",
+            "clinical"
+          ],
+          "example": false,
+          "id": "ahcc",
+          "images": [
+            {
+              "caption": "Amino Up 英文產品頁的 AHCC_Powder 圖檔。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.aminoup.jp/en/wp-content/uploads/2018/07/AHCC_Powder_edited.jpg"
+            }
+          ],
+          "literature": {
+            "note": "2026 年胰臟癌第二期試驗在 Japan Forward 與原廠稿都寫論文尚未發表，所以不放進文獻出處，只留在新聞來源。綜述不是那項新試驗。",
+            "refs": [
+              {
+                "note": "Journal of Immunology Research，2019。綜述。人體研究常見每日 3 g。健康志願者 3 g、4 週的自然殺手細胞活性沒有顯著差別。動物與體外資料同一篇一起整理。",
+                "title": "The Effects of AHCC, a Standardized Extract of Cultured Lentinula edodes Mycelia, on Natural Killer and T Cells in Health and Disease",
+                "url": "https://doi.org/10.1155/2019/3758576"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "cultured shiitake mycelia extract",
+            "commonZh": "香菇菌絲體培養萃取物",
+            "scientific": "Lentinula edodes 的培養菌絲體。Amino Up 產品頁寫 shiitake mycelia。平台香菇這一筆同時寫 Lentinus edodes（Berk.）Sing 與 Lentinula edodes，部位含子實體與菌絲體。不是潔麗香菇 Lentinus lepideus。",
+            "trade": "AHCC（Amino Up 的商品名。頁上亦寫 Active Hexose Correlated Compound。華聯成品頁寫活力好 AHCC，那是成品名，不是另一個原料名）"
+          },
+          "patent": {
+            "note": "申請案講的是含 AHCC 的營養劑，不是這次核到的製程核准公告。沒有把說明書裡的菌種清單加成這張卡的原料組成。",
+            "refs": [
+              {
+                "note": "公開日 2011-03-17。受讓人 Amino Up Chemical Co., Ltd.。請求項寫含擔子菌菌絲體培養所得 active hexose correlated compound 的腸道營養劑，並點名 AHCC。這是公開申請案。品牌頁寫培養製程已取得專利，這次打開的頁沒有再印另一個核准號。",
+                "title": "US20110065629A1",
+                "url": "https://patents.google.com/patent/US20110065629A1/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-18",
+              "channel": "news",
+              "publisher": "Japan Forward",
+              "title": "Latest Research on Integrative Medicine and Functional Foods Explored at ICNIM 2026",
+              "url": "https://japan-forward.com/research-integrative-medicine-and-functional-food-icnim-2026/",
+              "whatItContributes": "2026-12-10。頁首寫 Amino Up 贊助。230 人胰臟癌第二期試驗的存活數字、P 值，以及論文尚未刊出。沒有寫每日公克，也沒有寫台灣公司。"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "supplier_site",
+              "publisher": "Amino Up",
+              "title": "AHCC Immune modulator derived from Cultured Mushroom Mycelia",
+              "url": "https://www.aminoup.jp/en/products/ahcc/",
+              "whatItContributes": "香菇菌絲體、札幌製造、乙醯化 α-葡聚醣，以及超過 100 篇論文的公司說法。"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "supplier_site",
+              "publisher": "Amino Up",
+              "title": "AHCC Distributors",
+              "url": "https://www.aminoup.jp/en/products/ahcc/ahcc-distributor/",
+              "whatItContributes": "台灣原料經銷寫統園企業，標成 Raw material，放在 Exclusive Distributors 標題下。"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "paper",
+              "publisher": "Journal of Immunology Research",
+              "title": "Journal of Immunology Research 10.1155/2019/3758576",
+              "url": "https://doi.org/10.1155/2019/3758576",
+              "whatItContributes": "人體 3 g、動物與體外資料的綜述範圍，以及健康成人小樣本沒有顯著差別的那一句。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_distributor",
+            "relationshipNote": "Amino Up 2026 年版經銷頁把統園列在 Exclusive Distributors，括號寫 Raw material。統園自己的機能性素材頁列了「香蕈菌絲體發酵萃取物 AHCC®」，該段沒有再寫獨家。華聯 iahcc.com.tw 寫自己是活力好 AHCC 的台灣總經銷，成分寫 AHCC 香蕈菌絲體發酵萃取物，並寫每日 3 g；那是成品頁的自述，不能升格成原料獨家。查核日 2026-12-18。",
+            "supplierCountry": "日本。產品頁寫全部原料粉末只在札幌的工廠製造。",
+            "supplierName": "Amino Up Co., Ltd.（株式会社アミノアップ）",
+            "taiwanPartyName": "統園企業股份有限公司（Toong Yeuan Enterprise Co., Ltd.）。華聯科技事業有限公司另以成品頁自述總經銷，不是這張原料卡的原廠原料名單。"
+          },
+          "tfda": {
+            "evidenceNotes": "香菇（id 17455）在原料是可用的 1 筆，學名含 Lentinula edodes，部位是子實體、菌絲體，備註空白。AHCC 是香菇菌絲體的培養萃取，落在這一筆的部位裡。另一筆潔麗香菇（id 17456）是 Lentinus lepideus 的子實體，不是這支。添加物沒有香菇、Lentinula 或 AHCC。",
+            "lookupDate": "2026-12-18",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-18 對詳細頁 id 17383 的直接連線沒有拿到回應，香菇詳細頁同樣沒有另開成功。香菇的部位依查詢助手 data.json 的詳細頁，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17455 。資料時間 2026-12-18 06:19。列名的是香菇子實體與菌絲體，不是 AHCC 這個商品名。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "香菇",
+                "matchedName": "香菇；香蕈",
+                "note": "同一關鍵字另有 id 17456 太歲食用菌；潔麗香菇，學名 Lentinus lepideus，部位子實體。",
+                "restrictionNote": "id 17455。可供食品使用之原料。次分類菇蕈類及其來源製取之原料。外文 Shiitake mushroom。學名 Lentinus edodes （Berk.）Sing, Lentinula edodes。部位子實體、菌絲體。備註空白。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Lentinula",
+                "matchedName": "香菇；香蕈",
+                "note": "AHCC、菌絲體這兩個詞在原料索引是 0 筆。商品名不在平台上。",
+                "restrictionNote": "部位含子實體與菌絲體。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "香菇",
+                "matchedName": "",
+                "note": "AHCC、Lentinula 在添加物也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "香菇",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-18 06:19 的更新歷程沒有香菇、Lentinula 或 AHCC。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-18 06:06。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Fi Europe 2026 的 NIROX 展品頁進入，再對到 Ingredients Network 的同文與高仲的迷迭香萃取頁。高仲沒有寫這個商標。迷迭香精油不是這張卡。",
+            "scoutDate": "2026-12-18"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Fi Europe 2026 展品頁：脂溶性粉末，來自迷迭香葉，含鼠尾草酸，用來延緩脂質氧化、維持新鮮與延長保存期限，並寫可作為合成抗氧化劑的植物替代。適合油脂、肉品、零食等含脂食品。這些是展品頁的句子，不是臨床終點。"
+            ],
+            "dosageNote": "2%–70% 是展品頁公司介紹裡的規格範圍，不是吃進體內的劑量。添加物表的 mg/kg 是食品中的濃度上限，而且限製造或加工必須時使用。這次沒有讀到人體功效試驗。",
+            "suggestedDosage": "展品頁沒有寫每日公克。Agrin 在同一頁的公司介紹寫迷迭香抗氧化萃取有粉末與液體，鼠尾草酸濃度從 2% 到 70%，可依需求調整。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "nirox",
+          "images": [
+            {
+              "caption": "Fi Europe 2026 展品頁公開的頁面圖。",
+              "localPath": "",
+              "source": "exhibition",
+              "url": "https://static.swapcard.com/public/images/133e5ac8cba94ba1b26da9dda7bdc7bc.png"
+            }
+          ],
+          "literature": {
+            "note": "展品頁沒有附論文。這次沒有打開鼠尾草酸的人體或動物試驗全文，證據等級先留空。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "rosemary leaf antioxidant extract (carnosic acid)",
+            "commonZh": "迷迭香葉抗氧化萃取（鼠尾草酸）",
+            "scientific": "展品頁寫 carefully selected rosemary leaves，沒有印拉丁學名。平台迷迭香的學名是 Rosmarinus officinalis L.。這一支寫的是葉的脂溶萃取。不是花與莖那一列，也不是迷迭香精油。",
+            "trade": "NIROX（Agrin Maroc 在 Fi Europe 2026 展品頁的商品名。頁上寫 NIROX）"
+          },
+          "patent": {
+            "note": "展品頁與 Ingredients Network 的同文沒有印專利號。這次沒有另做完 NIROX 或 Agrin 的專利檢索，所以不填無。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-18",
+              "channel": "exhibition",
+              "publisher": "Fi Europe 2026 展品頁",
+              "title": "NIROX Rosemary Antioxidant Extract",
+              "url": "https://visitor.figlobal.com/event/fi-europe2026/product/UHJvZHVjdF8xNTcxNDk3",
+              "whatItContributes": "商品名 NIROX、Agrin Maroc、攤位 51B34A、迷迭香葉、脂溶粉末、鼠尾草酸，以及 2%–70% 的公司介紹。"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "exhibition",
+              "publisher": "Ingredients Network",
+              "title": "NIROX Rosemary Antioxidant Extract",
+              "url": "https://www.ingredientsnetwork.com/nirox-rosemary-antioxidant-extract-prod1329444.html",
+              "whatItContributes": "與展品頁相同的產品句子，並寫費斯的地址與信箱。沒有寫台灣公司。"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "other",
+              "publisher": "高仲企業有限公司",
+              "title": "高仲企業 迷迭香萃取物",
+              "url": "https://www.kenfirst.com.tw/Product_main.aspx?ContID=552&MenuID=23&UpMenuID=2",
+              "whatItContributes": "台灣公司自述代理迷迭香萃取物、20 公斤包裝。沒有寫 NIROX 或 Agrin，不能當成這支的經銷證明。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-18 以 NIROX、Agrin Maroc、Agrin、迷迭香萃取、迷迭香、鼠尾草酸、carnosic acid，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。打開的高仲頁寫「我們公司所代理的迷迭香萃取物」，包裝 20 公斤，用途寫保鮮、抗氧化、防止油耗味，沒有出現 NIROX、Agrin 或鼠尾草酸百分比。花草引力頁的迷迭香是愛爾蘭精油品牌 The Nature of Things 的純精油，不是這支脂溶粉末。發布前再以「NIROX 台灣」「Agrin 迷迭香 代理」複查，沒有打開到把 NIROX 寫成代理的頁。高仲是同名植物萃取的公司自述，不是原廠經銷名單。查核日 2026-12-18。",
+            "supplierCountry": "摩洛哥。Ingredients Network 的同一則展品說明寫地址 Quartier Industriel Sidi Brahim，B.P. 1683，30003 Fès。Fi Europe 2026 攤位 51B34A。",
+            "supplierName": "Agrin Maroc",
+            "taiwanPartyName": "高仲企業有限公司（自述代理迷迭香萃取物，頁上沒有寫 NIROX 或 Agrin）"
+          },
+          "tfda": {
+            "evidenceNotes": "迷迭香葉（id 16852）可供直接食用，學名 Rosmarinus officinalis L.，備註空白。花、莖是另一筆（id 16797），也沒有備註。添加物另有迷迭香萃取物（id 861），以鼠尾草酸與鼠尾草酚總量訂食品中的濃度，3 歲以上膠囊、錠狀、粉狀與液態膳食補充品是 400 mg/kg 以下，且限於製造或加工必須時使用。NIROX 是葉的脂溶抗氧化萃取，原料與添加物都命中。",
+            "lookupDate": "2026-12-18",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-18 對 consumer.fda.gov.tw 詳細頁的直接連線沒有拿到回應。葉與添加物萃取物的欄位依查詢助手 data.json，詳細頁 id 16852 與添加物 id 861。資料時間 2026-12-18 06:19。400 mg/kg 是補充品裡兩種酚的濃度上限，不是每日公克。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "迷迭香",
+                "matchedName": "迷迭香",
+                "note": "Rosemary 也是這 2 筆。NIROX、鼠尾草酸、carnosic 在原料是 0 筆。",
+                "restrictionNote": "id 16852：可供食品使用之原料，次分類可供直接食用，學名 Rosmarinus officinalis L.，部位葉，備註空白。id 16797：同一學名，部位花、莖，次分類供茶包、膳食調理包或萃取後作為原料，備註空白。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "迷迭香",
+                "matchedName": "迷迭香萃取物",
+                "note": "rosemary 也命中這一筆。NIROX 這個商品名在添加物是 0 筆。",
+                "restrictionNote": "id 861。類別抗氧化劑。外文 Extracts of Rosemary。使用限制：限於食品製造或加工必須時使用。膳食補充品項寫 3 歲以上族群之膠囊、錠狀、粉狀及液態膳食補充品，用量以鼠尾草酸及鼠尾草酚總量計 400 mg/kg 以下。油脂、肉品、零食等另有各自的 mg/kg 上限。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "迷迭香",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-18 06:19 的更新歷程沒有迷迭香、rosemary 或鼠尾草酸。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-18 06:06。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從展會產品頁的仕琦 AyuFlex 進入，再對到仕琦產品頁、2026-04-29 研討會稿、2017 年試驗與 US10500240B2。專利權利人寫 Natreon，商品頁寫 Kerry。毗黎勒不是這張卡。",
+            "scoutDate": "2026-12-18"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "2017 年 BMC 試驗摘要：105 名過重、休息時膝蓋不痛但活動時會不適的成人，84 天。AyuFlex1 是每次 250 mg、每日兩次；AyuFlex2 是每次 500 mg、每日兩次。摘要寫與安慰劑相比，第 84 天合併兩劑量後 mKOOS 總分改善（P = 0.023）。同段有多項寫的是相對基線，不是每一項都另行寫相對安慰劑。兩劑量之間多數終點沒有顯著差別。沒有不良事件，安全指標留在常規範圍。登錄 NCT02589249。",
+              "Kerry Health and Nutrition Institute 頁：水萃取，標準化訶子酸與訶黎勒酸合計寫法是 ≥ 27.0%，低分子量可水解單寧 ≥ 39.0%。這是機構頁的規格句子。"
+            ],
+            "dosageNote": "500 mg 與 1000 mg 是這篇試驗的兩種每日總量，不是平台訶子列的法定上限；那一列沒有毫克。專利請求項是治療用途的範圍，不是仕琦頁上的食用量。仕琦產品頁這次沒有印每日公克。",
+            "suggestedDosage": "試驗用的是每日 500 mg（250 mg 兩次）或每日 1000 mg（500 mg 兩次），共 84 天。摘要寫較低劑量在多數終點與高劑量沒有顯著差別。US10500240B2 的請求項另寫約 500–1000 mg／日，以及另一項約 100–5000 mg／日。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "ayuflex",
+          "images": [
+            {
+              "caption": "仕琦 AyuFlex 產品頁的商品圖檔。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.skyrich.com.tw/data/goods/1764317087W8CXI_0.png"
+            }
+          ],
+          "literature": {
+            "note": "摘要把部分指標寫成相對基線。COMP 只有傾向（P = 0.104）。不把傾向寫成已達標。",
+            "refs": [
+              {
+                "note": "BMC Complementary and Alternative Medicine，2017-10-02。105 人、84 天、250 mg 或 500 mg 每日兩次。NCT02589249。讀的是摘要。",
+                "title": "Effects of dietary supplementation with a standardized aqueous extract of Terminalia chebula fruit (AyuFlex) on joint mobility, comfort, and functional capacity in healthy overweight subjects",
+                "url": "https://doi.org/10.1186/s12906-017-1977-8"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Terminalia chebula fruit aqueous extract",
+            "commonZh": "訶子果實水萃取",
+            "scientific": "Terminalia chebula 的果實。2017 年試驗寫 standardized aqueous extract of Terminalia chebula fruit。平台訶子的學名是 Terminalia chebula Retzius，部位果實。不是同屬的毗黎勒 Terminalia bellirica。",
+            "trade": "AyuFlex（仕琦產品頁與 Kerry Health and Nutrition Institute 頁的商品名。頁上亦寫 AyuFlex）"
+          },
+          "patent": {
+            "note": "專利上的兩種酸百分比是「各約」，KHNI 頁寫的是兩種酸 ≥ 27.0% 的合併句子。兩處規格沒有對成同一張表。",
+            "refs": [
+              {
+                "note": "核准日 2019-12-10。受讓人 Natreon Inc.。請求項寫訶子萃取的可水解單寧，約 8–25% 訶黎勒酸與約 15–30% 訶子酸，用於骨關節炎。狀態頁寫 Active，到期日欄寫 2036-07-22。這次沒有核對 Kerry 是否為現在的權利人。",
+                "title": "US10500240B2",
+                "url": "https://patents.google.com/patent/US10500240B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-18",
+              "channel": "exhibition",
+              "publisher": "亞洲美容保養．生技保健大展 參展產品頁",
+              "title": "訶子萃取物 AyuFlex",
+              "url": "https://www.chanchao.com.tw/healthcos/visitorProductDetail.asp?no=217526",
+              "whatItContributes": "廠商名稱仕琦。頁面標題寫 2027 亞洲美容保養．生技保健大展，同一站導覽同時有 2026 參展商產品。沒有把這兩個年份收成一個。"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "news",
+              "publisher": "仕琦",
+              "title": "KERRY 植萃素材應用研討會",
+              "url": "https://www.skyrich.com.tw/news.php?act=view&no=22",
+              "whatItContributes": "2026-04-29 台北喜來登。議程寫訶子萃取物 Ayuflex。這是主辦方自己的會後稿。"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "supplier_site",
+              "publisher": "仕琦",
+              "title": "訶子萃取物 AyuFlex",
+              "url": "https://www.skyrich.com.tw/product.php?act=view&no=96",
+              "whatItContributes": "商品名、KERRY、水溶性與單寧的公司句子。沒有印每日毫克。"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "paper",
+              "publisher": "BMC Complementary and Alternative Medicine",
+              "title": "BMC 10.1186/s12906-017-1977-8",
+              "url": "https://doi.org/10.1186/s12906-017-1977-8",
+              "whatItContributes": "84 天、兩種劑量、mKOOS 的 P 值，以及相對基線的那些指標。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "仕琦產品頁把 AyuFlex 寫成 KERRY 集團的訶子萃取，地址在台北市新生南路。2026-04-30 的仕琦稿寫 2026-04-29 台北喜來登的 Kerry 研討會介紹了訶子萃取物 Ayuflex。展會產品頁的廠商名稱也是仕琦。仕琦首頁有「獨家代理」的公司自述，產品頁這次沒有再寫獨家，也沒有出示 Kerry 的經銷名單。關係依仕琦自述，不升格為原廠證實的獨家代理。查核日 2026-12-18。",
+            "supplierCountry": "仕琦與 KHNI 頁寫 Kerry，這次打開的頁沒有寫製造國。專利受讓人是 Natreon Inc.，公開文本這次沒有再寫工廠地址。",
+            "supplierName": "Kerry。美國專利 US10500240B2 的受讓人寫 Natreon Inc.",
+            "taiwanPartyName": "仕琦股份有限公司（Sky Rich）"
+          },
+          "tfda": {
+            "evidenceNotes": "訶子（id 16815）在原料是可用的 1 筆，外文 Myrobalan，學名 Terminalia chebula Retzius，部位果實，次分類是供茶包、膳食調理包或萃取後作為原料，備註空白。AyuFlex 是這個果實的水萃取。添加物沒有訶子或 Terminalia chebula。毗黎勒是另一個學名，不在這次的訶子搜尋結果裡。",
+            "lookupDate": "2026-12-18",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-18 對 consumer.fda.gov.tw 詳細頁的直接連線沒有拿到回應。訶子欄位依查詢助手 data.json，詳細頁 id 16815。資料時間 2026-12-18 06:19。列名的是訶子果實，不是 AyuFlex 這個商品名。kerry.com 上這次試過的產品網址回 404。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "訶子",
+                "matchedName": "訶子",
+                "note": "id 16815。Terminalia chebula 也是這 1 筆。AyuFlex 在原料是 0 筆。",
+                "restrictionNote": "可供食品使用之原料。次分類草、木本植物類(1)供茶包、膳食調理包或萃取後作為原料。外文 Myrobalan。學名 Terminalia chebula Retzius。部位果實。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "訶子",
+                "matchedName": "",
+                "note": "Terminalia、AyuFlex 在添加物也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "訶子",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-18 06:19 的更新歷程沒有訶子、Terminalia chebula 或 AyuFlex。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-18 06:06。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Nutritional Outlook 2025-05-21 的 CitraPeak 歐洲上市稿進入，再對到台灣長瀨、日本規格頁、漢馨產品頁與兩篇葡糖基橙皮苷摘要。Fi Europe 2026 的預告把 Citrapeak 寫進含 L-瓜胺酸的樣品飲料；瓜胺酸純化物是另一筆未確認原料，不是這張卡。橙皮苷純化物也不是。",
+            "scoutDate": "2026-12-18"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "台灣長瀨頁：酵素把橙皮苷與葡萄糖接在一起，主成分是單葡糖基橙皮苷，水溶性寫成原來的 10 萬倍。日本規格頁寫總橙皮素配糖體 85.0% 以上、單葡糖基橙皮苷 75.0–85.0%。",
+              "Nutritional Outlook 2025-05-21 引 Prinova 新聞稿：把 hesperidin 接在木薯澱粉上，並寫溶解度是一般橙皮苷的 10 萬倍、生物利用度 347 倍，定位運動前。長瀨自己的頁寫的是酵素接葡萄糖，沒有寫木薯澱粉。兩種製程句子都留下。",
+              "2004 年 Journal of Nutritional Science and Vitaminology 摘要：葡糖基橙皮苷 100 或 500 mg／日、6 週。高三酸甘油酯類型的血清三酸甘油酯下降；膽固醇幾乎沒變。論文用的名稱是 G-hesperidin，沒有寫 CITRAPEAK。2016 年另一篇摘要寫林原提供的原料含單葡糖基橙皮苷超過 75%，並寫單獨或併用咖啡因對血清三酸甘油酯相對安慰劑沒有差別。"
+            ],
+            "dosageNote": "450 mg 是原料公告的每日上限，不是供應商建議。500 mg 的研究劑量不能直接當成台灣可用劑量。2016 年脂肪面積的顯著差異出現在葡糖基橙皮苷再加 50 或 75 mg 咖啡因的組，不是這張卡的單獨原料。",
+            "suggestedDosage": "平台每日上限是 450 mg，以 α-醣化橙皮苷計。2004 年研究用 100 或 500 mg／日；500 mg 超過這個上限。長瀨規格頁與 Nutritional Outlook 這次讀到的段落都沒有另寫建議食用量。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "citrapeak",
+          "images": [
+            {
+              "caption": "台灣長瀨 CITRAPEAK 產品頁的頁面圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://group.nagase.com/tw/images/pro002-28.jpg"
+            }
+          ],
+          "literature": {
+            "note": "兩篇都沒有使用 CITRAPEAK 這個商標。2004 年與 2016 年對三酸甘油酯的句子不一致，都留下。Nutritional Outlook 引用的大鼠生物利用度與體表溫度論文這次沒有打開。",
+            "refs": [
+              {
+                "note": "Journal of Nutritional Science and Vitaminology，2004。100 或 500 mg／日、6 週。高三酸甘油酯亞組的三酸甘油酯下降。讀的是摘要。名稱是 G-hesperidin。",
+                "title": "Effects of Glucosyl Hesperidin on Serum Lipids in Hyperlipidemic Subjects",
+                "url": "https://doi.org/10.3177/jnsv.50.211"
+              },
+              {
+                "note": "Nutrition Journal，2016。原料由林原提供，單葡糖基橙皮苷超過 75%。摘要寫血清三酸甘油酯相對安慰劑沒有差別。脂肪面積的顯著結果在併用咖啡因的組。",
+                "title": "Oral intake of a combination of glucosyl hesperidin and caffeine elicits an anti-obesity effect",
+                "url": "https://doi.org/10.1186/s12937-016-0123-7"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "alpha-glycosyl hesperidin (monoglucosyl hesperidin)",
+            "commonZh": "α-醣化橙皮苷（單葡糖基橙皮苷）",
+            "scientific": "不適用單一植物學名。長瀨頁寫主成分是單葡糖基橙皮苷，由柑橘的橙皮苷再以酵素接上葡萄糖。平台製作說明寫柑橘類果皮、果汁或種子經鹼性水溶液取得橙皮苷，再以環狀糊精葡萄糖基轉移酶反應。不是未確認的橙皮苷純化物，也不是添加物甲基柑果苷。",
+            "trade": "CITRAPEAK（台灣長瀨頁寫 CITRAPEAK。Nutritional Outlook 寫 CitraPeak、Citrapeak。幾種大小寫都留下）"
+          },
+          "patent": {
+            "note": "漢馨產品頁的專利欄寫「無」。長瀨台灣頁、日本規格頁與 Nutritional Outlook 這次打開的段落都沒有印專利號。沒有把漢馨的「無」當成專利資料庫已經查完。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-18",
+              "channel": "industry_report",
+              "publisher": "Nutritional Outlook",
+              "title": "Prinova launches CitraPeak in the European marketplace",
+              "url": "https://www.nutritionaloutlook.com/view/prinova-launches-citrapeak-in-the-european-marketplace",
+              "whatItContributes": "2025-05-21。Prinova 在歐洲推出，並寫 Vitafoods Europe 2025 攤位 CC.B38。溶解度、347 倍與木薯澱粉是新聞稿轉述。"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "supplier_site",
+              "publisher": "台灣長瀨",
+              "title": "CITRAPEAK α醣化橙皮苷",
+              "url": "https://group.nagase.com/tw/business/life/5.html",
+              "whatItContributes": "商品名、單葡糖基橙皮苷、酵素接葡萄糖，以及水溶性 10 萬倍的公司句子。"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "supplier_site",
+              "publisher": "NAGASE",
+              "title": "シトラピーク",
+              "url": "https://www.nagase.com/jp/ja/products/food-nutrition-citrapeak",
+              "whatItContributes": "製造元ナガセヴィータ。單葡糖基橙皮苷 75.0–85.0%，總橙皮素配糖體 85.0% 以上。沒有寫木薯澱粉。"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "What are nutraceutical suppliers showcasing at FiE 2026?",
+              "url": "https://www.nutraingredients.com/Article/2026/11/17/supplement-industry-must-sees-at-fi-europe-2026/",
+              "whatItContributes": "2026-11-17。Prinova 攤位 31G32 的 Citrus Blast 樣品寫了 Citrapeak hesperidin，同時列了 L-瓜胺酸、B 群與咖啡因。瓜胺酸純化物不是這張卡。"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "paper",
+              "publisher": "Journal of Nutritional Science and Vitaminology",
+              "title": "Journal of Nutritional Science and Vitaminology 10.3177/jnsv.50.211",
+              "url": "https://doi.org/10.3177/jnsv.50.211",
+              "whatItContributes": "100 與 500 mg／日、6 週，以及高三酸甘油酯亞組的方向。500 mg 超過台灣 450 mg 上限。"
+            }
+          ],
+          "supply": {
+            "relationship": "direct",
+            "relationshipNote": "台灣長瀨官網自己放了 CITRAPEAK 產品頁，著作權寫 NAGASE TAIWAN CO., LTD.。漢馨產品頁把原廠寫成 Nagase、產地日本，並在專利欄寫「無」，沒有寫代理、總代理或獨家。兩頁並存，不把漢馨升格為原廠經銷，也不把長瀨台灣頁寫成獨家。查核日 2026-12-18。",
+            "supplierCountry": "日本。規格頁的製造元寫ナガセヴィータ株式会社。台灣頁的著作權人是 Nagase Taiwan Co., Ltd.",
+            "supplierName": "長瀨微態生物科技株式會社（ナガセヴィータ。台灣長瀨頁寫原公司名株式會社林原）。歐洲上市稿的銷售方寫 Prinova。",
+            "taiwanPartyName": "台灣長瀨（Nagase Taiwan Co., Ltd.）。漢馨科技有限公司的產品頁另列同一商品名。"
+          },
+          "tfda": {
+            "evidenceNotes": "α-醣化橙皮苷（id 17381）列為可用原料，含量要 30% 以上，水溶液要澄清，每日以 α-醣化橙皮苷計 450 mg。用 hesperidin 搜還會命中未確認的橙皮苷純化物（id 16545，尚不得用於食品），以及添加物甲基柑果苷（id 207）。這張卡是醣化型，不是那兩筆。長瀨規格寫單葡糖基橙皮苷 75.0–85.0%。",
+            "lookupDate": "2026-12-18",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-18 對 consumer.fda.gov.tw 詳細頁的直接連線沒有拿到回應。限制原文另見行政院公報所載衛授食字第1131301534號的 α-醣化橙皮苷專則，每日 450 毫克與查詢助手一致。資料時間 2026-12-18 06:19。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "醣化橙皮苷",
+                "matchedName": "α-醣化橙皮苷；α-醣化柑果苷",
+                "note": "公告字號衛授食字第1131301534號，113 年 7 月 11 日。",
+                "restrictionNote": "id 17381。可供食品使用之原料。外文 α-glycosyl hesperidin。須由柑橘類果皮、果汁或種子經鹼性水溶液取得橙皮苷，再以環狀糊精葡萄糖基轉移酶反應，製成淡黃至黃褐色粉末。含量 30% 以上。0.5 公克溶於 100 毫升水應澄清。重金屬（以鉛計）20 微克/公克以下，鉛 10 微克/公克以下，砷（以 As2O3 計）2.0 微克/公克以下。每日食用限量以 α-醣化橙皮苷計 450 毫克。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "hesperidin",
+                "matchedName": "α-醣化橙皮苷；柑果苷；橙皮苷",
+                "note": "未確認的是純化物那一筆。CITRAPEAK 這個商品名在原料是 0 筆。",
+                "restrictionNote": "id 16545 柑果苷；橙皮苷，外文 Hesperidin，部位純化物，大分類未確認安全性尚不得使用之原料。備註：非屬准用之食品添加物或可供食品使用之原料，尚不得用於食品。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "hesperidin",
+                "matchedName": "甲基柑果苷（維生素P）",
+                "note": "甲基柑果苷不是 α-醣化橙皮苷。橙皮苷、醣化在添加物是 0 筆。",
+                "restrictionNote": "id 207。外文 Methyl Hesperidin。本品可於各類食品中視實際需要適量使用。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "橙皮苷",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-18 06:19 的更新歷程沒有橙皮苷、hesperidin 或 CITRAPEAK。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-18 06:06。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從富味鄉仍開著的英文芝麻素規格頁進入，再對到公司簡介、US8481761B2 與 1996 年 Atherosclerosis 短信。沒有找到獨立的展會名錄。中文兩則產品網址這次是 404。短柄野芝麻與芝麻菜不是這張卡。10% 規格低於 60% 的含量下限。",
+            "scoutDate": "2026-12-18"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "英文產品頁把效益寫成體力、代謝、睡眠與燃脂，並引中山醫學大學醫院的委託試驗說芝麻素可降低血清 AST、ALT。同頁另引 Atherosclerosis 1996;122:135-136，寫每日 65 mg 可降低高膽固醇者的總膽固醇與 LDL-C。這些是公司頁的句子。",
+              "CiNii 上同一篇 1996 年短信的方法段：12 名高膽固醇男性分成兩組。芝麻素膠囊每粒 3.6 mg 芝麻素，另含小麥胚芽油與 18 mg 維生素 E。先每天 9 粒（32.4 mg）4 週，再每天 18 粒（64.8 mg）4 週。作者單位含 Suntory，不是富味鄉。這次打開的頁面沒有結果數字，所以不把公司頁的「降低」兩個字寫成已讀到的原文結論。"
+            ],
+            "dosageNote": "15 mg 是原料公告的每日上限。32.4 mg 與 64.8 mg 都高於這個上限，而且那篇胶囊還加了維生素 E，不是這支粉末的規格。10% 純度低於含量不得低於 60% 的條件，不能把那一檔當成這一筆原料。",
+            "suggestedDosage": "產品頁沒有寫 70% 或 90% 粉末的每日建議公克。公司頁引用的 1996 年用量是每天 32.4 mg 再增到 64.8 mg。台灣這一筆的上限是每日 15 mg 芝麻素。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "flavor-sesamin",
+          "images": [
+            {
+              "caption": "FLAVOR FULL FOODS 芝麻素產品頁的頁面圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.forewaysesame.com/upload/product/0/Sesamin(1).jpg"
+            }
+          ],
+          "literature": {
+            "note": "公司頁還列了中山醫學大學與台大食科所的委託試驗標題，這次沒有打開報告原文，不把那些「Positive」寫成文獻等級。1996 年短信的原料不是富味鄉的粉末。",
+            "refs": [
+              {
+                "note": "Atherosclerosis 122:135-136，1996。作者含 Hirata、Fujita、Ishikura、Hosoda、Ishikawa、Nakamura。讀到的是 CiNii 方法段：12 人、3.6 mg／粒、9 粒再 18 粒。沒有讀到結果表。",
+                "title": "Hypocholesterolemic effect of sesame lignan in humans",
+                "url": "https://doi.org/10.1016/0021-9150(95)05769-2"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "sesamin",
+            "commonZh": "芝麻素",
+            "scientific": "不適用植物學名。成分是芝麻素。英文產品頁寫分子式 C20H18O6、分子量 354.36，來自芝麻種子，沒有印拉丁學名。平台芝麻素這一筆的學名欄是空的。不是芝麻菜，也不是未確認的短柄野芝麻。",
+            "trade": "Sesame Extract Powder (Sesamin)（FLAVOR FULL FOODS 產品頁的品名。同一頁寫 10%、70%、90% 三種純度。中文成長頁的公司名是富味鄉）"
+          },
+          "patent": {
+            "note": "專利是純化方法，不是每日食用量。受讓人名稱與產品頁的 FLAVOR FULL FOODS 不一致，都留下。",
+            "refs": [
+              {
+                "note": "核准日 2013-07-09。發明人 Min-Hsiung Lee。受讓人 Foreway Biotech Inc.（Wugu Township）。請求項寫芝麻油與脂肪烴溶劑過矽膠管柱，再以甲醇、乙醇、丙酮或乙酸乙酯等沖提芝麻素與芝麻酚林。富味鄉簡介說台灣、美國、日本、印度都有這類專利；這次只打開美國這一件。",
+                "title": "US8481761B2",
+                "url": "https://patents.google.com/patent/US8481761B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-18",
+              "channel": "supplier_site",
+              "publisher": "FLAVOR FULL FOODS INC.",
+              "title": "Sesame Extract Powder (Sesamin)",
+              "url": "https://www.forewaysesame.com/product/detail/56",
+              "whatItContributes": "10%、70%、90% 三種純度、台北與彰化地址、65 mg 的公司引用，以及中山醫學大學委託試驗的公司句子。"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "supplier_site",
+              "publisher": "富味鄉",
+              "title": "富味鄉公司簡介",
+              "url": "https://www.flavor.com.tw/pages/about.html",
+              "whatItContributes": "2009 年開發芝麻素、李敏雄、2013 年起的多地專利，以及 2015 年芝麻素37EX 的護肝健康食品許可。37EX 是成品，不是這張原料卡的粉末規格。"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US8481761B2",
+              "url": "https://patents.google.com/patent/US8481761B2/en",
+              "whatItContributes": "受讓人 Foreway Biotech、發明人，以及矽膠管柱純化芝麻素與芝麻酚林的請求項。"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "paper",
+              "publisher": "Atherosclerosis",
+              "title": "Atherosclerosis 10.1016/0021-9150(95)05769-2",
+              "url": "https://doi.org/10.1016/0021-9150(95)05769-2",
+              "whatItContributes": "1996 年人體短信的作者與書目。方法細節讀的是 CiNii 頁，不是結果表。"
+            }
+          ],
+          "supply": {
+            "relationship": "supplier_is_taiwan",
+            "relationshipNote": "製造與產品頁都在台灣，不是境外原廠再找代理。美國專利 US8481761B2 的受讓人寫 Foreway Biotech Inc.，發明人 Min-Hsiung Lee；富味鄉簡介寫計畫主持人李敏雄，並寫製備芝麻素及芝麻酚林的方法在台灣、美國、日本、印度取得專利。這次沒有打開到把 Foreway Biotech 與富味鄉食品寫成同一法人的句子，兩個名字都留下。查核日 2026-12-18。",
+            "supplierCountry": "台灣。英文頁寫總部在台北市大安區市民大道，工廠在彰化縣芳苑鄉。",
+            "supplierName": "FLAVOR FULL FOODS INC.（富味鄉。英文頁著作權寫這個英文名，信箱是 foreway@flavor.com.tw）",
+            "taiwanPartyName": "富味鄉（FLAVOR FULL FOODS INC.）"
+          },
+          "tfda": {
+            "evidenceNotes": "芝麻素（id 17383）列為可用原料，須由芝麻經榨油及酒精萃取等純化製得，含量不得低於 60%，每日以芝麻素計 15 mg。產品頁的 10% 規格低於這個含量下限；70% 與 90% 才對得上這一筆。用「芝麻」搜還會看到芝麻菜，以及未確認的短柄野芝麻（id 16197）。添加物沒有芝麻或芝麻素。",
+            "lookupDate": "2026-12-18",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-18 對詳細頁 id 17383 的直接連線沒有拿到回應。含量與 15 毫克上限依查詢助手 data.json 的詳細頁。資料時間 2026-12-18 06:19。中文產品網址 flavor.com.tw/product/detail19455 與 detail842 這次回 404，規格改讀仍開著的英文產品頁。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "芝麻素",
+                "matchedName": "芝麻素",
+                "note": "sesamin 也是這 1 筆。公告字號衛授食字第1131301534號。",
+                "restrictionNote": "id 17383。可供食品使用之原料。外文 Sesamin。學名欄空白。須由芝麻經榨油及酒精萃取等純化步驟製得。含量不得低於 60%。每日食用限量以芝麻素計 15 毫克。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "芝麻",
+                "matchedName": "芝麻素；芝麻菜；短柄野芝麻",
+                "note": "未確認的是短柄野芝麻。芝麻菜是另一筆植物，不是芝麻素。這張卡不收那兩筆。",
+                "restrictionNote": "id 16197 短柄野芝麻，學名 Lamium album L.，大分類未確認安全性尚不得使用之原料。備註：未經確認其食用安全性前，不得供為食品原料使用。",
+                "resultCount": 3,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "芝麻",
+                "matchedName": "",
+                "note": "芝麻素、sesamin 在添加物也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "芝麻素",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-18 06:19 的更新歷程沒有芝麻素、芝麻或 sesamin。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-18 06:06。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-18 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-17",
       "example": false,
       "notes": "正式五筆。主管道：HTB Activ 為新聞；Sabroxy、ginsEnerG、MaquiBright 為展覽；Oxystorm 為產業報導。未收未確認安全性項目：纈草（id 16033，Sleeproot）、槐樹的花與果實（id 16519，Quercefit）、泰國黑薑（id 16194，KPFORCE）、納豆激酶（id 16424，NSK-SD120）、印度小檗（id 16080，Novaberin）、總序天冬（id 16069，Fenavari）、菸醯胺單核苷酸（id 16552，Uthever）、四甲基尿酸（id 16561，TeaCrine）。芸香苷純化物（id 16034）不是苦蕎芽粉。人參的果實、莖、籽（id 16250）不是根。漢馨頁是 Oxystorm，不是甜菜。綠茵的智利酒果萃取沒有寫 MaquiBright。本土黃金蕎麥不是 HTB Activ。",
@@ -37740,6 +38477,160 @@
     {
       "discovery": {
         "channel": "news",
+        "notes": "從 2026-12-10 的 Japan Forward 會議報導進入，再對到原廠產品頁、經銷頁、2019 年綜述與 US20110065629A1。統園頁自己也列了 AHCC。華聯是成品。潔麗香菇不是這張卡。",
+        "scoutDate": "2026-12-18"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Amino Up 產品頁：標準化的香菇菌絲體培養萃取，以乙醯化 α-1,4 葡聚醣區別於一般菇類的 β-葡聚醣；1989 年推出後，頁上寫全球已有超過 100 篇論文。這些是公司頁的句子。",
+          "2019 年 Journal of Immunology Research 綜述：口服 AHCC 的人體研究常見每日 3 g，並整理它對自然殺手細胞與 T 細胞的人體與動物、體外資料。健康成人 3 g、4 週的一小項對照裡，自然殺手細胞活性與安慰劑沒有顯著差別。",
+          "Japan Forward 2026-12-10（頁首標 Amino Up 贊助）引關西醫大在 ICNIM 2026 發表的第二期試驗：可切除或邊界可切除胰臟癌 230 人，雙盲隨機。文中寫手術後整體存活 AHCC 組尚未到達、安慰劑組 38.8 個月（P = 0.039）；135 名復發者的存活 36.3 個月對 19.9 個月（P = 0.008）。同文寫論文尚未刊出。Amino Up 2026-06-04 的英文稿只寫有這項試驗，沒有印這些存活數字。"
+        ],
+        "dosageNote": "3 g 是成品頁與綜述裡的研究用量，不是平台香菇列的法定上限；那一列沒有毫克。胰臟癌試驗的存活差是贊助報導裡的會議數字，不是這次讀到的期刊全文。不能把 3 g 套進那項還沒寫出劑量的試驗。",
+        "suggestedDosage": "華聯成品頁寫每日 3 g。2019 年綜述寫人體研究常見每日 3 g，並把 1–3 g 寫成對應 60 公斤成人的範圍。2026 年胰臟癌試驗的每日公克，Japan Forward 與原廠 6 月 4 日稿這次都沒有寫。"
+      },
+      "evidenceLevels": [
+        "in_vitro",
+        "animal",
+        "clinical"
+      ],
+      "example": false,
+      "id": "ahcc",
+      "images": [
+        {
+          "caption": "Amino Up 英文產品頁的 AHCC_Powder 圖檔。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.aminoup.jp/en/wp-content/uploads/2018/07/AHCC_Powder_edited.jpg"
+        }
+      ],
+      "literature": {
+        "note": "2026 年胰臟癌第二期試驗在 Japan Forward 與原廠稿都寫論文尚未發表，所以不放進文獻出處，只留在新聞來源。綜述不是那項新試驗。",
+        "refs": [
+          {
+            "note": "Journal of Immunology Research，2019。綜述。人體研究常見每日 3 g。健康志願者 3 g、4 週的自然殺手細胞活性沒有顯著差別。動物與體外資料同一篇一起整理。",
+            "title": "The Effects of AHCC, a Standardized Extract of Cultured Lentinula edodes Mycelia, on Natural Killer and T Cells in Health and Disease",
+            "url": "https://doi.org/10.1155/2019/3758576"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "cultured shiitake mycelia extract",
+        "commonZh": "香菇菌絲體培養萃取物",
+        "scientific": "Lentinula edodes 的培養菌絲體。Amino Up 產品頁寫 shiitake mycelia。平台香菇這一筆同時寫 Lentinus edodes（Berk.）Sing 與 Lentinula edodes，部位含子實體與菌絲體。不是潔麗香菇 Lentinus lepideus。",
+        "trade": "AHCC（Amino Up 的商品名。頁上亦寫 Active Hexose Correlated Compound。華聯成品頁寫活力好 AHCC，那是成品名，不是另一個原料名）"
+      },
+      "patent": {
+        "note": "申請案講的是含 AHCC 的營養劑，不是這次核到的製程核准公告。沒有把說明書裡的菌種清單加成這張卡的原料組成。",
+        "refs": [
+          {
+            "note": "公開日 2011-03-17。受讓人 Amino Up Chemical Co., Ltd.。請求項寫含擔子菌菌絲體培養所得 active hexose correlated compound 的腸道營養劑，並點名 AHCC。這是公開申請案。品牌頁寫培養製程已取得專利，這次打開的頁沒有再印另一個核准號。",
+            "title": "US20110065629A1",
+            "url": "https://patents.google.com/patent/US20110065629A1/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-18",
+          "channel": "news",
+          "publisher": "Japan Forward",
+          "title": "Latest Research on Integrative Medicine and Functional Foods Explored at ICNIM 2026",
+          "url": "https://japan-forward.com/research-integrative-medicine-and-functional-food-icnim-2026/",
+          "whatItContributes": "2026-12-10。頁首寫 Amino Up 贊助。230 人胰臟癌第二期試驗的存活數字、P 值，以及論文尚未刊出。沒有寫每日公克，也沒有寫台灣公司。"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "supplier_site",
+          "publisher": "Amino Up",
+          "title": "AHCC Immune modulator derived from Cultured Mushroom Mycelia",
+          "url": "https://www.aminoup.jp/en/products/ahcc/",
+          "whatItContributes": "香菇菌絲體、札幌製造、乙醯化 α-葡聚醣，以及超過 100 篇論文的公司說法。"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "supplier_site",
+          "publisher": "Amino Up",
+          "title": "AHCC Distributors",
+          "url": "https://www.aminoup.jp/en/products/ahcc/ahcc-distributor/",
+          "whatItContributes": "台灣原料經銷寫統園企業，標成 Raw material，放在 Exclusive Distributors 標題下。"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "paper",
+          "publisher": "Journal of Immunology Research",
+          "title": "Journal of Immunology Research 10.1155/2019/3758576",
+          "url": "https://doi.org/10.1155/2019/3758576",
+          "whatItContributes": "人體 3 g、動物與體外資料的綜述範圍，以及健康成人小樣本沒有顯著差別的那一句。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_distributor",
+        "relationshipNote": "Amino Up 2026 年版經銷頁把統園列在 Exclusive Distributors，括號寫 Raw material。統園自己的機能性素材頁列了「香蕈菌絲體發酵萃取物 AHCC®」，該段沒有再寫獨家。華聯 iahcc.com.tw 寫自己是活力好 AHCC 的台灣總經銷，成分寫 AHCC 香蕈菌絲體發酵萃取物，並寫每日 3 g；那是成品頁的自述，不能升格成原料獨家。查核日 2026-12-18。",
+        "supplierCountry": "日本。產品頁寫全部原料粉末只在札幌的工廠製造。",
+        "supplierName": "Amino Up Co., Ltd.（株式会社アミノアップ）",
+        "taiwanPartyName": "統園企業股份有限公司（Toong Yeuan Enterprise Co., Ltd.）。華聯科技事業有限公司另以成品頁自述總經銷，不是這張原料卡的原廠原料名單。"
+      },
+      "tfda": {
+        "evidenceNotes": "香菇（id 17455）在原料是可用的 1 筆，學名含 Lentinula edodes，部位是子實體、菌絲體，備註空白。AHCC 是香菇菌絲體的培養萃取，落在這一筆的部位裡。另一筆潔麗香菇（id 17456）是 Lentinus lepideus 的子實體，不是這支。添加物沒有香菇、Lentinula 或 AHCC。",
+        "lookupDate": "2026-12-18",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-18 對詳細頁 id 17383 的直接連線沒有拿到回應，香菇詳細頁同樣沒有另開成功。香菇的部位依查詢助手 data.json 的詳細頁，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17455 。資料時間 2026-12-18 06:19。列名的是香菇子實體與菌絲體，不是 AHCC 這個商品名。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "香菇",
+            "matchedName": "香菇；香蕈",
+            "note": "同一關鍵字另有 id 17456 太歲食用菌；潔麗香菇，學名 Lentinus lepideus，部位子實體。",
+            "restrictionNote": "id 17455。可供食品使用之原料。次分類菇蕈類及其來源製取之原料。外文 Shiitake mushroom。學名 Lentinus edodes （Berk.）Sing, Lentinula edodes。部位子實體、菌絲體。備註空白。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Lentinula",
+            "matchedName": "香菇；香蕈",
+            "note": "AHCC、菌絲體這兩個詞在原料索引是 0 筆。商品名不在平台上。",
+            "restrictionNote": "部位含子實體與菌絲體。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "香菇",
+            "matchedName": "",
+            "note": "AHCC、Lentinula 在添加物也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "香菇",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-18 06:19 的更新歷程沒有香菇、Lentinula 或 AHCC。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-18 06:06。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
         "notes": "從 Nutrition Insight 2026-09-11 小鼠心臟研究新聞進入，再對 Ahiflower 新聞稿、Natures Crops 產品頁、DOI 10.1016/j.jff.2026.107449 與 US10888057。台灣關聯以商品名、學名與 Natures Crops 搭配台灣、代理、經銷複查，沒有打開到台灣原料頁。",
         "scoutDate": "2026-11-13"
       },
@@ -39780,6 +40671,147 @@
             "keyword": "Haematococcus",
             "matchedName": "",
             "note": "未見改列為未確認安全性。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從展會產品頁的仕琦 AyuFlex 進入，再對到仕琦產品頁、2026-04-29 研討會稿、2017 年試驗與 US10500240B2。專利權利人寫 Natreon，商品頁寫 Kerry。毗黎勒不是這張卡。",
+        "scoutDate": "2026-12-18"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "2017 年 BMC 試驗摘要：105 名過重、休息時膝蓋不痛但活動時會不適的成人，84 天。AyuFlex1 是每次 250 mg、每日兩次；AyuFlex2 是每次 500 mg、每日兩次。摘要寫與安慰劑相比，第 84 天合併兩劑量後 mKOOS 總分改善（P = 0.023）。同段有多項寫的是相對基線，不是每一項都另行寫相對安慰劑。兩劑量之間多數終點沒有顯著差別。沒有不良事件，安全指標留在常規範圍。登錄 NCT02589249。",
+          "Kerry Health and Nutrition Institute 頁：水萃取，標準化訶子酸與訶黎勒酸合計寫法是 ≥ 27.0%，低分子量可水解單寧 ≥ 39.0%。這是機構頁的規格句子。"
+        ],
+        "dosageNote": "500 mg 與 1000 mg 是這篇試驗的兩種每日總量，不是平台訶子列的法定上限；那一列沒有毫克。專利請求項是治療用途的範圍，不是仕琦頁上的食用量。仕琦產品頁這次沒有印每日公克。",
+        "suggestedDosage": "試驗用的是每日 500 mg（250 mg 兩次）或每日 1000 mg（500 mg 兩次），共 84 天。摘要寫較低劑量在多數終點與高劑量沒有顯著差別。US10500240B2 的請求項另寫約 500–1000 mg／日，以及另一項約 100–5000 mg／日。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "ayuflex",
+      "images": [
+        {
+          "caption": "仕琦 AyuFlex 產品頁的商品圖檔。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.skyrich.com.tw/data/goods/1764317087W8CXI_0.png"
+        }
+      ],
+      "literature": {
+        "note": "摘要把部分指標寫成相對基線。COMP 只有傾向（P = 0.104）。不把傾向寫成已達標。",
+        "refs": [
+          {
+            "note": "BMC Complementary and Alternative Medicine，2017-10-02。105 人、84 天、250 mg 或 500 mg 每日兩次。NCT02589249。讀的是摘要。",
+            "title": "Effects of dietary supplementation with a standardized aqueous extract of Terminalia chebula fruit (AyuFlex) on joint mobility, comfort, and functional capacity in healthy overweight subjects",
+            "url": "https://doi.org/10.1186/s12906-017-1977-8"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Terminalia chebula fruit aqueous extract",
+        "commonZh": "訶子果實水萃取",
+        "scientific": "Terminalia chebula 的果實。2017 年試驗寫 standardized aqueous extract of Terminalia chebula fruit。平台訶子的學名是 Terminalia chebula Retzius，部位果實。不是同屬的毗黎勒 Terminalia bellirica。",
+        "trade": "AyuFlex（仕琦產品頁與 Kerry Health and Nutrition Institute 頁的商品名。頁上亦寫 AyuFlex）"
+      },
+      "patent": {
+        "note": "專利上的兩種酸百分比是「各約」，KHNI 頁寫的是兩種酸 ≥ 27.0% 的合併句子。兩處規格沒有對成同一張表。",
+        "refs": [
+          {
+            "note": "核准日 2019-12-10。受讓人 Natreon Inc.。請求項寫訶子萃取的可水解單寧，約 8–25% 訶黎勒酸與約 15–30% 訶子酸，用於骨關節炎。狀態頁寫 Active，到期日欄寫 2036-07-22。這次沒有核對 Kerry 是否為現在的權利人。",
+            "title": "US10500240B2",
+            "url": "https://patents.google.com/patent/US10500240B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-18",
+          "channel": "exhibition",
+          "publisher": "亞洲美容保養．生技保健大展 參展產品頁",
+          "title": "訶子萃取物 AyuFlex",
+          "url": "https://www.chanchao.com.tw/healthcos/visitorProductDetail.asp?no=217526",
+          "whatItContributes": "廠商名稱仕琦。頁面標題寫 2027 亞洲美容保養．生技保健大展，同一站導覽同時有 2026 參展商產品。沒有把這兩個年份收成一個。"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "news",
+          "publisher": "仕琦",
+          "title": "KERRY 植萃素材應用研討會",
+          "url": "https://www.skyrich.com.tw/news.php?act=view&no=22",
+          "whatItContributes": "2026-04-29 台北喜來登。議程寫訶子萃取物 Ayuflex。這是主辦方自己的會後稿。"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "supplier_site",
+          "publisher": "仕琦",
+          "title": "訶子萃取物 AyuFlex",
+          "url": "https://www.skyrich.com.tw/product.php?act=view&no=96",
+          "whatItContributes": "商品名、KERRY、水溶性與單寧的公司句子。沒有印每日毫克。"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "paper",
+          "publisher": "BMC Complementary and Alternative Medicine",
+          "title": "BMC 10.1186/s12906-017-1977-8",
+          "url": "https://doi.org/10.1186/s12906-017-1977-8",
+          "whatItContributes": "84 天、兩種劑量、mKOOS 的 P 值，以及相對基線的那些指標。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "仕琦產品頁把 AyuFlex 寫成 KERRY 集團的訶子萃取，地址在台北市新生南路。2026-04-30 的仕琦稿寫 2026-04-29 台北喜來登的 Kerry 研討會介紹了訶子萃取物 Ayuflex。展會產品頁的廠商名稱也是仕琦。仕琦首頁有「獨家代理」的公司自述，產品頁這次沒有再寫獨家，也沒有出示 Kerry 的經銷名單。關係依仕琦自述，不升格為原廠證實的獨家代理。查核日 2026-12-18。",
+        "supplierCountry": "仕琦與 KHNI 頁寫 Kerry，這次打開的頁沒有寫製造國。專利受讓人是 Natreon Inc.，公開文本這次沒有再寫工廠地址。",
+        "supplierName": "Kerry。美國專利 US10500240B2 的受讓人寫 Natreon Inc.",
+        "taiwanPartyName": "仕琦股份有限公司（Sky Rich）"
+      },
+      "tfda": {
+        "evidenceNotes": "訶子（id 16815）在原料是可用的 1 筆，外文 Myrobalan，學名 Terminalia chebula Retzius，部位果實，次分類是供茶包、膳食調理包或萃取後作為原料，備註空白。AyuFlex 是這個果實的水萃取。添加物沒有訶子或 Terminalia chebula。毗黎勒是另一個學名，不在這次的訶子搜尋結果裡。",
+        "lookupDate": "2026-12-18",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-18 對 consumer.fda.gov.tw 詳細頁的直接連線沒有拿到回應。訶子欄位依查詢助手 data.json，詳細頁 id 16815。資料時間 2026-12-18 06:19。列名的是訶子果實，不是 AyuFlex 這個商品名。kerry.com 上這次試過的產品網址回 404。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "訶子",
+            "matchedName": "訶子",
+            "note": "id 16815。Terminalia chebula 也是這 1 筆。AyuFlex 在原料是 0 筆。",
+            "restrictionNote": "可供食品使用之原料。次分類草、木本植物類(1)供茶包、膳食調理包或萃取後作為原料。外文 Myrobalan。學名 Terminalia chebula Retzius。部位果實。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "訶子",
+            "matchedName": "",
+            "note": "Terminalia、AyuFlex 在添加物也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "訶子",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-18 06:19 的更新歷程沒有訶子、Terminalia chebula 或 AyuFlex。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-18 06:06。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -43224,6 +44256,165 @@
           }
         ],
         "usable": "listed_food_additive"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 Nutritional Outlook 2025-05-21 的 CitraPeak 歐洲上市稿進入，再對到台灣長瀨、日本規格頁、漢馨產品頁與兩篇葡糖基橙皮苷摘要。Fi Europe 2026 的預告把 Citrapeak 寫進含 L-瓜胺酸的樣品飲料；瓜胺酸純化物是另一筆未確認原料，不是這張卡。橙皮苷純化物也不是。",
+        "scoutDate": "2026-12-18"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "台灣長瀨頁：酵素把橙皮苷與葡萄糖接在一起，主成分是單葡糖基橙皮苷，水溶性寫成原來的 10 萬倍。日本規格頁寫總橙皮素配糖體 85.0% 以上、單葡糖基橙皮苷 75.0–85.0%。",
+          "Nutritional Outlook 2025-05-21 引 Prinova 新聞稿：把 hesperidin 接在木薯澱粉上，並寫溶解度是一般橙皮苷的 10 萬倍、生物利用度 347 倍，定位運動前。長瀨自己的頁寫的是酵素接葡萄糖，沒有寫木薯澱粉。兩種製程句子都留下。",
+          "2004 年 Journal of Nutritional Science and Vitaminology 摘要：葡糖基橙皮苷 100 或 500 mg／日、6 週。高三酸甘油酯類型的血清三酸甘油酯下降；膽固醇幾乎沒變。論文用的名稱是 G-hesperidin，沒有寫 CITRAPEAK。2016 年另一篇摘要寫林原提供的原料含單葡糖基橙皮苷超過 75%，並寫單獨或併用咖啡因對血清三酸甘油酯相對安慰劑沒有差別。"
+        ],
+        "dosageNote": "450 mg 是原料公告的每日上限，不是供應商建議。500 mg 的研究劑量不能直接當成台灣可用劑量。2016 年脂肪面積的顯著差異出現在葡糖基橙皮苷再加 50 或 75 mg 咖啡因的組，不是這張卡的單獨原料。",
+        "suggestedDosage": "平台每日上限是 450 mg，以 α-醣化橙皮苷計。2004 年研究用 100 或 500 mg／日；500 mg 超過這個上限。長瀨規格頁與 Nutritional Outlook 這次讀到的段落都沒有另寫建議食用量。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "citrapeak",
+      "images": [
+        {
+          "caption": "台灣長瀨 CITRAPEAK 產品頁的頁面圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://group.nagase.com/tw/images/pro002-28.jpg"
+        }
+      ],
+      "literature": {
+        "note": "兩篇都沒有使用 CITRAPEAK 這個商標。2004 年與 2016 年對三酸甘油酯的句子不一致，都留下。Nutritional Outlook 引用的大鼠生物利用度與體表溫度論文這次沒有打開。",
+        "refs": [
+          {
+            "note": "Journal of Nutritional Science and Vitaminology，2004。100 或 500 mg／日、6 週。高三酸甘油酯亞組的三酸甘油酯下降。讀的是摘要。名稱是 G-hesperidin。",
+            "title": "Effects of Glucosyl Hesperidin on Serum Lipids in Hyperlipidemic Subjects",
+            "url": "https://doi.org/10.3177/jnsv.50.211"
+          },
+          {
+            "note": "Nutrition Journal，2016。原料由林原提供，單葡糖基橙皮苷超過 75%。摘要寫血清三酸甘油酯相對安慰劑沒有差別。脂肪面積的顯著結果在併用咖啡因的組。",
+            "title": "Oral intake of a combination of glucosyl hesperidin and caffeine elicits an anti-obesity effect",
+            "url": "https://doi.org/10.1186/s12937-016-0123-7"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "alpha-glycosyl hesperidin (monoglucosyl hesperidin)",
+        "commonZh": "α-醣化橙皮苷（單葡糖基橙皮苷）",
+        "scientific": "不適用單一植物學名。長瀨頁寫主成分是單葡糖基橙皮苷，由柑橘的橙皮苷再以酵素接上葡萄糖。平台製作說明寫柑橘類果皮、果汁或種子經鹼性水溶液取得橙皮苷，再以環狀糊精葡萄糖基轉移酶反應。不是未確認的橙皮苷純化物，也不是添加物甲基柑果苷。",
+        "trade": "CITRAPEAK（台灣長瀨頁寫 CITRAPEAK。Nutritional Outlook 寫 CitraPeak、Citrapeak。幾種大小寫都留下）"
+      },
+      "patent": {
+        "note": "漢馨產品頁的專利欄寫「無」。長瀨台灣頁、日本規格頁與 Nutritional Outlook 這次打開的段落都沒有印專利號。沒有把漢馨的「無」當成專利資料庫已經查完。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-18",
+          "channel": "industry_report",
+          "publisher": "Nutritional Outlook",
+          "title": "Prinova launches CitraPeak in the European marketplace",
+          "url": "https://www.nutritionaloutlook.com/view/prinova-launches-citrapeak-in-the-european-marketplace",
+          "whatItContributes": "2025-05-21。Prinova 在歐洲推出，並寫 Vitafoods Europe 2025 攤位 CC.B38。溶解度、347 倍與木薯澱粉是新聞稿轉述。"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "supplier_site",
+          "publisher": "台灣長瀨",
+          "title": "CITRAPEAK α醣化橙皮苷",
+          "url": "https://group.nagase.com/tw/business/life/5.html",
+          "whatItContributes": "商品名、單葡糖基橙皮苷、酵素接葡萄糖，以及水溶性 10 萬倍的公司句子。"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "supplier_site",
+          "publisher": "NAGASE",
+          "title": "シトラピーク",
+          "url": "https://www.nagase.com/jp/ja/products/food-nutrition-citrapeak",
+          "whatItContributes": "製造元ナガセヴィータ。單葡糖基橙皮苷 75.0–85.0%，總橙皮素配糖體 85.0% 以上。沒有寫木薯澱粉。"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "What are nutraceutical suppliers showcasing at FiE 2026?",
+          "url": "https://www.nutraingredients.com/Article/2026/11/17/supplement-industry-must-sees-at-fi-europe-2026/",
+          "whatItContributes": "2026-11-17。Prinova 攤位 31G32 的 Citrus Blast 樣品寫了 Citrapeak hesperidin，同時列了 L-瓜胺酸、B 群與咖啡因。瓜胺酸純化物不是這張卡。"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "paper",
+          "publisher": "Journal of Nutritional Science and Vitaminology",
+          "title": "Journal of Nutritional Science and Vitaminology 10.3177/jnsv.50.211",
+          "url": "https://doi.org/10.3177/jnsv.50.211",
+          "whatItContributes": "100 與 500 mg／日、6 週，以及高三酸甘油酯亞組的方向。500 mg 超過台灣 450 mg 上限。"
+        }
+      ],
+      "supply": {
+        "relationship": "direct",
+        "relationshipNote": "台灣長瀨官網自己放了 CITRAPEAK 產品頁，著作權寫 NAGASE TAIWAN CO., LTD.。漢馨產品頁把原廠寫成 Nagase、產地日本，並在專利欄寫「無」，沒有寫代理、總代理或獨家。兩頁並存，不把漢馨升格為原廠經銷，也不把長瀨台灣頁寫成獨家。查核日 2026-12-18。",
+        "supplierCountry": "日本。規格頁的製造元寫ナガセヴィータ株式会社。台灣頁的著作權人是 Nagase Taiwan Co., Ltd.",
+        "supplierName": "長瀨微態生物科技株式會社（ナガセヴィータ。台灣長瀨頁寫原公司名株式會社林原）。歐洲上市稿的銷售方寫 Prinova。",
+        "taiwanPartyName": "台灣長瀨（Nagase Taiwan Co., Ltd.）。漢馨科技有限公司的產品頁另列同一商品名。"
+      },
+      "tfda": {
+        "evidenceNotes": "α-醣化橙皮苷（id 17381）列為可用原料，含量要 30% 以上，水溶液要澄清，每日以 α-醣化橙皮苷計 450 mg。用 hesperidin 搜還會命中未確認的橙皮苷純化物（id 16545，尚不得用於食品），以及添加物甲基柑果苷（id 207）。這張卡是醣化型，不是那兩筆。長瀨規格寫單葡糖基橙皮苷 75.0–85.0%。",
+        "lookupDate": "2026-12-18",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-18 對 consumer.fda.gov.tw 詳細頁的直接連線沒有拿到回應。限制原文另見行政院公報所載衛授食字第1131301534號的 α-醣化橙皮苷專則，每日 450 毫克與查詢助手一致。資料時間 2026-12-18 06:19。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "醣化橙皮苷",
+            "matchedName": "α-醣化橙皮苷；α-醣化柑果苷",
+            "note": "公告字號衛授食字第1131301534號，113 年 7 月 11 日。",
+            "restrictionNote": "id 17381。可供食品使用之原料。外文 α-glycosyl hesperidin。須由柑橘類果皮、果汁或種子經鹼性水溶液取得橙皮苷，再以環狀糊精葡萄糖基轉移酶反應，製成淡黃至黃褐色粉末。含量 30% 以上。0.5 公克溶於 100 毫升水應澄清。重金屬（以鉛計）20 微克/公克以下，鉛 10 微克/公克以下，砷（以 As2O3 計）2.0 微克/公克以下。每日食用限量以 α-醣化橙皮苷計 450 毫克。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "hesperidin",
+            "matchedName": "α-醣化橙皮苷；柑果苷；橙皮苷",
+            "note": "未確認的是純化物那一筆。CITRAPEAK 這個商品名在原料是 0 筆。",
+            "restrictionNote": "id 16545 柑果苷；橙皮苷，外文 Hesperidin，部位純化物，大分類未確認安全性尚不得使用之原料。備註：非屬准用之食品添加物或可供食品使用之原料，尚不得用於食品。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "hesperidin",
+            "matchedName": "甲基柑果苷（維生素P）",
+            "note": "甲基柑果苷不是 α-醣化橙皮苷。橙皮苷、醣化在添加物是 0 筆。",
+            "restrictionNote": "id 207。外文 Methyl Hesperidin。本品可於各類食品中視實際需要適量使用。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "橙皮苷",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-18 06:19 的更新歷程沒有橙皮苷、hesperidin 或 CITRAPEAK。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-18 06:06。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
       }
     },
     {
@@ -47791,6 +48982,157 @@
             "keyword": "奧勒岡",
             "matchedName": "",
             "note": "2026-11-01 06:50 至 2026-12-15 06:19 的更新歷程沒有奧勒岡或 Origanum。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-15 06:06。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從富味鄉仍開著的英文芝麻素規格頁進入，再對到公司簡介、US8481761B2 與 1996 年 Atherosclerosis 短信。沒有找到獨立的展會名錄。中文兩則產品網址這次是 404。短柄野芝麻與芝麻菜不是這張卡。10% 規格低於 60% 的含量下限。",
+        "scoutDate": "2026-12-18"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "英文產品頁把效益寫成體力、代謝、睡眠與燃脂，並引中山醫學大學醫院的委託試驗說芝麻素可降低血清 AST、ALT。同頁另引 Atherosclerosis 1996;122:135-136，寫每日 65 mg 可降低高膽固醇者的總膽固醇與 LDL-C。這些是公司頁的句子。",
+          "CiNii 上同一篇 1996 年短信的方法段：12 名高膽固醇男性分成兩組。芝麻素膠囊每粒 3.6 mg 芝麻素，另含小麥胚芽油與 18 mg 維生素 E。先每天 9 粒（32.4 mg）4 週，再每天 18 粒（64.8 mg）4 週。作者單位含 Suntory，不是富味鄉。這次打開的頁面沒有結果數字，所以不把公司頁的「降低」兩個字寫成已讀到的原文結論。"
+        ],
+        "dosageNote": "15 mg 是原料公告的每日上限。32.4 mg 與 64.8 mg 都高於這個上限，而且那篇胶囊還加了維生素 E，不是這支粉末的規格。10% 純度低於含量不得低於 60% 的條件，不能把那一檔當成這一筆原料。",
+        "suggestedDosage": "產品頁沒有寫 70% 或 90% 粉末的每日建議公克。公司頁引用的 1996 年用量是每天 32.4 mg 再增到 64.8 mg。台灣這一筆的上限是每日 15 mg 芝麻素。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "flavor-sesamin",
+      "images": [
+        {
+          "caption": "FLAVOR FULL FOODS 芝麻素產品頁的頁面圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.forewaysesame.com/upload/product/0/Sesamin(1).jpg"
+        }
+      ],
+      "literature": {
+        "note": "公司頁還列了中山醫學大學與台大食科所的委託試驗標題，這次沒有打開報告原文，不把那些「Positive」寫成文獻等級。1996 年短信的原料不是富味鄉的粉末。",
+        "refs": [
+          {
+            "note": "Atherosclerosis 122:135-136，1996。作者含 Hirata、Fujita、Ishikura、Hosoda、Ishikawa、Nakamura。讀到的是 CiNii 方法段：12 人、3.6 mg／粒、9 粒再 18 粒。沒有讀到結果表。",
+            "title": "Hypocholesterolemic effect of sesame lignan in humans",
+            "url": "https://doi.org/10.1016/0021-9150(95)05769-2"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "sesamin",
+        "commonZh": "芝麻素",
+        "scientific": "不適用植物學名。成分是芝麻素。英文產品頁寫分子式 C20H18O6、分子量 354.36，來自芝麻種子，沒有印拉丁學名。平台芝麻素這一筆的學名欄是空的。不是芝麻菜，也不是未確認的短柄野芝麻。",
+        "trade": "Sesame Extract Powder (Sesamin)（FLAVOR FULL FOODS 產品頁的品名。同一頁寫 10%、70%、90% 三種純度。中文成長頁的公司名是富味鄉）"
+      },
+      "patent": {
+        "note": "專利是純化方法，不是每日食用量。受讓人名稱與產品頁的 FLAVOR FULL FOODS 不一致，都留下。",
+        "refs": [
+          {
+            "note": "核准日 2013-07-09。發明人 Min-Hsiung Lee。受讓人 Foreway Biotech Inc.（Wugu Township）。請求項寫芝麻油與脂肪烴溶劑過矽膠管柱，再以甲醇、乙醇、丙酮或乙酸乙酯等沖提芝麻素與芝麻酚林。富味鄉簡介說台灣、美國、日本、印度都有這類專利；這次只打開美國這一件。",
+            "title": "US8481761B2",
+            "url": "https://patents.google.com/patent/US8481761B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-18",
+          "channel": "supplier_site",
+          "publisher": "FLAVOR FULL FOODS INC.",
+          "title": "Sesame Extract Powder (Sesamin)",
+          "url": "https://www.forewaysesame.com/product/detail/56",
+          "whatItContributes": "10%、70%、90% 三種純度、台北與彰化地址、65 mg 的公司引用，以及中山醫學大學委託試驗的公司句子。"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "supplier_site",
+          "publisher": "富味鄉",
+          "title": "富味鄉公司簡介",
+          "url": "https://www.flavor.com.tw/pages/about.html",
+          "whatItContributes": "2009 年開發芝麻素、李敏雄、2013 年起的多地專利，以及 2015 年芝麻素37EX 的護肝健康食品許可。37EX 是成品，不是這張原料卡的粉末規格。"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US8481761B2",
+          "url": "https://patents.google.com/patent/US8481761B2/en",
+          "whatItContributes": "受讓人 Foreway Biotech、發明人，以及矽膠管柱純化芝麻素與芝麻酚林的請求項。"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "paper",
+          "publisher": "Atherosclerosis",
+          "title": "Atherosclerosis 10.1016/0021-9150(95)05769-2",
+          "url": "https://doi.org/10.1016/0021-9150(95)05769-2",
+          "whatItContributes": "1996 年人體短信的作者與書目。方法細節讀的是 CiNii 頁，不是結果表。"
+        }
+      ],
+      "supply": {
+        "relationship": "supplier_is_taiwan",
+        "relationshipNote": "製造與產品頁都在台灣，不是境外原廠再找代理。美國專利 US8481761B2 的受讓人寫 Foreway Biotech Inc.，發明人 Min-Hsiung Lee；富味鄉簡介寫計畫主持人李敏雄，並寫製備芝麻素及芝麻酚林的方法在台灣、美國、日本、印度取得專利。這次沒有打開到把 Foreway Biotech 與富味鄉食品寫成同一法人的句子，兩個名字都留下。查核日 2026-12-18。",
+        "supplierCountry": "台灣。英文頁寫總部在台北市大安區市民大道，工廠在彰化縣芳苑鄉。",
+        "supplierName": "FLAVOR FULL FOODS INC.（富味鄉。英文頁著作權寫這個英文名，信箱是 foreway@flavor.com.tw）",
+        "taiwanPartyName": "富味鄉（FLAVOR FULL FOODS INC.）"
+      },
+      "tfda": {
+        "evidenceNotes": "芝麻素（id 17383）列為可用原料，須由芝麻經榨油及酒精萃取等純化製得，含量不得低於 60%，每日以芝麻素計 15 mg。產品頁的 10% 規格低於這個含量下限；70% 與 90% 才對得上這一筆。用「芝麻」搜還會看到芝麻菜，以及未確認的短柄野芝麻（id 16197）。添加物沒有芝麻或芝麻素。",
+        "lookupDate": "2026-12-18",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-18 對詳細頁 id 17383 的直接連線沒有拿到回應。含量與 15 毫克上限依查詢助手 data.json 的詳細頁。資料時間 2026-12-18 06:19。中文產品網址 flavor.com.tw/product/detail19455 與 detail842 這次回 404，規格改讀仍開著的英文產品頁。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "芝麻素",
+            "matchedName": "芝麻素",
+            "note": "sesamin 也是這 1 筆。公告字號衛授食字第1131301534號。",
+            "restrictionNote": "id 17383。可供食品使用之原料。外文 Sesamin。學名欄空白。須由芝麻經榨油及酒精萃取等純化步驟製得。含量不得低於 60%。每日食用限量以芝麻素計 15 毫克。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "芝麻",
+            "matchedName": "芝麻素；芝麻菜；短柄野芝麻",
+            "note": "未確認的是短柄野芝麻。芝麻菜是另一筆植物，不是芝麻素。這張卡不收那兩筆。",
+            "restrictionNote": "id 16197 短柄野芝麻，學名 Lamium album L.，大分類未確認安全性尚不得使用之原料。備註：未經確認其食用安全性前，不得供為食品原料使用。",
+            "resultCount": 3,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "芝麻",
+            "matchedName": "",
+            "note": "芝麻素、sesamin 在添加物也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "芝麻素",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-18 06:19 的更新歷程沒有芝麻素、芝麻或 sesamin。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-18 06:06。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -60446,6 +61788,124 @@
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Fi Europe 2026 的 NIROX 展品頁進入，再對到 Ingredients Network 的同文與高仲的迷迭香萃取頁。高仲沒有寫這個商標。迷迭香精油不是這張卡。",
+        "scoutDate": "2026-12-18"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Fi Europe 2026 展品頁：脂溶性粉末，來自迷迭香葉，含鼠尾草酸，用來延緩脂質氧化、維持新鮮與延長保存期限，並寫可作為合成抗氧化劑的植物替代。適合油脂、肉品、零食等含脂食品。這些是展品頁的句子，不是臨床終點。"
+        ],
+        "dosageNote": "2%–70% 是展品頁公司介紹裡的規格範圍，不是吃進體內的劑量。添加物表的 mg/kg 是食品中的濃度上限，而且限製造或加工必須時使用。這次沒有讀到人體功效試驗。",
+        "suggestedDosage": "展品頁沒有寫每日公克。Agrin 在同一頁的公司介紹寫迷迭香抗氧化萃取有粉末與液體，鼠尾草酸濃度從 2% 到 70%，可依需求調整。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "nirox",
+      "images": [
+        {
+          "caption": "Fi Europe 2026 展品頁公開的頁面圖。",
+          "localPath": "",
+          "source": "exhibition",
+          "url": "https://static.swapcard.com/public/images/133e5ac8cba94ba1b26da9dda7bdc7bc.png"
+        }
+      ],
+      "literature": {
+        "note": "展品頁沒有附論文。這次沒有打開鼠尾草酸的人體或動物試驗全文，證據等級先留空。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "rosemary leaf antioxidant extract (carnosic acid)",
+        "commonZh": "迷迭香葉抗氧化萃取（鼠尾草酸）",
+        "scientific": "展品頁寫 carefully selected rosemary leaves，沒有印拉丁學名。平台迷迭香的學名是 Rosmarinus officinalis L.。這一支寫的是葉的脂溶萃取。不是花與莖那一列，也不是迷迭香精油。",
+        "trade": "NIROX（Agrin Maroc 在 Fi Europe 2026 展品頁的商品名。頁上寫 NIROX）"
+      },
+      "patent": {
+        "note": "展品頁與 Ingredients Network 的同文沒有印專利號。這次沒有另做完 NIROX 或 Agrin 的專利檢索，所以不填無。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-18",
+          "channel": "exhibition",
+          "publisher": "Fi Europe 2026 展品頁",
+          "title": "NIROX Rosemary Antioxidant Extract",
+          "url": "https://visitor.figlobal.com/event/fi-europe2026/product/UHJvZHVjdF8xNTcxNDk3",
+          "whatItContributes": "商品名 NIROX、Agrin Maroc、攤位 51B34A、迷迭香葉、脂溶粉末、鼠尾草酸，以及 2%–70% 的公司介紹。"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "exhibition",
+          "publisher": "Ingredients Network",
+          "title": "NIROX Rosemary Antioxidant Extract",
+          "url": "https://www.ingredientsnetwork.com/nirox-rosemary-antioxidant-extract-prod1329444.html",
+          "whatItContributes": "與展品頁相同的產品句子，並寫費斯的地址與信箱。沒有寫台灣公司。"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "other",
+          "publisher": "高仲企業有限公司",
+          "title": "高仲企業 迷迭香萃取物",
+          "url": "https://www.kenfirst.com.tw/Product_main.aspx?ContID=552&MenuID=23&UpMenuID=2",
+          "whatItContributes": "台灣公司自述代理迷迭香萃取物、20 公斤包裝。沒有寫 NIROX 或 Agrin，不能當成這支的經銷證明。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-18 以 NIROX、Agrin Maroc、Agrin、迷迭香萃取、迷迭香、鼠尾草酸、carnosic acid，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。打開的高仲頁寫「我們公司所代理的迷迭香萃取物」，包裝 20 公斤，用途寫保鮮、抗氧化、防止油耗味，沒有出現 NIROX、Agrin 或鼠尾草酸百分比。花草引力頁的迷迭香是愛爾蘭精油品牌 The Nature of Things 的純精油，不是這支脂溶粉末。發布前再以「NIROX 台灣」「Agrin 迷迭香 代理」複查，沒有打開到把 NIROX 寫成代理的頁。高仲是同名植物萃取的公司自述，不是原廠經銷名單。查核日 2026-12-18。",
+        "supplierCountry": "摩洛哥。Ingredients Network 的同一則展品說明寫地址 Quartier Industriel Sidi Brahim，B.P. 1683，30003 Fès。Fi Europe 2026 攤位 51B34A。",
+        "supplierName": "Agrin Maroc",
+        "taiwanPartyName": "高仲企業有限公司（自述代理迷迭香萃取物，頁上沒有寫 NIROX 或 Agrin）"
+      },
+      "tfda": {
+        "evidenceNotes": "迷迭香葉（id 16852）可供直接食用，學名 Rosmarinus officinalis L.，備註空白。花、莖是另一筆（id 16797），也沒有備註。添加物另有迷迭香萃取物（id 861），以鼠尾草酸與鼠尾草酚總量訂食品中的濃度，3 歲以上膠囊、錠狀、粉狀與液態膳食補充品是 400 mg/kg 以下，且限於製造或加工必須時使用。NIROX 是葉的脂溶抗氧化萃取，原料與添加物都命中。",
+        "lookupDate": "2026-12-18",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-18 對 consumer.fda.gov.tw 詳細頁的直接連線沒有拿到回應。葉與添加物萃取物的欄位依查詢助手 data.json，詳細頁 id 16852 與添加物 id 861。資料時間 2026-12-18 06:19。400 mg/kg 是補充品裡兩種酚的濃度上限，不是每日公克。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "迷迭香",
+            "matchedName": "迷迭香",
+            "note": "Rosemary 也是這 2 筆。NIROX、鼠尾草酸、carnosic 在原料是 0 筆。",
+            "restrictionNote": "id 16852：可供食品使用之原料，次分類可供直接食用，學名 Rosmarinus officinalis L.，部位葉，備註空白。id 16797：同一學名，部位花、莖，次分類供茶包、膳食調理包或萃取後作為原料，備註空白。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "迷迭香",
+            "matchedName": "迷迭香萃取物",
+            "note": "rosemary 也命中這一筆。NIROX 這個商品名在添加物是 0 筆。",
+            "restrictionNote": "id 861。類別抗氧化劑。外文 Extracts of Rosemary。使用限制：限於食品製造或加工必須時使用。膳食補充品項寫 3 歲以上族群之膠囊、錠狀、粉狀及液態膳食補充品，用量以鼠尾草酸及鼠尾草酚總量計 400 mg/kg 以下。油脂、肉品、零食等另有各自的 mg/kg 上限。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "迷迭香",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-18 06:19 的更新歷程沒有迷迭香、rosemary 或鼠尾草酸。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-18 06:06。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
       }
     },
     {

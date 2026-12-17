@@ -1,0 +1,141 @@
+{
+  "id": "ayuflex",
+  "example": false,
+  "names": {
+    "commonZh": "訶子果實水萃取",
+    "commonEn": "Terminalia chebula fruit aqueous extract",
+    "trade": "AyuFlex（仕琦產品頁與 Kerry Health and Nutrition Institute 頁的商品名。頁上亦寫 AyuFlex）",
+    "scientific": "Terminalia chebula 的果實。2017 年試驗寫 standardized aqueous extract of Terminalia chebula fruit。平台訶子的學名是 Terminalia chebula Retzius，部位果實。不是同屬的毗黎勒 Terminalia bellirica。"
+  },
+  "supply": {
+    "supplierName": "Kerry。美國專利 US10500240B2 的受讓人寫 Natreon Inc.",
+    "supplierCountry": "仕琦與 KHNI 頁寫 Kerry，這次打開的頁沒有寫製造國。專利受讓人是 Natreon Inc.，公開文本這次沒有再寫工廠地址。",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "仕琦股份有限公司（Sky Rich）",
+    "relationshipNote": "仕琦產品頁把 AyuFlex 寫成 KERRY 集團的訶子萃取，地址在台北市新生南路。2026-04-30 的仕琦稿寫 2026-04-29 台北喜來登的 Kerry 研討會介紹了訶子萃取物 Ayuflex。展會產品頁的廠商名稱也是仕琦。仕琦首頁有「獨家代理」的公司自述，產品頁這次沒有再寫獨家，也沒有出示 Kerry 的經銷名單。關係依仕琦自述，不升格為原廠證實的獨家代理。查核日 2026-12-18。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "訶子（id 16815）在原料是可用的 1 筆，外文 Myrobalan，學名 Terminalia chebula Retzius，部位果實，次分類是供茶包、膳食調理包或萃取後作為原料，備註空白。AyuFlex 是這個果實的水萃取。添加物沒有訶子或 Terminalia chebula。毗黎勒是另一個學名，不在這次的訶子搜尋結果裡。",
+    "lookupDate": "2026-12-18",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "訶子",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "訶子",
+        "restrictionNote": "可供食品使用之原料。次分類草、木本植物類(1)供茶包、膳食調理包或萃取後作為原料。外文 Myrobalan。學名 Terminalia chebula Retzius。部位果實。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "id 16815。Terminalia chebula 也是這 1 筆。AyuFlex 在原料是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "訶子",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Terminalia、AyuFlex 在添加物也是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "訶子",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-18 06:19 的更新歷程沒有訶子、Terminalia chebula 或 AyuFlex。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-18 06:06。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-18 對 consumer.fda.gov.tw 詳細頁的直接連線沒有拿到回應。訶子欄位依查詢助手 data.json，詳細頁 id 16815。資料時間 2026-12-18 06:19。列名的是訶子果實，不是 AyuFlex 這個商品名。kerry.com 上這次試過的產品網址回 404。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "2017 年 BMC 試驗摘要：105 名過重、休息時膝蓋不痛但活動時會不適的成人，84 天。AyuFlex1 是每次 250 mg、每日兩次；AyuFlex2 是每次 500 mg、每日兩次。摘要寫與安慰劑相比，第 84 天合併兩劑量後 mKOOS 總分改善（P = 0.023）。同段有多項寫的是相對基線，不是每一項都另行寫相對安慰劑。兩劑量之間多數終點沒有顯著差別。沒有不良事件，安全指標留在常規範圍。登錄 NCT02589249。",
+      "Kerry Health and Nutrition Institute 頁：水萃取，標準化訶子酸與訶黎勒酸合計寫法是 ≥ 27.0%，低分子量可水解單寧 ≥ 39.0%。這是機構頁的規格句子。"
+    ],
+    "suggestedDosage": "試驗用的是每日 500 mg（250 mg 兩次）或每日 1000 mg（500 mg 兩次），共 84 天。摘要寫較低劑量在多數終點與高劑量沒有顯著差別。US10500240B2 的請求項另寫約 500–1000 mg／日，以及另一項約 100–5000 mg／日。",
+    "dosageNote": "500 mg 與 1000 mg 是這篇試驗的兩種每日總量，不是平台訶子列的法定上限；那一列沒有毫克。專利請求項是治療用途的範圍，不是仕琦頁上的食用量。仕琦產品頁這次沒有印每日公克。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US10500240B2",
+        "url": "https://patents.google.com/patent/US10500240B2/en",
+        "note": "核准日 2019-12-10。受讓人 Natreon Inc.。請求項寫訶子萃取的可水解單寧，約 8–25% 訶黎勒酸與約 15–30% 訶子酸，用於骨關節炎。狀態頁寫 Active，到期日欄寫 2036-07-22。這次沒有核對 Kerry 是否為現在的權利人。"
+      }
+    ],
+    "note": "專利上的兩種酸百分比是「各約」，KHNI 頁寫的是兩種酸 ≥ 27.0% 的合併句子。兩處規格沒有對成同一張表。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effects of dietary supplementation with a standardized aqueous extract of Terminalia chebula fruit (AyuFlex) on joint mobility, comfort, and functional capacity in healthy overweight subjects",
+        "url": "https://doi.org/10.1186/s12906-017-1977-8",
+        "note": "BMC Complementary and Alternative Medicine，2017-10-02。105 人、84 天、250 mg 或 500 mg 每日兩次。NCT02589249。讀的是摘要。"
+      }
+    ],
+    "note": "摘要把部分指標寫成相對基線。COMP 只有傾向（P = 0.104）。不把傾向寫成已達標。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.skyrich.com.tw/data/goods/1764317087W8CXI_0.png",
+      "localPath": "",
+      "caption": "仕琦 AyuFlex 產品頁的商品圖檔。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "訶子萃取物 AyuFlex",
+      "url": "https://www.chanchao.com.tw/healthcos/visitorProductDetail.asp?no=217526",
+      "publisher": "亞洲美容保養．生技保健大展 參展產品頁",
+      "channel": "exhibition",
+      "accessed": "2026-12-18",
+      "whatItContributes": "廠商名稱仕琦。頁面標題寫 2027 亞洲美容保養．生技保健大展，同一站導覽同時有 2026 參展商產品。沒有把這兩個年份收成一個。"
+    },
+    {
+      "title": "KERRY 植萃素材應用研討會",
+      "url": "https://www.skyrich.com.tw/news.php?act=view&no=22",
+      "publisher": "仕琦",
+      "channel": "news",
+      "accessed": "2026-12-18",
+      "whatItContributes": "2026-04-29 台北喜來登。議程寫訶子萃取物 Ayuflex。這是主辦方自己的會後稿。"
+    },
+    {
+      "title": "訶子萃取物 AyuFlex",
+      "url": "https://www.skyrich.com.tw/product.php?act=view&no=96",
+      "publisher": "仕琦",
+      "channel": "supplier_site",
+      "accessed": "2026-12-18",
+      "whatItContributes": "商品名、KERRY、水溶性與單寧的公司句子。沒有印每日毫克。"
+    },
+    {
+      "title": "BMC 10.1186/s12906-017-1977-8",
+      "url": "https://doi.org/10.1186/s12906-017-1977-8",
+      "publisher": "BMC Complementary and Alternative Medicine",
+      "channel": "paper",
+      "accessed": "2026-12-18",
+      "whatItContributes": "84 天、兩種劑量、mKOOS 的 P 值，以及相對基線的那些指標。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-18",
+    "notes": "從展會產品頁的仕琦 AyuFlex 進入，再對到仕琦產品頁、2026-04-29 研討會稿、2017 年試驗與 US10500240B2。專利權利人寫 Natreon，商品頁寫 Kerry。毗黎勒不是這張卡。"
+  }
+}

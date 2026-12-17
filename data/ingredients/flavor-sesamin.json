@@ -1,0 +1,151 @@
+{
+  "id": "flavor-sesamin",
+  "example": false,
+  "names": {
+    "commonZh": "芝麻素",
+    "commonEn": "sesamin",
+    "trade": "Sesame Extract Powder (Sesamin)（FLAVOR FULL FOODS 產品頁的品名。同一頁寫 10%、70%、90% 三種純度。中文成長頁的公司名是富味鄉）",
+    "scientific": "不適用植物學名。成分是芝麻素。英文產品頁寫分子式 C20H18O6、分子量 354.36，來自芝麻種子，沒有印拉丁學名。平台芝麻素這一筆的學名欄是空的。不是芝麻菜，也不是未確認的短柄野芝麻。"
+  },
+  "supply": {
+    "supplierName": "FLAVOR FULL FOODS INC.（富味鄉。英文頁著作權寫這個英文名，信箱是 foreway@flavor.com.tw）",
+    "supplierCountry": "台灣。英文頁寫總部在台北市大安區市民大道，工廠在彰化縣芳苑鄉。",
+    "relationship": "supplier_is_taiwan",
+    "taiwanPartyName": "富味鄉（FLAVOR FULL FOODS INC.）",
+    "relationshipNote": "製造與產品頁都在台灣，不是境外原廠再找代理。美國專利 US8481761B2 的受讓人寫 Foreway Biotech Inc.，發明人 Min-Hsiung Lee；富味鄉簡介寫計畫主持人李敏雄，並寫製備芝麻素及芝麻酚林的方法在台灣、美國、日本、印度取得專利。這次沒有打開到把 Foreway Biotech 與富味鄉食品寫成同一法人的句子，兩個名字都留下。查核日 2026-12-18。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "芝麻素（id 17383）列為可用原料，須由芝麻經榨油及酒精萃取等純化製得，含量不得低於 60%，每日以芝麻素計 15 mg。產品頁的 10% 規格低於這個含量下限；70% 與 90% 才對得上這一筆。用「芝麻」搜還會看到芝麻菜，以及未確認的短柄野芝麻（id 16197）。添加物沒有芝麻或芝麻素。",
+    "lookupDate": "2026-12-18",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "芝麻素",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "芝麻素",
+        "restrictionNote": "id 17383。可供食品使用之原料。外文 Sesamin。學名欄空白。須由芝麻經榨油及酒精萃取等純化步驟製得。含量不得低於 60%。每日食用限量以芝麻素計 15 毫克。",
+        "unconfirmedSafety": false,
+        "note": "sesamin 也是這 1 筆。公告字號衛授食字第1131301534號。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "芝麻",
+        "category": "",
+        "resultCount": 3,
+        "matchedName": "芝麻素；芝麻菜；短柄野芝麻",
+        "restrictionNote": "id 16197 短柄野芝麻，學名 Lamium album L.，大分類未確認安全性尚不得使用之原料。備註：未經確認其食用安全性前，不得供為食品原料使用。",
+        "unconfirmedSafety": true,
+        "note": "未確認的是短柄野芝麻。芝麻菜是另一筆植物，不是芝麻素。這張卡不收那兩筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "芝麻",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "芝麻素、sesamin 在添加物也是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "芝麻素",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-18 06:19 的更新歷程沒有芝麻素、芝麻或 sesamin。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-18 06:06。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-18 對詳細頁 id 17383 的直接連線沒有拿到回應。含量與 15 毫克上限依查詢助手 data.json 的詳細頁。資料時間 2026-12-18 06:19。中文產品網址 flavor.com.tw/product/detail19455 與 detail842 這次回 404，規格改讀仍開著的英文產品頁。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "英文產品頁把效益寫成體力、代謝、睡眠與燃脂，並引中山醫學大學醫院的委託試驗說芝麻素可降低血清 AST、ALT。同頁另引 Atherosclerosis 1996;122:135-136，寫每日 65 mg 可降低高膽固醇者的總膽固醇與 LDL-C。這些是公司頁的句子。",
+      "CiNii 上同一篇 1996 年短信的方法段：12 名高膽固醇男性分成兩組。芝麻素膠囊每粒 3.6 mg 芝麻素，另含小麥胚芽油與 18 mg 維生素 E。先每天 9 粒（32.4 mg）4 週，再每天 18 粒（64.8 mg）4 週。作者單位含 Suntory，不是富味鄉。這次打開的頁面沒有結果數字，所以不把公司頁的「降低」兩個字寫成已讀到的原文結論。"
+    ],
+    "suggestedDosage": "產品頁沒有寫 70% 或 90% 粉末的每日建議公克。公司頁引用的 1996 年用量是每天 32.4 mg 再增到 64.8 mg。台灣這一筆的上限是每日 15 mg 芝麻素。",
+    "dosageNote": "15 mg 是原料公告的每日上限。32.4 mg 與 64.8 mg 都高於這個上限，而且那篇胶囊還加了維生素 E，不是這支粉末的規格。10% 純度低於含量不得低於 60% 的條件，不能把那一檔當成這一筆原料。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US8481761B2",
+        "url": "https://patents.google.com/patent/US8481761B2/en",
+        "note": "核准日 2013-07-09。發明人 Min-Hsiung Lee。受讓人 Foreway Biotech Inc.（Wugu Township）。請求項寫芝麻油與脂肪烴溶劑過矽膠管柱，再以甲醇、乙醇、丙酮或乙酸乙酯等沖提芝麻素與芝麻酚林。富味鄉簡介說台灣、美國、日本、印度都有這類專利；這次只打開美國這一件。"
+      }
+    ],
+    "note": "專利是純化方法，不是每日食用量。受讓人名稱與產品頁的 FLAVOR FULL FOODS 不一致，都留下。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Hypocholesterolemic effect of sesame lignan in humans",
+        "url": "https://doi.org/10.1016/0021-9150(95)05769-2",
+        "note": "Atherosclerosis 122:135-136，1996。作者含 Hirata、Fujita、Ishikura、Hosoda、Ishikawa、Nakamura。讀到的是 CiNii 方法段：12 人、3.6 mg／粒、9 粒再 18 粒。沒有讀到結果表。"
+      }
+    ],
+    "note": "公司頁還列了中山醫學大學與台大食科所的委託試驗標題，這次沒有打開報告原文，不把那些「Positive」寫成文獻等級。1996 年短信的原料不是富味鄉的粉末。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.forewaysesame.com/upload/product/0/Sesamin(1).jpg",
+      "localPath": "",
+      "caption": "FLAVOR FULL FOODS 芝麻素產品頁的頁面圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sesame Extract Powder (Sesamin)",
+      "url": "https://www.forewaysesame.com/product/detail/56",
+      "publisher": "FLAVOR FULL FOODS INC.",
+      "channel": "supplier_site",
+      "accessed": "2026-12-18",
+      "whatItContributes": "10%、70%、90% 三種純度、台北與彰化地址、65 mg 的公司引用，以及中山醫學大學委託試驗的公司句子。"
+    },
+    {
+      "title": "富味鄉公司簡介",
+      "url": "https://www.flavor.com.tw/pages/about.html",
+      "publisher": "富味鄉",
+      "channel": "supplier_site",
+      "accessed": "2026-12-18",
+      "whatItContributes": "2009 年開發芝麻素、李敏雄、2013 年起的多地專利，以及 2015 年芝麻素37EX 的護肝健康食品許可。37EX 是成品，不是這張原料卡的粉末規格。"
+    },
+    {
+      "title": "US8481761B2",
+      "url": "https://patents.google.com/patent/US8481761B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-18",
+      "whatItContributes": "受讓人 Foreway Biotech、發明人，以及矽膠管柱純化芝麻素與芝麻酚林的請求項。"
+    },
+    {
+      "title": "Atherosclerosis 10.1016/0021-9150(95)05769-2",
+      "url": "https://doi.org/10.1016/0021-9150(95)05769-2",
+      "publisher": "Atherosclerosis",
+      "channel": "paper",
+      "accessed": "2026-12-18",
+      "whatItContributes": "1996 年人體短信的作者與書目。方法細節讀的是 CiNii 頁，不是結果表。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-18",
+    "notes": "從富味鄉仍開著的英文芝麻素規格頁進入，再對到公司簡介、US8481761B2 與 1996 年 Atherosclerosis 短信。沒有找到獨立的展會名錄。中文兩則產品網址這次是 404。短柄野芝麻與芝麻菜不是這張卡。10% 規格低於 60% 的含量下限。"
+  }
+}

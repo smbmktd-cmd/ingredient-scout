@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-18",
+  "example": false,
+  "title": "2026-12-18 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：AHCC 為新聞；NIROX、AyuFlex 為展覽；CitraPeak 為產業報導；富味鄉芝麻素從製造商規格頁進入。未收未確認項目：鋸棕櫚、假馬齒莧、芒果葉、吡咯喹啉醌、水飛薊、瓜胺酸純化物、棕櫚生育三烯酚、短柄野芝麻、橙皮苷純化物。高仲的迷迭香萃取沒有寫 NIROX。漢馨寫專利無。10% 芝麻素低於含量下限。",
+  "picks": [
+    "ahcc",
+    "nirox",
+    "ayuflex",
+    "citrapeak",
+    "flavor-sesamin"
+  ]
+}

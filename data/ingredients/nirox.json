@@ -1,0 +1,118 @@
+{
+  "id": "nirox",
+  "example": false,
+  "names": {
+    "commonZh": "迷迭香葉抗氧化萃取（鼠尾草酸）",
+    "commonEn": "rosemary leaf antioxidant extract (carnosic acid)",
+    "trade": "NIROX（Agrin Maroc 在 Fi Europe 2026 展品頁的商品名。頁上寫 NIROX）",
+    "scientific": "展品頁寫 carefully selected rosemary leaves，沒有印拉丁學名。平台迷迭香的學名是 Rosmarinus officinalis L.。這一支寫的是葉的脂溶萃取。不是花與莖那一列，也不是迷迭香精油。"
+  },
+  "supply": {
+    "supplierName": "Agrin Maroc",
+    "supplierCountry": "摩洛哥。Ingredients Network 的同一則展品說明寫地址 Quartier Industriel Sidi Brahim，B.P. 1683，30003 Fès。Fi Europe 2026 攤位 51B34A。",
+    "relationship": "unknown",
+    "taiwanPartyName": "高仲企業有限公司（自述代理迷迭香萃取物，頁上沒有寫 NIROX 或 Agrin）",
+    "relationshipNote": "2026-12-18 以 NIROX、Agrin Maroc、Agrin、迷迭香萃取、迷迭香、鼠尾草酸、carnosic acid，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索。打開的高仲頁寫「我們公司所代理的迷迭香萃取物」，包裝 20 公斤，用途寫保鮮、抗氧化、防止油耗味，沒有出現 NIROX、Agrin 或鼠尾草酸百分比。花草引力頁的迷迭香是愛爾蘭精油品牌 The Nature of Things 的純精油，不是這支脂溶粉末。發布前再以「NIROX 台灣」「Agrin 迷迭香 代理」複查，沒有打開到把 NIROX 寫成代理的頁。高仲是同名植物萃取的公司自述，不是原廠經銷名單。查核日 2026-12-18。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "迷迭香葉（id 16852）可供直接食用，學名 Rosmarinus officinalis L.，備註空白。花、莖是另一筆（id 16797），也沒有備註。添加物另有迷迭香萃取物（id 861），以鼠尾草酸與鼠尾草酚總量訂食品中的濃度，3 歲以上膠囊、錠狀、粉狀與液態膳食補充品是 400 mg/kg 以下，且限於製造或加工必須時使用。NIROX 是葉的脂溶抗氧化萃取，原料與添加物都命中。",
+    "lookupDate": "2026-12-18",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "迷迭香",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "迷迭香",
+        "restrictionNote": "id 16852：可供食品使用之原料，次分類可供直接食用，學名 Rosmarinus officinalis L.，部位葉，備註空白。id 16797：同一學名，部位花、莖，次分類供茶包、膳食調理包或萃取後作為原料，備註空白。",
+        "unconfirmedSafety": false,
+        "note": "Rosemary 也是這 2 筆。NIROX、鼠尾草酸、carnosic 在原料是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "迷迭香",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "迷迭香萃取物",
+        "restrictionNote": "id 861。類別抗氧化劑。外文 Extracts of Rosemary。使用限制：限於食品製造或加工必須時使用。膳食補充品項寫 3 歲以上族群之膠囊、錠狀、粉狀及液態膳食補充品，用量以鼠尾草酸及鼠尾草酚總量計 400 mg/kg 以下。油脂、肉品、零食等另有各自的 mg/kg 上限。",
+        "unconfirmedSafety": false,
+        "note": "rosemary 也命中這一筆。NIROX 這個商品名在添加物是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "迷迭香",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-18 06:19 的更新歷程沒有迷迭香、rosemary 或鼠尾草酸。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-18 06:06。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-18 對 consumer.fda.gov.tw 詳細頁的直接連線沒有拿到回應。葉與添加物萃取物的欄位依查詢助手 data.json，詳細頁 id 16852 與添加物 id 861。資料時間 2026-12-18 06:19。400 mg/kg 是補充品裡兩種酚的濃度上限，不是每日公克。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Fi Europe 2026 展品頁：脂溶性粉末，來自迷迭香葉，含鼠尾草酸，用來延緩脂質氧化、維持新鮮與延長保存期限，並寫可作為合成抗氧化劑的植物替代。適合油脂、肉品、零食等含脂食品。這些是展品頁的句子，不是臨床終點。"
+    ],
+    "suggestedDosage": "展品頁沒有寫每日公克。Agrin 在同一頁的公司介紹寫迷迭香抗氧化萃取有粉末與液體，鼠尾草酸濃度從 2% 到 70%，可依需求調整。",
+    "dosageNote": "2%–70% 是展品頁公司介紹裡的規格範圍，不是吃進體內的劑量。添加物表的 mg/kg 是食品中的濃度上限，而且限製造或加工必須時使用。這次沒有讀到人體功效試驗。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "展品頁與 Ingredients Network 的同文沒有印專利號。這次沒有另做完 NIROX 或 Agrin 的專利檢索，所以不填無。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "展品頁沒有附論文。這次沒有打開鼠尾草酸的人體或動物試驗全文，證據等級先留空。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://static.swapcard.com/public/images/133e5ac8cba94ba1b26da9dda7bdc7bc.png",
+      "localPath": "",
+      "caption": "Fi Europe 2026 展品頁公開的頁面圖。",
+      "source": "exhibition"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIROX Rosemary Antioxidant Extract",
+      "url": "https://visitor.figlobal.com/event/fi-europe2026/product/UHJvZHVjdF8xNTcxNDk3",
+      "publisher": "Fi Europe 2026 展品頁",
+      "channel": "exhibition",
+      "accessed": "2026-12-18",
+      "whatItContributes": "商品名 NIROX、Agrin Maroc、攤位 51B34A、迷迭香葉、脂溶粉末、鼠尾草酸，以及 2%–70% 的公司介紹。"
+    },
+    {
+      "title": "NIROX Rosemary Antioxidant Extract",
+      "url": "https://www.ingredientsnetwork.com/nirox-rosemary-antioxidant-extract-prod1329444.html",
+      "publisher": "Ingredients Network",
+      "channel": "exhibition",
+      "accessed": "2026-12-18",
+      "whatItContributes": "與展品頁相同的產品句子，並寫費斯的地址與信箱。沒有寫台灣公司。"
+    },
+    {
+      "title": "高仲企業 迷迭香萃取物",
+      "url": "https://www.kenfirst.com.tw/Product_main.aspx?ContID=552&MenuID=23&UpMenuID=2",
+      "publisher": "高仲企業有限公司",
+      "channel": "other",
+      "accessed": "2026-12-18",
+      "whatItContributes": "台灣公司自述代理迷迭香萃取物、20 公斤包裝。沒有寫 NIROX 或 Agrin，不能當成這支的經銷證明。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-18",
+    "notes": "從 Fi Europe 2026 的 NIROX 展品頁進入，再對到 Ingredients Network 的同文與高仲的迷迭香萃取頁。高仲沒有寫這個商標。迷迭香精油不是這張卡。"
+  }
+}

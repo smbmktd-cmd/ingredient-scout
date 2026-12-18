@@ -7,6 +7,783 @@ window.INGREDIENT_CATALOG = {
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-19",
+      "example": false,
+      "notes": "正式五筆。主管道：Oxyjun、Regenasure 為新聞；Neumentix、Cinnulin PF 為展覽；Super CitriMax 為產業報導。未收：石榴全果含果皮（Pomella）、假馬齒莧、鋸棕櫚、印度小檗、水飛薊、嗜黏蛋白阿克曼菌、心葉青牛膽、葡萄糖胺硫酸鹽。三果木試驗 400 毫克高過每日 300 毫克。藤黃果體重劑量的羥基檸檬酸高過每日 1500 毫克。肉桂樹皮不得單一原料使用。Koyosamine 不是 Regenasure。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 2023-10-06 的 SupplySide West 預告進入，再對到 Kemin 產品頁、2018 年人體試驗與 US9545075B2。創百與 kemint.com.tw 是台灣頁。爵茶全草不是種子那一筆。胡椒薄荷全草是另一列。",
+            "scoutDate": "2026-12-19"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Kemin 產品頁：專利選育綠薄荷的水萃取，主打工作記憶、注意力與神經組織；同一頁先寫 5 項臨床試驗，後段又寫四項人體試驗。兩種數字都留下。臨床句寫每日 900 mg、迷迭香酸 14.5–17.5%、總多酚 24.0–32.0%，使用 12 週。",
+              "2018 年 Journal of Alternative and Complementary Medicine：90 名有年齡相關記憶減退的成人，雙盲，每日 900、600 或 0 mg，90 天。摘要寫 900 mg 組的工作記憶品質較安慰劑高 15%（p = 0.0469）、空間工作記憶正確率高 9%（p = 0.0456），並寫較容易入睡（p = 0.0046）。結果段另寫 900 mg 組 90 天的工作記憶品質變化是 22%，安慰劑組是 7%。材料寫地上部、迷迭香酸至少 14.5%、總多酚至少 24%，供應者寫 Kemin Foods。",
+              "Nutritional Outlook 2023-10-06 的 SupplySide West 預告：Kemin 攤位會一併展示 Neumentix，句子是記憶、專注與注意力。沒有寫毫克。"
+            ],
+            "dosageNote": "900 mg 是論文與 Kemin 臨床句的研究用量，也是創百頁的建議量。平台全草這一筆沒有毫克上限。kemint.com.tw 的 450 mg 下限沒有出現在這次讀到的論文摘要。不能把 600 mg 組沒有達標的結果說成與 900 mg 相同。",
+            "suggestedDosage": "2018 年試驗與 Kemin 臨床句寫每日 900 mg 一次。試驗另有 600 mg 組。創百產品頁寫每日 900 mg。kemint.com.tw 寫每日 450–900 mg。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "neumentix",
+          "images": [
+            {
+              "caption": "Kemin 產品頁使用的 Neumentix 標誌，副標寫 Phenolic Complex K110-42。是標誌，不是粉末照片。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.kemin.com/content/dam/kemin/human-nutrition-health/kh/non-web-assets/neumentix/Neumentix_logo.jpg"
+            }
+          ],
+          "literature": {
+            "note": "Kemin 頁把文獻篇數寫成 20 篇同儕論文，創百頁寫超過 17 篇、其中 7 篇臨床。這次只核到上面這一篇全文層級的摘要與結果段，篇數沒有逐篇點過。",
+            "refs": [
+              {
+                "note": "Journal of Alternative and Complementary Medicine，2018，24(1):37–47。PMID 29314866。雙盲人體試驗。900 mg 與 600 mg 都有組。摘要的 15% 與結果段的 22% 對 7% 是兩種算法，都留在效益句。",
+                "title": "Spearmint Extract Improves Working Memory in Men and Women with Age-Associated Memory Impairment",
+                "url": "https://doi.org/10.1089/acm.2016.0379"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "spearmint extract (aerial parts)",
+            "commonZh": "綠薄荷萃取（地上部）",
+            "scientific": "Mentha spicata L.。2018 年試驗寫地上部的水萃取。Kemin 賣頁寫專利選育品系。US9545075B2 的標題是品系 KI-MsEM0110。創百頁把品系寫成 K110 與 142。Kemin 的銷售單寫 K110 與 K42。142 與 K42 對不上，都留下。不是胡椒薄荷 Mentha piperita，也不是未確認那一筆的果實與種子。",
+            "trade": "Neumentix（Kemin 的商品名。頁上亦寫 Neumentix Phenolic Complex K110-42。創百頁寫晶銳薄荷）"
+          },
+          "patent": {
+            "note": "Nutritional Outlook 2023-09-13 另寫歐洲專利 EP 3 538 085 B1 於 2023-07-12 核准，內容是促進神經新生。這次沒有把那件的請求項再對一遍。品系專利不是臨床療效的證明。",
+            "refs": [
+              {
+                "note": "標題是 Spearmint plant denominated KI-MsEM0110。頁內有 Kemin、spearmint、Mentha。這是品系命名專利。Kemin 銷售單另寫產品受 US 9,545,075 與 US 9,545,076 涵蓋。這次打開的是 075，沒有再打開 076。",
+                "title": "US9545075B2",
+                "url": "https://patents.google.com/patent/US9545075B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-19",
+              "channel": "exhibition",
+              "publisher": "Nutritional Outlook",
+              "title": "Kemin to highlight latest ingredients like ButiShield for gut health: SupplySide West 2023 Preview",
+              "url": "https://www.nutritionaloutlook.com/view/kemin-to-highlight-latest-ingredients-like-butishield-for-gut-health-supplyside-west-2023-preview",
+              "whatItContributes": "2023-10-06。SupplySide West 2023 攤位預告把 Neumentix 寫成記憶、專注與注意力的綠薄荷原料。沒有寫毫克，也沒有寫台灣公司。"
+            },
+            {
+              "accessed": "2026-12-19",
+              "channel": "supplier_site",
+              "publisher": "Kemin",
+              "title": "Neumentix Spearmint Extract for NeuroNutrition",
+              "url": "https://www.kemin.com/na/en-us/markets/human-nutrition/products/neumentix",
+              "whatItContributes": "商品名、水萃取、900 mg 臨床句的迷迭香酸與總多酚範圍，以及同一頁 5 項臨床與四項人體試驗兩種寫法。"
+            },
+            {
+              "accessed": "2026-12-19",
+              "channel": "other",
+              "publisher": "創百股份有限公司",
+              "title": "Neumentix 美國專利綠薄荷萃取物",
+              "url": "https://www.chambio.com/products/polyphenols-neumentix/",
+              "whatItContributes": "台灣公司自列這支原料。品系寫 K110 與 142，規格寫總多酚 25%、迷迭香酸 12–15%，建議每日 900 mg。沒有寫獨家二字。"
+            },
+            {
+              "accessed": "2026-12-19",
+              "channel": "paper",
+              "publisher": "Journal of Alternative and Complementary Medicine",
+              "title": "Journal of Alternative and Complementary Medicine 10.1089/acm.2016.0379",
+              "url": "https://doi.org/10.1089/acm.2016.0379",
+              "whatItContributes": "90 人、900 與 600 mg、90 天的人體試驗，以及地上部、至少 14.5% 迷迭香酸的材料句。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_distributor",
+            "relationshipNote": "創百產品頁列了 Neumentix，規格寫總多酚 25%、迷迭香酸 12–15%、建議每日 900 mg，品系寫 K110 與 142。kemint.com.tw 標題寫「獨家原料商」，建議量寫每日 450–900 mg；那是網站自述，這次打開的 Kemin 英文產品頁沒有台灣經銷名單，不能升格成原廠證實的獨家。2018 年論文的材料寫迷迭香酸至少 14.5%、總多酚至少 24%。Kemin 產品頁的臨床句寫 14.5–17.5% 迷迭香酸與 24.0–32.0% 總多酚。含量範圍與品系編號都不一致，都留下。查核日 2026-12-19。",
+            "supplierCountry": "美國",
+            "supplierName": "Kemin Industries（Kemin Foods, L.C.。試驗材料寫 Des Moines）",
+            "taiwanPartyName": "創百股份有限公司（Chambio）。kemint.com.tw 的聯絡頁也是這家。"
+          },
+          "tfda": {
+            "evidenceNotes": "爵茶（id 17709）在原料是可用的 1 筆，學名 Mentha spicata，外文含 Spearmint，部位全草，備註空白。Neumentix 的試驗寫地上部水萃取，落在全草裡。同一學名的果實與種子出現在未確認的薄荷（id 16224），那不是這支。添加物沒有爵茶或 Mentha spicata。",
+            "lookupDate": "2026-12-19",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-19 對詳細頁的直接連線沒有拿到完整回應。爵茶的部位依查詢助手 data.json 的詳細頁，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17709 。資料時間 2026-12-19 06:16。列名的是綠薄荷全草，不是 Neumentix 這個商品名。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "爵茶",
+                "matchedName": "爵茶；薄荷",
+                "note": "Neumentix、綠薄荷這兩個詞在原料索引是 0 筆。商品名不在平台上。",
+                "restrictionNote": "id 17709。可供食品使用之原料。外文 Spearmint, Menthe verte。學名 Mentha spicata L.（Mentha viridis L.）。部位全草。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Mentha spicata",
+                "matchedName": "爵茶；薄荷",
+                "note": "另一筆是 id 16224 薄荷，學名串含 Mentha spicata L.，部位果實、種子，大分類是未確認安全性尚不得使用。這支不是種子。",
+                "restrictionNote": "全草這一筆沒有毫克上限。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "爵茶",
+                "matchedName": "",
+                "note": "Mentha spicata、Neumentix 在添加物也是 0 筆。關鍵字「薄荷」會命中乙酸 l-薄荷酯、dl-薄荷腦、l-薄荷腦，那是香料，不是這支萃取。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "爵茶",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-19 06:16 的更新歷程沒有爵茶、Mentha spicata 或 Neumentix。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-19 06:04。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 2023-05-25 的 NutraIngredients 得獎稿進入，再對到 2022 年論文、ENovate 首頁與韋鎮商品頁。400 mg 高過平台的 300 mg。訶子不是這一支。Knowde 的 Patent Pending 沒有公報號。",
+            "scoutDate": "2026-12-19"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "NutraIngredients 2023-05-25：Oxyjun 拿到該刊運動營養原料獎。文中寫它是不含 arjunolic acid 的三果木樹皮萃取，並寫 2016 年 32 人的對照試驗與 2022 年 80 人規模的試驗都看左心室射出分率。80 人這個數字，與下面讀到的 2022 年論文方法段 72 人不一致，都留下。",
+              "2022 年 Journal of Multidisciplinary Healthcare：健康成人 30–70 歲，雙盲，每日 400 mg 或安慰劑，56 天，材料由 Enovate Biolife 供應。摘要寫左心室射出分率較基線的百分比變化是 6.28%，安慰劑是 0.24%（p \u003c 0.05）；疲勞嚴重度下降 22.52%。方法段寫 72 人、多酚至少 30%、糖苷至少 15%、不含 arjunolic acid，萃取比 7:1，約當 2.8 公克粗樹皮。沒有寫不良事件與介入有關。",
+              "Knowde 上的 ENovate 商品頁：寫 DNA 鑑定、只取外層與中層樹皮、水溶、不含溶劑，並寫 Patent Pending。頁上的篩檢表另寫 8 週、40 名健康成人、VO2 max 增加 4.9%。那張表沒有附論文連結。"
+            ],
+            "dosageNote": "400 mg 是供應商試驗與新聞稿的研究用量，不是平台允許的每日上限。上限是 300 mg，並有孕婦、嬰幼兒與心血管藥物的警語。不能把 400 mg 的試驗結果直接當成台灣食品可用的劑量。",
+            "suggestedDosage": "2022 年試驗與 Innophos 2023-01-12 的稿都寫每日 400 mg、56 天。2017 年 American Journal of Therapeutics 的引用也是每日 400 mg。平台每日上限是 300 mg。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "oxyjun",
+          "images": [
+            {
+              "caption": "韋鎮 Oxyjun 商品頁上的植物圖，畫面是樹皮與果實。圖檔本身沒有印 Oxyjun 字樣。",
+              "localPath": "",
+              "source": "other",
+              "url": "https://www.phfcorp.com.tw/upload/product/202405291057160.jpg"
+            }
+          ],
+          "literature": {
+            "note": "同一篇的參考文獻寫 2017 年 American Journal of Therapeutics 24(3):e298–e307，DOI 10.1097/MJT.0000000000000542，也是 E-OJ-01。這次沒有再打開那篇全文。新聞稿的 80 人沒有改寫成論文的 72 人。",
+            "refs": [
+              {
+                "note": "Journal of Multidisciplinary Healthcare，2022，15:2511–2525。72 人、每日 400 mg、56 天。摘要的射出分率是百分比變化 6.28% 對 0.24%。討論段另寫射出分率增加 3.64%，與摘要的算法不同，這次效益句用摘要。",
+                "title": "Effect of E-OJ-01 on Left Ventricular Ejection Fraction and Myocardial Oxygen Consumption",
+                "url": "https://www.dovepress.com/effect-of-e-oj-01-on-left-ventricular-ejection-fraction-and-myocardial-peer-reviewed-fulltext-article-JMDH"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "arjuna bark extract",
+            "commonZh": "三果木樹皮萃取",
+            "scientific": "Terminalia arjuna 的樹皮。2022 年試驗寫水性萃取，標準化為多酚至少 30%、糖苷至少 15%，且不含 arjunolic acid。不是訶子 Terminalia chebula，也不是毗黎勒 Terminalia bellirica。",
+            "trade": "Oxyjun（ENovate Biolife 的商品名。試驗代碼寫 E-OJ-01。Innophos 2023 年稿寫商標權人是 ENovate Biolife LLC）"
+          },
+          "patent": {
+            "note": "Knowde 的商品頁寫 Patent Pending，沒有印公開號或核准號。這次用 Oxyjun、E-OJ-01、ENovate 與 Terminalia arjuna 對過的公開頁沒有打開到一件可核對的專利公報，所以不填有，也不填無。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-19",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "Sports nutrition award winners developing Ayurvedic wisdom",
+              "url": "https://www.nutraingredients.com/Article/2023/05/25/sports-nutrition-award-winners-developing-ayurvedic-wisdom/",
+              "whatItContributes": "2023-05-25。Oxyjun 獲該刊運動營養原料獎、不含 arjunolic acid，以及 32 人與文中所寫 80 人兩項試驗的存在。沒有寫台灣公司。"
+            },
+            {
+              "accessed": "2026-12-19",
+              "channel": "supplier_site",
+              "publisher": "ENovate Biolife",
+              "title": "Enovate Biolife",
+              "url": "https://enovatebiolife.com/",
+              "whatItContributes": "公司 2009 年創於孟買，以及 2024 年 10 月被 OmniActive 收購。成分細節改指到 OmniActive，這次首頁沒有再印 400 mg。"
+            },
+            {
+              "accessed": "2026-12-19",
+              "channel": "other",
+              "publisher": "韋鎮實業有限公司",
+              "title": "Oxyjun 三果木樹皮萃取物",
+              "url": "https://www.phfcorp.com.tw/page/product/show.aspx?num=190",
+              "whatItContributes": "台灣公司產品頁。原廠寫印度，部位樹皮，並寫 2023 年 NutraIngredients 獎。沒有寫代理或獨家。"
+            },
+            {
+              "accessed": "2026-12-19",
+              "channel": "paper",
+              "publisher": "Dove Medical Press",
+              "title": "Journal of Multidisciplinary Healthcare，E-OJ-01",
+              "url": "https://www.dovepress.com/effect-of-e-oj-01-on-left-ventricular-ejection-fraction-and-myocardial-peer-reviewed-fulltext-article-JMDH",
+              "whatItContributes": "72 人、每日 400 mg、多酚至少 30% 與糖苷至少 15% 的方法，以及摘要的射出分率與疲勞數字。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_distributor",
+            "relationshipNote": "韋鎮的 Oxyjun 商品頁寫原廠印度、學名與部位 Terminalia arjuna／樹皮，應用寫膠囊、錠劑、粉末包。這一頁沒有寫代理、經銷或獨家。網站選單另有「獨家代理產品」分類，這次打開的商品頁沒有寫它屬於該分類，不能把選單標題套過來。Innophos 2023-01-12 寫自己是北美獨家授權經銷，那是北美，不是台灣，而且早於 2024 年 10 月的收購句。查核日 2026-12-19。",
+            "supplierCountry": "印度。韋鎮產品頁寫原廠印度。公司首頁寫創立於孟買。",
+            "supplierName": "ENovate Biolife（頁面寫 2009 年在孟買創立。2024 年 10 月的公司首頁寫已被 OmniActive Health Technologies 收購）",
+            "taiwanPartyName": "韋鎮實業有限公司（網站 phfcorp.com.tw。地址寫新北市中和區中正路738號17樓）"
+          },
+          "tfda": {
+            "evidenceNotes": "三果木樹皮萃取物（id 17371）在原料是可用的 1 筆，學名 Terminalia arjuna，部位樹皮。每日食用限量 300 毫克，並要標「孕婦及嬰幼兒不宜食用」與「服用心血管疾病或高血脂症藥物者，食用前應先諮詢醫師」。Oxyjun 的人體試驗用每日 400 毫克，高過這個上限。添加物沒有三果木或這個學名。",
+            "lookupDate": "2026-12-19",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-19 對詳細頁 id 17371 的直接連線沒有拿到完整回應。限制依查詢助手 data.json 的詳細頁，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17371 。資料時間 2026-12-19 06:16。列名的是三果木樹皮萃取物，不是 Oxyjun 這個商品名。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "三果木",
+                "matchedName": "三果木樹皮萃取物",
+                "note": "Oxyjun、阿江欖仁在原料索引是 0 筆。商品名不在平台上。",
+                "restrictionNote": "id 17371。可供食品使用之原料。次分類草木本植物來源製取之原料。學名 Terminalia arjuna。部位樹皮。每日食用限量三百毫克。警語為孕婦及嬰幼兒不宜食用，以及服用心血管疾病或高血脂症藥物者食用前應先諮詢醫師。依據衛授食字第1081302650號。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Terminalia arjuna",
+                "matchedName": "三果木樹皮萃取物",
+                "note": "訶子是另一個種，不在這一筆。",
+                "restrictionNote": "同一筆，部位樹皮，每日 300 毫克。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "三果木",
+                "matchedName": "",
+                "note": "Terminalia arjuna、Oxyjun 在添加物也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "三果木",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-19 06:16 的更新歷程沒有三果木、Terminalia arjuna 或 Oxyjun。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-19 06:04。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 2005-06-20 的專利報導進入，再對到現行 Capsugel 產品頁、PubMed 16366421 與統園的聲明圖。山竹與印度鳳果不是這支。羥基檸檬酸 2,800 mg 高過平台上限。登盛的液態膠囊是配方名。",
+            "scoutDate": "2026-12-19"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Capsugel 產品頁：藤黃果果皮的水萃取，羥基檸檬酸 60%，與鈣、鉀結合；自評 GRAS。體重管理寫每日 1,500 mg 三次，飽足寫每日 500 mg 三次。同頁寫健康過重成人熱量較安慰劑少 25%，以及脂肪分解最高到單獨飲食運動的 5.7 倍。這兩個倍數這次沒有對到論文全文。",
+              "PubMed 16366421 的摘要：把兩項已發表的隨機雙盲試驗合在一起再分析，90 名肥胖成人。A 組每日 HCA-SX 4,667 mg，提供羥基檸檬酸 2,800 mg，分三次、餐前 30–60 分鐘，8 週，並有 2,000 大卡飲食與步行。完成 82 人。A 組體重與 BMI 下降 5.4%，低密度脂蛋白下降 12.9%，三酸甘油酯下降 6.9%，高密度脂蛋白上升 8.9%。摘要寫沒有顯著不良反應。"
+            ],
+            "dosageNote": "若原料是 60% 羥基檸檬酸，飽足劑量每日 1,500 mg 原料約合 900 mg 羥基檸檬酸，低於平台上限；體重管理的每日 4,500 mg 原料約合 2,700 mg，摘要裡的 2,800 mg 也高過 1,500 mg 上限。這些是供應商建議與論文用量，不是平台允許把研究劑量整段搬進來。果皮是供應商的用詞，平台寫的是果實。",
+            "suggestedDosage": "Capsugel 頁寫體重管理每日 1,500 mg 三次，飽足每日 500 mg 三次。PubMed 16366421 的 A 組是每日 4,667 mg 原料、羥基檸檬酸 2,800 mg。平台上限是羥基檸檬酸每日 1,500 mg。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "super-citrimax",
+          "images": [
+            {
+              "caption": "統園網站上的聲明圖。英文寫 Super CitriMax 等原料在台灣的 Lonza 官方經銷是統園，圖下方有 Super CitriMax 標誌。不是粉末照片。",
+              "localPath": "",
+              "source": "other",
+              "url": "https://www.tyig.com.tw/uploads/root/lonzastatement.jpg"
+            }
+          ],
+          "literature": {
+            "note": "Capsugel 頁的 25% 熱量與 5.7 倍脂肪分解沒有放進文獻出處。摘要的 2,800 mg 羥基檸檬酸高過平台每日 1,500 mg。",
+            "refs": [
+              {
+                "note": "PubMed 16366421。摘要是兩項隨機雙盲試驗的合併再分析。每日 4,667 mg HCA-SX、羥基檸檬酸 2,800 mg、8 週。這次讀到的是摘要，不是全文，所以沒有補期刊名。",
+                "title": "Efficacy of a novel calcium/potassium salt of (-)-hydroxycitric acid in weight control",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/16366421/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Garcinia cambogia extract (calcium potassium hydroxycitrate)",
+            "commonZh": "藤黃果萃取（羥基檸檬酸鈣鉀鹽）",
+            "scientific": "Garcinia cambogia 的果實。Capsugel 產品頁寫果皮（rind）的水萃取，羥基檸檬酸 60%，並與鈣、鉀結合。平台列的部位是果實，沒有另把果皮放進未確認。不是山竹 Garcinia mangostana，也不是印度鳳果 Garcinia indica。",
+            "trade": "Super CitriMax（Capsugel 產品頁的寫法。統園聲明圖寫 SuperCitrimax。2005 年稿寫 Super CitriMax。幾種大小寫都留下。前身公司是 InterHealth Nutraceuticals）"
+          },
+          "patent": {
+            "note": "2005 年報導把這個號碼和商品名連在一起。這次沒有把請求項逐條對成 60% 的現行規格。另有 US7858128B2，受讓人也寫到 InterHealth，標題是減重用的羥基檸檬酸組成物；沒有在這次打開的頁首看到 Super CitriMax 字樣，所以不把它寫成這支商品的專利。",
+            "refs": [
+              {
+                "note": "標題是製備高水溶性羥基檸檬酸複鹽，特別是鹼金屬與鹼土金屬複鹽的方法。頁內有 InterHealth 與 hydroxycitric。SupplySide Supplement Journal 2005-06-20 寫美國專利 6,875,891 涵蓋 Super CitriMax 把羥基檸檬酸鈣鹽轉成鈣鉀或鈣鈉複鹽的製程。",
+                "title": "US6875891B2",
+                "url": "https://patents.google.com/patent/US6875891B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-19",
+              "channel": "industry_report",
+              "publisher": "SupplySide Supplement Journal",
+              "title": "HCA Manufacturing Process Covered Under New Patent",
+              "url": "https://www.supplysidesj.com/legal-compliance/hca-manufacturing-process-covered-under-new-patent",
+              "whatItContributes": "2005-06-20。InterHealth 的 Super CitriMax 與美國專利 6,875,891、鈣鉀複鹽製程。沒有寫台灣公司，也沒有寫每日毫克。"
+            },
+            {
+              "accessed": "2026-12-19",
+              "channel": "supplier_site",
+              "publisher": "Lonza Capsugel",
+              "title": "Super CitriMax Weight Management",
+              "url": "https://www.capsugel.com/nutraceutical-solutions/ingredients/super-citrimax",
+              "whatItContributes": "果皮、60% 羥基檸檬酸、鈣鉀鹽、體重與飽足兩種每日次數，以及頁上的 25% 與 5.7 倍句子。沒有寫台灣經銷。"
+            },
+            {
+              "accessed": "2026-12-19",
+              "channel": "other",
+              "publisher": "統園企業",
+              "title": "杜絕不實，請選擇正宗品牌經銷商",
+              "url": "https://www.tyig.com.tw/web/news/news_in.jsp?lang=tw&np_no=NP1632896055238",
+              "whatItContributes": "2021-10-05。統園自寫 Super CitriMax 在台灣的官方唯一指定經銷商，並放上 Lonza 英文聲明圖。"
+            },
+            {
+              "accessed": "2026-12-19",
+              "channel": "paper",
+              "publisher": "PubMed",
+              "title": "PubMed 16366421",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/16366421/",
+              "whatItContributes": "每日 2,800 mg 羥基檸檬酸、8 週、體重與 BMI 下降 5.4% 的摘要數字。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_distributor",
+            "relationshipNote": "統園網站的聲明圖，英文寫 Lonza's official distributor for Lonza's proprietary branded ingredients (UC-II, SuperCitrimax, ChromeMate) in Taiwan is Toong Yeuan。中文新聞標題寫 UC-II、Super CitriMax、ChromeMate 在台灣的官方唯一指定經銷商。英文是 official，中文是唯一，都留下。這次打開的 Capsugel 產品頁沒有台灣公司，也沒有看到契約，所以不把「唯一」再寫成我核過的獨家。登盛頁的「卡尼丁×藤黃果萃取液態膠囊」英文寫 L-Carnitine and SuperCitrimax，是成品或配方名稱。查核日 2026-12-19。",
+            "supplierCountry": "產品頁現在掛在 Lonza 的 Capsugel 站。InterHealth 的舊址寫美國加州 Benicia。Lonza 集團是瑞士。",
+            "supplierName": "Lonza（Capsugel 產品頁。1997 年推出時的公司是 InterHealth Nutraceuticals，Benicia）",
+            "taiwanPartyName": "統園企業股份有限公司（Toong Yeuan Enterprise Co., Ltd.）。登盛企業的液態膠囊品名另出現 SuperCitrimax，那是配方名，不是這張卡的原料經銷聲明。"
+          },
+          "tfda": {
+            "evidenceNotes": "藤黃果（id 16715）在原料是可用的 1 筆，學名 Garcinia cambogia，部位果實，可萃取後供食。羥基檸檬酸每日上限 1500 毫克。Capsugel 寫果皮水萃、60% 羥基檸檬酸。體重取向每日 4500 毫克原料約合 2700 毫克羥基檸檬酸，高過上限；飽足取向每日 1500 毫克原料約合 900 毫克，落在上限內。添加物沒有藤黃果。",
+            "lookupDate": "2026-12-19",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-19 對詳細頁的直接連線沒有拿到完整回應。藤黃果的限制依查詢助手 data.json 的詳細頁，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=16715 。資料時間 2026-12-19 06:16。列名的是藤黃果果實，不是 Super CitriMax 這個商品名。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "藤黃果",
+                "matchedName": "藤黃果",
+                "note": "CitriMax、Super CitriMax 在原料索引是 0 筆。商品名不在平台上。",
+                "restrictionNote": "id 16715。可供食品使用之原料。外文 Brindall Berry。學名 Garcinia cambogia L.。部位果實。限以濾袋包裹供沖泡或經萃取後供食。每日食用限量以羥基檸檬酸計為 1500 毫克。依據衛授食字第1131301534號。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Garcinia cambogia",
+                "matchedName": "藤黃果",
+                "note": "沒有看到把藤黃果果皮另列為未確認的一筆。",
+                "restrictionNote": "同一筆。關鍵字 Garcinia 另有山竹果與印度鳳果脂、印度鳳果油，不是這支。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "藤黃果",
+                "matchedName": "",
+                "note": "Garcinia、CitriMax 在添加物也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "藤黃果",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-19 06:16 的更新歷程沒有藤黃果、Garcinia cambogia 或 CitriMax。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-19 06:04。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 2013-12-18 的歐洲經銷新聞進入，再對到 2008 年技術概覽、2005 年請願書、EFSA 2009 與加拿大商標圖。台灣頁上的 Koyosamine 與未寫品牌的鹽酸鹽不是這支。硫酸鹽是未確認，不收。",
+            "scoutDate": "2026-12-19"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Cargill 2008 年版、由 Lehvoss／Gee Lawson 網站轉載的技術概覽：非殼來源的葡萄糖胺鹽酸鹽，含量寫 98–102% 鹽酸鹽、游離葡萄糖胺 83%，適合素食，製造不用有機溶劑，20°C 水中溶解度寫 24% w/w。可做成錠劑、膠囊、粉末與液體。這頁沒有寫每日毫克，也沒有寫關節療效數字。",
+              "Nutrition Insight 2013-12-18：引 Cargill 的話，Regenasure 是該公司帶到市場的第一支植物來源葡萄糖胺。稿子講的是歐洲經銷，不是療效試驗。",
+              "EFSA Journal 2009：評估的是黑麴菌來源的葡萄糖胺鹽酸鹽當食品原料。申請人打算加在飲料等，每日約 750 mg。意見書整理既有人體研究時，把葡萄糖胺每日 1,500 mg 寫成對 60 公斤成人沒有看到健康人長期試驗或短試驗糖尿病受試者的血糖不良反應。那是安全意見裡對葡萄糖胺這個成分的整理，摘要沒有寫受試產品是 Regenasure。"
+            ],
+            "dosageNote": "750 mg 是當時飲料用途的申請用量。1,500 mg 是 EFSA 意見引用的葡萄糖胺研究用量，不是這次讀到的 Regenasure 規格單建議，也不是平台上限。硫酸鹽不能拿這張卡的列名來用。",
+            "suggestedDosage": "技術概覽沒有寫每日毫克。2006 年的飲料申請報導寫 Cargill 提議每份飲料每日 750 mg。EFSA 意見裡被整理的葡萄糖胺人體研究常見寫每日 1,500 mg。平台黑麴菌鹽酸鹽這一筆沒有毫克上限。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "regenasure",
+          "images": [
+            {
+              "caption": "加拿大智慧財產局商標 1394984 的 REGENASURE 圖樣。登記權人是 Cargill。是商標圖，不是 cargill.com 上的粉末照片。",
+              "localPath": "",
+              "source": "other",
+              "url": "https://ised-isde.canada.ca/cipo/trademark-search/media/1394984.png"
+            }
+          ],
+          "literature": {
+            "note": "沒有把一般葡萄糖胺的關節試驗寫成這支商品的臨床證據，所以證據等級不標臨床。",
+            "refs": [
+              {
+                "note": "EFSA Journal，2009。新型食品安全意見。每日份量約 750 mg 是申請用途。意見書裡的 1,500 mg 是對葡萄糖胺人體研究的整理，不是一件標明 Regenasure 的關節療效試驗。",
+                "title": "Opinion on the safety of glucosamine hydrochloride from Aspergillus niger as a food ingredient",
+                "url": "https://doi.org/10.2903/j.efsa.2009.1099"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "glucosamine hydrochloride from Aspergillus niger",
+            "commonZh": "葡萄糖胺鹽酸鹽（黑麴菌來源）",
+            "scientific": "不適用植物學名。成分是葡萄糖胺鹽酸鹽。2005 年美國農業部請願書寫由非基因改造、非病原的 Aspergillus niger 發酵菌體，再以酸水解取出。不是殼來源的鹽酸鹽，也不是未確認的葡萄糖胺硫酸鹽。",
+            "trade": "Regenasure（Cargill 的商品名。技術概覽與請願書寫 REGENASURE。加拿大商標登記寫 REGENASURE）"
+          },
+          "patent": {
+            "note": "2008 年技術概覽寫 patented fermentation process，2013 年經銷稿也寫專利發酵，兩份都沒有印專利號。這次沒有打開到可核對的公報，所以不填有，也不填無。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-19",
+              "channel": "news",
+              "publisher": "Nutrition Insight",
+              "title": "Cargill and Gee Lawson Sign Distribution Agreement on Regenasure",
+              "url": "https://www.nutritioninsight.com/news/cargill-and-gee-lawson-sign-distribution-agreement-on-regenasure.html",
+              "whatItContributes": "2013-12-18。Cargill 把 Regenasure 的歐洲經銷交給 Gee Lawson，並寫植物來源、專利發酵、不用有機溶劑。沒有寫台灣。"
+            },
+            {
+              "accessed": "2026-12-19",
+              "channel": "supplier_site",
+              "publisher": "Cargill（檔案版權 2008，放在 Lehvoss 網站）",
+              "title": "Regenasure Technical Overview",
+              "url": "https://www.lehvoss-nutrition.com/images/news/Regenasure_Technical%20Overview.pdf",
+              "whatItContributes": "非殼來源、98–102% 鹽酸鹽、83% 游離葡萄糖胺、不用有機溶劑，以及沒有每日毫克。"
+            },
+            {
+              "accessed": "2026-12-19",
+              "channel": "other",
+              "publisher": "美國農業部",
+              "title": "Petition for non-shellfish derived REGENASURE Glucosamine Hydrochloride",
+              "url": "https://www.ams.usda.gov/sites/default/files/media/Glucosamine%20Hydrochloride%20Petition.pdf",
+              "whatItContributes": "製造廠 Eddyville、非基因改造 Aspergillus niger 發酵後酸水解，以及成品符合 USP 葡萄糖胺鹽酸鹽規格。請願書更新日期寫 2005-04-04。"
+            },
+            {
+              "accessed": "2026-12-19",
+              "channel": "paper",
+              "publisher": "EFSA Journal",
+              "title": "EFSA Journal 10.2903/j.efsa.2009.1099",
+              "url": "https://doi.org/10.2903/j.efsa.2009.1099",
+              "whatItContributes": "黑麴菌葡萄糖胺鹽酸鹽的安全意見，以及 750 mg 申請用量和 1,500 mg 研究用量的差別。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-19 用 Regenasure、REGENASURE、葡萄糖胺鹽酸鹽、素食葡萄糖胺，分別搭配台灣、臺灣、Taiwan、代理、經銷、嘉吉、Cargill 交叉查過，並打開統園與登盛的原料頁。統園機能性素材頁的葡萄糖胺鹽酸鹽寫的是 Koyosamine，不是 Regenasure。登盛頁有未寫品牌的葡萄糖胺鹽酸鹽與素食葡萄糖胺鹽酸鹽。2013-01-16 的 NutraIngredients 寫 TSI 是中國獨家經銷，不是台灣。2013-12-18 的 Nutrition Insight 寫 Gee Lawson 經銷歐洲。沒有打開到把 Regenasure 這個商品名寫成台灣代理、經銷或成品採用的公司頁。同化合物的其他品牌不算這支的代理。",
+            "supplierCountry": "美國。請願書與 2014 年新聞稿寫愛荷華州 Eddyville 製造。",
+            "supplierName": "Cargill, Incorporated",
+            "taiwanPartyName": "本次查無台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "葡萄糖胺鹽酸鹽有兩筆可用：黑麴菌 Aspergillus niger 來源（id 17547），以及殼來源（id 16576）。Regenasure 的請願書寫黑麴菌發酵，對上 17547，備註沒有毫克上限。葡萄糖胺硫酸鹽（id 16030）是未確認，並寫以藥品列管，這張卡不收硫酸鹽。添加物沒有葡萄糖胺。",
+            "lookupDate": "2026-12-19",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-19 對詳細頁的直接連線沒有拿到完整回應。黑麴菌那一筆依查詢助手 data.json 的詳細頁，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17547 。資料時間 2026-12-19 06:16。列名的是葡萄糖胺鹽酸鹽，不是 Regenasure 這個商品名。硫酸鹽 id 16030 維持未確認。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "葡萄糖胺鹽酸鹽",
+                "matchedName": "葡萄糖胺鹽酸鹽",
+                "note": "關鍵字「葡萄糖胺」是 7 筆，會多算到聚葡萄糖胺、N-乙醯基-D-葡萄糖胺、葉酸葡萄糖胺鹽，以及未確認的硫酸鹽。",
+                "restrictionNote": "id 17547。可供食品使用之原料。次分類微生物及其來源製取之原料。外文 Glucosamine HCl。備註：由 Aspergillus niger 來源之幾丁質製成。另一筆 id 16576 同名，部位殼，備註寫硫酸鹽類型態者不以食品管理。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Aspergillus niger",
+                "matchedName": "葡萄糖胺鹽酸鹽",
+                "note": "另兩筆是幾丁聚糖（id 17557 菌絲體、id 16589 蝦蟹殼）。那是幾丁聚糖，不是葡萄糖胺鹽酸鹽。Regenasure 在原料索引是 0 筆。",
+                "restrictionNote": "id 17547 的備註寫這個菌。",
+                "resultCount": 3,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "葡萄糖胺硫酸鹽",
+                "matchedName": "葡萄糖胺硫酸鹽",
+                "note": "這一筆是硫酸鹽，不是 Regenasure 的鹽酸鹽。整張卡不收硫酸鹽。",
+                "restrictionNote": "id 16030。未確認安全性尚不得使用。備註寫 Glucosamine Sulfate 以藥品列管，不得供作食品原料。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "葡萄糖胺",
+                "matchedName": "",
+                "note": "Glucosamine、Regenasure 在添加物也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "葡萄糖胺",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-19 06:16 的更新歷程沒有葡萄糖胺或 Regenasure。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-19 06:04。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 的展品頁進入，再對到 4Potentia、Prinova、創百與 2006 年試驗。cassia 與 burmannii 都留在樹皮那一筆。桂枝與土肉桂葉不是這支。不得單一原料使用。唐可寧的 FDA 新藥句沒有採用。",
+            "scoutDate": "2026-12-19"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "4Potentia 原料頁：水溶性肉桂樹皮萃取，寫四項雙盲隨機安慰劑對照的人體研究，並寫 20:1、標準化雙連鍵 A 型多酚聚合物，製程去掉香豆素。原料欄寫 Cinnamomum cassia。同頁的作用機轉區塊是 Lorem ipsum 佔位文字，不採用。",
+              "2006 年 Journal of the International Society of Sports Nutrition：22 名糖尿病前期且有代謝症候群特徵的成人，雙盲，Cinnulin PF 每日 500 mg 或安慰劑，12 週。Cinnulin 組空腹血糖下降 8.4%（116.3 到 106.5 mg/dL），收縮壓下降 3.8%（133 到 128 mm Hg），瘦體重增加 1.1%。組內體脂下降 0.7%。論文寫 500 mg 約當 10 公克肉桂粉，A 型聚合物至少 1%。方法段的膠囊句寫 two capsules (250 mg) twice per day，和摘要的每日 500 mg 怎麼對上，這次不自行換算。",
+              "Prinova 產品頁：建議每次 250 mg、每日兩次、餐前。創百頁的建議量表寫每日 250–500 mg。"
+            ],
+            "dosageNote": "500 mg 是 2006 年摘要與 Prinova 兩次 250 mg 對得上的研究用量。平台沒有寫毫克上限，但樹皮不得單一原料使用，而且有建議食用量的膠囊要標孕婦忌食。1 公克是另一個試驗登錄的用量，那個結果表沒有顯示較少人轉成糖尿病。不能把 2006 年 22 人的血糖差寫成藥物療效。",
+            "suggestedDosage": "2006 年論文摘要寫每日 500 mg、12 週。Prinova 寫 250 mg 每日兩次、餐前。創百寫每日 250–500 mg。ClinicalTrials.gov NCT01301521 的試驗臂寫每日 1 公克、為期 1 年；該登錄的結果表寫完成者裡 Cinnulin 組 47 人中 15 人轉成糖尿病，安慰劑組 43 人中 11 人。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "cinnulin-pf",
+          "images": [
+            {
+              "caption": "4Potentia 的 Cinnulin PF 原料頁所用的肉桂樹皮照片。是樹皮，不是萃取粉末包裝。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://cdn.prod.website-files.com/663d26596c75c13cfc481c18/664bd54721412e5a69521354_4P_Web_Ings_Cinnulin_IMG_V1.jpg"
+            }
+          ],
+          "literature": {
+            "note": "NCT01301521 是試驗登錄，不是期刊論文，所以不放進文獻出處，只留在劑量註記。4Potentia 寫的四項人體研究，這次只核到 2006 年這一篇的全文層級摘要與方法。",
+            "refs": [
+              {
+                "note": "Journal of the International Society of Sports Nutrition，2006，3(2):45–53。PMID 18500972。22 人、每日 500 mg、12 週。空腹血糖、收縮壓與瘦體重的組間差寫在摘要。",
+                "title": "Effects of a Water-Soluble Cinnamon Extract on Body Composition and Features of the Metabolic Syndrome in Pre-Diabetic Men and Women",
+                "url": "https://doi.org/10.1186/1550-2783-3-2-45"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "water-soluble cinnamon bark extract",
+            "commonZh": "肉桂樹皮水萃取",
+            "scientific": "肉桂樹皮。4Potentia 原料頁與 SupplySide Global 2026 展品頁寫 Cinnamomum cassia。唐可寧站寫 Cinnamomum burmannii 的樹皮。Purpose Nutrition 的成品頁也寫 burmannii。兩個種名都在平台樹皮那一筆的學名串裡，都留下。不是土肉桂的葉，也不是桂枝。",
+            "trade": "Cinnulin PF（4Potentia、Prinova 與創百的商品名。唐可寧站寫 Cinnulin PF。SupplySide Global 2026 展品頁寫 CinnulinPF）"
+          },
+          "patent": {
+            "note": "創百與唐可寧寫專利超過 10 件。這次只核到上面這一件的標題與頁內植物名，沒有把 10 件逐號打開。唐可寧寫的 FDA 研究型新藥，沒有對到核准頁，不放進專利出處。",
+            "refs": [
+              {
+                "note": "標題是提高胰島素活性的組成物與方法。這次打開的專利頁內文有 cinnamon 與 Cinnamomum。Purpose Nutrition 的成品頁把 US 6,200,569 寫成涵蓋 Cinnulin 的水萃取或稀酸萃取。請求項這次沒有逐條對完。",
+                "title": "US6200569B1",
+                "url": "https://patents.google.com/patent/US6200569B1/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-19",
+              "channel": "exhibition",
+              "publisher": "SupplySide",
+              "title": "Cinnulin PF at SupplySide Global 2026",
+              "url": "https://attendees.supplysideshow.com/event/supplyside-global-2026-1/product/UHJvZHVjdF8xNTE1NzUx",
+              "whatItContributes": "SupplySide Global 2026 的展品頁。寫肉桂樹皮萃取、學名 Cinnamomum cassia，並把 500 mg、12 週的空腹血糖、收縮壓與瘦體重寫成展示句。頁面連到 4potentia.com。"
+            },
+            {
+              "accessed": "2026-12-19",
+              "channel": "supplier_site",
+              "publisher": "4Potentia",
+              "title": "Cinnulin PF",
+              "url": "https://www.4potentia.com/ingredients/cinnulin-pf",
+              "whatItContributes": "現行品牌頁。Cinnamomum cassia 樹皮、20:1、A 型聚合物、四項人體研究的公司說法。作用機轉區塊是佔位文字。"
+            },
+            {
+              "accessed": "2026-12-19",
+              "channel": "supplier_site",
+              "publisher": "Prinova",
+              "title": "Cinnulin PF",
+              "url": "https://www.prinovaglobal.com/eu/en/ingredients/branded-ingredients/cinnulin-pf",
+              "whatItContributes": "水溶性樹皮萃取、CPPT、建議 250 mg 每日兩次餐前。這頁沒有寫種名，也沒有寫台灣公司。"
+            },
+            {
+              "accessed": "2026-12-19",
+              "channel": "other",
+              "publisher": "創百股份有限公司",
+              "title": "Cinnulin PF cinnamon extract",
+              "url": "https://www.chambio.com/en/products/cinnamon-extract-cinnulin-pf/",
+              "whatItContributes": "台灣公司產品頁。來源寫美國，建議量寫每日 250–500 mg，網站欄指向 cinnulin.com.tw。沒有寫獨家。"
+            },
+            {
+              "accessed": "2026-12-19",
+              "channel": "paper",
+              "publisher": "Journal of the International Society of Sports Nutrition",
+              "title": "Journal of the International Society of Sports Nutrition 10.1186/1550-2783-3-2-45",
+              "url": "https://doi.org/10.1186/1550-2783-3-2-45",
+              "whatItContributes": "22 人、每日 500 mg、12 週的空腹血糖、收縮壓與體組成數字，以及 Sarasota 的包裝地。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_distributor",
+            "relationshipNote": "創百英文產品頁把 Cinnulin PF 當原料供應，來源寫美國，建議量寫每日 250–500 mg，網站欄指向 cinnulin.com.tw。唐可寧站寫樹皮是 Cinnamomum burmannii，並寫 FDA 核准為研究型降血糖新藥；這次沒有打開到 FDA 藥品核准頁，那句不採用。兩頁都沒有寫總代理或獨家。4Potentia 與 Prinova 是品牌頁，這次也沒有看到台灣經銷名單。查核日 2026-12-19。",
+            "supplierCountry": "美國。2006 年論文的包裝地寫佛羅里達州 Sarasota。創百頁的來源欄寫 United States。",
+            "supplierName": "品牌頁目前同時有 4Potentia 與 Prinova。2006 年試驗寫膠囊由 Integrity Nutraceuticals International（Sarasota, Florida）包裝。創百頁寫開發者是美國農業部的 Richard Anderson，製程寫 CPPT",
+            "taiwanPartyName": "創百股份有限公司（Chambio）。產品頁把網站寫成 www.cinnulin.com.tw，那個站的標題是唐可寧肉桂研究所。"
+          },
+          "tfda": {
+            "evidenceNotes": "肉桂樹皮（id 16891）在原料是可用的 1 筆，學名同時列 cassia、burmannii、verum 等，部位樹皮。限制是不得單一原料使用；有每日建議食用量的茶包、錠劑、膠囊、粉末或液劑要標「孕婦忌食」。4Potentia 寫 cassia，唐可寧站寫 burmannii，都在這一筆裡。添加物關鍵字「肉桂」是 0 筆；「桂皮」另有 7 筆香料，不是樹皮萃取。",
+            "lookupDate": "2026-12-19",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-19 對詳細頁的直接連線沒有拿到完整回應。樹皮限制依查詢助手 data.json 的詳細頁，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=16891 。資料時間 2026-12-19 06:16。列名的是肉桂樹皮，不是 Cinnulin PF 這個商品名。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "肉桂",
+                "matchedName": "肉桂(桂皮)",
+                "note": "另有 id 17051 土肉桂的葉，以及 id 17238 肉桂的葉與葉柄。Cinnulin 這次讀到的頁寫樹皮，不是葉。",
+                "restrictionNote": "id 16891。可供食品使用之原料。外文 Cinnamomi Cortex。學名含 Cinnamomum cassia、Cinnamomum burmannii、Cinnamomum loureirii、Cinnamomum zeylanicum（Cinnamomum verum）、Cinnamomum aromaticum。部位樹皮。不得單一原料使用。有每日建議食用量的茶包、錠狀、膠囊、粉末狀、液狀產品應加標孕婦忌食。",
+                "resultCount": 3,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Cinnamomum burmannii",
+                "matchedName": "肉桂(桂皮)",
+                "note": "另一筆是 id 16892 桂枝，部位嫩枝，同樣不得單一原料使用。這支不是嫩枝。Cinnulin、Cinnamomum cassia 會再命中葉那一筆，因為葉的學名也有 cassia。",
+                "restrictionNote": "樹皮是 id 16891。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "肉桂",
+                "matchedName": "",
+                "note": "關鍵字桂皮在添加物是 7 筆：乙酸桂皮酯、桂皮醛、桂皮醇、桂皮酸、桂皮酸甲酯、桂皮酸乙酯、α-戊基桂皮醛。那是香料，不是樹皮萃取。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "肉桂",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-19 06:16 的更新歷程沒有肉桂、Cinnamomum 或 Cinnulin。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-19 06:04。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-19 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-18",
       "example": false,
       "notes": "正式五筆。主管道：AHCC 為新聞；NIROX、AyuFlex 為展覽；CitraPeak 為產業報導；富味鄉芝麻素從製造商規格頁進入。未收未確認項目：鋸棕櫚、假馬齒莧、芒果葉、吡咯喹啉醌、水飛薊、瓜胺酸純化物、棕櫚生育三烯酚、短柄野芝麻、橙皮苷純化物。高仲的迷迭香萃取沒有寫 NIROX。漢馨寫專利無。10% 芝麻素低於含量下限。",
@@ -44261,6 +45038,166 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 的展品頁進入，再對到 4Potentia、Prinova、創百與 2006 年試驗。cassia 與 burmannii 都留在樹皮那一筆。桂枝與土肉桂葉不是這支。不得單一原料使用。唐可寧的 FDA 新藥句沒有採用。",
+        "scoutDate": "2026-12-19"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "4Potentia 原料頁：水溶性肉桂樹皮萃取，寫四項雙盲隨機安慰劑對照的人體研究，並寫 20:1、標準化雙連鍵 A 型多酚聚合物，製程去掉香豆素。原料欄寫 Cinnamomum cassia。同頁的作用機轉區塊是 Lorem ipsum 佔位文字，不採用。",
+          "2006 年 Journal of the International Society of Sports Nutrition：22 名糖尿病前期且有代謝症候群特徵的成人，雙盲，Cinnulin PF 每日 500 mg 或安慰劑，12 週。Cinnulin 組空腹血糖下降 8.4%（116.3 到 106.5 mg/dL），收縮壓下降 3.8%（133 到 128 mm Hg），瘦體重增加 1.1%。組內體脂下降 0.7%。論文寫 500 mg 約當 10 公克肉桂粉，A 型聚合物至少 1%。方法段的膠囊句寫 two capsules (250 mg) twice per day，和摘要的每日 500 mg 怎麼對上，這次不自行換算。",
+          "Prinova 產品頁：建議每次 250 mg、每日兩次、餐前。創百頁的建議量表寫每日 250–500 mg。"
+        ],
+        "dosageNote": "500 mg 是 2006 年摘要與 Prinova 兩次 250 mg 對得上的研究用量。平台沒有寫毫克上限，但樹皮不得單一原料使用，而且有建議食用量的膠囊要標孕婦忌食。1 公克是另一個試驗登錄的用量，那個結果表沒有顯示較少人轉成糖尿病。不能把 2006 年 22 人的血糖差寫成藥物療效。",
+        "suggestedDosage": "2006 年論文摘要寫每日 500 mg、12 週。Prinova 寫 250 mg 每日兩次、餐前。創百寫每日 250–500 mg。ClinicalTrials.gov NCT01301521 的試驗臂寫每日 1 公克、為期 1 年；該登錄的結果表寫完成者裡 Cinnulin 組 47 人中 15 人轉成糖尿病，安慰劑組 43 人中 11 人。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "cinnulin-pf",
+      "images": [
+        {
+          "caption": "4Potentia 的 Cinnulin PF 原料頁所用的肉桂樹皮照片。是樹皮，不是萃取粉末包裝。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://cdn.prod.website-files.com/663d26596c75c13cfc481c18/664bd54721412e5a69521354_4P_Web_Ings_Cinnulin_IMG_V1.jpg"
+        }
+      ],
+      "literature": {
+        "note": "NCT01301521 是試驗登錄，不是期刊論文，所以不放進文獻出處，只留在劑量註記。4Potentia 寫的四項人體研究，這次只核到 2006 年這一篇的全文層級摘要與方法。",
+        "refs": [
+          {
+            "note": "Journal of the International Society of Sports Nutrition，2006，3(2):45–53。PMID 18500972。22 人、每日 500 mg、12 週。空腹血糖、收縮壓與瘦體重的組間差寫在摘要。",
+            "title": "Effects of a Water-Soluble Cinnamon Extract on Body Composition and Features of the Metabolic Syndrome in Pre-Diabetic Men and Women",
+            "url": "https://doi.org/10.1186/1550-2783-3-2-45"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "water-soluble cinnamon bark extract",
+        "commonZh": "肉桂樹皮水萃取",
+        "scientific": "肉桂樹皮。4Potentia 原料頁與 SupplySide Global 2026 展品頁寫 Cinnamomum cassia。唐可寧站寫 Cinnamomum burmannii 的樹皮。Purpose Nutrition 的成品頁也寫 burmannii。兩個種名都在平台樹皮那一筆的學名串裡，都留下。不是土肉桂的葉，也不是桂枝。",
+        "trade": "Cinnulin PF（4Potentia、Prinova 與創百的商品名。唐可寧站寫 Cinnulin PF。SupplySide Global 2026 展品頁寫 CinnulinPF）"
+      },
+      "patent": {
+        "note": "創百與唐可寧寫專利超過 10 件。這次只核到上面這一件的標題與頁內植物名，沒有把 10 件逐號打開。唐可寧寫的 FDA 研究型新藥，沒有對到核准頁，不放進專利出處。",
+        "refs": [
+          {
+            "note": "標題是提高胰島素活性的組成物與方法。這次打開的專利頁內文有 cinnamon 與 Cinnamomum。Purpose Nutrition 的成品頁把 US 6,200,569 寫成涵蓋 Cinnulin 的水萃取或稀酸萃取。請求項這次沒有逐條對完。",
+            "title": "US6200569B1",
+            "url": "https://patents.google.com/patent/US6200569B1/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-19",
+          "channel": "exhibition",
+          "publisher": "SupplySide",
+          "title": "Cinnulin PF at SupplySide Global 2026",
+          "url": "https://attendees.supplysideshow.com/event/supplyside-global-2026-1/product/UHJvZHVjdF8xNTE1NzUx",
+          "whatItContributes": "SupplySide Global 2026 的展品頁。寫肉桂樹皮萃取、學名 Cinnamomum cassia，並把 500 mg、12 週的空腹血糖、收縮壓與瘦體重寫成展示句。頁面連到 4potentia.com。"
+        },
+        {
+          "accessed": "2026-12-19",
+          "channel": "supplier_site",
+          "publisher": "4Potentia",
+          "title": "Cinnulin PF",
+          "url": "https://www.4potentia.com/ingredients/cinnulin-pf",
+          "whatItContributes": "現行品牌頁。Cinnamomum cassia 樹皮、20:1、A 型聚合物、四項人體研究的公司說法。作用機轉區塊是佔位文字。"
+        },
+        {
+          "accessed": "2026-12-19",
+          "channel": "supplier_site",
+          "publisher": "Prinova",
+          "title": "Cinnulin PF",
+          "url": "https://www.prinovaglobal.com/eu/en/ingredients/branded-ingredients/cinnulin-pf",
+          "whatItContributes": "水溶性樹皮萃取、CPPT、建議 250 mg 每日兩次餐前。這頁沒有寫種名，也沒有寫台灣公司。"
+        },
+        {
+          "accessed": "2026-12-19",
+          "channel": "other",
+          "publisher": "創百股份有限公司",
+          "title": "Cinnulin PF cinnamon extract",
+          "url": "https://www.chambio.com/en/products/cinnamon-extract-cinnulin-pf/",
+          "whatItContributes": "台灣公司產品頁。來源寫美國，建議量寫每日 250–500 mg，網站欄指向 cinnulin.com.tw。沒有寫獨家。"
+        },
+        {
+          "accessed": "2026-12-19",
+          "channel": "paper",
+          "publisher": "Journal of the International Society of Sports Nutrition",
+          "title": "Journal of the International Society of Sports Nutrition 10.1186/1550-2783-3-2-45",
+          "url": "https://doi.org/10.1186/1550-2783-3-2-45",
+          "whatItContributes": "22 人、每日 500 mg、12 週的空腹血糖、收縮壓與體組成數字，以及 Sarasota 的包裝地。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_distributor",
+        "relationshipNote": "創百英文產品頁把 Cinnulin PF 當原料供應，來源寫美國，建議量寫每日 250–500 mg，網站欄指向 cinnulin.com.tw。唐可寧站寫樹皮是 Cinnamomum burmannii，並寫 FDA 核准為研究型降血糖新藥；這次沒有打開到 FDA 藥品核准頁，那句不採用。兩頁都沒有寫總代理或獨家。4Potentia 與 Prinova 是品牌頁，這次也沒有看到台灣經銷名單。查核日 2026-12-19。",
+        "supplierCountry": "美國。2006 年論文的包裝地寫佛羅里達州 Sarasota。創百頁的來源欄寫 United States。",
+        "supplierName": "品牌頁目前同時有 4Potentia 與 Prinova。2006 年試驗寫膠囊由 Integrity Nutraceuticals International（Sarasota, Florida）包裝。創百頁寫開發者是美國農業部的 Richard Anderson，製程寫 CPPT",
+        "taiwanPartyName": "創百股份有限公司（Chambio）。產品頁把網站寫成 www.cinnulin.com.tw，那個站的標題是唐可寧肉桂研究所。"
+      },
+      "tfda": {
+        "evidenceNotes": "肉桂樹皮（id 16891）在原料是可用的 1 筆，學名同時列 cassia、burmannii、verum 等，部位樹皮。限制是不得單一原料使用；有每日建議食用量的茶包、錠劑、膠囊、粉末或液劑要標「孕婦忌食」。4Potentia 寫 cassia，唐可寧站寫 burmannii，都在這一筆裡。添加物關鍵字「肉桂」是 0 筆；「桂皮」另有 7 筆香料，不是樹皮萃取。",
+        "lookupDate": "2026-12-19",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-19 對詳細頁的直接連線沒有拿到完整回應。樹皮限制依查詢助手 data.json 的詳細頁，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=16891 。資料時間 2026-12-19 06:16。列名的是肉桂樹皮，不是 Cinnulin PF 這個商品名。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "肉桂",
+            "matchedName": "肉桂(桂皮)",
+            "note": "另有 id 17051 土肉桂的葉，以及 id 17238 肉桂的葉與葉柄。Cinnulin 這次讀到的頁寫樹皮，不是葉。",
+            "restrictionNote": "id 16891。可供食品使用之原料。外文 Cinnamomi Cortex。學名含 Cinnamomum cassia、Cinnamomum burmannii、Cinnamomum loureirii、Cinnamomum zeylanicum（Cinnamomum verum）、Cinnamomum aromaticum。部位樹皮。不得單一原料使用。有每日建議食用量的茶包、錠狀、膠囊、粉末狀、液狀產品應加標孕婦忌食。",
+            "resultCount": 3,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Cinnamomum burmannii",
+            "matchedName": "肉桂(桂皮)",
+            "note": "另一筆是 id 16892 桂枝，部位嫩枝，同樣不得單一原料使用。這支不是嫩枝。Cinnulin、Cinnamomum cassia 會再命中葉那一筆，因為葉的學名也有 cassia。",
+            "restrictionNote": "樹皮是 id 16891。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "肉桂",
+            "matchedName": "",
+            "note": "關鍵字桂皮在添加物是 7 筆：乙酸桂皮酯、桂皮醛、桂皮醇、桂皮酸、桂皮酸甲酯、桂皮酸乙酯、α-戊基桂皮醛。那是香料，不是樹皮萃取。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "肉桂",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-19 06:16 的更新歷程沒有肉桂、Cinnamomum 或 Cinnulin。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-19 06:04。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "industry_report",
         "notes": "從 Nutritional Outlook 2025-05-21 的 CitraPeak 歐洲上市稿進入，再對到台灣長瀨、日本規格頁、漢馨產品頁與兩篇葡糖基橙皮苷摘要。Fi Europe 2026 的預告把 Citrapeak 寫進含 L-瓜胺酸的樣品飲料；瓜胺酸純化物是另一筆未確認原料，不是這張卡。橙皮苷純化物也不是。",
         "scoutDate": "2026-12-18"
@@ -61527,6 +62464,158 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 2023-10-06 的 SupplySide West 預告進入，再對到 Kemin 產品頁、2018 年人體試驗與 US9545075B2。創百與 kemint.com.tw 是台灣頁。爵茶全草不是種子那一筆。胡椒薄荷全草是另一列。",
+        "scoutDate": "2026-12-19"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Kemin 產品頁：專利選育綠薄荷的水萃取，主打工作記憶、注意力與神經組織；同一頁先寫 5 項臨床試驗，後段又寫四項人體試驗。兩種數字都留下。臨床句寫每日 900 mg、迷迭香酸 14.5–17.5%、總多酚 24.0–32.0%，使用 12 週。",
+          "2018 年 Journal of Alternative and Complementary Medicine：90 名有年齡相關記憶減退的成人，雙盲，每日 900、600 或 0 mg，90 天。摘要寫 900 mg 組的工作記憶品質較安慰劑高 15%（p = 0.0469）、空間工作記憶正確率高 9%（p = 0.0456），並寫較容易入睡（p = 0.0046）。結果段另寫 900 mg 組 90 天的工作記憶品質變化是 22%，安慰劑組是 7%。材料寫地上部、迷迭香酸至少 14.5%、總多酚至少 24%，供應者寫 Kemin Foods。",
+          "Nutritional Outlook 2023-10-06 的 SupplySide West 預告：Kemin 攤位會一併展示 Neumentix，句子是記憶、專注與注意力。沒有寫毫克。"
+        ],
+        "dosageNote": "900 mg 是論文與 Kemin 臨床句的研究用量，也是創百頁的建議量。平台全草這一筆沒有毫克上限。kemint.com.tw 的 450 mg 下限沒有出現在這次讀到的論文摘要。不能把 600 mg 組沒有達標的結果說成與 900 mg 相同。",
+        "suggestedDosage": "2018 年試驗與 Kemin 臨床句寫每日 900 mg 一次。試驗另有 600 mg 組。創百產品頁寫每日 900 mg。kemint.com.tw 寫每日 450–900 mg。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "neumentix",
+      "images": [
+        {
+          "caption": "Kemin 產品頁使用的 Neumentix 標誌，副標寫 Phenolic Complex K110-42。是標誌，不是粉末照片。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.kemin.com/content/dam/kemin/human-nutrition-health/kh/non-web-assets/neumentix/Neumentix_logo.jpg"
+        }
+      ],
+      "literature": {
+        "note": "Kemin 頁把文獻篇數寫成 20 篇同儕論文，創百頁寫超過 17 篇、其中 7 篇臨床。這次只核到上面這一篇全文層級的摘要與結果段，篇數沒有逐篇點過。",
+        "refs": [
+          {
+            "note": "Journal of Alternative and Complementary Medicine，2018，24(1):37–47。PMID 29314866。雙盲人體試驗。900 mg 與 600 mg 都有組。摘要的 15% 與結果段的 22% 對 7% 是兩種算法，都留在效益句。",
+            "title": "Spearmint Extract Improves Working Memory in Men and Women with Age-Associated Memory Impairment",
+            "url": "https://doi.org/10.1089/acm.2016.0379"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "spearmint extract (aerial parts)",
+        "commonZh": "綠薄荷萃取（地上部）",
+        "scientific": "Mentha spicata L.。2018 年試驗寫地上部的水萃取。Kemin 賣頁寫專利選育品系。US9545075B2 的標題是品系 KI-MsEM0110。創百頁把品系寫成 K110 與 142。Kemin 的銷售單寫 K110 與 K42。142 與 K42 對不上，都留下。不是胡椒薄荷 Mentha piperita，也不是未確認那一筆的果實與種子。",
+        "trade": "Neumentix（Kemin 的商品名。頁上亦寫 Neumentix Phenolic Complex K110-42。創百頁寫晶銳薄荷）"
+      },
+      "patent": {
+        "note": "Nutritional Outlook 2023-09-13 另寫歐洲專利 EP 3 538 085 B1 於 2023-07-12 核准，內容是促進神經新生。這次沒有把那件的請求項再對一遍。品系專利不是臨床療效的證明。",
+        "refs": [
+          {
+            "note": "標題是 Spearmint plant denominated KI-MsEM0110。頁內有 Kemin、spearmint、Mentha。這是品系命名專利。Kemin 銷售單另寫產品受 US 9,545,075 與 US 9,545,076 涵蓋。這次打開的是 075，沒有再打開 076。",
+            "title": "US9545075B2",
+            "url": "https://patents.google.com/patent/US9545075B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-19",
+          "channel": "exhibition",
+          "publisher": "Nutritional Outlook",
+          "title": "Kemin to highlight latest ingredients like ButiShield for gut health: SupplySide West 2023 Preview",
+          "url": "https://www.nutritionaloutlook.com/view/kemin-to-highlight-latest-ingredients-like-butishield-for-gut-health-supplyside-west-2023-preview",
+          "whatItContributes": "2023-10-06。SupplySide West 2023 攤位預告把 Neumentix 寫成記憶、專注與注意力的綠薄荷原料。沒有寫毫克，也沒有寫台灣公司。"
+        },
+        {
+          "accessed": "2026-12-19",
+          "channel": "supplier_site",
+          "publisher": "Kemin",
+          "title": "Neumentix Spearmint Extract for NeuroNutrition",
+          "url": "https://www.kemin.com/na/en-us/markets/human-nutrition/products/neumentix",
+          "whatItContributes": "商品名、水萃取、900 mg 臨床句的迷迭香酸與總多酚範圍，以及同一頁 5 項臨床與四項人體試驗兩種寫法。"
+        },
+        {
+          "accessed": "2026-12-19",
+          "channel": "other",
+          "publisher": "創百股份有限公司",
+          "title": "Neumentix 美國專利綠薄荷萃取物",
+          "url": "https://www.chambio.com/products/polyphenols-neumentix/",
+          "whatItContributes": "台灣公司自列這支原料。品系寫 K110 與 142，規格寫總多酚 25%、迷迭香酸 12–15%，建議每日 900 mg。沒有寫獨家二字。"
+        },
+        {
+          "accessed": "2026-12-19",
+          "channel": "paper",
+          "publisher": "Journal of Alternative and Complementary Medicine",
+          "title": "Journal of Alternative and Complementary Medicine 10.1089/acm.2016.0379",
+          "url": "https://doi.org/10.1089/acm.2016.0379",
+          "whatItContributes": "90 人、900 與 600 mg、90 天的人體試驗，以及地上部、至少 14.5% 迷迭香酸的材料句。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_distributor",
+        "relationshipNote": "創百產品頁列了 Neumentix，規格寫總多酚 25%、迷迭香酸 12–15%、建議每日 900 mg，品系寫 K110 與 142。kemint.com.tw 標題寫「獨家原料商」，建議量寫每日 450–900 mg；那是網站自述，這次打開的 Kemin 英文產品頁沒有台灣經銷名單，不能升格成原廠證實的獨家。2018 年論文的材料寫迷迭香酸至少 14.5%、總多酚至少 24%。Kemin 產品頁的臨床句寫 14.5–17.5% 迷迭香酸與 24.0–32.0% 總多酚。含量範圍與品系編號都不一致，都留下。查核日 2026-12-19。",
+        "supplierCountry": "美國",
+        "supplierName": "Kemin Industries（Kemin Foods, L.C.。試驗材料寫 Des Moines）",
+        "taiwanPartyName": "創百股份有限公司（Chambio）。kemint.com.tw 的聯絡頁也是這家。"
+      },
+      "tfda": {
+        "evidenceNotes": "爵茶（id 17709）在原料是可用的 1 筆，學名 Mentha spicata，外文含 Spearmint，部位全草，備註空白。Neumentix 的試驗寫地上部水萃取，落在全草裡。同一學名的果實與種子出現在未確認的薄荷（id 16224），那不是這支。添加物沒有爵茶或 Mentha spicata。",
+        "lookupDate": "2026-12-19",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-19 對詳細頁的直接連線沒有拿到完整回應。爵茶的部位依查詢助手 data.json 的詳細頁，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17709 。資料時間 2026-12-19 06:16。列名的是綠薄荷全草，不是 Neumentix 這個商品名。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "爵茶",
+            "matchedName": "爵茶；薄荷",
+            "note": "Neumentix、綠薄荷這兩個詞在原料索引是 0 筆。商品名不在平台上。",
+            "restrictionNote": "id 17709。可供食品使用之原料。外文 Spearmint, Menthe verte。學名 Mentha spicata L.（Mentha viridis L.）。部位全草。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Mentha spicata",
+            "matchedName": "爵茶；薄荷",
+            "note": "另一筆是 id 16224 薄荷，學名串含 Mentha spicata L.，部位果實、種子，大分類是未確認安全性尚不得使用。這支不是種子。",
+            "restrictionNote": "全草這一筆沒有毫克上限。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "爵茶",
+            "matchedName": "",
+            "note": "Mentha spicata、Neumentix 在添加物也是 0 筆。關鍵字「薄荷」會命中乙酸 l-薄荷酯、dl-薄荷腦、l-薄荷腦，那是香料，不是這支萃取。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "爵茶",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-19 06:16 的更新歷程沒有爵茶、Mentha spicata 或 Neumentix。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-19 06:04。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "industry_report",
         "notes": "從 SupplySide Food & Beverage Journal 2026-04-15 的猴麵包訪談進入 Nexira 果肉粉頁。inavea 的果肉加阿拉伯膠是另一支。由美生機賣的果粉沒有寫原廠名。",
         "scoutDate": "2026-12-12"
@@ -63837,6 +64926,152 @@ window.INGREDIENT_CATALOG = {
             "keyword": "菊糖",
             "matchedName": "",
             "note": "助手更新歷程未另見這兩個關鍵字的改列未確認。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 2023-05-25 的 NutraIngredients 得獎稿進入，再對到 2022 年論文、ENovate 首頁與韋鎮商品頁。400 mg 高過平台的 300 mg。訶子不是這一支。Knowde 的 Patent Pending 沒有公報號。",
+        "scoutDate": "2026-12-19"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "NutraIngredients 2023-05-25：Oxyjun 拿到該刊運動營養原料獎。文中寫它是不含 arjunolic acid 的三果木樹皮萃取，並寫 2016 年 32 人的對照試驗與 2022 年 80 人規模的試驗都看左心室射出分率。80 人這個數字，與下面讀到的 2022 年論文方法段 72 人不一致，都留下。",
+          "2022 年 Journal of Multidisciplinary Healthcare：健康成人 30–70 歲，雙盲，每日 400 mg 或安慰劑，56 天，材料由 Enovate Biolife 供應。摘要寫左心室射出分率較基線的百分比變化是 6.28%，安慰劑是 0.24%（p \u003c 0.05）；疲勞嚴重度下降 22.52%。方法段寫 72 人、多酚至少 30%、糖苷至少 15%、不含 arjunolic acid，萃取比 7:1，約當 2.8 公克粗樹皮。沒有寫不良事件與介入有關。",
+          "Knowde 上的 ENovate 商品頁：寫 DNA 鑑定、只取外層與中層樹皮、水溶、不含溶劑，並寫 Patent Pending。頁上的篩檢表另寫 8 週、40 名健康成人、VO2 max 增加 4.9%。那張表沒有附論文連結。"
+        ],
+        "dosageNote": "400 mg 是供應商試驗與新聞稿的研究用量，不是平台允許的每日上限。上限是 300 mg，並有孕婦、嬰幼兒與心血管藥物的警語。不能把 400 mg 的試驗結果直接當成台灣食品可用的劑量。",
+        "suggestedDosage": "2022 年試驗與 Innophos 2023-01-12 的稿都寫每日 400 mg、56 天。2017 年 American Journal of Therapeutics 的引用也是每日 400 mg。平台每日上限是 300 mg。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "oxyjun",
+      "images": [
+        {
+          "caption": "韋鎮 Oxyjun 商品頁上的植物圖，畫面是樹皮與果實。圖檔本身沒有印 Oxyjun 字樣。",
+          "localPath": "",
+          "source": "other",
+          "url": "https://www.phfcorp.com.tw/upload/product/202405291057160.jpg"
+        }
+      ],
+      "literature": {
+        "note": "同一篇的參考文獻寫 2017 年 American Journal of Therapeutics 24(3):e298–e307，DOI 10.1097/MJT.0000000000000542，也是 E-OJ-01。這次沒有再打開那篇全文。新聞稿的 80 人沒有改寫成論文的 72 人。",
+        "refs": [
+          {
+            "note": "Journal of Multidisciplinary Healthcare，2022，15:2511–2525。72 人、每日 400 mg、56 天。摘要的射出分率是百分比變化 6.28% 對 0.24%。討論段另寫射出分率增加 3.64%，與摘要的算法不同，這次效益句用摘要。",
+            "title": "Effect of E-OJ-01 on Left Ventricular Ejection Fraction and Myocardial Oxygen Consumption",
+            "url": "https://www.dovepress.com/effect-of-e-oj-01-on-left-ventricular-ejection-fraction-and-myocardial-peer-reviewed-fulltext-article-JMDH"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "arjuna bark extract",
+        "commonZh": "三果木樹皮萃取",
+        "scientific": "Terminalia arjuna 的樹皮。2022 年試驗寫水性萃取，標準化為多酚至少 30%、糖苷至少 15%，且不含 arjunolic acid。不是訶子 Terminalia chebula，也不是毗黎勒 Terminalia bellirica。",
+        "trade": "Oxyjun（ENovate Biolife 的商品名。試驗代碼寫 E-OJ-01。Innophos 2023 年稿寫商標權人是 ENovate Biolife LLC）"
+      },
+      "patent": {
+        "note": "Knowde 的商品頁寫 Patent Pending，沒有印公開號或核准號。這次用 Oxyjun、E-OJ-01、ENovate 與 Terminalia arjuna 對過的公開頁沒有打開到一件可核對的專利公報，所以不填有，也不填無。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-19",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "Sports nutrition award winners developing Ayurvedic wisdom",
+          "url": "https://www.nutraingredients.com/Article/2023/05/25/sports-nutrition-award-winners-developing-ayurvedic-wisdom/",
+          "whatItContributes": "2023-05-25。Oxyjun 獲該刊運動營養原料獎、不含 arjunolic acid，以及 32 人與文中所寫 80 人兩項試驗的存在。沒有寫台灣公司。"
+        },
+        {
+          "accessed": "2026-12-19",
+          "channel": "supplier_site",
+          "publisher": "ENovate Biolife",
+          "title": "Enovate Biolife",
+          "url": "https://enovatebiolife.com/",
+          "whatItContributes": "公司 2009 年創於孟買，以及 2024 年 10 月被 OmniActive 收購。成分細節改指到 OmniActive，這次首頁沒有再印 400 mg。"
+        },
+        {
+          "accessed": "2026-12-19",
+          "channel": "other",
+          "publisher": "韋鎮實業有限公司",
+          "title": "Oxyjun 三果木樹皮萃取物",
+          "url": "https://www.phfcorp.com.tw/page/product/show.aspx?num=190",
+          "whatItContributes": "台灣公司產品頁。原廠寫印度，部位樹皮，並寫 2023 年 NutraIngredients 獎。沒有寫代理或獨家。"
+        },
+        {
+          "accessed": "2026-12-19",
+          "channel": "paper",
+          "publisher": "Dove Medical Press",
+          "title": "Journal of Multidisciplinary Healthcare，E-OJ-01",
+          "url": "https://www.dovepress.com/effect-of-e-oj-01-on-left-ventricular-ejection-fraction-and-myocardial-peer-reviewed-fulltext-article-JMDH",
+          "whatItContributes": "72 人、每日 400 mg、多酚至少 30% 與糖苷至少 15% 的方法，以及摘要的射出分率與疲勞數字。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_distributor",
+        "relationshipNote": "韋鎮的 Oxyjun 商品頁寫原廠印度、學名與部位 Terminalia arjuna／樹皮，應用寫膠囊、錠劑、粉末包。這一頁沒有寫代理、經銷或獨家。網站選單另有「獨家代理產品」分類，這次打開的商品頁沒有寫它屬於該分類，不能把選單標題套過來。Innophos 2023-01-12 寫自己是北美獨家授權經銷，那是北美，不是台灣，而且早於 2024 年 10 月的收購句。查核日 2026-12-19。",
+        "supplierCountry": "印度。韋鎮產品頁寫原廠印度。公司首頁寫創立於孟買。",
+        "supplierName": "ENovate Biolife（頁面寫 2009 年在孟買創立。2024 年 10 月的公司首頁寫已被 OmniActive Health Technologies 收購）",
+        "taiwanPartyName": "韋鎮實業有限公司（網站 phfcorp.com.tw。地址寫新北市中和區中正路738號17樓）"
+      },
+      "tfda": {
+        "evidenceNotes": "三果木樹皮萃取物（id 17371）在原料是可用的 1 筆，學名 Terminalia arjuna，部位樹皮。每日食用限量 300 毫克，並要標「孕婦及嬰幼兒不宜食用」與「服用心血管疾病或高血脂症藥物者，食用前應先諮詢醫師」。Oxyjun 的人體試驗用每日 400 毫克，高過這個上限。添加物沒有三果木或這個學名。",
+        "lookupDate": "2026-12-19",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-19 對詳細頁 id 17371 的直接連線沒有拿到完整回應。限制依查詢助手 data.json 的詳細頁，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17371 。資料時間 2026-12-19 06:16。列名的是三果木樹皮萃取物，不是 Oxyjun 這個商品名。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "三果木",
+            "matchedName": "三果木樹皮萃取物",
+            "note": "Oxyjun、阿江欖仁在原料索引是 0 筆。商品名不在平台上。",
+            "restrictionNote": "id 17371。可供食品使用之原料。次分類草木本植物來源製取之原料。學名 Terminalia arjuna。部位樹皮。每日食用限量三百毫克。警語為孕婦及嬰幼兒不宜食用，以及服用心血管疾病或高血脂症藥物者食用前應先諮詢醫師。依據衛授食字第1081302650號。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Terminalia arjuna",
+            "matchedName": "三果木樹皮萃取物",
+            "note": "訶子是另一個種，不在這一筆。",
+            "restrictionNote": "同一筆，部位樹皮，每日 300 毫克。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "三果木",
+            "matchedName": "",
+            "note": "Terminalia arjuna、Oxyjun 在添加物也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "三果木",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-19 06:16 的更新歷程沒有三果木、Terminalia arjuna 或 Oxyjun。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-19 06:04。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -67379,6 +68614,160 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "news",
+        "notes": "從 2013-12-18 的歐洲經銷新聞進入，再對到 2008 年技術概覽、2005 年請願書、EFSA 2009 與加拿大商標圖。台灣頁上的 Koyosamine 與未寫品牌的鹽酸鹽不是這支。硫酸鹽是未確認，不收。",
+        "scoutDate": "2026-12-19"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Cargill 2008 年版、由 Lehvoss／Gee Lawson 網站轉載的技術概覽：非殼來源的葡萄糖胺鹽酸鹽，含量寫 98–102% 鹽酸鹽、游離葡萄糖胺 83%，適合素食，製造不用有機溶劑，20°C 水中溶解度寫 24% w/w。可做成錠劑、膠囊、粉末與液體。這頁沒有寫每日毫克，也沒有寫關節療效數字。",
+          "Nutrition Insight 2013-12-18：引 Cargill 的話，Regenasure 是該公司帶到市場的第一支植物來源葡萄糖胺。稿子講的是歐洲經銷，不是療效試驗。",
+          "EFSA Journal 2009：評估的是黑麴菌來源的葡萄糖胺鹽酸鹽當食品原料。申請人打算加在飲料等，每日約 750 mg。意見書整理既有人體研究時，把葡萄糖胺每日 1,500 mg 寫成對 60 公斤成人沒有看到健康人長期試驗或短試驗糖尿病受試者的血糖不良反應。那是安全意見裡對葡萄糖胺這個成分的整理，摘要沒有寫受試產品是 Regenasure。"
+        ],
+        "dosageNote": "750 mg 是當時飲料用途的申請用量。1,500 mg 是 EFSA 意見引用的葡萄糖胺研究用量，不是這次讀到的 Regenasure 規格單建議，也不是平台上限。硫酸鹽不能拿這張卡的列名來用。",
+        "suggestedDosage": "技術概覽沒有寫每日毫克。2006 年的飲料申請報導寫 Cargill 提議每份飲料每日 750 mg。EFSA 意見裡被整理的葡萄糖胺人體研究常見寫每日 1,500 mg。平台黑麴菌鹽酸鹽這一筆沒有毫克上限。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "regenasure",
+      "images": [
+        {
+          "caption": "加拿大智慧財產局商標 1394984 的 REGENASURE 圖樣。登記權人是 Cargill。是商標圖，不是 cargill.com 上的粉末照片。",
+          "localPath": "",
+          "source": "other",
+          "url": "https://ised-isde.canada.ca/cipo/trademark-search/media/1394984.png"
+        }
+      ],
+      "literature": {
+        "note": "沒有把一般葡萄糖胺的關節試驗寫成這支商品的臨床證據，所以證據等級不標臨床。",
+        "refs": [
+          {
+            "note": "EFSA Journal，2009。新型食品安全意見。每日份量約 750 mg 是申請用途。意見書裡的 1,500 mg 是對葡萄糖胺人體研究的整理，不是一件標明 Regenasure 的關節療效試驗。",
+            "title": "Opinion on the safety of glucosamine hydrochloride from Aspergillus niger as a food ingredient",
+            "url": "https://doi.org/10.2903/j.efsa.2009.1099"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "glucosamine hydrochloride from Aspergillus niger",
+        "commonZh": "葡萄糖胺鹽酸鹽（黑麴菌來源）",
+        "scientific": "不適用植物學名。成分是葡萄糖胺鹽酸鹽。2005 年美國農業部請願書寫由非基因改造、非病原的 Aspergillus niger 發酵菌體，再以酸水解取出。不是殼來源的鹽酸鹽，也不是未確認的葡萄糖胺硫酸鹽。",
+        "trade": "Regenasure（Cargill 的商品名。技術概覽與請願書寫 REGENASURE。加拿大商標登記寫 REGENASURE）"
+      },
+      "patent": {
+        "note": "2008 年技術概覽寫 patented fermentation process，2013 年經銷稿也寫專利發酵，兩份都沒有印專利號。這次沒有打開到可核對的公報，所以不填有，也不填無。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-19",
+          "channel": "news",
+          "publisher": "Nutrition Insight",
+          "title": "Cargill and Gee Lawson Sign Distribution Agreement on Regenasure",
+          "url": "https://www.nutritioninsight.com/news/cargill-and-gee-lawson-sign-distribution-agreement-on-regenasure.html",
+          "whatItContributes": "2013-12-18。Cargill 把 Regenasure 的歐洲經銷交給 Gee Lawson，並寫植物來源、專利發酵、不用有機溶劑。沒有寫台灣。"
+        },
+        {
+          "accessed": "2026-12-19",
+          "channel": "supplier_site",
+          "publisher": "Cargill（檔案版權 2008，放在 Lehvoss 網站）",
+          "title": "Regenasure Technical Overview",
+          "url": "https://www.lehvoss-nutrition.com/images/news/Regenasure_Technical%20Overview.pdf",
+          "whatItContributes": "非殼來源、98–102% 鹽酸鹽、83% 游離葡萄糖胺、不用有機溶劑，以及沒有每日毫克。"
+        },
+        {
+          "accessed": "2026-12-19",
+          "channel": "other",
+          "publisher": "美國農業部",
+          "title": "Petition for non-shellfish derived REGENASURE Glucosamine Hydrochloride",
+          "url": "https://www.ams.usda.gov/sites/default/files/media/Glucosamine%20Hydrochloride%20Petition.pdf",
+          "whatItContributes": "製造廠 Eddyville、非基因改造 Aspergillus niger 發酵後酸水解，以及成品符合 USP 葡萄糖胺鹽酸鹽規格。請願書更新日期寫 2005-04-04。"
+        },
+        {
+          "accessed": "2026-12-19",
+          "channel": "paper",
+          "publisher": "EFSA Journal",
+          "title": "EFSA Journal 10.2903/j.efsa.2009.1099",
+          "url": "https://doi.org/10.2903/j.efsa.2009.1099",
+          "whatItContributes": "黑麴菌葡萄糖胺鹽酸鹽的安全意見，以及 750 mg 申請用量和 1,500 mg 研究用量的差別。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-19 用 Regenasure、REGENASURE、葡萄糖胺鹽酸鹽、素食葡萄糖胺，分別搭配台灣、臺灣、Taiwan、代理、經銷、嘉吉、Cargill 交叉查過，並打開統園與登盛的原料頁。統園機能性素材頁的葡萄糖胺鹽酸鹽寫的是 Koyosamine，不是 Regenasure。登盛頁有未寫品牌的葡萄糖胺鹽酸鹽與素食葡萄糖胺鹽酸鹽。2013-01-16 的 NutraIngredients 寫 TSI 是中國獨家經銷，不是台灣。2013-12-18 的 Nutrition Insight 寫 Gee Lawson 經銷歐洲。沒有打開到把 Regenasure 這個商品名寫成台灣代理、經銷或成品採用的公司頁。同化合物的其他品牌不算這支的代理。",
+        "supplierCountry": "美國。請願書與 2014 年新聞稿寫愛荷華州 Eddyville 製造。",
+        "supplierName": "Cargill, Incorporated",
+        "taiwanPartyName": "本次查無台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "葡萄糖胺鹽酸鹽有兩筆可用：黑麴菌 Aspergillus niger 來源（id 17547），以及殼來源（id 16576）。Regenasure 的請願書寫黑麴菌發酵，對上 17547，備註沒有毫克上限。葡萄糖胺硫酸鹽（id 16030）是未確認，並寫以藥品列管，這張卡不收硫酸鹽。添加物沒有葡萄糖胺。",
+        "lookupDate": "2026-12-19",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-19 對詳細頁的直接連線沒有拿到完整回應。黑麴菌那一筆依查詢助手 data.json 的詳細頁，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17547 。資料時間 2026-12-19 06:16。列名的是葡萄糖胺鹽酸鹽，不是 Regenasure 這個商品名。硫酸鹽 id 16030 維持未確認。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "葡萄糖胺鹽酸鹽",
+            "matchedName": "葡萄糖胺鹽酸鹽",
+            "note": "關鍵字「葡萄糖胺」是 7 筆，會多算到聚葡萄糖胺、N-乙醯基-D-葡萄糖胺、葉酸葡萄糖胺鹽，以及未確認的硫酸鹽。",
+            "restrictionNote": "id 17547。可供食品使用之原料。次分類微生物及其來源製取之原料。外文 Glucosamine HCl。備註：由 Aspergillus niger 來源之幾丁質製成。另一筆 id 16576 同名，部位殼，備註寫硫酸鹽類型態者不以食品管理。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Aspergillus niger",
+            "matchedName": "葡萄糖胺鹽酸鹽",
+            "note": "另兩筆是幾丁聚糖（id 17557 菌絲體、id 16589 蝦蟹殼）。那是幾丁聚糖，不是葡萄糖胺鹽酸鹽。Regenasure 在原料索引是 0 筆。",
+            "restrictionNote": "id 17547 的備註寫這個菌。",
+            "resultCount": 3,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "葡萄糖胺硫酸鹽",
+            "matchedName": "葡萄糖胺硫酸鹽",
+            "note": "這一筆是硫酸鹽，不是 Regenasure 的鹽酸鹽。整張卡不收硫酸鹽。",
+            "restrictionNote": "id 16030。未確認安全性尚不得使用。備註寫 Glucosamine Sulfate 以藥品列管，不得供作食品原料。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "葡萄糖胺",
+            "matchedName": "",
+            "note": "Glucosamine、Regenasure 在添加物也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "葡萄糖胺",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-19 06:16 的更新歷程沒有葡萄糖胺或 Regenasure。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-19 06:04。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "exhibition",
         "notes": "從 SupplySide Global 2026 的 Indena 展品頁進入 Relissa，再對 Indena 產品頁與 PubMed 37927585。台灣關聯打開和聚產品頁與關於我們，並對過漢馨的品牌清單。專利號這次沒有對到，狀態留未知。",
         "scoutDate": "2026-11-17"
@@ -70623,6 +72012,157 @@ window.INGREDIENT_CATALOG = {
             "keyword": "植物固醇",
             "matchedName": "",
             "note": "助手更新歷程（2026-11-01 至 2026-11-23）沒有這筆異動。資料時間戳 2026-11-23 06:18。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 2005-06-20 的專利報導進入，再對到現行 Capsugel 產品頁、PubMed 16366421 與統園的聲明圖。山竹與印度鳳果不是這支。羥基檸檬酸 2,800 mg 高過平台上限。登盛的液態膠囊是配方名。",
+        "scoutDate": "2026-12-19"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Capsugel 產品頁：藤黃果果皮的水萃取，羥基檸檬酸 60%，與鈣、鉀結合；自評 GRAS。體重管理寫每日 1,500 mg 三次，飽足寫每日 500 mg 三次。同頁寫健康過重成人熱量較安慰劑少 25%，以及脂肪分解最高到單獨飲食運動的 5.7 倍。這兩個倍數這次沒有對到論文全文。",
+          "PubMed 16366421 的摘要：把兩項已發表的隨機雙盲試驗合在一起再分析，90 名肥胖成人。A 組每日 HCA-SX 4,667 mg，提供羥基檸檬酸 2,800 mg，分三次、餐前 30–60 分鐘，8 週，並有 2,000 大卡飲食與步行。完成 82 人。A 組體重與 BMI 下降 5.4%，低密度脂蛋白下降 12.9%，三酸甘油酯下降 6.9%，高密度脂蛋白上升 8.9%。摘要寫沒有顯著不良反應。"
+        ],
+        "dosageNote": "若原料是 60% 羥基檸檬酸，飽足劑量每日 1,500 mg 原料約合 900 mg 羥基檸檬酸，低於平台上限；體重管理的每日 4,500 mg 原料約合 2,700 mg，摘要裡的 2,800 mg 也高過 1,500 mg 上限。這些是供應商建議與論文用量，不是平台允許把研究劑量整段搬進來。果皮是供應商的用詞，平台寫的是果實。",
+        "suggestedDosage": "Capsugel 頁寫體重管理每日 1,500 mg 三次，飽足每日 500 mg 三次。PubMed 16366421 的 A 組是每日 4,667 mg 原料、羥基檸檬酸 2,800 mg。平台上限是羥基檸檬酸每日 1,500 mg。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "super-citrimax",
+      "images": [
+        {
+          "caption": "統園網站上的聲明圖。英文寫 Super CitriMax 等原料在台灣的 Lonza 官方經銷是統園，圖下方有 Super CitriMax 標誌。不是粉末照片。",
+          "localPath": "",
+          "source": "other",
+          "url": "https://www.tyig.com.tw/uploads/root/lonzastatement.jpg"
+        }
+      ],
+      "literature": {
+        "note": "Capsugel 頁的 25% 熱量與 5.7 倍脂肪分解沒有放進文獻出處。摘要的 2,800 mg 羥基檸檬酸高過平台每日 1,500 mg。",
+        "refs": [
+          {
+            "note": "PubMed 16366421。摘要是兩項隨機雙盲試驗的合併再分析。每日 4,667 mg HCA-SX、羥基檸檬酸 2,800 mg、8 週。這次讀到的是摘要，不是全文，所以沒有補期刊名。",
+            "title": "Efficacy of a novel calcium/potassium salt of (-)-hydroxycitric acid in weight control",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/16366421/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Garcinia cambogia extract (calcium potassium hydroxycitrate)",
+        "commonZh": "藤黃果萃取（羥基檸檬酸鈣鉀鹽）",
+        "scientific": "Garcinia cambogia 的果實。Capsugel 產品頁寫果皮（rind）的水萃取，羥基檸檬酸 60%，並與鈣、鉀結合。平台列的部位是果實，沒有另把果皮放進未確認。不是山竹 Garcinia mangostana，也不是印度鳳果 Garcinia indica。",
+        "trade": "Super CitriMax（Capsugel 產品頁的寫法。統園聲明圖寫 SuperCitrimax。2005 年稿寫 Super CitriMax。幾種大小寫都留下。前身公司是 InterHealth Nutraceuticals）"
+      },
+      "patent": {
+        "note": "2005 年報導把這個號碼和商品名連在一起。這次沒有把請求項逐條對成 60% 的現行規格。另有 US7858128B2，受讓人也寫到 InterHealth，標題是減重用的羥基檸檬酸組成物；沒有在這次打開的頁首看到 Super CitriMax 字樣，所以不把它寫成這支商品的專利。",
+        "refs": [
+          {
+            "note": "標題是製備高水溶性羥基檸檬酸複鹽，特別是鹼金屬與鹼土金屬複鹽的方法。頁內有 InterHealth 與 hydroxycitric。SupplySide Supplement Journal 2005-06-20 寫美國專利 6,875,891 涵蓋 Super CitriMax 把羥基檸檬酸鈣鹽轉成鈣鉀或鈣鈉複鹽的製程。",
+            "title": "US6875891B2",
+            "url": "https://patents.google.com/patent/US6875891B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-19",
+          "channel": "industry_report",
+          "publisher": "SupplySide Supplement Journal",
+          "title": "HCA Manufacturing Process Covered Under New Patent",
+          "url": "https://www.supplysidesj.com/legal-compliance/hca-manufacturing-process-covered-under-new-patent",
+          "whatItContributes": "2005-06-20。InterHealth 的 Super CitriMax 與美國專利 6,875,891、鈣鉀複鹽製程。沒有寫台灣公司，也沒有寫每日毫克。"
+        },
+        {
+          "accessed": "2026-12-19",
+          "channel": "supplier_site",
+          "publisher": "Lonza Capsugel",
+          "title": "Super CitriMax Weight Management",
+          "url": "https://www.capsugel.com/nutraceutical-solutions/ingredients/super-citrimax",
+          "whatItContributes": "果皮、60% 羥基檸檬酸、鈣鉀鹽、體重與飽足兩種每日次數，以及頁上的 25% 與 5.7 倍句子。沒有寫台灣經銷。"
+        },
+        {
+          "accessed": "2026-12-19",
+          "channel": "other",
+          "publisher": "統園企業",
+          "title": "杜絕不實，請選擇正宗品牌經銷商",
+          "url": "https://www.tyig.com.tw/web/news/news_in.jsp?lang=tw&np_no=NP1632896055238",
+          "whatItContributes": "2021-10-05。統園自寫 Super CitriMax 在台灣的官方唯一指定經銷商，並放上 Lonza 英文聲明圖。"
+        },
+        {
+          "accessed": "2026-12-19",
+          "channel": "paper",
+          "publisher": "PubMed",
+          "title": "PubMed 16366421",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16366421/",
+          "whatItContributes": "每日 2,800 mg 羥基檸檬酸、8 週、體重與 BMI 下降 5.4% 的摘要數字。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_distributor",
+        "relationshipNote": "統園網站的聲明圖，英文寫 Lonza's official distributor for Lonza's proprietary branded ingredients (UC-II, SuperCitrimax, ChromeMate) in Taiwan is Toong Yeuan。中文新聞標題寫 UC-II、Super CitriMax、ChromeMate 在台灣的官方唯一指定經銷商。英文是 official，中文是唯一，都留下。這次打開的 Capsugel 產品頁沒有台灣公司，也沒有看到契約，所以不把「唯一」再寫成我核過的獨家。登盛頁的「卡尼丁×藤黃果萃取液態膠囊」英文寫 L-Carnitine and SuperCitrimax，是成品或配方名稱。查核日 2026-12-19。",
+        "supplierCountry": "產品頁現在掛在 Lonza 的 Capsugel 站。InterHealth 的舊址寫美國加州 Benicia。Lonza 集團是瑞士。",
+        "supplierName": "Lonza（Capsugel 產品頁。1997 年推出時的公司是 InterHealth Nutraceuticals，Benicia）",
+        "taiwanPartyName": "統園企業股份有限公司（Toong Yeuan Enterprise Co., Ltd.）。登盛企業的液態膠囊品名另出現 SuperCitrimax，那是配方名，不是這張卡的原料經銷聲明。"
+      },
+      "tfda": {
+        "evidenceNotes": "藤黃果（id 16715）在原料是可用的 1 筆，學名 Garcinia cambogia，部位果實，可萃取後供食。羥基檸檬酸每日上限 1500 毫克。Capsugel 寫果皮水萃、60% 羥基檸檬酸。體重取向每日 4500 毫克原料約合 2700 毫克羥基檸檬酸，高過上限；飽足取向每日 1500 毫克原料約合 900 毫克，落在上限內。添加物沒有藤黃果。",
+        "lookupDate": "2026-12-19",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-19 對詳細頁的直接連線沒有拿到完整回應。藤黃果的限制依查詢助手 data.json 的詳細頁，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=16715 。資料時間 2026-12-19 06:16。列名的是藤黃果果實，不是 Super CitriMax 這個商品名。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "藤黃果",
+            "matchedName": "藤黃果",
+            "note": "CitriMax、Super CitriMax 在原料索引是 0 筆。商品名不在平台上。",
+            "restrictionNote": "id 16715。可供食品使用之原料。外文 Brindall Berry。學名 Garcinia cambogia L.。部位果實。限以濾袋包裹供沖泡或經萃取後供食。每日食用限量以羥基檸檬酸計為 1500 毫克。依據衛授食字第1131301534號。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Garcinia cambogia",
+            "matchedName": "藤黃果",
+            "note": "沒有看到把藤黃果果皮另列為未確認的一筆。",
+            "restrictionNote": "同一筆。關鍵字 Garcinia 另有山竹果與印度鳳果脂、印度鳳果油，不是這支。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "藤黃果",
+            "matchedName": "",
+            "note": "Garcinia、CitriMax 在添加物也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "藤黃果",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-19 06:16 的更新歷程沒有藤黃果、Garcinia cambogia 或 CitriMax。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-19 06:04。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",

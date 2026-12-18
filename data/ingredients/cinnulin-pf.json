@@ -1,0 +1,160 @@
+{
+  "id": "cinnulin-pf",
+  "example": false,
+  "names": {
+    "commonZh": "肉桂樹皮水萃取",
+    "commonEn": "water-soluble cinnamon bark extract",
+    "trade": "Cinnulin PF（4Potentia、Prinova 與創百的商品名。唐可寧站寫 Cinnulin PF。SupplySide Global 2026 展品頁寫 CinnulinPF）",
+    "scientific": "肉桂樹皮。4Potentia 原料頁與 SupplySide Global 2026 展品頁寫 Cinnamomum cassia。唐可寧站寫 Cinnamomum burmannii 的樹皮。Purpose Nutrition 的成品頁也寫 burmannii。兩個種名都在平台樹皮那一筆的學名串裡，都留下。不是土肉桂的葉，也不是桂枝。"
+  },
+  "supply": {
+    "supplierName": "品牌頁目前同時有 4Potentia 與 Prinova。2006 年試驗寫膠囊由 Integrity Nutraceuticals International（Sarasota, Florida）包裝。創百頁寫開發者是美國農業部的 Richard Anderson，製程寫 CPPT",
+    "supplierCountry": "美國。2006 年論文的包裝地寫佛羅里達州 Sarasota。創百頁的來源欄寫 United States。",
+    "relationship": "taiwan_distributor",
+    "taiwanPartyName": "創百股份有限公司（Chambio）。產品頁把網站寫成 www.cinnulin.com.tw，那個站的標題是唐可寧肉桂研究所。",
+    "relationshipNote": "創百英文產品頁把 Cinnulin PF 當原料供應，來源寫美國，建議量寫每日 250–500 mg，網站欄指向 cinnulin.com.tw。唐可寧站寫樹皮是 Cinnamomum burmannii，並寫 FDA 核准為研究型降血糖新藥；這次沒有打開到 FDA 藥品核准頁，那句不採用。兩頁都沒有寫總代理或獨家。4Potentia 與 Prinova 是品牌頁，這次也沒有看到台灣經銷名單。查核日 2026-12-19。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "肉桂樹皮（id 16891）在原料是可用的 1 筆，學名同時列 cassia、burmannii、verum 等，部位樹皮。限制是不得單一原料使用；有每日建議食用量的茶包、錠劑、膠囊、粉末或液劑要標「孕婦忌食」。4Potentia 寫 cassia，唐可寧站寫 burmannii，都在這一筆裡。添加物關鍵字「肉桂」是 0 筆；「桂皮」另有 7 筆香料，不是樹皮萃取。",
+    "lookupDate": "2026-12-19",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "肉桂",
+        "category": "",
+        "resultCount": 3,
+        "matchedName": "肉桂(桂皮)",
+        "restrictionNote": "id 16891。可供食品使用之原料。外文 Cinnamomi Cortex。學名含 Cinnamomum cassia、Cinnamomum burmannii、Cinnamomum loureirii、Cinnamomum zeylanicum（Cinnamomum verum）、Cinnamomum aromaticum。部位樹皮。不得單一原料使用。有每日建議食用量的茶包、錠狀、膠囊、粉末狀、液狀產品應加標孕婦忌食。",
+        "unconfirmedSafety": false,
+        "note": "另有 id 17051 土肉桂的葉，以及 id 17238 肉桂的葉與葉柄。Cinnulin 這次讀到的頁寫樹皮，不是葉。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Cinnamomum burmannii",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "肉桂(桂皮)",
+        "restrictionNote": "樹皮是 id 16891。",
+        "unconfirmedSafety": false,
+        "note": "另一筆是 id 16892 桂枝，部位嫩枝，同樣不得單一原料使用。這支不是嫩枝。Cinnulin、Cinnamomum cassia 會再命中葉那一筆，因為葉的學名也有 cassia。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "肉桂",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "關鍵字桂皮在添加物是 7 筆：乙酸桂皮酯、桂皮醛、桂皮醇、桂皮酸、桂皮酸甲酯、桂皮酸乙酯、α-戊基桂皮醛。那是香料，不是樹皮萃取。"
+      },
+      {
+        "tab": "history",
+        "keyword": "肉桂",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-19 06:16 的更新歷程沒有肉桂、Cinnamomum 或 Cinnulin。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-19 06:04。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-19 對詳細頁的直接連線沒有拿到完整回應。樹皮限制依查詢助手 data.json 的詳細頁，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=16891 。資料時間 2026-12-19 06:16。列名的是肉桂樹皮，不是 Cinnulin PF 這個商品名。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "4Potentia 原料頁：水溶性肉桂樹皮萃取，寫四項雙盲隨機安慰劑對照的人體研究，並寫 20:1、標準化雙連鍵 A 型多酚聚合物，製程去掉香豆素。原料欄寫 Cinnamomum cassia。同頁的作用機轉區塊是 Lorem ipsum 佔位文字，不採用。",
+      "2006 年 Journal of the International Society of Sports Nutrition：22 名糖尿病前期且有代謝症候群特徵的成人，雙盲，Cinnulin PF 每日 500 mg 或安慰劑，12 週。Cinnulin 組空腹血糖下降 8.4%（116.3 到 106.5 mg/dL），收縮壓下降 3.8%（133 到 128 mm Hg），瘦體重增加 1.1%。組內體脂下降 0.7%。論文寫 500 mg 約當 10 公克肉桂粉，A 型聚合物至少 1%。方法段的膠囊句寫 two capsules (250 mg) twice per day，和摘要的每日 500 mg 怎麼對上，這次不自行換算。",
+      "Prinova 產品頁：建議每次 250 mg、每日兩次、餐前。創百頁的建議量表寫每日 250–500 mg。"
+    ],
+    "suggestedDosage": "2006 年論文摘要寫每日 500 mg、12 週。Prinova 寫 250 mg 每日兩次、餐前。創百寫每日 250–500 mg。ClinicalTrials.gov NCT01301521 的試驗臂寫每日 1 公克、為期 1 年；該登錄的結果表寫完成者裡 Cinnulin 組 47 人中 15 人轉成糖尿病，安慰劑組 43 人中 11 人。",
+    "dosageNote": "500 mg 是 2006 年摘要與 Prinova 兩次 250 mg 對得上的研究用量。平台沒有寫毫克上限，但樹皮不得單一原料使用，而且有建議食用量的膠囊要標孕婦忌食。1 公克是另一個試驗登錄的用量，那個結果表沒有顯示較少人轉成糖尿病。不能把 2006 年 22 人的血糖差寫成藥物療效。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US6200569B1",
+        "url": "https://patents.google.com/patent/US6200569B1/en",
+        "note": "標題是提高胰島素活性的組成物與方法。這次打開的專利頁內文有 cinnamon 與 Cinnamomum。Purpose Nutrition 的成品頁把 US 6,200,569 寫成涵蓋 Cinnulin 的水萃取或稀酸萃取。請求項這次沒有逐條對完。"
+      }
+    ],
+    "note": "創百與唐可寧寫專利超過 10 件。這次只核到上面這一件的標題與頁內植物名，沒有把 10 件逐號打開。唐可寧寫的 FDA 研究型新藥，沒有對到核准頁，不放進專利出處。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effects of a Water-Soluble Cinnamon Extract on Body Composition and Features of the Metabolic Syndrome in Pre-Diabetic Men and Women",
+        "url": "https://doi.org/10.1186/1550-2783-3-2-45",
+        "note": "Journal of the International Society of Sports Nutrition，2006，3(2):45–53。PMID 18500972。22 人、每日 500 mg、12 週。空腹血糖、收縮壓與瘦體重的組間差寫在摘要。"
+      }
+    ],
+    "note": "NCT01301521 是試驗登錄，不是期刊論文，所以不放進文獻出處，只留在劑量註記。4Potentia 寫的四項人體研究，這次只核到 2006 年這一篇的全文層級摘要與方法。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://cdn.prod.website-files.com/663d26596c75c13cfc481c18/664bd54721412e5a69521354_4P_Web_Ings_Cinnulin_IMG_V1.jpg",
+      "localPath": "",
+      "caption": "4Potentia 的 Cinnulin PF 原料頁所用的肉桂樹皮照片。是樹皮，不是萃取粉末包裝。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cinnulin PF at SupplySide Global 2026",
+      "url": "https://attendees.supplysideshow.com/event/supplyside-global-2026-1/product/UHJvZHVjdF8xNTE1NzUx",
+      "publisher": "SupplySide",
+      "channel": "exhibition",
+      "accessed": "2026-12-19",
+      "whatItContributes": "SupplySide Global 2026 的展品頁。寫肉桂樹皮萃取、學名 Cinnamomum cassia，並把 500 mg、12 週的空腹血糖、收縮壓與瘦體重寫成展示句。頁面連到 4potentia.com。"
+    },
+    {
+      "title": "Cinnulin PF",
+      "url": "https://www.4potentia.com/ingredients/cinnulin-pf",
+      "publisher": "4Potentia",
+      "channel": "supplier_site",
+      "accessed": "2026-12-19",
+      "whatItContributes": "現行品牌頁。Cinnamomum cassia 樹皮、20:1、A 型聚合物、四項人體研究的公司說法。作用機轉區塊是佔位文字。"
+    },
+    {
+      "title": "Cinnulin PF",
+      "url": "https://www.prinovaglobal.com/eu/en/ingredients/branded-ingredients/cinnulin-pf",
+      "publisher": "Prinova",
+      "channel": "supplier_site",
+      "accessed": "2026-12-19",
+      "whatItContributes": "水溶性樹皮萃取、CPPT、建議 250 mg 每日兩次餐前。這頁沒有寫種名，也沒有寫台灣公司。"
+    },
+    {
+      "title": "Cinnulin PF cinnamon extract",
+      "url": "https://www.chambio.com/en/products/cinnamon-extract-cinnulin-pf/",
+      "publisher": "創百股份有限公司",
+      "channel": "other",
+      "accessed": "2026-12-19",
+      "whatItContributes": "台灣公司產品頁。來源寫美國，建議量寫每日 250–500 mg，網站欄指向 cinnulin.com.tw。沒有寫獨家。"
+    },
+    {
+      "title": "Journal of the International Society of Sports Nutrition 10.1186/1550-2783-3-2-45",
+      "url": "https://doi.org/10.1186/1550-2783-3-2-45",
+      "publisher": "Journal of the International Society of Sports Nutrition",
+      "channel": "paper",
+      "accessed": "2026-12-19",
+      "whatItContributes": "22 人、每日 500 mg、12 週的空腹血糖、收縮壓與體組成數字，以及 Sarasota 的包裝地。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-19",
+    "notes": "從 SupplySide Global 2026 的展品頁進入，再對到 4Potentia、Prinova、創百與 2006 年試驗。cassia 與 burmannii 都留在樹皮那一筆。桂枝與土肉桂葉不是這支。不得單一原料使用。唐可寧的 FDA 新藥句沒有採用。"
+  }
+}

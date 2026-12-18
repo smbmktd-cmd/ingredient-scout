@@ -1,0 +1,146 @@
+{
+  "id": "oxyjun",
+  "example": false,
+  "names": {
+    "commonZh": "三果木樹皮萃取",
+    "commonEn": "arjuna bark extract",
+    "trade": "Oxyjun（ENovate Biolife 的商品名。試驗代碼寫 E-OJ-01。Innophos 2023 年稿寫商標權人是 ENovate Biolife LLC）",
+    "scientific": "Terminalia arjuna 的樹皮。2022 年試驗寫水性萃取，標準化為多酚至少 30%、糖苷至少 15%，且不含 arjunolic acid。不是訶子 Terminalia chebula，也不是毗黎勒 Terminalia bellirica。"
+  },
+  "supply": {
+    "supplierName": "ENovate Biolife（頁面寫 2009 年在孟買創立。2024 年 10 月的公司首頁寫已被 OmniActive Health Technologies 收購）",
+    "supplierCountry": "印度。韋鎮產品頁寫原廠印度。公司首頁寫創立於孟買。",
+    "relationship": "taiwan_distributor",
+    "taiwanPartyName": "韋鎮實業有限公司（網站 phfcorp.com.tw。地址寫新北市中和區中正路738號17樓）",
+    "relationshipNote": "韋鎮的 Oxyjun 商品頁寫原廠印度、學名與部位 Terminalia arjuna／樹皮，應用寫膠囊、錠劑、粉末包。這一頁沒有寫代理、經銷或獨家。網站選單另有「獨家代理產品」分類，這次打開的商品頁沒有寫它屬於該分類，不能把選單標題套過來。Innophos 2023-01-12 寫自己是北美獨家授權經銷，那是北美，不是台灣，而且早於 2024 年 10 月的收購句。查核日 2026-12-19。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "三果木樹皮萃取物（id 17371）在原料是可用的 1 筆，學名 Terminalia arjuna，部位樹皮。每日食用限量 300 毫克，並要標「孕婦及嬰幼兒不宜食用」與「服用心血管疾病或高血脂症藥物者，食用前應先諮詢醫師」。Oxyjun 的人體試驗用每日 400 毫克，高過這個上限。添加物沒有三果木或這個學名。",
+    "lookupDate": "2026-12-19",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "三果木",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "三果木樹皮萃取物",
+        "restrictionNote": "id 17371。可供食品使用之原料。次分類草木本植物來源製取之原料。學名 Terminalia arjuna。部位樹皮。每日食用限量三百毫克。警語為孕婦及嬰幼兒不宜食用，以及服用心血管疾病或高血脂症藥物者食用前應先諮詢醫師。依據衛授食字第1081302650號。",
+        "unconfirmedSafety": false,
+        "note": "Oxyjun、阿江欖仁在原料索引是 0 筆。商品名不在平台上。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Terminalia arjuna",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "三果木樹皮萃取物",
+        "restrictionNote": "同一筆，部位樹皮，每日 300 毫克。",
+        "unconfirmedSafety": false,
+        "note": "訶子是另一個種，不在這一筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "三果木",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Terminalia arjuna、Oxyjun 在添加物也是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "三果木",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-19 06:16 的更新歷程沒有三果木、Terminalia arjuna 或 Oxyjun。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-19 06:04。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-19 對詳細頁 id 17371 的直接連線沒有拿到完整回應。限制依查詢助手 data.json 的詳細頁，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17371 。資料時間 2026-12-19 06:16。列名的是三果木樹皮萃取物，不是 Oxyjun 這個商品名。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "NutraIngredients 2023-05-25：Oxyjun 拿到該刊運動營養原料獎。文中寫它是不含 arjunolic acid 的三果木樹皮萃取，並寫 2016 年 32 人的對照試驗與 2022 年 80 人規模的試驗都看左心室射出分率。80 人這個數字，與下面讀到的 2022 年論文方法段 72 人不一致，都留下。",
+      "2022 年 Journal of Multidisciplinary Healthcare：健康成人 30–70 歲，雙盲，每日 400 mg 或安慰劑，56 天，材料由 Enovate Biolife 供應。摘要寫左心室射出分率較基線的百分比變化是 6.28%，安慰劑是 0.24%（p < 0.05）；疲勞嚴重度下降 22.52%。方法段寫 72 人、多酚至少 30%、糖苷至少 15%、不含 arjunolic acid，萃取比 7:1，約當 2.8 公克粗樹皮。沒有寫不良事件與介入有關。",
+      "Knowde 上的 ENovate 商品頁：寫 DNA 鑑定、只取外層與中層樹皮、水溶、不含溶劑，並寫 Patent Pending。頁上的篩檢表另寫 8 週、40 名健康成人、VO2 max 增加 4.9%。那張表沒有附論文連結。"
+    ],
+    "suggestedDosage": "2022 年試驗與 Innophos 2023-01-12 的稿都寫每日 400 mg、56 天。2017 年 American Journal of Therapeutics 的引用也是每日 400 mg。平台每日上限是 300 mg。",
+    "dosageNote": "400 mg 是供應商試驗與新聞稿的研究用量，不是平台允許的每日上限。上限是 300 mg，並有孕婦、嬰幼兒與心血管藥物的警語。不能把 400 mg 的試驗結果直接當成台灣食品可用的劑量。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "Knowde 的商品頁寫 Patent Pending，沒有印公開號或核准號。這次用 Oxyjun、E-OJ-01、ENovate 與 Terminalia arjuna 對過的公開頁沒有打開到一件可核對的專利公報，所以不填有，也不填無。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effect of E-OJ-01 on Left Ventricular Ejection Fraction and Myocardial Oxygen Consumption",
+        "url": "https://www.dovepress.com/effect-of-e-oj-01-on-left-ventricular-ejection-fraction-and-myocardial-peer-reviewed-fulltext-article-JMDH",
+        "note": "Journal of Multidisciplinary Healthcare，2022，15:2511–2525。72 人、每日 400 mg、56 天。摘要的射出分率是百分比變化 6.28% 對 0.24%。討論段另寫射出分率增加 3.64%，與摘要的算法不同，這次效益句用摘要。"
+      }
+    ],
+    "note": "同一篇的參考文獻寫 2017 年 American Journal of Therapeutics 24(3):e298–e307，DOI 10.1097/MJT.0000000000000542，也是 E-OJ-01。這次沒有再打開那篇全文。新聞稿的 80 人沒有改寫成論文的 72 人。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.phfcorp.com.tw/upload/product/202405291057160.jpg",
+      "localPath": "",
+      "caption": "韋鎮 Oxyjun 商品頁上的植物圖，畫面是樹皮與果實。圖檔本身沒有印 Oxyjun 字樣。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sports nutrition award winners developing Ayurvedic wisdom",
+      "url": "https://www.nutraingredients.com/Article/2023/05/25/sports-nutrition-award-winners-developing-ayurvedic-wisdom/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-19",
+      "whatItContributes": "2023-05-25。Oxyjun 獲該刊運動營養原料獎、不含 arjunolic acid，以及 32 人與文中所寫 80 人兩項試驗的存在。沒有寫台灣公司。"
+    },
+    {
+      "title": "Enovate Biolife",
+      "url": "https://enovatebiolife.com/",
+      "publisher": "ENovate Biolife",
+      "channel": "supplier_site",
+      "accessed": "2026-12-19",
+      "whatItContributes": "公司 2009 年創於孟買，以及 2024 年 10 月被 OmniActive 收購。成分細節改指到 OmniActive，這次首頁沒有再印 400 mg。"
+    },
+    {
+      "title": "Oxyjun 三果木樹皮萃取物",
+      "url": "https://www.phfcorp.com.tw/page/product/show.aspx?num=190",
+      "publisher": "韋鎮實業有限公司",
+      "channel": "other",
+      "accessed": "2026-12-19",
+      "whatItContributes": "台灣公司產品頁。原廠寫印度，部位樹皮，並寫 2023 年 NutraIngredients 獎。沒有寫代理或獨家。"
+    },
+    {
+      "title": "Journal of Multidisciplinary Healthcare，E-OJ-01",
+      "url": "https://www.dovepress.com/effect-of-e-oj-01-on-left-ventricular-ejection-fraction-and-myocardial-peer-reviewed-fulltext-article-JMDH",
+      "publisher": "Dove Medical Press",
+      "channel": "paper",
+      "accessed": "2026-12-19",
+      "whatItContributes": "72 人、每日 400 mg、多酚至少 30% 與糖苷至少 15% 的方法，以及摘要的射出分率與疲勞數字。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-19",
+    "notes": "從 2023-05-25 的 NutraIngredients 得獎稿進入，再對到 2022 年論文、ENovate 首頁與韋鎮商品頁。400 mg 高過平台的 300 mg。訶子不是這一支。Knowde 的 Patent Pending 沒有公報號。"
+  }
+}

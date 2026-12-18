@@ -1,0 +1,151 @@
+{
+  "id": "super-citrimax",
+  "example": false,
+  "names": {
+    "commonZh": "藤黃果萃取（羥基檸檬酸鈣鉀鹽）",
+    "commonEn": "Garcinia cambogia extract (calcium potassium hydroxycitrate)",
+    "trade": "Super CitriMax（Capsugel 產品頁的寫法。統園聲明圖寫 SuperCitrimax。2005 年稿寫 Super CitriMax。幾種大小寫都留下。前身公司是 InterHealth Nutraceuticals）",
+    "scientific": "Garcinia cambogia 的果實。Capsugel 產品頁寫果皮（rind）的水萃取，羥基檸檬酸 60%，並與鈣、鉀結合。平台列的部位是果實，沒有另把果皮放進未確認。不是山竹 Garcinia mangostana，也不是印度鳳果 Garcinia indica。"
+  },
+  "supply": {
+    "supplierName": "Lonza（Capsugel 產品頁。1997 年推出時的公司是 InterHealth Nutraceuticals，Benicia）",
+    "supplierCountry": "產品頁現在掛在 Lonza 的 Capsugel 站。InterHealth 的舊址寫美國加州 Benicia。Lonza 集團是瑞士。",
+    "relationship": "taiwan_distributor",
+    "taiwanPartyName": "統園企業股份有限公司（Toong Yeuan Enterprise Co., Ltd.）。登盛企業的液態膠囊品名另出現 SuperCitrimax，那是配方名，不是這張卡的原料經銷聲明。",
+    "relationshipNote": "統園網站的聲明圖，英文寫 Lonza's official distributor for Lonza's proprietary branded ingredients (UC-II, SuperCitrimax, ChromeMate) in Taiwan is Toong Yeuan。中文新聞標題寫 UC-II、Super CitriMax、ChromeMate 在台灣的官方唯一指定經銷商。英文是 official，中文是唯一，都留下。這次打開的 Capsugel 產品頁沒有台灣公司，也沒有看到契約，所以不把「唯一」再寫成我核過的獨家。登盛頁的「卡尼丁×藤黃果萃取液態膠囊」英文寫 L-Carnitine and SuperCitrimax，是成品或配方名稱。查核日 2026-12-19。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "藤黃果（id 16715）在原料是可用的 1 筆，學名 Garcinia cambogia，部位果實，可萃取後供食。羥基檸檬酸每日上限 1500 毫克。Capsugel 寫果皮水萃、60% 羥基檸檬酸。體重取向每日 4500 毫克原料約合 2700 毫克羥基檸檬酸，高過上限；飽足取向每日 1500 毫克原料約合 900 毫克，落在上限內。添加物沒有藤黃果。",
+    "lookupDate": "2026-12-19",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "藤黃果",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "藤黃果",
+        "restrictionNote": "id 16715。可供食品使用之原料。外文 Brindall Berry。學名 Garcinia cambogia L.。部位果實。限以濾袋包裹供沖泡或經萃取後供食。每日食用限量以羥基檸檬酸計為 1500 毫克。依據衛授食字第1131301534號。",
+        "unconfirmedSafety": false,
+        "note": "CitriMax、Super CitriMax 在原料索引是 0 筆。商品名不在平台上。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Garcinia cambogia",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "藤黃果",
+        "restrictionNote": "同一筆。關鍵字 Garcinia 另有山竹果與印度鳳果脂、印度鳳果油，不是這支。",
+        "unconfirmedSafety": false,
+        "note": "沒有看到把藤黃果果皮另列為未確認的一筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "藤黃果",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Garcinia、CitriMax 在添加物也是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "藤黃果",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-19 06:16 的更新歷程沒有藤黃果、Garcinia cambogia 或 CitriMax。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-19 06:04。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-19 對詳細頁的直接連線沒有拿到完整回應。藤黃果的限制依查詢助手 data.json 的詳細頁，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=16715 。資料時間 2026-12-19 06:16。列名的是藤黃果果實，不是 Super CitriMax 這個商品名。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Capsugel 產品頁：藤黃果果皮的水萃取，羥基檸檬酸 60%，與鈣、鉀結合；自評 GRAS。體重管理寫每日 1,500 mg 三次，飽足寫每日 500 mg 三次。同頁寫健康過重成人熱量較安慰劑少 25%，以及脂肪分解最高到單獨飲食運動的 5.7 倍。這兩個倍數這次沒有對到論文全文。",
+      "PubMed 16366421 的摘要：把兩項已發表的隨機雙盲試驗合在一起再分析，90 名肥胖成人。A 組每日 HCA-SX 4,667 mg，提供羥基檸檬酸 2,800 mg，分三次、餐前 30–60 分鐘，8 週，並有 2,000 大卡飲食與步行。完成 82 人。A 組體重與 BMI 下降 5.4%，低密度脂蛋白下降 12.9%，三酸甘油酯下降 6.9%，高密度脂蛋白上升 8.9%。摘要寫沒有顯著不良反應。"
+    ],
+    "suggestedDosage": "Capsugel 頁寫體重管理每日 1,500 mg 三次，飽足每日 500 mg 三次。PubMed 16366421 的 A 組是每日 4,667 mg 原料、羥基檸檬酸 2,800 mg。平台上限是羥基檸檬酸每日 1,500 mg。",
+    "dosageNote": "若原料是 60% 羥基檸檬酸，飽足劑量每日 1,500 mg 原料約合 900 mg 羥基檸檬酸，低於平台上限；體重管理的每日 4,500 mg 原料約合 2,700 mg，摘要裡的 2,800 mg 也高過 1,500 mg 上限。這些是供應商建議與論文用量，不是平台允許把研究劑量整段搬進來。果皮是供應商的用詞，平台寫的是果實。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US6875891B2",
+        "url": "https://patents.google.com/patent/US6875891B2/en",
+        "note": "標題是製備高水溶性羥基檸檬酸複鹽，特別是鹼金屬與鹼土金屬複鹽的方法。頁內有 InterHealth 與 hydroxycitric。SupplySide Supplement Journal 2005-06-20 寫美國專利 6,875,891 涵蓋 Super CitriMax 把羥基檸檬酸鈣鹽轉成鈣鉀或鈣鈉複鹽的製程。"
+      }
+    ],
+    "note": "2005 年報導把這個號碼和商品名連在一起。這次沒有把請求項逐條對成 60% 的現行規格。另有 US7858128B2，受讓人也寫到 InterHealth，標題是減重用的羥基檸檬酸組成物；沒有在這次打開的頁首看到 Super CitriMax 字樣，所以不把它寫成這支商品的專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Efficacy of a novel calcium/potassium salt of (-)-hydroxycitric acid in weight control",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16366421/",
+        "note": "PubMed 16366421。摘要是兩項隨機雙盲試驗的合併再分析。每日 4,667 mg HCA-SX、羥基檸檬酸 2,800 mg、8 週。這次讀到的是摘要，不是全文，所以沒有補期刊名。"
+      }
+    ],
+    "note": "Capsugel 頁的 25% 熱量與 5.7 倍脂肪分解沒有放進文獻出處。摘要的 2,800 mg 羥基檸檬酸高過平台每日 1,500 mg。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.tyig.com.tw/uploads/root/lonzastatement.jpg",
+      "localPath": "",
+      "caption": "統園網站上的聲明圖。英文寫 Super CitriMax 等原料在台灣的 Lonza 官方經銷是統園，圖下方有 Super CitriMax 標誌。不是粉末照片。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "HCA Manufacturing Process Covered Under New Patent",
+      "url": "https://www.supplysidesj.com/legal-compliance/hca-manufacturing-process-covered-under-new-patent",
+      "publisher": "SupplySide Supplement Journal",
+      "channel": "industry_report",
+      "accessed": "2026-12-19",
+      "whatItContributes": "2005-06-20。InterHealth 的 Super CitriMax 與美國專利 6,875,891、鈣鉀複鹽製程。沒有寫台灣公司，也沒有寫每日毫克。"
+    },
+    {
+      "title": "Super CitriMax Weight Management",
+      "url": "https://www.capsugel.com/nutraceutical-solutions/ingredients/super-citrimax",
+      "publisher": "Lonza Capsugel",
+      "channel": "supplier_site",
+      "accessed": "2026-12-19",
+      "whatItContributes": "果皮、60% 羥基檸檬酸、鈣鉀鹽、體重與飽足兩種每日次數，以及頁上的 25% 與 5.7 倍句子。沒有寫台灣經銷。"
+    },
+    {
+      "title": "杜絕不實，請選擇正宗品牌經銷商",
+      "url": "https://www.tyig.com.tw/web/news/news_in.jsp?lang=tw&np_no=NP1632896055238",
+      "publisher": "統園企業",
+      "channel": "other",
+      "accessed": "2026-12-19",
+      "whatItContributes": "2021-10-05。統園自寫 Super CitriMax 在台灣的官方唯一指定經銷商，並放上 Lonza 英文聲明圖。"
+    },
+    {
+      "title": "PubMed 16366421",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16366421/",
+      "publisher": "PubMed",
+      "channel": "paper",
+      "accessed": "2026-12-19",
+      "whatItContributes": "每日 2,800 mg 羥基檸檬酸、8 週、體重與 BMI 下降 5.4% 的摘要數字。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-19",
+    "notes": "從 2005-06-20 的專利報導進入，再對到現行 Capsugel 產品頁、PubMed 16366421 與統園的聲明圖。山竹與印度鳳果不是這支。羥基檸檬酸 2,800 mg 高過平台上限。登盛的液態膠囊是配方名。"
+  }
+}

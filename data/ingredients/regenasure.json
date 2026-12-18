@@ -1,0 +1,154 @@
+{
+  "id": "regenasure",
+  "example": false,
+  "names": {
+    "commonZh": "葡萄糖胺鹽酸鹽（黑麴菌來源）",
+    "commonEn": "glucosamine hydrochloride from Aspergillus niger",
+    "trade": "Regenasure（Cargill 的商品名。技術概覽與請願書寫 REGENASURE。加拿大商標登記寫 REGENASURE）",
+    "scientific": "不適用植物學名。成分是葡萄糖胺鹽酸鹽。2005 年美國農業部請願書寫由非基因改造、非病原的 Aspergillus niger 發酵菌體，再以酸水解取出。不是殼來源的鹽酸鹽，也不是未確認的葡萄糖胺硫酸鹽。"
+  },
+  "supply": {
+    "supplierName": "Cargill, Incorporated",
+    "supplierCountry": "美國。請願書與 2014 年新聞稿寫愛荷華州 Eddyville 製造。",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無台灣關聯廠商",
+    "relationshipNote": "2026-12-19 用 Regenasure、REGENASURE、葡萄糖胺鹽酸鹽、素食葡萄糖胺，分別搭配台灣、臺灣、Taiwan、代理、經銷、嘉吉、Cargill 交叉查過，並打開統園與登盛的原料頁。統園機能性素材頁的葡萄糖胺鹽酸鹽寫的是 Koyosamine，不是 Regenasure。登盛頁有未寫品牌的葡萄糖胺鹽酸鹽與素食葡萄糖胺鹽酸鹽。2013-01-16 的 NutraIngredients 寫 TSI 是中國獨家經銷，不是台灣。2013-12-18 的 Nutrition Insight 寫 Gee Lawson 經銷歐洲。沒有打開到把 Regenasure 這個商品名寫成台灣代理、經銷或成品採用的公司頁。同化合物的其他品牌不算這支的代理。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "葡萄糖胺鹽酸鹽有兩筆可用：黑麴菌 Aspergillus niger 來源（id 17547），以及殼來源（id 16576）。Regenasure 的請願書寫黑麴菌發酵，對上 17547，備註沒有毫克上限。葡萄糖胺硫酸鹽（id 16030）是未確認，並寫以藥品列管，這張卡不收硫酸鹽。添加物沒有葡萄糖胺。",
+    "lookupDate": "2026-12-19",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "葡萄糖胺鹽酸鹽",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "葡萄糖胺鹽酸鹽",
+        "restrictionNote": "id 17547。可供食品使用之原料。次分類微生物及其來源製取之原料。外文 Glucosamine HCl。備註：由 Aspergillus niger 來源之幾丁質製成。另一筆 id 16576 同名，部位殼，備註寫硫酸鹽類型態者不以食品管理。",
+        "unconfirmedSafety": false,
+        "note": "關鍵字「葡萄糖胺」是 7 筆，會多算到聚葡萄糖胺、N-乙醯基-D-葡萄糖胺、葉酸葡萄糖胺鹽，以及未確認的硫酸鹽。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Aspergillus niger",
+        "category": "",
+        "resultCount": 3,
+        "matchedName": "葡萄糖胺鹽酸鹽",
+        "restrictionNote": "id 17547 的備註寫這個菌。",
+        "unconfirmedSafety": false,
+        "note": "另兩筆是幾丁聚糖（id 17557 菌絲體、id 16589 蝦蟹殼）。那是幾丁聚糖，不是葡萄糖胺鹽酸鹽。Regenasure 在原料索引是 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "葡萄糖胺硫酸鹽",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "葡萄糖胺硫酸鹽",
+        "restrictionNote": "id 16030。未確認安全性尚不得使用。備註寫 Glucosamine Sulfate 以藥品列管，不得供作食品原料。",
+        "unconfirmedSafety": true,
+        "note": "這一筆是硫酸鹽，不是 Regenasure 的鹽酸鹽。整張卡不收硫酸鹽。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "葡萄糖胺",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Glucosamine、Regenasure 在添加物也是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "葡萄糖胺",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-19 06:16 的更新歷程沒有葡萄糖胺或 Regenasure。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-19 06:04。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-19 對詳細頁的直接連線沒有拿到完整回應。黑麴菌那一筆依查詢助手 data.json 的詳細頁，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17547 。資料時間 2026-12-19 06:16。列名的是葡萄糖胺鹽酸鹽，不是 Regenasure 這個商品名。硫酸鹽 id 16030 維持未確認。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Cargill 2008 年版、由 Lehvoss／Gee Lawson 網站轉載的技術概覽：非殼來源的葡萄糖胺鹽酸鹽，含量寫 98–102% 鹽酸鹽、游離葡萄糖胺 83%，適合素食，製造不用有機溶劑，20°C 水中溶解度寫 24% w/w。可做成錠劑、膠囊、粉末與液體。這頁沒有寫每日毫克，也沒有寫關節療效數字。",
+      "Nutrition Insight 2013-12-18：引 Cargill 的話，Regenasure 是該公司帶到市場的第一支植物來源葡萄糖胺。稿子講的是歐洲經銷，不是療效試驗。",
+      "EFSA Journal 2009：評估的是黑麴菌來源的葡萄糖胺鹽酸鹽當食品原料。申請人打算加在飲料等，每日約 750 mg。意見書整理既有人體研究時，把葡萄糖胺每日 1,500 mg 寫成對 60 公斤成人沒有看到健康人長期試驗或短試驗糖尿病受試者的血糖不良反應。那是安全意見裡對葡萄糖胺這個成分的整理，摘要沒有寫受試產品是 Regenasure。"
+    ],
+    "suggestedDosage": "技術概覽沒有寫每日毫克。2006 年的飲料申請報導寫 Cargill 提議每份飲料每日 750 mg。EFSA 意見裡被整理的葡萄糖胺人體研究常見寫每日 1,500 mg。平台黑麴菌鹽酸鹽這一筆沒有毫克上限。",
+    "dosageNote": "750 mg 是當時飲料用途的申請用量。1,500 mg 是 EFSA 意見引用的葡萄糖胺研究用量，不是這次讀到的 Regenasure 規格單建議，也不是平台上限。硫酸鹽不能拿這張卡的列名來用。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2008 年技術概覽寫 patented fermentation process，2013 年經銷稿也寫專利發酵，兩份都沒有印專利號。這次沒有打開到可核對的公報，所以不填有，也不填無。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Opinion on the safety of glucosamine hydrochloride from Aspergillus niger as a food ingredient",
+        "url": "https://doi.org/10.2903/j.efsa.2009.1099",
+        "note": "EFSA Journal，2009。新型食品安全意見。每日份量約 750 mg 是申請用途。意見書裡的 1,500 mg 是對葡萄糖胺人體研究的整理，不是一件標明 Regenasure 的關節療效試驗。"
+      }
+    ],
+    "note": "沒有把一般葡萄糖胺的關節試驗寫成這支商品的臨床證據，所以證據等級不標臨床。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://ised-isde.canada.ca/cipo/trademark-search/media/1394984.png",
+      "localPath": "",
+      "caption": "加拿大智慧財產局商標 1394984 的 REGENASURE 圖樣。登記權人是 Cargill。是商標圖，不是 cargill.com 上的粉末照片。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cargill and Gee Lawson Sign Distribution Agreement on Regenasure",
+      "url": "https://www.nutritioninsight.com/news/cargill-and-gee-lawson-sign-distribution-agreement-on-regenasure.html",
+      "publisher": "Nutrition Insight",
+      "channel": "news",
+      "accessed": "2026-12-19",
+      "whatItContributes": "2013-12-18。Cargill 把 Regenasure 的歐洲經銷交給 Gee Lawson，並寫植物來源、專利發酵、不用有機溶劑。沒有寫台灣。"
+    },
+    {
+      "title": "Regenasure Technical Overview",
+      "url": "https://www.lehvoss-nutrition.com/images/news/Regenasure_Technical%20Overview.pdf",
+      "publisher": "Cargill（檔案版權 2008，放在 Lehvoss 網站）",
+      "channel": "supplier_site",
+      "accessed": "2026-12-19",
+      "whatItContributes": "非殼來源、98–102% 鹽酸鹽、83% 游離葡萄糖胺、不用有機溶劑，以及沒有每日毫克。"
+    },
+    {
+      "title": "Petition for non-shellfish derived REGENASURE Glucosamine Hydrochloride",
+      "url": "https://www.ams.usda.gov/sites/default/files/media/Glucosamine%20Hydrochloride%20Petition.pdf",
+      "publisher": "美國農業部",
+      "channel": "other",
+      "accessed": "2026-12-19",
+      "whatItContributes": "製造廠 Eddyville、非基因改造 Aspergillus niger 發酵後酸水解，以及成品符合 USP 葡萄糖胺鹽酸鹽規格。請願書更新日期寫 2005-04-04。"
+    },
+    {
+      "title": "EFSA Journal 10.2903/j.efsa.2009.1099",
+      "url": "https://doi.org/10.2903/j.efsa.2009.1099",
+      "publisher": "EFSA Journal",
+      "channel": "paper",
+      "accessed": "2026-12-19",
+      "whatItContributes": "黑麴菌葡萄糖胺鹽酸鹽的安全意見，以及 750 mg 申請用量和 1,500 mg 研究用量的差別。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-19",
+    "notes": "從 2013-12-18 的歐洲經銷新聞進入，再對到 2008 年技術概覽、2005 年請願書、EFSA 2009 與加拿大商標圖。台灣頁上的 Koyosamine 與未寫品牌的鹽酸鹽不是這支。硫酸鹽是未確認，不收。"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "id": "neumentix",
+  "example": false,
+  "names": {
+    "commonZh": "綠薄荷萃取（地上部）",
+    "commonEn": "spearmint extract (aerial parts)",
+    "trade": "Neumentix（Kemin 的商品名。頁上亦寫 Neumentix Phenolic Complex K110-42。創百頁寫晶銳薄荷）",
+    "scientific": "Mentha spicata L.。2018 年試驗寫地上部的水萃取。Kemin 賣頁寫專利選育品系。US9545075B2 的標題是品系 KI-MsEM0110。創百頁把品系寫成 K110 與 142。Kemin 的銷售單寫 K110 與 K42。142 與 K42 對不上，都留下。不是胡椒薄荷 Mentha piperita，也不是未確認那一筆的果實與種子。"
+  },
+  "supply": {
+    "supplierName": "Kemin Industries（Kemin Foods, L.C.。試驗材料寫 Des Moines）",
+    "supplierCountry": "美國",
+    "relationship": "taiwan_distributor",
+    "taiwanPartyName": "創百股份有限公司（Chambio）。kemint.com.tw 的聯絡頁也是這家。",
+    "relationshipNote": "創百產品頁列了 Neumentix，規格寫總多酚 25%、迷迭香酸 12–15%、建議每日 900 mg，品系寫 K110 與 142。kemint.com.tw 標題寫「獨家原料商」，建議量寫每日 450–900 mg；那是網站自述，這次打開的 Kemin 英文產品頁沒有台灣經銷名單，不能升格成原廠證實的獨家。2018 年論文的材料寫迷迭香酸至少 14.5%、總多酚至少 24%。Kemin 產品頁的臨床句寫 14.5–17.5% 迷迭香酸與 24.0–32.0% 總多酚。含量範圍與品系編號都不一致，都留下。查核日 2026-12-19。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "爵茶（id 17709）在原料是可用的 1 筆，學名 Mentha spicata，外文含 Spearmint，部位全草，備註空白。Neumentix 的試驗寫地上部水萃取，落在全草裡。同一學名的果實與種子出現在未確認的薄荷（id 16224），那不是這支。添加物沒有爵茶或 Mentha spicata。",
+    "lookupDate": "2026-12-19",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "爵茶",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "爵茶；薄荷",
+        "restrictionNote": "id 17709。可供食品使用之原料。外文 Spearmint, Menthe verte。學名 Mentha spicata L.（Mentha viridis L.）。部位全草。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "Neumentix、綠薄荷這兩個詞在原料索引是 0 筆。商品名不在平台上。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Mentha spicata",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "爵茶；薄荷",
+        "restrictionNote": "全草這一筆沒有毫克上限。",
+        "unconfirmedSafety": false,
+        "note": "另一筆是 id 16224 薄荷，學名串含 Mentha spicata L.，部位果實、種子，大分類是未確認安全性尚不得使用。這支不是種子。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "爵茶",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Mentha spicata、Neumentix 在添加物也是 0 筆。關鍵字「薄荷」會命中乙酸 l-薄荷酯、dl-薄荷腦、l-薄荷腦，那是香料，不是這支萃取。"
+      },
+      {
+        "tab": "history",
+        "keyword": "爵茶",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-19 06:16 的更新歷程沒有爵茶、Mentha spicata 或 Neumentix。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-19 06:04。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-19 對詳細頁的直接連線沒有拿到完整回應。爵茶的部位依查詢助手 data.json 的詳細頁，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17709 。資料時間 2026-12-19 06:16。列名的是綠薄荷全草，不是 Neumentix 這個商品名。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Kemin 產品頁：專利選育綠薄荷的水萃取，主打工作記憶、注意力與神經組織；同一頁先寫 5 項臨床試驗，後段又寫四項人體試驗。兩種數字都留下。臨床句寫每日 900 mg、迷迭香酸 14.5–17.5%、總多酚 24.0–32.0%，使用 12 週。",
+      "2018 年 Journal of Alternative and Complementary Medicine：90 名有年齡相關記憶減退的成人，雙盲，每日 900、600 或 0 mg，90 天。摘要寫 900 mg 組的工作記憶品質較安慰劑高 15%（p = 0.0469）、空間工作記憶正確率高 9%（p = 0.0456），並寫較容易入睡（p = 0.0046）。結果段另寫 900 mg 組 90 天的工作記憶品質變化是 22%，安慰劑組是 7%。材料寫地上部、迷迭香酸至少 14.5%、總多酚至少 24%，供應者寫 Kemin Foods。",
+      "Nutritional Outlook 2023-10-06 的 SupplySide West 預告：Kemin 攤位會一併展示 Neumentix，句子是記憶、專注與注意力。沒有寫毫克。"
+    ],
+    "suggestedDosage": "2018 年試驗與 Kemin 臨床句寫每日 900 mg 一次。試驗另有 600 mg 組。創百產品頁寫每日 900 mg。kemint.com.tw 寫每日 450–900 mg。",
+    "dosageNote": "900 mg 是論文與 Kemin 臨床句的研究用量，也是創百頁的建議量。平台全草這一筆沒有毫克上限。kemint.com.tw 的 450 mg 下限沒有出現在這次讀到的論文摘要。不能把 600 mg 組沒有達標的結果說成與 900 mg 相同。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US9545075B2",
+        "url": "https://patents.google.com/patent/US9545075B2/en",
+        "note": "標題是 Spearmint plant denominated KI-MsEM0110。頁內有 Kemin、spearmint、Mentha。這是品系命名專利。Kemin 銷售單另寫產品受 US 9,545,075 與 US 9,545,076 涵蓋。這次打開的是 075，沒有再打開 076。"
+      }
+    ],
+    "note": "Nutritional Outlook 2023-09-13 另寫歐洲專利 EP 3 538 085 B1 於 2023-07-12 核准，內容是促進神經新生。這次沒有把那件的請求項再對一遍。品系專利不是臨床療效的證明。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Spearmint Extract Improves Working Memory in Men and Women with Age-Associated Memory Impairment",
+        "url": "https://doi.org/10.1089/acm.2016.0379",
+        "note": "Journal of Alternative and Complementary Medicine，2018，24(1):37–47。PMID 29314866。雙盲人體試驗。900 mg 與 600 mg 都有組。摘要的 15% 與結果段的 22% 對 7% 是兩種算法，都留在效益句。"
+      }
+    ],
+    "note": "Kemin 頁把文獻篇數寫成 20 篇同儕論文，創百頁寫超過 17 篇、其中 7 篇臨床。這次只核到上面這一篇全文層級的摘要與結果段，篇數沒有逐篇點過。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.kemin.com/content/dam/kemin/human-nutrition-health/kh/non-web-assets/neumentix/Neumentix_logo.jpg",
+      "localPath": "",
+      "caption": "Kemin 產品頁使用的 Neumentix 標誌，副標寫 Phenolic Complex K110-42。是標誌，不是粉末照片。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kemin to highlight latest ingredients like ButiShield for gut health: SupplySide West 2023 Preview",
+      "url": "https://www.nutritionaloutlook.com/view/kemin-to-highlight-latest-ingredients-like-butishield-for-gut-health-supplyside-west-2023-preview",
+      "publisher": "Nutritional Outlook",
+      "channel": "exhibition",
+      "accessed": "2026-12-19",
+      "whatItContributes": "2023-10-06。SupplySide West 2023 攤位預告把 Neumentix 寫成記憶、專注與注意力的綠薄荷原料。沒有寫毫克，也沒有寫台灣公司。"
+    },
+    {
+      "title": "Neumentix Spearmint Extract for NeuroNutrition",
+      "url": "https://www.kemin.com/na/en-us/markets/human-nutrition/products/neumentix",
+      "publisher": "Kemin",
+      "channel": "supplier_site",
+      "accessed": "2026-12-19",
+      "whatItContributes": "商品名、水萃取、900 mg 臨床句的迷迭香酸與總多酚範圍，以及同一頁 5 項臨床與四項人體試驗兩種寫法。"
+    },
+    {
+      "title": "Neumentix 美國專利綠薄荷萃取物",
+      "url": "https://www.chambio.com/products/polyphenols-neumentix/",
+      "publisher": "創百股份有限公司",
+      "channel": "other",
+      "accessed": "2026-12-19",
+      "whatItContributes": "台灣公司自列這支原料。品系寫 K110 與 142，規格寫總多酚 25%、迷迭香酸 12–15%，建議每日 900 mg。沒有寫獨家二字。"
+    },
+    {
+      "title": "Journal of Alternative and Complementary Medicine 10.1089/acm.2016.0379",
+      "url": "https://doi.org/10.1089/acm.2016.0379",
+      "publisher": "Journal of Alternative and Complementary Medicine",
+      "channel": "paper",
+      "accessed": "2026-12-19",
+      "whatItContributes": "90 人、900 與 600 mg、90 天的人體試驗，以及地上部、至少 14.5% 迷迭香酸的材料句。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-19",
+    "notes": "從 2023-10-06 的 SupplySide West 預告進入，再對到 Kemin 產品頁、2018 年人體試驗與 US9545075B2。創百與 kemint.com.tw 是台灣頁。爵茶全草不是種子那一筆。胡椒薄荷全草是另一列。"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-20",
+  "example": false,
+  "title": "2026-12-20 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：Silexan 為新聞；LGG、Linnea 紅花苜蓿、築野 γ-穀維素為展覽；Litesse 為產業報導。未收：銀杏葉、東革阿里、蒺藜、淫羊藿、阿洛酮糖、角蛋白純化物、神經醯胺純化物、菸鹼醯胺核糖這次沒有列名。漢馨的 Lesaffre LRGG 不是 Novonesis LGG。來裕的 NioSkin RCL40 是化妝品葉萃取，不是 Linnea 膳食粉。築野純粉頁寫醫藥與化粧品用途。",
+  "picks": [
+    "silexan",
+    "lgg",
+    "litesse",
+    "linnea-red-clover",
+    "tsuno-oryzanol"
+  ]
+}

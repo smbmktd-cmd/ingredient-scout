@@ -1,0 +1,152 @@
+{
+  "id": "tsuno-oryzanol",
+  "example": false,
+  "names": {
+    "commonZh": "γ-穀維素",
+    "commonEn": "gamma-oryzanol",
+    "trade": "無獨立商品名。築野食品工業產品頁的品名是 γ－オリザノール。漢馨產品頁寫 γ-穀維素，原廠寫 Tsuno。",
+    "scientific": "不適用單一植物學名當作成分本身。平台這一筆的學名欄是空的，備註寫由米糠或米胚芽萃取。築野頁寫米糠特有的油溶性成分。不是已收錄的米胚芽多胺 Miricell，也不是米糠油本身。"
+  },
+  "supply": {
+    "supplierName": "築野食品工業株式会社（Tsuno Food Industrial。漢馨頁寫原廠 Tsuno、產地日本）",
+    "supplierCountry": "日本。築野總部位於和歌山縣伊都郡。",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "漢馨科技有限公司（產品頁把 γ-穀維素列在漢馨獨家代理品牌，原廠寫 Tsuno。地址寫新北市中和區板南路665號13樓）",
+    "relationshipNote": "漢馨產品頁寫原廠 Tsuno、產地日本、專利有，分類欄寫漢馨獨家代理品牌。供應商頁 Tsuno 底下只列出這一筆 γ-穀維素。獨家是漢馨自述。這次打開的築野產品頁沒有台灣經銷名單，不能升格成原廠證實的獨家。築野產品頁把用途寫成醫藥品原料、化粧品，沒有寫食品。優杏頁只重貼平台名稱，沒有寫築野。盛美頁的搜尋摘要寫 ORYZA OIL & FAT CHEMICAL，該頁這次打不開，不能當佐證。查核日 2026-12-20。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "γ-穀維素（id 17377）在原料是可用的 1 筆，外文 γ-oryzanol，學名欄空白。須由米糠或米胚芽萃取，每日食用限量 300 毫克。商品名沒有另列。添加物沒有穀維素。築野頁寫的醫藥與化粧品用途，不能直接當成這張食品原料卡的規格證明。",
+    "lookupDate": "2026-12-20",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "γ-穀維素",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "γ-穀維素",
+        "restrictionNote": "id 17377。可供食品使用之原料。次分類草、木本植物類來源製取之原料。外文 γ-oryzanol。應符合衛授食字第 1131301534 號公告。由米糠或米胚芽萃取。每日食用限量 300 毫克。",
+        "unconfirmedSafety": false,
+        "note": "築野、Tsuno、オリザノール在原料索引是 0 筆。原廠名不在平台上。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "oryzanol",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "γ-穀維素",
+        "restrictionNote": "同一筆，每日 300 毫克。",
+        "unconfirmedSafety": false,
+        "note": "米糠與米糠油是另外兩筆，不是這支萃取物。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "穀維素",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "oryzanol、γ-穀維素在添加物也是 0 筆。日本專利文本提到該國把穀維素當抗氧化添加物，那不是台灣添加物表。"
+      },
+      {
+        "tab": "history",
+        "keyword": "γ-穀維素",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-20 06:23 的更新歷程沒有穀維素或 oryzanol。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-20 06:10。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-20 對詳細頁 id 17377 的直接連線被關閉。限制依查詢助手詳細頁與食藥署開放資料 InfoId 4，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17377 。資料時間 2026-12-20 06:23。列名的是 γ-穀維素，每日 300 毫克。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "築野產品頁：寫 γ-オリザノール是米糠特有、具多種生理機能的油溶性成分，用途列醫藥品原料與化粧品，規格寫醫藥品原料自主規格與醫藥部外品原料規格 2006。頁上沒有寫每日毫克。",
+      "PR Times 2026-10-21：築野寫將在 SupplySide Global 2026 第 6391 號攤位提案米糠來源原料，正文點名 γ-オリザノール。同一稿的出展品目清單沒有再列這個名字，兩處都留下。",
+      "築野 2022-05-25：寫米胚芽油 GX-N 膠囊每日 100 mg，三個月後角層水分增加。那是含穀維素的米胚芽油，不是這張純粉卡。2026 年 Journal of Dermatology 的試驗也是強化穀維素與植物固醇酯的米糠油，不能直接算成純粉劑量。"
+    ],
+    "suggestedDosage": "平台每日上限 300 mg。築野純粉頁沒有寫每日毫克。漢馨頁寫 300 mg 穀維素約當 1 kg 糙米，那是含量換算，不是建議劑量。",
+    "dosageNote": "300 mg 是台灣食品原料的每日上限。米胚芽油試驗的 100 mg 是油脂膠囊，不是純粉建議量。不能把化粧品用途寫成食品功效。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "JP5868330B2",
+        "url": "https://patents.google.com/patent/JP5868330B2/en",
+        "note": "標題是含 γ-穀維素油脂的製造方法。申請人築野食品工業。核准日 2016-02-24。這是油脂製程，不是純粉規格本身。漢馨頁寫專利有，沒有印號碼。"
+      }
+    ],
+    "note": "這次核到的是築野的含穀維素油脂製程專利。沒有把漢馨所稱的食品品質改良應用專利對到同一個號碼。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Oral Intake of Rice Bran Oil Enriched With γ-Oryzanol and Phytosterol Esters Improves Skin Conditions",
+        "url": "https://doi.org/10.1111/1346-8138.70307",
+        "note": "The Journal of Dermatology，2026。雙盲人體試驗，材料是強化穀維素與植物固醇酯的米糠油，不是築野純粉。作者單位沒有寫築野。"
+      }
+    ],
+    "note": "築野 2022 年月刊油脂的 GX-N 試驗是公司自述。這次沒有打開那篇全文。純粉的人體試驗這次沒有核到。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.tsuno.co.jp/wp-content/uploads/2017/07/img_fine_gammaoryzanol.jpg",
+      "localPath": "",
+      "caption": "築野 γ－オリザノール產品頁的粉末圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "築野食品工業、SupplySide Global 2026に出展",
+      "url": "https://prtimes.jp/main/html/rd/p/000000253.000027263.html",
+      "publisher": "PR Times",
+      "channel": "exhibition",
+      "accessed": "2026-12-20",
+      "whatItContributes": "2026-10-21。SupplySide Global 2026 攤位 6391。正文寫提案 γ-オリザノール，出展品目清單沒有再列這個名字。沒有寫台灣公司。"
+    },
+    {
+      "title": "γ－オリザノール",
+      "url": "https://www.tsuno.co.jp/products/fine-chemical/fine-chemicals/gamma-oryzanol/",
+      "publisher": "築野食品工業",
+      "channel": "supplier_site",
+      "accessed": "2026-12-20",
+      "whatItContributes": "品名、米糠來源、油溶性粉末，以及用途寫醫藥品原料與化粧品。沒有寫每日毫克。"
+    },
+    {
+      "title": "γ-穀維素",
+      "url": "https://www.hansient.com.tw/product/oryzanol-%e7%a9%80%e7%b6%ad%e7%b4%a0/",
+      "publisher": "漢馨科技有限公司",
+      "channel": "other",
+      "accessed": "2026-12-20",
+      "whatItContributes": "台灣公司產品頁。原廠寫 Tsuno，分類寫漢馨獨家代理品牌。沒有寫每日毫克。"
+    },
+    {
+      "title": "Journal of Dermatology 2026，米糠油與皮膚",
+      "url": "https://doi.org/10.1111/1346-8138.70307",
+      "publisher": "The Journal of Dermatology",
+      "channel": "paper",
+      "accessed": "2026-12-20",
+      "whatItContributes": "口服強化米糠油的人體試驗。材料不是純粉，所以不把結果寫成築野純粉的劑量。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-20",
+    "notes": "從 2026-10-21 的 SupplySide Global 出展稿進入，再對到築野產品頁、漢馨產品頁與 JP5868330B2。Miricell 的米胚芽多胺不是這支。"
+  }
+}

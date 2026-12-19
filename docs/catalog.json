@@ -6,6 +6,774 @@
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-20",
+      "example": false,
+      "notes": "正式五筆。主管道：Silexan 為新聞；LGG、Linnea 紅花苜蓿、築野 γ-穀維素為展覽；Litesse 為產業報導。未收：銀杏葉、東革阿里、蒺藜、淫羊藿、阿洛酮糖、角蛋白純化物、神經醯胺純化物、菸鹼醯胺核糖這次沒有列名。漢馨的 Lesaffre LRGG 不是 Novonesis LGG。來裕的 NioSkin RCL40 是化妝品葉萃取，不是 Linnea 膳食粉。築野純粉頁寫醫藥與化粧品用途。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 2025-04-07 的 Schwabe 品質研究新聞進入，再對到奧地利產品頁、瑞典藥品說明、2010 年試驗與 WO2006037629A1。台灣關聯依 2026-12-20 的多組關鍵字與原始頁查核，原料代理寫本次查無。",
+            "scoutDate": "2026-12-20"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Schwabe Austria 2026-08-10 頁：Silexan 是 Lavandula angustifolia 花經水蒸氣蒸餾的藥用薰衣草油，用於暫時性焦慮情緒，並寫收在成品 Lasea。同一頁寫 15 項研究。這是原廠頁的句子。",
+              "2010 年 International Clinical Psychopharmacology：221 名成人，每日 80 mg 或安慰劑，10 週。摘要寫 HAMA 總分下降 16.0 對 9.5 分，PSQI 下降 5.5 對 3.8 分。材料寫 Lavandula species 的口服製劑，沒有在摘要裡寫 WS 1265。",
+              "Schwabe 集團 2025-04-07：UCL 對 73 件薰衣草產品的品質研究裡，含 Silexan 的 Schwabe 產品通過崩散與指標成分檢查。新聞寫 63% 產品幾乎沒有 linalool、linalyl acetate、cineole。NutraIngredients 2026-01-06 轉述同一研究，這次打開的新聞正文沒有點名 Silexan。"
+            ],
+            "dosageNote": "80 mg 是論文與德國、瑞典藥品說明的用量。美國成品頁的每日 1 至 2 粒是成品標示。平台薰衣草這一筆沒有毫克上限。不能把德國藥品適應症直接寫成台灣食品可用的療效。",
+            "suggestedDosage": "2010 年試驗與瑞典藥品說明都寫每日 80 mg 薰衣草油一次。瑞典說明寫 12 歲以上。美國 CalmAid 成品頁寫每日 1 至 2 粒、每粒 80 mg。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "silexan",
+          "images": [
+            {
+              "caption": "Schwabe 集團 2025-04-07 品質研究新聞使用的薰衣草田圖。畫面沒有印 Silexan 膠囊。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.schwabe-group.com/sites/default/files/styles/social_media/public/2024-12/silexan_scientific_review_lavender_field.jpg.webp"
+            }
+          ],
+          "literature": {
+            "note": "Schwabe Austria 頁寫 15 項研究。這次只核到 2010 年這一篇摘要。篇數沒有逐篇點過。",
+            "refs": [
+              {
+                "note": "International Clinical Psychopharmacology，2010，25(5):277–287。PMID 20512042。雙盲人體試驗，每日 80 mg，10 週。",
+                "title": "Silexan, an orally administered Lavandula oil preparation, is effective in the treatment of subsyndromal anxiety disorder",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/20512042/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "lavender flower essential oil (oral grade)",
+            "commonZh": "薰衣草花精油（口服規格）",
+            "scientific": "Lavandula angustifolia Miller 的花。Schwabe Austria 頁寫水蒸氣蒸餾花序所得的藥用薰衣草油。平台薰衣草這一筆同時列 Lavandula stoechas，部位花、莖、葉。不是穗薰衣草 Lavandula latifolia，也不是西班牙鼠尾草 Salvia lavandulifolia。",
+            "trade": "Silexan（Dr. Willmar Schwabe 的商品名。專利與德國藥品頁亦寫 WS 1265。德國成品名 Lasea。美國膳食補充品名 CalmAid、Lavela WS 1265）"
+          },
+          "patent": {
+            "note": "這次打開的是 WO2006037629A1 與 EP1796702 的公開頁。沒有再核台灣是否有對應案。",
+            "refs": [
+              {
+                "note": "標題是薰衣草油用於神經衰弱、身體化症與壓力相關疾病。申請人 Dr. Willmar Schwabe。實施例寫每日 80 mg、符合歐洲藥典的薰衣草油 WS 1265。歐洲核准文本是 EP1796702B1。這是用途專利，不是療效證明。",
+                "title": "WO2006037629A1",
+                "url": "https://patents.google.com/patent/WO2006037629A1/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-20",
+              "channel": "news",
+              "publisher": "Schwabe Group",
+              "title": "Silexan tested in study on Pharmaceutical Quality of Herbal Medicinal Products",
+              "url": "https://www.schwabe-group.com/en/silexanr-tested-study-pharmaceutical-quality-herbal",
+              "whatItContributes": "2025-04-07。Schwabe 寫含 Silexan 的產品在 73 件薰衣草產品的品質研究裡通過檢查。沒有寫台灣公司。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "supplier_site",
+              "publisher": "Schwabe Austria",
+              "title": "Silexan – natürlicher Wirkstoff gegen Angst",
+              "url": "https://www.schwabe.at/silexan/",
+              "whatItContributes": "花的水蒸氣蒸餾、成品名 Lasea、80 mg 軟膠囊，以及 linalool 與 linalyl acetate 是主要成分這句。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "other",
+              "publisher": "Swedish Medical Products Agency",
+              "title": "Lasea 瑞典藥品說明",
+              "url": "https://docetp.mpa.se/LMF/Lasea,%20soft%20capsule%20OTC%20ENG%20SmPC_09001bee81813496.pdf",
+              "whatItContributes": "每粒 80 mg Lavandula angustifolia Miller 精油，12 歲以上每日一粒。登記人寫 Dr. Willmar Schwabe。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "paper",
+              "publisher": "International Clinical Psychopharmacology",
+              "title": "PubMed 20512042，Silexan 焦慮試驗",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/20512042/",
+              "whatItContributes": "221 人、每日 80 mg、10 週的人體試驗摘要。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-20 以 Silexan、WS 1265、WS1265、Lasea、CalmAid、Lavela、薰衣草油、lavender oil、Schwabe、舒培、威瑪舒培，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商、distributor 檢索，並打開 Schwabe 德國與奧地利頁、臺灣威瑪舒培首頁與站內搜尋。威瑪舒培首頁沒有 Silexan、Lasea 或薰衣草，站內搜尋 Silexan 與 Lasea 都是無搜尋結果。智慧財產法院 109 年度民公抗字第 1 號寫 Schwabe 起訴主張臺灣威瑪舒培未經授權銷售循利寧等品，那是商標爭議，不是 Silexan 代理。欣新健康 2024-02-05 公告的是 Tebokan 獨家代理，不是這支。德國之春 Primavera 台灣頁賣的是外用薰衣草精油，不是 Silexan。發布前再以「Silexan 台灣 代理」「WS 1265 台灣」「薰衣草油 原料 台灣」複查，仍沒有打開到把這支原料寫成台灣代理或經銷的頁。iHerb 台灣站這次回應 403，跨境成品頁沒有打開。查核日 2026-12-20。",
+            "supplierCountry": "德國",
+            "supplierName": "Dr. Willmar Schwabe GmbH & Co. KG（德國 Karlsruhe。奧地利頁寫 Silexan 裝在成品 Lasea）",
+            "taiwanPartyName": "本次查無"
+          },
+          "tfda": {
+            "evidenceNotes": "薰衣草（id 16735）在原料是可用的 1 筆，學名 Lavandula angustifolia Miller 與 Lavandula stoechas，部位花、莖、葉，備註空白。Silexan 是花的蒸餾油，落在花這一側。商品名 Silexan 在原料是 0 筆。添加物沒有薰衣草或薰衣草油。列名不是德國藥品許可，也不是每日 80 毫克的法規上限。",
+            "lookupDate": "2026-12-20",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-20 對詳細頁 id 16735 的直接連線被關閉。限制依查詢助手詳細頁與食藥署開放資料 InfoId 4，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=16735 。資料時間 2026-12-20 06:23。列名的是薰衣草花、莖、葉，不是 Silexan 這個商品名。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "薰衣草",
+                "matchedName": "薰衣草",
+                "note": "Silexan、WS 1265 在原料索引是 0 筆。商品名不在平台上。",
+                "restrictionNote": "id 16735。可供食品使用之原料。次分類草、木本植物類(1)供茶包、膳食調理包或萃取後作為原料。外文 Lavender。學名 Lavandula angustifolia Miller, Lavandula stoechas。部位花、莖、葉。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Lavandula",
+                "matchedName": "薰衣草；西班牙鼠尾草",
+                "note": "另一筆是西班牙鼠尾草，學名 Salvia lavandulifolia，大分類是未確認安全性尚不得使用。這支不是鼠尾草。",
+                "restrictionNote": "薰衣草這一筆沒有毫克上限。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "薰衣草",
+                "matchedName": "",
+                "note": "薰衣草油、lavender oil、Silexan 在添加物也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "薰衣草",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-20 06:23 的更新歷程沒有薰衣草、Lavandula 或 Silexan。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-20 06:10。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 2024-11-11 的 SupplySide West 報導進入，再對到 Novonesis 產品頁、仕琦產品頁、2019 年統合分析與 US4839281A。漢馨的 Lesaffre LRGG 不是這張卡。",
+            "scoutDate": "2026-12-20"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Novonesis 產品頁：寫 LGG 是文獻最多的益生菌株，超過 2,500 篇科學出版、其中超過 300 篇臨床，並寫耐酸、耐膽鹽，可用於嬰兒配方、膳食補充品與發酵乳。這是供應商頁的句子。",
+              "Nutrition Insight 2024-11-11：SupplySide West 2024 的 Novonesis 攤位把 LGG 列為女性健康與整體組合的重點菌株。影片說明沒有寫 CFU。",
+              "2019 年 Alimentary Pharmacology & Therapeutics 統合分析：18 項隨機試驗、4,208 名兒童急性腸胃炎。摘要寫腹瀉期間縮短 0.85 日，並寫每日劑量高於或低於 10^10 CFU 都有效，但後者接近臨界。作者寫證據要看成品質不一。"
+            ],
+            "dosageNote": "10^10 CFU 是文獻統合分析的劑量分界，不是這次讀到的供應商建議量，也不是台灣法規上限。平台乳酸菌這一筆沒有 CFU 上限。",
+            "suggestedDosage": "2019 年統合分析把每日 10^10 CFU 當作較有效的分界。Novonesis 這次打開的產品頁沒有印每日 CFU。仕琦頁也沒有印每日 CFU。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "lgg",
+          "images": [
+            {
+              "caption": "仕琦 LGG 產品頁的圖片。Novonesis 英文頁這次沒有對到一張可單獨引用的菌株照片。",
+              "localPath": "",
+              "source": "other",
+              "url": "https://www.skyrich.com.tw/data/goods/1648104046DHPUR_0.jpg"
+            }
+          ],
+          "literature": {
+            "note": "Novonesis 頁的 2,500 篇與仕琦頁的 270 篇臨床是兩種算法，都留下。這次只核到上面這一篇統合分析摘要。",
+            "refs": [
+              {
+                "note": "Alimentary Pharmacology & Therapeutics，2019，49(11):1376–1384。PMID 31025399。兒童急性腸胃炎的統合分析。",
+                "title": "Systematic review with meta-analysis: Lactobacillus rhamnosus GG for treating acute gastroenteritis in children – a 2019 update",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/31025399/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Lacticaseibacillus rhamnosus LGG",
+            "commonZh": "鼠李糖乳桿菌 LGG",
+            "scientific": "Lacticaseibacillus rhamnosus LGG。Novonesis 現行頁寫菌株編號 DSM 33156，並寫 1985 年從健康人分離。US4839281 與 2019 年 GRAS 通知寫 ATCC 53103。兩處編號都留下。平台乳酸菌這一列的學名仍寫 Lactobacillus rhamnosus。不是已收錄的鼠李糖乳桿菌 GR-1，也不是熱處理的 271。",
+            "trade": "LGG（Chr. Hansen／Novonesis 的菌株商品名。仕琦頁寫鼠李糖乳桿菌 LGG。漢馨另有一筆 LRGG，原廠寫 Lesaffre，不是這張卡）"
+          },
+          "patent": {
+            "note": "Novonesis 頁寫 LGG 是 Chr. Hansen 的商標。商標與這件菌株專利分開記。",
+            "refs": [
+              {
+                "note": "標題是 Lactobacillus strains and methods of selection。發明人 Sherwood Gorbach、Barry Goldin。請求項寫 ATCC 53103。核准日 1989-06-13。早期文本把菌寫成 L. acidophilus。這是菌株專利，不是現行商標權的證明。",
+                "title": "US4839281A",
+                "url": "https://patents.google.com/patent/US4839281A/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-20",
+              "channel": "exhibition",
+              "publisher": "Nutrition Insight",
+              "title": "SupplySide West 2024: Novonesis spotlights women’s health and mental health probiotics",
+              "url": "https://www.nutritioninsight.com/video/supplyside-west-2024-novonesis-spotlights-womens-health-and-mental-health-probiotics.html",
+              "whatItContributes": "2024-11-11。SupplySide West 2024 攤位把 LGG 列為 Novonesis 的重點菌株。沒有寫 CFU，也沒有寫台灣公司。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "supplier_site",
+              "publisher": "Novonesis",
+              "title": "L. rhamnosus, LGG",
+              "url": "https://www.novonesis.com/en/biosolutions/human-health/l-rhamnosus-lgg",
+              "whatItContributes": "商品名、DSM 33156、1985 年分離、1990 年上市，以及文獻篇數。頁上沒有印每日 CFU。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "other",
+              "publisher": "仕琦股份有限公司",
+              "title": "鼠李糖乳桿菌 LGG",
+              "url": "https://www.skyrich.com.tw/product.php?act=view&no=34",
+              "whatItContributes": "台灣公司產品頁。原廠寫 Novonesis，並寫超過 270 篇臨床。發現年寫 1983，與原廠頁的 1985 不一致，都留下。沒有寫獨家二字。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "paper",
+              "publisher": "Alimentary Pharmacology & Therapeutics",
+              "title": "PubMed 31025399，LGG 兒童腸胃炎統合分析",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31025399/",
+              "whatItContributes": "18 項試驗、腹瀉期間與 10^10 CFU 分界的摘要。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "仕琦產品頁列出鼠李糖乳桿菌 LGG，原廠寫 Novonesis（legacy Chr. Hansen），並寫超過 270 篇臨床。這一頁沒有寫獨家。仕琦 2025-11-04 新聞寫自己是「Novonesis (legacy Chr. Hansen) 台灣總代理商」；首頁另寫獨家代理歐美、日本原料。這些是仕琦自述。這次打開的 Novonesis LGG 頁沒有台灣經銷名單，不能升格成原廠證實的獨家。漢馨 LRGG 頁原廠寫 Lesaffre、法國，並寫 Lactobacillus rhamnosus GG，與 Novonesis 的 LGG 不是同一張原廠頁。查核日 2026-12-20。",
+            "supplierCountry": "丹麥。仕琦頁寫丹麥生物科技公司 Novonesis。",
+            "supplierName": "Novonesis（頁上寫 LGG 商標屬 Chr. Hansen A/S，現為 Novonesis Group。2019 年 GRAS 通知寫 2016 年 Chr. Hansen 從 Valio 取得 LGG）",
+            "taiwanPartyName": "仕琦股份有限公司（Sky Rich。地址寫台北市新生南路一段116號6樓）"
+          },
+          "tfda": {
+            "evidenceNotes": "乳酸菌在原料有兩筆學名含 Lactobacillus rhamnosus，id 17507 與 id 17520，都是可供食品使用，備註寫可供為食品原料或食品加工使用。商品名 LGG 在原料是 0 筆。添加物沒有乳酸菌或 LGG。列名的是菌種，不是 LGG 這個商標，也沒有 CFU 上限。",
+            "lookupDate": "2026-12-20",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-20 對詳細頁 id 17507 與 id 17520 的直接連線被關閉。限制依查詢助手詳細頁與食藥署開放資料 InfoId 4，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17507 。資料時間 2026-12-20 06:23。列名的是鼠李糖乳桿菌菌體，不是 LGG 這個商品名。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Lactobacillus rhamnosus",
+                "matchedName": "乳酸菌；乳酸菌",
+                "note": "LGG、Lacticaseibacillus rhamnosus LGG 在原料索引是 0 筆。商品名不在平台上。",
+                "restrictionNote": "id 17507 學名 Lactobacillus rhamnosus, Lactobacillus casei subsp. Rhamnosus, Lacticaseibacillus rhamnosus。id 17520 學名 Lactobacillus rhamnosus。部位都是菌體。備註都是可供為食品原料或食品加工使用。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "乳酸菌",
+                "matchedName": "乳酸菌",
+                "note": "查詢助手預設先顯示 50 筆。這次沒有把 56 筆逐筆點完，只核對學名含 rhamnosus 的兩筆。",
+                "restrictionNote": "多筆都叫乳酸菌，要看學名。鼠李糖乳桿菌是其中兩筆。",
+                "resultCount": 56,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "乳酸菌",
+                "matchedName": "",
+                "note": "LGG、Lactobacillus rhamnosus 在添加物也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Lactobacillus rhamnosus",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-20 06:23 的更新歷程沒有鼠李糖乳桿菌或 LGG。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-20 06:10。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 2026-01-28 的 Food Ingredients First 產業稿進入，再對到 IFF 產品頁、2016 年 Appetite 與欣宏產品頁。NUTRIOSE 不是這支。",
+            "scoutDate": "2026-12-20"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "IFF 健康科學頁：寫 Litesse 是益生元纖維，每克 1 kcal，建議每日 1–12.5 g，並寫 Litesse Ultra 可增加 GLP-1、幫助控制食慾。這是供應商頁的句子。",
+              "Food Ingredients First 2026-01-28：IFF 說用 Danisco Litesse 聚糊精做減糖與營養組成。稿上沒有寫每日克數。",
+              "2016 年 Appetite：32 名女性，早餐或午前給 12.5 g 聚糊精（材料寫 Litesse Ultra）。摘要寫早餐後 GLP-1 上升 39.9%，胰島素下降 15.7%；午前組飢餓感下降 31.4%。後續能量攝取沒有差異。"
+            ],
+            "dosageNote": "1–12.5 g 是供應商建議。12.5 g 與 15 g 是文獻劑量。15 公克是添加物標示門檻，不是禁用上限。不能把 GLP-1 的急性試驗寫成減重核准。",
+            "suggestedDosage": "IFF 健康科學頁寫每日 1–12.5 g。2016 年試驗用 12.5 g。2015 年 Nutrition Journal 試驗用 15 g。添加物規定一次食用量超過 15 公克要標腹瀉警語。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "litesse",
+          "images": [
+            {
+              "caption": "IFF 食品配料 Litesse 頁的圖片。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.iff.com/wp-content/uploads/2026/04/Litesse.jpg"
+            }
+          ],
+          "literature": {
+            "note": "IFF 頁另引 Ibarra 2015 Nutrition Journal，18 名肥胖成人、15 g。這次沒有再把那篇全文對一遍。",
+            "refs": [
+              {
+                "note": "Appetite，2016。PMID 27916475。急性交叉試驗，12.5 g Litesse Ultra。後續能量攝取沒有差異，GLP-1 與飢餓感的數字見摘要。",
+                "title": "Effects of polydextrose with breakfast or with a midmorning preload on food intake and other appetite-related parameters",
+                "url": "https://doi.org/10.1016/j.appet.2016.12.002"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "polydextrose",
+            "commonZh": "聚糊精",
+            "scientific": "不適用植物學名。添加物規格寫由約 89% D-葡萄糖、10% 山梨醇及 1% 檸檬酸經熔融縮合而成。不是已收錄的抗性糊精 NUTRIOSE，也不是難消化性麥芽糊精。",
+            "trade": "Litesse（IFF 的商品名。頁上亦寫 LITESSE、Danisco Litesse。代謝健康規格寫 Litesse Ultra。欣宏頁寫聚糊精(利體素) Litesse Powder）"
+          },
+          "patent": {
+            "note": "這次用 Litesse、polydextrose、IFF、Danisco 對過的公開頁沒有打開到一件可核對、且請求項寫 Litesse 的現行專利。查不到不寫成沒有。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-20",
+              "channel": "industry_report",
+              "publisher": "Food Ingredients First",
+              "title": "Confectionery market trends: AI and plant-based innovation redefine guilt-free treats",
+              "url": "https://www.foodingredientsfirst.com/news/confectionery-market-2026-indulgence.html",
+              "whatItContributes": "2026-01-28。IFF 把 Danisco Litesse 聚糊精寫成減糖與改善營養組成的纖維。沒有寫台灣公司。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "supplier_site",
+              "publisher": "IFF",
+              "title": "Litesse Polydextrose Fiber",
+              "url": "https://www.iff.com/health-sciences/our-products/litesse/",
+              "whatItContributes": "商品名、最低 90% 聚糊精、每日 1–12.5 g，以及 Litesse Ultra 的 GLP-1 句子。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "other",
+              "publisher": "欣宏生化科技股份有限公司",
+              "title": "聚糊精(利體素) Polydextrose Litesse Powder",
+              "url": "https://www.seicheng.com.tw/product/20587/detail-34636fe1-8424-4ab8-8526-51c3b6133afb",
+              "whatItContributes": "台灣公司產品頁列出這支粉。沒有寫代理或經銷。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "paper",
+              "publisher": "Appetite",
+              "title": "Appetite 2016，polydextrose 與 GLP-1",
+              "url": "https://doi.org/10.1016/j.appet.2016.12.002",
+              "whatItContributes": "12.5 g、GLP-1 上升 39.9%，以及後續能量攝取沒有差異。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "欣宏產品頁與 Danisco 品牌頁都列出 Litesse Powder，並寫採購請聯繫。這兩頁沒有寫代理、經銷或獨家，所以名稱先填欣宏，關係維持未確認。呈定經銷品牌頁列出美國 IFF，但這次打開的纖維型錄只有 Fenulife 葫蘆巴，沒有 Litesse。搜尋摘要出現呈定的 70% 聚糊精登錄、品名含 LITESSE TWO，該登錄頁這次打不開，不能當佐證。仕琦賣的是 Nutriose，不是 Litesse。查核日 2026-12-20。",
+            "supplierCountry": "美國。IFF 健康科學頁沒有在這次打開的段落再寫工廠城市。2016 年論文寫材料來自 DuPont Terre Haute。",
+            "supplierName": "IFF（頁上亦寫 Danisco Litesse。2016 年論文的材料寫 DuPont、Terre Haute）",
+            "taiwanPartyName": "欣宏生化科技股份有限公司（產品頁列出聚糊精(利體素) Polydextrose Litesse Powder。地址寫彰化縣員林市員水路一段255號）"
+          },
+          "tfda": {
+            "evidenceNotes": "聚糊精在添加物有兩筆，id 145 品質改良用與 id 694 粘稠劑，外文都是 Polydextrose。使用範圍寫各類食品視實際需要適量使用；一次食用量超過 15 公克要標「過量食用對敏感者易引起腹瀉」。原料分頁沒有聚糊精、Polydextrose 或 Litesse。列名的是添加物聚糊精，不是 Litesse 這個商品名。",
+            "lookupDate": "2026-12-20",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-20 對添加物詳細頁 id 145 的直接連線被關閉。限制依查詢助手詳細頁與食藥署開放資料 InfoId 61，網址 https://consumer.fda.gov.tw/Law/FoodAdditivesListDetail.aspx?nodeID=521&id=145 。資料時間 2026-12-20 06:23。列名的是聚糊精，不是 Litesse。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "聚糊精",
+                "matchedName": "",
+                "note": "Polydextrose、Litesse、利體素在原料也是 0 筆。原料沒有這一筆，不是未確認安全性。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "聚糊精",
+                "matchedName": "聚糊精；聚糊精",
+                "note": "兩筆品名相同，類別不同。Litesse 在添加物索引是 0 筆。",
+                "restrictionNote": "id 145 與 id 694。本品可於各類食品中視實際需要適量使用。一次食用量中本品含量超過 15 公克之食品，應顯著標示「過量食用對敏感者易引起腹瀉」。",
+                "resultCount": 2,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Polydextrose",
+                "matchedName": "聚糊精；聚糊精",
+                "note": "規格檔名分別是 07067 與 12024。",
+                "restrictionNote": "同一兩筆，超過 15 公克要標腹瀉警語。",
+                "resultCount": 2,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "聚糊精",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-20 06:23 的更新歷程沒有聚糊精、Polydextrose 或 Litesse。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-20 06:10。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_additive"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 CPHI Online 的 Linnea Red Clover 展商頁進入，再對到 Linnea 產品頁、2017 年統合分析、US6500965B2 與來裕化妝品頁。大豆異黃酮不是這支。",
+            "scoutDate": "2026-12-20"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Linnea 產品頁：寫地上部標準化萃取，四種異黃酮是 formononetin、biochanin A、genistein、daidzein，總苷元 36–44%，並列膳食用途為熱潮紅與更年期不適。這是供應商頁的句子。",
+              "CPHI Online 的 Linnea Red Clover 頁：同樣寫地上部乾萃取、36.0–44.0% 異黃酮苷元，並列膳食用途。沒有寫每日毫克。",
+              "2017 年 Phytomedicine 統合分析：針對 Promensil 每日 80 mg 異黃酮的隨機試驗。摘要寫熱潮紅次數加權平均差 3.63 次。作者寫納入的試驗只有短期三個月。2012 年 Pharmacare 給作者的信寫原料來自 Linnea，且與 Melbrosin 的原料相同。"
+            ],
+            "dosageNote": "80 mg 是成品 Promensil 的文獻劑量，不是 Linnea 原料頁的建議量，也不是台灣法規上限。平台全草這一筆沒有異黃酮毫克上限。",
+            "suggestedDosage": "2017 年統合分析寫的是 Promensil 每日 80 mg。Linnea 這次打開的產品頁沒有印每日毫克。來裕化妝品頁寫建議用量 2%，那是外用配方。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "linnea-red-clover",
+          "images": [
+            {
+              "caption": "Linnea 紅花苜蓿產品頁的封面圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.linnea.ch/wp-content/uploads/2023/09/cover-linnea-red-clover.png"
+            }
+          ],
+          "literature": {
+            "note": "統合分析寫 Promensil 與 Menoflavon 的原料來自 Linnea。這次沒有把五篇原始試驗逐篇重讀。",
+            "refs": [
+              {
+                "note": "Phytomedicine，2017，24:141–147。PMID 28160855。統合分析。80 mg 是成品劑量。",
+                "title": "Effects of a standardised extract of Trifolium pratense (Promensil) at a dosage of 80 mg in the treatment of menopausal hot flushes",
+                "url": "https://doi.org/10.1016/j.phymed.2016.12.003"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "red clover aerial-part isoflavone extract",
+            "commonZh": "紅花苜蓿地上部異黃酮萃取",
+            "scientific": "Trifolium pratense L.。Linnea 頁與 CPHI 資料寫地上部的異黃酮苷元乾萃取，總異黃酮苷元 36–44%。平台紅花苜蓿的部位是全草。來裕頁的 NioSkin RCL40 寫紅車軸草葉萃取，並另加厚朴酚，不是這張膳食萃取粉。",
+            "trade": "Linnea Red Clover（Linnea SA 的商品名。CPHI 頁寫 Red Clover。成品文獻常寫 Promensil，那是成品名，不是這張原料卡的另一個原廠名）"
+          },
+          "patent": {
+            "note": "製程專利不是臨床療效的證明。種子專利號這次沒有核到。",
+            "refs": [
+              {
+                "note": "標題是富含苷元異黃酮的乾萃取及其製法。受讓人 Linnea SA。請求項寫植物材料可為 Trifolium pratense，並寫先水浸再有機溶劑萃取。核准日 2002-12-31。歐洲申請 EP1174144A1 後來撤回。Linnea 頁另寫專利種子，這次沒有打開種子專利號。",
+                "title": "US6500965B2",
+                "url": "https://patents.google.com/patent/US6500965B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-20",
+              "channel": "exhibition",
+              "publisher": "CPHI Online",
+              "title": "Red Clover | Linnea SA | CPHI Online",
+              "url": "https://www.cphi-online.com/product/red-clover/",
+              "whatItContributes": "CPHI 展商目錄上的 Linnea Red Clover。寫地上部乾萃取、異黃酮苷元 36–44%，以及膳食與藥用用途。沒有寫台灣公司。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "supplier_site",
+              "publisher": "Linnea SA",
+              "title": "Linnea Red Clover",
+              "url": "https://www.linnea.ch/ingredient/red-clover/",
+              "whatItContributes": "學名、地上部、四種異黃酮固定比例、36–44%，以及專利種子這句。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "other",
+              "publisher": "來裕企業股份有限公司",
+              "title": "NioSkin RCL40",
+              "url": "http://www.lica.com.tw/home/index.php/tw/2018-08-18-14-31-35/item/nioskin-rcl40-2",
+              "whatItContributes": "台灣公司化妝品原料頁。廠牌寫 LINNEA，成分是葉萃取加油相與厚朴酚。沒有寫膳食規格或代理。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "paper",
+              "publisher": "Phytomedicine",
+              "title": "Phytomedicine 2017，Promensil 80 mg 統合分析",
+              "url": "https://doi.org/10.1016/j.phymed.2016.12.003",
+              "whatItContributes": "每日 80 mg、熱潮紅次數差 3.63，以及原料來自 Linnea 的說明。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "來裕化妝品原料頁把 NioSkin RCL40 的廠牌寫成 LINNEA、產地瑞士，成分是紅車軸草葉萃取再加厚朴酚。這是化妝品傳遞系統，不是 Linnea 膳食用 36–44% 異黃酮乾萃取。頁上沒有寫代理或獨家。赫而司普羅曼絲成品頁寫紅花苜蓿抽出物，沒有寫 Linnea。信詮與麗豐目錄有紅花苜蓿萃取，沒有寫 Linnea。發布前再以「Linnea 台灣 代理」「Linnea Red Clover 台灣」「紅花苜蓿萃取 原料 台灣」複查，沒有打開到膳食原料的台灣代理頁。查核日 2026-12-20。",
+            "supplierCountry": "瑞士",
+            "supplierName": "Linnea SA（瑞士 Riazzino。CPHI 頁寫 Via Cantonale 123）",
+            "taiwanPartyName": "來裕企業股份有限公司（化妝品原料頁列出 Linnea 的 NioSkin RCL40。地址寫台北市安和路二段7號4樓之1）"
+          },
+          "tfda": {
+            "evidenceNotes": "紅花苜蓿；紅三葉草（id 17022）在原料是可用的 1 筆，學名 Trifolium pratense L.，部位全草，備註空白。Linnea 寫地上部，落在全草裡。商品名 Linnea 與 Promensil 在原料是 0 筆。添加物沒有紅花苜蓿。列名不是更年期療效核准，也沒有異黃酮毫克上限。",
+            "lookupDate": "2026-12-20",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-20 對詳細頁 id 17022 的直接連線被關閉。限制依查詢助手詳細頁與食藥署開放資料 InfoId 4，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17022 。資料時間 2026-12-20 06:23。列名的是紅花苜蓿全草，不是 Linnea 這個商品名。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "紅花苜蓿",
+                "matchedName": "紅花苜蓿；紅三葉草",
+                "note": "Linnea、Promensil、紅三葉草異黃酮在原料索引是 0 筆。商品名不在平台上。",
+                "restrictionNote": "id 17022。可供食品使用之原料。次分類草、木本植物類(2)可供直接食用。外文 Red clover。學名 Trifolium pratense L.。部位全草。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Trifolium pratense",
+                "matchedName": "紅花苜蓿；紅三葉草",
+                "note": "紫花苜蓿是 Medicago sativa，不是這一筆。",
+                "restrictionNote": "同一筆，部位全草，沒有毫克上限。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "紅花苜蓿",
+                "matchedName": "",
+                "note": "Trifolium pratense、Linnea 在添加物也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "紅花苜蓿",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-20 06:23 的更新歷程沒有紅花苜蓿、Trifolium pratense 或 Linnea。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-20 06:10。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 2026-10-21 的 SupplySide Global 出展稿進入，再對到築野產品頁、漢馨產品頁與 JP5868330B2。Miricell 的米胚芽多胺不是這支。",
+            "scoutDate": "2026-12-20"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "築野產品頁：寫 γ-オリザノール是米糠特有、具多種生理機能的油溶性成分，用途列醫藥品原料與化粧品，規格寫醫藥品原料自主規格與醫藥部外品原料規格 2006。頁上沒有寫每日毫克。",
+              "PR Times 2026-10-21：築野寫將在 SupplySide Global 2026 第 6391 號攤位提案米糠來源原料，正文點名 γ-オリザノール。同一稿的出展品目清單沒有再列這個名字，兩處都留下。",
+              "築野 2022-05-25：寫米胚芽油 GX-N 膠囊每日 100 mg，三個月後角層水分增加。那是含穀維素的米胚芽油，不是這張純粉卡。2026 年 Journal of Dermatology 的試驗也是強化穀維素與植物固醇酯的米糠油，不能直接算成純粉劑量。"
+            ],
+            "dosageNote": "300 mg 是台灣食品原料的每日上限。米胚芽油試驗的 100 mg 是油脂膠囊，不是純粉建議量。不能把化粧品用途寫成食品功效。",
+            "suggestedDosage": "平台每日上限 300 mg。築野純粉頁沒有寫每日毫克。漢馨頁寫 300 mg 穀維素約當 1 kg 糙米，那是含量換算，不是建議劑量。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "tsuno-oryzanol",
+          "images": [
+            {
+              "caption": "築野 γ－オリザノール產品頁的粉末圖。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.tsuno.co.jp/wp-content/uploads/2017/07/img_fine_gammaoryzanol.jpg"
+            }
+          ],
+          "literature": {
+            "note": "築野 2022 年月刊油脂的 GX-N 試驗是公司自述。這次沒有打開那篇全文。純粉的人體試驗這次沒有核到。",
+            "refs": [
+              {
+                "note": "The Journal of Dermatology，2026。雙盲人體試驗，材料是強化穀維素與植物固醇酯的米糠油，不是築野純粉。作者單位沒有寫築野。",
+                "title": "Oral Intake of Rice Bran Oil Enriched With γ-Oryzanol and Phytosterol Esters Improves Skin Conditions",
+                "url": "https://doi.org/10.1111/1346-8138.70307"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "gamma-oryzanol",
+            "commonZh": "γ-穀維素",
+            "scientific": "不適用單一植物學名當作成分本身。平台這一筆的學名欄是空的，備註寫由米糠或米胚芽萃取。築野頁寫米糠特有的油溶性成分。不是已收錄的米胚芽多胺 Miricell，也不是米糠油本身。",
+            "trade": "無獨立商品名。築野食品工業產品頁的品名是 γ－オリザノール。漢馨產品頁寫 γ-穀維素，原廠寫 Tsuno。"
+          },
+          "patent": {
+            "note": "這次核到的是築野的含穀維素油脂製程專利。沒有把漢馨所稱的食品品質改良應用專利對到同一個號碼。",
+            "refs": [
+              {
+                "note": "標題是含 γ-穀維素油脂的製造方法。申請人築野食品工業。核准日 2016-02-24。這是油脂製程，不是純粉規格本身。漢馨頁寫專利有，沒有印號碼。",
+                "title": "JP5868330B2",
+                "url": "https://patents.google.com/patent/JP5868330B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-20",
+              "channel": "exhibition",
+              "publisher": "PR Times",
+              "title": "築野食品工業、SupplySide Global 2026に出展",
+              "url": "https://prtimes.jp/main/html/rd/p/000000253.000027263.html",
+              "whatItContributes": "2026-10-21。SupplySide Global 2026 攤位 6391。正文寫提案 γ-オリザノール，出展品目清單沒有再列這個名字。沒有寫台灣公司。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "supplier_site",
+              "publisher": "築野食品工業",
+              "title": "γ－オリザノール",
+              "url": "https://www.tsuno.co.jp/products/fine-chemical/fine-chemicals/gamma-oryzanol/",
+              "whatItContributes": "品名、米糠來源、油溶性粉末，以及用途寫醫藥品原料與化粧品。沒有寫每日毫克。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "other",
+              "publisher": "漢馨科技有限公司",
+              "title": "γ-穀維素",
+              "url": "https://www.hansient.com.tw/product/oryzanol-%e7%a9%80%e7%b6%ad%e7%b4%a0/",
+              "whatItContributes": "台灣公司產品頁。原廠寫 Tsuno，分類寫漢馨獨家代理品牌。沒有寫每日毫克。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "paper",
+              "publisher": "The Journal of Dermatology",
+              "title": "Journal of Dermatology 2026，米糠油與皮膚",
+              "url": "https://doi.org/10.1111/1346-8138.70307",
+              "whatItContributes": "口服強化米糠油的人體試驗。材料不是純粉，所以不把結果寫成築野純粉的劑量。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "漢馨產品頁寫原廠 Tsuno、產地日本、專利有，分類欄寫漢馨獨家代理品牌。供應商頁 Tsuno 底下只列出這一筆 γ-穀維素。獨家是漢馨自述。這次打開的築野產品頁沒有台灣經銷名單，不能升格成原廠證實的獨家。築野產品頁把用途寫成醫藥品原料、化粧品，沒有寫食品。優杏頁只重貼平台名稱，沒有寫築野。盛美頁的搜尋摘要寫 ORYZA OIL & FAT CHEMICAL，該頁這次打不開，不能當佐證。查核日 2026-12-20。",
+            "supplierCountry": "日本。築野總部位於和歌山縣伊都郡。",
+            "supplierName": "築野食品工業株式会社（Tsuno Food Industrial。漢馨頁寫原廠 Tsuno、產地日本）",
+            "taiwanPartyName": "漢馨科技有限公司（產品頁把 γ-穀維素列在漢馨獨家代理品牌，原廠寫 Tsuno。地址寫新北市中和區板南路665號13樓）"
+          },
+          "tfda": {
+            "evidenceNotes": "γ-穀維素（id 17377）在原料是可用的 1 筆，外文 γ-oryzanol，學名欄空白。須由米糠或米胚芽萃取，每日食用限量 300 毫克。商品名沒有另列。添加物沒有穀維素。築野頁寫的醫藥與化粧品用途，不能直接當成這張食品原料卡的規格證明。",
+            "lookupDate": "2026-12-20",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-20 對詳細頁 id 17377 的直接連線被關閉。限制依查詢助手詳細頁與食藥署開放資料 InfoId 4，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17377 。資料時間 2026-12-20 06:23。列名的是 γ-穀維素，每日 300 毫克。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "γ-穀維素",
+                "matchedName": "γ-穀維素",
+                "note": "築野、Tsuno、オリザノール在原料索引是 0 筆。原廠名不在平台上。",
+                "restrictionNote": "id 17377。可供食品使用之原料。次分類草、木本植物類來源製取之原料。外文 γ-oryzanol。應符合衛授食字第 1131301534 號公告。由米糠或米胚芽萃取。每日食用限量 300 毫克。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "oryzanol",
+                "matchedName": "γ-穀維素",
+                "note": "米糠與米糠油是另外兩筆，不是這支萃取物。",
+                "restrictionNote": "同一筆，每日 300 毫克。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "穀維素",
+                "matchedName": "",
+                "note": "oryzanol、γ-穀維素在添加物也是 0 筆。日本專利文本提到該國把穀維素當抗氧化添加物，那不是台灣添加物表。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "γ-穀維素",
+                "matchedName": "",
+                "note": "2026-11-01 06:50 至 2026-12-20 06:23 的更新歷程沒有穀維素或 oryzanol。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-20 06:10。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-20 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-19",
       "example": false,
       "notes": "正式五筆。主管道：Oxyjun、Regenasure 為新聞；Neumentix、Cinnulin PF 為展覽；Super CitriMax 為產業報導。未收：石榴全果含果皮（Pomella）、假馬齒莧、鋸棕櫚、印度小檗、水飛薊、嗜黏蛋白阿克曼菌、心葉青牛膽、葡萄糖胺硫酸鹽。三果木試驗 400 毫克高過每日 300 毫克。藤黃果體重劑量的羥基檸檬酸高過每日 1500 毫克。肉桂樹皮不得單一原料使用。Koyosamine 不是 Regenasure。",
@@ -57090,6 +57858,158 @@
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 2024-11-11 的 SupplySide West 報導進入，再對到 Novonesis 產品頁、仕琦產品頁、2019 年統合分析與 US4839281A。漢馨的 Lesaffre LRGG 不是這張卡。",
+        "scoutDate": "2026-12-20"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Novonesis 產品頁：寫 LGG 是文獻最多的益生菌株，超過 2,500 篇科學出版、其中超過 300 篇臨床，並寫耐酸、耐膽鹽，可用於嬰兒配方、膳食補充品與發酵乳。這是供應商頁的句子。",
+          "Nutrition Insight 2024-11-11：SupplySide West 2024 的 Novonesis 攤位把 LGG 列為女性健康與整體組合的重點菌株。影片說明沒有寫 CFU。",
+          "2019 年 Alimentary Pharmacology & Therapeutics 統合分析：18 項隨機試驗、4,208 名兒童急性腸胃炎。摘要寫腹瀉期間縮短 0.85 日，並寫每日劑量高於或低於 10^10 CFU 都有效，但後者接近臨界。作者寫證據要看成品質不一。"
+        ],
+        "dosageNote": "10^10 CFU 是文獻統合分析的劑量分界，不是這次讀到的供應商建議量，也不是台灣法規上限。平台乳酸菌這一筆沒有 CFU 上限。",
+        "suggestedDosage": "2019 年統合分析把每日 10^10 CFU 當作較有效的分界。Novonesis 這次打開的產品頁沒有印每日 CFU。仕琦頁也沒有印每日 CFU。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "lgg",
+      "images": [
+        {
+          "caption": "仕琦 LGG 產品頁的圖片。Novonesis 英文頁這次沒有對到一張可單獨引用的菌株照片。",
+          "localPath": "",
+          "source": "other",
+          "url": "https://www.skyrich.com.tw/data/goods/1648104046DHPUR_0.jpg"
+        }
+      ],
+      "literature": {
+        "note": "Novonesis 頁的 2,500 篇與仕琦頁的 270 篇臨床是兩種算法，都留下。這次只核到上面這一篇統合分析摘要。",
+        "refs": [
+          {
+            "note": "Alimentary Pharmacology & Therapeutics，2019，49(11):1376–1384。PMID 31025399。兒童急性腸胃炎的統合分析。",
+            "title": "Systematic review with meta-analysis: Lactobacillus rhamnosus GG for treating acute gastroenteritis in children – a 2019 update",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31025399/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Lacticaseibacillus rhamnosus LGG",
+        "commonZh": "鼠李糖乳桿菌 LGG",
+        "scientific": "Lacticaseibacillus rhamnosus LGG。Novonesis 現行頁寫菌株編號 DSM 33156，並寫 1985 年從健康人分離。US4839281 與 2019 年 GRAS 通知寫 ATCC 53103。兩處編號都留下。平台乳酸菌這一列的學名仍寫 Lactobacillus rhamnosus。不是已收錄的鼠李糖乳桿菌 GR-1，也不是熱處理的 271。",
+        "trade": "LGG（Chr. Hansen／Novonesis 的菌株商品名。仕琦頁寫鼠李糖乳桿菌 LGG。漢馨另有一筆 LRGG，原廠寫 Lesaffre，不是這張卡）"
+      },
+      "patent": {
+        "note": "Novonesis 頁寫 LGG 是 Chr. Hansen 的商標。商標與這件菌株專利分開記。",
+        "refs": [
+          {
+            "note": "標題是 Lactobacillus strains and methods of selection。發明人 Sherwood Gorbach、Barry Goldin。請求項寫 ATCC 53103。核准日 1989-06-13。早期文本把菌寫成 L. acidophilus。這是菌株專利，不是現行商標權的證明。",
+            "title": "US4839281A",
+            "url": "https://patents.google.com/patent/US4839281A/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-20",
+          "channel": "exhibition",
+          "publisher": "Nutrition Insight",
+          "title": "SupplySide West 2024: Novonesis spotlights women’s health and mental health probiotics",
+          "url": "https://www.nutritioninsight.com/video/supplyside-west-2024-novonesis-spotlights-womens-health-and-mental-health-probiotics.html",
+          "whatItContributes": "2024-11-11。SupplySide West 2024 攤位把 LGG 列為 Novonesis 的重點菌株。沒有寫 CFU，也沒有寫台灣公司。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "supplier_site",
+          "publisher": "Novonesis",
+          "title": "L. rhamnosus, LGG",
+          "url": "https://www.novonesis.com/en/biosolutions/human-health/l-rhamnosus-lgg",
+          "whatItContributes": "商品名、DSM 33156、1985 年分離、1990 年上市，以及文獻篇數。頁上沒有印每日 CFU。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "other",
+          "publisher": "仕琦股份有限公司",
+          "title": "鼠李糖乳桿菌 LGG",
+          "url": "https://www.skyrich.com.tw/product.php?act=view&no=34",
+          "whatItContributes": "台灣公司產品頁。原廠寫 Novonesis，並寫超過 270 篇臨床。發現年寫 1983，與原廠頁的 1985 不一致，都留下。沒有寫獨家二字。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "paper",
+          "publisher": "Alimentary Pharmacology & Therapeutics",
+          "title": "PubMed 31025399，LGG 兒童腸胃炎統合分析",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31025399/",
+          "whatItContributes": "18 項試驗、腹瀉期間與 10^10 CFU 分界的摘要。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "仕琦產品頁列出鼠李糖乳桿菌 LGG，原廠寫 Novonesis（legacy Chr. Hansen），並寫超過 270 篇臨床。這一頁沒有寫獨家。仕琦 2025-11-04 新聞寫自己是「Novonesis (legacy Chr. Hansen) 台灣總代理商」；首頁另寫獨家代理歐美、日本原料。這些是仕琦自述。這次打開的 Novonesis LGG 頁沒有台灣經銷名單，不能升格成原廠證實的獨家。漢馨 LRGG 頁原廠寫 Lesaffre、法國，並寫 Lactobacillus rhamnosus GG，與 Novonesis 的 LGG 不是同一張原廠頁。查核日 2026-12-20。",
+        "supplierCountry": "丹麥。仕琦頁寫丹麥生物科技公司 Novonesis。",
+        "supplierName": "Novonesis（頁上寫 LGG 商標屬 Chr. Hansen A/S，現為 Novonesis Group。2019 年 GRAS 通知寫 2016 年 Chr. Hansen 從 Valio 取得 LGG）",
+        "taiwanPartyName": "仕琦股份有限公司（Sky Rich。地址寫台北市新生南路一段116號6樓）"
+      },
+      "tfda": {
+        "evidenceNotes": "乳酸菌在原料有兩筆學名含 Lactobacillus rhamnosus，id 17507 與 id 17520，都是可供食品使用，備註寫可供為食品原料或食品加工使用。商品名 LGG 在原料是 0 筆。添加物沒有乳酸菌或 LGG。列名的是菌種，不是 LGG 這個商標，也沒有 CFU 上限。",
+        "lookupDate": "2026-12-20",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-20 對詳細頁 id 17507 與 id 17520 的直接連線被關閉。限制依查詢助手詳細頁與食藥署開放資料 InfoId 4，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17507 。資料時間 2026-12-20 06:23。列名的是鼠李糖乳桿菌菌體，不是 LGG 這個商品名。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Lactobacillus rhamnosus",
+            "matchedName": "乳酸菌；乳酸菌",
+            "note": "LGG、Lacticaseibacillus rhamnosus LGG 在原料索引是 0 筆。商品名不在平台上。",
+            "restrictionNote": "id 17507 學名 Lactobacillus rhamnosus, Lactobacillus casei subsp. Rhamnosus, Lacticaseibacillus rhamnosus。id 17520 學名 Lactobacillus rhamnosus。部位都是菌體。備註都是可供為食品原料或食品加工使用。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "乳酸菌",
+            "matchedName": "乳酸菌",
+            "note": "查詢助手預設先顯示 50 筆。這次沒有把 56 筆逐筆點完，只核對學名含 rhamnosus 的兩筆。",
+            "restrictionNote": "多筆都叫乳酸菌，要看學名。鼠李糖乳桿菌是其中兩筆。",
+            "resultCount": 56,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "乳酸菌",
+            "matchedName": "",
+            "note": "LGG、Lactobacillus rhamnosus 在添加物也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Lactobacillus rhamnosus",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-20 06:23 的更新歷程沒有鼠李糖乳桿菌或 LGG。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-20 06:10。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "industry_report",
         "notes": "從藻類 omega-3 市場稿點名的 life'sDHA B54-0100 進入，再對 dsm-firmenich 新聞稿與產品頁、仁友興業目錄。PubMed 沒有掛這個商品名的論文，專利號也沒有對到。與 11 月 9 日磷蝦油不是同一筆原料。",
         "scoutDate": "2026-11-10"
@@ -57380,6 +58300,158 @@
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 CPHI Online 的 Linnea Red Clover 展商頁進入，再對到 Linnea 產品頁、2017 年統合分析、US6500965B2 與來裕化妝品頁。大豆異黃酮不是這支。",
+        "scoutDate": "2026-12-20"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Linnea 產品頁：寫地上部標準化萃取，四種異黃酮是 formononetin、biochanin A、genistein、daidzein，總苷元 36–44%，並列膳食用途為熱潮紅與更年期不適。這是供應商頁的句子。",
+          "CPHI Online 的 Linnea Red Clover 頁：同樣寫地上部乾萃取、36.0–44.0% 異黃酮苷元，並列膳食用途。沒有寫每日毫克。",
+          "2017 年 Phytomedicine 統合分析：針對 Promensil 每日 80 mg 異黃酮的隨機試驗。摘要寫熱潮紅次數加權平均差 3.63 次。作者寫納入的試驗只有短期三個月。2012 年 Pharmacare 給作者的信寫原料來自 Linnea，且與 Melbrosin 的原料相同。"
+        ],
+        "dosageNote": "80 mg 是成品 Promensil 的文獻劑量，不是 Linnea 原料頁的建議量，也不是台灣法規上限。平台全草這一筆沒有異黃酮毫克上限。",
+        "suggestedDosage": "2017 年統合分析寫的是 Promensil 每日 80 mg。Linnea 這次打開的產品頁沒有印每日毫克。來裕化妝品頁寫建議用量 2%，那是外用配方。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "linnea-red-clover",
+      "images": [
+        {
+          "caption": "Linnea 紅花苜蓿產品頁的封面圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.linnea.ch/wp-content/uploads/2023/09/cover-linnea-red-clover.png"
+        }
+      ],
+      "literature": {
+        "note": "統合分析寫 Promensil 與 Menoflavon 的原料來自 Linnea。這次沒有把五篇原始試驗逐篇重讀。",
+        "refs": [
+          {
+            "note": "Phytomedicine，2017，24:141–147。PMID 28160855。統合分析。80 mg 是成品劑量。",
+            "title": "Effects of a standardised extract of Trifolium pratense (Promensil) at a dosage of 80 mg in the treatment of menopausal hot flushes",
+            "url": "https://doi.org/10.1016/j.phymed.2016.12.003"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "red clover aerial-part isoflavone extract",
+        "commonZh": "紅花苜蓿地上部異黃酮萃取",
+        "scientific": "Trifolium pratense L.。Linnea 頁與 CPHI 資料寫地上部的異黃酮苷元乾萃取，總異黃酮苷元 36–44%。平台紅花苜蓿的部位是全草。來裕頁的 NioSkin RCL40 寫紅車軸草葉萃取，並另加厚朴酚，不是這張膳食萃取粉。",
+        "trade": "Linnea Red Clover（Linnea SA 的商品名。CPHI 頁寫 Red Clover。成品文獻常寫 Promensil，那是成品名，不是這張原料卡的另一個原廠名）"
+      },
+      "patent": {
+        "note": "製程專利不是臨床療效的證明。種子專利號這次沒有核到。",
+        "refs": [
+          {
+            "note": "標題是富含苷元異黃酮的乾萃取及其製法。受讓人 Linnea SA。請求項寫植物材料可為 Trifolium pratense，並寫先水浸再有機溶劑萃取。核准日 2002-12-31。歐洲申請 EP1174144A1 後來撤回。Linnea 頁另寫專利種子，這次沒有打開種子專利號。",
+            "title": "US6500965B2",
+            "url": "https://patents.google.com/patent/US6500965B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-20",
+          "channel": "exhibition",
+          "publisher": "CPHI Online",
+          "title": "Red Clover | Linnea SA | CPHI Online",
+          "url": "https://www.cphi-online.com/product/red-clover/",
+          "whatItContributes": "CPHI 展商目錄上的 Linnea Red Clover。寫地上部乾萃取、異黃酮苷元 36–44%，以及膳食與藥用用途。沒有寫台灣公司。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "supplier_site",
+          "publisher": "Linnea SA",
+          "title": "Linnea Red Clover",
+          "url": "https://www.linnea.ch/ingredient/red-clover/",
+          "whatItContributes": "學名、地上部、四種異黃酮固定比例、36–44%，以及專利種子這句。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "other",
+          "publisher": "來裕企業股份有限公司",
+          "title": "NioSkin RCL40",
+          "url": "http://www.lica.com.tw/home/index.php/tw/2018-08-18-14-31-35/item/nioskin-rcl40-2",
+          "whatItContributes": "台灣公司化妝品原料頁。廠牌寫 LINNEA，成分是葉萃取加油相與厚朴酚。沒有寫膳食規格或代理。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "paper",
+          "publisher": "Phytomedicine",
+          "title": "Phytomedicine 2017，Promensil 80 mg 統合分析",
+          "url": "https://doi.org/10.1016/j.phymed.2016.12.003",
+          "whatItContributes": "每日 80 mg、熱潮紅次數差 3.63，以及原料來自 Linnea 的說明。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "來裕化妝品原料頁把 NioSkin RCL40 的廠牌寫成 LINNEA、產地瑞士，成分是紅車軸草葉萃取再加厚朴酚。這是化妝品傳遞系統，不是 Linnea 膳食用 36–44% 異黃酮乾萃取。頁上沒有寫代理或獨家。赫而司普羅曼絲成品頁寫紅花苜蓿抽出物，沒有寫 Linnea。信詮與麗豐目錄有紅花苜蓿萃取，沒有寫 Linnea。發布前再以「Linnea 台灣 代理」「Linnea Red Clover 台灣」「紅花苜蓿萃取 原料 台灣」複查，沒有打開到膳食原料的台灣代理頁。查核日 2026-12-20。",
+        "supplierCountry": "瑞士",
+        "supplierName": "Linnea SA（瑞士 Riazzino。CPHI 頁寫 Via Cantonale 123）",
+        "taiwanPartyName": "來裕企業股份有限公司（化妝品原料頁列出 Linnea 的 NioSkin RCL40。地址寫台北市安和路二段7號4樓之1）"
+      },
+      "tfda": {
+        "evidenceNotes": "紅花苜蓿；紅三葉草（id 17022）在原料是可用的 1 筆，學名 Trifolium pratense L.，部位全草，備註空白。Linnea 寫地上部，落在全草裡。商品名 Linnea 與 Promensil 在原料是 0 筆。添加物沒有紅花苜蓿。列名不是更年期療效核准，也沒有異黃酮毫克上限。",
+        "lookupDate": "2026-12-20",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-20 對詳細頁 id 17022 的直接連線被關閉。限制依查詢助手詳細頁與食藥署開放資料 InfoId 4，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17022 。資料時間 2026-12-20 06:23。列名的是紅花苜蓿全草，不是 Linnea 這個商品名。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "紅花苜蓿",
+            "matchedName": "紅花苜蓿；紅三葉草",
+            "note": "Linnea、Promensil、紅三葉草異黃酮在原料索引是 0 筆。商品名不在平台上。",
+            "restrictionNote": "id 17022。可供食品使用之原料。次分類草、木本植物類(2)可供直接食用。外文 Red clover。學名 Trifolium pratense L.。部位全草。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Trifolium pratense",
+            "matchedName": "紅花苜蓿；紅三葉草",
+            "note": "紫花苜蓿是 Medicago sativa，不是這一筆。",
+            "restrictionNote": "同一筆，部位全草，沒有毫克上限。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "紅花苜蓿",
+            "matchedName": "",
+            "note": "Trifolium pratense、Linnea 在添加物也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "紅花苜蓿",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-20 06:23 的更新歷程沒有紅花苜蓿、Trifolium pratense 或 Linnea。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-20 06:10。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "industry_report",
         "notes": "從 Nutrition Insight 2026-11-12 劑型產業訪談的 Lipofer 段落進入，再對路博潤產品頁與漢馨的品牌頁、產品頁。台灣關聯用 Lipofer、焦磷酸鐵、Lubrizol、路博潤搭配台灣、代理、經銷，打開漢馨三個頁面。",
         "scoutDate": "2026-11-13"
@@ -57525,6 +58597,152 @@
             "keyword": "焦磷酸鐵",
             "matchedName": "",
             "note": "助手更新歷程（11/01–11/12）沒有這筆異動。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_additive"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 2026-01-28 的 Food Ingredients First 產業稿進入，再對到 IFF 產品頁、2016 年 Appetite 與欣宏產品頁。NUTRIOSE 不是這支。",
+        "scoutDate": "2026-12-20"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "IFF 健康科學頁：寫 Litesse 是益生元纖維，每克 1 kcal，建議每日 1–12.5 g，並寫 Litesse Ultra 可增加 GLP-1、幫助控制食慾。這是供應商頁的句子。",
+          "Food Ingredients First 2026-01-28：IFF 說用 Danisco Litesse 聚糊精做減糖與營養組成。稿上沒有寫每日克數。",
+          "2016 年 Appetite：32 名女性，早餐或午前給 12.5 g 聚糊精（材料寫 Litesse Ultra）。摘要寫早餐後 GLP-1 上升 39.9%，胰島素下降 15.7%；午前組飢餓感下降 31.4%。後續能量攝取沒有差異。"
+        ],
+        "dosageNote": "1–12.5 g 是供應商建議。12.5 g 與 15 g 是文獻劑量。15 公克是添加物標示門檻，不是禁用上限。不能把 GLP-1 的急性試驗寫成減重核准。",
+        "suggestedDosage": "IFF 健康科學頁寫每日 1–12.5 g。2016 年試驗用 12.5 g。2015 年 Nutrition Journal 試驗用 15 g。添加物規定一次食用量超過 15 公克要標腹瀉警語。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "litesse",
+      "images": [
+        {
+          "caption": "IFF 食品配料 Litesse 頁的圖片。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.iff.com/wp-content/uploads/2026/04/Litesse.jpg"
+        }
+      ],
+      "literature": {
+        "note": "IFF 頁另引 Ibarra 2015 Nutrition Journal，18 名肥胖成人、15 g。這次沒有再把那篇全文對一遍。",
+        "refs": [
+          {
+            "note": "Appetite，2016。PMID 27916475。急性交叉試驗，12.5 g Litesse Ultra。後續能量攝取沒有差異，GLP-1 與飢餓感的數字見摘要。",
+            "title": "Effects of polydextrose with breakfast or with a midmorning preload on food intake and other appetite-related parameters",
+            "url": "https://doi.org/10.1016/j.appet.2016.12.002"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "polydextrose",
+        "commonZh": "聚糊精",
+        "scientific": "不適用植物學名。添加物規格寫由約 89% D-葡萄糖、10% 山梨醇及 1% 檸檬酸經熔融縮合而成。不是已收錄的抗性糊精 NUTRIOSE，也不是難消化性麥芽糊精。",
+        "trade": "Litesse（IFF 的商品名。頁上亦寫 LITESSE、Danisco Litesse。代謝健康規格寫 Litesse Ultra。欣宏頁寫聚糊精(利體素) Litesse Powder）"
+      },
+      "patent": {
+        "note": "這次用 Litesse、polydextrose、IFF、Danisco 對過的公開頁沒有打開到一件可核對、且請求項寫 Litesse 的現行專利。查不到不寫成沒有。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-20",
+          "channel": "industry_report",
+          "publisher": "Food Ingredients First",
+          "title": "Confectionery market trends: AI and plant-based innovation redefine guilt-free treats",
+          "url": "https://www.foodingredientsfirst.com/news/confectionery-market-2026-indulgence.html",
+          "whatItContributes": "2026-01-28。IFF 把 Danisco Litesse 聚糊精寫成減糖與改善營養組成的纖維。沒有寫台灣公司。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "supplier_site",
+          "publisher": "IFF",
+          "title": "Litesse Polydextrose Fiber",
+          "url": "https://www.iff.com/health-sciences/our-products/litesse/",
+          "whatItContributes": "商品名、最低 90% 聚糊精、每日 1–12.5 g，以及 Litesse Ultra 的 GLP-1 句子。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "other",
+          "publisher": "欣宏生化科技股份有限公司",
+          "title": "聚糊精(利體素) Polydextrose Litesse Powder",
+          "url": "https://www.seicheng.com.tw/product/20587/detail-34636fe1-8424-4ab8-8526-51c3b6133afb",
+          "whatItContributes": "台灣公司產品頁列出這支粉。沒有寫代理或經銷。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "paper",
+          "publisher": "Appetite",
+          "title": "Appetite 2016，polydextrose 與 GLP-1",
+          "url": "https://doi.org/10.1016/j.appet.2016.12.002",
+          "whatItContributes": "12.5 g、GLP-1 上升 39.9%，以及後續能量攝取沒有差異。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "欣宏產品頁與 Danisco 品牌頁都列出 Litesse Powder，並寫採購請聯繫。這兩頁沒有寫代理、經銷或獨家，所以名稱先填欣宏，關係維持未確認。呈定經銷品牌頁列出美國 IFF，但這次打開的纖維型錄只有 Fenulife 葫蘆巴，沒有 Litesse。搜尋摘要出現呈定的 70% 聚糊精登錄、品名含 LITESSE TWO，該登錄頁這次打不開，不能當佐證。仕琦賣的是 Nutriose，不是 Litesse。查核日 2026-12-20。",
+        "supplierCountry": "美國。IFF 健康科學頁沒有在這次打開的段落再寫工廠城市。2016 年論文寫材料來自 DuPont Terre Haute。",
+        "supplierName": "IFF（頁上亦寫 Danisco Litesse。2016 年論文的材料寫 DuPont、Terre Haute）",
+        "taiwanPartyName": "欣宏生化科技股份有限公司（產品頁列出聚糊精(利體素) Polydextrose Litesse Powder。地址寫彰化縣員林市員水路一段255號）"
+      },
+      "tfda": {
+        "evidenceNotes": "聚糊精在添加物有兩筆，id 145 品質改良用與 id 694 粘稠劑，外文都是 Polydextrose。使用範圍寫各類食品視實際需要適量使用；一次食用量超過 15 公克要標「過量食用對敏感者易引起腹瀉」。原料分頁沒有聚糊精、Polydextrose 或 Litesse。列名的是添加物聚糊精，不是 Litesse 這個商品名。",
+        "lookupDate": "2026-12-20",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-20 對添加物詳細頁 id 145 的直接連線被關閉。限制依查詢助手詳細頁與食藥署開放資料 InfoId 61，網址 https://consumer.fda.gov.tw/Law/FoodAdditivesListDetail.aspx?nodeID=521&id=145 。資料時間 2026-12-20 06:23。列名的是聚糊精，不是 Litesse。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "聚糊精",
+            "matchedName": "",
+            "note": "Polydextrose、Litesse、利體素在原料也是 0 筆。原料沒有這一筆，不是未確認安全性。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "聚糊精",
+            "matchedName": "聚糊精；聚糊精",
+            "note": "兩筆品名相同，類別不同。Litesse 在添加物索引是 0 筆。",
+            "restrictionNote": "id 145 與 id 694。本品可於各類食品中視實際需要適量使用。一次食用量中本品含量超過 15 公克之食品，應顯著標示「過量食用對敏感者易引起腹瀉」。",
+            "resultCount": 2,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Polydextrose",
+            "matchedName": "聚糊精；聚糊精",
+            "note": "規格檔名分別是 07067 與 12024。",
+            "restrictionNote": "同一兩筆，超過 15 公克要標腹瀉警語。",
+            "resultCount": 2,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "聚糊精",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-20 06:23 的更新歷程沒有聚糊精、Polydextrose 或 Litesse。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-20 06:10。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -71059,6 +72277,158 @@
     },
     {
       "discovery": {
+        "channel": "news",
+        "notes": "從 2025-04-07 的 Schwabe 品質研究新聞進入，再對到奧地利產品頁、瑞典藥品說明、2010 年試驗與 WO2006037629A1。台灣關聯依 2026-12-20 的多組關鍵字與原始頁查核，原料代理寫本次查無。",
+        "scoutDate": "2026-12-20"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Schwabe Austria 2026-08-10 頁：Silexan 是 Lavandula angustifolia 花經水蒸氣蒸餾的藥用薰衣草油，用於暫時性焦慮情緒，並寫收在成品 Lasea。同一頁寫 15 項研究。這是原廠頁的句子。",
+          "2010 年 International Clinical Psychopharmacology：221 名成人，每日 80 mg 或安慰劑，10 週。摘要寫 HAMA 總分下降 16.0 對 9.5 分，PSQI 下降 5.5 對 3.8 分。材料寫 Lavandula species 的口服製劑，沒有在摘要裡寫 WS 1265。",
+          "Schwabe 集團 2025-04-07：UCL 對 73 件薰衣草產品的品質研究裡，含 Silexan 的 Schwabe 產品通過崩散與指標成分檢查。新聞寫 63% 產品幾乎沒有 linalool、linalyl acetate、cineole。NutraIngredients 2026-01-06 轉述同一研究，這次打開的新聞正文沒有點名 Silexan。"
+        ],
+        "dosageNote": "80 mg 是論文與德國、瑞典藥品說明的用量。美國成品頁的每日 1 至 2 粒是成品標示。平台薰衣草這一筆沒有毫克上限。不能把德國藥品適應症直接寫成台灣食品可用的療效。",
+        "suggestedDosage": "2010 年試驗與瑞典藥品說明都寫每日 80 mg 薰衣草油一次。瑞典說明寫 12 歲以上。美國 CalmAid 成品頁寫每日 1 至 2 粒、每粒 80 mg。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "silexan",
+      "images": [
+        {
+          "caption": "Schwabe 集團 2025-04-07 品質研究新聞使用的薰衣草田圖。畫面沒有印 Silexan 膠囊。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.schwabe-group.com/sites/default/files/styles/social_media/public/2024-12/silexan_scientific_review_lavender_field.jpg.webp"
+        }
+      ],
+      "literature": {
+        "note": "Schwabe Austria 頁寫 15 項研究。這次只核到 2010 年這一篇摘要。篇數沒有逐篇點過。",
+        "refs": [
+          {
+            "note": "International Clinical Psychopharmacology，2010，25(5):277–287。PMID 20512042。雙盲人體試驗，每日 80 mg，10 週。",
+            "title": "Silexan, an orally administered Lavandula oil preparation, is effective in the treatment of subsyndromal anxiety disorder",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/20512042/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "lavender flower essential oil (oral grade)",
+        "commonZh": "薰衣草花精油（口服規格）",
+        "scientific": "Lavandula angustifolia Miller 的花。Schwabe Austria 頁寫水蒸氣蒸餾花序所得的藥用薰衣草油。平台薰衣草這一筆同時列 Lavandula stoechas，部位花、莖、葉。不是穗薰衣草 Lavandula latifolia，也不是西班牙鼠尾草 Salvia lavandulifolia。",
+        "trade": "Silexan（Dr. Willmar Schwabe 的商品名。專利與德國藥品頁亦寫 WS 1265。德國成品名 Lasea。美國膳食補充品名 CalmAid、Lavela WS 1265）"
+      },
+      "patent": {
+        "note": "這次打開的是 WO2006037629A1 與 EP1796702 的公開頁。沒有再核台灣是否有對應案。",
+        "refs": [
+          {
+            "note": "標題是薰衣草油用於神經衰弱、身體化症與壓力相關疾病。申請人 Dr. Willmar Schwabe。實施例寫每日 80 mg、符合歐洲藥典的薰衣草油 WS 1265。歐洲核准文本是 EP1796702B1。這是用途專利，不是療效證明。",
+            "title": "WO2006037629A1",
+            "url": "https://patents.google.com/patent/WO2006037629A1/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-20",
+          "channel": "news",
+          "publisher": "Schwabe Group",
+          "title": "Silexan tested in study on Pharmaceutical Quality of Herbal Medicinal Products",
+          "url": "https://www.schwabe-group.com/en/silexanr-tested-study-pharmaceutical-quality-herbal",
+          "whatItContributes": "2025-04-07。Schwabe 寫含 Silexan 的產品在 73 件薰衣草產品的品質研究裡通過檢查。沒有寫台灣公司。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "supplier_site",
+          "publisher": "Schwabe Austria",
+          "title": "Silexan – natürlicher Wirkstoff gegen Angst",
+          "url": "https://www.schwabe.at/silexan/",
+          "whatItContributes": "花的水蒸氣蒸餾、成品名 Lasea、80 mg 軟膠囊，以及 linalool 與 linalyl acetate 是主要成分這句。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "other",
+          "publisher": "Swedish Medical Products Agency",
+          "title": "Lasea 瑞典藥品說明",
+          "url": "https://docetp.mpa.se/LMF/Lasea,%20soft%20capsule%20OTC%20ENG%20SmPC_09001bee81813496.pdf",
+          "whatItContributes": "每粒 80 mg Lavandula angustifolia Miller 精油，12 歲以上每日一粒。登記人寫 Dr. Willmar Schwabe。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "paper",
+          "publisher": "International Clinical Psychopharmacology",
+          "title": "PubMed 20512042，Silexan 焦慮試驗",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20512042/",
+          "whatItContributes": "221 人、每日 80 mg、10 週的人體試驗摘要。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-20 以 Silexan、WS 1265、WS1265、Lasea、CalmAid、Lavela、薰衣草油、lavender oil、Schwabe、舒培、威瑪舒培，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商、distributor 檢索，並打開 Schwabe 德國與奧地利頁、臺灣威瑪舒培首頁與站內搜尋。威瑪舒培首頁沒有 Silexan、Lasea 或薰衣草，站內搜尋 Silexan 與 Lasea 都是無搜尋結果。智慧財產法院 109 年度民公抗字第 1 號寫 Schwabe 起訴主張臺灣威瑪舒培未經授權銷售循利寧等品，那是商標爭議，不是 Silexan 代理。欣新健康 2024-02-05 公告的是 Tebokan 獨家代理，不是這支。德國之春 Primavera 台灣頁賣的是外用薰衣草精油，不是 Silexan。發布前再以「Silexan 台灣 代理」「WS 1265 台灣」「薰衣草油 原料 台灣」複查，仍沒有打開到把這支原料寫成台灣代理或經銷的頁。iHerb 台灣站這次回應 403，跨境成品頁沒有打開。查核日 2026-12-20。",
+        "supplierCountry": "德國",
+        "supplierName": "Dr. Willmar Schwabe GmbH & Co. KG（德國 Karlsruhe。奧地利頁寫 Silexan 裝在成品 Lasea）",
+        "taiwanPartyName": "本次查無"
+      },
+      "tfda": {
+        "evidenceNotes": "薰衣草（id 16735）在原料是可用的 1 筆，學名 Lavandula angustifolia Miller 與 Lavandula stoechas，部位花、莖、葉，備註空白。Silexan 是花的蒸餾油，落在花這一側。商品名 Silexan 在原料是 0 筆。添加物沒有薰衣草或薰衣草油。列名不是德國藥品許可，也不是每日 80 毫克的法規上限。",
+        "lookupDate": "2026-12-20",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-20 對詳細頁 id 16735 的直接連線被關閉。限制依查詢助手詳細頁與食藥署開放資料 InfoId 4，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=16735 。資料時間 2026-12-20 06:23。列名的是薰衣草花、莖、葉，不是 Silexan 這個商品名。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "薰衣草",
+            "matchedName": "薰衣草",
+            "note": "Silexan、WS 1265 在原料索引是 0 筆。商品名不在平台上。",
+            "restrictionNote": "id 16735。可供食品使用之原料。次分類草、木本植物類(1)供茶包、膳食調理包或萃取後作為原料。外文 Lavender。學名 Lavandula angustifolia Miller, Lavandula stoechas。部位花、莖、葉。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Lavandula",
+            "matchedName": "薰衣草；西班牙鼠尾草",
+            "note": "另一筆是西班牙鼠尾草，學名 Salvia lavandulifolia，大分類是未確認安全性尚不得使用。這支不是鼠尾草。",
+            "restrictionNote": "薰衣草這一筆沒有毫克上限。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "薰衣草",
+            "matchedName": "",
+            "note": "薰衣草油、lavender oil、Silexan 在添加物也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "薰衣草",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-20 06:23 的更新歷程沒有薰衣草、Lavandula 或 Silexan。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-20 06:10。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "exhibition",
         "notes": "從 NutraIngredients 2026-10-14 的 SupplySide Global 展商預告看到 Kemin 攤位的 Slendesta，再對 Kemin 產品頁、Food & Function 論文與 US7371418B2。台灣關聯打開盛美產品頁、2025 展會新聞與 slendesta.com.tw 專利頁。",
         "scoutDate": "2026-11-19"
@@ -74173,6 +75543,158 @@
             "keyword": "青花菜",
             "matchedName": "",
             "note": "助手更新歷程（2026-11-01 至 2026-11-14）沒有這筆異動。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 2026-10-21 的 SupplySide Global 出展稿進入，再對到築野產品頁、漢馨產品頁與 JP5868330B2。Miricell 的米胚芽多胺不是這支。",
+        "scoutDate": "2026-12-20"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "築野產品頁：寫 γ-オリザノール是米糠特有、具多種生理機能的油溶性成分，用途列醫藥品原料與化粧品，規格寫醫藥品原料自主規格與醫藥部外品原料規格 2006。頁上沒有寫每日毫克。",
+          "PR Times 2026-10-21：築野寫將在 SupplySide Global 2026 第 6391 號攤位提案米糠來源原料，正文點名 γ-オリザノール。同一稿的出展品目清單沒有再列這個名字，兩處都留下。",
+          "築野 2022-05-25：寫米胚芽油 GX-N 膠囊每日 100 mg，三個月後角層水分增加。那是含穀維素的米胚芽油，不是這張純粉卡。2026 年 Journal of Dermatology 的試驗也是強化穀維素與植物固醇酯的米糠油，不能直接算成純粉劑量。"
+        ],
+        "dosageNote": "300 mg 是台灣食品原料的每日上限。米胚芽油試驗的 100 mg 是油脂膠囊，不是純粉建議量。不能把化粧品用途寫成食品功效。",
+        "suggestedDosage": "平台每日上限 300 mg。築野純粉頁沒有寫每日毫克。漢馨頁寫 300 mg 穀維素約當 1 kg 糙米，那是含量換算，不是建議劑量。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "tsuno-oryzanol",
+      "images": [
+        {
+          "caption": "築野 γ－オリザノール產品頁的粉末圖。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.tsuno.co.jp/wp-content/uploads/2017/07/img_fine_gammaoryzanol.jpg"
+        }
+      ],
+      "literature": {
+        "note": "築野 2022 年月刊油脂的 GX-N 試驗是公司自述。這次沒有打開那篇全文。純粉的人體試驗這次沒有核到。",
+        "refs": [
+          {
+            "note": "The Journal of Dermatology，2026。雙盲人體試驗，材料是強化穀維素與植物固醇酯的米糠油，不是築野純粉。作者單位沒有寫築野。",
+            "title": "Oral Intake of Rice Bran Oil Enriched With γ-Oryzanol and Phytosterol Esters Improves Skin Conditions",
+            "url": "https://doi.org/10.1111/1346-8138.70307"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "gamma-oryzanol",
+        "commonZh": "γ-穀維素",
+        "scientific": "不適用單一植物學名當作成分本身。平台這一筆的學名欄是空的，備註寫由米糠或米胚芽萃取。築野頁寫米糠特有的油溶性成分。不是已收錄的米胚芽多胺 Miricell，也不是米糠油本身。",
+        "trade": "無獨立商品名。築野食品工業產品頁的品名是 γ－オリザノール。漢馨產品頁寫 γ-穀維素，原廠寫 Tsuno。"
+      },
+      "patent": {
+        "note": "這次核到的是築野的含穀維素油脂製程專利。沒有把漢馨所稱的食品品質改良應用專利對到同一個號碼。",
+        "refs": [
+          {
+            "note": "標題是含 γ-穀維素油脂的製造方法。申請人築野食品工業。核准日 2016-02-24。這是油脂製程，不是純粉規格本身。漢馨頁寫專利有，沒有印號碼。",
+            "title": "JP5868330B2",
+            "url": "https://patents.google.com/patent/JP5868330B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-20",
+          "channel": "exhibition",
+          "publisher": "PR Times",
+          "title": "築野食品工業、SupplySide Global 2026に出展",
+          "url": "https://prtimes.jp/main/html/rd/p/000000253.000027263.html",
+          "whatItContributes": "2026-10-21。SupplySide Global 2026 攤位 6391。正文寫提案 γ-オリザノール，出展品目清單沒有再列這個名字。沒有寫台灣公司。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "supplier_site",
+          "publisher": "築野食品工業",
+          "title": "γ－オリザノール",
+          "url": "https://www.tsuno.co.jp/products/fine-chemical/fine-chemicals/gamma-oryzanol/",
+          "whatItContributes": "品名、米糠來源、油溶性粉末，以及用途寫醫藥品原料與化粧品。沒有寫每日毫克。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "other",
+          "publisher": "漢馨科技有限公司",
+          "title": "γ-穀維素",
+          "url": "https://www.hansient.com.tw/product/oryzanol-%e7%a9%80%e7%b6%ad%e7%b4%a0/",
+          "whatItContributes": "台灣公司產品頁。原廠寫 Tsuno，分類寫漢馨獨家代理品牌。沒有寫每日毫克。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "paper",
+          "publisher": "The Journal of Dermatology",
+          "title": "Journal of Dermatology 2026，米糠油與皮膚",
+          "url": "https://doi.org/10.1111/1346-8138.70307",
+          "whatItContributes": "口服強化米糠油的人體試驗。材料不是純粉，所以不把結果寫成築野純粉的劑量。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "漢馨產品頁寫原廠 Tsuno、產地日本、專利有，分類欄寫漢馨獨家代理品牌。供應商頁 Tsuno 底下只列出這一筆 γ-穀維素。獨家是漢馨自述。這次打開的築野產品頁沒有台灣經銷名單，不能升格成原廠證實的獨家。築野產品頁把用途寫成醫藥品原料、化粧品，沒有寫食品。優杏頁只重貼平台名稱，沒有寫築野。盛美頁的搜尋摘要寫 ORYZA OIL & FAT CHEMICAL，該頁這次打不開，不能當佐證。查核日 2026-12-20。",
+        "supplierCountry": "日本。築野總部位於和歌山縣伊都郡。",
+        "supplierName": "築野食品工業株式会社（Tsuno Food Industrial。漢馨頁寫原廠 Tsuno、產地日本）",
+        "taiwanPartyName": "漢馨科技有限公司（產品頁把 γ-穀維素列在漢馨獨家代理品牌，原廠寫 Tsuno。地址寫新北市中和區板南路665號13樓）"
+      },
+      "tfda": {
+        "evidenceNotes": "γ-穀維素（id 17377）在原料是可用的 1 筆，外文 γ-oryzanol，學名欄空白。須由米糠或米胚芽萃取，每日食用限量 300 毫克。商品名沒有另列。添加物沒有穀維素。築野頁寫的醫藥與化粧品用途，不能直接當成這張食品原料卡的規格證明。",
+        "lookupDate": "2026-12-20",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-20 對詳細頁 id 17377 的直接連線被關閉。限制依查詢助手詳細頁與食藥署開放資料 InfoId 4，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17377 。資料時間 2026-12-20 06:23。列名的是 γ-穀維素，每日 300 毫克。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "γ-穀維素",
+            "matchedName": "γ-穀維素",
+            "note": "築野、Tsuno、オリザノール在原料索引是 0 筆。原廠名不在平台上。",
+            "restrictionNote": "id 17377。可供食品使用之原料。次分類草、木本植物類來源製取之原料。外文 γ-oryzanol。應符合衛授食字第 1131301534 號公告。由米糠或米胚芽萃取。每日食用限量 300 毫克。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "oryzanol",
+            "matchedName": "γ-穀維素",
+            "note": "米糠與米糠油是另外兩筆，不是這支萃取物。",
+            "restrictionNote": "同一筆，每日 300 毫克。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "穀維素",
+            "matchedName": "",
+            "note": "oryzanol、γ-穀維素在添加物也是 0 筆。日本專利文本提到該國把穀維素當抗氧化添加物，那不是台灣添加物表。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "γ-穀維素",
+            "matchedName": "",
+            "note": "2026-11-01 06:50 至 2026-12-20 06:23 的更新歷程沒有穀維素或 oryzanol。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-20 06:10。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",

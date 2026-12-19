@@ -1,0 +1,146 @@
+{
+  "id": "litesse",
+  "example": false,
+  "names": {
+    "commonZh": "聚糊精",
+    "commonEn": "polydextrose",
+    "trade": "Litesse（IFF 的商品名。頁上亦寫 LITESSE、Danisco Litesse。代謝健康規格寫 Litesse Ultra。欣宏頁寫聚糊精(利體素) Litesse Powder）",
+    "scientific": "不適用植物學名。添加物規格寫由約 89% D-葡萄糖、10% 山梨醇及 1% 檸檬酸經熔融縮合而成。不是已收錄的抗性糊精 NUTRIOSE，也不是難消化性麥芽糊精。"
+  },
+  "supply": {
+    "supplierName": "IFF（頁上亦寫 Danisco Litesse。2016 年論文的材料寫 DuPont、Terre Haute）",
+    "supplierCountry": "美國。IFF 健康科學頁沒有在這次打開的段落再寫工廠城市。2016 年論文寫材料來自 DuPont Terre Haute。",
+    "relationship": "unknown",
+    "taiwanPartyName": "欣宏生化科技股份有限公司（產品頁列出聚糊精(利體素) Polydextrose Litesse Powder。地址寫彰化縣員林市員水路一段255號）",
+    "relationshipNote": "欣宏產品頁與 Danisco 品牌頁都列出 Litesse Powder，並寫採購請聯繫。這兩頁沒有寫代理、經銷或獨家，所以名稱先填欣宏，關係維持未確認。呈定經銷品牌頁列出美國 IFF，但這次打開的纖維型錄只有 Fenulife 葫蘆巴，沒有 Litesse。搜尋摘要出現呈定的 70% 聚糊精登錄、品名含 LITESSE TWO，該登錄頁這次打不開，不能當佐證。仕琦賣的是 Nutriose，不是 Litesse。查核日 2026-12-20。"
+  },
+  "tfda": {
+    "usable": "listed_food_additive",
+    "evidenceNotes": "聚糊精在添加物有兩筆，id 145 品質改良用與 id 694 粘稠劑，外文都是 Polydextrose。使用範圍寫各類食品視實際需要適量使用；一次食用量超過 15 公克要標「過量食用對敏感者易引起腹瀉」。原料分頁沒有聚糊精、Polydextrose 或 Litesse。列名的是添加物聚糊精，不是 Litesse 這個商品名。",
+    "lookupDate": "2026-12-20",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "聚糊精",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Polydextrose、Litesse、利體素在原料也是 0 筆。原料沒有這一筆，不是未確認安全性。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "聚糊精",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "聚糊精；聚糊精",
+        "restrictionNote": "id 145 與 id 694。本品可於各類食品中視實際需要適量使用。一次食用量中本品含量超過 15 公克之食品，應顯著標示「過量食用對敏感者易引起腹瀉」。",
+        "unconfirmedSafety": false,
+        "note": "兩筆品名相同，類別不同。Litesse 在添加物索引是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Polydextrose",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "聚糊精；聚糊精",
+        "restrictionNote": "同一兩筆，超過 15 公克要標腹瀉警語。",
+        "unconfirmedSafety": false,
+        "note": "規格檔名分別是 07067 與 12024。"
+      },
+      {
+        "tab": "history",
+        "keyword": "聚糊精",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-20 06:23 的更新歷程沒有聚糊精、Polydextrose 或 Litesse。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-20 06:10。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-20 對添加物詳細頁 id 145 的直接連線被關閉。限制依查詢助手詳細頁與食藥署開放資料 InfoId 61，網址 https://consumer.fda.gov.tw/Law/FoodAdditivesListDetail.aspx?nodeID=521&id=145 。資料時間 2026-12-20 06:23。列名的是聚糊精，不是 Litesse。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "IFF 健康科學頁：寫 Litesse 是益生元纖維，每克 1 kcal，建議每日 1–12.5 g，並寫 Litesse Ultra 可增加 GLP-1、幫助控制食慾。這是供應商頁的句子。",
+      "Food Ingredients First 2026-01-28：IFF 說用 Danisco Litesse 聚糊精做減糖與營養組成。稿上沒有寫每日克數。",
+      "2016 年 Appetite：32 名女性，早餐或午前給 12.5 g 聚糊精（材料寫 Litesse Ultra）。摘要寫早餐後 GLP-1 上升 39.9%，胰島素下降 15.7%；午前組飢餓感下降 31.4%。後續能量攝取沒有差異。"
+    ],
+    "suggestedDosage": "IFF 健康科學頁寫每日 1–12.5 g。2016 年試驗用 12.5 g。2015 年 Nutrition Journal 試驗用 15 g。添加物規定一次食用量超過 15 公克要標腹瀉警語。",
+    "dosageNote": "1–12.5 g 是供應商建議。12.5 g 與 15 g 是文獻劑量。15 公克是添加物標示門檻，不是禁用上限。不能把 GLP-1 的急性試驗寫成減重核准。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "這次用 Litesse、polydextrose、IFF、Danisco 對過的公開頁沒有打開到一件可核對、且請求項寫 Litesse 的現行專利。查不到不寫成沒有。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effects of polydextrose with breakfast or with a midmorning preload on food intake and other appetite-related parameters",
+        "url": "https://doi.org/10.1016/j.appet.2016.12.002",
+        "note": "Appetite，2016。PMID 27916475。急性交叉試驗，12.5 g Litesse Ultra。後續能量攝取沒有差異，GLP-1 與飢餓感的數字見摘要。"
+      }
+    ],
+    "note": "IFF 頁另引 Ibarra 2015 Nutrition Journal，18 名肥胖成人、15 g。這次沒有再把那篇全文對一遍。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.iff.com/wp-content/uploads/2026/04/Litesse.jpg",
+      "localPath": "",
+      "caption": "IFF 食品配料 Litesse 頁的圖片。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Confectionery market trends: AI and plant-based innovation redefine guilt-free treats",
+      "url": "https://www.foodingredientsfirst.com/news/confectionery-market-2026-indulgence.html",
+      "publisher": "Food Ingredients First",
+      "channel": "industry_report",
+      "accessed": "2026-12-20",
+      "whatItContributes": "2026-01-28。IFF 把 Danisco Litesse 聚糊精寫成減糖與改善營養組成的纖維。沒有寫台灣公司。"
+    },
+    {
+      "title": "Litesse Polydextrose Fiber",
+      "url": "https://www.iff.com/health-sciences/our-products/litesse/",
+      "publisher": "IFF",
+      "channel": "supplier_site",
+      "accessed": "2026-12-20",
+      "whatItContributes": "商品名、最低 90% 聚糊精、每日 1–12.5 g，以及 Litesse Ultra 的 GLP-1 句子。"
+    },
+    {
+      "title": "聚糊精(利體素) Polydextrose Litesse Powder",
+      "url": "https://www.seicheng.com.tw/product/20587/detail-34636fe1-8424-4ab8-8526-51c3b6133afb",
+      "publisher": "欣宏生化科技股份有限公司",
+      "channel": "other",
+      "accessed": "2026-12-20",
+      "whatItContributes": "台灣公司產品頁列出這支粉。沒有寫代理或經銷。"
+    },
+    {
+      "title": "Appetite 2016，polydextrose 與 GLP-1",
+      "url": "https://doi.org/10.1016/j.appet.2016.12.002",
+      "publisher": "Appetite",
+      "channel": "paper",
+      "accessed": "2026-12-20",
+      "whatItContributes": "12.5 g、GLP-1 上升 39.9%，以及後續能量攝取沒有差異。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-20",
+    "notes": "從 2026-01-28 的 Food Ingredients First 產業稿進入，再對到 IFF 產品頁、2016 年 Appetite 與欣宏產品頁。NUTRIOSE 不是這支。"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "id": "lgg",
+  "example": false,
+  "names": {
+    "commonZh": "鼠李糖乳桿菌 LGG",
+    "commonEn": "Lacticaseibacillus rhamnosus LGG",
+    "trade": "LGG（Chr. Hansen／Novonesis 的菌株商品名。仕琦頁寫鼠李糖乳桿菌 LGG。漢馨另有一筆 LRGG，原廠寫 Lesaffre，不是這張卡）",
+    "scientific": "Lacticaseibacillus rhamnosus LGG。Novonesis 現行頁寫菌株編號 DSM 33156，並寫 1985 年從健康人分離。US4839281 與 2019 年 GRAS 通知寫 ATCC 53103。兩處編號都留下。平台乳酸菌這一列的學名仍寫 Lactobacillus rhamnosus。不是已收錄的鼠李糖乳桿菌 GR-1，也不是熱處理的 271。"
+  },
+  "supply": {
+    "supplierName": "Novonesis（頁上寫 LGG 商標屬 Chr. Hansen A/S，現為 Novonesis Group。2019 年 GRAS 通知寫 2016 年 Chr. Hansen 從 Valio 取得 LGG）",
+    "supplierCountry": "丹麥。仕琦頁寫丹麥生物科技公司 Novonesis。",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "仕琦股份有限公司（Sky Rich。地址寫台北市新生南路一段116號6樓）",
+    "relationshipNote": "仕琦產品頁列出鼠李糖乳桿菌 LGG，原廠寫 Novonesis（legacy Chr. Hansen），並寫超過 270 篇臨床。這一頁沒有寫獨家。仕琦 2025-11-04 新聞寫自己是「Novonesis (legacy Chr. Hansen) 台灣總代理商」；首頁另寫獨家代理歐美、日本原料。這些是仕琦自述。這次打開的 Novonesis LGG 頁沒有台灣經銷名單，不能升格成原廠證實的獨家。漢馨 LRGG 頁原廠寫 Lesaffre、法國，並寫 Lactobacillus rhamnosus GG，與 Novonesis 的 LGG 不是同一張原廠頁。查核日 2026-12-20。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "乳酸菌在原料有兩筆學名含 Lactobacillus rhamnosus，id 17507 與 id 17520，都是可供食品使用，備註寫可供為食品原料或食品加工使用。商品名 LGG 在原料是 0 筆。添加物沒有乳酸菌或 LGG。列名的是菌種，不是 LGG 這個商標，也沒有 CFU 上限。",
+    "lookupDate": "2026-12-20",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Lactobacillus rhamnosus",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "乳酸菌；乳酸菌",
+        "restrictionNote": "id 17507 學名 Lactobacillus rhamnosus, Lactobacillus casei subsp. Rhamnosus, Lacticaseibacillus rhamnosus。id 17520 學名 Lactobacillus rhamnosus。部位都是菌體。備註都是可供為食品原料或食品加工使用。",
+        "unconfirmedSafety": false,
+        "note": "LGG、Lacticaseibacillus rhamnosus LGG 在原料索引是 0 筆。商品名不在平台上。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "乳酸菌",
+        "category": "",
+        "resultCount": 56,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "多筆都叫乳酸菌，要看學名。鼠李糖乳桿菌是其中兩筆。",
+        "unconfirmedSafety": false,
+        "note": "查詢助手預設先顯示 50 筆。這次沒有把 56 筆逐筆點完，只核對學名含 rhamnosus 的兩筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "乳酸菌",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "LGG、Lactobacillus rhamnosus 在添加物也是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Lactobacillus rhamnosus",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-20 06:23 的更新歷程沒有鼠李糖乳桿菌或 LGG。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-20 06:10。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-20 對詳細頁 id 17507 與 id 17520 的直接連線被關閉。限制依查詢助手詳細頁與食藥署開放資料 InfoId 4，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17507 。資料時間 2026-12-20 06:23。列名的是鼠李糖乳桿菌菌體，不是 LGG 這個商品名。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Novonesis 產品頁：寫 LGG 是文獻最多的益生菌株，超過 2,500 篇科學出版、其中超過 300 篇臨床，並寫耐酸、耐膽鹽，可用於嬰兒配方、膳食補充品與發酵乳。這是供應商頁的句子。",
+      "Nutrition Insight 2024-11-11：SupplySide West 2024 的 Novonesis 攤位把 LGG 列為女性健康與整體組合的重點菌株。影片說明沒有寫 CFU。",
+      "2019 年 Alimentary Pharmacology & Therapeutics 統合分析：18 項隨機試驗、4,208 名兒童急性腸胃炎。摘要寫腹瀉期間縮短 0.85 日，並寫每日劑量高於或低於 10^10 CFU 都有效，但後者接近臨界。作者寫證據要看成品質不一。"
+    ],
+    "suggestedDosage": "2019 年統合分析把每日 10^10 CFU 當作較有效的分界。Novonesis 這次打開的產品頁沒有印每日 CFU。仕琦頁也沒有印每日 CFU。",
+    "dosageNote": "10^10 CFU 是文獻統合分析的劑量分界，不是這次讀到的供應商建議量，也不是台灣法規上限。平台乳酸菌這一筆沒有 CFU 上限。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US4839281A",
+        "url": "https://patents.google.com/patent/US4839281A/en",
+        "note": "標題是 Lactobacillus strains and methods of selection。發明人 Sherwood Gorbach、Barry Goldin。請求項寫 ATCC 53103。核准日 1989-06-13。早期文本把菌寫成 L. acidophilus。這是菌株專利，不是現行商標權的證明。"
+      }
+    ],
+    "note": "Novonesis 頁寫 LGG 是 Chr. Hansen 的商標。商標與這件菌株專利分開記。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Systematic review with meta-analysis: Lactobacillus rhamnosus GG for treating acute gastroenteritis in children – a 2019 update",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31025399/",
+        "note": "Alimentary Pharmacology & Therapeutics，2019，49(11):1376–1384。PMID 31025399。兒童急性腸胃炎的統合分析。"
+      }
+    ],
+    "note": "Novonesis 頁的 2,500 篇與仕琦頁的 270 篇臨床是兩種算法，都留下。這次只核到上面這一篇統合分析摘要。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.skyrich.com.tw/data/goods/1648104046DHPUR_0.jpg",
+      "localPath": "",
+      "caption": "仕琦 LGG 產品頁的圖片。Novonesis 英文頁這次沒有對到一張可單獨引用的菌株照片。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SupplySide West 2024: Novonesis spotlights women’s health and mental health probiotics",
+      "url": "https://www.nutritioninsight.com/video/supplyside-west-2024-novonesis-spotlights-womens-health-and-mental-health-probiotics.html",
+      "publisher": "Nutrition Insight",
+      "channel": "exhibition",
+      "accessed": "2026-12-20",
+      "whatItContributes": "2024-11-11。SupplySide West 2024 攤位把 LGG 列為 Novonesis 的重點菌株。沒有寫 CFU，也沒有寫台灣公司。"
+    },
+    {
+      "title": "L. rhamnosus, LGG",
+      "url": "https://www.novonesis.com/en/biosolutions/human-health/l-rhamnosus-lgg",
+      "publisher": "Novonesis",
+      "channel": "supplier_site",
+      "accessed": "2026-12-20",
+      "whatItContributes": "商品名、DSM 33156、1985 年分離、1990 年上市，以及文獻篇數。頁上沒有印每日 CFU。"
+    },
+    {
+      "title": "鼠李糖乳桿菌 LGG",
+      "url": "https://www.skyrich.com.tw/product.php?act=view&no=34",
+      "publisher": "仕琦股份有限公司",
+      "channel": "other",
+      "accessed": "2026-12-20",
+      "whatItContributes": "台灣公司產品頁。原廠寫 Novonesis，並寫超過 270 篇臨床。發現年寫 1983，與原廠頁的 1985 不一致，都留下。沒有寫獨家二字。"
+    },
+    {
+      "title": "PubMed 31025399，LGG 兒童腸胃炎統合分析",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31025399/",
+      "publisher": "Alimentary Pharmacology & Therapeutics",
+      "channel": "paper",
+      "accessed": "2026-12-20",
+      "whatItContributes": "18 項試驗、腹瀉期間與 10^10 CFU 分界的摘要。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-20",
+    "notes": "從 2024-11-11 的 SupplySide West 報導進入，再對到 Novonesis 產品頁、仕琦產品頁、2019 年統合分析與 US4839281A。漢馨的 Lesaffre LRGG 不是這張卡。"
+  }
+}

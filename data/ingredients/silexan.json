@@ -1,0 +1,152 @@
+{
+  "id": "silexan",
+  "example": false,
+  "names": {
+    "commonZh": "薰衣草花精油（口服規格）",
+    "commonEn": "lavender flower essential oil (oral grade)",
+    "trade": "Silexan（Dr. Willmar Schwabe 的商品名。專利與德國藥品頁亦寫 WS 1265。德國成品名 Lasea。美國膳食補充品名 CalmAid、Lavela WS 1265）",
+    "scientific": "Lavandula angustifolia Miller 的花。Schwabe Austria 頁寫水蒸氣蒸餾花序所得的藥用薰衣草油。平台薰衣草這一筆同時列 Lavandula stoechas，部位花、莖、葉。不是穗薰衣草 Lavandula latifolia，也不是西班牙鼠尾草 Salvia lavandulifolia。"
+  },
+  "supply": {
+    "supplierName": "Dr. Willmar Schwabe GmbH & Co. KG（德國 Karlsruhe。奧地利頁寫 Silexan 裝在成品 Lasea）",
+    "supplierCountry": "德國",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無",
+    "relationshipNote": "2026-12-20 以 Silexan、WS 1265、WS1265、Lasea、CalmAid、Lavela、薰衣草油、lavender oil、Schwabe、舒培、威瑪舒培，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商、distributor 檢索，並打開 Schwabe 德國與奧地利頁、臺灣威瑪舒培首頁與站內搜尋。威瑪舒培首頁沒有 Silexan、Lasea 或薰衣草，站內搜尋 Silexan 與 Lasea 都是無搜尋結果。智慧財產法院 109 年度民公抗字第 1 號寫 Schwabe 起訴主張臺灣威瑪舒培未經授權銷售循利寧等品，那是商標爭議，不是 Silexan 代理。欣新健康 2024-02-05 公告的是 Tebokan 獨家代理，不是這支。德國之春 Primavera 台灣頁賣的是外用薰衣草精油，不是 Silexan。發布前再以「Silexan 台灣 代理」「WS 1265 台灣」「薰衣草油 原料 台灣」複查，仍沒有打開到把這支原料寫成台灣代理或經銷的頁。iHerb 台灣站這次回應 403，跨境成品頁沒有打開。查核日 2026-12-20。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "薰衣草（id 16735）在原料是可用的 1 筆，學名 Lavandula angustifolia Miller 與 Lavandula stoechas，部位花、莖、葉，備註空白。Silexan 是花的蒸餾油，落在花這一側。商品名 Silexan 在原料是 0 筆。添加物沒有薰衣草或薰衣草油。列名不是德國藥品許可，也不是每日 80 毫克的法規上限。",
+    "lookupDate": "2026-12-20",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "薰衣草",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "薰衣草",
+        "restrictionNote": "id 16735。可供食品使用之原料。次分類草、木本植物類(1)供茶包、膳食調理包或萃取後作為原料。外文 Lavender。學名 Lavandula angustifolia Miller, Lavandula stoechas。部位花、莖、葉。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "Silexan、WS 1265 在原料索引是 0 筆。商品名不在平台上。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Lavandula",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "薰衣草；西班牙鼠尾草",
+        "restrictionNote": "薰衣草這一筆沒有毫克上限。",
+        "unconfirmedSafety": false,
+        "note": "另一筆是西班牙鼠尾草，學名 Salvia lavandulifolia，大分類是未確認安全性尚不得使用。這支不是鼠尾草。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "薰衣草",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "薰衣草油、lavender oil、Silexan 在添加物也是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "薰衣草",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-20 06:23 的更新歷程沒有薰衣草、Lavandula 或 Silexan。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-20 06:10。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-20 對詳細頁 id 16735 的直接連線被關閉。限制依查詢助手詳細頁與食藥署開放資料 InfoId 4，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=16735 。資料時間 2026-12-20 06:23。列名的是薰衣草花、莖、葉，不是 Silexan 這個商品名。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Schwabe Austria 2026-08-10 頁：Silexan 是 Lavandula angustifolia 花經水蒸氣蒸餾的藥用薰衣草油，用於暫時性焦慮情緒，並寫收在成品 Lasea。同一頁寫 15 項研究。這是原廠頁的句子。",
+      "2010 年 International Clinical Psychopharmacology：221 名成人，每日 80 mg 或安慰劑，10 週。摘要寫 HAMA 總分下降 16.0 對 9.5 分，PSQI 下降 5.5 對 3.8 分。材料寫 Lavandula species 的口服製劑，沒有在摘要裡寫 WS 1265。",
+      "Schwabe 集團 2025-04-07：UCL 對 73 件薰衣草產品的品質研究裡，含 Silexan 的 Schwabe 產品通過崩散與指標成分檢查。新聞寫 63% 產品幾乎沒有 linalool、linalyl acetate、cineole。NutraIngredients 2026-01-06 轉述同一研究，這次打開的新聞正文沒有點名 Silexan。"
+    ],
+    "suggestedDosage": "2010 年試驗與瑞典藥品說明都寫每日 80 mg 薰衣草油一次。瑞典說明寫 12 歲以上。美國 CalmAid 成品頁寫每日 1 至 2 粒、每粒 80 mg。",
+    "dosageNote": "80 mg 是論文與德國、瑞典藥品說明的用量。美國成品頁的每日 1 至 2 粒是成品標示。平台薰衣草這一筆沒有毫克上限。不能把德國藥品適應症直接寫成台灣食品可用的療效。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "WO2006037629A1",
+        "url": "https://patents.google.com/patent/WO2006037629A1/en",
+        "note": "標題是薰衣草油用於神經衰弱、身體化症與壓力相關疾病。申請人 Dr. Willmar Schwabe。實施例寫每日 80 mg、符合歐洲藥典的薰衣草油 WS 1265。歐洲核准文本是 EP1796702B1。這是用途專利，不是療效證明。"
+      }
+    ],
+    "note": "這次打開的是 WO2006037629A1 與 EP1796702 的公開頁。沒有再核台灣是否有對應案。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Silexan, an orally administered Lavandula oil preparation, is effective in the treatment of subsyndromal anxiety disorder",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20512042/",
+        "note": "International Clinical Psychopharmacology，2010，25(5):277–287。PMID 20512042。雙盲人體試驗，每日 80 mg，10 週。"
+      }
+    ],
+    "note": "Schwabe Austria 頁寫 15 項研究。這次只核到 2010 年這一篇摘要。篇數沒有逐篇點過。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.schwabe-group.com/sites/default/files/styles/social_media/public/2024-12/silexan_scientific_review_lavender_field.jpg.webp",
+      "localPath": "",
+      "caption": "Schwabe 集團 2025-04-07 品質研究新聞使用的薰衣草田圖。畫面沒有印 Silexan 膠囊。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Silexan tested in study on Pharmaceutical Quality of Herbal Medicinal Products",
+      "url": "https://www.schwabe-group.com/en/silexanr-tested-study-pharmaceutical-quality-herbal",
+      "publisher": "Schwabe Group",
+      "channel": "news",
+      "accessed": "2026-12-20",
+      "whatItContributes": "2025-04-07。Schwabe 寫含 Silexan 的產品在 73 件薰衣草產品的品質研究裡通過檢查。沒有寫台灣公司。"
+    },
+    {
+      "title": "Silexan – natürlicher Wirkstoff gegen Angst",
+      "url": "https://www.schwabe.at/silexan/",
+      "publisher": "Schwabe Austria",
+      "channel": "supplier_site",
+      "accessed": "2026-12-20",
+      "whatItContributes": "花的水蒸氣蒸餾、成品名 Lasea、80 mg 軟膠囊，以及 linalool 與 linalyl acetate 是主要成分這句。"
+    },
+    {
+      "title": "Lasea 瑞典藥品說明",
+      "url": "https://docetp.mpa.se/LMF/Lasea,%20soft%20capsule%20OTC%20ENG%20SmPC_09001bee81813496.pdf",
+      "publisher": "Swedish Medical Products Agency",
+      "channel": "other",
+      "accessed": "2026-12-20",
+      "whatItContributes": "每粒 80 mg Lavandula angustifolia Miller 精油，12 歲以上每日一粒。登記人寫 Dr. Willmar Schwabe。"
+    },
+    {
+      "title": "PubMed 20512042，Silexan 焦慮試驗",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20512042/",
+      "publisher": "International Clinical Psychopharmacology",
+      "channel": "paper",
+      "accessed": "2026-12-20",
+      "whatItContributes": "221 人、每日 80 mg、10 週的人體試驗摘要。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-20",
+    "notes": "從 2025-04-07 的 Schwabe 品質研究新聞進入，再對到奧地利產品頁、瑞典藥品說明、2010 年試驗與 WO2006037629A1。台灣關聯依 2026-12-20 的多組關鍵字與原始頁查核，原料代理寫本次查無。"
+  }
+}

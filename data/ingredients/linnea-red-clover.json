@@ -1,0 +1,152 @@
+{
+  "id": "linnea-red-clover",
+  "example": false,
+  "names": {
+    "commonZh": "紅花苜蓿地上部異黃酮萃取",
+    "commonEn": "red clover aerial-part isoflavone extract",
+    "trade": "Linnea Red Clover（Linnea SA 的商品名。CPHI 頁寫 Red Clover。成品文獻常寫 Promensil，那是成品名，不是這張原料卡的另一個原廠名）",
+    "scientific": "Trifolium pratense L.。Linnea 頁與 CPHI 資料寫地上部的異黃酮苷元乾萃取，總異黃酮苷元 36–44%。平台紅花苜蓿的部位是全草。來裕頁的 NioSkin RCL40 寫紅車軸草葉萃取，並另加厚朴酚，不是這張膳食萃取粉。"
+  },
+  "supply": {
+    "supplierName": "Linnea SA（瑞士 Riazzino。CPHI 頁寫 Via Cantonale 123）",
+    "supplierCountry": "瑞士",
+    "relationship": "unknown",
+    "taiwanPartyName": "來裕企業股份有限公司（化妝品原料頁列出 Linnea 的 NioSkin RCL40。地址寫台北市安和路二段7號4樓之1）",
+    "relationshipNote": "來裕化妝品原料頁把 NioSkin RCL40 的廠牌寫成 LINNEA、產地瑞士，成分是紅車軸草葉萃取再加厚朴酚。這是化妝品傳遞系統，不是 Linnea 膳食用 36–44% 異黃酮乾萃取。頁上沒有寫代理或獨家。赫而司普羅曼絲成品頁寫紅花苜蓿抽出物，沒有寫 Linnea。信詮與麗豐目錄有紅花苜蓿萃取，沒有寫 Linnea。發布前再以「Linnea 台灣 代理」「Linnea Red Clover 台灣」「紅花苜蓿萃取 原料 台灣」複查，沒有打開到膳食原料的台灣代理頁。查核日 2026-12-20。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "紅花苜蓿；紅三葉草（id 17022）在原料是可用的 1 筆，學名 Trifolium pratense L.，部位全草，備註空白。Linnea 寫地上部，落在全草裡。商品名 Linnea 與 Promensil 在原料是 0 筆。添加物沒有紅花苜蓿。列名不是更年期療效核准，也沒有異黃酮毫克上限。",
+    "lookupDate": "2026-12-20",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "紅花苜蓿",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "紅花苜蓿；紅三葉草",
+        "restrictionNote": "id 17022。可供食品使用之原料。次分類草、木本植物類(2)可供直接食用。外文 Red clover。學名 Trifolium pratense L.。部位全草。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "Linnea、Promensil、紅三葉草異黃酮在原料索引是 0 筆。商品名不在平台上。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Trifolium pratense",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "紅花苜蓿；紅三葉草",
+        "restrictionNote": "同一筆，部位全草，沒有毫克上限。",
+        "unconfirmedSafety": false,
+        "note": "紫花苜蓿是 Medicago sativa，不是這一筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "紅花苜蓿",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "Trifolium pratense、Linnea 在添加物也是 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "紅花苜蓿",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "2026-11-01 06:50 至 2026-12-20 06:23 的更新歷程沒有紅花苜蓿、Trifolium pratense 或 Linnea。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-20 06:10。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-20 對詳細頁 id 17022 的直接連線被關閉。限制依查詢助手詳細頁與食藥署開放資料 InfoId 4，網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17022 。資料時間 2026-12-20 06:23。列名的是紅花苜蓿全草，不是 Linnea 這個商品名。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Linnea 產品頁：寫地上部標準化萃取，四種異黃酮是 formononetin、biochanin A、genistein、daidzein，總苷元 36–44%，並列膳食用途為熱潮紅與更年期不適。這是供應商頁的句子。",
+      "CPHI Online 的 Linnea Red Clover 頁：同樣寫地上部乾萃取、36.0–44.0% 異黃酮苷元，並列膳食用途。沒有寫每日毫克。",
+      "2017 年 Phytomedicine 統合分析：針對 Promensil 每日 80 mg 異黃酮的隨機試驗。摘要寫熱潮紅次數加權平均差 3.63 次。作者寫納入的試驗只有短期三個月。2012 年 Pharmacare 給作者的信寫原料來自 Linnea，且與 Melbrosin 的原料相同。"
+    ],
+    "suggestedDosage": "2017 年統合分析寫的是 Promensil 每日 80 mg。Linnea 這次打開的產品頁沒有印每日毫克。來裕化妝品頁寫建議用量 2%，那是外用配方。",
+    "dosageNote": "80 mg 是成品 Promensil 的文獻劑量，不是 Linnea 原料頁的建議量，也不是台灣法規上限。平台全草這一筆沒有異黃酮毫克上限。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US6500965B2",
+        "url": "https://patents.google.com/patent/US6500965B2/en",
+        "note": "標題是富含苷元異黃酮的乾萃取及其製法。受讓人 Linnea SA。請求項寫植物材料可為 Trifolium pratense，並寫先水浸再有機溶劑萃取。核准日 2002-12-31。歐洲申請 EP1174144A1 後來撤回。Linnea 頁另寫專利種子，這次沒有打開種子專利號。"
+      }
+    ],
+    "note": "製程專利不是臨床療效的證明。種子專利號這次沒有核到。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effects of a standardised extract of Trifolium pratense (Promensil) at a dosage of 80 mg in the treatment of menopausal hot flushes",
+        "url": "https://doi.org/10.1016/j.phymed.2016.12.003",
+        "note": "Phytomedicine，2017，24:141–147。PMID 28160855。統合分析。80 mg 是成品劑量。"
+      }
+    ],
+    "note": "統合分析寫 Promensil 與 Menoflavon 的原料來自 Linnea。這次沒有把五篇原始試驗逐篇重讀。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.linnea.ch/wp-content/uploads/2023/09/cover-linnea-red-clover.png",
+      "localPath": "",
+      "caption": "Linnea 紅花苜蓿產品頁的封面圖。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Red Clover | Linnea SA | CPHI Online",
+      "url": "https://www.cphi-online.com/product/red-clover/",
+      "publisher": "CPHI Online",
+      "channel": "exhibition",
+      "accessed": "2026-12-20",
+      "whatItContributes": "CPHI 展商目錄上的 Linnea Red Clover。寫地上部乾萃取、異黃酮苷元 36–44%，以及膳食與藥用用途。沒有寫台灣公司。"
+    },
+    {
+      "title": "Linnea Red Clover",
+      "url": "https://www.linnea.ch/ingredient/red-clover/",
+      "publisher": "Linnea SA",
+      "channel": "supplier_site",
+      "accessed": "2026-12-20",
+      "whatItContributes": "學名、地上部、四種異黃酮固定比例、36–44%，以及專利種子這句。"
+    },
+    {
+      "title": "NioSkin RCL40",
+      "url": "http://www.lica.com.tw/home/index.php/tw/2018-08-18-14-31-35/item/nioskin-rcl40-2",
+      "publisher": "來裕企業股份有限公司",
+      "channel": "other",
+      "accessed": "2026-12-20",
+      "whatItContributes": "台灣公司化妝品原料頁。廠牌寫 LINNEA，成分是葉萃取加油相與厚朴酚。沒有寫膳食規格或代理。"
+    },
+    {
+      "title": "Phytomedicine 2017，Promensil 80 mg 統合分析",
+      "url": "https://doi.org/10.1016/j.phymed.2016.12.003",
+      "publisher": "Phytomedicine",
+      "channel": "paper",
+      "accessed": "2026-12-20",
+      "whatItContributes": "每日 80 mg、熱潮紅次數差 3.63，以及原料來自 Linnea 的說明。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-20",
+    "notes": "從 CPHI Online 的 Linnea Red Clover 展商頁進入，再對到 Linnea 產品頁、2017 年統合分析、US6500965B2 與來裕化妝品頁。大豆異黃酮不是這支。"
+  }
+}

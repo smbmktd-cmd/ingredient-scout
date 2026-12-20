@@ -1,0 +1,156 @@
+{
+  "id": "agaricusprime",
+  "example": false,
+  "names": {
+    "commonZh": "巴西蘑菇（姬松茸）萃取",
+    "commonEn": "Agaricus blazei extract",
+    "trade": "AgaricusPrime（NuLiv Science 的商品名。頁上亦寫 AgaricusPrime™。NXT 目錄另寫 ABMPrime，並把部位寫成菌絲體，與原廠頁的子實體不一致，都留下）",
+    "scientific": "Agaricus blazei Murrill。NuLiv 產品頁寫子實體萃取，並寫另有發酵菌絲體與有機規格。平台中文名是巴西蘑菇、姬松茸、太陽菇，學名 Agaricus blazei Murrill，部位子實體、菌絲體。不是洋菇 Agaricus bisporus。富士國際頁的岩出 101 株是另一個品系名稱，這次沒有把它併成 AgaricusPrime。"
+  },
+  "supply": {
+    "supplierName": "NuLiv Science（Keygredient 寫美國。NXT 目錄地址寫佛羅里達州 Riverview，那是目錄站地址，不是原廠頁上的工廠）",
+    "supplierCountry": "美國。2014 年公司簡報寫總部在台北，現行關於頁沒有再寫總部城市。兩處都留下。",
+    "relationship": "unknown",
+    "taiwanPartyName": "若亞方舟國際貿易有限公司、綠茵生技、禾鑫生技素材、台灣康田生化科技（產品或列表頁有巴西蘑菇或姬松茸原料，都沒有寫 AgaricusPrime 或 NuLiv）",
+    "relationshipNote": "2026-12-21 以 AgaricusPrime、Agaricus Prime、ABMPrime、NuLiv、巴西蘑菇、姬松茸、Agaricus blazei，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 NuLiv 產品頁、若亞方舟產品頁、禾鑫原料列表、康田菇蕈列表與綠茵菌菇列表。NuLiv 產品頁沒有台灣經銷名單。若亞方舟頁寫巴西蘑菇子實體萃取粉、學名 Agaricus blazei Murrill、原產地台灣，頁尾寫代理商是若亞方舟，沒有寫被代理的原廠，也沒有寫 AgaricusPrime。禾鑫列表有巴西蘑菇，學名寫 Agaricus blazei Murill。康田列表有巴西蘑菇與姬松茸，並寫本站不予產品銷售。綠茵列表有巴西蘑菇萃取粉。同化合物的台灣原料頁不等於這個商品名的代理。發布前再以「AgaricusPrime 台灣」複查，仍沒有打開到點名這個商品名的台灣代理頁。查核日 2026-12-21。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "姬松茸、巴西蘑菇與 Agaricus blazei 在原料都是同一筆，id 17423，中文巴西蘑菇、姬松茸、太陽菇，學名 Agaricus blazei Murrill，部位子實體、菌絲體，備註空白，不是未確認分類。AgaricusPrime 在原料與添加物都是 0 筆。列名沒有毫克上限。查詢日 2026-12-21。",
+    "lookupDate": "2026-12-21",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "姬松茸",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "巴西蘑菇；姬松茸；太陽菇",
+        "restrictionNote": "id 17423。外文 Brazil mushroom。學名 Agaricus blazei Murrill。部位子實體、菌絲體。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "巴西蘑菇與 Agaricus blazei 都是這 1 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "AgaricusPrime",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "姬松茸",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "中文在添加物 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Agaricus",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "學名在添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "姬松茸",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有姬松茸、Agaricus blazei 或 AgaricusPrime。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-21 官方頁這次沒有打開。限制依查詢助手。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17423。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "NuLiv 產品頁：寫 AgaricusPrime 是 Agaricus blazei Murrill 子實體萃取，多醣標準化 40%，建議量 500 mg，定位免疫與活力。頁上沒有人數。這是供應商頁的句子。",
+      "NuLiv 2026-07-31 部落格：把 AgaricusPrime 列在 Prime 系列，寫免疫與活力，並寫有一般與有機選項。文中的市場規模是公司引用的產業數字，這次沒有另核原始報告。",
+      "2011 年 Scandinavian Journal of Immunology：57 名老年女性，每日 900 mg 巴西蘑菇乾萃取或安慰劑，60 日。摘要寫 IL-6、IFN-γ、TNF-α 都沒有可測得的變化。材料不是 AgaricusPrime。"
+    ],
+    "suggestedDosage": "NuLiv 產品頁寫 500 mg。若亞方舟的台灣巴西蘑菇萃取頁也寫建議每日 500 mg，那是另一個品名。2011 年試驗寫每日 900 mg 乾萃取。",
+    "dosageNote": "500 mg 是供應商建議量，也是若亞方舟另一個品名的建議量。900 mg 是 2011 年試驗用量。平台這一筆沒有毫克上限。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-21 以 AgaricusPrime、NuLiv、Agaricus blazei 查公開專利，沒有對到標題寫這個商品名的公告號。若亞方舟頁寫台灣專利巴西蘑菇，沒有印專利號，不併進這張卡的專利狀態。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Agaricus blazei Murrill and Inflammatory Mediators in Elderly Women: A Randomized Clinical Trial",
+        "url": "https://doi.org/10.1111/j.1365-3083.2011.02656.x",
+        "note": "Scandinavian Journal of Immunology，2011。57 名老年女性，每日 900 mg 乾萃取，60 日。三種細胞激素沒有可測得的變化。材料不是 AgaricusPrime。"
+      }
+    ],
+    "note": "Keygredient 寫沒有找到點名 AgaricusPrime 的人體試驗。這次引用的是物種試驗，而且結果是沒有看到細胞激素變化。不把供應商的免疫句子寫成這篇的結論。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://shop.noahsark.com.tw/images/202607/goods_img/41696_G_1784085044746.jpg",
+      "localPath": "",
+      "caption": "若亞方舟巴西蘑菇子實體萃取粉的商品圖。這是同種原料，不是 AgaricusPrime 的包裝。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Formulating with Functional Mushrooms: What Every Brand Should Know in 2026",
+      "url": "https://nulivscience.com/blog/formulating-with-functional-mushrooms-what-every-brand-should-know-in-2026",
+      "publisher": "NuLiv Science",
+      "channel": "news",
+      "accessed": "2026-12-21",
+      "whatItContributes": "2026-07-31。把 AgaricusPrime 寫成 Agaricus blazei Murrill 的免疫與活力原料。沒有寫台灣公司。"
+    },
+    {
+      "title": "AgaricusPrime",
+      "url": "https://nulivscience.com/ingredients/agaricusprime",
+      "publisher": "NuLiv Science",
+      "channel": "supplier_site",
+      "accessed": "2026-12-21",
+      "whatItContributes": "子實體萃取、多醣 40%、建議量 500 mg，以及另有菌絲體規格。"
+    },
+    {
+      "title": "巴西蘑菇子實體萃取粉",
+      "url": "https://shop.noahsark.com.tw/product/41696",
+      "publisher": "若亞方舟國際貿易有限公司",
+      "channel": "other",
+      "accessed": "2026-12-21",
+      "whatItContributes": "台灣原料頁。學名 Agaricus blazei Murrill，原產地台灣，建議每日 500 mg。沒有寫 AgaricusPrime。"
+    },
+    {
+      "title": "Agaricus blazei and inflammatory mediators in elderly women",
+      "url": "https://doi.org/10.1111/j.1365-3083.2011.02656.x",
+      "publisher": "Scandinavian Journal of Immunology",
+      "channel": "paper",
+      "accessed": "2026-12-21",
+      "whatItContributes": "每日 900 mg、60 日，三種細胞激素沒有可測得的變化。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-21",
+    "notes": "從 NuLiv 2026-07-31 的機能菇配方文章進入 AgaricusPrime 產品頁、2011 年人體試驗，以及若亞方舟、禾鑫、康田、綠茵的巴西蘑菇原料頁。洋菇與岩出 101 株都沒有併成這個商品名。"
+  }
+}

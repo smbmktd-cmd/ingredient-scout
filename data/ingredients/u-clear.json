@@ -1,0 +1,166 @@
+{
+  "id": "u-clear",
+  "example": false,
+  "names": {
+    "commonZh": "D-甘露糖",
+    "commonEn": "D-mannose",
+    "trade": "U-Clear（創百頁寫 U-Clear®、U-Clear™。KEB 產品頁寫 UClear®。展昭頁寫 U-Clear™。幾種寫法都留下）",
+    "scientific": "不適用植物學名。成分是 D-甘露糖，CAS 3458-28-4。KEB 產品頁寫純度 99% HPLC，來源寫玉米與樺木。不是甘露醇，也不是已收錄的葡萄糖胺。"
+  },
+  "supply": {
+    "supplierName": "Inner Mongolia Ever Brilliance Biotechnology Co., Ltd.（KEB、內蒙古昶輝生物。2025 年論文寫製造商是這家。商標登記寫 KEB Nutraceutical USA Inc.）",
+    "supplierCountry": "中國。製造地論文與產品頁寫內蒙古。美國子公司地址寫加州 Chino。",
+    "relationship": "unknown",
+    "taiwanPartyName": "創百股份有限公司（Chambio。地址寫台中市北區文心路四段208-1號5樓）",
+    "relationshipNote": "2026-12-21 以 U-Clear、UClear、U-Clear™、甘露糖、D-mannose、D-甘露糖、KEB、昶輝，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開創百中文產品頁、創百歐美品牌列表、展昭 2027 展品頁與 KEB 產品頁。創百產品頁列出 U-Clear 專利甘露糖，規格寫 D-甘露糖大於 99%，用量寫每日 0.5–3 g，沒有寫代理、經銷或獨家。展昭頁把創百列為展商，產品是 U-Clear。KEB 產品頁列出 UClear，沒有台灣名單。2023 年昶輝半年報寫公司不設經銷商，客戶裡有貿易類客戶；那是 2023 年的句子，不能直接當成 2026 年的台灣關係。名稱先填創百，關係維持未確認。查核日 2026-12-21。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "甘露糖在原料是 1 筆，id 17401，外文 D-Mannose，學名與部位空白，備註空白，分類是可供食品使用，不是未確認。U-Clear、UClear 在原料與添加物都是 0 筆。添加物沒有甘露糖。列名沒有每日克數上限。查詢日 2026-12-21。",
+    "lookupDate": "2026-12-21",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "甘露糖",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "甘露糖",
+        "restrictionNote": "id 17401。外文 D-Mannose。學名空白。部位空白。備註空白。大分類可供食品使用之原料。",
+        "unconfirmedSafety": false,
+        "note": "mannose 與 D-Mannose 都是這 1 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "U-Clear",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。UClear 也是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "甘露糖",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "中文在添加物 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "mannose",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "外文在添加物 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "U-Clear",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名在添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "甘露糖",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有甘露糖、mannose 或 U-Clear。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-21 官方頁這次沒有打開。限制依查詢助手。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17401。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "創百產品頁：寫 U-Clear 是美國機能性原料大廠研發的專利甘露糖，純度大於 99%，並寫人體臨床、1 日有感、3 日舒緩。頁上沒有點名 KEB。這是經銷頁的句子。",
+      "KEB 產品頁：D-Mannose (UClear®)，規格 99% HPLC，劑型粉末與顆粒，CAS 3458-28-4。",
+      "Current Urology 2025：有至少兩項單純泌尿道感染症狀的女性，UClear 每次 1.5 g、一日兩次、共 3 日，或安慰劑。摘要寫總症狀嚴重度沒有顯著差異；3 日後困擾分數低於安慰劑（p = 0.027）；第 4 日頻尿完全緩解 43% 對 20%（p = 0.032）。論文寫製造商是 Inner Mongolia Ever Brilliance。"
+    ],
+    "suggestedDosage": "創百頁寫每日 0.5–3 g。2025 年試驗寫每次 1.5 g、一日兩次、連續 3 日，合計每日 3 g。",
+    "dosageNote": "0.5–3 g 是創百頁的用量區間。每日 3 g 是 2025 年 3 日試驗的用量。平台甘露糖這一筆沒有克數上限。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "創百與展昭頁寫專利與雙專利，KEB 公開資料寫有多件專利申請。這次沒有對到寫明 UClear 的公告號，所以維持 unknown，不填無。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "A randomized, triple-blind, placebo-controlled, parallel study of the efficacy of D-mannose for urinary tract infection symptoms in women",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12931943/",
+        "note": "Current Urology，2025。PMID 41743922。UClear 每次 1.5 g、一日兩次、3 日。總嚴重度沒有顯著差異，困擾分數與頻尿完全緩解有差異。"
+      }
+    ],
+    "note": "ClinicalTrials.gov NCT06719115 與這篇是同一項試驗。創百頁的 93% 這次沒有對到這篇摘要裡的同一個數字，不併進結論。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.chanchao.com.tw/exhibitorservicefiles/products/DMCB2026_218786_211143_L.webp",
+      "localPath": "",
+      "caption": "展昭 2027 亞洲美容保養．生技保健大展的 U-Clear 展品圖。",
+      "source": "exhibition"
+    }
+  ],
+  "sources": [
+    {
+      "title": "U-Clear™ 專利甘露糖",
+      "url": "https://www.chanchao.com.tw/healthcos/visitorProductDetail.asp?no=211143",
+      "publisher": "展昭國際企業",
+      "channel": "exhibition",
+      "accessed": "2026-12-21",
+      "whatItContributes": "2027 亞洲生技大展展品頁。展商寫創百，產品寫 U-Clear 專利甘露糖。沒有寫獨家。"
+    },
+    {
+      "title": "U-Clear® 專利甘露糖",
+      "url": "https://www.chambio.com/products/d-mannose-u-clear/",
+      "publisher": "創百股份有限公司",
+      "channel": "other",
+      "accessed": "2026-12-21",
+      "whatItContributes": "台灣產品頁。規格大於 99%，用量每日 0.5–3 g。沒有寫代理二字，也沒有點名 KEB。"
+    },
+    {
+      "title": "KEB products: D-Mannose (UClear®)",
+      "url": "https://www.kebiotech.com/home/product/index.html",
+      "publisher": "Inner Mongolia Ever Brilliance Biotechnology",
+      "channel": "supplier_site",
+      "accessed": "2026-12-21",
+      "whatItContributes": "原廠產品列表寫 UClear、99% HPLC、CAS 3458-28-4。沒有台灣名單。"
+    },
+    {
+      "title": "Current Urology 2025 UClear trial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12931943/",
+      "publisher": "Current Urology",
+      "channel": "paper",
+      "accessed": "2026-12-21",
+      "whatItContributes": "每次 1.5 g、一日兩次、3 日，以及摘要裡的 p 值。製造商寫昶輝。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-21",
+    "notes": "從展昭 2027 展品頁進入創百產品頁、KEB 產品頁與 2025 年人體試驗。創百頁寫美國大廠，論文寫內蒙古製造，兩處都留下。蔓越莓不是這支。"
+  }
+}

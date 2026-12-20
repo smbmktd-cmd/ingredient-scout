@@ -1,0 +1,166 @@
+{
+  "id": "turkeytailprime",
+  "example": false,
+  "names": {
+    "commonZh": "雲芝子實體萃取",
+    "commonEn": "turkey tail fruiting-body extract",
+    "trade": "TurkeyTailPrime（NuLiv Science 的商品名。頁上亦寫 TurkeyTailPrime™。部落格寫 TurkeyTailPrime）",
+    "scientific": "NuLiv 產品頁寫 Coriolus versicolor 的子實體萃取。平台雲芝同一筆同時列 Coriolus versicolor 與 Trametes versicolor。不是未確認的槐栓菌 Trametes robiniophila，也不是已收錄的香菇菌絲體 AHCC。"
+  },
+  "supply": {
+    "supplierName": "NuLiv Science（產品頁與 Keygredient 寫美國。現行關於頁寫 2000 年在台灣國防醫學院設實驗室）",
+    "supplierCountry": "美國。2014 年一份公司簡報寫總部在台北，現行關於頁沒有再寫總部城市。兩處都留下。",
+    "relationship": "unknown",
+    "taiwanPartyName": "百康貿易、綠茵生技、台灣康田生化科技（三家產品頁都有雲芝原料，都沒有寫 TurkeyTailPrime 或 NuLiv）",
+    "relationshipNote": "2026-12-21 以 TurkeyTailPrime、Turkey Tail Prime、NuLiv、雲芝、Coriolus versicolor、Trametes versicolor、turkey tail，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 NuLiv 產品頁與關於頁、百康雲芝頁、綠茵菌菇列表、康田菇蕈列表。NuLiv 產品頁沒有台灣經銷名單。關於頁只寫 2000 年在台灣國防醫學院設實驗室，沒有寫現行台灣代理。百康頁寫雲芝子實體萃取物、台灣生技大廠製造、產地台灣，沒有寫 NuLiv。綠茵列表有雲芝子實體萃取粉 50%，沒有寫 TurkeyTailPrime。康田列表有雲芝子實體萃取粉 50%，頁上寫本站僅提供資訊、不予產品銷售。同化合物的台灣原料頁不等於這個商品名的代理。發布前再以「TurkeyTailPrime 台灣」與「雲芝 原料 台灣 代理」複查，仍沒有打開到把 TurkeyTailPrime 寫成台灣代理的頁。查核日 2026-12-21。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "雲芝在原料是 1 筆，id 17440，學名 Coriolus versicolor 與 Trametes versicolor，部位子實體、菌絲體，備註空白，不是未確認分類。TurkeyTailPrime 在原料與添加物都是 0 筆。Trametes 另命中未確認的槐栓菌，那不是這支。列名沒有毫克上限。查詢日 2026-12-21。",
+    "lookupDate": "2026-12-21",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "雲芝",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "雲芝",
+        "restrictionNote": "id 17440。學名 Coriolus versicolor（Linn. ex Franchet）, Trametes versicolor (L.: Fr.) Pilat。部位子實體、菌絲體。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "Coriolus 也是這 1 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Trametes",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "雲芝；槐栓菌",
+        "restrictionNote": "雲芝這一筆可供食品使用。槐栓菌 id 16440 學名 Trametes robiniophila，大分類是未確認安全性尚不得使用。",
+        "unconfirmedSafety": true,
+        "note": "這支不是槐栓菌。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "TurkeyTailPrime",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "雲芝",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "中文在添加物 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Coriolus",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "學名在添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "雲芝",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有雲芝、Coriolus 或 TurkeyTailPrime。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-21 官方頁這次沒有打開。限制依查詢助手。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17440。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "NuLiv 產品頁：寫 TurkeyTailPrime 是 Coriolus versicolor 子實體萃取，建議量 500 mg，定位免疫與腸道。頁上沒有寫標準化指標，也沒有人數。這是供應商頁的句子。",
+      "Grand View Research 雲芝市場頁：把 PSP 與 PSK 寫成這個市場的主要多醣，並寫膳食補充品需求。這是市場報告的句子，沒有點名 TurkeyTailPrime。",
+      "2012 年 Phase I：乳癌放射治療後的女性，每日 3、6 或 9 g 雲芝凍乾菌絲體粉末，6 週。摘要寫 9 g 以內可耐受，免疫指標是趨勢。材料寫 Fungi Perfecti 的菌絲體，不是 TurkeyTailPrime。"
+    ],
+    "suggestedDosage": "NuLiv 產品頁寫 500 mg。2012 年 Phase I 用的是每日 3–9 g 菌絲體粉末，不是這個商品名。",
+    "dosageNote": "500 mg 是供應商建議量。3–9 g 是另一份菌絲體材料的試驗用量，不能直接套到 TurkeyTailPrime。平台雲芝這一筆沒有毫克上限。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-21 以 TurkeyTailPrime、NuLiv、Coriolus versicolor 查公開專利，沒有對到標題寫這個商品名的公告號。不把沒查完寫成無。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Phase 1 Clinical Trial of Trametes versicolor in Women with Breast Cancer",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3369477/",
+        "note": "2012。9 名完成者，每日 3、6 或 9 g 凍乾菌絲體，6 週。材料不是 TurkeyTailPrime。這是物種層級的人體資料，不是這個商品名的療效證明。"
+      }
+    ],
+    "note": "Keygredient 寫沒有找到點名 TurkeyTailPrime 的人體試驗。這次也沒有打開到這樣的論文。證據等級記的是物種試驗，卡片上要分開讀。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.grandviewresearch.com/static/img/research/turkey-tail-mushroom-market.png",
+      "localPath": "",
+      "caption": "Grand View Research 雲芝市場報告頁的圖片。不是 TurkeyTailPrime 的產品照。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Turkey Tail Mushroom Market Size And Share Report, 2030",
+      "url": "https://www.grandviewresearch.com/industry-analysis/turkey-tail-mushroom-market-report",
+      "publisher": "Grand View Research",
+      "channel": "industry_report",
+      "accessed": "2026-12-21",
+      "whatItContributes": "市場頁寫 2023 年規模、PSP 與 PSK，以及膳食補充品用途。沒有寫 TurkeyTailPrime，也沒有寫台灣公司。"
+    },
+    {
+      "title": "TurkeyTailPrime",
+      "url": "https://nulivscience.com/ingredients/turkeytailprime",
+      "publisher": "NuLiv Science",
+      "channel": "supplier_site",
+      "accessed": "2026-12-21",
+      "whatItContributes": "商品名、Coriolus versicolor 子實體、建議量 500 mg。沒有標準化百分比。"
+    },
+    {
+      "title": "雲芝子實體萃取物",
+      "url": "https://www.biocom.com.tw/products-detail/Coriolus-versicolor-Extract/",
+      "publisher": "百康貿易",
+      "channel": "other",
+      "accessed": "2026-12-21",
+      "whatItContributes": "台灣原料頁。學名與平台一致，產地寫台灣。沒有寫 TurkeyTailPrime。"
+    },
+    {
+      "title": "Phase 1 Clinical Trial of Trametes versicolor",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3369477/",
+      "publisher": "BMC Complementary and Alternative Medicine",
+      "channel": "paper",
+      "accessed": "2026-12-21",
+      "whatItContributes": "每日 3–9 g 菌絲體的耐受性與免疫趨勢。材料不是這個商品名。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-21",
+    "notes": "從 Grand View Research 的雲芝市場頁進入 NuLiv 的 TurkeyTailPrime 產品頁、2012 年 Phase I，以及百康、綠茵、康田的雲芝原料頁。槐栓菌不是這支。同種原料頁沒有併成這個商品名的代理。"
+  }
+}

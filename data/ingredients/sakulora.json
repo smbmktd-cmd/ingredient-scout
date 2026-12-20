@@ -1,0 +1,206 @@
+{
+  "id": "sakulora",
+  "example": false,
+  "names": {
+    "commonZh": "櫻花來源副乾酪乳酪桿菌 Shidare（熱殺菌後生元）",
+    "commonEn": "heat-killed Lacticaseibacillus paracasei strain Shidare",
+    "trade": "Sakulora（Oryza Oil & Fat Chemical 的商品名。頁上亦寫 Sakulora™、SAKULORA™、さくら乳酸菌、Sakura Lactic Acid Bacteria。粉末規格寫 Sakulora™-P）",
+    "scientific": "Lacticaseibacillus paracasei strain Shidare。專利公開寫寄託番号 NITE ABP-04138，國際公開另寫 NITE BP-04138。兩處編號都留下。從日本枝垂櫻花分離。不是已收錄的 Plenibiotic（Lacticaseibacillus paracasei 327），也不是登盛頁的 LAC-Shield（熱致死副乾酪乳桿菌 MCC1849）。"
+  },
+  "supply": {
+    "supplierName": "Oryza Oil & Fat Chemical Co., Ltd.（オリザ油化株式會社，日本愛知縣一宮市）",
+    "supplierCountry": "日本",
+    "relationship": "unknown",
+    "taiwanPartyName": "菘珊企業股份有限公司（Oryza 中文頁寫台灣聯絡據點）；和司特（產品頁寫櫻花乳酸菌、日本大廠 Oryza 製造）；Shinemate（產品頁寫 SAKULORA™、オリザ油化）",
+    "relationshipNote": "2026-12-21 以 Sakulora、SAKULORA、櫻花乳酸菌、さくら乳酸菌、Shidare、Lacticaseibacillus paracasei Shidare、Oryza、オリザ，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商、distributor 檢索，並打開 Oryza 中文頁、和司特產品頁、Shinemate 中文產品頁，以及菘珊的第三方介紹頁。Oryza 中文頁寫「台灣聯絡據點: 菘珊企業股份有限公司」，地址寫台北市松山區寶清街，沒有寫總代理或獨家。菘珊自己的介紹頁寫「取得 Oryza 油化株式會社的全系列原料總代理」，那是該公司自述，不能升格成原廠證實。和司特頁寫日本大廠 Oryza 製造，沒有寫代理。Shinemate 頁寫原料來自オリザ油化，沒有寫代理。三家都留下，關係維持未確認。unique-tech.com.tw 這次只回到公司名，沒有產品內文。查核日 2026-12-21。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "Sakulora、櫻花乳酸菌、shidare 在原料與添加物都是 0 筆。paracasei 在原料有 2 筆乳酸菌，id 17517 與 id 17721，部位菌體，備註寫可供為食品原料或食品加工使用，不是未確認分類。列名的是菌種，不是這個菌株商品名。查詢日 2026-12-21。",
+    "lookupDate": "2026-12-21",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Sakulora",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "櫻花乳酸菌",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "中文商品描述 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "shidare",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "菌株名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "paracasei",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "乳酸菌；乳酸菌",
+        "restrictionNote": "id 17517 學名 Lactobacillus paracasei。id 17721 學名 Lactobacillus paracasei subsp. paracasei, Lacticaseibacillus paracasei subsp. paracasei。部位都是菌體。備註都是可供為食品原料或食品加工使用。",
+        "unconfirmedSafety": false,
+        "note": "列名的是菌種，沒有寫 Shidare 或熱殺菌。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Sakulora",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名在添加物 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "paracasei",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "學名在添加物 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "乳酸菌",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "中文在添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Sakulora",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 Sakulora、shidare 或 paracasei。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-21 連線 consumer.fda.gov.tw 的原料平臺回應空白，添加物清單出現 SSL_ERROR_SYSCALL，沒有取得官方詳細頁。限制依查詢助手與已下載的食藥署開放資料。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17517 與 id 17721。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Oryza 2026-12-04：日本機能性表示食品受理編號 L568，機能性關与成分寫乳酸菌 Shidare 株，宣稱幫助維持腸道健康與改善排便。機制寫腸道血清素與糞便 IgA，公司寫這兩項在動物試驗確認。建議量寫每日 500 億個菌、Sakulora™-P 每日 50 mg。",
+      "Asia Pacific Food Industry 2026-12-07：泰國 FDA 登記 Sakulora-P，含熱殺菌 Lacticaseibacillus paracasei shidare，可用於五類食品。這是泰國登記，不是台灣許可。",
+      "Functional Foods in Health and Disease 2026：44 名排便次數偏少的成人，每日含 500 億個熱殺菌 Shidare 的 Sakulora 或安慰劑，2 週。摘要寫每週排便次數高於安慰劑；菌相與糞便短鏈脂肪酸沒有顯著差異。小鼠段寫腸道血清素與糞便 IgA 上升。"
+    ],
+    "suggestedDosage": "Oryza 機能性表示與 2026 年人體試驗都寫每日 500 億個熱殺菌菌體，對應 Sakulora™-P 每日 50 mg。",
+    "dosageNote": "50 mg 是供應商的機能性表示用量與那篇 2 週試驗的用量，不是台灣平台的毫克上限。平台乳酸菌這兩筆沒有 CFU 上限。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "JP2026031316A 新規の乳酸菌及びその用途",
+        "url": "https://patents.google.com/patent/JP2026031316A/en",
+        "note": "申請人寫 Oryza Oil and Fat Chemical。摘要寫 Lacticaseibacillus paracasei sp. Shidare，寄託番号 NITE ABP-04138，並列 IgA、血清素、排便、免疫調節與雌馬酚等用途。公開日 2026-02-24，狀態 Pending。讀取日 2026-12-21。"
+      },
+      {
+        "title": "WO2026034560A1 NEW LACTIC ACID BACTERIUM AND APPLICATION THEREOF",
+        "url": "https://patentscope.wipo.int/search/en/WO2026034560",
+        "note": "WIPO 公開寫同一菌株，寄託番号寫 NITE BP-04138，與日本公開的 NITE ABP-04138 用詞不同，都留下。申請人 Oryza。"
+      }
+    ],
+    "note": "這次打開的是公開申請，不是核准專利。沒有再核台灣是否有對應案。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Sakulora™ (Lacticaseibacillus paracasei strain Shidare) improves bowel function: A randomized, double-blind, placebo-controlled trial",
+        "url": "https://www.ffhdj.com/index.php/ffhd/article/view/1883",
+        "note": "Functional Foods in Health and Disease，2026，Vol. 16 No. 2。DOI 10.31989/ffhd.v16i2.1883。44 人、每日 500 億個熱殺菌菌體、2 週。人體段是臨床證據；小鼠血清素與 IgA 是動物證據。"
+      }
+    ],
+    "note": "機能性表示所依據的系統性回顧這次沒有另開全文。雌馬酚那次 11 人觀察是公司稿，沒有安慰劑，不併進證據等級。"
+  },
+  "evidenceLevels": [
+    "animal",
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.apfoodonline.com/wp-content/uploads/2026/12/sakulora-thailand-1024x683.png",
+      "localPath": "",
+      "caption": "Asia Pacific Food Industry 2026-12-07 泰國登記新聞的配圖。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Thailand Approves Cherry Blossom-Derived Probiotic for 5 Food Categories",
+      "url": "https://www.apfoodonline.com/industry/thailand-approves-cherry-blossom-derived-probiotic-for-5-food-categories/",
+      "publisher": "Asia Pacific Food Industry",
+      "channel": "news",
+      "accessed": "2026-12-21",
+      "whatItContributes": "2026-12-07。泰國 FDA 登記 Sakulora-P、熱殺菌菌株與五類食品。沒有寫台灣公司。"
+    },
+    {
+      "title": "Sakulora accepted as a Food with Function Claims",
+      "url": "https://oryza.co.jp/english/2026/12/04/sakulora-sakura-lactic-acid-bacteria-accepted-as-a-food-with-function-claims-compliant-with-prisma-2020-improvement-of-intestinal-health-and-bowel-movements/",
+      "publisher": "Oryza Oil & Fat Chemical",
+      "channel": "supplier_site",
+      "accessed": "2026-12-21",
+      "whatItContributes": "2026-12-04。受理編號 L568、每日 500 億個菌與 50 mg，以及櫻花來源的公司說法。"
+    },
+    {
+      "title": "Sakulora bowel function trial",
+      "url": "https://www.ffhdj.com/index.php/ffhd/article/view/1883",
+      "publisher": "Functional Foods in Health and Disease",
+      "channel": "paper",
+      "accessed": "2026-12-21",
+      "whatItContributes": "44 人、2 週、排便次數的人體試驗摘要，以及小鼠段。"
+    },
+    {
+      "title": "櫻花乳酸菌",
+      "url": "https://healthtake.com.tw/catalog/skin-beauty/sakura-lactic-acid-bacteria/",
+      "publisher": "和司特",
+      "channel": "other",
+      "accessed": "2026-12-21",
+      "whatItContributes": "台灣原料頁。寫副乾酪乳桿菌、熱殺菌、Oryza 製造。沒有寫代理。"
+    },
+    {
+      "title": "ORYZA 中文頁",
+      "url": "https://oryza.co.jp/html/chinese/",
+      "publisher": "Oryza Oil & Fat Chemical",
+      "channel": "supplier_site",
+      "accessed": "2026-12-21",
+      "whatItContributes": "寫台灣聯絡據點為菘珊企業。沒有寫總代理。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-21",
+    "notes": "從 2026-12-07 的泰國登記新聞進入 Oryza 2026-12-04 機能性表示稿、2026 年人體試驗與 JP2026031316A，再對和司特、Shinemate 與 Oryza 中文頁。Plenibiotic 的 327 與 LAC-Shield 的 MCC1849 都不是這個菌株。"
+  }
+}

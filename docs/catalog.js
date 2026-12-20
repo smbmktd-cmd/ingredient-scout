@@ -7,6 +7,894 @@ window.INGREDIENT_CATALOG = {
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-21",
+      "example": false,
+      "notes": "正式五筆。主管道：Sakulora、AgaricusPrime 為新聞；M-16V、U-Clear 為展覽；TurkeyTailPrime 為產業報導。未收：假馬齒莧、松葉菊、總序天冬、麥角硫因、槐樹花來源槲皮素、石榴籽油、韓國當歸、糙蘇。Plenibiotic 的副乾酪乳桿菌 327 不是 Sakulora。Hyabest 的發酵玻尿酸不是這天的品項。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 2026-12-07 的泰國登記新聞進入 Oryza 2026-12-04 機能性表示稿、2026 年人體試驗與 JP2026031316A，再對和司特、Shinemate 與 Oryza 中文頁。Plenibiotic 的 327 與 LAC-Shield 的 MCC1849 都不是這個菌株。",
+            "scoutDate": "2026-12-21"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Oryza 2026-12-04：日本機能性表示食品受理編號 L568，機能性關与成分寫乳酸菌 Shidare 株，宣稱幫助維持腸道健康與改善排便。機制寫腸道血清素與糞便 IgA，公司寫這兩項在動物試驗確認。建議量寫每日 500 億個菌、Sakulora™-P 每日 50 mg。",
+              "Asia Pacific Food Industry 2026-12-07：泰國 FDA 登記 Sakulora-P，含熱殺菌 Lacticaseibacillus paracasei shidare，可用於五類食品。這是泰國登記，不是台灣許可。",
+              "Functional Foods in Health and Disease 2026：44 名排便次數偏少的成人，每日含 500 億個熱殺菌 Shidare 的 Sakulora 或安慰劑，2 週。摘要寫每週排便次數高於安慰劑；菌相與糞便短鏈脂肪酸沒有顯著差異。小鼠段寫腸道血清素與糞便 IgA 上升。"
+            ],
+            "dosageNote": "50 mg 是供應商的機能性表示用量與那篇 2 週試驗的用量，不是台灣平台的毫克上限。平台乳酸菌這兩筆沒有 CFU 上限。",
+            "suggestedDosage": "Oryza 機能性表示與 2026 年人體試驗都寫每日 500 億個熱殺菌菌體，對應 Sakulora™-P 每日 50 mg。"
+          },
+          "evidenceLevels": [
+            "animal",
+            "clinical"
+          ],
+          "example": false,
+          "id": "sakulora",
+          "images": [
+            {
+              "caption": "Asia Pacific Food Industry 2026-12-07 泰國登記新聞的配圖。",
+              "localPath": "",
+              "source": "other",
+              "url": "https://www.apfoodonline.com/wp-content/uploads/2026/12/sakulora-thailand-1024x683.png"
+            }
+          ],
+          "literature": {
+            "note": "機能性表示所依據的系統性回顧這次沒有另開全文。雌馬酚那次 11 人觀察是公司稿，沒有安慰劑，不併進證據等級。",
+            "refs": [
+              {
+                "note": "Functional Foods in Health and Disease，2026，Vol. 16 No. 2。DOI 10.31989/ffhd.v16i2.1883。44 人、每日 500 億個熱殺菌菌體、2 週。人體段是臨床證據；小鼠血清素與 IgA 是動物證據。",
+                "title": "Sakulora™ (Lacticaseibacillus paracasei strain Shidare) improves bowel function: A randomized, double-blind, placebo-controlled trial",
+                "url": "https://www.ffhdj.com/index.php/ffhd/article/view/1883"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "heat-killed Lacticaseibacillus paracasei strain Shidare",
+            "commonZh": "櫻花來源副乾酪乳酪桿菌 Shidare（熱殺菌後生元）",
+            "scientific": "Lacticaseibacillus paracasei strain Shidare。專利公開寫寄託番号 NITE ABP-04138，國際公開另寫 NITE BP-04138。兩處編號都留下。從日本枝垂櫻花分離。不是已收錄的 Plenibiotic（Lacticaseibacillus paracasei 327），也不是登盛頁的 LAC-Shield（熱致死副乾酪乳桿菌 MCC1849）。",
+            "trade": "Sakulora（Oryza Oil & Fat Chemical 的商品名。頁上亦寫 Sakulora™、SAKULORA™、さくら乳酸菌、Sakura Lactic Acid Bacteria。粉末規格寫 Sakulora™-P）"
+          },
+          "patent": {
+            "note": "這次打開的是公開申請，不是核准專利。沒有再核台灣是否有對應案。",
+            "refs": [
+              {
+                "note": "申請人寫 Oryza Oil and Fat Chemical。摘要寫 Lacticaseibacillus paracasei sp. Shidare，寄託番号 NITE ABP-04138，並列 IgA、血清素、排便、免疫調節與雌馬酚等用途。公開日 2026-02-24，狀態 Pending。讀取日 2026-12-21。",
+                "title": "JP2026031316A 新規の乳酸菌及びその用途",
+                "url": "https://patents.google.com/patent/JP2026031316A/en"
+              },
+              {
+                "note": "WIPO 公開寫同一菌株，寄託番号寫 NITE BP-04138，與日本公開的 NITE ABP-04138 用詞不同，都留下。申請人 Oryza。",
+                "title": "WO2026034560A1 NEW LACTIC ACID BACTERIUM AND APPLICATION THEREOF",
+                "url": "https://patentscope.wipo.int/search/en/WO2026034560"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-21",
+              "channel": "news",
+              "publisher": "Asia Pacific Food Industry",
+              "title": "Thailand Approves Cherry Blossom-Derived Probiotic for 5 Food Categories",
+              "url": "https://www.apfoodonline.com/industry/thailand-approves-cherry-blossom-derived-probiotic-for-5-food-categories/",
+              "whatItContributes": "2026-12-07。泰國 FDA 登記 Sakulora-P、熱殺菌菌株與五類食品。沒有寫台灣公司。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "supplier_site",
+              "publisher": "Oryza Oil & Fat Chemical",
+              "title": "Sakulora accepted as a Food with Function Claims",
+              "url": "https://oryza.co.jp/english/2026/12/04/sakulora-sakura-lactic-acid-bacteria-accepted-as-a-food-with-function-claims-compliant-with-prisma-2020-improvement-of-intestinal-health-and-bowel-movements/",
+              "whatItContributes": "2026-12-04。受理編號 L568、每日 500 億個菌與 50 mg，以及櫻花來源的公司說法。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "paper",
+              "publisher": "Functional Foods in Health and Disease",
+              "title": "Sakulora bowel function trial",
+              "url": "https://www.ffhdj.com/index.php/ffhd/article/view/1883",
+              "whatItContributes": "44 人、2 週、排便次數的人體試驗摘要，以及小鼠段。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "other",
+              "publisher": "和司特",
+              "title": "櫻花乳酸菌",
+              "url": "https://healthtake.com.tw/catalog/skin-beauty/sakura-lactic-acid-bacteria/",
+              "whatItContributes": "台灣原料頁。寫副乾酪乳桿菌、熱殺菌、Oryza 製造。沒有寫代理。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "supplier_site",
+              "publisher": "Oryza Oil & Fat Chemical",
+              "title": "ORYZA 中文頁",
+              "url": "https://oryza.co.jp/html/chinese/",
+              "whatItContributes": "寫台灣聯絡據點為菘珊企業。沒有寫總代理。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-21 以 Sakulora、SAKULORA、櫻花乳酸菌、さくら乳酸菌、Shidare、Lacticaseibacillus paracasei Shidare、Oryza、オリザ，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商、distributor 檢索，並打開 Oryza 中文頁、和司特產品頁、Shinemate 中文產品頁，以及菘珊的第三方介紹頁。Oryza 中文頁寫「台灣聯絡據點: 菘珊企業股份有限公司」，地址寫台北市松山區寶清街，沒有寫總代理或獨家。菘珊自己的介紹頁寫「取得 Oryza 油化株式會社的全系列原料總代理」，那是該公司自述，不能升格成原廠證實。和司特頁寫日本大廠 Oryza 製造，沒有寫代理。Shinemate 頁寫原料來自オリザ油化，沒有寫代理。三家都留下，關係維持未確認。unique-tech.com.tw 這次只回到公司名，沒有產品內文。查核日 2026-12-21。",
+            "supplierCountry": "日本",
+            "supplierName": "Oryza Oil & Fat Chemical Co., Ltd.（オリザ油化株式會社，日本愛知縣一宮市）",
+            "taiwanPartyName": "菘珊企業股份有限公司（Oryza 中文頁寫台灣聯絡據點）；和司特（產品頁寫櫻花乳酸菌、日本大廠 Oryza 製造）；Shinemate（產品頁寫 SAKULORA™、オリザ油化）"
+          },
+          "tfda": {
+            "evidenceNotes": "Sakulora、櫻花乳酸菌、shidare 在原料與添加物都是 0 筆。paracasei 在原料有 2 筆乳酸菌，id 17517 與 id 17721，部位菌體，備註寫可供為食品原料或食品加工使用，不是未確認分類。列名的是菌種，不是這個菌株商品名。查詢日 2026-12-21。",
+            "lookupDate": "2026-12-21",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-21 連線 consumer.fda.gov.tw 的原料平臺回應空白，添加物清單出現 SSL_ERROR_SYSCALL，沒有取得官方詳細頁。限制依查詢助手與已下載的食藥署開放資料。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17517 與 id 17721。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Sakulora",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "櫻花乳酸菌",
+                "matchedName": "",
+                "note": "中文商品描述 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "shidare",
+                "matchedName": "",
+                "note": "菌株名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "paracasei",
+                "matchedName": "乳酸菌；乳酸菌",
+                "note": "列名的是菌種，沒有寫 Shidare 或熱殺菌。",
+                "restrictionNote": "id 17517 學名 Lactobacillus paracasei。id 17721 學名 Lactobacillus paracasei subsp. paracasei, Lacticaseibacillus paracasei subsp. paracasei。部位都是菌體。備註都是可供為食品原料或食品加工使用。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Sakulora",
+                "matchedName": "",
+                "note": "商品名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "paracasei",
+                "matchedName": "",
+                "note": "學名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "乳酸菌",
+                "matchedName": "",
+                "note": "中文在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Sakulora",
+                "matchedName": "",
+                "note": "更新歷程沒有 Sakulora、shidare 或 paracasei。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 森永展商頁進入 M-16V 產品頁、登盛產品頁、2014 年早產兒試驗與 2018 年系統性回顧。BB536 與 M-63 不是這張卡。",
+            "scoutDate": "2026-12-21"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "森永 M-16V 產品頁：寫這株是研究較多的嬰兒用菌株，並列 2013 年美國 GRAS 通知可用於食品與嬰兒用途、2016 年列入中國嬰幼兒食品可用菌株。頁上寫截至 2024 年 9 月超過 120 項研究。這是供應商頁的句子。",
+              "SupplySide Global 2026 展商頁：森永把 M-16V 列在 HRB 菌株組合，攤位寫 6557 與 6253F。展商說明沒有寫每日 CFU。",
+              "2014 年 PLOS ONE：159 名妊娠未滿 33 週的早產兒，每日 3×10^9 CFU 或安慰劑。摘要寫補充組糞便 B. breve 檢出比例上升，沒有不良事件，壞死性腸炎第二期以上只在安慰劑組出現 1 例。",
+              "2018 年 JPEN 系統性回顧：5 項隨機試驗、482 名早產兒。摘要寫隨機試驗的統合沒有看到壞死性腸炎、晚發敗血症、死亡或達到全腸道餵養日數的顯著好處，證據品質評為很低。"
+            ],
+            "dosageNote": "3×10^9 CFU 是早產兒試驗用量。2×10^10 CFU 是 2025 年成人皮膚試驗用量。兩者都不是台灣法規上限。平台這一筆沒有 CFU 上限。",
+            "suggestedDosage": "2014 年早產兒試驗寫每日 3×10^9 CFU。2025 年成人女性皮膚試驗寫每日兩包、每包 1×10^10 CFU。森永這次打開的產品頁沒有印統一的每日 CFU。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "m16v",
+          "images": [
+            {
+              "caption": "SupplySide Global 2026 森永展商頁的圖片。畫面是展商識別，不是菌株顯微照片。",
+              "localPath": "",
+              "source": "exhibition",
+              "url": "https://static.swapcard.com/public/images/1444718cbe71447f8424d0518ca7ffaf.png"
+            }
+          ],
+          "literature": {
+            "note": "森永頁的 120 項研究沒有逐篇點過。2016 年回溯世代研究只出現在森永療效頁，這次沒有另對全文，不併進證據等級。",
+            "refs": [
+              {
+                "note": "PLOS ONE，2014。隨機雙盲試驗，159 名早產兒，每日 3×10^9 CFU。主要結果是糞便菌量，不是臨床疾病終點。",
+                "title": "Effect of Bifidobacterium breve M-16V Supplementation on Fecal Bifidobacteria in Preterm Neonates",
+                "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0089511"
+              },
+              {
+                "note": "JPEN，2018。PMID 28796951。隨機試驗統合沒有顯著臨床好處，作者寫證據品質很低。",
+                "title": "Bifidobacterium breve M-16V as a Probiotic for Preterm Infants: A Strain-Specific Systematic Review",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/28796951/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Bifidobacterium breve M-16V",
+            "commonZh": "短雙歧桿菌 M-16V",
+            "scientific": "Bifidobacterium breve M-16V。森永頁寫 1963 年從健康嬰兒分離。平台乳酸菌這一筆的學名是 Bifidobacterium breve，沒有寫 M-16V。不是已收錄的長雙歧桿菌，也不是動物雙歧桿菌乳亞種。",
+            "trade": "M-16V（Morinaga Milk Industry 的菌株商品名。登盛頁寫森永比菲德氏短雙歧桿菌 M-16V。SupplySide Global 2026 展商頁寫 M-16V）"
+          },
+          "patent": {
+            "note": "2026-12-21 以 M-16V、Bifidobacterium breve M-16V、Morinaga 查公開專利，沒有對到標題寫這個菌株、申請人為森永的公告號。不把沒查完寫成無。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-21",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global",
+              "title": "Morinaga Milk Industry Co., Ltd. at SupplySide Global 2026",
+              "url": "https://attendees.supplysideshow.com/event/supplyside-global-2026-1/exhibitor/RXhoaWJpdG9yXzI1MTMwOTk=",
+              "whatItContributes": "展商頁把 M-16V 列在森永 HRB 組合，並寫攤位 6557 與 6253F。沒有寫台灣公司。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "supplier_site",
+              "publisher": "Morinaga Milk Industry",
+              "title": "B. breve M-16V",
+              "url": "https://morinagamilk-ingredients.com/probiotics/m16v/",
+              "whatItContributes": "1963 年分離、GRAS、中國嬰幼兒菌株清單，以及研究篇數的公司說法。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "other",
+              "publisher": "登盛企業股份有限公司",
+              "title": "森永比菲德氏短雙歧桿菌 M-16V",
+              "url": "https://www.masterasia.com.tw/content.php?id=6014",
+              "whatItContributes": "台灣公司產品頁。把 M-16V 列在森永獨家原料名單。沒有寫原廠授權字樣。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "paper",
+              "publisher": "PLOS ONE",
+              "title": "PLOS ONE 2014 M-16V preterm trial",
+              "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0089511",
+              "whatItContributes": "159 名早產兒、每日 3×10^9 CFU 的隨機試驗摘要。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "paper",
+              "publisher": "JPEN",
+              "title": "PubMed 28796951，M-16V 早產兒系統性回顧",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/28796951/",
+              "whatItContributes": "隨機試驗統合沒有顯著臨床好處，證據品質很低。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-21 以 M-16V、M16V、短雙歧桿菌、Bifidobacterium breve M-16V、森永、Morinaga，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開登盛的森永品牌頁、關於登盛、益生菌列表與產品介紹。森永品牌頁把 M-16V 列在「獨家益生菌及天然乳原料」。關於登盛寫自己代理國內外原料，服務項目點名森永 BB536、B3、乳鐵蛋白與 LAC-Shield，那一條沒有再寫 M-16V。益生菌列表與產品介紹都有 M-16V。這些是登盛自己的頁，不是森永官網的台灣名單。這次打開的森永 M-16V 頁沒有台灣經銷名單，不能升格成原廠證實的獨家。查核日 2026-12-21。",
+            "supplierCountry": "日本",
+            "supplierName": "Morinaga Milk Industry Co., Ltd.（森永乳業。SupplySide 展商頁寫美國子公司 Morinaga Nutritional Foods）",
+            "taiwanPartyName": "登盛企業股份有限公司（Masterasia。地址寫台北市內湖區港墘路189號9樓）"
+          },
+          "tfda": {
+            "evidenceNotes": "M-16V 在原料與添加物都是 0 筆。Bifidobacterium breve 在原料是 1 筆，id 17497，中文乳酸菌，部位菌體，備註寫可供為食品原料或食品加工使用，不是未確認分類。列名的是菌種，不是 M-16V 這個菌株名。查詢日 2026-12-21。",
+            "lookupDate": "2026-12-21",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-21 官方原料平臺與添加物清單這次沒有打開。限制依查詢助手。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17497。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "M-16V",
+                "matchedName": "",
+                "note": "菌株商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Bifidobacterium breve",
+                "matchedName": "乳酸菌",
+                "note": "breve 與 Bifidobacterium breve 都是這 1 筆。",
+                "restrictionNote": "id 17497。學名 Bifidobacterium breve。部位菌體。備註：可供為食品原料或食品加工使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "短雙歧",
+                "matchedName": "",
+                "note": "中文俗名這次是 0 筆。平台用乳酸菌當中文名。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "M-16V",
+                "matchedName": "",
+                "note": "商品名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "breve",
+                "matchedName": "",
+                "note": "學名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "breve",
+                "matchedName": "",
+                "note": "更新歷程沒有 breve 或 M-16V。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從展昭 2027 展品頁進入創百產品頁、KEB 產品頁與 2025 年人體試驗。創百頁寫美國大廠，論文寫內蒙古製造，兩處都留下。蔓越莓不是這支。",
+            "scoutDate": "2026-12-21"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "創百產品頁：寫 U-Clear 是美國機能性原料大廠研發的專利甘露糖，純度大於 99%，並寫人體臨床、1 日有感、3 日舒緩。頁上沒有點名 KEB。這是經銷頁的句子。",
+              "KEB 產品頁：D-Mannose (UClear®)，規格 99% HPLC，劑型粉末與顆粒，CAS 3458-28-4。",
+              "Current Urology 2025：有至少兩項單純泌尿道感染症狀的女性，UClear 每次 1.5 g、一日兩次、共 3 日，或安慰劑。摘要寫總症狀嚴重度沒有顯著差異；3 日後困擾分數低於安慰劑（p = 0.027）；第 4 日頻尿完全緩解 43% 對 20%（p = 0.032）。論文寫製造商是 Inner Mongolia Ever Brilliance。"
+            ],
+            "dosageNote": "0.5–3 g 是創百頁的用量區間。每日 3 g 是 2025 年 3 日試驗的用量。平台甘露糖這一筆沒有克數上限。",
+            "suggestedDosage": "創百頁寫每日 0.5–3 g。2025 年試驗寫每次 1.5 g、一日兩次、連續 3 日，合計每日 3 g。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "u-clear",
+          "images": [
+            {
+              "caption": "展昭 2027 亞洲美容保養．生技保健大展的 U-Clear 展品圖。",
+              "localPath": "",
+              "source": "exhibition",
+              "url": "https://www.chanchao.com.tw/exhibitorservicefiles/products/DMCB2026_218786_211143_L.webp"
+            }
+          ],
+          "literature": {
+            "note": "ClinicalTrials.gov NCT06719115 與這篇是同一項試驗。創百頁的 93% 這次沒有對到這篇摘要裡的同一個數字，不併進結論。",
+            "refs": [
+              {
+                "note": "Current Urology，2025。PMID 41743922。UClear 每次 1.5 g、一日兩次、3 日。總嚴重度沒有顯著差異，困擾分數與頻尿完全緩解有差異。",
+                "title": "A randomized, triple-blind, placebo-controlled, parallel study of the efficacy of D-mannose for urinary tract infection symptoms in women",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12931943/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "D-mannose",
+            "commonZh": "D-甘露糖",
+            "scientific": "不適用植物學名。成分是 D-甘露糖，CAS 3458-28-4。KEB 產品頁寫純度 99% HPLC，來源寫玉米與樺木。不是甘露醇，也不是已收錄的葡萄糖胺。",
+            "trade": "U-Clear（創百頁寫 U-Clear®、U-Clear™。KEB 產品頁寫 UClear®。展昭頁寫 U-Clear™。幾種寫法都留下）"
+          },
+          "patent": {
+            "note": "創百與展昭頁寫專利與雙專利，KEB 公開資料寫有多件專利申請。這次沒有對到寫明 UClear 的公告號，所以維持 unknown，不填無。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-21",
+              "channel": "exhibition",
+              "publisher": "展昭國際企業",
+              "title": "U-Clear™ 專利甘露糖",
+              "url": "https://www.chanchao.com.tw/healthcos/visitorProductDetail.asp?no=211143",
+              "whatItContributes": "2027 亞洲生技大展展品頁。展商寫創百，產品寫 U-Clear 專利甘露糖。沒有寫獨家。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "other",
+              "publisher": "創百股份有限公司",
+              "title": "U-Clear® 專利甘露糖",
+              "url": "https://www.chambio.com/products/d-mannose-u-clear/",
+              "whatItContributes": "台灣產品頁。規格大於 99%，用量每日 0.5–3 g。沒有寫代理二字，也沒有點名 KEB。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "supplier_site",
+              "publisher": "Inner Mongolia Ever Brilliance Biotechnology",
+              "title": "KEB products: D-Mannose (UClear®)",
+              "url": "https://www.kebiotech.com/home/product/index.html",
+              "whatItContributes": "原廠產品列表寫 UClear、99% HPLC、CAS 3458-28-4。沒有台灣名單。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "paper",
+              "publisher": "Current Urology",
+              "title": "Current Urology 2025 UClear trial",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12931943/",
+              "whatItContributes": "每次 1.5 g、一日兩次、3 日，以及摘要裡的 p 值。製造商寫昶輝。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-21 以 U-Clear、UClear、U-Clear™、甘露糖、D-mannose、D-甘露糖、KEB、昶輝，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開創百中文產品頁、創百歐美品牌列表、展昭 2027 展品頁與 KEB 產品頁。創百產品頁列出 U-Clear 專利甘露糖，規格寫 D-甘露糖大於 99%，用量寫每日 0.5–3 g，沒有寫代理、經銷或獨家。展昭頁把創百列為展商，產品是 U-Clear。KEB 產品頁列出 UClear，沒有台灣名單。2023 年昶輝半年報寫公司不設經銷商，客戶裡有貿易類客戶；那是 2023 年的句子，不能直接當成 2026 年的台灣關係。名稱先填創百，關係維持未確認。查核日 2026-12-21。",
+            "supplierCountry": "中國。製造地論文與產品頁寫內蒙古。美國子公司地址寫加州 Chino。",
+            "supplierName": "Inner Mongolia Ever Brilliance Biotechnology Co., Ltd.（KEB、內蒙古昶輝生物。2025 年論文寫製造商是這家。商標登記寫 KEB Nutraceutical USA Inc.）",
+            "taiwanPartyName": "創百股份有限公司（Chambio。地址寫台中市北區文心路四段208-1號5樓）"
+          },
+          "tfda": {
+            "evidenceNotes": "甘露糖在原料是 1 筆，id 17401，外文 D-Mannose，學名與部位空白，備註空白，分類是可供食品使用，不是未確認。U-Clear、UClear 在原料與添加物都是 0 筆。添加物沒有甘露糖。列名沒有每日克數上限。查詢日 2026-12-21。",
+            "lookupDate": "2026-12-21",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-21 官方頁這次沒有打開。限制依查詢助手。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17401。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "甘露糖",
+                "matchedName": "甘露糖",
+                "note": "mannose 與 D-Mannose 都是這 1 筆。",
+                "restrictionNote": "id 17401。外文 D-Mannose。學名空白。部位空白。備註空白。大分類可供食品使用之原料。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "U-Clear",
+                "matchedName": "",
+                "note": "商品名 0 筆。UClear 也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "甘露糖",
+                "matchedName": "",
+                "note": "中文在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "mannose",
+                "matchedName": "",
+                "note": "外文在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "U-Clear",
+                "matchedName": "",
+                "note": "商品名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "甘露糖",
+                "matchedName": "",
+                "note": "更新歷程沒有甘露糖、mannose 或 U-Clear。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Grand View Research 的雲芝市場頁進入 NuLiv 的 TurkeyTailPrime 產品頁、2012 年 Phase I，以及百康、綠茵、康田的雲芝原料頁。槐栓菌不是這支。同種原料頁沒有併成這個商品名的代理。",
+            "scoutDate": "2026-12-21"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "NuLiv 產品頁：寫 TurkeyTailPrime 是 Coriolus versicolor 子實體萃取，建議量 500 mg，定位免疫與腸道。頁上沒有寫標準化指標，也沒有人數。這是供應商頁的句子。",
+              "Grand View Research 雲芝市場頁：把 PSP 與 PSK 寫成這個市場的主要多醣，並寫膳食補充品需求。這是市場報告的句子，沒有點名 TurkeyTailPrime。",
+              "2012 年 Phase I：乳癌放射治療後的女性，每日 3、6 或 9 g 雲芝凍乾菌絲體粉末，6 週。摘要寫 9 g 以內可耐受，免疫指標是趨勢。材料寫 Fungi Perfecti 的菌絲體，不是 TurkeyTailPrime。"
+            ],
+            "dosageNote": "500 mg 是供應商建議量。3–9 g 是另一份菌絲體材料的試驗用量，不能直接套到 TurkeyTailPrime。平台雲芝這一筆沒有毫克上限。",
+            "suggestedDosage": "NuLiv 產品頁寫 500 mg。2012 年 Phase I 用的是每日 3–9 g 菌絲體粉末，不是這個商品名。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "turkeytailprime",
+          "images": [
+            {
+              "caption": "Grand View Research 雲芝市場報告頁的圖片。不是 TurkeyTailPrime 的產品照。",
+              "localPath": "",
+              "source": "other",
+              "url": "https://www.grandviewresearch.com/static/img/research/turkey-tail-mushroom-market.png"
+            }
+          ],
+          "literature": {
+            "note": "Keygredient 寫沒有找到點名 TurkeyTailPrime 的人體試驗。這次也沒有打開到這樣的論文。證據等級記的是物種試驗，卡片上要分開讀。",
+            "refs": [
+              {
+                "note": "2012。9 名完成者，每日 3、6 或 9 g 凍乾菌絲體，6 週。材料不是 TurkeyTailPrime。這是物種層級的人體資料，不是這個商品名的療效證明。",
+                "title": "Phase 1 Clinical Trial of Trametes versicolor in Women with Breast Cancer",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3369477/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "turkey tail fruiting-body extract",
+            "commonZh": "雲芝子實體萃取",
+            "scientific": "NuLiv 產品頁寫 Coriolus versicolor 的子實體萃取。平台雲芝同一筆同時列 Coriolus versicolor 與 Trametes versicolor。不是未確認的槐栓菌 Trametes robiniophila，也不是已收錄的香菇菌絲體 AHCC。",
+            "trade": "TurkeyTailPrime（NuLiv Science 的商品名。頁上亦寫 TurkeyTailPrime™。部落格寫 TurkeyTailPrime）"
+          },
+          "patent": {
+            "note": "2026-12-21 以 TurkeyTailPrime、NuLiv、Coriolus versicolor 查公開專利，沒有對到標題寫這個商品名的公告號。不把沒查完寫成無。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-21",
+              "channel": "industry_report",
+              "publisher": "Grand View Research",
+              "title": "Turkey Tail Mushroom Market Size And Share Report, 2030",
+              "url": "https://www.grandviewresearch.com/industry-analysis/turkey-tail-mushroom-market-report",
+              "whatItContributes": "市場頁寫 2023 年規模、PSP 與 PSK，以及膳食補充品用途。沒有寫 TurkeyTailPrime，也沒有寫台灣公司。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "supplier_site",
+              "publisher": "NuLiv Science",
+              "title": "TurkeyTailPrime",
+              "url": "https://nulivscience.com/ingredients/turkeytailprime",
+              "whatItContributes": "商品名、Coriolus versicolor 子實體、建議量 500 mg。沒有標準化百分比。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "other",
+              "publisher": "百康貿易",
+              "title": "雲芝子實體萃取物",
+              "url": "https://www.biocom.com.tw/products-detail/Coriolus-versicolor-Extract/",
+              "whatItContributes": "台灣原料頁。學名與平台一致，產地寫台灣。沒有寫 TurkeyTailPrime。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "paper",
+              "publisher": "BMC Complementary and Alternative Medicine",
+              "title": "Phase 1 Clinical Trial of Trametes versicolor",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3369477/",
+              "whatItContributes": "每日 3–9 g 菌絲體的耐受性與免疫趨勢。材料不是這個商品名。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-21 以 TurkeyTailPrime、Turkey Tail Prime、NuLiv、雲芝、Coriolus versicolor、Trametes versicolor、turkey tail，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 NuLiv 產品頁與關於頁、百康雲芝頁、綠茵菌菇列表、康田菇蕈列表。NuLiv 產品頁沒有台灣經銷名單。關於頁只寫 2000 年在台灣國防醫學院設實驗室，沒有寫現行台灣代理。百康頁寫雲芝子實體萃取物、台灣生技大廠製造、產地台灣，沒有寫 NuLiv。綠茵列表有雲芝子實體萃取粉 50%，沒有寫 TurkeyTailPrime。康田列表有雲芝子實體萃取粉 50%，頁上寫本站僅提供資訊、不予產品銷售。同化合物的台灣原料頁不等於這個商品名的代理。發布前再以「TurkeyTailPrime 台灣」與「雲芝 原料 台灣 代理」複查，仍沒有打開到把 TurkeyTailPrime 寫成台灣代理的頁。查核日 2026-12-21。",
+            "supplierCountry": "美國。2014 年一份公司簡報寫總部在台北，現行關於頁沒有再寫總部城市。兩處都留下。",
+            "supplierName": "NuLiv Science（產品頁與 Keygredient 寫美國。現行關於頁寫 2000 年在台灣國防醫學院設實驗室）",
+            "taiwanPartyName": "百康貿易、綠茵生技、台灣康田生化科技（三家產品頁都有雲芝原料，都沒有寫 TurkeyTailPrime 或 NuLiv）"
+          },
+          "tfda": {
+            "evidenceNotes": "雲芝在原料是 1 筆，id 17440，學名 Coriolus versicolor 與 Trametes versicolor，部位子實體、菌絲體，備註空白，不是未確認分類。TurkeyTailPrime 在原料與添加物都是 0 筆。Trametes 另命中未確認的槐栓菌，那不是這支。列名沒有毫克上限。查詢日 2026-12-21。",
+            "lookupDate": "2026-12-21",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-21 官方頁這次沒有打開。限制依查詢助手。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17440。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "雲芝",
+                "matchedName": "雲芝",
+                "note": "Coriolus 也是這 1 筆。",
+                "restrictionNote": "id 17440。學名 Coriolus versicolor（Linn. ex Franchet）, Trametes versicolor (L.: Fr.) Pilat。部位子實體、菌絲體。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Trametes",
+                "matchedName": "雲芝；槐栓菌",
+                "note": "這支不是槐栓菌。",
+                "restrictionNote": "雲芝這一筆可供食品使用。槐栓菌 id 16440 學名 Trametes robiniophila，大分類是未確認安全性尚不得使用。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "TurkeyTailPrime",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "雲芝",
+                "matchedName": "",
+                "note": "中文在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Coriolus",
+                "matchedName": "",
+                "note": "學名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "雲芝",
+                "matchedName": "",
+                "note": "更新歷程沒有雲芝、Coriolus 或 TurkeyTailPrime。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NuLiv 2026-07-31 的機能菇配方文章進入 AgaricusPrime 產品頁、2011 年人體試驗，以及若亞方舟、禾鑫、康田、綠茵的巴西蘑菇原料頁。洋菇與岩出 101 株都沒有併成這個商品名。",
+            "scoutDate": "2026-12-21"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "NuLiv 產品頁：寫 AgaricusPrime 是 Agaricus blazei Murrill 子實體萃取，多醣標準化 40%，建議量 500 mg，定位免疫與活力。頁上沒有人數。這是供應商頁的句子。",
+              "NuLiv 2026-07-31 部落格：把 AgaricusPrime 列在 Prime 系列，寫免疫與活力，並寫有一般與有機選項。文中的市場規模是公司引用的產業數字，這次沒有另核原始報告。",
+              "2011 年 Scandinavian Journal of Immunology：57 名老年女性，每日 900 mg 巴西蘑菇乾萃取或安慰劑，60 日。摘要寫 IL-6、IFN-γ、TNF-α 都沒有可測得的變化。材料不是 AgaricusPrime。"
+            ],
+            "dosageNote": "500 mg 是供應商建議量，也是若亞方舟另一個品名的建議量。900 mg 是 2011 年試驗用量。平台這一筆沒有毫克上限。",
+            "suggestedDosage": "NuLiv 產品頁寫 500 mg。若亞方舟的台灣巴西蘑菇萃取頁也寫建議每日 500 mg，那是另一個品名。2011 年試驗寫每日 900 mg 乾萃取。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "agaricusprime",
+          "images": [
+            {
+              "caption": "若亞方舟巴西蘑菇子實體萃取粉的商品圖。這是同種原料，不是 AgaricusPrime 的包裝。",
+              "localPath": "",
+              "source": "other",
+              "url": "https://shop.noahsark.com.tw/images/202607/goods_img/41696_G_1784085044746.jpg"
+            }
+          ],
+          "literature": {
+            "note": "Keygredient 寫沒有找到點名 AgaricusPrime 的人體試驗。這次引用的是物種試驗，而且結果是沒有看到細胞激素變化。不把供應商的免疫句子寫成這篇的結論。",
+            "refs": [
+              {
+                "note": "Scandinavian Journal of Immunology，2011。57 名老年女性，每日 900 mg 乾萃取，60 日。三種細胞激素沒有可測得的變化。材料不是 AgaricusPrime。",
+                "title": "Agaricus blazei Murrill and Inflammatory Mediators in Elderly Women: A Randomized Clinical Trial",
+                "url": "https://doi.org/10.1111/j.1365-3083.2011.02656.x"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Agaricus blazei extract",
+            "commonZh": "巴西蘑菇（姬松茸）萃取",
+            "scientific": "Agaricus blazei Murrill。NuLiv 產品頁寫子實體萃取，並寫另有發酵菌絲體與有機規格。平台中文名是巴西蘑菇、姬松茸、太陽菇，學名 Agaricus blazei Murrill，部位子實體、菌絲體。不是洋菇 Agaricus bisporus。富士國際頁的岩出 101 株是另一個品系名稱，這次沒有把它併成 AgaricusPrime。",
+            "trade": "AgaricusPrime（NuLiv Science 的商品名。頁上亦寫 AgaricusPrime™。NXT 目錄另寫 ABMPrime，並把部位寫成菌絲體，與原廠頁的子實體不一致，都留下）"
+          },
+          "patent": {
+            "note": "2026-12-21 以 AgaricusPrime、NuLiv、Agaricus blazei 查公開專利，沒有對到標題寫這個商品名的公告號。若亞方舟頁寫台灣專利巴西蘑菇，沒有印專利號，不併進這張卡的專利狀態。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-21",
+              "channel": "news",
+              "publisher": "NuLiv Science",
+              "title": "Formulating with Functional Mushrooms: What Every Brand Should Know in 2026",
+              "url": "https://nulivscience.com/blog/formulating-with-functional-mushrooms-what-every-brand-should-know-in-2026",
+              "whatItContributes": "2026-07-31。把 AgaricusPrime 寫成 Agaricus blazei Murrill 的免疫與活力原料。沒有寫台灣公司。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "supplier_site",
+              "publisher": "NuLiv Science",
+              "title": "AgaricusPrime",
+              "url": "https://nulivscience.com/ingredients/agaricusprime",
+              "whatItContributes": "子實體萃取、多醣 40%、建議量 500 mg，以及另有菌絲體規格。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "other",
+              "publisher": "若亞方舟國際貿易有限公司",
+              "title": "巴西蘑菇子實體萃取粉",
+              "url": "https://shop.noahsark.com.tw/product/41696",
+              "whatItContributes": "台灣原料頁。學名 Agaricus blazei Murrill，原產地台灣，建議每日 500 mg。沒有寫 AgaricusPrime。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "paper",
+              "publisher": "Scandinavian Journal of Immunology",
+              "title": "Agaricus blazei and inflammatory mediators in elderly women",
+              "url": "https://doi.org/10.1111/j.1365-3083.2011.02656.x",
+              "whatItContributes": "每日 900 mg、60 日，三種細胞激素沒有可測得的變化。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-21 以 AgaricusPrime、Agaricus Prime、ABMPrime、NuLiv、巴西蘑菇、姬松茸、Agaricus blazei，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 NuLiv 產品頁、若亞方舟產品頁、禾鑫原料列表、康田菇蕈列表與綠茵菌菇列表。NuLiv 產品頁沒有台灣經銷名單。若亞方舟頁寫巴西蘑菇子實體萃取粉、學名 Agaricus blazei Murrill、原產地台灣，頁尾寫代理商是若亞方舟，沒有寫被代理的原廠，也沒有寫 AgaricusPrime。禾鑫列表有巴西蘑菇，學名寫 Agaricus blazei Murill。康田列表有巴西蘑菇與姬松茸，並寫本站不予產品銷售。綠茵列表有巴西蘑菇萃取粉。同化合物的台灣原料頁不等於這個商品名的代理。發布前再以「AgaricusPrime 台灣」複查，仍沒有打開到點名這個商品名的台灣代理頁。查核日 2026-12-21。",
+            "supplierCountry": "美國。2014 年公司簡報寫總部在台北，現行關於頁沒有再寫總部城市。兩處都留下。",
+            "supplierName": "NuLiv Science（Keygredient 寫美國。NXT 目錄地址寫佛羅里達州 Riverview，那是目錄站地址，不是原廠頁上的工廠）",
+            "taiwanPartyName": "若亞方舟國際貿易有限公司、綠茵生技、禾鑫生技素材、台灣康田生化科技（產品或列表頁有巴西蘑菇或姬松茸原料，都沒有寫 AgaricusPrime 或 NuLiv）"
+          },
+          "tfda": {
+            "evidenceNotes": "姬松茸、巴西蘑菇與 Agaricus blazei 在原料都是同一筆，id 17423，中文巴西蘑菇、姬松茸、太陽菇，學名 Agaricus blazei Murrill，部位子實體、菌絲體，備註空白，不是未確認分類。AgaricusPrime 在原料與添加物都是 0 筆。列名沒有毫克上限。查詢日 2026-12-21。",
+            "lookupDate": "2026-12-21",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-21 官方頁這次沒有打開。限制依查詢助手。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17423。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "姬松茸",
+                "matchedName": "巴西蘑菇；姬松茸；太陽菇",
+                "note": "巴西蘑菇與 Agaricus blazei 都是這 1 筆。",
+                "restrictionNote": "id 17423。外文 Brazil mushroom。學名 Agaricus blazei Murrill。部位子實體、菌絲體。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "AgaricusPrime",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "姬松茸",
+                "matchedName": "",
+                "note": "中文在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Agaricus",
+                "matchedName": "",
+                "note": "學名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "姬松茸",
+                "matchedName": "",
+                "note": "更新歷程沒有姬松茸、Agaricus blazei 或 AgaricusPrime。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-21 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-20",
       "example": false,
       "notes": "正式五筆。主管道：Silexan 為新聞；LGG、Linnea 紅花苜蓿、築野 γ-穀維素為展覽；Litesse 為產業報導。未收：銀杏葉、東革阿里、蒺藜、淫羊藿、阿洛酮糖、角蛋白純化物、神經醯胺純化物、菸鹼醯胺核糖這次沒有列名。漢馨的 Lesaffre LRGG 不是 Novonesis LGG。來裕的 NioSkin RCL40 是化妝品葉萃取，不是 Linnea 膳食粉。築野純粉頁寫醫藥與化粧品用途。",
@@ -40023,6 +40911,162 @@ window.INGREDIENT_CATALOG = {
     {
       "discovery": {
         "channel": "news",
+        "notes": "從 NuLiv 2026-07-31 的機能菇配方文章進入 AgaricusPrime 產品頁、2011 年人體試驗，以及若亞方舟、禾鑫、康田、綠茵的巴西蘑菇原料頁。洋菇與岩出 101 株都沒有併成這個商品名。",
+        "scoutDate": "2026-12-21"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "NuLiv 產品頁：寫 AgaricusPrime 是 Agaricus blazei Murrill 子實體萃取，多醣標準化 40%，建議量 500 mg，定位免疫與活力。頁上沒有人數。這是供應商頁的句子。",
+          "NuLiv 2026-07-31 部落格：把 AgaricusPrime 列在 Prime 系列，寫免疫與活力，並寫有一般與有機選項。文中的市場規模是公司引用的產業數字，這次沒有另核原始報告。",
+          "2011 年 Scandinavian Journal of Immunology：57 名老年女性，每日 900 mg 巴西蘑菇乾萃取或安慰劑，60 日。摘要寫 IL-6、IFN-γ、TNF-α 都沒有可測得的變化。材料不是 AgaricusPrime。"
+        ],
+        "dosageNote": "500 mg 是供應商建議量，也是若亞方舟另一個品名的建議量。900 mg 是 2011 年試驗用量。平台這一筆沒有毫克上限。",
+        "suggestedDosage": "NuLiv 產品頁寫 500 mg。若亞方舟的台灣巴西蘑菇萃取頁也寫建議每日 500 mg，那是另一個品名。2011 年試驗寫每日 900 mg 乾萃取。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "agaricusprime",
+      "images": [
+        {
+          "caption": "若亞方舟巴西蘑菇子實體萃取粉的商品圖。這是同種原料，不是 AgaricusPrime 的包裝。",
+          "localPath": "",
+          "source": "other",
+          "url": "https://shop.noahsark.com.tw/images/202607/goods_img/41696_G_1784085044746.jpg"
+        }
+      ],
+      "literature": {
+        "note": "Keygredient 寫沒有找到點名 AgaricusPrime 的人體試驗。這次引用的是物種試驗，而且結果是沒有看到細胞激素變化。不把供應商的免疫句子寫成這篇的結論。",
+        "refs": [
+          {
+            "note": "Scandinavian Journal of Immunology，2011。57 名老年女性，每日 900 mg 乾萃取，60 日。三種細胞激素沒有可測得的變化。材料不是 AgaricusPrime。",
+            "title": "Agaricus blazei Murrill and Inflammatory Mediators in Elderly Women: A Randomized Clinical Trial",
+            "url": "https://doi.org/10.1111/j.1365-3083.2011.02656.x"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Agaricus blazei extract",
+        "commonZh": "巴西蘑菇（姬松茸）萃取",
+        "scientific": "Agaricus blazei Murrill。NuLiv 產品頁寫子實體萃取，並寫另有發酵菌絲體與有機規格。平台中文名是巴西蘑菇、姬松茸、太陽菇，學名 Agaricus blazei Murrill，部位子實體、菌絲體。不是洋菇 Agaricus bisporus。富士國際頁的岩出 101 株是另一個品系名稱，這次沒有把它併成 AgaricusPrime。",
+        "trade": "AgaricusPrime（NuLiv Science 的商品名。頁上亦寫 AgaricusPrime™。NXT 目錄另寫 ABMPrime，並把部位寫成菌絲體，與原廠頁的子實體不一致，都留下）"
+      },
+      "patent": {
+        "note": "2026-12-21 以 AgaricusPrime、NuLiv、Agaricus blazei 查公開專利，沒有對到標題寫這個商品名的公告號。若亞方舟頁寫台灣專利巴西蘑菇，沒有印專利號，不併進這張卡的專利狀態。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-21",
+          "channel": "news",
+          "publisher": "NuLiv Science",
+          "title": "Formulating with Functional Mushrooms: What Every Brand Should Know in 2026",
+          "url": "https://nulivscience.com/blog/formulating-with-functional-mushrooms-what-every-brand-should-know-in-2026",
+          "whatItContributes": "2026-07-31。把 AgaricusPrime 寫成 Agaricus blazei Murrill 的免疫與活力原料。沒有寫台灣公司。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "supplier_site",
+          "publisher": "NuLiv Science",
+          "title": "AgaricusPrime",
+          "url": "https://nulivscience.com/ingredients/agaricusprime",
+          "whatItContributes": "子實體萃取、多醣 40%、建議量 500 mg，以及另有菌絲體規格。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "other",
+          "publisher": "若亞方舟國際貿易有限公司",
+          "title": "巴西蘑菇子實體萃取粉",
+          "url": "https://shop.noahsark.com.tw/product/41696",
+          "whatItContributes": "台灣原料頁。學名 Agaricus blazei Murrill，原產地台灣，建議每日 500 mg。沒有寫 AgaricusPrime。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "paper",
+          "publisher": "Scandinavian Journal of Immunology",
+          "title": "Agaricus blazei and inflammatory mediators in elderly women",
+          "url": "https://doi.org/10.1111/j.1365-3083.2011.02656.x",
+          "whatItContributes": "每日 900 mg、60 日，三種細胞激素沒有可測得的變化。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-21 以 AgaricusPrime、Agaricus Prime、ABMPrime、NuLiv、巴西蘑菇、姬松茸、Agaricus blazei，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 NuLiv 產品頁、若亞方舟產品頁、禾鑫原料列表、康田菇蕈列表與綠茵菌菇列表。NuLiv 產品頁沒有台灣經銷名單。若亞方舟頁寫巴西蘑菇子實體萃取粉、學名 Agaricus blazei Murrill、原產地台灣，頁尾寫代理商是若亞方舟，沒有寫被代理的原廠，也沒有寫 AgaricusPrime。禾鑫列表有巴西蘑菇，學名寫 Agaricus blazei Murill。康田列表有巴西蘑菇與姬松茸，並寫本站不予產品銷售。綠茵列表有巴西蘑菇萃取粉。同化合物的台灣原料頁不等於這個商品名的代理。發布前再以「AgaricusPrime 台灣」複查，仍沒有打開到點名這個商品名的台灣代理頁。查核日 2026-12-21。",
+        "supplierCountry": "美國。2014 年公司簡報寫總部在台北，現行關於頁沒有再寫總部城市。兩處都留下。",
+        "supplierName": "NuLiv Science（Keygredient 寫美國。NXT 目錄地址寫佛羅里達州 Riverview，那是目錄站地址，不是原廠頁上的工廠）",
+        "taiwanPartyName": "若亞方舟國際貿易有限公司、綠茵生技、禾鑫生技素材、台灣康田生化科技（產品或列表頁有巴西蘑菇或姬松茸原料，都沒有寫 AgaricusPrime 或 NuLiv）"
+      },
+      "tfda": {
+        "evidenceNotes": "姬松茸、巴西蘑菇與 Agaricus blazei 在原料都是同一筆，id 17423，中文巴西蘑菇、姬松茸、太陽菇，學名 Agaricus blazei Murrill，部位子實體、菌絲體，備註空白，不是未確認分類。AgaricusPrime 在原料與添加物都是 0 筆。列名沒有毫克上限。查詢日 2026-12-21。",
+        "lookupDate": "2026-12-21",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-21 官方頁這次沒有打開。限制依查詢助手。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17423。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "姬松茸",
+            "matchedName": "巴西蘑菇；姬松茸；太陽菇",
+            "note": "巴西蘑菇與 Agaricus blazei 都是這 1 筆。",
+            "restrictionNote": "id 17423。外文 Brazil mushroom。學名 Agaricus blazei Murrill。部位子實體、菌絲體。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "AgaricusPrime",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "姬松茸",
+            "matchedName": "",
+            "note": "中文在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Agaricus",
+            "matchedName": "",
+            "note": "學名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "姬松茸",
+            "matchedName": "",
+            "note": "更新歷程沒有姬松茸、Agaricus blazei 或 AgaricusPrime。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
         "notes": "從 2026-12-10 的 Japan Forward 會議報導進入，再對到原廠產品頁、經銷頁、2019 年綜述與 US20110065629A1。統園頁自己也列了 AHCC。華聯是成品。潔麗香菇不是這張卡。",
         "scoutDate": "2026-12-18"
       },
@@ -60058,6 +61102,186 @@ window.INGREDIENT_CATALOG = {
     {
       "discovery": {
         "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 森永展商頁進入 M-16V 產品頁、登盛產品頁、2014 年早產兒試驗與 2018 年系統性回顧。BB536 與 M-63 不是這張卡。",
+        "scoutDate": "2026-12-21"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "森永 M-16V 產品頁：寫這株是研究較多的嬰兒用菌株，並列 2013 年美國 GRAS 通知可用於食品與嬰兒用途、2016 年列入中國嬰幼兒食品可用菌株。頁上寫截至 2024 年 9 月超過 120 項研究。這是供應商頁的句子。",
+          "SupplySide Global 2026 展商頁：森永把 M-16V 列在 HRB 菌株組合，攤位寫 6557 與 6253F。展商說明沒有寫每日 CFU。",
+          "2014 年 PLOS ONE：159 名妊娠未滿 33 週的早產兒，每日 3×10^9 CFU 或安慰劑。摘要寫補充組糞便 B. breve 檢出比例上升，沒有不良事件，壞死性腸炎第二期以上只在安慰劑組出現 1 例。",
+          "2018 年 JPEN 系統性回顧：5 項隨機試驗、482 名早產兒。摘要寫隨機試驗的統合沒有看到壞死性腸炎、晚發敗血症、死亡或達到全腸道餵養日數的顯著好處，證據品質評為很低。"
+        ],
+        "dosageNote": "3×10^9 CFU 是早產兒試驗用量。2×10^10 CFU 是 2025 年成人皮膚試驗用量。兩者都不是台灣法規上限。平台這一筆沒有 CFU 上限。",
+        "suggestedDosage": "2014 年早產兒試驗寫每日 3×10^9 CFU。2025 年成人女性皮膚試驗寫每日兩包、每包 1×10^10 CFU。森永這次打開的產品頁沒有印統一的每日 CFU。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "m16v",
+      "images": [
+        {
+          "caption": "SupplySide Global 2026 森永展商頁的圖片。畫面是展商識別，不是菌株顯微照片。",
+          "localPath": "",
+          "source": "exhibition",
+          "url": "https://static.swapcard.com/public/images/1444718cbe71447f8424d0518ca7ffaf.png"
+        }
+      ],
+      "literature": {
+        "note": "森永頁的 120 項研究沒有逐篇點過。2016 年回溯世代研究只出現在森永療效頁，這次沒有另對全文，不併進證據等級。",
+        "refs": [
+          {
+            "note": "PLOS ONE，2014。隨機雙盲試驗，159 名早產兒，每日 3×10^9 CFU。主要結果是糞便菌量，不是臨床疾病終點。",
+            "title": "Effect of Bifidobacterium breve M-16V Supplementation on Fecal Bifidobacteria in Preterm Neonates",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0089511"
+          },
+          {
+            "note": "JPEN，2018。PMID 28796951。隨機試驗統合沒有顯著臨床好處，作者寫證據品質很低。",
+            "title": "Bifidobacterium breve M-16V as a Probiotic for Preterm Infants: A Strain-Specific Systematic Review",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/28796951/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Bifidobacterium breve M-16V",
+        "commonZh": "短雙歧桿菌 M-16V",
+        "scientific": "Bifidobacterium breve M-16V。森永頁寫 1963 年從健康嬰兒分離。平台乳酸菌這一筆的學名是 Bifidobacterium breve，沒有寫 M-16V。不是已收錄的長雙歧桿菌，也不是動物雙歧桿菌乳亞種。",
+        "trade": "M-16V（Morinaga Milk Industry 的菌株商品名。登盛頁寫森永比菲德氏短雙歧桿菌 M-16V。SupplySide Global 2026 展商頁寫 M-16V）"
+      },
+      "patent": {
+        "note": "2026-12-21 以 M-16V、Bifidobacterium breve M-16V、Morinaga 查公開專利，沒有對到標題寫這個菌株、申請人為森永的公告號。不把沒查完寫成無。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-21",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global",
+          "title": "Morinaga Milk Industry Co., Ltd. at SupplySide Global 2026",
+          "url": "https://attendees.supplysideshow.com/event/supplyside-global-2026-1/exhibitor/RXhoaWJpdG9yXzI1MTMwOTk=",
+          "whatItContributes": "展商頁把 M-16V 列在森永 HRB 組合，並寫攤位 6557 與 6253F。沒有寫台灣公司。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "supplier_site",
+          "publisher": "Morinaga Milk Industry",
+          "title": "B. breve M-16V",
+          "url": "https://morinagamilk-ingredients.com/probiotics/m16v/",
+          "whatItContributes": "1963 年分離、GRAS、中國嬰幼兒菌株清單，以及研究篇數的公司說法。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "other",
+          "publisher": "登盛企業股份有限公司",
+          "title": "森永比菲德氏短雙歧桿菌 M-16V",
+          "url": "https://www.masterasia.com.tw/content.php?id=6014",
+          "whatItContributes": "台灣公司產品頁。把 M-16V 列在森永獨家原料名單。沒有寫原廠授權字樣。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "paper",
+          "publisher": "PLOS ONE",
+          "title": "PLOS ONE 2014 M-16V preterm trial",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0089511",
+          "whatItContributes": "159 名早產兒、每日 3×10^9 CFU 的隨機試驗摘要。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "paper",
+          "publisher": "JPEN",
+          "title": "PubMed 28796951，M-16V 早產兒系統性回顧",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28796951/",
+          "whatItContributes": "隨機試驗統合沒有顯著臨床好處，證據品質很低。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-21 以 M-16V、M16V、短雙歧桿菌、Bifidobacterium breve M-16V、森永、Morinaga，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開登盛的森永品牌頁、關於登盛、益生菌列表與產品介紹。森永品牌頁把 M-16V 列在「獨家益生菌及天然乳原料」。關於登盛寫自己代理國內外原料，服務項目點名森永 BB536、B3、乳鐵蛋白與 LAC-Shield，那一條沒有再寫 M-16V。益生菌列表與產品介紹都有 M-16V。這些是登盛自己的頁，不是森永官網的台灣名單。這次打開的森永 M-16V 頁沒有台灣經銷名單，不能升格成原廠證實的獨家。查核日 2026-12-21。",
+        "supplierCountry": "日本",
+        "supplierName": "Morinaga Milk Industry Co., Ltd.（森永乳業。SupplySide 展商頁寫美國子公司 Morinaga Nutritional Foods）",
+        "taiwanPartyName": "登盛企業股份有限公司（Masterasia。地址寫台北市內湖區港墘路189號9樓）"
+      },
+      "tfda": {
+        "evidenceNotes": "M-16V 在原料與添加物都是 0 筆。Bifidobacterium breve 在原料是 1 筆，id 17497，中文乳酸菌，部位菌體，備註寫可供為食品原料或食品加工使用，不是未確認分類。列名的是菌種，不是 M-16V 這個菌株名。查詢日 2026-12-21。",
+        "lookupDate": "2026-12-21",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-21 官方原料平臺與添加物清單這次沒有打開。限制依查詢助手。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17497。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "M-16V",
+            "matchedName": "",
+            "note": "菌株商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Bifidobacterium breve",
+            "matchedName": "乳酸菌",
+            "note": "breve 與 Bifidobacterium breve 都是這 1 筆。",
+            "restrictionNote": "id 17497。學名 Bifidobacterium breve。部位菌體。備註：可供為食品原料或食品加工使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "短雙歧",
+            "matchedName": "",
+            "note": "中文俗名這次是 0 筆。平台用乳酸菌當中文名。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "M-16V",
+            "matchedName": "",
+            "note": "商品名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "breve",
+            "matchedName": "",
+            "note": "學名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "breve",
+            "matchedName": "",
+            "note": "更新歷程沒有 breve 或 M-16V。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
         "notes": "從 Vitafoods Europe 2026 的展品頁進入 Expanscience 產品頁、2025 年新聞稿與臨床登記。綠茵、怡得、崴達的瑪卡是別的供應商。",
         "scoutDate": "2026-12-10"
       },
@@ -71495,6 +72719,212 @@ window.INGREDIENT_CATALOG = {
     {
       "discovery": {
         "channel": "news",
+        "notes": "從 2026-12-07 的泰國登記新聞進入 Oryza 2026-12-04 機能性表示稿、2026 年人體試驗與 JP2026031316A，再對和司特、Shinemate 與 Oryza 中文頁。Plenibiotic 的 327 與 LAC-Shield 的 MCC1849 都不是這個菌株。",
+        "scoutDate": "2026-12-21"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Oryza 2026-12-04：日本機能性表示食品受理編號 L568，機能性關与成分寫乳酸菌 Shidare 株，宣稱幫助維持腸道健康與改善排便。機制寫腸道血清素與糞便 IgA，公司寫這兩項在動物試驗確認。建議量寫每日 500 億個菌、Sakulora™-P 每日 50 mg。",
+          "Asia Pacific Food Industry 2026-12-07：泰國 FDA 登記 Sakulora-P，含熱殺菌 Lacticaseibacillus paracasei shidare，可用於五類食品。這是泰國登記，不是台灣許可。",
+          "Functional Foods in Health and Disease 2026：44 名排便次數偏少的成人，每日含 500 億個熱殺菌 Shidare 的 Sakulora 或安慰劑，2 週。摘要寫每週排便次數高於安慰劑；菌相與糞便短鏈脂肪酸沒有顯著差異。小鼠段寫腸道血清素與糞便 IgA 上升。"
+        ],
+        "dosageNote": "50 mg 是供應商的機能性表示用量與那篇 2 週試驗的用量，不是台灣平台的毫克上限。平台乳酸菌這兩筆沒有 CFU 上限。",
+        "suggestedDosage": "Oryza 機能性表示與 2026 年人體試驗都寫每日 500 億個熱殺菌菌體，對應 Sakulora™-P 每日 50 mg。"
+      },
+      "evidenceLevels": [
+        "animal",
+        "clinical"
+      ],
+      "example": false,
+      "id": "sakulora",
+      "images": [
+        {
+          "caption": "Asia Pacific Food Industry 2026-12-07 泰國登記新聞的配圖。",
+          "localPath": "",
+          "source": "other",
+          "url": "https://www.apfoodonline.com/wp-content/uploads/2026/12/sakulora-thailand-1024x683.png"
+        }
+      ],
+      "literature": {
+        "note": "機能性表示所依據的系統性回顧這次沒有另開全文。雌馬酚那次 11 人觀察是公司稿，沒有安慰劑，不併進證據等級。",
+        "refs": [
+          {
+            "note": "Functional Foods in Health and Disease，2026，Vol. 16 No. 2。DOI 10.31989/ffhd.v16i2.1883。44 人、每日 500 億個熱殺菌菌體、2 週。人體段是臨床證據；小鼠血清素與 IgA 是動物證據。",
+            "title": "Sakulora™ (Lacticaseibacillus paracasei strain Shidare) improves bowel function: A randomized, double-blind, placebo-controlled trial",
+            "url": "https://www.ffhdj.com/index.php/ffhd/article/view/1883"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "heat-killed Lacticaseibacillus paracasei strain Shidare",
+        "commonZh": "櫻花來源副乾酪乳酪桿菌 Shidare（熱殺菌後生元）",
+        "scientific": "Lacticaseibacillus paracasei strain Shidare。專利公開寫寄託番号 NITE ABP-04138，國際公開另寫 NITE BP-04138。兩處編號都留下。從日本枝垂櫻花分離。不是已收錄的 Plenibiotic（Lacticaseibacillus paracasei 327），也不是登盛頁的 LAC-Shield（熱致死副乾酪乳桿菌 MCC1849）。",
+        "trade": "Sakulora（Oryza Oil & Fat Chemical 的商品名。頁上亦寫 Sakulora™、SAKULORA™、さくら乳酸菌、Sakura Lactic Acid Bacteria。粉末規格寫 Sakulora™-P）"
+      },
+      "patent": {
+        "note": "這次打開的是公開申請，不是核准專利。沒有再核台灣是否有對應案。",
+        "refs": [
+          {
+            "note": "申請人寫 Oryza Oil and Fat Chemical。摘要寫 Lacticaseibacillus paracasei sp. Shidare，寄託番号 NITE ABP-04138，並列 IgA、血清素、排便、免疫調節與雌馬酚等用途。公開日 2026-02-24，狀態 Pending。讀取日 2026-12-21。",
+            "title": "JP2026031316A 新規の乳酸菌及びその用途",
+            "url": "https://patents.google.com/patent/JP2026031316A/en"
+          },
+          {
+            "note": "WIPO 公開寫同一菌株，寄託番号寫 NITE BP-04138，與日本公開的 NITE ABP-04138 用詞不同，都留下。申請人 Oryza。",
+            "title": "WO2026034560A1 NEW LACTIC ACID BACTERIUM AND APPLICATION THEREOF",
+            "url": "https://patentscope.wipo.int/search/en/WO2026034560"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-21",
+          "channel": "news",
+          "publisher": "Asia Pacific Food Industry",
+          "title": "Thailand Approves Cherry Blossom-Derived Probiotic for 5 Food Categories",
+          "url": "https://www.apfoodonline.com/industry/thailand-approves-cherry-blossom-derived-probiotic-for-5-food-categories/",
+          "whatItContributes": "2026-12-07。泰國 FDA 登記 Sakulora-P、熱殺菌菌株與五類食品。沒有寫台灣公司。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "supplier_site",
+          "publisher": "Oryza Oil & Fat Chemical",
+          "title": "Sakulora accepted as a Food with Function Claims",
+          "url": "https://oryza.co.jp/english/2026/12/04/sakulora-sakura-lactic-acid-bacteria-accepted-as-a-food-with-function-claims-compliant-with-prisma-2020-improvement-of-intestinal-health-and-bowel-movements/",
+          "whatItContributes": "2026-12-04。受理編號 L568、每日 500 億個菌與 50 mg，以及櫻花來源的公司說法。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "paper",
+          "publisher": "Functional Foods in Health and Disease",
+          "title": "Sakulora bowel function trial",
+          "url": "https://www.ffhdj.com/index.php/ffhd/article/view/1883",
+          "whatItContributes": "44 人、2 週、排便次數的人體試驗摘要，以及小鼠段。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "other",
+          "publisher": "和司特",
+          "title": "櫻花乳酸菌",
+          "url": "https://healthtake.com.tw/catalog/skin-beauty/sakura-lactic-acid-bacteria/",
+          "whatItContributes": "台灣原料頁。寫副乾酪乳桿菌、熱殺菌、Oryza 製造。沒有寫代理。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "supplier_site",
+          "publisher": "Oryza Oil & Fat Chemical",
+          "title": "ORYZA 中文頁",
+          "url": "https://oryza.co.jp/html/chinese/",
+          "whatItContributes": "寫台灣聯絡據點為菘珊企業。沒有寫總代理。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-21 以 Sakulora、SAKULORA、櫻花乳酸菌、さくら乳酸菌、Shidare、Lacticaseibacillus paracasei Shidare、Oryza、オリザ，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商、distributor 檢索，並打開 Oryza 中文頁、和司特產品頁、Shinemate 中文產品頁，以及菘珊的第三方介紹頁。Oryza 中文頁寫「台灣聯絡據點: 菘珊企業股份有限公司」，地址寫台北市松山區寶清街，沒有寫總代理或獨家。菘珊自己的介紹頁寫「取得 Oryza 油化株式會社的全系列原料總代理」，那是該公司自述，不能升格成原廠證實。和司特頁寫日本大廠 Oryza 製造，沒有寫代理。Shinemate 頁寫原料來自オリザ油化，沒有寫代理。三家都留下，關係維持未確認。unique-tech.com.tw 這次只回到公司名，沒有產品內文。查核日 2026-12-21。",
+        "supplierCountry": "日本",
+        "supplierName": "Oryza Oil & Fat Chemical Co., Ltd.（オリザ油化株式會社，日本愛知縣一宮市）",
+        "taiwanPartyName": "菘珊企業股份有限公司（Oryza 中文頁寫台灣聯絡據點）；和司特（產品頁寫櫻花乳酸菌、日本大廠 Oryza 製造）；Shinemate（產品頁寫 SAKULORA™、オリザ油化）"
+      },
+      "tfda": {
+        "evidenceNotes": "Sakulora、櫻花乳酸菌、shidare 在原料與添加物都是 0 筆。paracasei 在原料有 2 筆乳酸菌，id 17517 與 id 17721，部位菌體，備註寫可供為食品原料或食品加工使用，不是未確認分類。列名的是菌種，不是這個菌株商品名。查詢日 2026-12-21。",
+        "lookupDate": "2026-12-21",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-21 連線 consumer.fda.gov.tw 的原料平臺回應空白，添加物清單出現 SSL_ERROR_SYSCALL，沒有取得官方詳細頁。限制依查詢助手與已下載的食藥署開放資料。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17517 與 id 17721。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Sakulora",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "櫻花乳酸菌",
+            "matchedName": "",
+            "note": "中文商品描述 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "shidare",
+            "matchedName": "",
+            "note": "菌株名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "paracasei",
+            "matchedName": "乳酸菌；乳酸菌",
+            "note": "列名的是菌種，沒有寫 Shidare 或熱殺菌。",
+            "restrictionNote": "id 17517 學名 Lactobacillus paracasei。id 17721 學名 Lactobacillus paracasei subsp. paracasei, Lacticaseibacillus paracasei subsp. paracasei。部位都是菌體。備註都是可供為食品原料或食品加工使用。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Sakulora",
+            "matchedName": "",
+            "note": "商品名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "paracasei",
+            "matchedName": "",
+            "note": "學名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "乳酸菌",
+            "matchedName": "",
+            "note": "中文在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Sakulora",
+            "matchedName": "",
+            "note": "更新歷程沒有 Sakulora、shidare 或 paracasei。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
         "notes": "從 2026-07-08 的新聞稿追到 NuLiv 產品頁、美國專利、兩篇已讀摘要的人體論文，以及麥司克的可力氧壯頁。不是已收錄的 JointIQ，也不是西洋參。",
         "scoutDate": "2026-12-08"
       },
@@ -75707,6 +77137,172 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "industry_report",
+        "notes": "從 Grand View Research 的雲芝市場頁進入 NuLiv 的 TurkeyTailPrime 產品頁、2012 年 Phase I，以及百康、綠茵、康田的雲芝原料頁。槐栓菌不是這支。同種原料頁沒有併成這個商品名的代理。",
+        "scoutDate": "2026-12-21"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "NuLiv 產品頁：寫 TurkeyTailPrime 是 Coriolus versicolor 子實體萃取，建議量 500 mg，定位免疫與腸道。頁上沒有寫標準化指標，也沒有人數。這是供應商頁的句子。",
+          "Grand View Research 雲芝市場頁：把 PSP 與 PSK 寫成這個市場的主要多醣，並寫膳食補充品需求。這是市場報告的句子，沒有點名 TurkeyTailPrime。",
+          "2012 年 Phase I：乳癌放射治療後的女性，每日 3、6 或 9 g 雲芝凍乾菌絲體粉末，6 週。摘要寫 9 g 以內可耐受，免疫指標是趨勢。材料寫 Fungi Perfecti 的菌絲體，不是 TurkeyTailPrime。"
+        ],
+        "dosageNote": "500 mg 是供應商建議量。3–9 g 是另一份菌絲體材料的試驗用量，不能直接套到 TurkeyTailPrime。平台雲芝這一筆沒有毫克上限。",
+        "suggestedDosage": "NuLiv 產品頁寫 500 mg。2012 年 Phase I 用的是每日 3–9 g 菌絲體粉末，不是這個商品名。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "turkeytailprime",
+      "images": [
+        {
+          "caption": "Grand View Research 雲芝市場報告頁的圖片。不是 TurkeyTailPrime 的產品照。",
+          "localPath": "",
+          "source": "other",
+          "url": "https://www.grandviewresearch.com/static/img/research/turkey-tail-mushroom-market.png"
+        }
+      ],
+      "literature": {
+        "note": "Keygredient 寫沒有找到點名 TurkeyTailPrime 的人體試驗。這次也沒有打開到這樣的論文。證據等級記的是物種試驗，卡片上要分開讀。",
+        "refs": [
+          {
+            "note": "2012。9 名完成者，每日 3、6 或 9 g 凍乾菌絲體，6 週。材料不是 TurkeyTailPrime。這是物種層級的人體資料，不是這個商品名的療效證明。",
+            "title": "Phase 1 Clinical Trial of Trametes versicolor in Women with Breast Cancer",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3369477/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "turkey tail fruiting-body extract",
+        "commonZh": "雲芝子實體萃取",
+        "scientific": "NuLiv 產品頁寫 Coriolus versicolor 的子實體萃取。平台雲芝同一筆同時列 Coriolus versicolor 與 Trametes versicolor。不是未確認的槐栓菌 Trametes robiniophila，也不是已收錄的香菇菌絲體 AHCC。",
+        "trade": "TurkeyTailPrime（NuLiv Science 的商品名。頁上亦寫 TurkeyTailPrime™。部落格寫 TurkeyTailPrime）"
+      },
+      "patent": {
+        "note": "2026-12-21 以 TurkeyTailPrime、NuLiv、Coriolus versicolor 查公開專利，沒有對到標題寫這個商品名的公告號。不把沒查完寫成無。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-21",
+          "channel": "industry_report",
+          "publisher": "Grand View Research",
+          "title": "Turkey Tail Mushroom Market Size And Share Report, 2030",
+          "url": "https://www.grandviewresearch.com/industry-analysis/turkey-tail-mushroom-market-report",
+          "whatItContributes": "市場頁寫 2023 年規模、PSP 與 PSK，以及膳食補充品用途。沒有寫 TurkeyTailPrime，也沒有寫台灣公司。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "supplier_site",
+          "publisher": "NuLiv Science",
+          "title": "TurkeyTailPrime",
+          "url": "https://nulivscience.com/ingredients/turkeytailprime",
+          "whatItContributes": "商品名、Coriolus versicolor 子實體、建議量 500 mg。沒有標準化百分比。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "other",
+          "publisher": "百康貿易",
+          "title": "雲芝子實體萃取物",
+          "url": "https://www.biocom.com.tw/products-detail/Coriolus-versicolor-Extract/",
+          "whatItContributes": "台灣原料頁。學名與平台一致，產地寫台灣。沒有寫 TurkeyTailPrime。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "paper",
+          "publisher": "BMC Complementary and Alternative Medicine",
+          "title": "Phase 1 Clinical Trial of Trametes versicolor",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3369477/",
+          "whatItContributes": "每日 3–9 g 菌絲體的耐受性與免疫趨勢。材料不是這個商品名。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-21 以 TurkeyTailPrime、Turkey Tail Prime、NuLiv、雲芝、Coriolus versicolor、Trametes versicolor、turkey tail，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 NuLiv 產品頁與關於頁、百康雲芝頁、綠茵菌菇列表、康田菇蕈列表。NuLiv 產品頁沒有台灣經銷名單。關於頁只寫 2000 年在台灣國防醫學院設實驗室，沒有寫現行台灣代理。百康頁寫雲芝子實體萃取物、台灣生技大廠製造、產地台灣，沒有寫 NuLiv。綠茵列表有雲芝子實體萃取粉 50%，沒有寫 TurkeyTailPrime。康田列表有雲芝子實體萃取粉 50%，頁上寫本站僅提供資訊、不予產品銷售。同化合物的台灣原料頁不等於這個商品名的代理。發布前再以「TurkeyTailPrime 台灣」與「雲芝 原料 台灣 代理」複查，仍沒有打開到把 TurkeyTailPrime 寫成台灣代理的頁。查核日 2026-12-21。",
+        "supplierCountry": "美國。2014 年一份公司簡報寫總部在台北，現行關於頁沒有再寫總部城市。兩處都留下。",
+        "supplierName": "NuLiv Science（產品頁與 Keygredient 寫美國。現行關於頁寫 2000 年在台灣國防醫學院設實驗室）",
+        "taiwanPartyName": "百康貿易、綠茵生技、台灣康田生化科技（三家產品頁都有雲芝原料，都沒有寫 TurkeyTailPrime 或 NuLiv）"
+      },
+      "tfda": {
+        "evidenceNotes": "雲芝在原料是 1 筆，id 17440，學名 Coriolus versicolor 與 Trametes versicolor，部位子實體、菌絲體，備註空白，不是未確認分類。TurkeyTailPrime 在原料與添加物都是 0 筆。Trametes 另命中未確認的槐栓菌，那不是這支。列名沒有毫克上限。查詢日 2026-12-21。",
+        "lookupDate": "2026-12-21",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-21 官方頁這次沒有打開。限制依查詢助手。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17440。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "雲芝",
+            "matchedName": "雲芝",
+            "note": "Coriolus 也是這 1 筆。",
+            "restrictionNote": "id 17440。學名 Coriolus versicolor（Linn. ex Franchet）, Trametes versicolor (L.: Fr.) Pilat。部位子實體、菌絲體。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Trametes",
+            "matchedName": "雲芝；槐栓菌",
+            "note": "這支不是槐栓菌。",
+            "restrictionNote": "雲芝這一筆可供食品使用。槐栓菌 id 16440 學名 Trametes robiniophila，大分類是未確認安全性尚不得使用。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "TurkeyTailPrime",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "雲芝",
+            "matchedName": "",
+            "note": "中文在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Coriolus",
+            "matchedName": "",
+            "note": "學名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "雲芝",
+            "matchedName": "",
+            "note": "更新歷程沒有雲芝、Coriolus 或 TurkeyTailPrime。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "news",
         "notes": "從 Nutraceuticals World 2026-01-20 的加拿大核准新聞進入，再對 Nutriventia 產品頁、US11666535B2 與兩篇 PubMed。台灣關聯另查漢馨的 BCM-95 與日本 Tradepia，都不是這個商品名的台灣代理。",
         "scoutDate": "2026-11-16"
@@ -75881,6 +77477,172 @@ window.INGREDIENT_CATALOG = {
             "keyword": "薑黃",
             "matchedName": "",
             "note": "助手更新歷程（2026-11-01 至 2026-11-15）沒有這筆異動。資料時間戳 2026-11-15 06:21。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從展昭 2027 展品頁進入創百產品頁、KEB 產品頁與 2025 年人體試驗。創百頁寫美國大廠，論文寫內蒙古製造，兩處都留下。蔓越莓不是這支。",
+        "scoutDate": "2026-12-21"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "創百產品頁：寫 U-Clear 是美國機能性原料大廠研發的專利甘露糖，純度大於 99%，並寫人體臨床、1 日有感、3 日舒緩。頁上沒有點名 KEB。這是經銷頁的句子。",
+          "KEB 產品頁：D-Mannose (UClear®)，規格 99% HPLC，劑型粉末與顆粒，CAS 3458-28-4。",
+          "Current Urology 2025：有至少兩項單純泌尿道感染症狀的女性，UClear 每次 1.5 g、一日兩次、共 3 日，或安慰劑。摘要寫總症狀嚴重度沒有顯著差異；3 日後困擾分數低於安慰劑（p = 0.027）；第 4 日頻尿完全緩解 43% 對 20%（p = 0.032）。論文寫製造商是 Inner Mongolia Ever Brilliance。"
+        ],
+        "dosageNote": "0.5–3 g 是創百頁的用量區間。每日 3 g 是 2025 年 3 日試驗的用量。平台甘露糖這一筆沒有克數上限。",
+        "suggestedDosage": "創百頁寫每日 0.5–3 g。2025 年試驗寫每次 1.5 g、一日兩次、連續 3 日，合計每日 3 g。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "u-clear",
+      "images": [
+        {
+          "caption": "展昭 2027 亞洲美容保養．生技保健大展的 U-Clear 展品圖。",
+          "localPath": "",
+          "source": "exhibition",
+          "url": "https://www.chanchao.com.tw/exhibitorservicefiles/products/DMCB2026_218786_211143_L.webp"
+        }
+      ],
+      "literature": {
+        "note": "ClinicalTrials.gov NCT06719115 與這篇是同一項試驗。創百頁的 93% 這次沒有對到這篇摘要裡的同一個數字，不併進結論。",
+        "refs": [
+          {
+            "note": "Current Urology，2025。PMID 41743922。UClear 每次 1.5 g、一日兩次、3 日。總嚴重度沒有顯著差異，困擾分數與頻尿完全緩解有差異。",
+            "title": "A randomized, triple-blind, placebo-controlled, parallel study of the efficacy of D-mannose for urinary tract infection symptoms in women",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12931943/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "D-mannose",
+        "commonZh": "D-甘露糖",
+        "scientific": "不適用植物學名。成分是 D-甘露糖，CAS 3458-28-4。KEB 產品頁寫純度 99% HPLC，來源寫玉米與樺木。不是甘露醇，也不是已收錄的葡萄糖胺。",
+        "trade": "U-Clear（創百頁寫 U-Clear®、U-Clear™。KEB 產品頁寫 UClear®。展昭頁寫 U-Clear™。幾種寫法都留下）"
+      },
+      "patent": {
+        "note": "創百與展昭頁寫專利與雙專利，KEB 公開資料寫有多件專利申請。這次沒有對到寫明 UClear 的公告號，所以維持 unknown，不填無。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-21",
+          "channel": "exhibition",
+          "publisher": "展昭國際企業",
+          "title": "U-Clear™ 專利甘露糖",
+          "url": "https://www.chanchao.com.tw/healthcos/visitorProductDetail.asp?no=211143",
+          "whatItContributes": "2027 亞洲生技大展展品頁。展商寫創百，產品寫 U-Clear 專利甘露糖。沒有寫獨家。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "other",
+          "publisher": "創百股份有限公司",
+          "title": "U-Clear® 專利甘露糖",
+          "url": "https://www.chambio.com/products/d-mannose-u-clear/",
+          "whatItContributes": "台灣產品頁。規格大於 99%，用量每日 0.5–3 g。沒有寫代理二字，也沒有點名 KEB。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "supplier_site",
+          "publisher": "Inner Mongolia Ever Brilliance Biotechnology",
+          "title": "KEB products: D-Mannose (UClear®)",
+          "url": "https://www.kebiotech.com/home/product/index.html",
+          "whatItContributes": "原廠產品列表寫 UClear、99% HPLC、CAS 3458-28-4。沒有台灣名單。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "paper",
+          "publisher": "Current Urology",
+          "title": "Current Urology 2025 UClear trial",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12931943/",
+          "whatItContributes": "每次 1.5 g、一日兩次、3 日，以及摘要裡的 p 值。製造商寫昶輝。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-21 以 U-Clear、UClear、U-Clear™、甘露糖、D-mannose、D-甘露糖、KEB、昶輝，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開創百中文產品頁、創百歐美品牌列表、展昭 2027 展品頁與 KEB 產品頁。創百產品頁列出 U-Clear 專利甘露糖，規格寫 D-甘露糖大於 99%，用量寫每日 0.5–3 g，沒有寫代理、經銷或獨家。展昭頁把創百列為展商，產品是 U-Clear。KEB 產品頁列出 UClear，沒有台灣名單。2023 年昶輝半年報寫公司不設經銷商，客戶裡有貿易類客戶；那是 2023 年的句子，不能直接當成 2026 年的台灣關係。名稱先填創百，關係維持未確認。查核日 2026-12-21。",
+        "supplierCountry": "中國。製造地論文與產品頁寫內蒙古。美國子公司地址寫加州 Chino。",
+        "supplierName": "Inner Mongolia Ever Brilliance Biotechnology Co., Ltd.（KEB、內蒙古昶輝生物。2025 年論文寫製造商是這家。商標登記寫 KEB Nutraceutical USA Inc.）",
+        "taiwanPartyName": "創百股份有限公司（Chambio。地址寫台中市北區文心路四段208-1號5樓）"
+      },
+      "tfda": {
+        "evidenceNotes": "甘露糖在原料是 1 筆，id 17401，外文 D-Mannose，學名與部位空白，備註空白，分類是可供食品使用，不是未確認。U-Clear、UClear 在原料與添加物都是 0 筆。添加物沒有甘露糖。列名沒有每日克數上限。查詢日 2026-12-21。",
+        "lookupDate": "2026-12-21",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-21 官方頁這次沒有打開。限制依查詢助手。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17401。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "甘露糖",
+            "matchedName": "甘露糖",
+            "note": "mannose 與 D-Mannose 都是這 1 筆。",
+            "restrictionNote": "id 17401。外文 D-Mannose。學名空白。部位空白。備註空白。大分類可供食品使用之原料。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "U-Clear",
+            "matchedName": "",
+            "note": "商品名 0 筆。UClear 也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "甘露糖",
+            "matchedName": "",
+            "note": "中文在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "mannose",
+            "matchedName": "",
+            "note": "外文在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "U-Clear",
+            "matchedName": "",
+            "note": "商品名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "甘露糖",
+            "matchedName": "",
+            "note": "更新歷程沒有甘露糖、mannose 或 U-Clear。查詢助手資料時間 2026-12-20 06:23，開放資料 fetched 2026-12-20 06:10。原料 1709 筆、添加物 804 筆。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",

@@ -1,0 +1,196 @@
+{
+  "id": "etas",
+  "example": false,
+  "names": {
+    "commonZh": "酵素處理蘆筍莖萃取",
+    "commonEn": "enzyme-treated asparagus stem extract",
+    "trade": "ETAS（Amino Up 的商品名。頁上寫 ETAS®。統園中文頁寫益舒活 ETAS。規格常寫 ETAS50，這次打開的英文頁沒有把 50 寫成另一個商品名）",
+    "scientific": "Asparagus officinalis 的下段莖。Amino Up 寫取自出貨時切掉的莖下部。不是未確認分類的總序天冬 Asparagus racemosus，也不是天門冬 Asparagus cochinchinensis，更不是海蘆筍 Salicornia。"
+  },
+  "supply": {
+    "supplierName": "Amino Up Co., Ltd.（アミノアップ。統園頁寫 AminoUp 株式會社，日本北海道）",
+    "supplierCountry": "日本",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "統園企業股份有限公司（原廠經銷頁的英文名 Toong Yeuan Enterprise Co., Ltd.）",
+    "relationshipNote": "2026-12-22 以 ETAS、益舒活、酵素處理蘆筍、Asparagus officinalis、蘆筍萃取、Amino Up、氨基アップ，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Amino Up 的 ETAS 經銷頁與統園產品頁。原廠頁標題寫 Exclusive Distributors，台灣列 Toong Yeuan，括號是 Raw material。統園頁寫「益舒活 ETAS 由統園企業獨家代理」。原廠名單與統園自述都寫到獨家原料供應，統園那句仍是該公司頁上的句子。同頁沒有把這支寫成紫蘇萃取的代理。查核日 2026-12-22。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "Asparagus officinalis、石刁柏在原料與添加物都是 0 筆。單獨打 Asparagus 會命中未確認的總序天冬與天門冬；打 ETAS 會因字母重疊撞到未確認的蜂斗菜，添加物則撞到偏矽酸鈉。蘆筍兩字命中的是海蘆筍。這些都不是這支莖萃取。查詢日 2026-12-22。",
+    "lookupDate": "2026-12-22",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Asparagus officinalis",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "這個種名 0 筆。石刁柏同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Asparagus",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "總序天冬；天門冬",
+        "restrictionNote": "id 16069 學名 Asparagus racemosus。id 16474 學名 Asparagus cochinchinensis，外文名 Chinese asparagus。兩筆大分類都是未確認安全性尚不得使用，備註寫未經確認其食用安全性前不得供為食品原料使用。",
+        "unconfirmedSafety": true,
+        "note": "未確認的是另外兩個種。不是 officinalis 的莖。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "ETAS",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "蜂斗菜",
+        "restrictionNote": "id 16260。外文名 Butterbur。學名 Petasites japonicus, Petasites hybridus。大分類未確認。備註寫未經確認其食用安全性前不得供為食品原料使用。",
+        "unconfirmedSafety": true,
+        "note": "ETAS 四個字母出現在 Petasites 裡，所以被搜到。不是蘆筍萃取。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "蘆筍",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "海蓬子；海蘆筍",
+        "restrictionNote": "id 17192。學名 Salicornia europaea, Salicornia herbacea。部位莖、葉。可供食品使用。",
+        "unconfirmedSafety": false,
+        "note": "中文帶蘆筍的是海蘆筍，不是石刁柏。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Asparagus",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "學名在添加物 0 筆。蘆筍、石刁柏同樣 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "ETAS",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "偏矽酸鈉",
+        "restrictionNote": "id 461。外文名 Sodium Metasilicate。營養添加劑。膠囊錠狀食品每日矽總量不得高於 84 mg。",
+        "unconfirmedSafety": false,
+        "note": "etas 出現在 Metasilicate 裡。不是這支原料。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Asparagus",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 Asparagus、ETAS、石刁柏或蘆筍。查詢助手資料時間 2026-12-21 06:20，開放資料 fetched 2026-12-21 06:09。原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": false,
+      "notes": "2026-12-22 連線 consumer.fda.gov.tw 的原料平臺與添加物清單都在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查無 officinalis 的結論來自查詢助手。未確認的總序天冬 id 16069、天門冬 id 16474、蜂斗菜 id 16260 也依助手，不把這三筆當成 ETAS。資料時間 2026-12-21 06:20。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Amino Up 英文頁：寫口服 ETAS 可誘導 HSP70，效益方向寫減輕身心壓力、睡眠品質與腦功能。原料是通常丟棄的蘆筍莖下部，熱水抽出後噴乾。標準成分寫蘆筍來源、含脯胺酸的 3-烷基二酮哌嗪（Asparaprolines）。",
+      "Nutraceuticals World 2026-10-22，Maypro 供稿：寫 ETAS 不是褪黑激素，而是以 asparaprolines 誘導 HSP70。同篇寫已有六項人體臨床看過 HSP70 訊息、壓力、自律神經、睡眠與疲勞。這是供應商訪談，不是新的試驗數據表。",
+      "Journal of Nutritional Science and Vitaminology 2026-10-31：66 名 40 歲以上、認知正常的成人，每日 300 mg ETAS 或安慰劑，12 週。有效分析 60 人。綜合記憶分數在 12 週與安慰劑的差是 9.0 分。文中寫沒有與 ETAS 相關的不良事件。"
+    ],
+    "suggestedDosage": "2026 年認知試驗寫每日 300 mg、12 週。這次打開的 Amino Up 英文頁與統園頁沒有另寫日常毫克。",
+    "dosageNote": "300 mg 是這一篇人體試驗的每日量，不是平台上限。US9610279B2 的請求項寫羥甲基糠醛衍生物每日 50 到 2000 mg，那是專利方法的範圍，不是統園頁上的商品建議量。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US9610279B2 Method for induction of a heat shock protein",
+        "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9610279",
+        "note": "權利人 Amino Up Chemical。請求項寫蘆筍莖以熱水與纖維素酶、半纖維素酶、果膠酶、澱粉酶或支鏈澱粉酶處理。核准日 2017-04-04。讀取日 2026-12-22。"
+      },
+      {
+        "title": "US20250082631A1 Sleep improving agent",
+        "url": "https://patents.google.com/patent/US20250082631A1/en",
+        "note": "申請人 Amino Up 與 Otsuka Pharmaceutical。公開日 2025-03-13。請求項寫的是式 I 化合物的抗壓方法，不是已核准專利。"
+      }
+    ],
+    "note": "統園頁寫全球 6 項獨家專利，這次只打開上面兩件美國文件，沒有把 6 核完，也沒有核台灣對應案。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Intake of ETAS Improves Cognitive Function in Healthy Middle-Aged and Older Adults",
+        "url": "https://www.jstage.jst.go.jp/article/jnsv/72/5/72_415/_article/-char/en",
+        "note": "J Nutr Sci Vitaminol，72 卷 5 期，2026-10-31 上線。每日 300 mg、12 週、綜合記憶。試驗登錄 UMIN000048006。"
+      }
+    ],
+    "note": "這一筆是臨床。US9610279B2 的實施例有細胞的 HSP70 訊息與蛋白，所以證據等級另有細胞。原廠頁另寫 in vivo，這次沒有另開那篇動物全文，不把動物放進等級。"
+  },
+  "evidenceLevels": [
+    "cell",
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://aminoup.info/wp-content/themes/aminoup_theme/assets/img/etas/etas_img01.png",
+      "localPath": "",
+      "caption": "Amino Up 英文 ETAS 頁的主圖。讀取日 2026-12-22 可下載，為 1144×726 的 PNG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ETAS: A Different Way to Think About Stress and Sleep",
+      "url": "https://www.nutraceuticalsworld.com/library/etas-a-different-way-to-think-about-stress-and-sleep/",
+      "publisher": "Nutraceuticals World",
+      "channel": "industry_report",
+      "accessed": "2026-12-22",
+      "whatItContributes": "2026-10-22，Maypro 供稿。HSP70、asparaprolines，以及六項人體臨床的供應商說法。沒有寫每日毫克。"
+    },
+    {
+      "title": "ETAS",
+      "url": "https://aminoup.info/en/etas",
+      "publisher": "Amino Up",
+      "channel": "supplier_site",
+      "accessed": "2026-12-22",
+      "whatItContributes": "莖下部、熱水噴乾、Asparaprolines，以及壓力、睡眠與腦功能的公司句子。"
+    },
+    {
+      "title": "ETAS cognitive trial",
+      "url": "https://www.jstage.jst.go.jp/article/jnsv/72/5/72_415/_article/-char/en",
+      "publisher": "Journal of Nutritional Science and Vitaminology",
+      "channel": "paper",
+      "accessed": "2026-12-22",
+      "whatItContributes": "每日 300 mg、12 週、綜合記憶的人體試驗摘要。"
+    },
+    {
+      "title": "ETAS distributors",
+      "url": "https://www.aminoup.jp/en/products/etas/etas-distributors/",
+      "publisher": "Amino Up",
+      "channel": "supplier_site",
+      "accessed": "2026-12-22",
+      "whatItContributes": "原廠把台灣原料據點寫成統園，括號是 Raw material。"
+    },
+    {
+      "title": "益舒活 ETAS 蘆筍萃取物",
+      "url": "https://www.tyig.com.tw/web/product/product_in.jsp?dm_no=DM1585834353649&lang=tw&pdid=PD1588736997642&sub_no=DM1588643634380",
+      "publisher": "統園企業",
+      "channel": "other",
+      "accessed": "2026-12-22",
+      "whatItContributes": "台灣產品頁。寫北海道產、AminoUp 製造，以及統園獨家代理。這句是該公司自述。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-22",
+    "notes": "從 2026-10-22 的 Nutraceuticals World 供稿進入 Amino Up 產品頁、2026-10-31 的認知試驗、US9610279B2，再對到原廠經銷頁與統園產品頁。總序天冬與天門冬是別的種。食品開發展 2026 也有 ETAS 簡報，這張卡的主管道仍是這篇產業稿。"
+  }
+}

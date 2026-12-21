@@ -7,6 +7,881 @@ window.INGREDIENT_CATALOG = {
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-22",
+      "example": false,
+      "notes": "正式五筆。主管道：Tyferyn、LVLD 為新聞；INVEJA 鷹嘴豆粉 P25、シソエキス為展覽；ETAS 為產業報導。未收未確認項目：羽扇豆（INVEJA 同展有展示，id 16214）。總序天冬與天門冬不是 ETAS。紫蘇草與 l-紫蘇醛不是シソエキス。刺槐豆膠不是 LVLD。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 2026-12-18 的 Nutraceuticals World 進入 2026-12-16 的包銷新聞、tyferyn.com 與 2026-11-06 的 S-1，再對到 2025 與 2026 年的兩篇複方試驗。S-1 把試驗與純品分開，卡片照兩份原文並陳。",
+            "scoutDate": "2026-12-22"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Nutraceuticals World 2026-12-18：公司說法是 Tyferyn 可作用於 HNF4α，適合放進脂肪代謝、能量、肝臟與腸道平衡的產品。同篇寫一項人體試驗裡，每日 120 mg 的空腹血糖下降幅度大於安慰劑，空腹胰島素與餐後血糖也有改善。",
+              "Access Newswire 2026-12-16：Tyferyn 被寫成支持健康的脂肪代謝、能量，以及肝臟與腸道平衡。這是結構功能方向的公司句子，新聞同時寫尚未經美國 FDA 評估。",
+              "Bioactive Compounds in Health and Disease 2025：126 名糖尿病前期成人，每日 120 mg 的 NCT/NFT 緩釋複方或安慰劑，4 週。摘要寫空腹血糖變化為複方組 −4.1 mg/dL、安慰劑 −0.7 mg/dL。S-1 寫這兩篇人體試驗用的是 NCT 加 N-trans-feruloyltyramine 的複方，不是純 Tyferyn，結果不一定能外推到純品。"
+            ],
+            "dosageNote": "120 mg 是第三方試驗裡 NCT/NFT 複方的每日量，不是台灣平台的上限，也不是原廠已經定案的純品建議量。S-1 另寫 90 天毒理推估的安全攝取約每日 992 mg（70 公斤成人、不確定因子），那是安全估算，不是功效劑量。",
+            "suggestedDosage": "已發表的人體試驗寫每日 120 mg 的 NCT/NFT 複方。S-1 寫純 Tyferyn 的劑量要等 2027 年第一季的人體藥動試驗才訂。Nutraceuticals World 把 120 mg 直接寫成 Tyferyn，與 S-1 不一致，都留下。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "tyferyn",
+          "images": [
+            {
+              "caption": "tyferyn.com 頁上的膠囊圖。讀取日 2026-12-22 可下載，內容類型為 image/webp。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://images.squarespace-cdn.com/content/v1/6aa30fc56679a71263885cc7/0b29bc51-6789-462f-aa06-78accdf7941b/capsules02.webp"
+            }
+          ],
+          "literature": {
+            "note": "人體證據是臨床，但受試物是兩種分子的複方。S-1 明確寫不能把複方結果當成純品的預測。實驗室標準品頁上的細胞與小鼠句子沒有併進證據等級。",
+            "refs": [
+              {
+                "note": "Bioactive Compounds in Health and Disease，2025-11-22。126 人、每日 120 mg NCT/NFT、4 週。主要終點是空腹血糖。這是複方，不是純 Tyferyn。",
+                "title": "Effect of supplementation with n-trans caffeoyltyramine and n-trans feruloyltyramine on glycemia in prediabetic individuals",
+                "url": "https://doi.org/10.31989/bchd.v8i11.1828"
+              },
+              {
+                "note": "同一試驗的連續血糖監測段，2026-02-14。寫 24 小時血糖曲線下面積、平均血糖與 HOMA-IR 相對安慰劑有差。仍是 NCT/NFT 複方。",
+                "title": "Effects of a 4-week supplementation with NCT and NFT on continuous glucose monitoring in prediabetes",
+                "url": "https://doi.org/10.31989/bchd.v9i2.1921"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "N-trans-caffeoyltyramine",
+            "commonZh": "N-反式咖啡醯酪胺",
+            "scientific": "不適用植物學名。化合物是 N-trans-caffeoyltyramine，S-1 寫分子編號 EXOZ001。新聞寫它在植物細胞裡只有微量，這次以無細胞酵素轉化生產。不是已收錄的咖啡因、茶胺酸或羥基酪醇。",
+            "trade": "Tyferyn（eXoZymes 的商品名。2026-12-16 新聞寫 Tyferyn™，並寫舊稱 NCT。2026-11-06 的 S-1 一處寫商標 Tyreryn，另一處寫正在登記 Tyferyn。兩種拼法都留下）"
+          },
+          "patent": {
+            "note": "S-1 寫製程為 patent-pending，這次沒有打開公開號或核准號，所以不標成已有專利。沒有再核台灣是否有對應案。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-22",
+              "channel": "news",
+              "publisher": "Nutraceuticals World",
+              "title": "Exozymes to Launch First Supplement Ingredient Produced with Cell-Free Enzymatic Conversion",
+              "url": "https://www.nutraceuticalsworld.com/breaking-news/exozymes-to-launch-first-supplement-ingredient-produced-with-cell-free-enzymatic-conversion/",
+              "whatItContributes": "2026-12-18。Tyferyn NCT、無細胞酵素轉化、Max International 為商業夥伴，以及文中把 120 mg 寫成 Tyferyn 的句子。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "news",
+              "publisher": "Access Newswire",
+              "title": "eXoZymes and Max International Sign Tyferyn Offtake Agreement",
+              "url": "https://www.accessnewswire.com/newsroom/en/biotechnology/exozymes-and-max-international-sign-tyferyntm-offtake-agreement-targeting-human-healt-1554708",
+              "whatItContributes": "2026-12-16。包銷協議、美國市場目標 2027 年第四季，以及脂肪代謝、能量、肝與腸的公司說法。沒有寫台灣公司。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "other",
+              "publisher": "U.S. Securities and Exchange Commission",
+              "title": "EXOZYMES INC. Form S-1",
+              "url": "https://www.sec.gov/Archives/edgar/data/2010788/000149315226050521/forms-1.htm",
+              "whatItContributes": "2026-11-06。純品與 NCT/NFT 複方的差別、120 mg 試驗的限制、商標拼法，以及量產與 GRAS 尚未完成。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "paper",
+              "publisher": "Bioactive Compounds in Health and Disease",
+              "title": "NCT and NFT glycemia trial",
+              "url": "https://doi.org/10.31989/bchd.v8i11.1828",
+              "whatItContributes": "126 人、4 週、每日 120 mg 複方的空腹血糖結果。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-22 以 Tyferyn、Tyferyn™、Tyreryn、NCT、caffeoyltyramine、N-trans-caffeoyltyramine、咖啡醯酪胺、eXoZymes、Exozymes、Max International，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 tyferyn.com、Access Newswire、Nutraceuticals World 與 S-1。沒有台灣產品頁或代理頁。名稱相近的意茂（英文登記名 YII - MAX INTERNATIONAL CORPORATION）是進出口登記，麥斯國際管理有限公司頁寫的是運動場館，兩頁都沒有 Tyferyn 或 caffeoyltyramine，不當作這支原料的關聯廠商。複查又打開 Sigma、Cayman、TargetMol、PhytoLab、Biopurify 的標準品頁，那些是實驗室對照品，Cayman 與 Biopurify 寫不得用於人體，不是食品原料代理。查詢範圍與日期如上，查核日 2026-12-22。",
+            "supplierCountry": "美國（Access Newswire 寫洛杉磯與鹽湖城發布；S-1 寫商業量產夥伴 Curia 的酵素發酵在西班牙 León，無細胞反應與純化在義大利 Rozzano）",
+            "supplierName": "eXoZymes Inc.（新聞與 S-1 的寫法。Nutraceuticals World 寫 Exozymes）",
+            "taiwanPartyName": "本次查無台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "Tyferyn、caffeoyltyramine、咖啡醯酪胺在原料與添加物都是 0 筆，更新歷程也沒有這幾個詞。這次沒查到，不是准用，也不是禁用。查詢日 2026-12-22。助手資料時間 2026-12-21 06:20，開放資料 2026-12-21 06:09。",
+            "lookupDate": "2026-12-22",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": false,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-22 連線 consumer.fda.gov.tw 的原料平臺與添加物清單都在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查無的結論來自查詢助手，資料時間 2026-12-21 06:20，開放資料 fetched 2026-12-21 06:09。原料 1709 筆、添加物 804 筆。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Tyferyn",
+                "matchedName": "",
+                "note": "商品名 0 筆。Tyreryn 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "caffeoyltyramine",
+                "matchedName": "",
+                "note": "化合物英文 0 筆。咖啡醯酪胺同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Tyferyn",
+                "matchedName": "",
+                "note": "商品名在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "caffeoyltyramine",
+                "matchedName": "",
+                "note": "化合物英文在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Tyferyn",
+                "matchedName": "",
+                "note": "更新歷程沒有 Tyferyn、caffeoyltyramine 或咖啡醯酪胺。查詢助手資料時間 2026-12-21 06:20，開放資料 fetched 2026-12-21 06:09。原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 INVEJA 2026-10-12 的 Fi Europe 攤位稿進入 P25 產品頁，再對鼎泰、由美生機、登盛與鈺統。同展的羽扇豆是未確認項目，整筆不收。燕麥是同句裡的另一個原料，不是這張卡。",
+            "scoutDate": "2026-12-22"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "INVEJA 的 P25 產品頁：寫這支鷹嘴豆粉來自蛋白較高的品種，蛋白至少 25%，並寫鷹嘴豆含 18 種胺基酸，其中 8 種是必需胺基酸，可用來補穀物。同頁寫原生粉，另有烘烤版。這些是供應商句子。",
+              "INVEJA 2026-10-12 的展會稿：把鷹嘴豆與燕麥一起列為 Fi Europe 2026 攤位 31C16 的彈性原料，用於食品配方。沒有寫每日公克，也沒有寫臨床終點。"
+            ],
+            "dosageNote": "25% 是供應商寫的蛋白規格，不是建議劑量，也不是平台上限。平台鷹嘴豆這一筆沒有毫克或公克上限。",
+            "suggestedDosage": "這次打開的產品頁與展會稿都沒有寫每日攝取公克。頁上的數量是蛋白至少 25%。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "inveja-p25",
+          "images": [
+            {
+              "caption": "P25 產品頁的鷹嘴豆粉照片。讀取日 2026-12-22 以瀏覽器開啟可顯示粉末；程式用的簡單下載會被網站擋下。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.invejafood.com/wp-content/uploads/Farine-de-pois-chiche-25-NT-light-800x413.png"
+            }
+          ],
+          "literature": {
+            "note": "這次沒有打開以 P25 為受試物的論文。蛋白與胺基酸的句子來自產品頁，不把它當成臨床文獻。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "chickpea flour",
+            "commonZh": "鷹嘴豆粉",
+            "scientific": "產品頁沒有印拉丁學名，只寫 chickpea。平台鷹嘴豆的學名是 Cicer arietinum L.，部位果實。同一次展覽還展示羽扇豆，羽扇豆在平台是未確認、不得作為食品原料，不是這張卡。也不是已收錄的豌豆 Pisum sativum。",
+            "trade": "Chickpea flour P25（INVEJA 產品頁的品名。法文頁寫 Farine de pois chiche P25。同頁寫另有烘烤規格 P25 TT，不是這張卡的主規格）"
+          },
+          "patent": {
+            "note": "這次打開的展會稿與 P25 產品頁沒有專利號。沒有公開號就不能標成已有專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-22",
+              "channel": "exhibition",
+              "publisher": "INVEJA",
+              "title": "Inveja at FIE 2026",
+              "url": "https://www.invejafood.com/en/inveja-at-fie-2026-at-the-heart-of-plant-based-innovation-for-the-food-of-tomorrow/",
+              "whatItContributes": "2026-10-12。Fi Europe 2026、11 月 17 至 19 日、法蘭克福、攤位 31C16，鷹嘴豆與燕麥同列。羽扇豆是同頁的另一項，不是這張卡。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "supplier_site",
+              "publisher": "INVEJA",
+              "title": "Chickpea flour P25",
+              "url": "https://www.invejafood.com/en/solutions-vegetales/specialty-flours/5394/",
+              "whatItContributes": "蛋白至少 25%、18 種胺基酸，以及原生與烘烤兩種規格。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "other",
+              "publisher": "鼎泰",
+              "title": "鼎泰植物蛋白粉",
+              "url": "http://www.edgware.com.tw/import/import_06.html",
+              "whatItContributes": "台灣頁。自述代理 Atura 的鷹嘴豆濃縮蛋白。不是 INVEJA。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "other",
+              "publisher": "由美生機",
+              "title": "鷹嘴豆蛋白粉",
+              "url": "https://www.ubiorganics.com/page/product/show.aspx?num=1109",
+              "whatItContributes": "台灣商品頁。蛋白 60%、產地英國、學名 Cicer arietinum。沒有寫 P25。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "other",
+              "publisher": "登盛企業",
+              "title": "登盛原料總覽",
+              "url": "https://www.masterasia.com.tw/content.php?id=5687",
+              "whatItContributes": "表列 ChickP Protein S930/G910。不是 INVEJA。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "other",
+              "publisher": "鈺統食品",
+              "title": "鷹嘴豆粉",
+              "url": "https://goldencrops.com.tw/raw-materials/chickpea-powder/",
+              "whatItContributes": "台灣原料頁。組成寫鷹嘴豆，料號 50581020。沒有寫品牌。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-22 以 P25、Chickpea flour、pois chiche、INVEJA、Cicer arietinum、鷹嘴豆、鷹嘴豆粉、鷹嘴豆蛋白，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 INVEJA 的展會稿與 P25 產品頁、鼎泰、由美生機、登盛與鈺統。沒有看到寫明代理 INVEJA 或 P25 的台灣頁。鼎泰頁寫代理 Atura 植物蛋白，其中包含鷹嘴豆，那是該公司自述，對象不是 INVEJA。由美生機頁寫蛋白 60%、產地英國、學名 Cicer arietinum，料號 ED-AT04，沒有寫 INVEJA。登盛表列 ChickP Protein S930/G910。鈺統頁寫原料組成鷹嘴豆、料號 50581020，沒有寫品牌。四家都是其他鷹嘴豆原料的販售或自述代理，不是 P25。查核日 2026-12-22。",
+            "supplierCountry": "法國（展會稿寫法國食品原料公司，Fi Europe 攤位在德國法蘭克福）",
+            "supplierName": "INVEJA（頁上寫 Terrena 合作社的成員。產品頁網域 invejafood.com）",
+            "taiwanPartyName": "鼎泰（自述代理 Atura 的鷹嘴豆蛋白）；由美生機（鷹嘴豆蛋白粉，蛋白 60%）；登盛（ChickP Protein）；鈺統食品（鷹嘴豆粉）"
+          },
+          "tfda": {
+            "evidenceNotes": "P25 與 INVEJA 在原料、添加物都是 0 筆。鷹嘴豆、Cicer arietinum、Chick pea 在原料都是 1 筆，id 16889，中文藜豆、鷹嘴豆、埃及豆、雞豆，部位果實，可供直接食用，備註空白。添加物 0 筆。列名的是植物，不是這個商品名。查詢日 2026-12-22。",
+            "lookupDate": "2026-12-22",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-22 連線 consumer.fda.gov.tw 的原料平臺與添加物清單都在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方詳細頁。id 16889 依查詢助手。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=16889。資料時間 2026-12-21 06:20，開放資料 fetched 2026-12-21 06:09。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "鷹嘴豆",
+                "matchedName": "藜豆；鷹嘴豆；埃及豆；雞豆",
+                "note": "Cicer arietinum、Cicer、Chick pea 同樣只命中這一筆。",
+                "restrictionNote": "id 16889。外文名 Chick pea。學名 Cicer arietinum L.。部位果實。次分類可供直接食用。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "P25",
+                "matchedName": "",
+                "note": "商品規格名 0 筆。INVEJA 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "鷹嘴豆",
+                "matchedName": "",
+                "note": "中文在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Cicer",
+                "matchedName": "",
+                "note": "學名在添加物 0 筆。P25 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "鷹嘴豆",
+                "matchedName": "",
+                "note": "更新歷程沒有鷹嘴豆、Cicer 或 P25。查詢助手資料時間 2026-12-21 06:20，開放資料 fetched 2026-12-21 06:09。原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 2026-10-22 的 Nutraceuticals World 供稿進入 Amino Up 產品頁、2026-10-31 的認知試驗、US9610279B2，再對到原廠經銷頁與統園產品頁。總序天冬與天門冬是別的種。食品開發展 2026 也有 ETAS 簡報，這張卡的主管道仍是這篇產業稿。",
+            "scoutDate": "2026-12-22"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Amino Up 英文頁：寫口服 ETAS 可誘導 HSP70，效益方向寫減輕身心壓力、睡眠品質與腦功能。原料是通常丟棄的蘆筍莖下部，熱水抽出後噴乾。標準成分寫蘆筍來源、含脯胺酸的 3-烷基二酮哌嗪（Asparaprolines）。",
+              "Nutraceuticals World 2026-10-22，Maypro 供稿：寫 ETAS 不是褪黑激素，而是以 asparaprolines 誘導 HSP70。同篇寫已有六項人體臨床看過 HSP70 訊息、壓力、自律神經、睡眠與疲勞。這是供應商訪談，不是新的試驗數據表。",
+              "Journal of Nutritional Science and Vitaminology 2026-10-31：66 名 40 歲以上、認知正常的成人，每日 300 mg ETAS 或安慰劑，12 週。有效分析 60 人。綜合記憶分數在 12 週與安慰劑的差是 9.0 分。文中寫沒有與 ETAS 相關的不良事件。"
+            ],
+            "dosageNote": "300 mg 是這一篇人體試驗的每日量，不是平台上限。US9610279B2 的請求項寫羥甲基糠醛衍生物每日 50 到 2000 mg，那是專利方法的範圍，不是統園頁上的商品建議量。",
+            "suggestedDosage": "2026 年認知試驗寫每日 300 mg、12 週。這次打開的 Amino Up 英文頁與統園頁沒有另寫日常毫克。"
+          },
+          "evidenceLevels": [
+            "cell",
+            "clinical"
+          ],
+          "example": false,
+          "id": "etas",
+          "images": [
+            {
+              "caption": "Amino Up 英文 ETAS 頁的主圖。讀取日 2026-12-22 可下載，為 1144×726 的 PNG。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://aminoup.info/wp-content/themes/aminoup_theme/assets/img/etas/etas_img01.png"
+            }
+          ],
+          "literature": {
+            "note": "這一筆是臨床。US9610279B2 的實施例有細胞的 HSP70 訊息與蛋白，所以證據等級另有細胞。原廠頁另寫 in vivo，這次沒有另開那篇動物全文，不把動物放進等級。",
+            "refs": [
+              {
+                "note": "J Nutr Sci Vitaminol，72 卷 5 期，2026-10-31 上線。每日 300 mg、12 週、綜合記憶。試驗登錄 UMIN000048006。",
+                "title": "Intake of ETAS Improves Cognitive Function in Healthy Middle-Aged and Older Adults",
+                "url": "https://www.jstage.jst.go.jp/article/jnsv/72/5/72_415/_article/-char/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "enzyme-treated asparagus stem extract",
+            "commonZh": "酵素處理蘆筍莖萃取",
+            "scientific": "Asparagus officinalis 的下段莖。Amino Up 寫取自出貨時切掉的莖下部。不是未確認分類的總序天冬 Asparagus racemosus，也不是天門冬 Asparagus cochinchinensis，更不是海蘆筍 Salicornia。",
+            "trade": "ETAS（Amino Up 的商品名。頁上寫 ETAS®。統園中文頁寫益舒活 ETAS。規格常寫 ETAS50，這次打開的英文頁沒有把 50 寫成另一個商品名）"
+          },
+          "patent": {
+            "note": "統園頁寫全球 6 項獨家專利，這次只打開上面兩件美國文件，沒有把 6 核完，也沒有核台灣對應案。",
+            "refs": [
+              {
+                "note": "權利人 Amino Up Chemical。請求項寫蘆筍莖以熱水與纖維素酶、半纖維素酶、果膠酶、澱粉酶或支鏈澱粉酶處理。核准日 2017-04-04。讀取日 2026-12-22。",
+                "title": "US9610279B2 Method for induction of a heat shock protein",
+                "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9610279"
+              },
+              {
+                "note": "申請人 Amino Up 與 Otsuka Pharmaceutical。公開日 2025-03-13。請求項寫的是式 I 化合物的抗壓方法，不是已核准專利。",
+                "title": "US20250082631A1 Sleep improving agent",
+                "url": "https://patents.google.com/patent/US20250082631A1/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-22",
+              "channel": "industry_report",
+              "publisher": "Nutraceuticals World",
+              "title": "ETAS: A Different Way to Think About Stress and Sleep",
+              "url": "https://www.nutraceuticalsworld.com/library/etas-a-different-way-to-think-about-stress-and-sleep/",
+              "whatItContributes": "2026-10-22，Maypro 供稿。HSP70、asparaprolines，以及六項人體臨床的供應商說法。沒有寫每日毫克。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "supplier_site",
+              "publisher": "Amino Up",
+              "title": "ETAS",
+              "url": "https://aminoup.info/en/etas",
+              "whatItContributes": "莖下部、熱水噴乾、Asparaprolines，以及壓力、睡眠與腦功能的公司句子。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "paper",
+              "publisher": "Journal of Nutritional Science and Vitaminology",
+              "title": "ETAS cognitive trial",
+              "url": "https://www.jstage.jst.go.jp/article/jnsv/72/5/72_415/_article/-char/en",
+              "whatItContributes": "每日 300 mg、12 週、綜合記憶的人體試驗摘要。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "supplier_site",
+              "publisher": "Amino Up",
+              "title": "ETAS distributors",
+              "url": "https://www.aminoup.jp/en/products/etas/etas-distributors/",
+              "whatItContributes": "原廠把台灣原料據點寫成統園，括號是 Raw material。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "other",
+              "publisher": "統園企業",
+              "title": "益舒活 ETAS 蘆筍萃取物",
+              "url": "https://www.tyig.com.tw/web/product/product_in.jsp?dm_no=DM1585834353649&lang=tw&pdid=PD1588736997642&sub_no=DM1588643634380",
+              "whatItContributes": "台灣產品頁。寫北海道產、AminoUp 製造，以及統園獨家代理。這句是該公司自述。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-22 以 ETAS、益舒活、酵素處理蘆筍、Asparagus officinalis、蘆筍萃取、Amino Up、氨基アップ，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Amino Up 的 ETAS 經銷頁與統園產品頁。原廠頁標題寫 Exclusive Distributors，台灣列 Toong Yeuan，括號是 Raw material。統園頁寫「益舒活 ETAS 由統園企業獨家代理」。原廠名單與統園自述都寫到獨家原料供應，統園那句仍是該公司頁上的句子。同頁沒有把這支寫成紫蘇萃取的代理。查核日 2026-12-22。",
+            "supplierCountry": "日本",
+            "supplierName": "Amino Up Co., Ltd.（アミノアップ。統園頁寫 AminoUp 株式會社，日本北海道）",
+            "taiwanPartyName": "統園企業股份有限公司（原廠經銷頁的英文名 Toong Yeuan Enterprise Co., Ltd.）"
+          },
+          "tfda": {
+            "evidenceNotes": "Asparagus officinalis、石刁柏在原料與添加物都是 0 筆。單獨打 Asparagus 會命中未確認的總序天冬與天門冬；打 ETAS 會因字母重疊撞到未確認的蜂斗菜，添加物則撞到偏矽酸鈉。蘆筍兩字命中的是海蘆筍。這些都不是這支莖萃取。查詢日 2026-12-22。",
+            "lookupDate": "2026-12-22",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": false,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-22 連線 consumer.fda.gov.tw 的原料平臺與添加物清單都在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查無 officinalis 的結論來自查詢助手。未確認的總序天冬 id 16069、天門冬 id 16474、蜂斗菜 id 16260 也依助手，不把這三筆當成 ETAS。資料時間 2026-12-21 06:20。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Asparagus officinalis",
+                "matchedName": "",
+                "note": "這個種名 0 筆。石刁柏同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Asparagus",
+                "matchedName": "總序天冬；天門冬",
+                "note": "未確認的是另外兩個種。不是 officinalis 的莖。",
+                "restrictionNote": "id 16069 學名 Asparagus racemosus。id 16474 學名 Asparagus cochinchinensis，外文名 Chinese asparagus。兩筆大分類都是未確認安全性尚不得使用，備註寫未經確認其食用安全性前不得供為食品原料使用。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "ETAS",
+                "matchedName": "蜂斗菜",
+                "note": "ETAS 四個字母出現在 Petasites 裡，所以被搜到。不是蘆筍萃取。",
+                "restrictionNote": "id 16260。外文名 Butterbur。學名 Petasites japonicus, Petasites hybridus。大分類未確認。備註寫未經確認其食用安全性前不得供為食品原料使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "蘆筍",
+                "matchedName": "海蓬子；海蘆筍",
+                "note": "中文帶蘆筍的是海蘆筍，不是石刁柏。",
+                "restrictionNote": "id 17192。學名 Salicornia europaea, Salicornia herbacea。部位莖、葉。可供食品使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Asparagus",
+                "matchedName": "",
+                "note": "學名在添加物 0 筆。蘆筍、石刁柏同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "ETAS",
+                "matchedName": "偏矽酸鈉",
+                "note": "etas 出現在 Metasilicate 裡。不是這支原料。",
+                "restrictionNote": "id 461。外文名 Sodium Metasilicate。營養添加劑。膠囊錠狀食品每日矽總量不得高於 84 mg。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Asparagus",
+                "matchedName": "",
+                "note": "更新歷程沒有 Asparagus、ETAS、石刁柏或蘆筍。查詢助手資料時間 2026-12-21 06:20，開放資料 fetched 2026-12-21 06:09。原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從食品開發展 2026 的氨基アップ攤位頁進入原料頁與 K415，再對和司特、大自然與韋鎮。後三家是別的紫蘇萃取。紫蘇草與 l-紫蘇醛也不是這支。",
+            "scoutDate": "2026-12-22"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "食品開發展 2026 出展頁：寫北海道產青紫蘇葉萃取，機能性表示的方向是減輕花粉、房屋灰塵與灰塵造成的鼻部不適。",
+              "Amino Up 產品頁：寫熱水抽出葉中的木犀草素、芹菜素等類黃酮苷與迷迭香酸，並寫不含會造成皮膚刺激的紫蘇醛與紫蘇酮。公司把作用寫成抑制 IgE、組織胺與 TNF-α。這些是供應商句子。",
+              "機能性表示食品資料庫轉載的 K415：成品每日 1 粒，含紫蘇葉來源迷迭香酸 0.15 mg 與類黃酮 0.54 mg。顯示句與展會頁相同。該頁轉述的系統性回顧只採到 1 篇隨機對照試驗，並把證據把握度寫成低。"
+            ],
+            "dosageNote": "0.15 mg 與 0.54 mg 是日本機能性表示成品的關與成分量，不是台灣平台的上限。平台紫蘇這一筆沒有毫克上限。香料 l-紫蘇醛的適量限制不是這支萃取的劑量。",
+            "suggestedDosage": "K415 寫的是成品每日迷迭香酸 0.15 mg 與類黃酮 0.54 mg，不是原料粉末的公克數。這次打開的 Amino Up 原料頁沒有另寫每日毫克。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "amino-shiso",
+          "images": [
+            {
+              "caption": "Amino Up 產品選單上的シソエキス圖。讀取日 2026-12-22 可下載，為 138×113 的 PNG。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.aminoup.jp/img/common/m_menu01_img04.png"
+            }
+          ],
+          "literature": {
+            "note": "有人體試驗的轉述，所以文獻狀態是有，證據等級放臨床。原始論文這次沒有另開全文，樣本數與週數不以這份轉載以外的數字補上。",
+            "refs": [
+              {
+                "note": "轉載消費者廳届出。關與成分每日迷迭香酸 0.15 mg、類黃酮 0.54 mg。回顧寫 1 篇雙盲隨機安慰劑對照試驗，鼻部不適的主觀評分相對安慰劑有差，並把證據總體把握度寫成低（C）。讀取日 2026-12-22。這不是期刊全文。",
+                "title": "シソエキスＡＯハードカプセル（K415）",
+                "url": "https://yakujihou-marketing.net/database/k415/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "green perilla leaf extract",
+            "commonZh": "青紫蘇葉萃取",
+            "scientific": "Perilla frutescens。Amino Up 寫北海道契約栽培的青紫蘇葉，熱水抽出。平台紫蘇 id 16979 的學名含 Perilla frutescens (L.) Britt. 與其變種，部位含葉。不是紫蘇草 Limnophila aromatica，也不是添加物 l-紫蘇醛。",
+            "trade": "シソエキス（Amino Up 的品名，頁上沒有另取像 ETAS 那樣的拉丁商標。機能性表示食品名是シソエキスＡＯハードカプセル，那是成品名）"
+          },
+          "patent": {
+            "note": "這次打開的展會頁、原料頁與 K415 轉載頁沒有專利號。韋鎮頁寫的韓國專利是 L7DG，不是這支。沒有公開號就不能標成已有專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-22",
+              "channel": "exhibition",
+              "publisher": "食品開發展",
+              "title": "アミノアップ出展社詳細",
+              "url": "https://hijapan-expo.com/exh2026/exhibitor_list/detail.pl?reg_num=A261782958069_5525",
+              "whatItContributes": "2026 年 10 月 14 至 16 日、東京 Big Sight、攤位 2-365。出展產品含シソエキス，簡報寫北海道產青紫蘇葉與鼻部不適。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "supplier_site",
+              "publisher": "Amino Up",
+              "title": "シソエキス",
+              "url": "https://www.aminoup.jp/products/perillaextract/",
+              "whatItContributes": "青紫蘇葉、熱水抽出、迷迭香酸與類黃酮，以及不含紫蘇醛的公司句子。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "other",
+              "publisher": "機能性表示食品ドットコム",
+              "title": "K415 シソエキスＡＯハードカプセル",
+              "url": "https://yakujihou-marketing.net/database/k415/",
+              "whatItContributes": "每日 0.15 mg 迷迭香酸與 0.54 mg 類黃酮，以及一篇人體試驗的轉述。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "other",
+              "publisher": "和司特",
+              "title": "紫蘇葉萃取物",
+              "url": "https://healthtake.com.tw/catalog/misc/perilla-leaf-extract/",
+              "whatItContributes": "台灣原料頁。標題是紫蘇葉萃取物，沒有寫 Amino Up。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "other",
+              "publisher": "大自然生技素材",
+              "title": "Benegut 專利紫蘇",
+              "url": "https://www.healthmate.com.tw/zh_TW/shop/benegut-perilla-leaf-extract-59",
+              "whatItContributes": "台灣頁上的德國紫蘇葉萃取，指標寫 Vicenin 2 與迷迭香酸。不是シソエキス。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "other",
+              "publisher": "韋鎮實業",
+              "title": "L7DG 專利紅紫蘇萃取物",
+              "url": "https://phfcorp.com.tw/page/product/show.aspx?num=195",
+              "whatItContributes": "台灣頁。原廠寫韓國，成分寫木犀草素二葡萄糖醛酸苷。不是 Amino Up。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-22 以 シソエキス、紫蘇萃取、青紫蘇、Perilla frutescens、rosmarinic、Amino Up、氨基アップ，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開和司特、大自然、韋鎮與 Amino Up 產品頁。沒有看到寫明代理這支北海道シソエキス的台灣頁。和司特頁標題是紫蘇葉萃取物，沒有寫製造商。大自然頁寫 Benegut、德國、紫蘇葉的 Vicenin 2 與迷迭香酸，沒有寫代理。韋鎮頁寫原廠韓國、L7DG、葉，產品頁沒有寫獨家代理。三家都是別的紫蘇萃取。統園是 ETAS 的原廠名單，這次打開的統園頁沒有把シソエキス寫成代理品項。查核日 2026-12-22。",
+            "supplierCountry": "日本",
+            "supplierName": "Amino Up Co., Ltd.（株式会社アミノアップ，日本北海道札幌市）",
+            "taiwanPartyName": "和司特（一般紫蘇葉萃取）；大自然生技素材（德國 Benegut）；韋鎮實業（韓國 L7DG）"
+          },
+          "tfda": {
+            "evidenceNotes": "紫蘇與 Perilla frutescens 在原料命中 id 16979，部位葉、種子、花穗，可供直接食用，備註空白，不是未確認分類。紫蘇還會命中紫蘇草，那是另一個種，只供香辛調味。Perilla 在添加物命中 l-紫蘇醛，限用為香料。葉萃取、香辛草與香料不是同一筆。查詢日 2026-12-22。",
+            "lookupDate": "2026-12-22",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-22 連線 consumer.fda.gov.tw 的原料平臺與添加物清單都在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方詳細頁。id 16979、17247、580 依查詢助手。詳細頁網址形式為 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=16979。資料時間 2026-12-21 06:20。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Perilla frutescens",
+                "matchedName": "紫蘇",
+                "note": "Perilla 同樣只命中這一筆。シソエキス 0 筆。",
+                "restrictionNote": "id 16979。外文名 Perilla, Purple perilla。學名 Perilla frutescens (L.) Britt.、var. crispa、var. frutescens（var. japonica）。部位葉、種子、花穗。次分類可供直接食用。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "紫蘇",
+                "matchedName": "紫蘇；越南毛翁；紫蘇草",
+                "note": "第二筆不是 Perilla。青紫蘇 0 筆。",
+                "restrictionNote": "id 16979 見上。id 17247 中文越南毛翁、紫蘇草，學名 Limnophila aromatica，部位葉，次分類供香辛調味，備註寫僅以達香辛調味目的、適量使用為宜。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "紫蘇",
+                "matchedName": "",
+                "note": "中文在添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Perilla",
+                "matchedName": "l-柴蘇醛",
+                "note": "字母重疊命中香料。Amino Up 頁寫這支萃取不含紫蘇醛。",
+                "restrictionNote": "id 580。外文名 l-Perill-aldehyde。香料。可於各類食品視實際需要適量使用。使用限制寫限用為香料。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "紫蘇",
+                "matchedName": "",
+                "note": "更新歷程沒有紫蘇、Perilla 或シソエキス。查詢助手資料時間 2026-12-21 06:20，開放資料 fetched 2026-12-21 06:09。原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 2026-12-17 的即飲新聞進入 2026-12-10 與 2026-05-10 兩篇 Nutrients，再對到 Planttech 的 LVLD 頁與來裕的另一支長角豆萃取。皂角與望江南的中文近似不是這個學名。",
+            "scoutDate": "2026-12-22"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Planttech 的 LVLD 頁：寫這支液態角豆濃縮可緩和餐後血糖曲線、改善胰島素敏感度、降低胰島素阻抗，並支持血糖恆定。這些是供應商句子，頁上沒有寫每日公克。",
+              "Nutrients 2026-05-10：52 名糖尿病前期成人，每日 6.66 公克角豆液態濃縮（兩次各 3.33 公克，餐前以 100 毫升水或果汁稀釋）或安慰劑，90 天。摘要寫糖化血色素與血糖相對安慰劑有差。規格寫 D-松醇 15.5%，總肌醇 165.2 毫克／公克。",
+              "NutraIngredients 2026-12-17 轉述 Nutrients 2026-12-10：18 人喝含 LVLD 的即飲，19 人喝安慰劑，每日兩盒 237 毫升、餐前、90 天。糖化血色素、空腹血糖、口服葡萄糖耐受與胰島素敏感度指標相對安慰劑有差；體重與體脂肪沒有一起改變。即飲還加了纖維、維生素與礦物質，試驗沒有把這些添加物拆開。"
+            ],
+            "dosageNote": "6.66 公克是那一篇濃縮液試驗的每日量，不是平台上限。平台刺槐豆這一筆沒有毫克上限；刺槐豆膠的添加物寫適量，那是膠，不是這支濃縮液。15.5% D-松醇是試驗寫的濃縮液規格。",
+            "suggestedDosage": "2026 年 5 月的粉末試驗寫每日 6.66 公克濃縮液，分兩次。2026 年 12 月的即飲試驗寫每日兩盒 237 毫升，沒有在正文再寫每一盒含多少公克 LVLD。原廠頁這次沒有另寫毫克。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "lvld",
+          "images": [
+            {
+              "caption": "Planttech LVLD 頁的標誌。讀取日 2026-12-22 可下載，內容類型為 image/svg+xml。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://planttech-biotech.com/wp-content/uploads/2026/04/Lvld_neg.svg"
+            }
+          ],
+          "literature": {
+            "note": "兩篇都是人體試驗。論文引言提到的大鼠與離體腸道是其他角豆萃取，不是這兩次 LVLD 試驗本身，不併進證據等級。",
+            "refs": [
+              {
+                "note": "Nutrients，2026-05-10。52 人、每日 6.66 公克、90 天。供應商寫 Planttech Biotechnology Spain S.L.。",
+                "title": "Effects of Specific Carob Liquid Concentrate on Glucose Metabolism in Subjects with Prediabetes",
+                "url": "https://www.mdpi.com/2072-6643/18/10/1521"
+              },
+              {
+                "note": "Nutrients，2026-12-10。完成分析 37 人。即飲名 GippsNature Diabetes，角豆萃取名 LVLD。空腹血糖由 105.3 降到 91.7 mg/dL 是實驗組內的變化，組間 p 值文中寫 0.011。",
+                "title": "Effect of a Concentrated Carob Liquid Extract on Glucose Metabolism in Subjects with Hyperglycemia",
+                "url": "https://www.mdpi.com/2072-6643/18/24/4162"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "carob pod liquid concentrate",
+            "commonZh": "刺槐豆莢濃縮液（角豆，含 D-松醇）",
+            "scientific": "Ceratonia siliqua L.。2026 年兩篇試驗都寫 carob pods。平台中文名是刺槐豆、稻子豆，部位種子、莢。不是皂角 Gleditsia sinensis，也不是望江南 Cassia occidentalis。",
+            "trade": "LVLD（Planttech Biotechnology 的商品名。頁上寫 LVLD®。成品飲料名 GippsNature Diabetes 是 Viplus 的飲品，不是這支原料的另一個原廠名）"
+          },
+          "patent": {
+            "note": "這次打開的原廠頁、兩篇論文與 2026-12-17 新聞沒有專利號。沒有公開號就不能標成已有專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-22",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "Carob drink may improve blood sugar regulation, suggests study",
+              "url": "https://www.nutraingredients.com/Article/2026/12/17/carob-drink-may-improve-blood-sugar-regulation-suggests-study/",
+              "whatItContributes": "2026-12-17。即飲試驗、Planttech 供應的角豆莢萃取、15.5% D-松醇，以及每日兩盒 237 毫升。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "supplier_site",
+              "publisher": "Planttech Biotechnology",
+              "title": "LVLD",
+              "url": "https://planttech-biotech.com/lvld/",
+              "whatItContributes": "商品名 LVLD、液態角豆濃縮，以及餐後血糖與胰島素敏感度的供應商句子。沒有寫台灣公司。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "paper",
+              "publisher": "Nutrients",
+              "title": "Carob liquid concentrate prediabetes trial",
+              "url": "https://www.mdpi.com/2072-6643/18/10/1521",
+              "whatItContributes": "每日 6.66 公克、15.5% D-松醇與 90 天的人體試驗。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "paper",
+              "publisher": "Nutrients",
+              "title": "Carob RTD hyperglycemia trial",
+              "url": "https://www.mdpi.com/2072-6643/18/24/4162",
+              "whatItContributes": "把即飲裡的萃取名稱寫成 LVLD，並寫 Viplus 為飲料製造者。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "other",
+              "publisher": "台北來裕",
+              "title": "Carrob Fruit",
+              "url": "http://www.lica.com.tw/home/index.php/tw/2018-08-18-14-31-35/item/carrob-fruit-2",
+              "whatItContributes": "台灣頁。長角豆外殼的甘油萃取，廠牌 PHENBIOX。不是 LVLD。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-22 以 LVLD、Planttech、carob pod、Ceratonia、刺槐豆、稻子豆、長角豆、D-pinitol、GippsNature，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Planttech 的 LVLD 頁、兩篇 Nutrients 與 NutraIngredients。沒有看到寫明代理或經銷 LVLD 的台灣頁。來裕頁寫植物名 Ceratonia Siliqua、部位 Hull、INCI 含甘油與檸檬酸、廠牌 PHENBIOX、產地義大利，那是化妝品萃取，不是這支莢濃縮液。刺槐豆膠的添加物規格另有台灣食品使用，這次沒有打開寫明總代理膠的公司頁，不把膠商寫成 LVLD 的代理。查核日 2026-12-22。",
+            "supplierCountry": "西班牙",
+            "supplierName": "Planttech Biotechnology Spain S.L.（試驗寫 Llíria, Valencia）",
+            "taiwanPartyName": "台北來裕（頁上公司名。商品是另一個廠牌的長角豆外殼甘油萃取，不是 LVLD）"
+          },
+          "tfda": {
+            "evidenceNotes": "LVLD 在原料與添加物都是 0 筆。carob、Ceratonia、刺槐豆在原料命中 id 16886，中文刺槐豆、稻子豆，部位種子、莢，可供直接食用，備註空白。同一組詞在添加物命中刺槐豆膠兩筆，分別是黏稠劑與乳化劑，都寫各類食品可視實際需要適量使用。這支是莢的濃縮液，不是膠，兩邊都留下。查詢日 2026-12-22。",
+            "lookupDate": "2026-12-22",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-22 連線 consumer.fda.gov.tw 的原料平臺與添加物清單都在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方詳細頁。id 16886、865、868 依查詢助手。詳細頁網址形式為 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=16886。資料時間 2026-12-21 06:20，開放資料 fetched 2026-12-21 06:09。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "LVLD",
+                "matchedName": "",
+                "note": "商品名 0 筆。D-pinitol、松醇同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Ceratonia",
+                "matchedName": "刺槐豆；稻子豆",
+                "note": "carob、刺槐豆、稻子豆同樣只命中這一筆。",
+                "restrictionNote": "id 16886。外文名 Carob bean, Locust bean。學名 Ceratonia siliqua L.。部位種子、莢。次分類是可供直接食用。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "LVLD",
+                "matchedName": "",
+                "note": "商品名在添加物 0 筆。Ceratonia 在添加物也是 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "刺槐豆",
+                "matchedName": "刺槐豆膠；刺槐豆膠",
+                "note": "carob 同樣這兩筆。膠不是 LVLD 濃縮液。",
+                "restrictionNote": "id 865 是黏稠劑，id 868 是乳化劑。外文名都寫 Carob bean gum; Locust bean gum。使用範圍都寫可於各類食品中視實際需要適量使用。",
+                "resultCount": 2,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "刺槐豆",
+                "matchedName": "",
+                "note": "更新歷程沒有刺槐豆、Ceratonia、carob 或 LVLD。查詢助手資料時間 2026-12-21 06:20，開放資料 fetched 2026-12-21 06:09。原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-22 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-21",
       "example": false,
       "notes": "正式五筆。主管道：Sakulora、AgaricusPrime 為新聞；M-16V、U-Clear 為展覽；TurkeyTailPrime 為產業報導。未收：假馬齒莧、松葉菊、總序天冬、麥角硫因、槐樹花來源槲皮素、石榴籽油、韓國當歸、糙蘇。Plenibiotic 的副乾酪乳桿菌 327 不是 Sakulora。Hyabest 的發酵玻尿酸不是這天的品項。",
@@ -41920,6 +42795,178 @@ window.INGREDIENT_CATALOG = {
     {
       "discovery": {
         "channel": "exhibition",
+        "notes": "從食品開發展 2026 的氨基アップ攤位頁進入原料頁與 K415，再對和司特、大自然與韋鎮。後三家是別的紫蘇萃取。紫蘇草與 l-紫蘇醛也不是這支。",
+        "scoutDate": "2026-12-22"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "食品開發展 2026 出展頁：寫北海道產青紫蘇葉萃取，機能性表示的方向是減輕花粉、房屋灰塵與灰塵造成的鼻部不適。",
+          "Amino Up 產品頁：寫熱水抽出葉中的木犀草素、芹菜素等類黃酮苷與迷迭香酸，並寫不含會造成皮膚刺激的紫蘇醛與紫蘇酮。公司把作用寫成抑制 IgE、組織胺與 TNF-α。這些是供應商句子。",
+          "機能性表示食品資料庫轉載的 K415：成品每日 1 粒，含紫蘇葉來源迷迭香酸 0.15 mg 與類黃酮 0.54 mg。顯示句與展會頁相同。該頁轉述的系統性回顧只採到 1 篇隨機對照試驗，並把證據把握度寫成低。"
+        ],
+        "dosageNote": "0.15 mg 與 0.54 mg 是日本機能性表示成品的關與成分量，不是台灣平台的上限。平台紫蘇這一筆沒有毫克上限。香料 l-紫蘇醛的適量限制不是這支萃取的劑量。",
+        "suggestedDosage": "K415 寫的是成品每日迷迭香酸 0.15 mg 與類黃酮 0.54 mg，不是原料粉末的公克數。這次打開的 Amino Up 原料頁沒有另寫每日毫克。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "amino-shiso",
+      "images": [
+        {
+          "caption": "Amino Up 產品選單上的シソエキス圖。讀取日 2026-12-22 可下載，為 138×113 的 PNG。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.aminoup.jp/img/common/m_menu01_img04.png"
+        }
+      ],
+      "literature": {
+        "note": "有人體試驗的轉述，所以文獻狀態是有，證據等級放臨床。原始論文這次沒有另開全文，樣本數與週數不以這份轉載以外的數字補上。",
+        "refs": [
+          {
+            "note": "轉載消費者廳届出。關與成分每日迷迭香酸 0.15 mg、類黃酮 0.54 mg。回顧寫 1 篇雙盲隨機安慰劑對照試驗，鼻部不適的主觀評分相對安慰劑有差，並把證據總體把握度寫成低（C）。讀取日 2026-12-22。這不是期刊全文。",
+            "title": "シソエキスＡＯハードカプセル（K415）",
+            "url": "https://yakujihou-marketing.net/database/k415/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "green perilla leaf extract",
+        "commonZh": "青紫蘇葉萃取",
+        "scientific": "Perilla frutescens。Amino Up 寫北海道契約栽培的青紫蘇葉，熱水抽出。平台紫蘇 id 16979 的學名含 Perilla frutescens (L.) Britt. 與其變種，部位含葉。不是紫蘇草 Limnophila aromatica，也不是添加物 l-紫蘇醛。",
+        "trade": "シソエキス（Amino Up 的品名，頁上沒有另取像 ETAS 那樣的拉丁商標。機能性表示食品名是シソエキスＡＯハードカプセル，那是成品名）"
+      },
+      "patent": {
+        "note": "這次打開的展會頁、原料頁與 K415 轉載頁沒有專利號。韋鎮頁寫的韓國專利是 L7DG，不是這支。沒有公開號就不能標成已有專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-22",
+          "channel": "exhibition",
+          "publisher": "食品開發展",
+          "title": "アミノアップ出展社詳細",
+          "url": "https://hijapan-expo.com/exh2026/exhibitor_list/detail.pl?reg_num=A261782958069_5525",
+          "whatItContributes": "2026 年 10 月 14 至 16 日、東京 Big Sight、攤位 2-365。出展產品含シソエキス，簡報寫北海道產青紫蘇葉與鼻部不適。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "supplier_site",
+          "publisher": "Amino Up",
+          "title": "シソエキス",
+          "url": "https://www.aminoup.jp/products/perillaextract/",
+          "whatItContributes": "青紫蘇葉、熱水抽出、迷迭香酸與類黃酮，以及不含紫蘇醛的公司句子。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "other",
+          "publisher": "機能性表示食品ドットコム",
+          "title": "K415 シソエキスＡＯハードカプセル",
+          "url": "https://yakujihou-marketing.net/database/k415/",
+          "whatItContributes": "每日 0.15 mg 迷迭香酸與 0.54 mg 類黃酮，以及一篇人體試驗的轉述。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "other",
+          "publisher": "和司特",
+          "title": "紫蘇葉萃取物",
+          "url": "https://healthtake.com.tw/catalog/misc/perilla-leaf-extract/",
+          "whatItContributes": "台灣原料頁。標題是紫蘇葉萃取物，沒有寫 Amino Up。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "other",
+          "publisher": "大自然生技素材",
+          "title": "Benegut 專利紫蘇",
+          "url": "https://www.healthmate.com.tw/zh_TW/shop/benegut-perilla-leaf-extract-59",
+          "whatItContributes": "台灣頁上的德國紫蘇葉萃取，指標寫 Vicenin 2 與迷迭香酸。不是シソエキス。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "other",
+          "publisher": "韋鎮實業",
+          "title": "L7DG 專利紅紫蘇萃取物",
+          "url": "https://phfcorp.com.tw/page/product/show.aspx?num=195",
+          "whatItContributes": "台灣頁。原廠寫韓國，成分寫木犀草素二葡萄糖醛酸苷。不是 Amino Up。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-22 以 シソエキス、紫蘇萃取、青紫蘇、Perilla frutescens、rosmarinic、Amino Up、氨基アップ，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開和司特、大自然、韋鎮與 Amino Up 產品頁。沒有看到寫明代理這支北海道シソエキス的台灣頁。和司特頁標題是紫蘇葉萃取物，沒有寫製造商。大自然頁寫 Benegut、德國、紫蘇葉的 Vicenin 2 與迷迭香酸，沒有寫代理。韋鎮頁寫原廠韓國、L7DG、葉，產品頁沒有寫獨家代理。三家都是別的紫蘇萃取。統園是 ETAS 的原廠名單，這次打開的統園頁沒有把シソエキス寫成代理品項。查核日 2026-12-22。",
+        "supplierCountry": "日本",
+        "supplierName": "Amino Up Co., Ltd.（株式会社アミノアップ，日本北海道札幌市）",
+        "taiwanPartyName": "和司特（一般紫蘇葉萃取）；大自然生技素材（德國 Benegut）；韋鎮實業（韓國 L7DG）"
+      },
+      "tfda": {
+        "evidenceNotes": "紫蘇與 Perilla frutescens 在原料命中 id 16979，部位葉、種子、花穗，可供直接食用，備註空白，不是未確認分類。紫蘇還會命中紫蘇草，那是另一個種，只供香辛調味。Perilla 在添加物命中 l-紫蘇醛，限用為香料。葉萃取、香辛草與香料不是同一筆。查詢日 2026-12-22。",
+        "lookupDate": "2026-12-22",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-22 連線 consumer.fda.gov.tw 的原料平臺與添加物清單都在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方詳細頁。id 16979、17247、580 依查詢助手。詳細頁網址形式為 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=16979。資料時間 2026-12-21 06:20。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Perilla frutescens",
+            "matchedName": "紫蘇",
+            "note": "Perilla 同樣只命中這一筆。シソエキス 0 筆。",
+            "restrictionNote": "id 16979。外文名 Perilla, Purple perilla。學名 Perilla frutescens (L.) Britt.、var. crispa、var. frutescens（var. japonica）。部位葉、種子、花穗。次分類可供直接食用。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "紫蘇",
+            "matchedName": "紫蘇；越南毛翁；紫蘇草",
+            "note": "第二筆不是 Perilla。青紫蘇 0 筆。",
+            "restrictionNote": "id 16979 見上。id 17247 中文越南毛翁、紫蘇草，學名 Limnophila aromatica，部位葉，次分類供香辛調味，備註寫僅以達香辛調味目的、適量使用為宜。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "紫蘇",
+            "matchedName": "",
+            "note": "中文在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Perilla",
+            "matchedName": "l-柴蘇醛",
+            "note": "字母重疊命中香料。Amino Up 頁寫這支萃取不含紫蘇醛。",
+            "restrictionNote": "id 580。外文名 l-Perill-aldehyde。香料。可於各類食品視實際需要適量使用。使用限制寫限用為香料。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "紫蘇",
+            "matchedName": "",
+            "note": "更新歷程沒有紫蘇、Perilla 或シソエキス。查詢助手資料時間 2026-12-21 06:20，開放資料 fetched 2026-12-21 06:09。原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
         "notes": "從 SupplySide Global 2026 的 AMPAK 洋車前子廣告進入公司部落格。和司特賣的是同名殼，頁上沒有原廠名。",
         "scoutDate": "2026-12-13"
       },
@@ -51068,6 +52115,202 @@ window.INGREDIENT_CATALOG = {
     {
       "discovery": {
         "channel": "industry_report",
+        "notes": "從 2026-10-22 的 Nutraceuticals World 供稿進入 Amino Up 產品頁、2026-10-31 的認知試驗、US9610279B2，再對到原廠經銷頁與統園產品頁。總序天冬與天門冬是別的種。食品開發展 2026 也有 ETAS 簡報，這張卡的主管道仍是這篇產業稿。",
+        "scoutDate": "2026-12-22"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Amino Up 英文頁：寫口服 ETAS 可誘導 HSP70，效益方向寫減輕身心壓力、睡眠品質與腦功能。原料是通常丟棄的蘆筍莖下部，熱水抽出後噴乾。標準成分寫蘆筍來源、含脯胺酸的 3-烷基二酮哌嗪（Asparaprolines）。",
+          "Nutraceuticals World 2026-10-22，Maypro 供稿：寫 ETAS 不是褪黑激素，而是以 asparaprolines 誘導 HSP70。同篇寫已有六項人體臨床看過 HSP70 訊息、壓力、自律神經、睡眠與疲勞。這是供應商訪談，不是新的試驗數據表。",
+          "Journal of Nutritional Science and Vitaminology 2026-10-31：66 名 40 歲以上、認知正常的成人，每日 300 mg ETAS 或安慰劑，12 週。有效分析 60 人。綜合記憶分數在 12 週與安慰劑的差是 9.0 分。文中寫沒有與 ETAS 相關的不良事件。"
+        ],
+        "dosageNote": "300 mg 是這一篇人體試驗的每日量，不是平台上限。US9610279B2 的請求項寫羥甲基糠醛衍生物每日 50 到 2000 mg，那是專利方法的範圍，不是統園頁上的商品建議量。",
+        "suggestedDosage": "2026 年認知試驗寫每日 300 mg、12 週。這次打開的 Amino Up 英文頁與統園頁沒有另寫日常毫克。"
+      },
+      "evidenceLevels": [
+        "cell",
+        "clinical"
+      ],
+      "example": false,
+      "id": "etas",
+      "images": [
+        {
+          "caption": "Amino Up 英文 ETAS 頁的主圖。讀取日 2026-12-22 可下載，為 1144×726 的 PNG。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://aminoup.info/wp-content/themes/aminoup_theme/assets/img/etas/etas_img01.png"
+        }
+      ],
+      "literature": {
+        "note": "這一筆是臨床。US9610279B2 的實施例有細胞的 HSP70 訊息與蛋白，所以證據等級另有細胞。原廠頁另寫 in vivo，這次沒有另開那篇動物全文，不把動物放進等級。",
+        "refs": [
+          {
+            "note": "J Nutr Sci Vitaminol，72 卷 5 期，2026-10-31 上線。每日 300 mg、12 週、綜合記憶。試驗登錄 UMIN000048006。",
+            "title": "Intake of ETAS Improves Cognitive Function in Healthy Middle-Aged and Older Adults",
+            "url": "https://www.jstage.jst.go.jp/article/jnsv/72/5/72_415/_article/-char/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "enzyme-treated asparagus stem extract",
+        "commonZh": "酵素處理蘆筍莖萃取",
+        "scientific": "Asparagus officinalis 的下段莖。Amino Up 寫取自出貨時切掉的莖下部。不是未確認分類的總序天冬 Asparagus racemosus，也不是天門冬 Asparagus cochinchinensis，更不是海蘆筍 Salicornia。",
+        "trade": "ETAS（Amino Up 的商品名。頁上寫 ETAS®。統園中文頁寫益舒活 ETAS。規格常寫 ETAS50，這次打開的英文頁沒有把 50 寫成另一個商品名）"
+      },
+      "patent": {
+        "note": "統園頁寫全球 6 項獨家專利，這次只打開上面兩件美國文件，沒有把 6 核完，也沒有核台灣對應案。",
+        "refs": [
+          {
+            "note": "權利人 Amino Up Chemical。請求項寫蘆筍莖以熱水與纖維素酶、半纖維素酶、果膠酶、澱粉酶或支鏈澱粉酶處理。核准日 2017-04-04。讀取日 2026-12-22。",
+            "title": "US9610279B2 Method for induction of a heat shock protein",
+            "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9610279"
+          },
+          {
+            "note": "申請人 Amino Up 與 Otsuka Pharmaceutical。公開日 2025-03-13。請求項寫的是式 I 化合物的抗壓方法，不是已核准專利。",
+            "title": "US20250082631A1 Sleep improving agent",
+            "url": "https://patents.google.com/patent/US20250082631A1/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-22",
+          "channel": "industry_report",
+          "publisher": "Nutraceuticals World",
+          "title": "ETAS: A Different Way to Think About Stress and Sleep",
+          "url": "https://www.nutraceuticalsworld.com/library/etas-a-different-way-to-think-about-stress-and-sleep/",
+          "whatItContributes": "2026-10-22，Maypro 供稿。HSP70、asparaprolines，以及六項人體臨床的供應商說法。沒有寫每日毫克。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "supplier_site",
+          "publisher": "Amino Up",
+          "title": "ETAS",
+          "url": "https://aminoup.info/en/etas",
+          "whatItContributes": "莖下部、熱水噴乾、Asparaprolines，以及壓力、睡眠與腦功能的公司句子。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "paper",
+          "publisher": "Journal of Nutritional Science and Vitaminology",
+          "title": "ETAS cognitive trial",
+          "url": "https://www.jstage.jst.go.jp/article/jnsv/72/5/72_415/_article/-char/en",
+          "whatItContributes": "每日 300 mg、12 週、綜合記憶的人體試驗摘要。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "supplier_site",
+          "publisher": "Amino Up",
+          "title": "ETAS distributors",
+          "url": "https://www.aminoup.jp/en/products/etas/etas-distributors/",
+          "whatItContributes": "原廠把台灣原料據點寫成統園，括號是 Raw material。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "other",
+          "publisher": "統園企業",
+          "title": "益舒活 ETAS 蘆筍萃取物",
+          "url": "https://www.tyig.com.tw/web/product/product_in.jsp?dm_no=DM1585834353649&lang=tw&pdid=PD1588736997642&sub_no=DM1588643634380",
+          "whatItContributes": "台灣產品頁。寫北海道產、AminoUp 製造，以及統園獨家代理。這句是該公司自述。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-22 以 ETAS、益舒活、酵素處理蘆筍、Asparagus officinalis、蘆筍萃取、Amino Up、氨基アップ，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Amino Up 的 ETAS 經銷頁與統園產品頁。原廠頁標題寫 Exclusive Distributors，台灣列 Toong Yeuan，括號是 Raw material。統園頁寫「益舒活 ETAS 由統園企業獨家代理」。原廠名單與統園自述都寫到獨家原料供應，統園那句仍是該公司頁上的句子。同頁沒有把這支寫成紫蘇萃取的代理。查核日 2026-12-22。",
+        "supplierCountry": "日本",
+        "supplierName": "Amino Up Co., Ltd.（アミノアップ。統園頁寫 AminoUp 株式會社，日本北海道）",
+        "taiwanPartyName": "統園企業股份有限公司（原廠經銷頁的英文名 Toong Yeuan Enterprise Co., Ltd.）"
+      },
+      "tfda": {
+        "evidenceNotes": "Asparagus officinalis、石刁柏在原料與添加物都是 0 筆。單獨打 Asparagus 會命中未確認的總序天冬與天門冬；打 ETAS 會因字母重疊撞到未確認的蜂斗菜，添加物則撞到偏矽酸鈉。蘆筍兩字命中的是海蘆筍。這些都不是這支莖萃取。查詢日 2026-12-22。",
+        "lookupDate": "2026-12-22",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": false,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-22 連線 consumer.fda.gov.tw 的原料平臺與添加物清單都在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查無 officinalis 的結論來自查詢助手。未確認的總序天冬 id 16069、天門冬 id 16474、蜂斗菜 id 16260 也依助手，不把這三筆當成 ETAS。資料時間 2026-12-21 06:20。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Asparagus officinalis",
+            "matchedName": "",
+            "note": "這個種名 0 筆。石刁柏同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Asparagus",
+            "matchedName": "總序天冬；天門冬",
+            "note": "未確認的是另外兩個種。不是 officinalis 的莖。",
+            "restrictionNote": "id 16069 學名 Asparagus racemosus。id 16474 學名 Asparagus cochinchinensis，外文名 Chinese asparagus。兩筆大分類都是未確認安全性尚不得使用，備註寫未經確認其食用安全性前不得供為食品原料使用。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "ETAS",
+            "matchedName": "蜂斗菜",
+            "note": "ETAS 四個字母出現在 Petasites 裡，所以被搜到。不是蘆筍萃取。",
+            "restrictionNote": "id 16260。外文名 Butterbur。學名 Petasites japonicus, Petasites hybridus。大分類未確認。備註寫未經確認其食用安全性前不得供為食品原料使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "蘆筍",
+            "matchedName": "海蓬子；海蘆筍",
+            "note": "中文帶蘆筍的是海蘆筍，不是石刁柏。",
+            "restrictionNote": "id 17192。學名 Salicornia europaea, Salicornia herbacea。部位莖、葉。可供食品使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Asparagus",
+            "matchedName": "",
+            "note": "學名在添加物 0 筆。蘆筍、石刁柏同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "ETAS",
+            "matchedName": "偏矽酸鈉",
+            "note": "etas 出現在 Metasilicate 裡。不是這支原料。",
+            "restrictionNote": "id 461。外文名 Sodium Metasilicate。營養添加劑。膠囊錠狀食品每日矽總量不得高於 84 mg。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Asparagus",
+            "matchedName": "",
+            "note": "更新歷程沒有 Asparagus、ETAS、石刁柏或蘆筍。查詢助手資料時間 2026-12-21 06:20，開放資料 fetched 2026-12-21 06:09。原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
         "notes": "從 WholeFoods Magazine 2025-09-26 的原料綜述進到 Feiolix 科學頁、2026 年 FERDINAND 論文與 US10149880B2，再對統園、生動力與若亞方舟。番石榴葉不是這個果實。論文的體重與空腹血糖結果沒有改成供應商頁的說法。",
         "scoutDate": "2026-12-06"
       },
@@ -56621,6 +57864,169 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 INVEJA 2026-10-12 的 Fi Europe 攤位稿進入 P25 產品頁，再對鼎泰、由美生機、登盛與鈺統。同展的羽扇豆是未確認項目，整筆不收。燕麥是同句裡的另一個原料，不是這張卡。",
+        "scoutDate": "2026-12-22"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "INVEJA 的 P25 產品頁：寫這支鷹嘴豆粉來自蛋白較高的品種，蛋白至少 25%，並寫鷹嘴豆含 18 種胺基酸，其中 8 種是必需胺基酸，可用來補穀物。同頁寫原生粉，另有烘烤版。這些是供應商句子。",
+          "INVEJA 2026-10-12 的展會稿：把鷹嘴豆與燕麥一起列為 Fi Europe 2026 攤位 31C16 的彈性原料，用於食品配方。沒有寫每日公克，也沒有寫臨床終點。"
+        ],
+        "dosageNote": "25% 是供應商寫的蛋白規格，不是建議劑量，也不是平台上限。平台鷹嘴豆這一筆沒有毫克或公克上限。",
+        "suggestedDosage": "這次打開的產品頁與展會稿都沒有寫每日攝取公克。頁上的數量是蛋白至少 25%。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "inveja-p25",
+      "images": [
+        {
+          "caption": "P25 產品頁的鷹嘴豆粉照片。讀取日 2026-12-22 以瀏覽器開啟可顯示粉末；程式用的簡單下載會被網站擋下。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.invejafood.com/wp-content/uploads/Farine-de-pois-chiche-25-NT-light-800x413.png"
+        }
+      ],
+      "literature": {
+        "note": "這次沒有打開以 P25 為受試物的論文。蛋白與胺基酸的句子來自產品頁，不把它當成臨床文獻。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "chickpea flour",
+        "commonZh": "鷹嘴豆粉",
+        "scientific": "產品頁沒有印拉丁學名，只寫 chickpea。平台鷹嘴豆的學名是 Cicer arietinum L.，部位果實。同一次展覽還展示羽扇豆，羽扇豆在平台是未確認、不得作為食品原料，不是這張卡。也不是已收錄的豌豆 Pisum sativum。",
+        "trade": "Chickpea flour P25（INVEJA 產品頁的品名。法文頁寫 Farine de pois chiche P25。同頁寫另有烘烤規格 P25 TT，不是這張卡的主規格）"
+      },
+      "patent": {
+        "note": "這次打開的展會稿與 P25 產品頁沒有專利號。沒有公開號就不能標成已有專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-22",
+          "channel": "exhibition",
+          "publisher": "INVEJA",
+          "title": "Inveja at FIE 2026",
+          "url": "https://www.invejafood.com/en/inveja-at-fie-2026-at-the-heart-of-plant-based-innovation-for-the-food-of-tomorrow/",
+          "whatItContributes": "2026-10-12。Fi Europe 2026、11 月 17 至 19 日、法蘭克福、攤位 31C16，鷹嘴豆與燕麥同列。羽扇豆是同頁的另一項，不是這張卡。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "supplier_site",
+          "publisher": "INVEJA",
+          "title": "Chickpea flour P25",
+          "url": "https://www.invejafood.com/en/solutions-vegetales/specialty-flours/5394/",
+          "whatItContributes": "蛋白至少 25%、18 種胺基酸，以及原生與烘烤兩種規格。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "other",
+          "publisher": "鼎泰",
+          "title": "鼎泰植物蛋白粉",
+          "url": "http://www.edgware.com.tw/import/import_06.html",
+          "whatItContributes": "台灣頁。自述代理 Atura 的鷹嘴豆濃縮蛋白。不是 INVEJA。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "other",
+          "publisher": "由美生機",
+          "title": "鷹嘴豆蛋白粉",
+          "url": "https://www.ubiorganics.com/page/product/show.aspx?num=1109",
+          "whatItContributes": "台灣商品頁。蛋白 60%、產地英國、學名 Cicer arietinum。沒有寫 P25。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "other",
+          "publisher": "登盛企業",
+          "title": "登盛原料總覽",
+          "url": "https://www.masterasia.com.tw/content.php?id=5687",
+          "whatItContributes": "表列 ChickP Protein S930/G910。不是 INVEJA。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "other",
+          "publisher": "鈺統食品",
+          "title": "鷹嘴豆粉",
+          "url": "https://goldencrops.com.tw/raw-materials/chickpea-powder/",
+          "whatItContributes": "台灣原料頁。組成寫鷹嘴豆，料號 50581020。沒有寫品牌。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-22 以 P25、Chickpea flour、pois chiche、INVEJA、Cicer arietinum、鷹嘴豆、鷹嘴豆粉、鷹嘴豆蛋白，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 INVEJA 的展會稿與 P25 產品頁、鼎泰、由美生機、登盛與鈺統。沒有看到寫明代理 INVEJA 或 P25 的台灣頁。鼎泰頁寫代理 Atura 植物蛋白，其中包含鷹嘴豆，那是該公司自述，對象不是 INVEJA。由美生機頁寫蛋白 60%、產地英國、學名 Cicer arietinum，料號 ED-AT04，沒有寫 INVEJA。登盛表列 ChickP Protein S930/G910。鈺統頁寫原料組成鷹嘴豆、料號 50581020，沒有寫品牌。四家都是其他鷹嘴豆原料的販售或自述代理，不是 P25。查核日 2026-12-22。",
+        "supplierCountry": "法國（展會稿寫法國食品原料公司，Fi Europe 攤位在德國法蘭克福）",
+        "supplierName": "INVEJA（頁上寫 Terrena 合作社的成員。產品頁網域 invejafood.com）",
+        "taiwanPartyName": "鼎泰（自述代理 Atura 的鷹嘴豆蛋白）；由美生機（鷹嘴豆蛋白粉，蛋白 60%）；登盛（ChickP Protein）；鈺統食品（鷹嘴豆粉）"
+      },
+      "tfda": {
+        "evidenceNotes": "P25 與 INVEJA 在原料、添加物都是 0 筆。鷹嘴豆、Cicer arietinum、Chick pea 在原料都是 1 筆，id 16889，中文藜豆、鷹嘴豆、埃及豆、雞豆，部位果實，可供直接食用，備註空白。添加物 0 筆。列名的是植物，不是這個商品名。查詢日 2026-12-22。",
+        "lookupDate": "2026-12-22",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-22 連線 consumer.fda.gov.tw 的原料平臺與添加物清單都在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方詳細頁。id 16889 依查詢助手。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=16889。資料時間 2026-12-21 06:20，開放資料 fetched 2026-12-21 06:09。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "鷹嘴豆",
+            "matchedName": "藜豆；鷹嘴豆；埃及豆；雞豆",
+            "note": "Cicer arietinum、Cicer、Chick pea 同樣只命中這一筆。",
+            "restrictionNote": "id 16889。外文名 Chick pea。學名 Cicer arietinum L.。部位果實。次分類可供直接食用。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "P25",
+            "matchedName": "",
+            "note": "商品規格名 0 筆。INVEJA 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "鷹嘴豆",
+            "matchedName": "",
+            "note": "中文在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Cicer",
+            "matchedName": "",
+            "note": "學名在添加物 0 筆。P25 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "鷹嘴豆",
+            "matchedName": "",
+            "note": "更新歷程沒有鷹嘴豆、Cicer 或 P25。查詢助手資料時間 2026-12-21 06:20，開放資料 fetched 2026-12-21 06:09。原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "news",
         "notes": "從 2026-11-17 的 PR Newswire 進入 JointIQ，再對 NuLiv 產品頁與 PubMed 42356230。專利打開 US8168596B2。台灣關聯對過商標網、怡得的黃耆多醣規格，以及 JointIQ、NuLiv、黃耆皂苷搭配代理與經銷的檢索。",
         "scoutDate": "2026-11-18"
@@ -60656,6 +62062,175 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 2026-12-17 的即飲新聞進入 2026-12-10 與 2026-05-10 兩篇 Nutrients，再對到 Planttech 的 LVLD 頁與來裕的另一支長角豆萃取。皂角與望江南的中文近似不是這個學名。",
+        "scoutDate": "2026-12-22"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Planttech 的 LVLD 頁：寫這支液態角豆濃縮可緩和餐後血糖曲線、改善胰島素敏感度、降低胰島素阻抗，並支持血糖恆定。這些是供應商句子，頁上沒有寫每日公克。",
+          "Nutrients 2026-05-10：52 名糖尿病前期成人，每日 6.66 公克角豆液態濃縮（兩次各 3.33 公克，餐前以 100 毫升水或果汁稀釋）或安慰劑，90 天。摘要寫糖化血色素與血糖相對安慰劑有差。規格寫 D-松醇 15.5%，總肌醇 165.2 毫克／公克。",
+          "NutraIngredients 2026-12-17 轉述 Nutrients 2026-12-10：18 人喝含 LVLD 的即飲，19 人喝安慰劑，每日兩盒 237 毫升、餐前、90 天。糖化血色素、空腹血糖、口服葡萄糖耐受與胰島素敏感度指標相對安慰劑有差；體重與體脂肪沒有一起改變。即飲還加了纖維、維生素與礦物質，試驗沒有把這些添加物拆開。"
+        ],
+        "dosageNote": "6.66 公克是那一篇濃縮液試驗的每日量，不是平台上限。平台刺槐豆這一筆沒有毫克上限；刺槐豆膠的添加物寫適量，那是膠，不是這支濃縮液。15.5% D-松醇是試驗寫的濃縮液規格。",
+        "suggestedDosage": "2026 年 5 月的粉末試驗寫每日 6.66 公克濃縮液，分兩次。2026 年 12 月的即飲試驗寫每日兩盒 237 毫升，沒有在正文再寫每一盒含多少公克 LVLD。原廠頁這次沒有另寫毫克。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "lvld",
+      "images": [
+        {
+          "caption": "Planttech LVLD 頁的標誌。讀取日 2026-12-22 可下載，內容類型為 image/svg+xml。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://planttech-biotech.com/wp-content/uploads/2026/04/Lvld_neg.svg"
+        }
+      ],
+      "literature": {
+        "note": "兩篇都是人體試驗。論文引言提到的大鼠與離體腸道是其他角豆萃取，不是這兩次 LVLD 試驗本身，不併進證據等級。",
+        "refs": [
+          {
+            "note": "Nutrients，2026-05-10。52 人、每日 6.66 公克、90 天。供應商寫 Planttech Biotechnology Spain S.L.。",
+            "title": "Effects of Specific Carob Liquid Concentrate on Glucose Metabolism in Subjects with Prediabetes",
+            "url": "https://www.mdpi.com/2072-6643/18/10/1521"
+          },
+          {
+            "note": "Nutrients，2026-12-10。完成分析 37 人。即飲名 GippsNature Diabetes，角豆萃取名 LVLD。空腹血糖由 105.3 降到 91.7 mg/dL 是實驗組內的變化，組間 p 值文中寫 0.011。",
+            "title": "Effect of a Concentrated Carob Liquid Extract on Glucose Metabolism in Subjects with Hyperglycemia",
+            "url": "https://www.mdpi.com/2072-6643/18/24/4162"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "carob pod liquid concentrate",
+        "commonZh": "刺槐豆莢濃縮液（角豆，含 D-松醇）",
+        "scientific": "Ceratonia siliqua L.。2026 年兩篇試驗都寫 carob pods。平台中文名是刺槐豆、稻子豆，部位種子、莢。不是皂角 Gleditsia sinensis，也不是望江南 Cassia occidentalis。",
+        "trade": "LVLD（Planttech Biotechnology 的商品名。頁上寫 LVLD®。成品飲料名 GippsNature Diabetes 是 Viplus 的飲品，不是這支原料的另一個原廠名）"
+      },
+      "patent": {
+        "note": "這次打開的原廠頁、兩篇論文與 2026-12-17 新聞沒有專利號。沒有公開號就不能標成已有專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-22",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "Carob drink may improve blood sugar regulation, suggests study",
+          "url": "https://www.nutraingredients.com/Article/2026/12/17/carob-drink-may-improve-blood-sugar-regulation-suggests-study/",
+          "whatItContributes": "2026-12-17。即飲試驗、Planttech 供應的角豆莢萃取、15.5% D-松醇，以及每日兩盒 237 毫升。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "supplier_site",
+          "publisher": "Planttech Biotechnology",
+          "title": "LVLD",
+          "url": "https://planttech-biotech.com/lvld/",
+          "whatItContributes": "商品名 LVLD、液態角豆濃縮，以及餐後血糖與胰島素敏感度的供應商句子。沒有寫台灣公司。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "paper",
+          "publisher": "Nutrients",
+          "title": "Carob liquid concentrate prediabetes trial",
+          "url": "https://www.mdpi.com/2072-6643/18/10/1521",
+          "whatItContributes": "每日 6.66 公克、15.5% D-松醇與 90 天的人體試驗。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "paper",
+          "publisher": "Nutrients",
+          "title": "Carob RTD hyperglycemia trial",
+          "url": "https://www.mdpi.com/2072-6643/18/24/4162",
+          "whatItContributes": "把即飲裡的萃取名稱寫成 LVLD，並寫 Viplus 為飲料製造者。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "other",
+          "publisher": "台北來裕",
+          "title": "Carrob Fruit",
+          "url": "http://www.lica.com.tw/home/index.php/tw/2018-08-18-14-31-35/item/carrob-fruit-2",
+          "whatItContributes": "台灣頁。長角豆外殼的甘油萃取，廠牌 PHENBIOX。不是 LVLD。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-22 以 LVLD、Planttech、carob pod、Ceratonia、刺槐豆、稻子豆、長角豆、D-pinitol、GippsNature，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Planttech 的 LVLD 頁、兩篇 Nutrients 與 NutraIngredients。沒有看到寫明代理或經銷 LVLD 的台灣頁。來裕頁寫植物名 Ceratonia Siliqua、部位 Hull、INCI 含甘油與檸檬酸、廠牌 PHENBIOX、產地義大利，那是化妝品萃取，不是這支莢濃縮液。刺槐豆膠的添加物規格另有台灣食品使用，這次沒有打開寫明總代理膠的公司頁，不把膠商寫成 LVLD 的代理。查核日 2026-12-22。",
+        "supplierCountry": "西班牙",
+        "supplierName": "Planttech Biotechnology Spain S.L.（試驗寫 Llíria, Valencia）",
+        "taiwanPartyName": "台北來裕（頁上公司名。商品是另一個廠牌的長角豆外殼甘油萃取，不是 LVLD）"
+      },
+      "tfda": {
+        "evidenceNotes": "LVLD 在原料與添加物都是 0 筆。carob、Ceratonia、刺槐豆在原料命中 id 16886，中文刺槐豆、稻子豆，部位種子、莢，可供直接食用，備註空白。同一組詞在添加物命中刺槐豆膠兩筆，分別是黏稠劑與乳化劑，都寫各類食品可視實際需要適量使用。這支是莢的濃縮液，不是膠，兩邊都留下。查詢日 2026-12-22。",
+        "lookupDate": "2026-12-22",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-22 連線 consumer.fda.gov.tw 的原料平臺與添加物清單都在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方詳細頁。id 16886、865、868 依查詢助手。詳細頁網址形式為 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=16886。資料時間 2026-12-21 06:20，開放資料 fetched 2026-12-21 06:09。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "LVLD",
+            "matchedName": "",
+            "note": "商品名 0 筆。D-pinitol、松醇同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Ceratonia",
+            "matchedName": "刺槐豆；稻子豆",
+            "note": "carob、刺槐豆、稻子豆同樣只命中這一筆。",
+            "restrictionNote": "id 16886。外文名 Carob bean, Locust bean。學名 Ceratonia siliqua L.。部位種子、莢。次分類是可供直接食用。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "LVLD",
+            "matchedName": "",
+            "note": "商品名在添加物 0 筆。Ceratonia 在添加物也是 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "刺槐豆",
+            "matchedName": "刺槐豆膠；刺槐豆膠",
+            "note": "carob 同樣這兩筆。膠不是 LVLD 濃縮液。",
+            "restrictionNote": "id 865 是黏稠劑，id 868 是乳化劑。外文名都寫 Carob bean gum; Locust bean gum。使用範圍都寫可於各類食品中視實際需要適量使用。",
+            "resultCount": 2,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "刺槐豆",
+            "matchedName": "",
+            "note": "更新歷程沒有刺槐豆、Ceratonia、carob 或 LVLD。查詢助手資料時間 2026-12-21 06:20，開放資料 fetched 2026-12-21 06:09。原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
       }
     },
     {
@@ -77484,6 +79059,167 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 2026-12-18 的 Nutraceuticals World 進入 2026-12-16 的包銷新聞、tyferyn.com 與 2026-11-06 的 S-1，再對到 2025 與 2026 年的兩篇複方試驗。S-1 把試驗與純品分開，卡片照兩份原文並陳。",
+        "scoutDate": "2026-12-22"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Nutraceuticals World 2026-12-18：公司說法是 Tyferyn 可作用於 HNF4α，適合放進脂肪代謝、能量、肝臟與腸道平衡的產品。同篇寫一項人體試驗裡，每日 120 mg 的空腹血糖下降幅度大於安慰劑，空腹胰島素與餐後血糖也有改善。",
+          "Access Newswire 2026-12-16：Tyferyn 被寫成支持健康的脂肪代謝、能量，以及肝臟與腸道平衡。這是結構功能方向的公司句子，新聞同時寫尚未經美國 FDA 評估。",
+          "Bioactive Compounds in Health and Disease 2025：126 名糖尿病前期成人，每日 120 mg 的 NCT/NFT 緩釋複方或安慰劑，4 週。摘要寫空腹血糖變化為複方組 −4.1 mg/dL、安慰劑 −0.7 mg/dL。S-1 寫這兩篇人體試驗用的是 NCT 加 N-trans-feruloyltyramine 的複方，不是純 Tyferyn，結果不一定能外推到純品。"
+        ],
+        "dosageNote": "120 mg 是第三方試驗裡 NCT/NFT 複方的每日量，不是台灣平台的上限，也不是原廠已經定案的純品建議量。S-1 另寫 90 天毒理推估的安全攝取約每日 992 mg（70 公斤成人、不確定因子），那是安全估算，不是功效劑量。",
+        "suggestedDosage": "已發表的人體試驗寫每日 120 mg 的 NCT/NFT 複方。S-1 寫純 Tyferyn 的劑量要等 2027 年第一季的人體藥動試驗才訂。Nutraceuticals World 把 120 mg 直接寫成 Tyferyn，與 S-1 不一致，都留下。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "tyferyn",
+      "images": [
+        {
+          "caption": "tyferyn.com 頁上的膠囊圖。讀取日 2026-12-22 可下載，內容類型為 image/webp。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://images.squarespace-cdn.com/content/v1/6aa30fc56679a71263885cc7/0b29bc51-6789-462f-aa06-78accdf7941b/capsules02.webp"
+        }
+      ],
+      "literature": {
+        "note": "人體證據是臨床，但受試物是兩種分子的複方。S-1 明確寫不能把複方結果當成純品的預測。實驗室標準品頁上的細胞與小鼠句子沒有併進證據等級。",
+        "refs": [
+          {
+            "note": "Bioactive Compounds in Health and Disease，2025-11-22。126 人、每日 120 mg NCT/NFT、4 週。主要終點是空腹血糖。這是複方，不是純 Tyferyn。",
+            "title": "Effect of supplementation with n-trans caffeoyltyramine and n-trans feruloyltyramine on glycemia in prediabetic individuals",
+            "url": "https://doi.org/10.31989/bchd.v8i11.1828"
+          },
+          {
+            "note": "同一試驗的連續血糖監測段，2026-02-14。寫 24 小時血糖曲線下面積、平均血糖與 HOMA-IR 相對安慰劑有差。仍是 NCT/NFT 複方。",
+            "title": "Effects of a 4-week supplementation with NCT and NFT on continuous glucose monitoring in prediabetes",
+            "url": "https://doi.org/10.31989/bchd.v9i2.1921"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "N-trans-caffeoyltyramine",
+        "commonZh": "N-反式咖啡醯酪胺",
+        "scientific": "不適用植物學名。化合物是 N-trans-caffeoyltyramine，S-1 寫分子編號 EXOZ001。新聞寫它在植物細胞裡只有微量，這次以無細胞酵素轉化生產。不是已收錄的咖啡因、茶胺酸或羥基酪醇。",
+        "trade": "Tyferyn（eXoZymes 的商品名。2026-12-16 新聞寫 Tyferyn™，並寫舊稱 NCT。2026-11-06 的 S-1 一處寫商標 Tyreryn，另一處寫正在登記 Tyferyn。兩種拼法都留下）"
+      },
+      "patent": {
+        "note": "S-1 寫製程為 patent-pending，這次沒有打開公開號或核准號，所以不標成已有專利。沒有再核台灣是否有對應案。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-22",
+          "channel": "news",
+          "publisher": "Nutraceuticals World",
+          "title": "Exozymes to Launch First Supplement Ingredient Produced with Cell-Free Enzymatic Conversion",
+          "url": "https://www.nutraceuticalsworld.com/breaking-news/exozymes-to-launch-first-supplement-ingredient-produced-with-cell-free-enzymatic-conversion/",
+          "whatItContributes": "2026-12-18。Tyferyn NCT、無細胞酵素轉化、Max International 為商業夥伴，以及文中把 120 mg 寫成 Tyferyn 的句子。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "news",
+          "publisher": "Access Newswire",
+          "title": "eXoZymes and Max International Sign Tyferyn Offtake Agreement",
+          "url": "https://www.accessnewswire.com/newsroom/en/biotechnology/exozymes-and-max-international-sign-tyferyntm-offtake-agreement-targeting-human-healt-1554708",
+          "whatItContributes": "2026-12-16。包銷協議、美國市場目標 2027 年第四季，以及脂肪代謝、能量、肝與腸的公司說法。沒有寫台灣公司。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "other",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "title": "EXOZYMES INC. Form S-1",
+          "url": "https://www.sec.gov/Archives/edgar/data/2010788/000149315226050521/forms-1.htm",
+          "whatItContributes": "2026-11-06。純品與 NCT/NFT 複方的差別、120 mg 試驗的限制、商標拼法，以及量產與 GRAS 尚未完成。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "paper",
+          "publisher": "Bioactive Compounds in Health and Disease",
+          "title": "NCT and NFT glycemia trial",
+          "url": "https://doi.org/10.31989/bchd.v8i11.1828",
+          "whatItContributes": "126 人、4 週、每日 120 mg 複方的空腹血糖結果。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-22 以 Tyferyn、Tyferyn™、Tyreryn、NCT、caffeoyltyramine、N-trans-caffeoyltyramine、咖啡醯酪胺、eXoZymes、Exozymes、Max International，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 tyferyn.com、Access Newswire、Nutraceuticals World 與 S-1。沒有台灣產品頁或代理頁。名稱相近的意茂（英文登記名 YII - MAX INTERNATIONAL CORPORATION）是進出口登記，麥斯國際管理有限公司頁寫的是運動場館，兩頁都沒有 Tyferyn 或 caffeoyltyramine，不當作這支原料的關聯廠商。複查又打開 Sigma、Cayman、TargetMol、PhytoLab、Biopurify 的標準品頁，那些是實驗室對照品，Cayman 與 Biopurify 寫不得用於人體，不是食品原料代理。查詢範圍與日期如上，查核日 2026-12-22。",
+        "supplierCountry": "美國（Access Newswire 寫洛杉磯與鹽湖城發布；S-1 寫商業量產夥伴 Curia 的酵素發酵在西班牙 León，無細胞反應與純化在義大利 Rozzano）",
+        "supplierName": "eXoZymes Inc.（新聞與 S-1 的寫法。Nutraceuticals World 寫 Exozymes）",
+        "taiwanPartyName": "本次查無台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "Tyferyn、caffeoyltyramine、咖啡醯酪胺在原料與添加物都是 0 筆，更新歷程也沒有這幾個詞。這次沒查到，不是准用，也不是禁用。查詢日 2026-12-22。助手資料時間 2026-12-21 06:20，開放資料 2026-12-21 06:09。",
+        "lookupDate": "2026-12-22",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": false,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-22 連線 consumer.fda.gov.tw 的原料平臺與添加物清單都在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查無的結論來自查詢助手，資料時間 2026-12-21 06:20，開放資料 fetched 2026-12-21 06:09。原料 1709 筆、添加物 804 筆。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Tyferyn",
+            "matchedName": "",
+            "note": "商品名 0 筆。Tyreryn 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "caffeoyltyramine",
+            "matchedName": "",
+            "note": "化合物英文 0 筆。咖啡醯酪胺同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Tyferyn",
+            "matchedName": "",
+            "note": "商品名在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "caffeoyltyramine",
+            "matchedName": "",
+            "note": "化合物英文在添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Tyferyn",
+            "matchedName": "",
+            "note": "更新歷程沒有 Tyferyn、caffeoyltyramine 或咖啡醯酪胺。查詢助手資料時間 2026-12-21 06:20，開放資料 fetched 2026-12-21 06:09。原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
       }
     },
     {

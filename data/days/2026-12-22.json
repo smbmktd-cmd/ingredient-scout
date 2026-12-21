@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-22",
+  "example": false,
+  "title": "2026-12-22 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：Tyferyn、LVLD 為新聞；INVEJA 鷹嘴豆粉 P25、シソエキス為展覽；ETAS 為產業報導。未收未確認項目：羽扇豆（INVEJA 同展有展示，id 16214）。總序天冬與天門冬不是 ETAS。紫蘇草與 l-紫蘇醛不是シソエキス。刺槐豆膠不是 LVLD。",
+  "picks": [
+    "tyferyn",
+    "inveja-p25",
+    "etas",
+    "amino-shiso",
+    "lvld"
+  ]
+}

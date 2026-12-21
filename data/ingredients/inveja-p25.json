@@ -1,0 +1,163 @@
+{
+  "id": "inveja-p25",
+  "example": false,
+  "names": {
+    "commonZh": "鷹嘴豆粉",
+    "commonEn": "chickpea flour",
+    "trade": "Chickpea flour P25（INVEJA 產品頁的品名。法文頁寫 Farine de pois chiche P25。同頁寫另有烘烤規格 P25 TT，不是這張卡的主規格）",
+    "scientific": "產品頁沒有印拉丁學名，只寫 chickpea。平台鷹嘴豆的學名是 Cicer arietinum L.，部位果實。同一次展覽還展示羽扇豆，羽扇豆在平台是未確認、不得作為食品原料，不是這張卡。也不是已收錄的豌豆 Pisum sativum。"
+  },
+  "supply": {
+    "supplierName": "INVEJA（頁上寫 Terrena 合作社的成員。產品頁網域 invejafood.com）",
+    "supplierCountry": "法國（展會稿寫法國食品原料公司，Fi Europe 攤位在德國法蘭克福）",
+    "relationship": "unknown",
+    "taiwanPartyName": "鼎泰（自述代理 Atura 的鷹嘴豆蛋白）；由美生機（鷹嘴豆蛋白粉，蛋白 60%）；登盛（ChickP Protein）；鈺統食品（鷹嘴豆粉）",
+    "relationshipNote": "2026-12-22 以 P25、Chickpea flour、pois chiche、INVEJA、Cicer arietinum、鷹嘴豆、鷹嘴豆粉、鷹嘴豆蛋白，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 INVEJA 的展會稿與 P25 產品頁、鼎泰、由美生機、登盛與鈺統。沒有看到寫明代理 INVEJA 或 P25 的台灣頁。鼎泰頁寫代理 Atura 植物蛋白，其中包含鷹嘴豆，那是該公司自述，對象不是 INVEJA。由美生機頁寫蛋白 60%、產地英國、學名 Cicer arietinum，料號 ED-AT04，沒有寫 INVEJA。登盛表列 ChickP Protein S930/G910。鈺統頁寫原料組成鷹嘴豆、料號 50581020，沒有寫品牌。四家都是其他鷹嘴豆原料的販售或自述代理，不是 P25。查核日 2026-12-22。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "P25 與 INVEJA 在原料、添加物都是 0 筆。鷹嘴豆、Cicer arietinum、Chick pea 在原料都是 1 筆，id 16889，中文藜豆、鷹嘴豆、埃及豆、雞豆，部位果實，可供直接食用，備註空白。添加物 0 筆。列名的是植物，不是這個商品名。查詢日 2026-12-22。",
+    "lookupDate": "2026-12-22",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "鷹嘴豆",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "藜豆；鷹嘴豆；埃及豆；雞豆",
+        "restrictionNote": "id 16889。外文名 Chick pea。學名 Cicer arietinum L.。部位果實。次分類可供直接食用。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "Cicer arietinum、Cicer、Chick pea 同樣只命中這一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "P25",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品規格名 0 筆。INVEJA 同樣 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "鷹嘴豆",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "中文在添加物 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Cicer",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "學名在添加物 0 筆。P25 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "鷹嘴豆",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有鷹嘴豆、Cicer 或 P25。查詢助手資料時間 2026-12-21 06:20，開放資料 fetched 2026-12-21 06:09。原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-22 連線 consumer.fda.gov.tw 的原料平臺與添加物清單都在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方詳細頁。id 16889 依查詢助手。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=16889。資料時間 2026-12-21 06:20，開放資料 fetched 2026-12-21 06:09。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "INVEJA 的 P25 產品頁：寫這支鷹嘴豆粉來自蛋白較高的品種，蛋白至少 25%，並寫鷹嘴豆含 18 種胺基酸，其中 8 種是必需胺基酸，可用來補穀物。同頁寫原生粉，另有烘烤版。這些是供應商句子。",
+      "INVEJA 2026-10-12 的展會稿：把鷹嘴豆與燕麥一起列為 Fi Europe 2026 攤位 31C16 的彈性原料，用於食品配方。沒有寫每日公克，也沒有寫臨床終點。"
+    ],
+    "suggestedDosage": "這次打開的產品頁與展會稿都沒有寫每日攝取公克。頁上的數量是蛋白至少 25%。",
+    "dosageNote": "25% 是供應商寫的蛋白規格，不是建議劑量，也不是平台上限。平台鷹嘴豆這一筆沒有毫克或公克上限。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "這次打開的展會稿與 P25 產品頁沒有專利號。沒有公開號就不能標成已有專利。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "這次沒有打開以 P25 為受試物的論文。蛋白與胺基酸的句子來自產品頁，不把它當成臨床文獻。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://www.invejafood.com/wp-content/uploads/Farine-de-pois-chiche-25-NT-light-800x413.png",
+      "localPath": "",
+      "caption": "P25 產品頁的鷹嘴豆粉照片。讀取日 2026-12-22 以瀏覽器開啟可顯示粉末；程式用的簡單下載會被網站擋下。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Inveja at FIE 2026",
+      "url": "https://www.invejafood.com/en/inveja-at-fie-2026-at-the-heart-of-plant-based-innovation-for-the-food-of-tomorrow/",
+      "publisher": "INVEJA",
+      "channel": "exhibition",
+      "accessed": "2026-12-22",
+      "whatItContributes": "2026-10-12。Fi Europe 2026、11 月 17 至 19 日、法蘭克福、攤位 31C16，鷹嘴豆與燕麥同列。羽扇豆是同頁的另一項，不是這張卡。"
+    },
+    {
+      "title": "Chickpea flour P25",
+      "url": "https://www.invejafood.com/en/solutions-vegetales/specialty-flours/5394/",
+      "publisher": "INVEJA",
+      "channel": "supplier_site",
+      "accessed": "2026-12-22",
+      "whatItContributes": "蛋白至少 25%、18 種胺基酸，以及原生與烘烤兩種規格。"
+    },
+    {
+      "title": "鼎泰植物蛋白粉",
+      "url": "http://www.edgware.com.tw/import/import_06.html",
+      "publisher": "鼎泰",
+      "channel": "other",
+      "accessed": "2026-12-22",
+      "whatItContributes": "台灣頁。自述代理 Atura 的鷹嘴豆濃縮蛋白。不是 INVEJA。"
+    },
+    {
+      "title": "鷹嘴豆蛋白粉",
+      "url": "https://www.ubiorganics.com/page/product/show.aspx?num=1109",
+      "publisher": "由美生機",
+      "channel": "other",
+      "accessed": "2026-12-22",
+      "whatItContributes": "台灣商品頁。蛋白 60%、產地英國、學名 Cicer arietinum。沒有寫 P25。"
+    },
+    {
+      "title": "登盛原料總覽",
+      "url": "https://www.masterasia.com.tw/content.php?id=5687",
+      "publisher": "登盛企業",
+      "channel": "other",
+      "accessed": "2026-12-22",
+      "whatItContributes": "表列 ChickP Protein S930/G910。不是 INVEJA。"
+    },
+    {
+      "title": "鷹嘴豆粉",
+      "url": "https://goldencrops.com.tw/raw-materials/chickpea-powder/",
+      "publisher": "鈺統食品",
+      "channel": "other",
+      "accessed": "2026-12-22",
+      "whatItContributes": "台灣原料頁。組成寫鷹嘴豆，料號 50581020。沒有寫品牌。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-22",
+    "notes": "從 INVEJA 2026-10-12 的 Fi Europe 攤位稿進入 P25 產品頁，再對鼎泰、由美生機、登盛與鈺統。同展的羽扇豆是未確認項目，整筆不收。燕麥是同句裡的另一個原料，不是這張卡。"
+  }
+}

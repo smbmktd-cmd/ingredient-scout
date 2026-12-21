@@ -1,0 +1,169 @@
+{
+  "id": "lvld",
+  "example": false,
+  "names": {
+    "commonZh": "刺槐豆莢濃縮液（角豆，含 D-松醇）",
+    "commonEn": "carob pod liquid concentrate",
+    "trade": "LVLD（Planttech Biotechnology 的商品名。頁上寫 LVLD®。成品飲料名 GippsNature Diabetes 是 Viplus 的飲品，不是這支原料的另一個原廠名）",
+    "scientific": "Ceratonia siliqua L.。2026 年兩篇試驗都寫 carob pods。平台中文名是刺槐豆、稻子豆，部位種子、莢。不是皂角 Gleditsia sinensis，也不是望江南 Cassia occidentalis。"
+  },
+  "supply": {
+    "supplierName": "Planttech Biotechnology Spain S.L.（試驗寫 Llíria, Valencia）",
+    "supplierCountry": "西班牙",
+    "relationship": "unknown",
+    "taiwanPartyName": "台北來裕（頁上公司名。商品是另一個廠牌的長角豆外殼甘油萃取，不是 LVLD）",
+    "relationshipNote": "2026-12-22 以 LVLD、Planttech、carob pod、Ceratonia、刺槐豆、稻子豆、長角豆、D-pinitol、GippsNature，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商檢索，並打開 Planttech 的 LVLD 頁、兩篇 Nutrients 與 NutraIngredients。沒有看到寫明代理或經銷 LVLD 的台灣頁。來裕頁寫植物名 Ceratonia Siliqua、部位 Hull、INCI 含甘油與檸檬酸、廠牌 PHENBIOX、產地義大利，那是化妝品萃取，不是這支莢濃縮液。刺槐豆膠的添加物規格另有台灣食品使用，這次沒有打開寫明總代理膠的公司頁，不把膠商寫成 LVLD 的代理。查核日 2026-12-22。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "LVLD 在原料與添加物都是 0 筆。carob、Ceratonia、刺槐豆在原料命中 id 16886，中文刺槐豆、稻子豆，部位種子、莢，可供直接食用，備註空白。同一組詞在添加物命中刺槐豆膠兩筆，分別是黏稠劑與乳化劑，都寫各類食品可視實際需要適量使用。這支是莢的濃縮液，不是膠，兩邊都留下。查詢日 2026-12-22。",
+    "lookupDate": "2026-12-22",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "LVLD",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。D-pinitol、松醇同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Ceratonia",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "刺槐豆；稻子豆",
+        "restrictionNote": "id 16886。外文名 Carob bean, Locust bean。學名 Ceratonia siliqua L.。部位種子、莢。次分類是可供直接食用。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "carob、刺槐豆、稻子豆同樣只命中這一筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "LVLD",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名在添加物 0 筆。Ceratonia 在添加物也是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "刺槐豆",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "刺槐豆膠；刺槐豆膠",
+        "restrictionNote": "id 865 是黏稠劑，id 868 是乳化劑。外文名都寫 Carob bean gum; Locust bean gum。使用範圍都寫可於各類食品中視實際需要適量使用。",
+        "unconfirmedSafety": false,
+        "note": "carob 同樣這兩筆。膠不是 LVLD 濃縮液。"
+      },
+      {
+        "tab": "history",
+        "keyword": "刺槐豆",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有刺槐豆、Ceratonia、carob 或 LVLD。查詢助手資料時間 2026-12-21 06:20，開放資料 fetched 2026-12-21 06:09。原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-22 連線 consumer.fda.gov.tw 的原料平臺與添加物清單都在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方詳細頁。id 16886、865、868 依查詢助手。詳細頁網址形式為 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=16886。資料時間 2026-12-21 06:20，開放資料 fetched 2026-12-21 06:09。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Planttech 的 LVLD 頁：寫這支液態角豆濃縮可緩和餐後血糖曲線、改善胰島素敏感度、降低胰島素阻抗，並支持血糖恆定。這些是供應商句子，頁上沒有寫每日公克。",
+      "Nutrients 2026-05-10：52 名糖尿病前期成人，每日 6.66 公克角豆液態濃縮（兩次各 3.33 公克，餐前以 100 毫升水或果汁稀釋）或安慰劑，90 天。摘要寫糖化血色素與血糖相對安慰劑有差。規格寫 D-松醇 15.5%，總肌醇 165.2 毫克／公克。",
+      "NutraIngredients 2026-12-17 轉述 Nutrients 2026-12-10：18 人喝含 LVLD 的即飲，19 人喝安慰劑，每日兩盒 237 毫升、餐前、90 天。糖化血色素、空腹血糖、口服葡萄糖耐受與胰島素敏感度指標相對安慰劑有差；體重與體脂肪沒有一起改變。即飲還加了纖維、維生素與礦物質，試驗沒有把這些添加物拆開。"
+    ],
+    "suggestedDosage": "2026 年 5 月的粉末試驗寫每日 6.66 公克濃縮液，分兩次。2026 年 12 月的即飲試驗寫每日兩盒 237 毫升，沒有在正文再寫每一盒含多少公克 LVLD。原廠頁這次沒有另寫毫克。",
+    "dosageNote": "6.66 公克是那一篇濃縮液試驗的每日量，不是平台上限。平台刺槐豆這一筆沒有毫克上限；刺槐豆膠的添加物寫適量，那是膠，不是這支濃縮液。15.5% D-松醇是試驗寫的濃縮液規格。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "這次打開的原廠頁、兩篇論文與 2026-12-17 新聞沒有專利號。沒有公開號就不能標成已有專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effects of Specific Carob Liquid Concentrate on Glucose Metabolism in Subjects with Prediabetes",
+        "url": "https://www.mdpi.com/2072-6643/18/10/1521",
+        "note": "Nutrients，2026-05-10。52 人、每日 6.66 公克、90 天。供應商寫 Planttech Biotechnology Spain S.L.。"
+      },
+      {
+        "title": "Effect of a Concentrated Carob Liquid Extract on Glucose Metabolism in Subjects with Hyperglycemia",
+        "url": "https://www.mdpi.com/2072-6643/18/24/4162",
+        "note": "Nutrients，2026-12-10。完成分析 37 人。即飲名 GippsNature Diabetes，角豆萃取名 LVLD。空腹血糖由 105.3 降到 91.7 mg/dL 是實驗組內的變化，組間 p 值文中寫 0.011。"
+      }
+    ],
+    "note": "兩篇都是人體試驗。論文引言提到的大鼠與離體腸道是其他角豆萃取，不是這兩次 LVLD 試驗本身，不併進證據等級。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://planttech-biotech.com/wp-content/uploads/2026/04/Lvld_neg.svg",
+      "localPath": "",
+      "caption": "Planttech LVLD 頁的標誌。讀取日 2026-12-22 可下載，內容類型為 image/svg+xml。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Carob drink may improve blood sugar regulation, suggests study",
+      "url": "https://www.nutraingredients.com/Article/2026/12/17/carob-drink-may-improve-blood-sugar-regulation-suggests-study/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-22",
+      "whatItContributes": "2026-12-17。即飲試驗、Planttech 供應的角豆莢萃取、15.5% D-松醇，以及每日兩盒 237 毫升。"
+    },
+    {
+      "title": "LVLD",
+      "url": "https://planttech-biotech.com/lvld/",
+      "publisher": "Planttech Biotechnology",
+      "channel": "supplier_site",
+      "accessed": "2026-12-22",
+      "whatItContributes": "商品名 LVLD、液態角豆濃縮，以及餐後血糖與胰島素敏感度的供應商句子。沒有寫台灣公司。"
+    },
+    {
+      "title": "Carob liquid concentrate prediabetes trial",
+      "url": "https://www.mdpi.com/2072-6643/18/10/1521",
+      "publisher": "Nutrients",
+      "channel": "paper",
+      "accessed": "2026-12-22",
+      "whatItContributes": "每日 6.66 公克、15.5% D-松醇與 90 天的人體試驗。"
+    },
+    {
+      "title": "Carob RTD hyperglycemia trial",
+      "url": "https://www.mdpi.com/2072-6643/18/24/4162",
+      "publisher": "Nutrients",
+      "channel": "paper",
+      "accessed": "2026-12-22",
+      "whatItContributes": "把即飲裡的萃取名稱寫成 LVLD，並寫 Viplus 為飲料製造者。"
+    },
+    {
+      "title": "Carrob Fruit",
+      "url": "http://www.lica.com.tw/home/index.php/tw/2018-08-18-14-31-35/item/carrob-fruit-2",
+      "publisher": "台北來裕",
+      "channel": "other",
+      "accessed": "2026-12-22",
+      "whatItContributes": "台灣頁。長角豆外殼的甘油萃取，廠牌 PHENBIOX。不是 LVLD。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-22",
+    "notes": "從 2026-12-17 的即飲新聞進入 2026-12-10 與 2026-05-10 兩篇 Nutrients，再對到 Planttech 的 LVLD 頁與來裕的另一支長角豆萃取。皂角與望江南的中文近似不是這個學名。"
+  }
+}

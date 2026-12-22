@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-23",
+  "example": false,
+  "title": "2026-12-23 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：Fermotein、DE111 為新聞；WEEP 蜂膠、MussLift 為展覽；Lc-G22 為產業報導。未收未確認項目：納豆激酶（id 16424）、麥角硫因純化物（id 17744）、唾液酸純化物（id 16550）、垂柳（WEEP 關鍵字誤中，id 16319）。少孢根黴菌不是 Fermotein。淡菜與綠唇貽貝的學名沒有寫在 MussLift 頁上。KT-11 不是 Lc-G22。",
+  "picks": [
+    "fermotein",
+    "de111",
+    "weep-propolis",
+    "musslift",
+    "lc-g22"
+  ]
+}

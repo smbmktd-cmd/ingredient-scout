@@ -1,0 +1,154 @@
+{
+  "id": "weep-propolis",
+  "example": false,
+  "names": {
+    "commonZh": "水溶性無酒精蜂膠萃取",
+    "commonEn": "water-soluble alcohol-free propolis extract",
+    "trade": "WEEP（Seoul Propolis 的技術與原料名。荃新頁寫 WEEP® 專利水溶性、無酒精蜂膠萃取。成品品牌 PROBEE 不是這張原料卡的另一個原廠名）",
+    "scientific": "不適用單一植物學名。蜂膠是蜜蜂採集的樹脂混合物。平台蜂膠這一筆學名欄空白。不是垂柳，也不是蜂王乳。"
+  },
+  "supply": {
+    "supplierName": "Seoul Propolis Co., Ltd.（大田，韓國。英文介紹寫 2003 年自韓國原子力研究院分出）",
+    "supplierCountry": "韓國",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "台灣荃新股份有限公司（該公司自述代理；原廠 LinkedIn 寫與 New-In 簽署 MOU，沒有寫獨家代理）",
+    "relationshipNote": "2026-12-23 以 WEEP、WEEP®、Seoul Propolis、首爾蜂膠、水溶性蜂膠、無酒精蜂膠、Propolis，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開荃新中英文產品頁、MOU 稿、probee.kr 公司介紹與 Seoul Propolis 的 LinkedIn 合作稿。荃新 2026-06-03 頁寫「台灣荃新代理」Seoul Propolis 的水溶性無酒精蜂膠萃取，這是該公司自述。2026-08-14 荃新稿寫雙方簽署 MOU，合作範圍寫原料推廣、產品應用與技術交流。原廠 LinkedIn 寫 partnership 與 MOU，沒有寫 exclusive agent。兩邊句子不一致，都留下，關係不升成原廠證實的獨家代理。查核日 2026-12-23。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "WEEP 在原料命中 1 筆，是未確認的垂柳 id 16319，外文名 Weeping willow，不是蜂膠。蜂膠與 Propolis 在原料各 2 筆：蜂膠 id 16569、蜂膠樹脂 id 16570，都是可供食品使用。列名的是蜂膠，不是 WEEP 這個技術名。查詢日 2026-12-23。",
+    "lookupDate": "2026-12-23",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "WEEP",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "垂柳",
+        "restrictionNote": "id 16319。外文名 Weeping willow。學名 Salix babylonica。大分類未確認安全性尚不得使用之原料。備註寫未經確認其食用安全性前，不得供為食品原料使用。",
+        "unconfirmedSafety": true,
+        "note": "WEEP 四個字母出現在 Weeping 裡。不是蜂膠。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "蜂膠",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "蜂膠；蜂膠樹脂",
+        "restrictionNote": "id 16569 蜂膠，外文名 Propolis，學名空白，備註空白。id 16570 蜂膠樹脂，外文名 Propolis resin。兩筆大分類都是可供食品使用之原料。",
+        "unconfirmedSafety": false,
+        "note": "Propolis 同樣命中這兩筆。水溶性蜂膠 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "蜂膠",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "蜂膠在添加物 0 筆。Propolis、WEEP 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "蜂膠",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有蜂膠、Propolis 或 WEEP。查詢助手資料時間 2026-12-23 06:17，開放資料 fetched 2026-12-23 06:03。原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-23 連線 consumer.fda.gov.tw 的原料詳細頁在 TLS 握手失敗，沒有取得官方 HTML。id 16569、16570 與未確認的垂柳 id 16319 依查詢助手，並以食藥署開放資料 InfoId 4 交叉看到蜂膠可供食品使用。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=16569。資料時間 2026-12-23 06:17。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "荃新產品頁：寫 WEEP 在無酒精條件下保留活性，完全水溶，可用於膠囊、果凍、液劑、噴劑，並寫日常健康維持、滋補強身、潤喉。這些是台灣供應頁的句子。",
+      "Seoul Propolis 英文介紹：寫水溶、無酒精萃取，並把蜂膠的抗菌、抗氧化與免疫支持寫成一般蜂膠的性質，不是這次讀到的新試驗數據。",
+      "Clinical and Experimental Otorhinolaryngology 2017，PMC5951064：130 名扁桃腺切除病人，WEEP 以局部凝膠塗抹，並以 10 滴混 150 mL 水漱口後吞下、每日四次。文中寫疼痛、出血與傷口癒合指標優於對照。這是術後用法，不是日常保健劑量。"
+    ],
+    "suggestedDosage": "這次打開的荃新頁、原廠介紹與展前記都沒有寫口服每日毫克。扁桃腺切除試驗的漱口吞服是術後用法，沒有把那個用法寫成日常劑量。",
+    "dosageNote": "平台蜂膠這一筆沒有毫克上限。荃新頁的劑型是應用說明，不是建議攝取量。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "原廠型錄寫 2006 年與韓國原子力研究院共同開發並取得 WEEP 專利。荃新頁寫 12 國製程與功效專利。這次沒有打開專利號，不標成已核過的有專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effect of Topical Propolis on Wound Healing Process After Tonsillectomy: Randomized Controlled Study",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5951064/",
+        "note": "Clin Exp Otorhinolaryngol 2017。WEEP 由 Seoul Propolis 提供。局部凝膠加上漱口後吞服。讀取日 2026-12-23。"
+      }
+    ],
+    "note": "這一筆是臨床，但是扁桃腺術後的局部凝膠與漱口吞服，不是日常口服保健劑量試驗。認知健康的三年研究在 2024 年產業稿仍寫結果待發表，這次沒有打開結果論文。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://newin.com.tw/wp-content/uploads/2026/06/scimgMZtLyJ.webp",
+      "localPath": "",
+      "caption": "台灣荃新水溶性無酒精蜂膠萃取頁的圖。讀取日 2026-12-23 可下載，為 WEBP。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vitafoods Asia 2026 show floor preview: Exhibitors M-Z",
+      "url": "https://www.nutraingredients.com/Article/2026/08/25/vitafoods-asia-2026-show-floor-preview-exhibitors-m-z/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-12-23",
+      "whatItContributes": "2026-08-25。Seoul Propolis 攤位 H7-N28 展示 WEEP 水溶性蜂膠技術與原料。"
+    },
+    {
+      "title": "Company Introduce",
+      "url": "https://www.probee.kr/en/sub/sub01_01.php",
+      "publisher": "Seoul Propolis",
+      "channel": "supplier_site",
+      "accessed": "2026-12-23",
+      "whatItContributes": "原廠寫水溶、無酒精蜂膠萃取，以及兩段式製程。"
+    },
+    {
+      "title": "水溶性無酒精蜂膠萃取",
+      "url": "https://newin.com.tw/post/11360/",
+      "publisher": "台灣荃新",
+      "channel": "other",
+      "accessed": "2026-12-23",
+      "whatItContributes": "台灣頁寫該公司代理 Seoul Propolis 的 WEEP 原料。這是該公司自述。"
+    },
+    {
+      "title": "台灣荃新攜手 Seoul Propolis 簽署 MOU",
+      "url": "https://newin.com.tw/post/11596/",
+      "publisher": "台灣荃新",
+      "channel": "other",
+      "accessed": "2026-12-23",
+      "whatItContributes": "2026-08-14。寫亞洲生技大展期間簽署 MOU。沒有寫獨家代理。"
+    },
+    {
+      "title": "WEEP tonsillectomy study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5951064/",
+      "publisher": "Clinical and Experimental Otorhinolaryngology",
+      "channel": "paper",
+      "accessed": "2026-12-23",
+      "whatItContributes": "扁桃腺術後以 WEEP 凝膠與漱口吞服的隨機對照試驗。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-23",
+    "notes": "從 Vitafoods Asia 2026 展前記的 Seoul Propolis 攤位進入原廠介紹、荃新代理自述頁與 MOU 稿，再對扁桃腺切除試驗。WEEP 在平台撞到未確認的垂柳，那不是這支。蜂膠與蜂膠樹脂是列名原料。"
+  }
+}

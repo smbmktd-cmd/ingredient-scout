@@ -1,0 +1,200 @@
+{
+  "id": "de111",
+  "example": false,
+  "names": {
+    "commonZh": "枯草芽孢桿菌 DE111",
+    "commonEn": "Bacillus subtilis DE111",
+    "trade": "DE111（ADM／Deerland 的菌株商品名。頁上寫 DE111®。和聚中文頁寫枯草芽孢桿菌 DE111）",
+    "scientific": "Bacillus subtilis DE111。US12194142B2 寫 Bacillus subtilis subspecies inaquosorum，寄存編號 NRRL B-67989，2020-09-28 寄存。平台納豆菌這一筆的學名是 Bacillus natto, Bacillus subtilis，沒有寫 DE111。不是納豆激酶純化物，也不是已收錄的凝結魏茨曼氏菌 BC99。"
+  },
+  "supply": {
+    "supplierName": "ADM／Deerland Probiotics & Enzymes（產品資料寫 Deerland Enzymes, Kennesaw, GA。和聚頁寫 ADM-Deerland，產地美國）",
+    "supplierCountry": "美國",
+    "relationship": "unknown",
+    "taiwanPartyName": "和聚國際生醫材料有限公司（產品頁列出 ADM Deerland 的 DE111；關於我們自述代理原料。產品頁沒有寫這支的獨家或總代理）；晟桂草本科研股份有限公司（Deerland 介紹頁寫到 DE111，沒有寫代理契約）",
+    "relationshipNote": "2026-12-23 以 DE111、DE111®、Bacillus subtilis、枯草芽孢桿菌、枯草桿菌、Deerland、ADM，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開和聚中英文產品頁、關於我們、展昭 2027 益生菌系列頁、ADM 產品資料、崴達 N.zimes 頁與晟桂 Deerland 介紹頁。和聚產品頁列出廠牌 ADM-Deerland、規格 1000 億與 300 億 CFU/g，沒有寫代理或獨家。關於我們寫該公司代理進口原料，那是公司層級的自述，沒有點名 DE111 的契約。展昭頁把 DE111 列在和聚益生菌系列。崴達頁寫 ADM Deerland 的 N.zimes 由該公司獨家代理，那是消化酵素，不是 DE111。晟桂頁介紹 Deerland 並列出 DE111 枯草芽孢桿菌，沒有寫代理或獨家。台灣商標註冊 01966739 的權利人是 Deerland，不是台灣代理商。查核日 2026-12-23。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "DE111 在原料與添加物都是 0 筆。Bacillus subtilis 命中納豆菌 id 17495，部位菌體，可供食品使用；納豆激酶純化物是未確認分類，不是這張卡。列名的是菌種，不是 DE111 這個商品名。查詢日 2026-12-23。",
+    "lookupDate": "2026-12-23",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "DE111",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Bacillus subtilis",
+        "category": "",
+        "resultCount": 3,
+        "matchedName": "納豆菌；納豆膠；L-鳥胺酸鹽酸鹽",
+        "restrictionNote": "id 17495 納豆菌。學名 Bacillus natto, Bacillus subtilis。部位菌體。備註寫可供為食品原料或食品加工使用。其餘兩筆是納豆膠與製程用到 Bacillus subtilis 的 L-鳥胺酸鹽酸鹽，不是菌體規格。",
+        "unconfirmedSafety": false,
+        "note": "納豆菌同樣命中 id 17495。枯草芽孢桿菌 0 筆。枯草桿菌命中 L-鳥胺酸鹽酸鹽與雞蛋白溶菌酶水解蛋白，那是製程說明。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "納豆激酶",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "納豆激酶",
+        "restrictionNote": "id 16424。外文名 Nattokinase。部位純化物。大分類未確認安全性尚不得使用之原料。備註寫未經確認其食用安全性前，不得供為食品原料使用。",
+        "unconfirmedSafety": true,
+        "note": "未確認的是激酶純化物，不是納豆菌菌體，也不是 DE111。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "DE111",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名在添加物 0 筆。Bacillus subtilis、納豆菌同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "DE111",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 DE111、納豆菌或 Bacillus subtilis。查詢助手資料時間 2026-12-23 06:17，開放資料 fetched 2026-12-23 06:03。原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-23 連線 consumer.fda.gov.tw 的原料詳細頁在 TLS 握手失敗，沒有取得官方 HTML。id 17495 與 id 16424 依查詢助手，並以食藥署開放資料 InfoId 4 交叉看到納豆菌可供食品使用、納豆激酶純化物未確認。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17495。資料時間 2026-12-23 06:17。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "和聚產品頁：寫芽孢型、耐 100°C 與 pH 2.5–10，並寫涵蓋成人、兒童與運動族群的臨床研究，支持消化與菌相。這些是台灣產品頁的句子。",
+      "ADM 產品資料：寫 DE111 可在小腸發芽，並寫消化與免疫方向。食品飲料資料寫標示宣稱以貨架期末至少 10 億 CFU 為基礎。",
+      "Nutraceuticals World 2026-12-15：MegaFood 男女綜合益生菌寫含 DE111，每份 50 billion CFU 是成品總菌數，不是 DE111 單株劑量。",
+      "PubMed 30049931：25 名大學棒球員，每日 10 億 CFU、12 週。文中寫 TNF-α 在益生菌組較低，身體組成與表現沒有組間差異。"
+    ],
+    "suggestedDosage": "人體試驗常見每日 10 億 CFU，回腸造口試驗用單次 50 億 CFU。ADM 食品飲料資料寫標示宣稱以至少 10 億 CFU 為基礎。和聚頁寫原料規格 1000 億與 300 億 CFU/g，沒有另寫每日毫克。",
+    "dosageNote": "10 億 CFU 是文獻與供應商資料裡的常見每日量，不是平台上限。平台納豆菌這一筆沒有 CFU 上限。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US12194142B2 Bacillus subtilis containing composition for treatment of gastrointestinal irregularity",
+        "url": "https://patents.google.com/patent/US12194142B2/en",
+        "note": "權利人 Deerland Enzymes。請求項寫 NRRL B-67989，每日 1×10^8 至 1×10^11 CFU。說明書寫 DE111 即此寄存菌株。核准日 2025-01-14。讀取日 2026-12-23。"
+      }
+    ],
+    "note": "和聚頁寫專利有，沒有列號碼。這次打開 US12194142B2。沒有核台灣對應案。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effects of Probiotic (Bacillus subtilis DE111) Supplementation on Immune Function, Hormonal Status, and Physical Performance in Division I Baseball Players",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30049931/",
+        "note": "Sports 2018。每日 10 億 CFU、12 週、25 人。TNF-α 組間差異。讀取日 2026-12-23。"
+      },
+      {
+        "title": "Presence and Germination of the Probiotic Bacillus subtilis DE111 in the Human Small Intestinal Tract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34408741/",
+        "note": "Frontiers in Microbiology 2021。11 名回腸造口者，單次 50 億 CFU，3 小時後回腸流出液可見孢子與營養細胞。"
+      }
+    ],
+    "note": "兩篇都是人體資料。兒童菌相試驗 PubMed 33161736 這次只看到摘要層級的搜尋結果，沒有另開全文，不另列。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.hg-bio.com.tw/wp-content/uploads/2025/08/Key-Visual__DE111-1.png",
+      "localPath": "",
+      "caption": "和聚 DE111 產品頁主圖。讀取日 2026-12-23 可下載，為 PNG。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MegaFood Launches 4-in-1 Daily Probiotics Formula for Daily Wellness",
+      "url": "https://www.nutraceuticalsworld.com/breaking-news/megafood-launches-4-in-1-daily-probiotics-formula-for-daily-wellness/",
+      "publisher": "Nutraceuticals World",
+      "channel": "news",
+      "accessed": "2026-12-23",
+      "whatItContributes": "2026-12-15。成品新聞點名 DE111。每份 50 billion CFU 是成品總量。"
+    },
+    {
+      "title": "ADM Deerland｜枯草芽孢桿菌 DE111",
+      "url": "https://www.hg-bio.com.tw/products/de111-3/",
+      "publisher": "和聚國際生醫材料",
+      "channel": "other",
+      "accessed": "2026-12-23",
+      "whatItContributes": "台灣產品頁。廠牌 ADM-Deerland，規格 1000 億與 300 億 CFU/g。沒有寫代理或獨家。"
+    },
+    {
+      "title": "ADM Deerland Bacillus subtilis DE111",
+      "url": "https://www.hg-bio.com.tw/en/products/de111-en/",
+      "publisher": "和聚國際生醫材料",
+      "channel": "other",
+      "accessed": "2026-12-23",
+      "whatItContributes": "英文產品頁。規格 100 billion 與 30 billion CFU/g，產地美國。"
+    },
+    {
+      "title": "DE111 probiotic product sheet",
+      "url": "https://www.adm.com/globalassets/products--services/human-nutrition/products/microbiome-solutions/probiotics/adm-de111-ds-probiotic-product-sheet-eng-na-23.pdf",
+      "publisher": "ADM",
+      "channel": "supplier_site",
+      "accessed": "2026-12-23",
+      "whatItContributes": "原廠資料。Bacillus subtilis 菌株、GRAS、小腸發芽的公司句子。"
+    },
+    {
+      "title": "DE111 probiotic functionality for foods and beverages",
+      "url": "https://www.adm.com/globalassets/products--services/human-nutrition/products/microbiome-solutions/probiotics/adm-de111-foodbev-product-sheet-eng-na-22.pdf",
+      "publisher": "ADM",
+      "channel": "supplier_site",
+      "accessed": "2026-12-23",
+      "whatItContributes": "食品飲料資料。寫標示宣稱以貨架期末至少 10 億 CFU 為基礎。"
+    },
+    {
+      "title": "Deerland（Probiotic&Enzymes）",
+      "url": "https://www.msunrich.com.tw/autopage_detail/3/70",
+      "publisher": "晟桂草本",
+      "channel": "other",
+      "accessed": "2026-12-23",
+      "whatItContributes": "台灣頁介紹 Deerland，並列出 DE111 枯草芽孢桿菌。沒有寫代理契約。"
+    },
+    {
+      "title": "US12194142B2",
+      "url": "https://patents.google.com/patent/US12194142B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-23",
+      "whatItContributes": "NRRL B-67989 與 DE111 的對應，以及每日 CFU 範圍。"
+    },
+    {
+      "title": "DE111 baseball player trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30049931/",
+      "publisher": "PubMed",
+      "channel": "paper",
+      "accessed": "2026-12-23",
+      "whatItContributes": "每日 10 億 CFU、12 週的人體試驗摘要。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-23",
+    "notes": "從 Nutraceuticals World 2026-12-15 的 MegaFood 成品新聞看到 DE111，再對和聚產品頁、ADM 資料、US12194142B2 與兩篇人體試驗。納豆激酶純化物是未確認分類，沒有收。崴達的 N.zimes 獨家代理不是這支。"
+  }
+}

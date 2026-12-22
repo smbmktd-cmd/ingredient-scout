@@ -1,0 +1,168 @@
+{
+  "id": "lc-g22",
+  "example": false,
+  "names": {
+    "commonZh": "卷曲乳桿菌 Lc-G22",
+    "commonEn": "Lactobacillus crispatus Lc-G22",
+    "trade": "Lc-G22（BioGrowing／均瑤潤盈的菌株商品名。型錄寫 Flora-Focus，規格 1.0×10^11 CFU/g。展前記亦寫 Lc-G22）",
+    "scientific": "Lactobacillus crispatus Lc-G22。NCBI BioProject PRJNA716126 寫這是 BioGrowing 的商業菌株草稿基因組。平台乳酸菌 id 17576 的學名是 Lactobacillus crispatus，沒有寫 Lc-G22。不是登盛的 KT-11，也不是金穎型錄上沒有菌株編號的捲曲乳酸桿菌。"
+  },
+  "supply": {
+    "supplierName": "BioGrowing Co., Ltd.（均瑤潤盈生物科技（上海）有限公司。中文站寫均瑤健康控股子公司）",
+    "supplierCountry": "中國",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無台灣關聯廠商",
+    "relationshipNote": "2026-12-23 以 Lc-G22、LC-G22、Lactobacillus crispatus、卷曲乳桿菌、捲曲乳桿菌、捲曲乳酸桿菌、BioGrowing、均瑤潤盈、Flora-Focus，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 BioGrowing 展前新聞、Nutrition Insight 訪談、產品型錄、登盛 KT-11 頁、金穎單株乳酸菌頁與培力 Physioflor 稿。沒有寫明代理或經銷 Lc-G22 的台灣頁。登盛 KT-11 是日本熱致死捲曲乳桿菌，頁上沒有 Lc-G22。金穎型錄有 Lactobacillus crispatus、規格 1000 億 CFU/g，沒有寫 Lc-G22 或 BioGrowing。培力稿寫代理法國 Physioflor 的 Lactobacillus crispatus IP174178，那是另一個菌株。同菌種不等於同品牌代理。發布前又以「Lc-G22 台灣代理」「卷曲乳桿菌 經銷」「BioGrowing Taiwan distributor」複查，仍沒有台灣關聯頁。查詢範圍與日期如上，查核日 2026-12-23。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "Lc-G22、卷曲乳桿菌在原料與添加物都是 0 筆。Lactobacillus crispatus 命中乳酸菌 id 17576，部位菌體，可供食品使用。列名的是菌種，不是 Lc-G22 這個菌株名。查詢日 2026-12-23。",
+    "lookupDate": "2026-12-23",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Lc-G22",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "菌株名 0 筆。卷曲乳桿菌、捲曲乳桿菌同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Lactobacillus crispatus",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "id 17576。學名 Lactobacillus crispatus。部位菌體。備註寫可供為食品原料或食品加工使用。大分類可供食品使用之原料。",
+        "unconfirmedSafety": false,
+        "note": "平台沒有寫 Lc-G22。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Lactobacillus crispatus",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "學名在添加物 0 筆。Lc-G22、卷曲乳桿菌同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Lactobacillus crispatus",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 crispatus、Lc-G22 或卷曲乳桿菌。查詢助手資料時間 2026-12-23 06:17，開放資料 fetched 2026-12-23 06:03。原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-23 連線 consumer.fda.gov.tw 的原料詳細頁在 TLS 握手失敗，沒有取得官方 HTML。id 17576 依查詢助手，並以食藥署開放資料 InfoId 4 交叉看到 Lactobacillus crispatus 可供食品使用。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17576。資料時間 2026-12-23 06:17。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Nutrition Insight 2025-09-17 訪談：公司科學家寫 Lc-G22 從健康女性陰道分離，用於維持陰道 pH、女性健康，並降低外陰陰道念珠菌病復發風險。這是受訪者的句子。",
+      "BioGrowing 2026 展前新聞：寫 Lc-G22 是女性健康的專利菌株，可在陰道環境定殖，並寫與克黴唑併用可減輕症狀、降低復發。沒有寫每日 CFU。",
+      "ClinicalTrials.gov NCT07727967：100 名女性，口服 Lc-G22 每粒 50 億 CFU、每日兩次、60 天，併用克黴唑。登錄寫已完成，結果尚未張貼。這次不把未公開結果寫成療效。"
+    ],
+    "suggestedDosage": "已完成但未公開結果的試驗寫每粒 50 億 CFU、每日兩次、60 天。型錄寫原料規格 1.0×10^11 CFU/g。展前記與訪談沒有另寫日常劑量。",
+    "dosageNote": "50 億 CFU 每日兩次是登錄試驗的用量，不是平台上限，也還不是已發表的有效劑量。平台乳酸菌這一筆沒有 CFU 上限。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "CN118557611A Lactobacillus crispatus and application thereof in prevention or treatment of vulvovaginal candidiasis",
+        "url": "https://patents.google.com/patent/CN118557611A/en",
+        "note": "公開號 CN118557611A。申請人寫 JUNYAO RUNYING BIOTECHNOLOGY (SHANGHAI)。摘要寫 Lc-G22 與抗真菌劑併用。公開日 2024-08-30。這次讀到的是公開申請摘要，沒有在專利局頁核對請求項全文。讀取日 2026-12-23。"
+      }
+    ],
+    "note": "公司展前新聞寫專利菌株。這次對到公開申請 CN118557611A。沒有核台灣對應案。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "NCT07727967 是已完成的登錄試驗，結果尚未張貼，不當成已發表文獻。PRJNA716126 是基因組資料，不是功效論文。這次沒有打開以 Lc-G22 為受試物的期刊全文。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://www.ingredientsnetwork.com/47/product/66/14/50/crispatus.jpg",
+      "localPath": "",
+      "caption": "Ingredients Network 上 BioGrowing Lactobacillus crispatus 產品圖。讀取日 2026-12-23 可下載，為 JPEG。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Beyond Gut: BioGrowing’s Akkermansia and Flora-Focus Probiotics to Drive Health Solutions",
+      "url": "https://www.nutritioninsight.com/news/biogrowing-flora-focus-probiotics-akkermansia.html",
+      "publisher": "Nutrition Insight",
+      "channel": "industry_report",
+      "accessed": "2026-12-23",
+      "whatItContributes": "2025-09-17 產業訪談。寫 Lc-G22 的分離來源與女性健康方向。同篇的 AKK 菌株是未確認分類，沒有收。"
+    },
+    {
+      "title": "BIOGROWING to appear at Vitafoods Asia 2026",
+      "url": "https://www.biogrowing.com/index.php?c=show&id=87&s=news",
+      "publisher": "BioGrowing",
+      "channel": "exhibition",
+      "accessed": "2026-12-23",
+      "whatItContributes": "公司展前新聞。Vitafoods Asia 2026 攤位寫推出 Lc-G22，並列 J26 與 BC-G44。後兩支不是這張卡。"
+    },
+    {
+      "title": "Vitafoods Asia 2026 show floor preview: Exhibitors A-G",
+      "url": "https://www.nutraingredients.com/Article/2026/08/25/vitafoods-asia-2026-show-floor-preview-exhibitors-a-g/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-12-23",
+      "whatItContributes": "展前記寫 BioGrowing 攤位 H7-S01 將推出 Lc-G22。"
+    },
+    {
+      "title": "BioGrowing Flora-Focus strain catalog",
+      "url": "https://www.ingredientsnetwork.com/47/resourcefile/13/58/86/2025e4baa7e5-e68be58c-e88bb1e6-202502.pdf",
+      "publisher": "BioGrowing",
+      "channel": "supplier_site",
+      "accessed": "2026-12-23",
+      "whatItContributes": "2025 年 1 月型錄。Lc-G22 對 Lactobacillus crispatus，規格 1.0×10^11 CFU/g。"
+    },
+    {
+      "title": "NCT07727967",
+      "url": "https://clinicaltrials.gov/study/NCT07727967",
+      "publisher": "ClinicalTrials.gov",
+      "channel": "other",
+      "accessed": "2026-12-23",
+      "whatItContributes": "口服 Lc-G22 併用克黴唑的登錄試驗。已完成，結果未張貼。"
+    },
+    {
+      "title": "登盛 KT-11",
+      "url": "https://www.masterasia.com.tw/content.php?id=6041",
+      "publisher": "登盛企業",
+      "channel": "other",
+      "accessed": "2026-12-23",
+      "whatItContributes": "台灣頁寫日本熱致死捲曲乳桿菌 KT-11。沒有寫 Lc-G22。"
+    },
+    {
+      "title": "代理法國私密益生菌No.1品牌 - Physioflor薈舒芙",
+      "url": "https://www.peili.com.tw/index.php/tw/news/detail/72",
+      "publisher": "培力藥品",
+      "channel": "other",
+      "accessed": "2026-12-23",
+      "whatItContributes": "台灣稿寫代理法國 Physioflor 的 Lactobacillus crispatus IP174178。沒有寫 Lc-G22。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-23",
+    "notes": "從 Nutrition Insight 2025-09-17 的 BioGrowing 產業訪談看到 Lc-G22，再對 2026 展前新聞、型錄、登錄試驗與公開專利申請。同篇的嗜粘蛋白阿克曼菌是未確認分類，沒有收。J26 是植物乳植桿菌，已有同菌種的其他卡。登盛 KT-11、金穎的捲曲乳酸桿菌與培力 Physioflor IP174178 都沒有寫 Lc-G22。"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": "musslift",
+  "example": false,
+  "names": {
+    "commonZh": "藍貽貝萃取（含 MGG7 胜肽）",
+    "commonEn": "blue mussel extract with MGG7 peptide",
+    "trade": "MussLift（綠茵生技的商品名。頁上寫 MussLift™、MGG7™。台灣商標註冊 02467391，權利人綠茵生技）",
+    "scientific": "產品頁寫藍貽貝、blue mussel，沒有印拉丁學名。綠茵 114 年年報寫以台灣海域特有之藍貽貝進行萃取。中英文產品頁另寫棲地在北大西洋與亞洲低潮區。兩處產地句子不一致，都留下。平台淡菜是 Mytilus crassitesta，綠唇貽貝是 Perna canaliculus，產品頁沒有把這兩個學名寫在 MussLift 上。"
+  },
+  "supply": {
+    "supplierName": "綠茵生技股份有限公司（Greenyn Biotechnology。股票代號 6846）",
+    "supplierCountry": "台灣",
+    "relationship": "supplier_is_taiwan",
+    "taiwanPartyName": "綠茵生技股份有限公司（自有原料，不是國外品牌的台灣代理）",
+    "relationshipNote": "2026-12-23 以 MussLift、MussLift™、MGG7、藍貽貝、blue mussel、綠茵、Greenyn，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開綠茵中英文產品頁、Vitafoods Asia 2026 展前記、年報下載頁與商標資料。產品頁把 MussLift 列在自有品牌原料，不是代理進口品。年報寫自研原料，並寫海外經銷協力推廣。沒有看到另一家台灣公司自稱代理 MussLift。查核日 2026-12-23。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "MussLift、MGG7、藍貽貝、Mytilus edulis 在原料與添加物都是 0 筆。淡菜 id 16599 是 Mytilus crassitesta，綠唇貽貝 id 16634 是 Perna canaliculus，產品頁沒有寫這兩個學名。查無不是准用。查詢日 2026-12-23。",
+    "lookupDate": "2026-12-23",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "藍貽貝",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "MussLift、MGG7、blue mussel 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "淡菜",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "淡菜",
+        "restrictionNote": "id 16599。外文名 Mussel。學名 Mytilus crassitesta Lischke。部位貝肉。大分類可供食品使用之原料。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "Mytilus 同樣只命中這一筆。產品頁沒有寫 crassitesta。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "綠唇貽貝",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "綠唇貽貝；紐西蘭殼菜蛤",
+        "restrictionNote": "id 16634。外文名 Green Lipped Mussel。學名 Perna canaliculus。部位貝肉。可供食品使用。",
+        "unconfirmedSafety": false,
+        "note": "產品頁寫藍貽貝，並把綠貽貝寫成對照，沒有把這支寫成綠唇貽貝。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "藍貽貝",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "藍貽貝在添加物 0 筆。MussLift、Mytilus 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "藍貽貝",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有藍貽貝、MussLift 或 Mytilus。查詢助手資料時間 2026-12-23 06:17，開放資料 fetched 2026-12-23 06:03。原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": false,
+      "notes": "2026-12-23 連線 consumer.fda.gov.tw 在 TLS 握手失敗，沒有取得官方 HTML。查無藍貽貝的結論來自查詢助手，並以開放資料 InfoId 4 交叉看到淡菜與綠唇貽貝是另外兩筆。資料時間 2026-12-23 06:17。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "綠茵中文產品頁：寫專利萃取使活性成分較鮮貝提升 178 倍，保留小分子胜肽 MGG7，並寫滋補強身、增強體力、精神旺盛。這些是供應商句子。",
+      "綠茵英文產品頁：寫藍貽貝萃取用於肌力與粒線體方向，並寫已完成安全性檢驗。沒有寫每日毫克。",
+      "NutraIngredients 2026-08-25 展前記：寫 MussLift 是專利海洋胜肽，用於能量與活力。沒有臨床終點。"
+    ],
+    "suggestedDosage": "這次打開的中英文產品頁、展前記與年報都沒有寫每日攝取毫克。",
+    "dosageNote": "178 倍是供應商寫的濃縮倍數，不是建議劑量，也不是平台上限。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "產品頁寫德、法、日、台專利，並列出德國專利、法國專利、日本專利、台灣專利字樣，沒有印專利號。沒有號碼就不能標成已核過的有專利。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "年報寫第三方實驗單位證實運動營養相關效果，這次沒有打開那份試驗報告或期刊論文。產品頁的科學實證句子不升成文獻。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://www.greenynbio.com/upload/catalog_list_pic/twL_catalog_25L04_wvdsZJWytB.png",
+      "localPath": "",
+      "caption": "綠茵中文 MussLift 產品頁的圖。讀取日 2026-12-23 可下載，為 PNG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vitafoods Asia 2026 show floor preview: Exhibitors A-G",
+      "url": "https://www.nutraingredients.com/Article/2026/08/25/vitafoods-asia-2026-show-floor-preview-exhibitors-a-g/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-12-23",
+      "whatItContributes": "2026-08-25。綠茵攤位 H3-L07 展示 MussLift 海洋胜肽。"
+    },
+    {
+      "title": "MussLift 專利藍貽貝萃取",
+      "url": "https://www.greenynbio.com/product/proprietary/ownbrand/MGG7/",
+      "publisher": "綠茵生技",
+      "channel": "supplier_site",
+      "accessed": "2026-12-23",
+      "whatItContributes": "中文產品頁。178 倍濃縮、MGG7、多國專利字樣。沒有拉丁學名，也沒有每日劑量。"
+    },
+    {
+      "title": "MussLift blue mussel extract",
+      "url": "https://www.greenynbio.com/en/product/proprietary/ownbrand/MGG7__1/",
+      "publisher": "Greenyn Biotechnology",
+      "channel": "supplier_site",
+      "accessed": "2026-12-23",
+      "whatItContributes": "英文產品頁。寫北大西洋與亞洲低潮區，以及 mitochondria 與 muscle 方向。"
+    },
+    {
+      "title": "綠茵生技 114 年度年報",
+      "url": "https://www.greenynbio.com/investors/document-download/0/97/",
+      "publisher": "綠茵生技",
+      "channel": "other",
+      "accessed": "2026-12-23",
+      "whatItContributes": "年報寫藍貽貝萃取以台灣海域特有之藍貽貝進行萃取，並寫自研原料。與產品頁的北大西洋句子不一致，都留下。"
+    },
+    {
+      "title": "Greenyn at Vitafoods Asia 2026",
+      "url": "https://www.greenynbio.com/en/news-detail/vitafoodsasia2026/",
+      "publisher": "Greenyn Biotechnology",
+      "channel": "exhibition",
+      "accessed": "2026-12-23",
+      "whatItContributes": "公司展前稿。攤位 H3-L07，MussLift 與 INSUMATE、BeauSaki、鱈魚精巢萃取並列。後三支不是這張卡。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-23",
+    "notes": "從 Vitafoods Asia 2026 展前記的綠茵攤位進入 MussLift 產品頁、年報與商標資料。同攤的 INSUMATE 是苦瓜胜肽，Glycostat 已是苦瓜萃取，沒有另收。BeauSaki 主打燕窩酸，唾液酸純化物是未確認分類，沒有收。淡菜與綠唇貽貝的學名沒有寫在產品頁上。"
+  }
+}

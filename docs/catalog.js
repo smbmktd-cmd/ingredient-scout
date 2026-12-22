@@ -7,6 +7,870 @@ window.INGREDIENT_CATALOG = {
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-23",
+      "example": false,
+      "notes": "正式五筆。主管道：Fermotein、DE111 為新聞；WEEP 蜂膠、MussLift 為展覽；Lc-G22 為產業報導。未收未確認項目：納豆激酶（id 16424）、麥角硫因純化物（id 17744）、唾液酸純化物（id 16550）、垂柳（WEEP 關鍵字誤中，id 16319）。少孢根黴菌不是 Fermotein。淡菜與綠唇貽貝的學名沒有寫在 MussLift 頁上。KT-11 不是 Lc-G22。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2026-12-22 的歐洲經銷新聞進入原廠產品頁與歐盟授權稿，再對食力產業稿與 US11707078B2。少孢根黴菌不是這支。麥角硫因純化物是未確認分類，沒有把這張卡寫成那筆純化物。台灣關聯查過商品名與學名，沒有看到代理頁。",
+            "scoutDate": "2026-12-23"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "The Protein Brewery 產品頁：寫 Fermotein 是全食物菌絲蛋白，約 50% 完整蛋白、約 30% 膳食纖維，並含 spermidine 與 ergothioneine。首頁寫蛋白 PDCAAS 1.0、纖維為幾丁質／幾丁聚醣、spermidine 1600 mg/kg。這些是供應商句子。",
+              "NutraIngredients 2026-12-22：寫 Vita Actives 取得若干歐洲市場的獨家經銷，並轉述約 50% 蛋白、30% 纖維，以及 spermidine 約為小麥胚芽的七倍。沒有寫每日公克。",
+              "食力 2026-02-02：寫微小根毛黴菌發酵後殺菌、乾燥、研磨成粉，並把健康老化與 GLP-1 飲食需求寫成產業背景。沒有人體試驗數據表。"
+            ],
+            "dosageNote": "50% 蛋白與 30% 纖維是供應商寫的組成，不是建議劑量，也不是平台上限。平台沒有這支的列名。",
+            "suggestedDosage": "這次打開的產品頁、歐盟授權稿與 2026-12-22 新聞都沒有寫每日攝取公克。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "fermotein",
+          "images": [
+            {
+              "caption": "The Protein Brewery Fermotein 產品頁的效益圖。讀取日 2026-12-23 可下載，為 PNG。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://static.wixstatic.com/media/791564_e682807104d84cea9a289f16c501b89b~mv2.png"
+            }
+          ],
+          "literature": {
+            "note": "這次沒有打開以 Fermotein 為受試物的人體功效論文。Frontiers 2026 的過敏原篩檢與 EJNFS 安全性評估是安全資料，沒有在這次讀成功效文獻。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "Rhizomucor pusillus mycelium protein",
+            "commonZh": "微小根毛黴菌絲體蛋白",
+            "scientific": "Rhizomucor pusillus。專利請求項寫菌株 CBS 143028。食力 2026-02-02 寫微小根毛黴菌。不是少孢根黴菌 Rhizopus microsporus var. oligosporus，也不是已收錄的猴頭菇、巴西蘑菇或酵母蛋白。",
+            "trade": "Fermotein（The Protein Brewery 的商品名。頁上寫 Fermotein®。歐盟新規食品的法定名稱寫 Rhizomucor pusillus mycelium）"
+          },
+          "patent": {
+            "note": "原廠歐盟授權稿寫另有專利製程。這次打開 US11707078B2 的請求項摘要。沒有核台灣對應案，也沒有把後續 US12714130B2 全文讀完。",
+            "refs": [
+              {
+                "note": "權利人 The Protein Brewery B.V.。請求項寫 Rhizomucor pusillus 在高於 45°C、pH 低於 3.8 的非無菌浸沒培養，並寫菌株 CBS 143028。核准日 2023-07-25。讀取日 2026-12-23。",
+                "title": "US11707078B2 Single cell protein from thermophilic fungi",
+                "url": "https://patents.google.com/patent/US11707078B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-23",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "Vita Actives partners The Protein Brewery to deliver mycelium protein across Europe",
+              "url": "https://www.nutraingredients.com/Article/2026/12/22/vita-actives-partners-fermotein-to-deliver-mycelium-protein-across-europe/",
+              "whatItContributes": "2026-12-22。Vita Actives 取得若干歐洲市場獨家經銷，並寫 Rhizomucor pusillus 菌絲、約 50% 蛋白、30% 纖維。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "supplier_site",
+              "publisher": "The Protein Brewery",
+              "title": "Fermotein",
+              "url": "https://www.theproteinbrewery.com/fermotein",
+              "whatItContributes": "產品頁寫完整蛋白、益生元纖維、spermidine 與 ergothioneine，以及專利菌株發酵。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "supplier_site",
+              "publisher": "The Protein Brewery",
+              "title": "Fermotein authorized to sell in EU",
+              "url": "https://www.theproteinbrewery.com/fermotein-authorized-eu",
+              "whatItContributes": "2026-06-17。歐盟新規食品授權，法定名稱 Rhizomucor pusillus mycelium。並寫新加坡與美國已可商業銷售。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "industry_report",
+              "publisher": "食力",
+              "title": "從延壽到健康老化 真菌蛋白如何切入歐洲長壽產業？",
+              "url": "https://www.foodnext.net/science/machining/paper/6091145528",
+              "whatItContributes": "2026-02-02。中文產業稿，寫微小根毛黴菌、PDCAAS 與精胺。合作對象寫 Nepra Foods 與 CK Ingredients，沒有寫台灣公司。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US11707078B2",
+              "url": "https://patents.google.com/patent/US11707078B2/en",
+              "whatItContributes": "製程專利。菌株 CBS 143028，蛋白至少 40% 乾重。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-23 以 Fermotein、Fermotein®、Protein Brewery、The Protein Brewery、Rhizomucor pusillus、微小根毛黴、菌絲蛋白、mycelium protein，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開原廠產品頁、歐盟授權稿、NutraIngredients 2026-12-22、食力 2026-02-02、LBB Specialties 與 CK Ingredients 的北美經銷稿。沒有台灣產品頁或代理頁。Vita Actives 是歐洲經銷，LBB 與 CK Ingredients 是北美經銷，都不是台灣公司。新加坡經銷夥伴在公開稿沒有寫公司名。發布前又以「Fermotein 台灣代理」「菌絲蛋白 經銷」「Rhizomucor 供應商」複查，仍沒有台灣關聯頁。查詢範圍與日期如上，查核日 2026-12-23。",
+            "supplierCountry": "荷蘭",
+            "supplierName": "The Protein Brewery B.V.（Breda，荷蘭）",
+            "taiwanPartyName": "本次查無台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "Fermotein、Rhizomucor pusillus、菌絲蛋白在原料與添加物都是 0 筆；打根黴只命中少孢根黴菌 id 17595，學名不是 pusillus。麥角硫因純化物 id 17744 是未確認分類，這張卡是菌絲體全食物。查無不是准用，也不是禁用。查詢日 2026-12-23。",
+            "lookupDate": "2026-12-23",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": false,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-23 連線 consumer.fda.gov.tw 的原料詳細頁在 TLS 握手失敗，沒有取得官方 HTML。查無結論來自查詢助手，並以食藥署開放資料 InfoId 4 交叉看到 Rhizomucor 0 筆、少孢根黴菌與麥角硫因純化物的分類。資料時間 2026-12-23 06:17。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Fermotein",
+                "matchedName": "",
+                "note": "商品名 0 筆。Rhizomucor、Rhizomucor pusillus、菌絲蛋白、微小根毛黴同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "根黴",
+                "matchedName": "少孢根黴菌",
+                "note": "命中的是 Rhizopus，不是 Rhizomucor pusillus。",
+                "restrictionNote": "id 17595。學名 Rhizopus microsporus var. oligosporus, Rhizopus oligosporus。大分類可供食品使用之原料。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "麥角硫因",
+                "matchedName": "麥角硫因",
+                "note": "未確認的是純化物。原廠產品頁寫 Fermotein 含天然 spermidine 與 ergothioneine，沒有把這支寫成麥角硫因純化物。",
+                "restrictionNote": "id 17744。外文名 Ergothioneine。部位純化物。大分類未確認安全性尚不得使用之原料。備註寫未經確認其食用安全性前，不得供為食品原料使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "Fermotein",
+                "matchedName": "",
+                "note": "商品名在添加物 0 筆。Rhizomucor、菌絲蛋白同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "spermidine",
+                "matchedName": "",
+                "note": "亞精胺在添加物 0 筆。原料同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Fermotein",
+                "matchedName": "",
+                "note": "更新歷程沒有 Fermotein、Rhizomucor 或菌絲蛋白。查詢助手資料時間 2026-12-23 06:17，開放資料 fetched 2026-12-23 06:03。原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 Nutraceuticals World 2026-12-15 的 MegaFood 成品新聞看到 DE111，再對和聚產品頁、ADM 資料、US12194142B2 與兩篇人體試驗。納豆激酶純化物是未確認分類，沒有收。崴達的 N.zimes 獨家代理不是這支。",
+            "scoutDate": "2026-12-23"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "和聚產品頁：寫芽孢型、耐 100°C 與 pH 2.5–10，並寫涵蓋成人、兒童與運動族群的臨床研究，支持消化與菌相。這些是台灣產品頁的句子。",
+              "ADM 產品資料：寫 DE111 可在小腸發芽，並寫消化與免疫方向。食品飲料資料寫標示宣稱以貨架期末至少 10 億 CFU 為基礎。",
+              "Nutraceuticals World 2026-12-15：MegaFood 男女綜合益生菌寫含 DE111，每份 50 billion CFU 是成品總菌數，不是 DE111 單株劑量。",
+              "PubMed 30049931：25 名大學棒球員，每日 10 億 CFU、12 週。文中寫 TNF-α 在益生菌組較低，身體組成與表現沒有組間差異。"
+            ],
+            "dosageNote": "10 億 CFU 是文獻與供應商資料裡的常見每日量，不是平台上限。平台納豆菌這一筆沒有 CFU 上限。",
+            "suggestedDosage": "人體試驗常見每日 10 億 CFU，回腸造口試驗用單次 50 億 CFU。ADM 食品飲料資料寫標示宣稱以至少 10 億 CFU 為基礎。和聚頁寫原料規格 1000 億與 300 億 CFU/g，沒有另寫每日毫克。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "de111",
+          "images": [
+            {
+              "caption": "和聚 DE111 產品頁主圖。讀取日 2026-12-23 可下載，為 PNG。",
+              "localPath": "",
+              "source": "other",
+              "url": "https://www.hg-bio.com.tw/wp-content/uploads/2025/08/Key-Visual__DE111-1.png"
+            }
+          ],
+          "literature": {
+            "note": "兩篇都是人體資料。兒童菌相試驗 PubMed 33161736 這次只看到摘要層級的搜尋結果，沒有另開全文，不另列。",
+            "refs": [
+              {
+                "note": "Sports 2018。每日 10 億 CFU、12 週、25 人。TNF-α 組間差異。讀取日 2026-12-23。",
+                "title": "Effects of Probiotic (Bacillus subtilis DE111) Supplementation on Immune Function, Hormonal Status, and Physical Performance in Division I Baseball Players",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/30049931/"
+              },
+              {
+                "note": "Frontiers in Microbiology 2021。11 名回腸造口者，單次 50 億 CFU，3 小時後回腸流出液可見孢子與營養細胞。",
+                "title": "Presence and Germination of the Probiotic Bacillus subtilis DE111 in the Human Small Intestinal Tract",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/34408741/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Bacillus subtilis DE111",
+            "commonZh": "枯草芽孢桿菌 DE111",
+            "scientific": "Bacillus subtilis DE111。US12194142B2 寫 Bacillus subtilis subspecies inaquosorum，寄存編號 NRRL B-67989，2020-09-28 寄存。平台納豆菌這一筆的學名是 Bacillus natto, Bacillus subtilis，沒有寫 DE111。不是納豆激酶純化物，也不是已收錄的凝結魏茨曼氏菌 BC99。",
+            "trade": "DE111（ADM／Deerland 的菌株商品名。頁上寫 DE111®。和聚中文頁寫枯草芽孢桿菌 DE111）"
+          },
+          "patent": {
+            "note": "和聚頁寫專利有，沒有列號碼。這次打開 US12194142B2。沒有核台灣對應案。",
+            "refs": [
+              {
+                "note": "權利人 Deerland Enzymes。請求項寫 NRRL B-67989，每日 1×10^8 至 1×10^11 CFU。說明書寫 DE111 即此寄存菌株。核准日 2025-01-14。讀取日 2026-12-23。",
+                "title": "US12194142B2 Bacillus subtilis containing composition for treatment of gastrointestinal irregularity",
+                "url": "https://patents.google.com/patent/US12194142B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-23",
+              "channel": "news",
+              "publisher": "Nutraceuticals World",
+              "title": "MegaFood Launches 4-in-1 Daily Probiotics Formula for Daily Wellness",
+              "url": "https://www.nutraceuticalsworld.com/breaking-news/megafood-launches-4-in-1-daily-probiotics-formula-for-daily-wellness/",
+              "whatItContributes": "2026-12-15。成品新聞點名 DE111。每份 50 billion CFU 是成品總量。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "other",
+              "publisher": "和聚國際生醫材料",
+              "title": "ADM Deerland｜枯草芽孢桿菌 DE111",
+              "url": "https://www.hg-bio.com.tw/products/de111-3/",
+              "whatItContributes": "台灣產品頁。廠牌 ADM-Deerland，規格 1000 億與 300 億 CFU/g。沒有寫代理或獨家。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "other",
+              "publisher": "和聚國際生醫材料",
+              "title": "ADM Deerland Bacillus subtilis DE111",
+              "url": "https://www.hg-bio.com.tw/en/products/de111-en/",
+              "whatItContributes": "英文產品頁。規格 100 billion 與 30 billion CFU/g，產地美國。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "supplier_site",
+              "publisher": "ADM",
+              "title": "DE111 probiotic product sheet",
+              "url": "https://www.adm.com/globalassets/products--services/human-nutrition/products/microbiome-solutions/probiotics/adm-de111-ds-probiotic-product-sheet-eng-na-23.pdf",
+              "whatItContributes": "原廠資料。Bacillus subtilis 菌株、GRAS、小腸發芽的公司句子。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "supplier_site",
+              "publisher": "ADM",
+              "title": "DE111 probiotic functionality for foods and beverages",
+              "url": "https://www.adm.com/globalassets/products--services/human-nutrition/products/microbiome-solutions/probiotics/adm-de111-foodbev-product-sheet-eng-na-22.pdf",
+              "whatItContributes": "食品飲料資料。寫標示宣稱以貨架期末至少 10 億 CFU 為基礎。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "other",
+              "publisher": "晟桂草本",
+              "title": "Deerland（Probiotic&Enzymes）",
+              "url": "https://www.msunrich.com.tw/autopage_detail/3/70",
+              "whatItContributes": "台灣頁介紹 Deerland，並列出 DE111 枯草芽孢桿菌。沒有寫代理契約。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US12194142B2",
+              "url": "https://patents.google.com/patent/US12194142B2/en",
+              "whatItContributes": "NRRL B-67989 與 DE111 的對應，以及每日 CFU 範圍。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "paper",
+              "publisher": "PubMed",
+              "title": "DE111 baseball player trial",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/30049931/",
+              "whatItContributes": "每日 10 億 CFU、12 週的人體試驗摘要。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-23 以 DE111、DE111®、Bacillus subtilis、枯草芽孢桿菌、枯草桿菌、Deerland、ADM，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開和聚中英文產品頁、關於我們、展昭 2027 益生菌系列頁、ADM 產品資料、崴達 N.zimes 頁與晟桂 Deerland 介紹頁。和聚產品頁列出廠牌 ADM-Deerland、規格 1000 億與 300 億 CFU/g，沒有寫代理或獨家。關於我們寫該公司代理進口原料，那是公司層級的自述，沒有點名 DE111 的契約。展昭頁把 DE111 列在和聚益生菌系列。崴達頁寫 ADM Deerland 的 N.zimes 由該公司獨家代理，那是消化酵素，不是 DE111。晟桂頁介紹 Deerland 並列出 DE111 枯草芽孢桿菌，沒有寫代理或獨家。台灣商標註冊 01966739 的權利人是 Deerland，不是台灣代理商。查核日 2026-12-23。",
+            "supplierCountry": "美國",
+            "supplierName": "ADM／Deerland Probiotics & Enzymes（產品資料寫 Deerland Enzymes, Kennesaw, GA。和聚頁寫 ADM-Deerland，產地美國）",
+            "taiwanPartyName": "和聚國際生醫材料有限公司（產品頁列出 ADM Deerland 的 DE111；關於我們自述代理原料。產品頁沒有寫這支的獨家或總代理）；晟桂草本科研股份有限公司（Deerland 介紹頁寫到 DE111，沒有寫代理契約）"
+          },
+          "tfda": {
+            "evidenceNotes": "DE111 在原料與添加物都是 0 筆。Bacillus subtilis 命中納豆菌 id 17495，部位菌體，可供食品使用；納豆激酶純化物是未確認分類，不是這張卡。列名的是菌種，不是 DE111 這個商品名。查詢日 2026-12-23。",
+            "lookupDate": "2026-12-23",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-23 連線 consumer.fda.gov.tw 的原料詳細頁在 TLS 握手失敗，沒有取得官方 HTML。id 17495 與 id 16424 依查詢助手，並以食藥署開放資料 InfoId 4 交叉看到納豆菌可供食品使用、納豆激酶純化物未確認。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17495。資料時間 2026-12-23 06:17。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "DE111",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Bacillus subtilis",
+                "matchedName": "納豆菌；納豆膠；L-鳥胺酸鹽酸鹽",
+                "note": "納豆菌同樣命中 id 17495。枯草芽孢桿菌 0 筆。枯草桿菌命中 L-鳥胺酸鹽酸鹽與雞蛋白溶菌酶水解蛋白，那是製程說明。",
+                "restrictionNote": "id 17495 納豆菌。學名 Bacillus natto, Bacillus subtilis。部位菌體。備註寫可供為食品原料或食品加工使用。其餘兩筆是納豆膠與製程用到 Bacillus subtilis 的 L-鳥胺酸鹽酸鹽，不是菌體規格。",
+                "resultCount": 3,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "納豆激酶",
+                "matchedName": "納豆激酶",
+                "note": "未確認的是激酶純化物，不是納豆菌菌體，也不是 DE111。",
+                "restrictionNote": "id 16424。外文名 Nattokinase。部位純化物。大分類未確認安全性尚不得使用之原料。備註寫未經確認其食用安全性前，不得供為食品原料使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "DE111",
+                "matchedName": "",
+                "note": "商品名在添加物 0 筆。Bacillus subtilis、納豆菌同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "DE111",
+                "matchedName": "",
+                "note": "更新歷程沒有 DE111、納豆菌或 Bacillus subtilis。查詢助手資料時間 2026-12-23 06:17，開放資料 fetched 2026-12-23 06:03。原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Vitafoods Asia 2026 展前記的 Seoul Propolis 攤位進入原廠介紹、荃新代理自述頁與 MOU 稿，再對扁桃腺切除試驗。WEEP 在平台撞到未確認的垂柳，那不是這支。蜂膠與蜂膠樹脂是列名原料。",
+            "scoutDate": "2026-12-23"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "荃新產品頁：寫 WEEP 在無酒精條件下保留活性，完全水溶，可用於膠囊、果凍、液劑、噴劑，並寫日常健康維持、滋補強身、潤喉。這些是台灣供應頁的句子。",
+              "Seoul Propolis 英文介紹：寫水溶、無酒精萃取，並把蜂膠的抗菌、抗氧化與免疫支持寫成一般蜂膠的性質，不是這次讀到的新試驗數據。",
+              "Clinical and Experimental Otorhinolaryngology 2017，PMC5951064：130 名扁桃腺切除病人，WEEP 以局部凝膠塗抹，並以 10 滴混 150 mL 水漱口後吞下、每日四次。文中寫疼痛、出血與傷口癒合指標優於對照。這是術後用法，不是日常保健劑量。"
+            ],
+            "dosageNote": "平台蜂膠這一筆沒有毫克上限。荃新頁的劑型是應用說明，不是建議攝取量。",
+            "suggestedDosage": "這次打開的荃新頁、原廠介紹與展前記都沒有寫口服每日毫克。扁桃腺切除試驗的漱口吞服是術後用法，沒有把那個用法寫成日常劑量。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "weep-propolis",
+          "images": [
+            {
+              "caption": "台灣荃新水溶性無酒精蜂膠萃取頁的圖。讀取日 2026-12-23 可下載，為 WEBP。",
+              "localPath": "",
+              "source": "other",
+              "url": "https://newin.com.tw/wp-content/uploads/2026/06/scimgMZtLyJ.webp"
+            }
+          ],
+          "literature": {
+            "note": "這一筆是臨床，但是扁桃腺術後的局部凝膠與漱口吞服，不是日常口服保健劑量試驗。認知健康的三年研究在 2024 年產業稿仍寫結果待發表，這次沒有打開結果論文。",
+            "refs": [
+              {
+                "note": "Clin Exp Otorhinolaryngol 2017。WEEP 由 Seoul Propolis 提供。局部凝膠加上漱口後吞服。讀取日 2026-12-23。",
+                "title": "Effect of Topical Propolis on Wound Healing Process After Tonsillectomy: Randomized Controlled Study",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5951064/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "water-soluble alcohol-free propolis extract",
+            "commonZh": "水溶性無酒精蜂膠萃取",
+            "scientific": "不適用單一植物學名。蜂膠是蜜蜂採集的樹脂混合物。平台蜂膠這一筆學名欄空白。不是垂柳，也不是蜂王乳。",
+            "trade": "WEEP（Seoul Propolis 的技術與原料名。荃新頁寫 WEEP® 專利水溶性、無酒精蜂膠萃取。成品品牌 PROBEE 不是這張原料卡的另一個原廠名）"
+          },
+          "patent": {
+            "note": "原廠型錄寫 2006 年與韓國原子力研究院共同開發並取得 WEEP 專利。荃新頁寫 12 國製程與功效專利。這次沒有打開專利號，不標成已核過的有專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-23",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "Vitafoods Asia 2026 show floor preview: Exhibitors M-Z",
+              "url": "https://www.nutraingredients.com/Article/2026/08/25/vitafoods-asia-2026-show-floor-preview-exhibitors-m-z/",
+              "whatItContributes": "2026-08-25。Seoul Propolis 攤位 H7-N28 展示 WEEP 水溶性蜂膠技術與原料。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "supplier_site",
+              "publisher": "Seoul Propolis",
+              "title": "Company Introduce",
+              "url": "https://www.probee.kr/en/sub/sub01_01.php",
+              "whatItContributes": "原廠寫水溶、無酒精蜂膠萃取，以及兩段式製程。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "other",
+              "publisher": "台灣荃新",
+              "title": "水溶性無酒精蜂膠萃取",
+              "url": "https://newin.com.tw/post/11360/",
+              "whatItContributes": "台灣頁寫該公司代理 Seoul Propolis 的 WEEP 原料。這是該公司自述。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "other",
+              "publisher": "台灣荃新",
+              "title": "台灣荃新攜手 Seoul Propolis 簽署 MOU",
+              "url": "https://newin.com.tw/post/11596/",
+              "whatItContributes": "2026-08-14。寫亞洲生技大展期間簽署 MOU。沒有寫獨家代理。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "paper",
+              "publisher": "Clinical and Experimental Otorhinolaryngology",
+              "title": "WEEP tonsillectomy study",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5951064/",
+              "whatItContributes": "扁桃腺術後以 WEEP 凝膠與漱口吞服的隨機對照試驗。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-23 以 WEEP、WEEP®、Seoul Propolis、首爾蜂膠、水溶性蜂膠、無酒精蜂膠、Propolis，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開荃新中英文產品頁、MOU 稿、probee.kr 公司介紹與 Seoul Propolis 的 LinkedIn 合作稿。荃新 2026-06-03 頁寫「台灣荃新代理」Seoul Propolis 的水溶性無酒精蜂膠萃取，這是該公司自述。2026-08-14 荃新稿寫雙方簽署 MOU，合作範圍寫原料推廣、產品應用與技術交流。原廠 LinkedIn 寫 partnership 與 MOU，沒有寫 exclusive agent。兩邊句子不一致，都留下，關係不升成原廠證實的獨家代理。查核日 2026-12-23。",
+            "supplierCountry": "韓國",
+            "supplierName": "Seoul Propolis Co., Ltd.（大田，韓國。英文介紹寫 2003 年自韓國原子力研究院分出）",
+            "taiwanPartyName": "台灣荃新股份有限公司（該公司自述代理；原廠 LinkedIn 寫與 New-In 簽署 MOU，沒有寫獨家代理）"
+          },
+          "tfda": {
+            "evidenceNotes": "WEEP 在原料命中 1 筆，是未確認的垂柳 id 16319，外文名 Weeping willow，不是蜂膠。蜂膠與 Propolis 在原料各 2 筆：蜂膠 id 16569、蜂膠樹脂 id 16570，都是可供食品使用。列名的是蜂膠，不是 WEEP 這個技術名。查詢日 2026-12-23。",
+            "lookupDate": "2026-12-23",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-23 連線 consumer.fda.gov.tw 的原料詳細頁在 TLS 握手失敗，沒有取得官方 HTML。id 16569、16570 與未確認的垂柳 id 16319 依查詢助手，並以食藥署開放資料 InfoId 4 交叉看到蜂膠可供食品使用。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=16569。資料時間 2026-12-23 06:17。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "WEEP",
+                "matchedName": "垂柳",
+                "note": "WEEP 四個字母出現在 Weeping 裡。不是蜂膠。",
+                "restrictionNote": "id 16319。外文名 Weeping willow。學名 Salix babylonica。大分類未確認安全性尚不得使用之原料。備註寫未經確認其食用安全性前，不得供為食品原料使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "蜂膠",
+                "matchedName": "蜂膠；蜂膠樹脂",
+                "note": "Propolis 同樣命中這兩筆。水溶性蜂膠 0 筆。",
+                "restrictionNote": "id 16569 蜂膠，外文名 Propolis，學名空白，備註空白。id 16570 蜂膠樹脂，外文名 Propolis resin。兩筆大分類都是可供食品使用之原料。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "蜂膠",
+                "matchedName": "",
+                "note": "蜂膠在添加物 0 筆。Propolis、WEEP 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "蜂膠",
+                "matchedName": "",
+                "note": "更新歷程沒有蜂膠、Propolis 或 WEEP。查詢助手資料時間 2026-12-23 06:17，開放資料 fetched 2026-12-23 06:03。原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Vitafoods Asia 2026 展前記的綠茵攤位進入 MussLift 產品頁、年報與商標資料。同攤的 INSUMATE 是苦瓜胜肽，Glycostat 已是苦瓜萃取，沒有另收。BeauSaki 主打燕窩酸，唾液酸純化物是未確認分類，沒有收。淡菜與綠唇貽貝的學名沒有寫在產品頁上。",
+            "scoutDate": "2026-12-23"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "綠茵中文產品頁：寫專利萃取使活性成分較鮮貝提升 178 倍，保留小分子胜肽 MGG7，並寫滋補強身、增強體力、精神旺盛。這些是供應商句子。",
+              "綠茵英文產品頁：寫藍貽貝萃取用於肌力與粒線體方向，並寫已完成安全性檢驗。沒有寫每日毫克。",
+              "NutraIngredients 2026-08-25 展前記：寫 MussLift 是專利海洋胜肽，用於能量與活力。沒有臨床終點。"
+            ],
+            "dosageNote": "178 倍是供應商寫的濃縮倍數，不是建議劑量，也不是平台上限。",
+            "suggestedDosage": "這次打開的中英文產品頁、展前記與年報都沒有寫每日攝取毫克。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "musslift",
+          "images": [
+            {
+              "caption": "綠茵中文 MussLift 產品頁的圖。讀取日 2026-12-23 可下載，為 PNG。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.greenynbio.com/upload/catalog_list_pic/twL_catalog_25L04_wvdsZJWytB.png"
+            }
+          ],
+          "literature": {
+            "note": "年報寫第三方實驗單位證實運動營養相關效果，這次沒有打開那份試驗報告或期刊論文。產品頁的科學實證句子不升成文獻。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "blue mussel extract with MGG7 peptide",
+            "commonZh": "藍貽貝萃取（含 MGG7 胜肽）",
+            "scientific": "產品頁寫藍貽貝、blue mussel，沒有印拉丁學名。綠茵 114 年年報寫以台灣海域特有之藍貽貝進行萃取。中英文產品頁另寫棲地在北大西洋與亞洲低潮區。兩處產地句子不一致，都留下。平台淡菜是 Mytilus crassitesta，綠唇貽貝是 Perna canaliculus，產品頁沒有把這兩個學名寫在 MussLift 上。",
+            "trade": "MussLift（綠茵生技的商品名。頁上寫 MussLift™、MGG7™。台灣商標註冊 02467391，權利人綠茵生技）"
+          },
+          "patent": {
+            "note": "產品頁寫德、法、日、台專利，並列出德國專利、法國專利、日本專利、台灣專利字樣，沒有印專利號。沒有號碼就不能標成已核過的有專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-23",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "Vitafoods Asia 2026 show floor preview: Exhibitors A-G",
+              "url": "https://www.nutraingredients.com/Article/2026/08/25/vitafoods-asia-2026-show-floor-preview-exhibitors-a-g/",
+              "whatItContributes": "2026-08-25。綠茵攤位 H3-L07 展示 MussLift 海洋胜肽。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "supplier_site",
+              "publisher": "綠茵生技",
+              "title": "MussLift 專利藍貽貝萃取",
+              "url": "https://www.greenynbio.com/product/proprietary/ownbrand/MGG7/",
+              "whatItContributes": "中文產品頁。178 倍濃縮、MGG7、多國專利字樣。沒有拉丁學名，也沒有每日劑量。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "supplier_site",
+              "publisher": "Greenyn Biotechnology",
+              "title": "MussLift blue mussel extract",
+              "url": "https://www.greenynbio.com/en/product/proprietary/ownbrand/MGG7__1/",
+              "whatItContributes": "英文產品頁。寫北大西洋與亞洲低潮區，以及 mitochondria 與 muscle 方向。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "other",
+              "publisher": "綠茵生技",
+              "title": "綠茵生技 114 年度年報",
+              "url": "https://www.greenynbio.com/investors/document-download/0/97/",
+              "whatItContributes": "年報寫藍貽貝萃取以台灣海域特有之藍貽貝進行萃取，並寫自研原料。與產品頁的北大西洋句子不一致，都留下。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "exhibition",
+              "publisher": "Greenyn Biotechnology",
+              "title": "Greenyn at Vitafoods Asia 2026",
+              "url": "https://www.greenynbio.com/en/news-detail/vitafoodsasia2026/",
+              "whatItContributes": "公司展前稿。攤位 H3-L07，MussLift 與 INSUMATE、BeauSaki、鱈魚精巢萃取並列。後三支不是這張卡。"
+            }
+          ],
+          "supply": {
+            "relationship": "supplier_is_taiwan",
+            "relationshipNote": "2026-12-23 以 MussLift、MussLift™、MGG7、藍貽貝、blue mussel、綠茵、Greenyn，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開綠茵中英文產品頁、Vitafoods Asia 2026 展前記、年報下載頁與商標資料。產品頁把 MussLift 列在自有品牌原料，不是代理進口品。年報寫自研原料，並寫海外經銷協力推廣。沒有看到另一家台灣公司自稱代理 MussLift。查核日 2026-12-23。",
+            "supplierCountry": "台灣",
+            "supplierName": "綠茵生技股份有限公司（Greenyn Biotechnology。股票代號 6846）",
+            "taiwanPartyName": "綠茵生技股份有限公司（自有原料，不是國外品牌的台灣代理）"
+          },
+          "tfda": {
+            "evidenceNotes": "MussLift、MGG7、藍貽貝、Mytilus edulis 在原料與添加物都是 0 筆。淡菜 id 16599 是 Mytilus crassitesta，綠唇貽貝 id 16634 是 Perna canaliculus，產品頁沒有寫這兩個學名。查無不是准用。查詢日 2026-12-23。",
+            "lookupDate": "2026-12-23",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": false,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-23 連線 consumer.fda.gov.tw 在 TLS 握手失敗，沒有取得官方 HTML。查無藍貽貝的結論來自查詢助手，並以開放資料 InfoId 4 交叉看到淡菜與綠唇貽貝是另外兩筆。資料時間 2026-12-23 06:17。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "藍貽貝",
+                "matchedName": "",
+                "note": "MussLift、MGG7、blue mussel 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "淡菜",
+                "matchedName": "淡菜",
+                "note": "Mytilus 同樣只命中這一筆。產品頁沒有寫 crassitesta。",
+                "restrictionNote": "id 16599。外文名 Mussel。學名 Mytilus crassitesta Lischke。部位貝肉。大分類可供食品使用之原料。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "綠唇貽貝",
+                "matchedName": "綠唇貽貝；紐西蘭殼菜蛤",
+                "note": "產品頁寫藍貽貝，並把綠貽貝寫成對照，沒有把這支寫成綠唇貽貝。",
+                "restrictionNote": "id 16634。外文名 Green Lipped Mussel。學名 Perna canaliculus。部位貝肉。可供食品使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "藍貽貝",
+                "matchedName": "",
+                "note": "藍貽貝在添加物 0 筆。MussLift、Mytilus 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "藍貽貝",
+                "matchedName": "",
+                "note": "更新歷程沒有藍貽貝、MussLift 或 Mytilus。查詢助手資料時間 2026-12-23 06:17，開放資料 fetched 2026-12-23 06:03。原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Nutrition Insight 2025-09-17 的 BioGrowing 產業訪談看到 Lc-G22，再對 2026 展前新聞、型錄、登錄試驗與公開專利申請。同篇的嗜粘蛋白阿克曼菌是未確認分類，沒有收。J26 是植物乳植桿菌，已有同菌種的其他卡。登盛 KT-11、金穎的捲曲乳酸桿菌與培力 Physioflor IP174178 都沒有寫 Lc-G22。",
+            "scoutDate": "2026-12-23"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Nutrition Insight 2025-09-17 訪談：公司科學家寫 Lc-G22 從健康女性陰道分離，用於維持陰道 pH、女性健康，並降低外陰陰道念珠菌病復發風險。這是受訪者的句子。",
+              "BioGrowing 2026 展前新聞：寫 Lc-G22 是女性健康的專利菌株，可在陰道環境定殖，並寫與克黴唑併用可減輕症狀、降低復發。沒有寫每日 CFU。",
+              "ClinicalTrials.gov NCT07727967：100 名女性，口服 Lc-G22 每粒 50 億 CFU、每日兩次、60 天，併用克黴唑。登錄寫已完成，結果尚未張貼。這次不把未公開結果寫成療效。"
+            ],
+            "dosageNote": "50 億 CFU 每日兩次是登錄試驗的用量，不是平台上限，也還不是已發表的有效劑量。平台乳酸菌這一筆沒有 CFU 上限。",
+            "suggestedDosage": "已完成但未公開結果的試驗寫每粒 50 億 CFU、每日兩次、60 天。型錄寫原料規格 1.0×10^11 CFU/g。展前記與訪談沒有另寫日常劑量。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "lc-g22",
+          "images": [
+            {
+              "caption": "Ingredients Network 上 BioGrowing Lactobacillus crispatus 產品圖。讀取日 2026-12-23 可下載，為 JPEG。",
+              "localPath": "",
+              "source": "other",
+              "url": "https://www.ingredientsnetwork.com/47/product/66/14/50/crispatus.jpg"
+            }
+          ],
+          "literature": {
+            "note": "NCT07727967 是已完成的登錄試驗，結果尚未張貼，不當成已發表文獻。PRJNA716126 是基因組資料，不是功效論文。這次沒有打開以 Lc-G22 為受試物的期刊全文。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "Lactobacillus crispatus Lc-G22",
+            "commonZh": "卷曲乳桿菌 Lc-G22",
+            "scientific": "Lactobacillus crispatus Lc-G22。NCBI BioProject PRJNA716126 寫這是 BioGrowing 的商業菌株草稿基因組。平台乳酸菌 id 17576 的學名是 Lactobacillus crispatus，沒有寫 Lc-G22。不是登盛的 KT-11，也不是金穎型錄上沒有菌株編號的捲曲乳酸桿菌。",
+            "trade": "Lc-G22（BioGrowing／均瑤潤盈的菌株商品名。型錄寫 Flora-Focus，規格 1.0×10^11 CFU/g。展前記亦寫 Lc-G22）"
+          },
+          "patent": {
+            "note": "公司展前新聞寫專利菌株。這次對到公開申請 CN118557611A。沒有核台灣對應案。",
+            "refs": [
+              {
+                "note": "公開號 CN118557611A。申請人寫 JUNYAO RUNYING BIOTECHNOLOGY (SHANGHAI)。摘要寫 Lc-G22 與抗真菌劑併用。公開日 2024-08-30。這次讀到的是公開申請摘要，沒有在專利局頁核對請求項全文。讀取日 2026-12-23。",
+                "title": "CN118557611A Lactobacillus crispatus and application thereof in prevention or treatment of vulvovaginal candidiasis",
+                "url": "https://patents.google.com/patent/CN118557611A/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-23",
+              "channel": "industry_report",
+              "publisher": "Nutrition Insight",
+              "title": "Beyond Gut: BioGrowing’s Akkermansia and Flora-Focus Probiotics to Drive Health Solutions",
+              "url": "https://www.nutritioninsight.com/news/biogrowing-flora-focus-probiotics-akkermansia.html",
+              "whatItContributes": "2025-09-17 產業訪談。寫 Lc-G22 的分離來源與女性健康方向。同篇的 AKK 菌株是未確認分類，沒有收。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "exhibition",
+              "publisher": "BioGrowing",
+              "title": "BIOGROWING to appear at Vitafoods Asia 2026",
+              "url": "https://www.biogrowing.com/index.php?c=show&id=87&s=news",
+              "whatItContributes": "公司展前新聞。Vitafoods Asia 2026 攤位寫推出 Lc-G22，並列 J26 與 BC-G44。後兩支不是這張卡。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "Vitafoods Asia 2026 show floor preview: Exhibitors A-G",
+              "url": "https://www.nutraingredients.com/Article/2026/08/25/vitafoods-asia-2026-show-floor-preview-exhibitors-a-g/",
+              "whatItContributes": "展前記寫 BioGrowing 攤位 H7-S01 將推出 Lc-G22。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "supplier_site",
+              "publisher": "BioGrowing",
+              "title": "BioGrowing Flora-Focus strain catalog",
+              "url": "https://www.ingredientsnetwork.com/47/resourcefile/13/58/86/2025e4baa7e5-e68be58c-e88bb1e6-202502.pdf",
+              "whatItContributes": "2025 年 1 月型錄。Lc-G22 對 Lactobacillus crispatus，規格 1.0×10^11 CFU/g。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "other",
+              "publisher": "ClinicalTrials.gov",
+              "title": "NCT07727967",
+              "url": "https://clinicaltrials.gov/study/NCT07727967",
+              "whatItContributes": "口服 Lc-G22 併用克黴唑的登錄試驗。已完成，結果未張貼。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "other",
+              "publisher": "登盛企業",
+              "title": "登盛 KT-11",
+              "url": "https://www.masterasia.com.tw/content.php?id=6041",
+              "whatItContributes": "台灣頁寫日本熱致死捲曲乳桿菌 KT-11。沒有寫 Lc-G22。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "other",
+              "publisher": "培力藥品",
+              "title": "代理法國私密益生菌No.1品牌 - Physioflor薈舒芙",
+              "url": "https://www.peili.com.tw/index.php/tw/news/detail/72",
+              "whatItContributes": "台灣稿寫代理法國 Physioflor 的 Lactobacillus crispatus IP174178。沒有寫 Lc-G22。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-23 以 Lc-G22、LC-G22、Lactobacillus crispatus、卷曲乳桿菌、捲曲乳桿菌、捲曲乳酸桿菌、BioGrowing、均瑤潤盈、Flora-Focus，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 BioGrowing 展前新聞、Nutrition Insight 訪談、產品型錄、登盛 KT-11 頁、金穎單株乳酸菌頁與培力 Physioflor 稿。沒有寫明代理或經銷 Lc-G22 的台灣頁。登盛 KT-11 是日本熱致死捲曲乳桿菌，頁上沒有 Lc-G22。金穎型錄有 Lactobacillus crispatus、規格 1000 億 CFU/g，沒有寫 Lc-G22 或 BioGrowing。培力稿寫代理法國 Physioflor 的 Lactobacillus crispatus IP174178，那是另一個菌株。同菌種不等於同品牌代理。發布前又以「Lc-G22 台灣代理」「卷曲乳桿菌 經銷」「BioGrowing Taiwan distributor」複查，仍沒有台灣關聯頁。查詢範圍與日期如上，查核日 2026-12-23。",
+            "supplierCountry": "中國",
+            "supplierName": "BioGrowing Co., Ltd.（均瑤潤盈生物科技（上海）有限公司。中文站寫均瑤健康控股子公司）",
+            "taiwanPartyName": "本次查無台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "Lc-G22、卷曲乳桿菌在原料與添加物都是 0 筆。Lactobacillus crispatus 命中乳酸菌 id 17576，部位菌體，可供食品使用。列名的是菌種，不是 Lc-G22 這個菌株名。查詢日 2026-12-23。",
+            "lookupDate": "2026-12-23",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-23 連線 consumer.fda.gov.tw 的原料詳細頁在 TLS 握手失敗，沒有取得官方 HTML。id 17576 依查詢助手，並以食藥署開放資料 InfoId 4 交叉看到 Lactobacillus crispatus 可供食品使用。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17576。資料時間 2026-12-23 06:17。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Lc-G22",
+                "matchedName": "",
+                "note": "菌株名 0 筆。卷曲乳桿菌、捲曲乳桿菌同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Lactobacillus crispatus",
+                "matchedName": "乳酸菌",
+                "note": "平台沒有寫 Lc-G22。",
+                "restrictionNote": "id 17576。學名 Lactobacillus crispatus。部位菌體。備註寫可供為食品原料或食品加工使用。大分類可供食品使用之原料。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Lactobacillus crispatus",
+                "matchedName": "",
+                "note": "學名在添加物 0 筆。Lc-G22、卷曲乳桿菌同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Lactobacillus crispatus",
+                "matchedName": "",
+                "note": "更新歷程沒有 crispatus、Lc-G22 或卷曲乳桿菌。查詢助手資料時間 2026-12-23 06:17，開放資料 fetched 2026-12-23 06:03。原料 1709 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-23 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-22",
       "example": false,
       "notes": "正式五筆。主管道：Tyferyn、LVLD 為新聞；INVEJA 鷹嘴豆粉 P25、シソエキス為展覽；ETAS 為產業報導。未收未確認項目：羽扇豆（INVEJA 同展有展示，id 16214）。總序天冬與天門冬不是 ETAS。紫蘇草與 l-紫蘇醛不是シソエキス。刺槐豆膠不是 LVLD。",
@@ -50666,6 +51530,206 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "news",
+        "notes": "從 Nutraceuticals World 2026-12-15 的 MegaFood 成品新聞看到 DE111，再對和聚產品頁、ADM 資料、US12194142B2 與兩篇人體試驗。納豆激酶純化物是未確認分類，沒有收。崴達的 N.zimes 獨家代理不是這支。",
+        "scoutDate": "2026-12-23"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "和聚產品頁：寫芽孢型、耐 100°C 與 pH 2.5–10，並寫涵蓋成人、兒童與運動族群的臨床研究，支持消化與菌相。這些是台灣產品頁的句子。",
+          "ADM 產品資料：寫 DE111 可在小腸發芽，並寫消化與免疫方向。食品飲料資料寫標示宣稱以貨架期末至少 10 億 CFU 為基礎。",
+          "Nutraceuticals World 2026-12-15：MegaFood 男女綜合益生菌寫含 DE111，每份 50 billion CFU 是成品總菌數，不是 DE111 單株劑量。",
+          "PubMed 30049931：25 名大學棒球員，每日 10 億 CFU、12 週。文中寫 TNF-α 在益生菌組較低，身體組成與表現沒有組間差異。"
+        ],
+        "dosageNote": "10 億 CFU 是文獻與供應商資料裡的常見每日量，不是平台上限。平台納豆菌這一筆沒有 CFU 上限。",
+        "suggestedDosage": "人體試驗常見每日 10 億 CFU，回腸造口試驗用單次 50 億 CFU。ADM 食品飲料資料寫標示宣稱以至少 10 億 CFU 為基礎。和聚頁寫原料規格 1000 億與 300 億 CFU/g，沒有另寫每日毫克。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "de111",
+      "images": [
+        {
+          "caption": "和聚 DE111 產品頁主圖。讀取日 2026-12-23 可下載，為 PNG。",
+          "localPath": "",
+          "source": "other",
+          "url": "https://www.hg-bio.com.tw/wp-content/uploads/2025/08/Key-Visual__DE111-1.png"
+        }
+      ],
+      "literature": {
+        "note": "兩篇都是人體資料。兒童菌相試驗 PubMed 33161736 這次只看到摘要層級的搜尋結果，沒有另開全文，不另列。",
+        "refs": [
+          {
+            "note": "Sports 2018。每日 10 億 CFU、12 週、25 人。TNF-α 組間差異。讀取日 2026-12-23。",
+            "title": "Effects of Probiotic (Bacillus subtilis DE111) Supplementation on Immune Function, Hormonal Status, and Physical Performance in Division I Baseball Players",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30049931/"
+          },
+          {
+            "note": "Frontiers in Microbiology 2021。11 名回腸造口者，單次 50 億 CFU，3 小時後回腸流出液可見孢子與營養細胞。",
+            "title": "Presence and Germination of the Probiotic Bacillus subtilis DE111 in the Human Small Intestinal Tract",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/34408741/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Bacillus subtilis DE111",
+        "commonZh": "枯草芽孢桿菌 DE111",
+        "scientific": "Bacillus subtilis DE111。US12194142B2 寫 Bacillus subtilis subspecies inaquosorum，寄存編號 NRRL B-67989，2020-09-28 寄存。平台納豆菌這一筆的學名是 Bacillus natto, Bacillus subtilis，沒有寫 DE111。不是納豆激酶純化物，也不是已收錄的凝結魏茨曼氏菌 BC99。",
+        "trade": "DE111（ADM／Deerland 的菌株商品名。頁上寫 DE111®。和聚中文頁寫枯草芽孢桿菌 DE111）"
+      },
+      "patent": {
+        "note": "和聚頁寫專利有，沒有列號碼。這次打開 US12194142B2。沒有核台灣對應案。",
+        "refs": [
+          {
+            "note": "權利人 Deerland Enzymes。請求項寫 NRRL B-67989，每日 1×10^8 至 1×10^11 CFU。說明書寫 DE111 即此寄存菌株。核准日 2025-01-14。讀取日 2026-12-23。",
+            "title": "US12194142B2 Bacillus subtilis containing composition for treatment of gastrointestinal irregularity",
+            "url": "https://patents.google.com/patent/US12194142B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-23",
+          "channel": "news",
+          "publisher": "Nutraceuticals World",
+          "title": "MegaFood Launches 4-in-1 Daily Probiotics Formula for Daily Wellness",
+          "url": "https://www.nutraceuticalsworld.com/breaking-news/megafood-launches-4-in-1-daily-probiotics-formula-for-daily-wellness/",
+          "whatItContributes": "2026-12-15。成品新聞點名 DE111。每份 50 billion CFU 是成品總量。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "other",
+          "publisher": "和聚國際生醫材料",
+          "title": "ADM Deerland｜枯草芽孢桿菌 DE111",
+          "url": "https://www.hg-bio.com.tw/products/de111-3/",
+          "whatItContributes": "台灣產品頁。廠牌 ADM-Deerland，規格 1000 億與 300 億 CFU/g。沒有寫代理或獨家。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "other",
+          "publisher": "和聚國際生醫材料",
+          "title": "ADM Deerland Bacillus subtilis DE111",
+          "url": "https://www.hg-bio.com.tw/en/products/de111-en/",
+          "whatItContributes": "英文產品頁。規格 100 billion 與 30 billion CFU/g，產地美國。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "supplier_site",
+          "publisher": "ADM",
+          "title": "DE111 probiotic product sheet",
+          "url": "https://www.adm.com/globalassets/products--services/human-nutrition/products/microbiome-solutions/probiotics/adm-de111-ds-probiotic-product-sheet-eng-na-23.pdf",
+          "whatItContributes": "原廠資料。Bacillus subtilis 菌株、GRAS、小腸發芽的公司句子。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "supplier_site",
+          "publisher": "ADM",
+          "title": "DE111 probiotic functionality for foods and beverages",
+          "url": "https://www.adm.com/globalassets/products--services/human-nutrition/products/microbiome-solutions/probiotics/adm-de111-foodbev-product-sheet-eng-na-22.pdf",
+          "whatItContributes": "食品飲料資料。寫標示宣稱以貨架期末至少 10 億 CFU 為基礎。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "other",
+          "publisher": "晟桂草本",
+          "title": "Deerland（Probiotic&Enzymes）",
+          "url": "https://www.msunrich.com.tw/autopage_detail/3/70",
+          "whatItContributes": "台灣頁介紹 Deerland，並列出 DE111 枯草芽孢桿菌。沒有寫代理契約。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US12194142B2",
+          "url": "https://patents.google.com/patent/US12194142B2/en",
+          "whatItContributes": "NRRL B-67989 與 DE111 的對應，以及每日 CFU 範圍。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "paper",
+          "publisher": "PubMed",
+          "title": "DE111 baseball player trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30049931/",
+          "whatItContributes": "每日 10 億 CFU、12 週的人體試驗摘要。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-23 以 DE111、DE111®、Bacillus subtilis、枯草芽孢桿菌、枯草桿菌、Deerland、ADM，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開和聚中英文產品頁、關於我們、展昭 2027 益生菌系列頁、ADM 產品資料、崴達 N.zimes 頁與晟桂 Deerland 介紹頁。和聚產品頁列出廠牌 ADM-Deerland、規格 1000 億與 300 億 CFU/g，沒有寫代理或獨家。關於我們寫該公司代理進口原料，那是公司層級的自述，沒有點名 DE111 的契約。展昭頁把 DE111 列在和聚益生菌系列。崴達頁寫 ADM Deerland 的 N.zimes 由該公司獨家代理，那是消化酵素，不是 DE111。晟桂頁介紹 Deerland 並列出 DE111 枯草芽孢桿菌，沒有寫代理或獨家。台灣商標註冊 01966739 的權利人是 Deerland，不是台灣代理商。查核日 2026-12-23。",
+        "supplierCountry": "美國",
+        "supplierName": "ADM／Deerland Probiotics & Enzymes（產品資料寫 Deerland Enzymes, Kennesaw, GA。和聚頁寫 ADM-Deerland，產地美國）",
+        "taiwanPartyName": "和聚國際生醫材料有限公司（產品頁列出 ADM Deerland 的 DE111；關於我們自述代理原料。產品頁沒有寫這支的獨家或總代理）；晟桂草本科研股份有限公司（Deerland 介紹頁寫到 DE111，沒有寫代理契約）"
+      },
+      "tfda": {
+        "evidenceNotes": "DE111 在原料與添加物都是 0 筆。Bacillus subtilis 命中納豆菌 id 17495，部位菌體，可供食品使用；納豆激酶純化物是未確認分類，不是這張卡。列名的是菌種，不是 DE111 這個商品名。查詢日 2026-12-23。",
+        "lookupDate": "2026-12-23",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-23 連線 consumer.fda.gov.tw 的原料詳細頁在 TLS 握手失敗，沒有取得官方 HTML。id 17495 與 id 16424 依查詢助手，並以食藥署開放資料 InfoId 4 交叉看到納豆菌可供食品使用、納豆激酶純化物未確認。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17495。資料時間 2026-12-23 06:17。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "DE111",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Bacillus subtilis",
+            "matchedName": "納豆菌；納豆膠；L-鳥胺酸鹽酸鹽",
+            "note": "納豆菌同樣命中 id 17495。枯草芽孢桿菌 0 筆。枯草桿菌命中 L-鳥胺酸鹽酸鹽與雞蛋白溶菌酶水解蛋白，那是製程說明。",
+            "restrictionNote": "id 17495 納豆菌。學名 Bacillus natto, Bacillus subtilis。部位菌體。備註寫可供為食品原料或食品加工使用。其餘兩筆是納豆膠與製程用到 Bacillus subtilis 的 L-鳥胺酸鹽酸鹽，不是菌體規格。",
+            "resultCount": 3,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "納豆激酶",
+            "matchedName": "納豆激酶",
+            "note": "未確認的是激酶純化物，不是納豆菌菌體，也不是 DE111。",
+            "restrictionNote": "id 16424。外文名 Nattokinase。部位純化物。大分類未確認安全性尚不得使用之原料。備註寫未經確認其食用安全性前，不得供為食品原料使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "DE111",
+            "matchedName": "",
+            "note": "商品名在添加物 0 筆。Bacillus subtilis、納豆菌同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "DE111",
+            "matchedName": "",
+            "note": "更新歷程沒有 DE111、納豆菌或 Bacillus subtilis。查詢助手資料時間 2026-12-23 06:17，開放資料 fetched 2026-12-23 06:03。原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "exhibition",
         "notes": "從 Vitafoods Asia 2026 展前記追到 Ingredients Network、公司產品頁與 SSRN 預印本。同公司的 TigerPro 是另一種菇，這次沒有放進來。",
         "scoutDate": "2026-12-08"
@@ -52464,6 +53528,178 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2026-12-22 的歐洲經銷新聞進入原廠產品頁與歐盟授權稿，再對食力產業稿與 US11707078B2。少孢根黴菌不是這支。麥角硫因純化物是未確認分類，沒有把這張卡寫成那筆純化物。台灣關聯查過商品名與學名，沒有看到代理頁。",
+        "scoutDate": "2026-12-23"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "The Protein Brewery 產品頁：寫 Fermotein 是全食物菌絲蛋白，約 50% 完整蛋白、約 30% 膳食纖維，並含 spermidine 與 ergothioneine。首頁寫蛋白 PDCAAS 1.0、纖維為幾丁質／幾丁聚醣、spermidine 1600 mg/kg。這些是供應商句子。",
+          "NutraIngredients 2026-12-22：寫 Vita Actives 取得若干歐洲市場的獨家經銷，並轉述約 50% 蛋白、30% 纖維，以及 spermidine 約為小麥胚芽的七倍。沒有寫每日公克。",
+          "食力 2026-02-02：寫微小根毛黴菌發酵後殺菌、乾燥、研磨成粉，並把健康老化與 GLP-1 飲食需求寫成產業背景。沒有人體試驗數據表。"
+        ],
+        "dosageNote": "50% 蛋白與 30% 纖維是供應商寫的組成，不是建議劑量，也不是平台上限。平台沒有這支的列名。",
+        "suggestedDosage": "這次打開的產品頁、歐盟授權稿與 2026-12-22 新聞都沒有寫每日攝取公克。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "fermotein",
+      "images": [
+        {
+          "caption": "The Protein Brewery Fermotein 產品頁的效益圖。讀取日 2026-12-23 可下載，為 PNG。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://static.wixstatic.com/media/791564_e682807104d84cea9a289f16c501b89b~mv2.png"
+        }
+      ],
+      "literature": {
+        "note": "這次沒有打開以 Fermotein 為受試物的人體功效論文。Frontiers 2026 的過敏原篩檢與 EJNFS 安全性評估是安全資料，沒有在這次讀成功效文獻。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "Rhizomucor pusillus mycelium protein",
+        "commonZh": "微小根毛黴菌絲體蛋白",
+        "scientific": "Rhizomucor pusillus。專利請求項寫菌株 CBS 143028。食力 2026-02-02 寫微小根毛黴菌。不是少孢根黴菌 Rhizopus microsporus var. oligosporus，也不是已收錄的猴頭菇、巴西蘑菇或酵母蛋白。",
+        "trade": "Fermotein（The Protein Brewery 的商品名。頁上寫 Fermotein®。歐盟新規食品的法定名稱寫 Rhizomucor pusillus mycelium）"
+      },
+      "patent": {
+        "note": "原廠歐盟授權稿寫另有專利製程。這次打開 US11707078B2 的請求項摘要。沒有核台灣對應案，也沒有把後續 US12714130B2 全文讀完。",
+        "refs": [
+          {
+            "note": "權利人 The Protein Brewery B.V.。請求項寫 Rhizomucor pusillus 在高於 45°C、pH 低於 3.8 的非無菌浸沒培養，並寫菌株 CBS 143028。核准日 2023-07-25。讀取日 2026-12-23。",
+            "title": "US11707078B2 Single cell protein from thermophilic fungi",
+            "url": "https://patents.google.com/patent/US11707078B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-23",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "Vita Actives partners The Protein Brewery to deliver mycelium protein across Europe",
+          "url": "https://www.nutraingredients.com/Article/2026/12/22/vita-actives-partners-fermotein-to-deliver-mycelium-protein-across-europe/",
+          "whatItContributes": "2026-12-22。Vita Actives 取得若干歐洲市場獨家經銷，並寫 Rhizomucor pusillus 菌絲、約 50% 蛋白、30% 纖維。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "supplier_site",
+          "publisher": "The Protein Brewery",
+          "title": "Fermotein",
+          "url": "https://www.theproteinbrewery.com/fermotein",
+          "whatItContributes": "產品頁寫完整蛋白、益生元纖維、spermidine 與 ergothioneine，以及專利菌株發酵。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "supplier_site",
+          "publisher": "The Protein Brewery",
+          "title": "Fermotein authorized to sell in EU",
+          "url": "https://www.theproteinbrewery.com/fermotein-authorized-eu",
+          "whatItContributes": "2026-06-17。歐盟新規食品授權，法定名稱 Rhizomucor pusillus mycelium。並寫新加坡與美國已可商業銷售。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "industry_report",
+          "publisher": "食力",
+          "title": "從延壽到健康老化 真菌蛋白如何切入歐洲長壽產業？",
+          "url": "https://www.foodnext.net/science/machining/paper/6091145528",
+          "whatItContributes": "2026-02-02。中文產業稿，寫微小根毛黴菌、PDCAAS 與精胺。合作對象寫 Nepra Foods 與 CK Ingredients，沒有寫台灣公司。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US11707078B2",
+          "url": "https://patents.google.com/patent/US11707078B2/en",
+          "whatItContributes": "製程專利。菌株 CBS 143028，蛋白至少 40% 乾重。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-23 以 Fermotein、Fermotein®、Protein Brewery、The Protein Brewery、Rhizomucor pusillus、微小根毛黴、菌絲蛋白、mycelium protein，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開原廠產品頁、歐盟授權稿、NutraIngredients 2026-12-22、食力 2026-02-02、LBB Specialties 與 CK Ingredients 的北美經銷稿。沒有台灣產品頁或代理頁。Vita Actives 是歐洲經銷，LBB 與 CK Ingredients 是北美經銷，都不是台灣公司。新加坡經銷夥伴在公開稿沒有寫公司名。發布前又以「Fermotein 台灣代理」「菌絲蛋白 經銷」「Rhizomucor 供應商」複查，仍沒有台灣關聯頁。查詢範圍與日期如上，查核日 2026-12-23。",
+        "supplierCountry": "荷蘭",
+        "supplierName": "The Protein Brewery B.V.（Breda，荷蘭）",
+        "taiwanPartyName": "本次查無台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "Fermotein、Rhizomucor pusillus、菌絲蛋白在原料與添加物都是 0 筆；打根黴只命中少孢根黴菌 id 17595，學名不是 pusillus。麥角硫因純化物 id 17744 是未確認分類，這張卡是菌絲體全食物。查無不是准用，也不是禁用。查詢日 2026-12-23。",
+        "lookupDate": "2026-12-23",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": false,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-23 連線 consumer.fda.gov.tw 的原料詳細頁在 TLS 握手失敗，沒有取得官方 HTML。查無結論來自查詢助手，並以食藥署開放資料 InfoId 4 交叉看到 Rhizomucor 0 筆、少孢根黴菌與麥角硫因純化物的分類。資料時間 2026-12-23 06:17。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Fermotein",
+            "matchedName": "",
+            "note": "商品名 0 筆。Rhizomucor、Rhizomucor pusillus、菌絲蛋白、微小根毛黴同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "根黴",
+            "matchedName": "少孢根黴菌",
+            "note": "命中的是 Rhizopus，不是 Rhizomucor pusillus。",
+            "restrictionNote": "id 17595。學名 Rhizopus microsporus var. oligosporus, Rhizopus oligosporus。大分類可供食品使用之原料。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "麥角硫因",
+            "matchedName": "麥角硫因",
+            "note": "未確認的是純化物。原廠產品頁寫 Fermotein 含天然 spermidine 與 ergothioneine，沒有把這支寫成麥角硫因純化物。",
+            "restrictionNote": "id 17744。外文名 Ergothioneine。部位純化物。大分類未確認安全性尚不得使用之原料。備註寫未經確認其食用安全性前，不得供為食品原料使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "Fermotein",
+            "matchedName": "",
+            "note": "商品名在添加物 0 筆。Rhizomucor、菌絲蛋白同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "spermidine",
+            "matchedName": "",
+            "note": "亞精胺在添加物 0 筆。原料同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Fermotein",
+            "matchedName": "",
+            "note": "更新歷程沒有 Fermotein、Rhizomucor 或菌絲蛋白。查詢助手資料時間 2026-12-23 06:17，開放資料 fetched 2026-12-23 06:03。原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
       }
     },
     {
@@ -59813,6 +61049,174 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "industry_report",
+        "notes": "從 Nutrition Insight 2025-09-17 的 BioGrowing 產業訪談看到 Lc-G22，再對 2026 展前新聞、型錄、登錄試驗與公開專利申請。同篇的嗜粘蛋白阿克曼菌是未確認分類，沒有收。J26 是植物乳植桿菌，已有同菌種的其他卡。登盛 KT-11、金穎的捲曲乳酸桿菌與培力 Physioflor IP174178 都沒有寫 Lc-G22。",
+        "scoutDate": "2026-12-23"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Nutrition Insight 2025-09-17 訪談：公司科學家寫 Lc-G22 從健康女性陰道分離，用於維持陰道 pH、女性健康，並降低外陰陰道念珠菌病復發風險。這是受訪者的句子。",
+          "BioGrowing 2026 展前新聞：寫 Lc-G22 是女性健康的專利菌株，可在陰道環境定殖，並寫與克黴唑併用可減輕症狀、降低復發。沒有寫每日 CFU。",
+          "ClinicalTrials.gov NCT07727967：100 名女性，口服 Lc-G22 每粒 50 億 CFU、每日兩次、60 天，併用克黴唑。登錄寫已完成，結果尚未張貼。這次不把未公開結果寫成療效。"
+        ],
+        "dosageNote": "50 億 CFU 每日兩次是登錄試驗的用量，不是平台上限，也還不是已發表的有效劑量。平台乳酸菌這一筆沒有 CFU 上限。",
+        "suggestedDosage": "已完成但未公開結果的試驗寫每粒 50 億 CFU、每日兩次、60 天。型錄寫原料規格 1.0×10^11 CFU/g。展前記與訪談沒有另寫日常劑量。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "lc-g22",
+      "images": [
+        {
+          "caption": "Ingredients Network 上 BioGrowing Lactobacillus crispatus 產品圖。讀取日 2026-12-23 可下載，為 JPEG。",
+          "localPath": "",
+          "source": "other",
+          "url": "https://www.ingredientsnetwork.com/47/product/66/14/50/crispatus.jpg"
+        }
+      ],
+      "literature": {
+        "note": "NCT07727967 是已完成的登錄試驗，結果尚未張貼，不當成已發表文獻。PRJNA716126 是基因組資料，不是功效論文。這次沒有打開以 Lc-G22 為受試物的期刊全文。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "Lactobacillus crispatus Lc-G22",
+        "commonZh": "卷曲乳桿菌 Lc-G22",
+        "scientific": "Lactobacillus crispatus Lc-G22。NCBI BioProject PRJNA716126 寫這是 BioGrowing 的商業菌株草稿基因組。平台乳酸菌 id 17576 的學名是 Lactobacillus crispatus，沒有寫 Lc-G22。不是登盛的 KT-11，也不是金穎型錄上沒有菌株編號的捲曲乳酸桿菌。",
+        "trade": "Lc-G22（BioGrowing／均瑤潤盈的菌株商品名。型錄寫 Flora-Focus，規格 1.0×10^11 CFU/g。展前記亦寫 Lc-G22）"
+      },
+      "patent": {
+        "note": "公司展前新聞寫專利菌株。這次對到公開申請 CN118557611A。沒有核台灣對應案。",
+        "refs": [
+          {
+            "note": "公開號 CN118557611A。申請人寫 JUNYAO RUNYING BIOTECHNOLOGY (SHANGHAI)。摘要寫 Lc-G22 與抗真菌劑併用。公開日 2024-08-30。這次讀到的是公開申請摘要，沒有在專利局頁核對請求項全文。讀取日 2026-12-23。",
+            "title": "CN118557611A Lactobacillus crispatus and application thereof in prevention or treatment of vulvovaginal candidiasis",
+            "url": "https://patents.google.com/patent/CN118557611A/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-23",
+          "channel": "industry_report",
+          "publisher": "Nutrition Insight",
+          "title": "Beyond Gut: BioGrowing’s Akkermansia and Flora-Focus Probiotics to Drive Health Solutions",
+          "url": "https://www.nutritioninsight.com/news/biogrowing-flora-focus-probiotics-akkermansia.html",
+          "whatItContributes": "2025-09-17 產業訪談。寫 Lc-G22 的分離來源與女性健康方向。同篇的 AKK 菌株是未確認分類，沒有收。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "exhibition",
+          "publisher": "BioGrowing",
+          "title": "BIOGROWING to appear at Vitafoods Asia 2026",
+          "url": "https://www.biogrowing.com/index.php?c=show&id=87&s=news",
+          "whatItContributes": "公司展前新聞。Vitafoods Asia 2026 攤位寫推出 Lc-G22，並列 J26 與 BC-G44。後兩支不是這張卡。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "Vitafoods Asia 2026 show floor preview: Exhibitors A-G",
+          "url": "https://www.nutraingredients.com/Article/2026/08/25/vitafoods-asia-2026-show-floor-preview-exhibitors-a-g/",
+          "whatItContributes": "展前記寫 BioGrowing 攤位 H7-S01 將推出 Lc-G22。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "supplier_site",
+          "publisher": "BioGrowing",
+          "title": "BioGrowing Flora-Focus strain catalog",
+          "url": "https://www.ingredientsnetwork.com/47/resourcefile/13/58/86/2025e4baa7e5-e68be58c-e88bb1e6-202502.pdf",
+          "whatItContributes": "2025 年 1 月型錄。Lc-G22 對 Lactobacillus crispatus，規格 1.0×10^11 CFU/g。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "other",
+          "publisher": "ClinicalTrials.gov",
+          "title": "NCT07727967",
+          "url": "https://clinicaltrials.gov/study/NCT07727967",
+          "whatItContributes": "口服 Lc-G22 併用克黴唑的登錄試驗。已完成，結果未張貼。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "other",
+          "publisher": "登盛企業",
+          "title": "登盛 KT-11",
+          "url": "https://www.masterasia.com.tw/content.php?id=6041",
+          "whatItContributes": "台灣頁寫日本熱致死捲曲乳桿菌 KT-11。沒有寫 Lc-G22。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "other",
+          "publisher": "培力藥品",
+          "title": "代理法國私密益生菌No.1品牌 - Physioflor薈舒芙",
+          "url": "https://www.peili.com.tw/index.php/tw/news/detail/72",
+          "whatItContributes": "台灣稿寫代理法國 Physioflor 的 Lactobacillus crispatus IP174178。沒有寫 Lc-G22。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-23 以 Lc-G22、LC-G22、Lactobacillus crispatus、卷曲乳桿菌、捲曲乳桿菌、捲曲乳酸桿菌、BioGrowing、均瑤潤盈、Flora-Focus，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 BioGrowing 展前新聞、Nutrition Insight 訪談、產品型錄、登盛 KT-11 頁、金穎單株乳酸菌頁與培力 Physioflor 稿。沒有寫明代理或經銷 Lc-G22 的台灣頁。登盛 KT-11 是日本熱致死捲曲乳桿菌，頁上沒有 Lc-G22。金穎型錄有 Lactobacillus crispatus、規格 1000 億 CFU/g，沒有寫 Lc-G22 或 BioGrowing。培力稿寫代理法國 Physioflor 的 Lactobacillus crispatus IP174178，那是另一個菌株。同菌種不等於同品牌代理。發布前又以「Lc-G22 台灣代理」「卷曲乳桿菌 經銷」「BioGrowing Taiwan distributor」複查，仍沒有台灣關聯頁。查詢範圍與日期如上，查核日 2026-12-23。",
+        "supplierCountry": "中國",
+        "supplierName": "BioGrowing Co., Ltd.（均瑤潤盈生物科技（上海）有限公司。中文站寫均瑤健康控股子公司）",
+        "taiwanPartyName": "本次查無台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "Lc-G22、卷曲乳桿菌在原料與添加物都是 0 筆。Lactobacillus crispatus 命中乳酸菌 id 17576，部位菌體，可供食品使用。列名的是菌種，不是 Lc-G22 這個菌株名。查詢日 2026-12-23。",
+        "lookupDate": "2026-12-23",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-23 連線 consumer.fda.gov.tw 的原料詳細頁在 TLS 握手失敗，沒有取得官方 HTML。id 17576 依查詢助手，並以食藥署開放資料 InfoId 4 交叉看到 Lactobacillus crispatus 可供食品使用。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=17576。資料時間 2026-12-23 06:17。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Lc-G22",
+            "matchedName": "",
+            "note": "菌株名 0 筆。卷曲乳桿菌、捲曲乳桿菌同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Lactobacillus crispatus",
+            "matchedName": "乳酸菌",
+            "note": "平台沒有寫 Lc-G22。",
+            "restrictionNote": "id 17576。學名 Lactobacillus crispatus。部位菌體。備註寫可供為食品原料或食品加工使用。大分類可供食品使用之原料。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Lactobacillus crispatus",
+            "matchedName": "",
+            "note": "學名在添加物 0 筆。Lc-G22、卷曲乳桿菌同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Lactobacillus crispatus",
+            "matchedName": "",
+            "note": "更新歷程沒有 crispatus、Lc-G22 或卷曲乳桿菌。查詢助手資料時間 2026-12-23 06:17，開放資料 fetched 2026-12-23 06:03。原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "news",
         "notes": "從 NutraIngredients 2026-07-29 Kirin 新聞進入，再對 LC-Plasma 繁中製造商頁、Kirin 2025 台灣上市新聞稿與日本專利、PubMed 統合分析。台灣關聯以「LC-Plasma／IMMUSE／乳酸乳球菌 Plasma／協和發酵」搭配台灣、代理、經銷交叉搜尋，打開正豐產品頁；台灣麒麟與澳佳寶只記成品。TFDA 對 Lactococcus lactis subsp. lactis。",
         "scoutDate": "2026-11-11"
@@ -65643,6 +67047,162 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Vitafoods Asia 2026 展前記的綠茵攤位進入 MussLift 產品頁、年報與商標資料。同攤的 INSUMATE 是苦瓜胜肽，Glycostat 已是苦瓜萃取，沒有另收。BeauSaki 主打燕窩酸，唾液酸純化物是未確認分類，沒有收。淡菜與綠唇貽貝的學名沒有寫在產品頁上。",
+        "scoutDate": "2026-12-23"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "綠茵中文產品頁：寫專利萃取使活性成分較鮮貝提升 178 倍，保留小分子胜肽 MGG7，並寫滋補強身、增強體力、精神旺盛。這些是供應商句子。",
+          "綠茵英文產品頁：寫藍貽貝萃取用於肌力與粒線體方向，並寫已完成安全性檢驗。沒有寫每日毫克。",
+          "NutraIngredients 2026-08-25 展前記：寫 MussLift 是專利海洋胜肽，用於能量與活力。沒有臨床終點。"
+        ],
+        "dosageNote": "178 倍是供應商寫的濃縮倍數，不是建議劑量，也不是平台上限。",
+        "suggestedDosage": "這次打開的中英文產品頁、展前記與年報都沒有寫每日攝取毫克。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "musslift",
+      "images": [
+        {
+          "caption": "綠茵中文 MussLift 產品頁的圖。讀取日 2026-12-23 可下載，為 PNG。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.greenynbio.com/upload/catalog_list_pic/twL_catalog_25L04_wvdsZJWytB.png"
+        }
+      ],
+      "literature": {
+        "note": "年報寫第三方實驗單位證實運動營養相關效果，這次沒有打開那份試驗報告或期刊論文。產品頁的科學實證句子不升成文獻。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "blue mussel extract with MGG7 peptide",
+        "commonZh": "藍貽貝萃取（含 MGG7 胜肽）",
+        "scientific": "產品頁寫藍貽貝、blue mussel，沒有印拉丁學名。綠茵 114 年年報寫以台灣海域特有之藍貽貝進行萃取。中英文產品頁另寫棲地在北大西洋與亞洲低潮區。兩處產地句子不一致，都留下。平台淡菜是 Mytilus crassitesta，綠唇貽貝是 Perna canaliculus，產品頁沒有把這兩個學名寫在 MussLift 上。",
+        "trade": "MussLift（綠茵生技的商品名。頁上寫 MussLift™、MGG7™。台灣商標註冊 02467391，權利人綠茵生技）"
+      },
+      "patent": {
+        "note": "產品頁寫德、法、日、台專利，並列出德國專利、法國專利、日本專利、台灣專利字樣，沒有印專利號。沒有號碼就不能標成已核過的有專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-23",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "Vitafoods Asia 2026 show floor preview: Exhibitors A-G",
+          "url": "https://www.nutraingredients.com/Article/2026/08/25/vitafoods-asia-2026-show-floor-preview-exhibitors-a-g/",
+          "whatItContributes": "2026-08-25。綠茵攤位 H3-L07 展示 MussLift 海洋胜肽。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "supplier_site",
+          "publisher": "綠茵生技",
+          "title": "MussLift 專利藍貽貝萃取",
+          "url": "https://www.greenynbio.com/product/proprietary/ownbrand/MGG7/",
+          "whatItContributes": "中文產品頁。178 倍濃縮、MGG7、多國專利字樣。沒有拉丁學名，也沒有每日劑量。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "supplier_site",
+          "publisher": "Greenyn Biotechnology",
+          "title": "MussLift blue mussel extract",
+          "url": "https://www.greenynbio.com/en/product/proprietary/ownbrand/MGG7__1/",
+          "whatItContributes": "英文產品頁。寫北大西洋與亞洲低潮區，以及 mitochondria 與 muscle 方向。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "other",
+          "publisher": "綠茵生技",
+          "title": "綠茵生技 114 年度年報",
+          "url": "https://www.greenynbio.com/investors/document-download/0/97/",
+          "whatItContributes": "年報寫藍貽貝萃取以台灣海域特有之藍貽貝進行萃取，並寫自研原料。與產品頁的北大西洋句子不一致，都留下。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "exhibition",
+          "publisher": "Greenyn Biotechnology",
+          "title": "Greenyn at Vitafoods Asia 2026",
+          "url": "https://www.greenynbio.com/en/news-detail/vitafoodsasia2026/",
+          "whatItContributes": "公司展前稿。攤位 H3-L07，MussLift 與 INSUMATE、BeauSaki、鱈魚精巢萃取並列。後三支不是這張卡。"
+        }
+      ],
+      "supply": {
+        "relationship": "supplier_is_taiwan",
+        "relationshipNote": "2026-12-23 以 MussLift、MussLift™、MGG7、藍貽貝、blue mussel、綠茵、Greenyn，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開綠茵中英文產品頁、Vitafoods Asia 2026 展前記、年報下載頁與商標資料。產品頁把 MussLift 列在自有品牌原料，不是代理進口品。年報寫自研原料，並寫海外經銷協力推廣。沒有看到另一家台灣公司自稱代理 MussLift。查核日 2026-12-23。",
+        "supplierCountry": "台灣",
+        "supplierName": "綠茵生技股份有限公司（Greenyn Biotechnology。股票代號 6846）",
+        "taiwanPartyName": "綠茵生技股份有限公司（自有原料，不是國外品牌的台灣代理）"
+      },
+      "tfda": {
+        "evidenceNotes": "MussLift、MGG7、藍貽貝、Mytilus edulis 在原料與添加物都是 0 筆。淡菜 id 16599 是 Mytilus crassitesta，綠唇貽貝 id 16634 是 Perna canaliculus，產品頁沒有寫這兩個學名。查無不是准用。查詢日 2026-12-23。",
+        "lookupDate": "2026-12-23",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": false,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-23 連線 consumer.fda.gov.tw 在 TLS 握手失敗，沒有取得官方 HTML。查無藍貽貝的結論來自查詢助手，並以開放資料 InfoId 4 交叉看到淡菜與綠唇貽貝是另外兩筆。資料時間 2026-12-23 06:17。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "藍貽貝",
+            "matchedName": "",
+            "note": "MussLift、MGG7、blue mussel 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "淡菜",
+            "matchedName": "淡菜",
+            "note": "Mytilus 同樣只命中這一筆。產品頁沒有寫 crassitesta。",
+            "restrictionNote": "id 16599。外文名 Mussel。學名 Mytilus crassitesta Lischke。部位貝肉。大分類可供食品使用之原料。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "綠唇貽貝",
+            "matchedName": "綠唇貽貝；紐西蘭殼菜蛤",
+            "note": "產品頁寫藍貽貝，並把綠貽貝寫成對照，沒有把這支寫成綠唇貽貝。",
+            "restrictionNote": "id 16634。外文名 Green Lipped Mussel。學名 Perna canaliculus。部位貝肉。可供食品使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "藍貽貝",
+            "matchedName": "",
+            "note": "藍貽貝在添加物 0 筆。MussLift、Mytilus 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "藍貽貝",
+            "matchedName": "",
+            "note": "更新歷程沒有藍貽貝、MussLift 或 Mytilus。查詢助手資料時間 2026-12-23 06:17，開放資料 fetched 2026-12-23 06:03。原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
       }
     },
     {
@@ -80756,6 +82316,160 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Vitafoods Asia 2026 展前記的 Seoul Propolis 攤位進入原廠介紹、荃新代理自述頁與 MOU 稿，再對扁桃腺切除試驗。WEEP 在平台撞到未確認的垂柳，那不是這支。蜂膠與蜂膠樹脂是列名原料。",
+        "scoutDate": "2026-12-23"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "荃新產品頁：寫 WEEP 在無酒精條件下保留活性，完全水溶，可用於膠囊、果凍、液劑、噴劑，並寫日常健康維持、滋補強身、潤喉。這些是台灣供應頁的句子。",
+          "Seoul Propolis 英文介紹：寫水溶、無酒精萃取，並把蜂膠的抗菌、抗氧化與免疫支持寫成一般蜂膠的性質，不是這次讀到的新試驗數據。",
+          "Clinical and Experimental Otorhinolaryngology 2017，PMC5951064：130 名扁桃腺切除病人，WEEP 以局部凝膠塗抹，並以 10 滴混 150 mL 水漱口後吞下、每日四次。文中寫疼痛、出血與傷口癒合指標優於對照。這是術後用法，不是日常保健劑量。"
+        ],
+        "dosageNote": "平台蜂膠這一筆沒有毫克上限。荃新頁的劑型是應用說明，不是建議攝取量。",
+        "suggestedDosage": "這次打開的荃新頁、原廠介紹與展前記都沒有寫口服每日毫克。扁桃腺切除試驗的漱口吞服是術後用法，沒有把那個用法寫成日常劑量。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "weep-propolis",
+      "images": [
+        {
+          "caption": "台灣荃新水溶性無酒精蜂膠萃取頁的圖。讀取日 2026-12-23 可下載，為 WEBP。",
+          "localPath": "",
+          "source": "other",
+          "url": "https://newin.com.tw/wp-content/uploads/2026/06/scimgMZtLyJ.webp"
+        }
+      ],
+      "literature": {
+        "note": "這一筆是臨床，但是扁桃腺術後的局部凝膠與漱口吞服，不是日常口服保健劑量試驗。認知健康的三年研究在 2024 年產業稿仍寫結果待發表，這次沒有打開結果論文。",
+        "refs": [
+          {
+            "note": "Clin Exp Otorhinolaryngol 2017。WEEP 由 Seoul Propolis 提供。局部凝膠加上漱口後吞服。讀取日 2026-12-23。",
+            "title": "Effect of Topical Propolis on Wound Healing Process After Tonsillectomy: Randomized Controlled Study",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5951064/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "water-soluble alcohol-free propolis extract",
+        "commonZh": "水溶性無酒精蜂膠萃取",
+        "scientific": "不適用單一植物學名。蜂膠是蜜蜂採集的樹脂混合物。平台蜂膠這一筆學名欄空白。不是垂柳，也不是蜂王乳。",
+        "trade": "WEEP（Seoul Propolis 的技術與原料名。荃新頁寫 WEEP® 專利水溶性、無酒精蜂膠萃取。成品品牌 PROBEE 不是這張原料卡的另一個原廠名）"
+      },
+      "patent": {
+        "note": "原廠型錄寫 2006 年與韓國原子力研究院共同開發並取得 WEEP 專利。荃新頁寫 12 國製程與功效專利。這次沒有打開專利號，不標成已核過的有專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-23",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "Vitafoods Asia 2026 show floor preview: Exhibitors M-Z",
+          "url": "https://www.nutraingredients.com/Article/2026/08/25/vitafoods-asia-2026-show-floor-preview-exhibitors-m-z/",
+          "whatItContributes": "2026-08-25。Seoul Propolis 攤位 H7-N28 展示 WEEP 水溶性蜂膠技術與原料。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "supplier_site",
+          "publisher": "Seoul Propolis",
+          "title": "Company Introduce",
+          "url": "https://www.probee.kr/en/sub/sub01_01.php",
+          "whatItContributes": "原廠寫水溶、無酒精蜂膠萃取，以及兩段式製程。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "other",
+          "publisher": "台灣荃新",
+          "title": "水溶性無酒精蜂膠萃取",
+          "url": "https://newin.com.tw/post/11360/",
+          "whatItContributes": "台灣頁寫該公司代理 Seoul Propolis 的 WEEP 原料。這是該公司自述。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "other",
+          "publisher": "台灣荃新",
+          "title": "台灣荃新攜手 Seoul Propolis 簽署 MOU",
+          "url": "https://newin.com.tw/post/11596/",
+          "whatItContributes": "2026-08-14。寫亞洲生技大展期間簽署 MOU。沒有寫獨家代理。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "paper",
+          "publisher": "Clinical and Experimental Otorhinolaryngology",
+          "title": "WEEP tonsillectomy study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5951064/",
+          "whatItContributes": "扁桃腺術後以 WEEP 凝膠與漱口吞服的隨機對照試驗。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-23 以 WEEP、WEEP®、Seoul Propolis、首爾蜂膠、水溶性蜂膠、無酒精蜂膠、Propolis，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開荃新中英文產品頁、MOU 稿、probee.kr 公司介紹與 Seoul Propolis 的 LinkedIn 合作稿。荃新 2026-06-03 頁寫「台灣荃新代理」Seoul Propolis 的水溶性無酒精蜂膠萃取，這是該公司自述。2026-08-14 荃新稿寫雙方簽署 MOU，合作範圍寫原料推廣、產品應用與技術交流。原廠 LinkedIn 寫 partnership 與 MOU，沒有寫 exclusive agent。兩邊句子不一致，都留下，關係不升成原廠證實的獨家代理。查核日 2026-12-23。",
+        "supplierCountry": "韓國",
+        "supplierName": "Seoul Propolis Co., Ltd.（大田，韓國。英文介紹寫 2003 年自韓國原子力研究院分出）",
+        "taiwanPartyName": "台灣荃新股份有限公司（該公司自述代理；原廠 LinkedIn 寫與 New-In 簽署 MOU，沒有寫獨家代理）"
+      },
+      "tfda": {
+        "evidenceNotes": "WEEP 在原料命中 1 筆，是未確認的垂柳 id 16319，外文名 Weeping willow，不是蜂膠。蜂膠與 Propolis 在原料各 2 筆：蜂膠 id 16569、蜂膠樹脂 id 16570，都是可供食品使用。列名的是蜂膠，不是 WEEP 這個技術名。查詢日 2026-12-23。",
+        "lookupDate": "2026-12-23",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-23 連線 consumer.fda.gov.tw 的原料詳細頁在 TLS 握手失敗，沒有取得官方 HTML。id 16569、16570 與未確認的垂柳 id 16319 依查詢助手，並以食藥署開放資料 InfoId 4 交叉看到蜂膠可供食品使用。詳細頁網址 https://consumer.fda.gov.tw/Food/MaterialDetail.aspx?nodeID=160&id=16569。資料時間 2026-12-23 06:17。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "WEEP",
+            "matchedName": "垂柳",
+            "note": "WEEP 四個字母出現在 Weeping 裡。不是蜂膠。",
+            "restrictionNote": "id 16319。外文名 Weeping willow。學名 Salix babylonica。大分類未確認安全性尚不得使用之原料。備註寫未經確認其食用安全性前，不得供為食品原料使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "蜂膠",
+            "matchedName": "蜂膠；蜂膠樹脂",
+            "note": "Propolis 同樣命中這兩筆。水溶性蜂膠 0 筆。",
+            "restrictionNote": "id 16569 蜂膠，外文名 Propolis，學名空白，備註空白。id 16570 蜂膠樹脂，外文名 Propolis resin。兩筆大分類都是可供食品使用之原料。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "蜂膠",
+            "matchedName": "",
+            "note": "蜂膠在添加物 0 筆。Propolis、WEEP 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "蜂膠",
+            "matchedName": "",
+            "note": "更新歷程沒有蜂膠、Propolis 或 WEEP。查詢助手資料時間 2026-12-23 06:17，開放資料 fetched 2026-12-23 06:03。原料 1709 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
       }
     },
     {

@@ -1,0 +1,172 @@
+{
+  "id": "fermotein",
+  "example": false,
+  "names": {
+    "commonZh": "微小根毛黴菌絲體蛋白",
+    "commonEn": "Rhizomucor pusillus mycelium protein",
+    "trade": "Fermotein（The Protein Brewery 的商品名。頁上寫 Fermotein®。歐盟新規食品的法定名稱寫 Rhizomucor pusillus mycelium）",
+    "scientific": "Rhizomucor pusillus。專利請求項寫菌株 CBS 143028。食力 2026-02-02 寫微小根毛黴菌。不是少孢根黴菌 Rhizopus microsporus var. oligosporus，也不是已收錄的猴頭菇、巴西蘑菇或酵母蛋白。"
+  },
+  "supply": {
+    "supplierName": "The Protein Brewery B.V.（Breda，荷蘭）",
+    "supplierCountry": "荷蘭",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無台灣關聯廠商",
+    "relationshipNote": "2026-12-23 以 Fermotein、Fermotein®、Protein Brewery、The Protein Brewery、Rhizomucor pusillus、微小根毛黴、菌絲蛋白、mycelium protein，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開原廠產品頁、歐盟授權稿、NutraIngredients 2026-12-22、食力 2026-02-02、LBB Specialties 與 CK Ingredients 的北美經銷稿。沒有台灣產品頁或代理頁。Vita Actives 是歐洲經銷，LBB 與 CK Ingredients 是北美經銷，都不是台灣公司。新加坡經銷夥伴在公開稿沒有寫公司名。發布前又以「Fermotein 台灣代理」「菌絲蛋白 經銷」「Rhizomucor 供應商」複查，仍沒有台灣關聯頁。查詢範圍與日期如上，查核日 2026-12-23。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "Fermotein、Rhizomucor pusillus、菌絲蛋白在原料與添加物都是 0 筆；打根黴只命中少孢根黴菌 id 17595，學名不是 pusillus。麥角硫因純化物 id 17744 是未確認分類，這張卡是菌絲體全食物。查無不是准用，也不是禁用。查詢日 2026-12-23。",
+    "lookupDate": "2026-12-23",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Fermotein",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。Rhizomucor、Rhizomucor pusillus、菌絲蛋白、微小根毛黴同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "根黴",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "少孢根黴菌",
+        "restrictionNote": "id 17595。學名 Rhizopus microsporus var. oligosporus, Rhizopus oligosporus。大分類可供食品使用之原料。",
+        "unconfirmedSafety": false,
+        "note": "命中的是 Rhizopus，不是 Rhizomucor pusillus。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "麥角硫因",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "麥角硫因",
+        "restrictionNote": "id 17744。外文名 Ergothioneine。部位純化物。大分類未確認安全性尚不得使用之原料。備註寫未經確認其食用安全性前，不得供為食品原料使用。",
+        "unconfirmedSafety": true,
+        "note": "未確認的是純化物。原廠產品頁寫 Fermotein 含天然 spermidine 與 ergothioneine，沒有把這支寫成麥角硫因純化物。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Fermotein",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名在添加物 0 筆。Rhizomucor、菌絲蛋白同樣 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "spermidine",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "亞精胺在添加物 0 筆。原料同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Fermotein",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 Fermotein、Rhizomucor 或菌絲蛋白。查詢助手資料時間 2026-12-23 06:17，開放資料 fetched 2026-12-23 06:03。原料 1709 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": false,
+      "notes": "2026-12-23 連線 consumer.fda.gov.tw 的原料詳細頁在 TLS 握手失敗，沒有取得官方 HTML。查無結論來自查詢助手，並以食藥署開放資料 InfoId 4 交叉看到 Rhizomucor 0 筆、少孢根黴菌與麥角硫因純化物的分類。資料時間 2026-12-23 06:17。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "The Protein Brewery 產品頁：寫 Fermotein 是全食物菌絲蛋白，約 50% 完整蛋白、約 30% 膳食纖維，並含 spermidine 與 ergothioneine。首頁寫蛋白 PDCAAS 1.0、纖維為幾丁質／幾丁聚醣、spermidine 1600 mg/kg。這些是供應商句子。",
+      "NutraIngredients 2026-12-22：寫 Vita Actives 取得若干歐洲市場的獨家經銷，並轉述約 50% 蛋白、30% 纖維，以及 spermidine 約為小麥胚芽的七倍。沒有寫每日公克。",
+      "食力 2026-02-02：寫微小根毛黴菌發酵後殺菌、乾燥、研磨成粉，並把健康老化與 GLP-1 飲食需求寫成產業背景。沒有人體試驗數據表。"
+    ],
+    "suggestedDosage": "這次打開的產品頁、歐盟授權稿與 2026-12-22 新聞都沒有寫每日攝取公克。",
+    "dosageNote": "50% 蛋白與 30% 纖維是供應商寫的組成，不是建議劑量，也不是平台上限。平台沒有這支的列名。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US11707078B2 Single cell protein from thermophilic fungi",
+        "url": "https://patents.google.com/patent/US11707078B2/en",
+        "note": "權利人 The Protein Brewery B.V.。請求項寫 Rhizomucor pusillus 在高於 45°C、pH 低於 3.8 的非無菌浸沒培養，並寫菌株 CBS 143028。核准日 2023-07-25。讀取日 2026-12-23。"
+      }
+    ],
+    "note": "原廠歐盟授權稿寫另有專利製程。這次打開 US11707078B2 的請求項摘要。沒有核台灣對應案，也沒有把後續 US12714130B2 全文讀完。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "這次沒有打開以 Fermotein 為受試物的人體功效論文。Frontiers 2026 的過敏原篩檢與 EJNFS 安全性評估是安全資料，沒有在這次讀成功效文獻。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://static.wixstatic.com/media/791564_e682807104d84cea9a289f16c501b89b~mv2.png",
+      "localPath": "",
+      "caption": "The Protein Brewery Fermotein 產品頁的效益圖。讀取日 2026-12-23 可下載，為 PNG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vita Actives partners The Protein Brewery to deliver mycelium protein across Europe",
+      "url": "https://www.nutraingredients.com/Article/2026/12/22/vita-actives-partners-fermotein-to-deliver-mycelium-protein-across-europe/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-23",
+      "whatItContributes": "2026-12-22。Vita Actives 取得若干歐洲市場獨家經銷，並寫 Rhizomucor pusillus 菌絲、約 50% 蛋白、30% 纖維。"
+    },
+    {
+      "title": "Fermotein",
+      "url": "https://www.theproteinbrewery.com/fermotein",
+      "publisher": "The Protein Brewery",
+      "channel": "supplier_site",
+      "accessed": "2026-12-23",
+      "whatItContributes": "產品頁寫完整蛋白、益生元纖維、spermidine 與 ergothioneine，以及專利菌株發酵。"
+    },
+    {
+      "title": "Fermotein authorized to sell in EU",
+      "url": "https://www.theproteinbrewery.com/fermotein-authorized-eu",
+      "publisher": "The Protein Brewery",
+      "channel": "supplier_site",
+      "accessed": "2026-12-23",
+      "whatItContributes": "2026-06-17。歐盟新規食品授權，法定名稱 Rhizomucor pusillus mycelium。並寫新加坡與美國已可商業銷售。"
+    },
+    {
+      "title": "從延壽到健康老化 真菌蛋白如何切入歐洲長壽產業？",
+      "url": "https://www.foodnext.net/science/machining/paper/6091145528",
+      "publisher": "食力",
+      "channel": "industry_report",
+      "accessed": "2026-12-23",
+      "whatItContributes": "2026-02-02。中文產業稿，寫微小根毛黴菌、PDCAAS 與精胺。合作對象寫 Nepra Foods 與 CK Ingredients，沒有寫台灣公司。"
+    },
+    {
+      "title": "US11707078B2",
+      "url": "https://patents.google.com/patent/US11707078B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-23",
+      "whatItContributes": "製程專利。菌株 CBS 143028，蛋白至少 40% 乾重。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-23",
+    "notes": "從 NutraIngredients 2026-12-22 的歐洲經銷新聞進入原廠產品頁與歐盟授權稿，再對食力產業稿與 US11707078B2。少孢根黴菌不是這支。麥角硫因純化物是未確認分類，沒有把這張卡寫成那筆純化物。台灣關聯查過商品名與學名，沒有看到代理頁。"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "id": "metap",
+  "example": false,
+  "names": {
+    "commonZh": "豬血紅蛋白酵素水解胜肽（球蛋白胜肽）",
+    "commonEn": "porcine globin peptide (globin digest)",
+    "trade": "METAP（エムジーファーマ／MG Pharma 的商品名。頁上寫メタップ®。Rohto 成品頁寫 METAP GEAR。バルバル寫一般名グロビンペプチド）",
+    "scientific": "不適用植物學名。バルバル寫使用部位ブタ赤血球，基原是健康豬的紅血球血紅蛋白。原廠產品頁寫赤血球ヘモグロビン主由歐洲進口、使用健康確認過的豬源紅血球。不是平台血紅蛋白這一筆的完整蛋白，也不是血紅素鐵。"
+  },
+  "supply": {
+    "supplierName": "エムジーファーマ株式会社（MG Pharma。バルバル寫大阪府茨木市彩都あさぎ7丁目7番25号。最終加工國寫兵庫縣。主成分原產國寫荷蘭）",
+    "supplierCountry": "日本",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無台灣關聯廠商",
+    "relationshipNote": "2026-12-24 以 METAP、メタップ、METAP GEAR、グロビンペプチド、globin peptide、血紅蛋白胜肽、球蛋白胜肽、MG Pharma、エムジーファーマ，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開原廠產品頁、バルバル原料頁、Rohto METAP GEAR 成品頁、NutraIngredients 2026-12-22、綠茵代理原料頁與日本血紅素鐵2%頁、統園產品頁、登盛維生素礦物質頁。綠茵日本血紅素鐵2%頁沒有寫 METAP 或球蛋白胜肽。統園產品頁有 VitaCholine、OptiMSM，沒有寫 METAP。登盛礦物質頁有葡萄糖酸鋅與鋅酵母，沒有寫 METAP。發布前又以「METAP 台灣代理」「グロビンペプチド 經銷」「globin peptide Taiwan distributor」與 site:.tw 複查，仍沒有台灣關聯頁。查詢範圍與日期如上，查核日 2026-12-24。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "METAP、グロビンペプチド、球蛋白胜肽在原料與添加物都是 0 筆。血紅蛋白命中可供食品使用的「血紅蛋白；血紅素」，部位由家禽、畜類之血漿所製取。這張卡是豬紅血球血紅蛋白的酵素水解胜肽，不是那筆完整蛋白，也不是血紅素鐵。查詢日 2026-12-24。",
+    "lookupDate": "2026-12-24",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "METAP",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。グロビンペプチド、球蛋白胜肽、血紅蛋白胜肽同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "血紅蛋白",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "血紅蛋白；血紅素",
+        "restrictionNote": "外文名 Hemoglobin, Haemoglobin。部位由家禽、畜類之血漿所製取。大分類可供食品使用之原料。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "列名的是完整血紅蛋白，不是這張卡的酵素水解胜肽。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "血紅素鐵",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "血紅素鐵",
+        "restrictionNote": "外文名 Heme iron。部位由家禽、畜類之血液經加工製得。備註寫每日食用限量以產品中鐵之總含量計為 22.5 毫克。",
+        "unconfirmedSafety": false,
+        "note": "這是血紅素鐵，不是 METAP。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "METAP",
+        "category": "",
+        "resultCount": 5,
+        "matchedName": "偏磷酸鉀；偏磷酸鈉；三偏磷酸鈉",
+        "restrictionNote": "命中的是英文品名含 metaphosphate 的磷酸鹽添加物，不是 METAP。",
+        "unconfirmedSafety": false,
+        "note": "METAP 四個字母出現在 Metaphosphate 裡。グロビンペプチド、血紅蛋白在添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "METAP",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 METAP、球蛋白胜肽或血紅蛋白。查詢助手資料時間 2026-12-24 06:08。原料 1707 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-24 連線 consumer.fda.gov.tw 在 TLS 握手失敗，沒有取得官方 HTML。血紅蛋白與血紅素鐵依查詢助手，並以食藥署開放資料 InfoId 4 交叉看到這兩筆可供食品使用。METAP 與球蛋白胜肽在開放資料 0 筆。資料時間 2026-12-24 06:08。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "MG Pharma 產品頁：寫 VVYP 四胜肽對餐後中性脂肪上升有抑制作用，並寫血糖上升抑制與血壓上升抑制。頁上人體試驗寫空腹中性脂肪 110–150 mg/dL 的 6 人，高脂飲食併 1 g 球蛋白胜肽，曲線下面積較安慰劑約低 60%。這些是供應商頁的句子。",
+      "NutraIngredients 2026-12-22：寫 METAP 是酵素分解球蛋白蛋白所得的胜肽混合物，並轉述 VVYP 對中性脂肪上升的抑制活性。成品新聞寫的是 Rohto 的 METAP GEAR，不是原料每日劑量本身。",
+      "Journal of Nutrition 1998，PMID 9430602：健康男性高脂飲食併 1 g 或 4 g 球蛋白消化物。文中寫乳糜微粒三酸甘油酯上升受抑制。該試驗的原料寫牛紅血球酵素水解、Hankyu Kyoei Bussan，不是這次核過的豬源 METAP 規格。"
+    ],
+    "suggestedDosage": "バルバル寫一日攝取目安量 0.5～1 g，規格 VVYP 6 mg 以上／g。Rohto METAP GEAR ONMODE 寫每包 METAP 1,000 mg。MG Pharma 頁的人體試驗用 1 g。",
+    "dosageNote": "0.5～1 g 是原料資料庫與成品標示的用量，不是平台上限。平台血紅蛋白這一筆沒有毫克上限。1998 年論文的 1 g 與 4 g 是牛源球蛋白消化物，沒有把它寫成 METAP 的核准劑量。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US8394769B2 Anti-hypertensive agent",
+        "url": "https://patents.google.com/patent/US8394769B2/en",
+        "note": "權利人 MG Pharma Inc.。說明書寫球蛋白蛋白水解物含 VVYP。核准日 2013-03-12。Google Patents 寫 Expired - Fee Related，到期日 2029-07-11。讀取日 2026-12-24。"
+      },
+      {
+        "title": "EP1824501B1 Protein hydrolysate with antidiabetic effect",
+        "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP1824501NWB1/document.html",
+        "note": "權利人 MG PHARMA INC.。請求項寫 VVYP 或含該胜肽的球蛋白水解物用於高血糖相關食品組成。讀取日 2026-12-24。"
+      }
+    ],
+    "note": "バルバル寫專利取得済 7 件。這次打開 US8394769B2 與 EP1824501B1。US8394769B2 頁面寫已因未繳年費失效。沒有核台灣對應案。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Suppressive Effect of Globin Digest on Postprandial Hyperlipidemia in Male Volunteers",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9430602/",
+        "note": "J Nutr 1998。PMID 9430602。牛紅血球球蛋白消化物，1 g 與 4 g。讀取日 2026-12-24。"
+      }
+    ],
+    "note": "1998 年論文的原料寫牛源，不是這次核過的豬源 METAP。MG Pharma 頁另有 6 人、1 g 的人體試驗描述，沒有另開期刊全文。產品頁的細胞與小鼠句子不另列成文獻出處。"
+  },
+  "evidenceLevels": [
+    "cell",
+    "animal",
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.mgpharma.co.jp/wp-content/uploads/2020/12/img_globin_peptide_01.jpg",
+      "localPath": "",
+      "caption": "MG Pharma メタップ產品頁的球蛋白胜肽圖。讀取日 2026-12-24 可下載，為 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rohto Group debuts sports nutrition range featuring globin peptide",
+      "url": "https://www.nutraingredients.com/Article/2026/12/22/rohto-group-debuts-sports-nutrition-range/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-24",
+      "whatItContributes": "2026-12-22。Rohto 推出含 METAP 球蛋白胜肽的 METAP GEAR。並轉述 VVYP 與 2008 年 1 g 人體試驗。"
+    },
+    {
+      "title": "メタップ®",
+      "url": "https://www.mgpharma.co.jp/products/%e3%83%a1%e3%82%bf%e3%83%83%e3%83%97/",
+      "publisher": "MG Pharma",
+      "channel": "supplier_site",
+      "accessed": "2026-12-24",
+      "whatItContributes": "原廠產品頁。酵素水解球蛋白、VVYP、豬源紅血球血紅蛋白、10 kg 包裝。"
+    },
+    {
+      "title": "メタップ® バルバル原料頁",
+      "url": "https://bal-bal.com/material/detail/1124822",
+      "publisher": "BALBAL",
+      "channel": "other",
+      "accessed": "2026-12-24",
+      "whatItContributes": "規格 VVYP 6 mg 以上／g，一日目安 0.5～1 g，使用部位ブタ赤血球，專利 7 件。海外使用実績寫未調査。"
+    },
+    {
+      "title": "METAP GEAR ONMODE",
+      "url": "https://jp.rohto.com/metapgear/onmode/",
+      "publisher": "Rohto Pharmaceutical",
+      "channel": "other",
+      "accessed": "2026-12-24",
+      "whatItContributes": "成品頁。每包 METAP 1,000 mg，另含肌酸。1 日 1～2 包是成品用法。"
+    },
+    {
+      "title": "Globin digest postprandial hyperlipidemia trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9430602/",
+      "publisher": "PubMed",
+      "channel": "paper",
+      "accessed": "2026-12-24",
+      "whatItContributes": "1998 年人體試驗。牛源球蛋白消化物 1 g 與 4 g。"
+    },
+    {
+      "title": "US8394769B2",
+      "url": "https://patents.google.com/patent/US8394769B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-24",
+      "whatItContributes": "MG Pharma 的 VVYP 與球蛋白水解物專利。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-24",
+    "notes": "從 NutraIngredients 2026-12-22 的 Rohto METAP GEAR 新聞看到球蛋白胜肽，再對 MG Pharma 產品頁、バルバル規格、Rohto 成品頁、US8394769B2 與 1998 年人體試驗。平台血紅蛋白與血紅素鐵是另外兩筆。1998 年論文的原料是牛源，沒有把它寫成豬源 METAP 的同一規格。"
+  }
+}

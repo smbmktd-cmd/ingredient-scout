@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-24",
+  "example": false,
+  "title": "2026-12-24 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：METAP 為新聞；SalmoFer、ATA Mg 為展覽；Celadrin、Zinmax 為產業報導。未收未確認項目：玉米葉、吡咯喹啉醌二鈉鹽、神經醯胺純化物、東革阿里、芒果葉、假馬齒莧、NMN、納豆激酶。血紅蛋白與血紅素鐵不是 METAP。家禽畜類血紅素鐵不是 SalmoFer。吡啶甲酸鉻不是 Zinmax。",
+  "picks": [
+    "metap",
+    "salmofer",
+    "ata-mg",
+    "celadrin",
+    "zinmax"
+  ]
+}

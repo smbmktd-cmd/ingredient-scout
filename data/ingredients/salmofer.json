@@ -1,0 +1,186 @@
+{
+  "id": "salmofer",
+  "example": false,
+  "names": {
+    "commonZh": "鮭魚血紅素鐵（鮭魚血蛋白）",
+    "commonEn": "salmon heme iron (salmon blood protein)",
+    "trade": "SalmoFer（Lerøy Seafood Group／100%Fish 的商品名。頁上寫 SalmoFer®。宸品中文頁寫 SalmoFer® 鮭魚血蛋白）",
+    "scientific": "宸品中英文頁寫大西洋鮭魚 Salmo salar。NutraIngredients 2025-06-03 一處寫 wild-caught salmon，Lerøy 與宸品頁寫挪威鮭魚，沒有在這次打開的頁再寫野生。平台鮭魚這一筆學名含 Salmo salar L. 與 Oncorhynchus keta，部位傳統供食部位（含精巢、鼻軟骨），沒有寫血液。不是綠茵頁的日本血紅素鐵 2%，也不是已收錄的 Lipofer 焦磷酸鐵。"
+  },
+  "supply": {
+    "supplierName": "Lerøy Seafood Group（100%Fish。NutraIngredients 寫挪威。SalmoFer 官網寫 A product from Lerøy Seafood Group）",
+    "supplierCountry": "挪威",
+    "relationship": "unknown",
+    "taiwanPartyName": "宸品股份有限公司（中英文產品頁列出 SalmoFer 並寫提供大量原料；SalmoFer LinkedIn 寫 partner Champion launching SalmoFer in Taiwan。產品頁沒有寫獨家或總代理）",
+    "relationshipNote": "2026-12-24 以 SalmoFer、SalmoFer®、鮭魚血蛋白、鮭魚血紅素鐵、salmon heme iron、Lerøy、100%Fish，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 SalmoFer 官網、Lerøy 2024-04-22 稿、Vitafoods Asia 2026 展前記、宸品中英文產品頁、宸品 2026 BIO Asia 展後稿、SalmoFer LinkedIn、綠茵日本血紅素鐵2%頁。宸品中文頁寫提供大量高品質的鮭魚血蛋白，沒有寫代理或獨家。展後稿寫公司除代理國際食品及相關原料外，並列出 SalmoFer，沒有把 SalmoFer 寫成獨家代理。LinkedIn 寫 partner Champion launching SalmoFer in Taiwan，沒有寫 exclusive agent。三處句子不完全相同，都留下，關係不升成原廠證實的獨家代理。綠茵日本血紅素鐵2%頁沒有寫 SalmoFer。查核日 2026-12-24。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "SalmoFer、鮭魚血蛋白、鮭魚血紅素鐵在原料與添加物都是 0 筆。血紅素鐵命中可供食品使用的一筆，部位由家禽、畜類之血液經加工製得，每日鐵 22.5 毫克。鮭魚命中傳統供食部位，沒有寫血液。查無不是准用。查詢日 2026-12-24。",
+    "lookupDate": "2026-12-24",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "SalmoFer",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。鮭魚血蛋白、鮭魚血紅素鐵同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "血紅素鐵",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "血紅素鐵",
+        "restrictionNote": "外文名 Heme iron。部位由家禽、畜類之血液經加工製得。備註寫本規定所定血紅素鐵原料係由家禽、畜類之血液經加工製得；每日食用限量以產品中鐵之總含量計為 22.5 毫克。",
+        "unconfirmedSafety": false,
+        "note": "列名來源是家禽、畜類血液，不是鮭魚血液。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "鮭魚",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "鮭魚",
+        "restrictionNote": "外文名 Salmon。學名 Salmo salar L., Oncorhynchus keta。部位傳統供食部位（含精巢、鼻軟骨）。大分類可供食品使用之原料。",
+        "unconfirmedSafety": false,
+        "note": "部位沒有寫血液。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "血紅素鐵",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "血紅素鐵在添加物 0 筆。SalmoFer、鮭魚血同樣 0 筆。鐵鹽添加物是另外的營養添加劑，不是這張卡。"
+      },
+      {
+        "tab": "history",
+        "keyword": "SalmoFer",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 SalmoFer、鮭魚血或血紅素鐵。查詢助手資料時間 2026-12-24 06:08。原料 1707 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": false,
+      "notes": "2026-12-24 連線 consumer.fda.gov.tw 在 TLS 握手失敗，沒有取得官方 HTML。查無 SalmoFer 的結論來自查詢助手，並以開放資料 InfoId 4 交叉看到血紅素鐵來源限家禽、畜類血液，鮭魚部位是傳統供食部位。資料時間 2026-12-24 06:08。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "SalmoFer 官網：寫血紅素鐵形式、吸收路徑與非血紅素鐵不同，並寫初步臨床沒有腸胃副作用。這些是供應商句子。",
+      "宸品中文頁：寫天然血紅素鐵，並把生物利用率寫成 25–30%，對照非血紅素鐵 3–15%。這是台灣產品頁的比較句，不是這次讀到的論文摘要原文。",
+      "NutraIngredients 2025-06-03：轉述初步資料，停經前女性單次 9 mg、其後每日 6 mg、八週，血清鐵與鐵蛋白上升，沒有腸胃副作用。文中寫試驗仍在進行。"
+    ],
+    "suggestedDosage": "ClinicalTrials.gov NCT07199244 寫第 1 日 9 mg SalmoFer，其後每日 6 mg、56 日。NutraIngredients 2025-06-03 寫單次 9 mg、其後每日 6 mg、八週。官網與宸品頁沒有另寫每日毫克。",
+    "dosageNote": "9 mg 與 6 mg 是登錄試驗與新聞轉述的用量，不是平台上限。平台血紅素鐵的每日鐵 22.5 毫克只適用家禽、畜類血液來源，不能直接套到這張鮭魚血卡。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "NutraIngredients 2025-06-03 引公司的話，說分離血液的技術沒有專利。挪威專利局頁看得到 SalmoFer 文字商標，權利人 Lerøy Seafood Group ASA。商標不是專利。這次沒有把專利檢索做完，不標成無專利。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "NCT07199244 是登錄試驗，結果尚未張貼。NutraIngredients 與產品型錄寫的是初步數據，不當成已發表文獻。這次沒有打開以 SalmoFer 為受試物的期刊全文。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/67d3537a8e5fed6dc76d376a/760661fc-b554-4855-9c36-bfd767318bb2/SalmoFer_Spiral-Powder_low.png",
+      "localPath": "",
+      "caption": "SalmoFer 官網的粉末圖。讀取日 2026-12-24 可下載，為 PNG。",
+      "source": "official_site"
+    },
+    {
+      "url": "https://www.champion-bio.com/upload/catalog_list_pic/twL_catalog_25J17_du8xprqnmq.jpg",
+      "localPath": "",
+      "caption": "宸品 SalmoFer 產品頁的圖。讀取日 2026-12-24 可下載，為 JPEG。",
+      "source": "other"
+    }
+  ],
+    "sources": [
+    {
+      "title": "2026 BIO Asia–Taiwan 亞洲生技大展暨新品發表研討會圓滿落幕",
+      "url": "https://www.champion-bio.com/tw/news-detail/bio-asia-taiwan_2026/",
+      "publisher": "宸品股份有限公司",
+      "channel": "exhibition",
+      "accessed": "2026-12-24",
+      "whatItContributes": "2026-07-21 展後稿列出 SalmoFer，並寫公司除代理國際食品及相關原料外亦提供原料供應。沒有把 SalmoFer 寫成獨家代理。"
+    },
+    {
+      "title": "Vitafoods Asia 2026 show floor preview: Exhibitors H-P",
+      "url": "https://www.nutraingredients.com/Article/2026/08/25/vitafoods-asia-2026-show-floor-preview-exhibitors-h-p/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-12-24",
+      "whatItContributes": "2026-08-25。Leroy Seafood 攤位 H5-D50 展示 SalmoFer 海洋血紅素鐵。"
+    },
+    {
+      "title": "SalmoFer",
+      "url": "https://www.salmofer.com/",
+      "publisher": "SalmoFer",
+      "channel": "supplier_site",
+      "accessed": "2026-12-24",
+      "whatItContributes": "原廠頁。挪威鮭魚來源、血紅素鐵、粉末原料、美國自評 GRAS、歐盟非新穎食品的公司句子。"
+    },
+    {
+      "title": "SalmoFer® 鮭魚血蛋白",
+      "url": "https://www.champion-bio.com/tw/product-detail/SalmoFer_tw/",
+      "publisher": "宸品股份有限公司",
+      "channel": "other",
+      "accessed": "2026-12-24",
+      "whatItContributes": "台灣產品頁。寫 Salmo salar、Lerøy 100% Fish，並寫提供大量原料。沒有寫代理或獨家。"
+    },
+    {
+      "title": "SalmoFer",
+      "url": "https://www.champion-bio.com/product-detail/SalmoFer_en/",
+      "publisher": "Champion Co., Ltd.",
+      "channel": "other",
+      "accessed": "2026-12-24",
+      "whatItContributes": "英文產品頁。寫 provide SalmoFer in bulk。沒有寫 exclusive agent。"
+    },
+    {
+      "title": "Reinventing iron supplementation from salmon",
+      "url": "https://www.nutraingredients.com/Article/2025/06/03/reinventing-iron-supplementation-from-salmon/",
+      "publisher": "NutraIngredients",
+      "channel": "industry_report",
+      "accessed": "2026-12-24",
+      "whatItContributes": "2025-06-03。寫鮭魚血來源、初步人體數據，並引公司的話稱製程沒有專利。文中有一處寫 wild-caught。"
+    },
+    {
+      "title": "NCT07199244",
+      "url": "https://clinicaltrials.gov/study/NCT07199244",
+      "publisher": "ClinicalTrials.gov",
+      "channel": "other",
+      "accessed": "2026-12-24",
+      "whatItContributes": "第 1 日 9 mg、其後每日 6 mg、56 日。狀態 Active not recruiting，結果未張貼。"
+    },
+    {
+      "title": "Making use of salmon blood",
+      "url": "https://www.leroyseafood.com/en/about-us/news/making-use-of-salmon-blood/",
+      "publisher": "Lerøy Seafood Group",
+      "channel": "supplier_site",
+      "accessed": "2026-12-24",
+      "whatItContributes": "2024-04-22。寫利用鮭魚血中的血紅蛋白做成 SalmoFer。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-24",
+    "notes": "從 Vitafoods Asia 2026 展前記的 Leroy 攤位進入 SalmoFer 官網、宸品產品頁、LinkedIn 合作稿與登錄試驗。平台血紅素鐵來源限家禽、畜類血液，鮭魚列名部位不含血液。綠茵的日本血紅素鐵 2% 與和益的血紅素鐵萃取物都沒有寫 SalmoFer。"
+  }
+}

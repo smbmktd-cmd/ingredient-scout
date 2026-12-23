@@ -1,0 +1,191 @@
+{
+  "id": "celadrin",
+  "example": false,
+  "names": {
+    "commonZh": "鯨蠟化脂肪酸複合物",
+    "commonEn": "cetylated fatty acid complex",
+    "trade": "Celadrin（Everwell Health／Nutrition21 的商品名。頁上寫 Celadrin®。船井成品頁寫船井®celadrin適立勁關健乳霜，那是成品名）",
+    "scientific": "不適用植物學名。2002 年試驗寫 Celadrin 是橄欖油與鯨蠟化脂肪酸的混合物，脂肪酸含 cetyl myristoleate、cetyl myristate、cetyl palmitoleate、cetyl laurate、cetyl palmitate、cetyl oleate。現行 Everwell 頁寫植物來源。Ashland 舊資料寫牛脂或棕櫚來源。兩處來源句子不一致，都留下。不是已收錄的橄欖果渣萃取 Hytolive。"
+  },
+  "supply": {
+    "supplierName": "Everwell Health（Nutrition21。Saddle Brook, NJ。Nutrition Insight 2026-12-01 寫 Balchem 簽約收購 Everwell，交易預計 2026 年底完成）",
+    "supplierCountry": "美國",
+    "relationship": "unknown",
+    "taiwanPartyName": "船井生醫股份有限公司（成品乳霜頁寫使用美國專利 Celadrin；台灣商標 Celadrin Flexible action 權利人為船井生醫。沒有寫原料代理或經銷）",
+    "relationshipNote": "2026-12-24 以 Celadrin、Celadrin®、鯨蠟化脂肪酸、cetylated fatty acids、適立勁、Everwell、Nutrition21，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Everwell 產品頁、Nutrition Insight 2026-12-01、船井成品頁、船井商標資料、綠茵代理頁、統園產品頁、登盛關節與礦物質頁。船井成品頁寫使用美國專利 Celadrin，那是外用乳霜成品。商標註冊 02049491「Celadrin Flexible action」權利人寫船井生醫股份有限公司，專用期限至 2030-03-31；商標代理人不是原料經銷商。統園產品頁有 OptiMSM、VitaCholine、Hytolive，沒有寫 Celadrin。登盛關節頁有 OptiMSM，沒有寫 Celadrin。綠茵代理頁沒有寫 Celadrin。成品使用與原料代理分開記。查核日 2026-12-24。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "Celadrin、鯨蠟化脂肪酸、cetylated fatty acid 在原料與添加物都是 0 筆。添加物脂肪酸酯是乳化或加工用的其他酯類，不是這張卡。查無不是准用。查詢日 2026-12-24。",
+    "lookupDate": "2026-12-24",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Celadrin",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。鯨蠟化脂肪酸、cetylated 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "脂肪酸",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "原料分頁以脂肪酸沒有打到這支複合物。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Celadrin",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名在添加物 0 筆。鯨蠟同樣 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "脂肪酸酯",
+        "category": "",
+        "resultCount": 6,
+        "matchedName": "脂肪酸甘油酯；脂肪酸蔗糖酯；脂肪酸山梨醇酐酯",
+        "restrictionNote": "這些是乳化或加工用添加物，不是鯨蠟化脂肪酸複合物。",
+        "unconfirmedSafety": false,
+        "note": "命中的不是 Celadrin。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Celadrin",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 Celadrin 或鯨蠟化脂肪酸。查詢助手資料時間 2026-12-24 06:08。原料 1707 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": false,
+      "notes": "2026-12-24 連線 consumer.fda.gov.tw 在 TLS 握手失敗，沒有取得官方 HTML。查無結論來自查詢助手，並以開放資料 InfoId 4 與 InfoId 61 交叉看到 Celadrin 0 筆。資料時間 2026-12-24 06:08。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Everwell 產品頁：寫鯨蠟化脂肪酸用於關節舒適與活動，並寫口服與外用兩種劑型。這些是供應商句子。",
+      "Nutrition Insight 2026-12-01：把 Celadrin 列在 Everwell 關節與行動力組合，沒有另寫每日毫克。",
+      "Journal of Rheumatology 2002：64 名膝骨關節炎患者，Celadrin 膠囊每日 6 粒、每粒 350 mg，另含卵磷脂與魚油，68 日。文中寫膝屈曲角度與 Lequesne 指數優於安慰劑。這是含魚油的試驗配方，不是現行植物來源規格的單獨劑量。"
+    ],
+    "suggestedDosage": "2002 年試驗寫每日 6 粒、每粒 350 mg Celadrin，並另含卵磷脂與魚油。Ashland 舊資料寫口服軟膠囊每日 6 粒 350 mg。Everwell 頁沒有另寫現行植物來源規格的每日毫克。NCT07695714 寫每日 4 粒植物來源鯨蠟化脂肪酸，試驗尚未完成。",
+    "dosageNote": "每日 6 粒 350 mg 是 2002 年試驗與舊資料的用量，不是平台上限。平台沒有這支的列名。現行植物來源規格的每日毫克這次沒有在原廠頁讀到。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US7776914B2 Esterified fatty acid composition",
+        "url": "https://patents.google.com/patent/US7776914B2/en",
+        "note": "權利人 Imagenetix。請求項寫鯨蠟化脂肪酸。Google Patents 寫預期屆滿 2024-03-22，狀態 Expired。讀取日 2026-12-24。"
+      },
+      {
+        "title": "US7612111B2 Esterified fatty acid composition",
+        "url": "https://patents.google.com/patent/US7612111B2/en",
+        "note": "權利人 Imagenetix。說明书写 Celadrin 相關酯化脂肪酸組成。核准日 2009-11-03。讀取日 2026-12-24。"
+      }
+    ],
+    "note": "船井成品頁寫美國專利 Celadrin。這次打開 US7776914B2 與 US7612111B2。US7776914B2 頁面寫已屆滿。沒有核 Everwell 名下是否另有現行專利，也沒有核台灣對應案。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Cetylated Fatty Acids Improve Knee Function in Patients with Osteoarthritis",
+        "url": "https://www.jrheum.org/content/jrheum/29/8/1708.full.pdf",
+        "note": "J Rheumatol 2002。每日 6 粒、68 日。試驗膠囊另含魚油。讀取日 2026-12-24。"
+      }
+    ],
+    "note": "這一筆是臨床。試驗配方含魚油與卵磷脂，不是現行植物來源粉末的單獨試驗。NCT07695714 尚未完成，不當成已發表結果。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://everwellhealth.com/wp-content/uploads/2025/12/celadrin-tile-2-scaled.jpg",
+      "localPath": "",
+      "caption": "Everwell Celadrin 產品頁的圖。讀取日 2026-12-24 可下載，為 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Balchem inks US$725M Everwell Health deal and closes US$200M Innophos buy",
+      "url": "https://www.nutritioninsight.com/news/balchem-everwell-health-innophos-acquisition.html",
+      "publisher": "Nutrition Insight",
+      "channel": "industry_report",
+      "accessed": "2026-12-24",
+      "whatItContributes": "2026-12-01。產業稿列出 Everwell 組合含 Celadrin，並寫收購預計 2026 年底完成。"
+    },
+    {
+      "title": "Celadrin",
+      "url": "https://everwellhealth.com/celadrin/",
+      "publisher": "Everwell Health",
+      "channel": "supplier_site",
+      "accessed": "2026-12-24",
+      "whatItContributes": "原廠頁。寫植物來源鯨蠟化脂肪酸、口服與外用劑型。"
+    },
+    {
+      "title": "船井 celadrin 適立勁關健乳霜 EX",
+      "url": "https://www.funaicare.com/item/care-ecx3",
+      "publisher": "船井生醫",
+      "channel": "other",
+      "accessed": "2026-12-24",
+      "whatItContributes": "台灣成品頁。寫使用美國專利 Celadrin。這是外用乳霜，不是原料代理頁。"
+    },
+    {
+      "title": "Celadrin Flexible action 及圖（彩色）商標資訊",
+      "url": "https://www.findcompany.com.tw/index.php/trademark/02049491_108028880",
+      "publisher": "FindCompany（資料來源經濟部智慧財產局）",
+      "channel": "other",
+      "accessed": "2026-12-24",
+      "whatItContributes": "註冊 02049491。權利人船井生醫股份有限公司。商標權不是原料代理契約。"
+    },
+    {
+      "title": "Cetylated Fatty Acids Improve Knee Function in Patients with Osteoarthritis",
+      "url": "https://www.jrheum.org/content/jrheum/29/8/1708.full.pdf",
+      "publisher": "Journal of Rheumatology",
+      "channel": "paper",
+      "accessed": "2026-12-24",
+      "whatItContributes": "2002 年口服試驗。配方含魚油。"
+    },
+    {
+      "title": "US7776914B2",
+      "url": "https://patents.google.com/patent/US7776914B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-24",
+      "whatItContributes": "Imagenetix 酯化脂肪酸專利。頁面寫已屆滿。"
+    },
+    {
+      "title": "Everwell Health Acquires Proprietary Cetylated Fatty Acid Technology",
+      "url": "https://everwellhealth.com/everwell-health-acquires-proprietary-cetylated-fatty-acid-technology/",
+      "publisher": "Everwell Health",
+      "channel": "supplier_site",
+      "accessed": "2026-12-24",
+      "whatItContributes": "2025-02-20。寫取得 Celadrin 品牌與植物來源鯨蠟化脂肪酸技術。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-24",
+    "notes": "從 Nutrition Insight 2026-12-01 的 Balchem 收購 Everwell 產業稿看到 Celadrin，再對原廠頁、船井成品頁、2002 年試驗與 Imagenetix 專利。船井乳霜是成品使用，不是原料代理。統園與登盛的 Balchem 原料頁沒有寫 Celadrin。"
+  }
+}

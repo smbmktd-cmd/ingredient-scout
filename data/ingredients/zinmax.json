@@ -1,0 +1,182 @@
+{
+  "id": "zinmax",
+  "example": false,
+  "names": {
+    "commonZh": "吡啶甲酸鋅",
+    "commonEn": "zinc picolinate",
+    "trade": "Zinmax（Everwell Health／Nutrition21 的商品名。頁上寫 Zinmax®。Wonder Laboratories 成品標示寫 Zinmax is a registered trademark of Nutrition 21）",
+    "scientific": "不適用植物學名。化合物是吡啶甲酸鋅，CAS 17949-65-4。USRE33988E 請求項寫 zinc picolinate。不是已收錄的吡啶甲酸鉻 Chromax，也不是綠茵頁的複合甘胺酸鋅，更不是鋅酵母。"
+  },
+  "supply": {
+    "supplierName": "Everwell Health（Nutrition21。Saddle Brook, NJ。Nutrition Insight 2026-12-01 寫 Balchem 簽約收購 Everwell）",
+    "supplierCountry": "美國",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無台灣關聯廠商",
+    "relationshipNote": "2026-12-24 以 Zinmax、Zinmax®、吡啶甲酸鋅、zinc picolinate、Nutrition21、Everwell，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Everwell 產品頁、Nutrition Insight 2026-12-01、NXT 原料頁、S. A. Ingredients 印度經銷頁、綠茵特殊成分頁、統園產品頁、登盛維生素礦物質頁。綠茵特殊成分頁有吡啶甲酸鉻 Chromax 與複合甘胺酸鋅，沒有寫 Zinmax 或吡啶甲酸鋅。統園產品頁有 VitaCholine、OptiMSM，沒有寫 Zinmax。登盛礦物質頁有葡萄糖酸鋅、檸檬酸鋅與鋅酵母，沒有寫 Zinmax 或吡啶甲酸鋅。S. A. Ingredients 是印度公司，不是台灣公司。台灣比價頁看得到 Swanson、NOW 等吡啶甲酸鋅成品，頁上沒有寫 Zinmax。同化合物成品不等於 Zinmax 品牌代理。發布前又以「Zinmax 台灣代理」「吡啶甲酸鋅 經銷」「zinc picolinate Taiwan distributor」與 site:.tw 複查，仍沒有 Zinmax 台灣關聯頁。查詢範圍與日期如上，查核日 2026-12-24。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "Zinmax、吡啶甲酸鋅、Zinc Picolinate 在原料與添加物都是 0 筆。吡啶甲酸鉻是添加物另一筆。鋅酵母與醋酸鋅等鋅鹽也是另外的列名，每日鋅 30 mg 不是這支的列名。查無不是准用。查詢日 2026-12-24。",
+    "lookupDate": "2026-12-24",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Zinmax",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。吡啶甲酸鋅、Zinc Picolinate 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "鋅酵母",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "鋅酵母",
+        "restrictionNote": "學名 Saccharomyces cerevisiae。部位菌體。備註寫鋅之每日最高攝食量不得超過 30 mg。",
+        "unconfirmedSafety": false,
+        "note": "這是鋅酵母，不是吡啶甲酸鋅。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "吡啶甲酸鋅",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "吡啶甲酸鋅在添加物 0 筆。Zinmax 同樣 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "吡啶甲酸",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "吡啶甲酸鉻",
+        "restrictionNote": "外文名 Chromium Picolinate。這是鉻鹽，不是鋅鹽。",
+        "unconfirmedSafety": false,
+        "note": "已收錄的 Chromax 是吡啶甲酸鉻，不是這張卡。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "鋅",
+        "category": "",
+        "resultCount": 18,
+        "matchedName": "醋酸鋅；甘胺酸鋅；檸檬酸鋅",
+        "restrictionNote": "營養添加劑鋅鹽多寫膠囊錠狀每日鋅總含量不得高於 30 mg。沒有吡啶甲酸鋅。",
+        "unconfirmedSafety": false,
+        "note": "列名的是其他鋅鹽。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Zinmax",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 Zinmax 或吡啶甲酸鋅。查詢助手資料時間 2026-12-24 06:08。原料 1707 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": false,
+      "notes": "2026-12-24 連線 consumer.fda.gov.tw 在 TLS 握手失敗，沒有取得官方 HTML。查無結論來自查詢助手，並以開放資料 InfoId 4 與 InfoId 61 交叉看到吡啶甲酸鋅 0 筆、吡啶甲酸鉻是另外一筆。資料時間 2026-12-24 06:08。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Everwell 產品頁：寫吡啶甲酸鋅吸收優於其他鋅形式，並寫免疫、生長、視覺與皮膚方向。這些是供應商句子。",
+      "Nutrition Insight 2026-12-01：把 Zinmax 列在 Everwell 組合，沒有另寫每日毫克。",
+      "Barrie 等 1987，PMID 3630857：15 名健康成人交叉試驗，每日元素鋅 50 mg，吡啶甲酸鋅、檸檬酸鋅、葡萄糖酸鋅或安慰劑各四週。文中寫吡啶甲酸鋅組的頭髮、尿與紅血球鋅上升，檸檬酸鋅與葡萄糖酸鋅沒有顯著變化。這是吡啶甲酸鋅化合物的文獻，沒有寫 Zinmax 這個商品名。"
+    ],
+    "suggestedDosage": "Barrie 1987 用每日元素鋅 50 mg。Wonder Laboratories 成品標示寫 Zinmax 吡啶甲酸鋅、元素鋅 50 mg、每日 1 粒。Everwell 原料頁沒有另寫原料每日毫克。",
+    "dosageNote": "50 mg 元素鋅是文獻與成品標示的用量，高於台灣已列名鋅鹽常見的每日鋅 30 mg 上限。吡啶甲酸鋅本身沒有列名，不能把 30 mg 寫成這支的平台上限，也不能把 50 mg 寫成台灣可用劑量。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "USRE33988E 是美國農業部的金屬吡啶甲酸鹽專利，請求項含吡啶甲酸鋅。Wonder 成品標示寫該專利並寫 Nutrition 21 商標。這次沒有核該再發證是否仍有效，也沒有核 Zinmax 現行專利，不標成已核過的有專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Comparative absorption of zinc picolinate, zinc citrate and zinc gluconate in humans",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3630857/",
+        "note": "Agents Actions 1987。PMID 3630857。每日元素鋅 50 mg、四週交叉。讀取日 2026-12-24。"
+      }
+    ],
+    "note": "這一筆是臨床，但是吡啶甲酸鋅化合物的吸收比較，論文沒有寫 Zinmax 商品名。2024 年 Nutrients 綜述轉述同一試驗，沒有另列。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://everwellhealth.com/wp-content/uploads/2025/12/zinmax-tile-3.jpg",
+      "localPath": "",
+      "caption": "Everwell Zinmax 產品頁的圖。讀取日 2026-12-24 可下載，為 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Balchem inks US$725M Everwell Health deal and closes US$200M Innophos buy",
+      "url": "https://www.nutritioninsight.com/news/balchem-everwell-health-innophos-acquisition.html",
+      "publisher": "Nutrition Insight",
+      "channel": "industry_report",
+      "accessed": "2026-12-24",
+      "whatItContributes": "2026-12-01。產業稿列出 Everwell 組合含 Zinmax。"
+    },
+    {
+      "title": "Zinmax",
+      "url": "https://everwellhealth.com/zinmax/",
+      "publisher": "Everwell Health",
+      "channel": "supplier_site",
+      "accessed": "2026-12-24",
+      "whatItContributes": "原廠頁。寫吡啶甲酸鋅、吸收比較的公司句子。"
+    },
+    {
+      "title": "Zinmax by Everwell Health",
+      "url": "https://nxtingredients.com/specialty-ingredient/zinmax-by-nutrition21/",
+      "publisher": "NXT Ingredients",
+      "channel": "other",
+      "accessed": "2026-12-24",
+      "whatItContributes": "原料頁。成分寫 Zinc Picolinate，供應商 Everwell Health。"
+    },
+    {
+      "title": "Zinmax Bioavailable Zinc Picolinate",
+      "url": "https://www.saingred.com/principals-partners/zinmax-bioavailable-zinc-picolinate/",
+      "publisher": "S. A. Ingredients",
+      "channel": "other",
+      "accessed": "2026-12-24",
+      "whatItContributes": "印度經銷頁列出 Zinmax。不是台灣公司。"
+    },
+    {
+      "title": "Comparative absorption of zinc picolinate, zinc citrate and zinc gluconate in humans",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3630857/",
+      "publisher": "PubMed",
+      "channel": "paper",
+      "accessed": "2026-12-24",
+      "whatItContributes": "1987 年人體吸收比較。每日元素鋅 50 mg。"
+    },
+    {
+      "title": "綠茵特殊成分系列",
+      "url": "https://www.greenynbio.com/product/agent/special/",
+      "publisher": "綠茵生技",
+      "channel": "other",
+      "accessed": "2026-12-24",
+      "whatItContributes": "台灣頁列出 Chromax 吡啶甲酸鉻與複合甘胺酸鋅。沒有寫 Zinmax。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-24",
+    "notes": "從 Nutrition Insight 2026-12-01 的 Balchem 收購 Everwell 產業稿看到 Zinmax，再對原廠頁、NXT 原料頁、印度經銷頁、綠茵特殊成分頁與 1987 年吸收試驗。吡啶甲酸鉻已另有 Chromax 卡。綠茵的複合甘胺酸鋅不是這支。"
+  }
+}

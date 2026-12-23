@@ -1,0 +1,183 @@
+{
+  "id": "ata-mg",
+  "example": false,
+  "names": {
+    "commonZh": "鎂乙醯牛磺酸鹽（乙醯牛磺酸鎂）",
+    "commonEn": "magnesium acetyltaurinate (magnesium N-acetyltaurinate)",
+    "trade": "ATA Mg（Synapharm 的商品名。頁上寫 ATA Mg®、ATAMg®。US12383520B2 寫市售二水合物即 ATAMg®）",
+    "scientific": "不適用植物學名。US11053194B2 寫 magnesium N-acetyltaurinate dihydrate，分子式 C8H20MgN2O10S2，分子量 392.677。不是已收錄的 Magtein 鎂 L-蘇糖酸鹽，也不是添加物氧化鎂或牛磺酸本身。"
+  },
+  "supply": {
+    "supplierName": "Synapharm Industrial Synthesis（比利時 Grâce-Hollogne／Alleur。專利權人寫 SYNAPHARM INDUSTRIAL SYNTHESIS）",
+    "supplierCountry": "比利時",
+    "relationship": "unknown",
+    "taiwanPartyName": "成品販售：iHerb 台灣站 Life Extension Calm-Mag（標示 750 mg ATA Mg®）。沒有寫 Synapharm 原料代理或經銷",
+    "relationshipNote": "2026-12-24 以 ATA Mg、ATAMg、ATA Mg®、magnesium acetyltaurinate、magnesium acetyl taurinate、乙醯牛磺酸鎂、鎂乙醯牛磺酸、Synapharm，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 atamg.com、synapharm.com、Vitafoods Asia 2026 展前記、AIDP 產品頁、綠茵特殊成分頁、怡得保健原料頁、統園產品頁、iHerb 台灣站 Calm-Mag 成品頁。AIDP 是美國經銷，不是台灣公司。iHerb 台灣站成品頁寫 Magnesium (from 750 mg of ATA Mg® Magnesium Acetyl-Taurate)，那是成品販售，不是原料代理。露天賣場「美國原廠Life Extension台灣授權經銷商」在搜尋摘要出現，頁面這次沒有打開，關係待確認。綠茵頁有複合甘胺酸鎂，沒有寫 ATA Mg。怡得植物萃取頁沒有寫 ATA Mg。統園產品頁沒有寫 ATA Mg。發布前又以「ATA Mg 台灣代理」「乙醯牛磺酸鎂 經銷」「Synapharm Taiwan distributor」複查，仍沒有台灣原料代理頁。成品販售與原料代理分開記。查核日 2026-12-24。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "ATA Mg、乙醯牛磺酸鎂、magnesium acetyltaurinate 在原料與添加物都是 0 筆。鎂酵母與氧化鎂等鎂鹽是另外的列名，每日鎂上限不是這支化合物的列名。牛磺酸是添加物，不是乙醯牛磺酸鎂。查無不是准用。查詢日 2026-12-24。",
+    "lookupDate": "2026-12-24",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "ATA Mg",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名以完整詞查是 0 筆。乙醯牛磺酸鎂、acetyltaurinate 同樣 0 筆。單查 ATA 會撞到學名或外文名含 ata 的其他原料，不是這支。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "鎂",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "鎂酵母",
+        "restrictionNote": "外文名 Magnesium yeast。學名 Saccharomyces cerevisiae。部位菌體。備註寫鎂之每日最高攝食量不得超過 600 mg。",
+        "unconfirmedSafety": false,
+        "note": "這是鎂酵母，不是 ATA Mg。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "鎂",
+        "category": "",
+        "resultCount": 26,
+        "matchedName": "氧化鎂；磷酸鎂；碳酸鎂",
+        "restrictionNote": "營養添加劑氧化鎂寫一般食品每日鎂總含量不得高於 600 mg。其餘是品質改良或營養添加的鎂鹽，沒有乙醯牛磺酸鎂。",
+        "unconfirmedSafety": false,
+        "note": "列名的是其他鎂鹽，不是這張卡。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "牛磺酸",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "牛磺酸",
+        "restrictionNote": "外文名 Taurine。使用食品範圍及限量寫本品可於各類食品中視實際需要適量使用。",
+        "unconfirmedSafety": false,
+        "note": "這是牛磺酸添加物，不是乙醯化後的鎂鹽。"
+      },
+      {
+        "tab": "history",
+        "keyword": "乙醯牛磺酸",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有乙醯牛磺酸、ATA Mg 或 acetyltaurinate。查詢助手資料時間 2026-12-24 06:08。原料 1707 筆、添加物 804 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": false,
+      "notes": "2026-12-24 連線 consumer.fda.gov.tw 在 TLS 握手失敗，沒有取得官方 HTML。查無 ATA Mg 的結論來自查詢助手，並以開放資料 InfoId 4 與 InfoId 61 交叉看到鎂酵母、鎂鹽與牛磺酸是另外的列名。資料時間 2026-12-24 06:08。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "atamg.com：寫鎂與乙醯牛磺酸的化合物，並寫壓力、焦慮與經前症候群方向。頁上寫每日 770 mg、19 名女性、三個月經週期的研究報告，以及每日兩次 350 mg 的偏頭痛個案。這些是供應商頁的句子。",
+      "NutraIngredients 2026-08-25 展前記：寫 ATA Mg 可提高吸收，並增加體內鎂與乙醯牛磺酸濃度，用於壓力管理、女性健康。沒有臨床終點表。",
+      "EFSA 2009 意見：評估鎂乙醯牛磺酸作為補充品鎂來源，使用量寫每日 250 至 750 mg，提供鎂 17 至 51 mg。這是安全性意見，不是功效結論。"
+    ],
+    "suggestedDosage": "供應商頁寫經前研究用每日 770 mg，分早晚兩次。個案寫每日兩次 350 mg。EFSA 意見寫的使用量是每日 250 至 750 mg。成品頁另有每粒 821 mg 的寫法。",
+    "dosageNote": "770 mg 是供應商引用的研究用量，250 至 750 mg 是 EFSA 意見裡的使用量，都不是台灣平台上限。平台沒有這支的列名。鎂酵母與氧化鎂的每日鎂 600 mg 是另外兩筆的限制。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US11053194B2 Production process for magnesium N-acetyl taurinate",
+        "url": "https://patents.google.com/patent/US11053194B2/en",
+        "note": "權利人 Synapharm Industrial Synthesis。製程專利，寫二水合物。核准日 2021-07-06。讀取日 2026-12-24。"
+      },
+      {
+        "title": "US12383520B2 Compound and composition for use in the treatment of premenstrual syndrome",
+        "url": "https://patents.google.com/patent/US12383520B2/en",
+        "note": "權利人 Synapharm Industrial Synthesis。說明書寫二水合物即 ATAMg®。核准日 2025-08-12。讀取日 2026-12-24。"
+      }
+    ],
+    "note": "展前記與官網寫專利成分。這次打開 US11053194B2 與 US12383520B2。沒有核台灣對應案。"
+  },
+  "literature": {
+    "status": "unknown",
+    "refs": [],
+    "note": "官網引用的經前研究寫 Study report，個案寫研討會摘要。這次沒有打開以 ATA Mg 為受試物、且刊在同儕期刊的全文。EFSA 2009 是安全性意見，不當成功效文獻。"
+  },
+  "evidenceLevels": [],
+  "images": [
+    {
+      "url": "https://cdn.sanity.io/images/gfy230pv/production/adc4003c4617af86dd175ce791fadfa989639f71-1281x720.png?w=1200&auto=format",
+      "localPath": "",
+      "caption": "atamg.com 首頁圖。讀取日 2026-12-24 可下載，為 PNG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vitafoods Asia 2026 show floor preview: Exhibitors M-Z",
+      "url": "https://www.nutraingredients.com/Article/2026/08/25/vitafoods-asia-2026-show-floor-preview-exhibitors-m-z/",
+      "publisher": "NutraIngredients",
+      "channel": "exhibition",
+      "accessed": "2026-12-24",
+      "whatItContributes": "2026-08-25。Synapharm 攤位 H1-B36 展示 ATA Mg 鎂乙醯牛磺酸。"
+    },
+    {
+      "title": "Magnesium Acetyltaurinate ATA Mg",
+      "url": "https://atamg.com/home/",
+      "publisher": "Synapharm",
+      "channel": "supplier_site",
+      "accessed": "2026-12-24",
+      "whatItContributes": "原廠頁。化合物說明、770 mg 經前研究句子、NDI 1139 與 Health Canada 的公司句子。"
+    },
+    {
+      "title": "Synapharm",
+      "url": "https://synapharm.com/",
+      "publisher": "Synapharm",
+      "channel": "supplier_site",
+      "accessed": "2026-12-24",
+      "whatItContributes": "公司頁。寫 ATA Mg 是鎂 N-乙醯牛磺酸，比利時地址。"
+    },
+    {
+      "title": "ATA Mg",
+      "url": "https://www.ingredientsnetwork.com/ata-mg-prod1303747.html",
+      "publisher": "Ingredients Network",
+      "channel": "exhibition",
+      "accessed": "2026-12-24",
+      "whatItContributes": "展會產品頁。寫約 93% 乙醯牛磺酸與 6.5% 鎂。"
+    },
+    {
+      "title": "US11053194B2",
+      "url": "https://patents.google.com/patent/US11053194B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-24",
+      "whatItContributes": "二水合物製程專利與分子式。"
+    },
+    {
+      "title": "Life Extension, Calm-Mag, Magnesium Acetyl Taurinate",
+      "url": "https://tw.iherb.com/pr/life-extension-calm-mag-magnesium-acetyl-taurinate-30-vegetarian-capsules/115911",
+      "publisher": "iHerb 台灣站",
+      "channel": "other",
+      "accessed": "2026-12-24",
+      "whatItContributes": "台灣成品販售頁。標示 750 mg ATA Mg®。這是成品，不是原料代理頁。"
+    },
+    {
+      "title": "EFSA opinion on magnesium acetyl taurate",
+      "url": "https://www.efsa.europa.eu/en/efsajournal/pub/947",
+      "publisher": "EFSA",
+      "channel": "other",
+      "accessed": "2026-12-24",
+      "whatItContributes": "2009 年意見。使用量每日 250 至 750 mg 鎂乙醯牛磺酸。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-24",
+    "notes": "從 Vitafoods Asia 2026 展前記的 Synapharm 攤位進入 atamg.com、公司頁、展會產品頁與兩件美國專利。成品乙醯牛磺酸鎂膠囊的代購頁不是原料代理。綠茵的複合甘胺酸鎂與怡得的氧化鎂、牛磺酸都不是這支。"
+  }
+}

@@ -7,6 +7,947 @@ window.INGREDIENT_CATALOG = {
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-24",
+      "example": false,
+      "notes": "正式五筆。主管道：METAP 為新聞；SalmoFer、ATA Mg 為展覽；Celadrin、Zinmax 為產業報導。未收未確認項目：玉米葉、吡咯喹啉醌二鈉鹽、神經醯胺純化物、東革阿里、芒果葉、假馬齒莧、NMN、納豆激酶。血紅蛋白與血紅素鐵不是 METAP。家禽畜類血紅素鐵不是 SalmoFer。吡啶甲酸鉻不是 Zinmax。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2026-12-22 的 Rohto METAP GEAR 新聞看到球蛋白胜肽，再對 MG Pharma 產品頁、バルバル規格、Rohto 成品頁、US8394769B2 與 1998 年人體試驗。平台血紅蛋白與血紅素鐵是另外兩筆。1998 年論文的原料是牛源，沒有把它寫成豬源 METAP 的同一規格。",
+            "scoutDate": "2026-12-24"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "MG Pharma 產品頁：寫 VVYP 四胜肽對餐後中性脂肪上升有抑制作用，並寫血糖上升抑制與血壓上升抑制。頁上人體試驗寫空腹中性脂肪 110–150 mg/dL 的 6 人，高脂飲食併 1 g 球蛋白胜肽，曲線下面積較安慰劑約低 60%。這些是供應商頁的句子。",
+              "NutraIngredients 2026-12-22：寫 METAP 是酵素分解球蛋白蛋白所得的胜肽混合物，並轉述 VVYP 對中性脂肪上升的抑制活性。成品新聞寫的是 Rohto 的 METAP GEAR，不是原料每日劑量本身。",
+              "Journal of Nutrition 1998，PMID 9430602：健康男性高脂飲食併 1 g 或 4 g 球蛋白消化物。文中寫乳糜微粒三酸甘油酯上升受抑制。該試驗的原料寫牛紅血球酵素水解、Hankyu Kyoei Bussan，不是這次核過的豬源 METAP 規格。"
+            ],
+            "dosageNote": "0.5～1 g 是原料資料庫與成品標示的用量，不是平台上限。平台血紅蛋白這一筆沒有毫克上限。1998 年論文的 1 g 與 4 g 是牛源球蛋白消化物，沒有把它寫成 METAP 的核准劑量。",
+            "suggestedDosage": "バルバル寫一日攝取目安量 0.5～1 g，規格 VVYP 6 mg 以上／g。Rohto METAP GEAR ONMODE 寫每包 METAP 1,000 mg。MG Pharma 頁的人體試驗用 1 g。"
+          },
+          "evidenceLevels": [
+            "cell",
+            "animal",
+            "clinical"
+          ],
+          "example": false,
+          "id": "metap",
+          "images": [
+            {
+              "caption": "MG Pharma メタップ產品頁的球蛋白胜肽圖。讀取日 2026-12-24 可下載，為 JPEG。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://www.mgpharma.co.jp/wp-content/uploads/2020/12/img_globin_peptide_01.jpg"
+            }
+          ],
+          "literature": {
+            "note": "1998 年論文的原料寫牛源，不是這次核過的豬源 METAP。MG Pharma 頁另有 6 人、1 g 的人體試驗描述，沒有另開期刊全文。產品頁的細胞與小鼠句子不另列成文獻出處。",
+            "refs": [
+              {
+                "note": "J Nutr 1998。PMID 9430602。牛紅血球球蛋白消化物，1 g 與 4 g。讀取日 2026-12-24。",
+                "title": "Suppressive Effect of Globin Digest on Postprandial Hyperlipidemia in Male Volunteers",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/9430602/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "porcine globin peptide (globin digest)",
+            "commonZh": "豬血紅蛋白酵素水解胜肽（球蛋白胜肽）",
+            "scientific": "不適用植物學名。バルバル寫使用部位ブタ赤血球，基原是健康豬的紅血球血紅蛋白。原廠產品頁寫赤血球ヘモグロビン主由歐洲進口、使用健康確認過的豬源紅血球。不是平台血紅蛋白這一筆的完整蛋白，也不是血紅素鐵。",
+            "trade": "METAP（エムジーファーマ／MG Pharma 的商品名。頁上寫メタップ®。Rohto 成品頁寫 METAP GEAR。バルバル寫一般名グロビンペプチド）"
+          },
+          "patent": {
+            "note": "バルバル寫專利取得済 7 件。這次打開 US8394769B2 與 EP1824501B1。US8394769B2 頁面寫已因未繳年費失效。沒有核台灣對應案。",
+            "refs": [
+              {
+                "note": "權利人 MG Pharma Inc.。說明書寫球蛋白蛋白水解物含 VVYP。核准日 2013-03-12。Google Patents 寫 Expired - Fee Related，到期日 2029-07-11。讀取日 2026-12-24。",
+                "title": "US8394769B2 Anti-hypertensive agent",
+                "url": "https://patents.google.com/patent/US8394769B2/en"
+              },
+              {
+                "note": "權利人 MG PHARMA INC.。請求項寫 VVYP 或含該胜肽的球蛋白水解物用於高血糖相關食品組成。讀取日 2026-12-24。",
+                "title": "EP1824501B1 Protein hydrolysate with antidiabetic effect",
+                "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP1824501NWB1/document.html"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-24",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "Rohto Group debuts sports nutrition range featuring globin peptide",
+              "url": "https://www.nutraingredients.com/Article/2026/12/22/rohto-group-debuts-sports-nutrition-range/",
+              "whatItContributes": "2026-12-22。Rohto 推出含 METAP 球蛋白胜肽的 METAP GEAR。並轉述 VVYP 與 2008 年 1 g 人體試驗。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "supplier_site",
+              "publisher": "MG Pharma",
+              "title": "メタップ®",
+              "url": "https://www.mgpharma.co.jp/products/%e3%83%a1%e3%82%bf%e3%83%83%e3%83%97/",
+              "whatItContributes": "原廠產品頁。酵素水解球蛋白、VVYP、豬源紅血球血紅蛋白、10 kg 包裝。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "other",
+              "publisher": "BALBAL",
+              "title": "メタップ® バルバル原料頁",
+              "url": "https://bal-bal.com/material/detail/1124822",
+              "whatItContributes": "規格 VVYP 6 mg 以上／g，一日目安 0.5～1 g，使用部位ブタ赤血球，專利 7 件。海外使用実績寫未調査。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "other",
+              "publisher": "Rohto Pharmaceutical",
+              "title": "METAP GEAR ONMODE",
+              "url": "https://jp.rohto.com/metapgear/onmode/",
+              "whatItContributes": "成品頁。每包 METAP 1,000 mg，另含肌酸。1 日 1～2 包是成品用法。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "paper",
+              "publisher": "PubMed",
+              "title": "Globin digest postprandial hyperlipidemia trial",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/9430602/",
+              "whatItContributes": "1998 年人體試驗。牛源球蛋白消化物 1 g 與 4 g。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US8394769B2",
+              "url": "https://patents.google.com/patent/US8394769B2/en",
+              "whatItContributes": "MG Pharma 的 VVYP 與球蛋白水解物專利。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-24 以 METAP、メタップ、METAP GEAR、グロビンペプチド、globin peptide、血紅蛋白胜肽、球蛋白胜肽、MG Pharma、エムジーファーマ，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開原廠產品頁、バルバル原料頁、Rohto METAP GEAR 成品頁、NutraIngredients 2026-12-22、綠茵代理原料頁與日本血紅素鐵2%頁、統園產品頁、登盛維生素礦物質頁。綠茵日本血紅素鐵2%頁沒有寫 METAP 或球蛋白胜肽。統園產品頁有 VitaCholine、OptiMSM，沒有寫 METAP。登盛礦物質頁有葡萄糖酸鋅與鋅酵母，沒有寫 METAP。發布前又以「METAP 台灣代理」「グロビンペプチド 經銷」「globin peptide Taiwan distributor」與 site:.tw 複查，仍沒有台灣關聯頁。查詢範圍與日期如上，查核日 2026-12-24。",
+            "supplierCountry": "日本",
+            "supplierName": "エムジーファーマ株式会社（MG Pharma。バルバル寫大阪府茨木市彩都あさぎ7丁目7番25号。最終加工國寫兵庫縣。主成分原產國寫荷蘭）",
+            "taiwanPartyName": "本次查無台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "METAP、グロビンペプチド、球蛋白胜肽在原料與添加物都是 0 筆。血紅蛋白命中可供食品使用的「血紅蛋白；血紅素」，部位由家禽、畜類之血漿所製取。這張卡是豬紅血球血紅蛋白的酵素水解胜肽，不是那筆完整蛋白，也不是血紅素鐵。查詢日 2026-12-24。",
+            "lookupDate": "2026-12-24",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-24 連線 consumer.fda.gov.tw 在 TLS 握手失敗，沒有取得官方 HTML。血紅蛋白與血紅素鐵依查詢助手，並以食藥署開放資料 InfoId 4 交叉看到這兩筆可供食品使用。METAP 與球蛋白胜肽在開放資料 0 筆。資料時間 2026-12-24 06:08。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "METAP",
+                "matchedName": "",
+                "note": "商品名 0 筆。グロビンペプチド、球蛋白胜肽、血紅蛋白胜肽同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "血紅蛋白",
+                "matchedName": "血紅蛋白；血紅素",
+                "note": "列名的是完整血紅蛋白，不是這張卡的酵素水解胜肽。",
+                "restrictionNote": "外文名 Hemoglobin, Haemoglobin。部位由家禽、畜類之血漿所製取。大分類可供食品使用之原料。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "血紅素鐵",
+                "matchedName": "血紅素鐵",
+                "note": "這是血紅素鐵，不是 METAP。",
+                "restrictionNote": "外文名 Heme iron。部位由家禽、畜類之血液經加工製得。備註寫每日食用限量以產品中鐵之總含量計為 22.5 毫克。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "METAP",
+                "matchedName": "偏磷酸鉀；偏磷酸鈉；三偏磷酸鈉",
+                "note": "METAP 四個字母出現在 Metaphosphate 裡。グロビンペプチド、血紅蛋白在添加物 0 筆。",
+                "restrictionNote": "命中的是英文品名含 metaphosphate 的磷酸鹽添加物，不是 METAP。",
+                "resultCount": 5,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "METAP",
+                "matchedName": "",
+                "note": "更新歷程沒有 METAP、球蛋白胜肽或血紅蛋白。查詢助手資料時間 2026-12-24 06:08。原料 1707 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Vitafoods Asia 2026 展前記的 Leroy 攤位進入 SalmoFer 官網、宸品產品頁、LinkedIn 合作稿與登錄試驗。平台血紅素鐵來源限家禽、畜類血液，鮭魚列名部位不含血液。綠茵的日本血紅素鐵 2% 與和益的血紅素鐵萃取物都沒有寫 SalmoFer。",
+            "scoutDate": "2026-12-24"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "SalmoFer 官網：寫血紅素鐵形式、吸收路徑與非血紅素鐵不同，並寫初步臨床沒有腸胃副作用。這些是供應商句子。",
+              "宸品中文頁：寫天然血紅素鐵，並把生物利用率寫成 25–30%，對照非血紅素鐵 3–15%。這是台灣產品頁的比較句，不是這次讀到的論文摘要原文。",
+              "NutraIngredients 2025-06-03：轉述初步資料，停經前女性單次 9 mg、其後每日 6 mg、八週，血清鐵與鐵蛋白上升，沒有腸胃副作用。文中寫試驗仍在進行。"
+            ],
+            "dosageNote": "9 mg 與 6 mg 是登錄試驗與新聞轉述的用量，不是平台上限。平台血紅素鐵的每日鐵 22.5 毫克只適用家禽、畜類血液來源，不能直接套到這張鮭魚血卡。",
+            "suggestedDosage": "ClinicalTrials.gov NCT07199244 寫第 1 日 9 mg SalmoFer，其後每日 6 mg、56 日。NutraIngredients 2025-06-03 寫單次 9 mg、其後每日 6 mg、八週。官網與宸品頁沒有另寫每日毫克。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "salmofer",
+          "images": [
+            {
+              "caption": "SalmoFer 官網的粉末圖。讀取日 2026-12-24 可下載，為 PNG。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://images.squarespace-cdn.com/content/v1/67d3537a8e5fed6dc76d376a/760661fc-b554-4855-9c36-bfd767318bb2/SalmoFer_Spiral-Powder_low.png"
+            },
+            {
+              "caption": "宸品 SalmoFer 產品頁的圖。讀取日 2026-12-24 可下載，為 JPEG。",
+              "localPath": "",
+              "source": "other",
+              "url": "https://www.champion-bio.com/upload/catalog_list_pic/twL_catalog_25J17_du8xprqnmq.jpg"
+            }
+          ],
+          "literature": {
+            "note": "NCT07199244 是登錄試驗，結果尚未張貼。NutraIngredients 與產品型錄寫的是初步數據，不當成已發表文獻。這次沒有打開以 SalmoFer 為受試物的期刊全文。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "salmon heme iron (salmon blood protein)",
+            "commonZh": "鮭魚血紅素鐵（鮭魚血蛋白）",
+            "scientific": "宸品中英文頁寫大西洋鮭魚 Salmo salar。NutraIngredients 2025-06-03 一處寫 wild-caught salmon，Lerøy 與宸品頁寫挪威鮭魚，沒有在這次打開的頁再寫野生。平台鮭魚這一筆學名含 Salmo salar L. 與 Oncorhynchus keta，部位傳統供食部位（含精巢、鼻軟骨），沒有寫血液。不是綠茵頁的日本血紅素鐵 2%，也不是已收錄的 Lipofer 焦磷酸鐵。",
+            "trade": "SalmoFer（Lerøy Seafood Group／100%Fish 的商品名。頁上寫 SalmoFer®。宸品中文頁寫 SalmoFer® 鮭魚血蛋白）"
+          },
+          "patent": {
+            "note": "NutraIngredients 2025-06-03 引公司的話，說分離血液的技術沒有專利。挪威專利局頁看得到 SalmoFer 文字商標，權利人 Lerøy Seafood Group ASA。商標不是專利。這次沒有把專利檢索做完，不標成無專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-24",
+              "channel": "exhibition",
+              "publisher": "宸品股份有限公司",
+              "title": "2026 BIO Asia–Taiwan 亞洲生技大展暨新品發表研討會圓滿落幕",
+              "url": "https://www.champion-bio.com/tw/news-detail/bio-asia-taiwan_2026/",
+              "whatItContributes": "2026-07-21 展後稿列出 SalmoFer，並寫公司除代理國際食品及相關原料外亦提供原料供應。沒有把 SalmoFer 寫成獨家代理。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "Vitafoods Asia 2026 show floor preview: Exhibitors H-P",
+              "url": "https://www.nutraingredients.com/Article/2026/08/25/vitafoods-asia-2026-show-floor-preview-exhibitors-h-p/",
+              "whatItContributes": "2026-08-25。Leroy Seafood 攤位 H5-D50 展示 SalmoFer 海洋血紅素鐵。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "supplier_site",
+              "publisher": "SalmoFer",
+              "title": "SalmoFer",
+              "url": "https://www.salmofer.com/",
+              "whatItContributes": "原廠頁。挪威鮭魚來源、血紅素鐵、粉末原料、美國自評 GRAS、歐盟非新穎食品的公司句子。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "other",
+              "publisher": "宸品股份有限公司",
+              "title": "SalmoFer® 鮭魚血蛋白",
+              "url": "https://www.champion-bio.com/tw/product-detail/SalmoFer_tw/",
+              "whatItContributes": "台灣產品頁。寫 Salmo salar、Lerøy 100% Fish，並寫提供大量原料。沒有寫代理或獨家。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "other",
+              "publisher": "Champion Co., Ltd.",
+              "title": "SalmoFer",
+              "url": "https://www.champion-bio.com/product-detail/SalmoFer_en/",
+              "whatItContributes": "英文產品頁。寫 provide SalmoFer in bulk。沒有寫 exclusive agent。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "industry_report",
+              "publisher": "NutraIngredients",
+              "title": "Reinventing iron supplementation from salmon",
+              "url": "https://www.nutraingredients.com/Article/2025/06/03/reinventing-iron-supplementation-from-salmon/",
+              "whatItContributes": "2025-06-03。寫鮭魚血來源、初步人體數據，並引公司的話稱製程沒有專利。文中有一處寫 wild-caught。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "other",
+              "publisher": "ClinicalTrials.gov",
+              "title": "NCT07199244",
+              "url": "https://clinicaltrials.gov/study/NCT07199244",
+              "whatItContributes": "第 1 日 9 mg、其後每日 6 mg、56 日。狀態 Active not recruiting，結果未張貼。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "supplier_site",
+              "publisher": "Lerøy Seafood Group",
+              "title": "Making use of salmon blood",
+              "url": "https://www.leroyseafood.com/en/about-us/news/making-use-of-salmon-blood/",
+              "whatItContributes": "2024-04-22。寫利用鮭魚血中的血紅蛋白做成 SalmoFer。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-24 以 SalmoFer、SalmoFer®、鮭魚血蛋白、鮭魚血紅素鐵、salmon heme iron、Lerøy、100%Fish，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 SalmoFer 官網、Lerøy 2024-04-22 稿、Vitafoods Asia 2026 展前記、宸品中英文產品頁、宸品 2026 BIO Asia 展後稿、SalmoFer LinkedIn、綠茵日本血紅素鐵2%頁。宸品中文頁寫提供大量高品質的鮭魚血蛋白，沒有寫代理或獨家。展後稿寫公司除代理國際食品及相關原料外，並列出 SalmoFer，沒有把 SalmoFer 寫成獨家代理。LinkedIn 寫 partner Champion launching SalmoFer in Taiwan，沒有寫 exclusive agent。三處句子不完全相同，都留下，關係不升成原廠證實的獨家代理。綠茵日本血紅素鐵2%頁沒有寫 SalmoFer。查核日 2026-12-24。",
+            "supplierCountry": "挪威",
+            "supplierName": "Lerøy Seafood Group（100%Fish。NutraIngredients 寫挪威。SalmoFer 官網寫 A product from Lerøy Seafood Group）",
+            "taiwanPartyName": "宸品股份有限公司（中英文產品頁列出 SalmoFer 並寫提供大量原料；SalmoFer LinkedIn 寫 partner Champion launching SalmoFer in Taiwan。產品頁沒有寫獨家或總代理）"
+          },
+          "tfda": {
+            "evidenceNotes": "SalmoFer、鮭魚血蛋白、鮭魚血紅素鐵在原料與添加物都是 0 筆。血紅素鐵命中可供食品使用的一筆，部位由家禽、畜類之血液經加工製得，每日鐵 22.5 毫克。鮭魚命中傳統供食部位，沒有寫血液。查無不是准用。查詢日 2026-12-24。",
+            "lookupDate": "2026-12-24",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": false,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-24 連線 consumer.fda.gov.tw 在 TLS 握手失敗，沒有取得官方 HTML。查無 SalmoFer 的結論來自查詢助手，並以開放資料 InfoId 4 交叉看到血紅素鐵來源限家禽、畜類血液，鮭魚部位是傳統供食部位。資料時間 2026-12-24 06:08。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "SalmoFer",
+                "matchedName": "",
+                "note": "商品名 0 筆。鮭魚血蛋白、鮭魚血紅素鐵同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "血紅素鐵",
+                "matchedName": "血紅素鐵",
+                "note": "列名來源是家禽、畜類血液，不是鮭魚血液。",
+                "restrictionNote": "外文名 Heme iron。部位由家禽、畜類之血液經加工製得。備註寫本規定所定血紅素鐵原料係由家禽、畜類之血液經加工製得；每日食用限量以產品中鐵之總含量計為 22.5 毫克。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "鮭魚",
+                "matchedName": "鮭魚",
+                "note": "部位沒有寫血液。",
+                "restrictionNote": "外文名 Salmon。學名 Salmo salar L., Oncorhynchus keta。部位傳統供食部位（含精巢、鼻軟骨）。大分類可供食品使用之原料。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "血紅素鐵",
+                "matchedName": "",
+                "note": "血紅素鐵在添加物 0 筆。SalmoFer、鮭魚血同樣 0 筆。鐵鹽添加物是另外的營養添加劑，不是這張卡。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "SalmoFer",
+                "matchedName": "",
+                "note": "更新歷程沒有 SalmoFer、鮭魚血或血紅素鐵。查詢助手資料時間 2026-12-24 06:08。原料 1707 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Vitafoods Asia 2026 展前記的 Synapharm 攤位進入 atamg.com、公司頁、展會產品頁與兩件美國專利。成品乙醯牛磺酸鎂膠囊的代購頁不是原料代理。綠茵的複合甘胺酸鎂與怡得的氧化鎂、牛磺酸都不是這支。",
+            "scoutDate": "2026-12-24"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "atamg.com：寫鎂與乙醯牛磺酸的化合物，並寫壓力、焦慮與經前症候群方向。頁上寫每日 770 mg、19 名女性、三個月經週期的研究報告，以及每日兩次 350 mg 的偏頭痛個案。這些是供應商頁的句子。",
+              "NutraIngredients 2026-08-25 展前記：寫 ATA Mg 可提高吸收，並增加體內鎂與乙醯牛磺酸濃度，用於壓力管理、女性健康。沒有臨床終點表。",
+              "EFSA 2009 意見：評估鎂乙醯牛磺酸作為補充品鎂來源，使用量寫每日 250 至 750 mg，提供鎂 17 至 51 mg。這是安全性意見，不是功效結論。"
+            ],
+            "dosageNote": "770 mg 是供應商引用的研究用量，250 至 750 mg 是 EFSA 意見裡的使用量，都不是台灣平台上限。平台沒有這支的列名。鎂酵母與氧化鎂的每日鎂 600 mg 是另外兩筆的限制。",
+            "suggestedDosage": "供應商頁寫經前研究用每日 770 mg，分早晚兩次。個案寫每日兩次 350 mg。EFSA 意見寫的使用量是每日 250 至 750 mg。成品頁另有每粒 821 mg 的寫法。"
+          },
+          "evidenceLevels": [],
+          "example": false,
+          "id": "ata-mg",
+          "images": [
+            {
+              "caption": "atamg.com 首頁圖。讀取日 2026-12-24 可下載，為 PNG。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://cdn.sanity.io/images/gfy230pv/production/adc4003c4617af86dd175ce791fadfa989639f71-1281x720.png?w=1200&auto=format"
+            }
+          ],
+          "literature": {
+            "note": "官網引用的經前研究寫 Study report，個案寫研討會摘要。這次沒有打開以 ATA Mg 為受試物、且刊在同儕期刊的全文。EFSA 2009 是安全性意見，不當成功效文獻。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "names": {
+            "commonEn": "magnesium acetyltaurinate (magnesium N-acetyltaurinate)",
+            "commonZh": "鎂乙醯牛磺酸鹽（乙醯牛磺酸鎂）",
+            "scientific": "不適用植物學名。US11053194B2 寫 magnesium N-acetyltaurinate dihydrate，分子式 C8H20MgN2O10S2，分子量 392.677。不是已收錄的 Magtein 鎂 L-蘇糖酸鹽，也不是添加物氧化鎂或牛磺酸本身。",
+            "trade": "ATA Mg（Synapharm 的商品名。頁上寫 ATA Mg®、ATAMg®。US12383520B2 寫市售二水合物即 ATAMg®）"
+          },
+          "patent": {
+            "note": "展前記與官網寫專利成分。這次打開 US11053194B2 與 US12383520B2。沒有核台灣對應案。",
+            "refs": [
+              {
+                "note": "權利人 Synapharm Industrial Synthesis。製程專利，寫二水合物。核准日 2021-07-06。讀取日 2026-12-24。",
+                "title": "US11053194B2 Production process for magnesium N-acetyl taurinate",
+                "url": "https://patents.google.com/patent/US11053194B2/en"
+              },
+              {
+                "note": "權利人 Synapharm Industrial Synthesis。說明書寫二水合物即 ATAMg®。核准日 2025-08-12。讀取日 2026-12-24。",
+                "title": "US12383520B2 Compound and composition for use in the treatment of premenstrual syndrome",
+                "url": "https://patents.google.com/patent/US12383520B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-24",
+              "channel": "exhibition",
+              "publisher": "NutraIngredients",
+              "title": "Vitafoods Asia 2026 show floor preview: Exhibitors M-Z",
+              "url": "https://www.nutraingredients.com/Article/2026/08/25/vitafoods-asia-2026-show-floor-preview-exhibitors-m-z/",
+              "whatItContributes": "2026-08-25。Synapharm 攤位 H1-B36 展示 ATA Mg 鎂乙醯牛磺酸。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "supplier_site",
+              "publisher": "Synapharm",
+              "title": "Magnesium Acetyltaurinate ATA Mg",
+              "url": "https://atamg.com/home/",
+              "whatItContributes": "原廠頁。化合物說明、770 mg 經前研究句子、NDI 1139 與 Health Canada 的公司句子。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "supplier_site",
+              "publisher": "Synapharm",
+              "title": "Synapharm",
+              "url": "https://synapharm.com/",
+              "whatItContributes": "公司頁。寫 ATA Mg 是鎂 N-乙醯牛磺酸，比利時地址。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "exhibition",
+              "publisher": "Ingredients Network",
+              "title": "ATA Mg",
+              "url": "https://www.ingredientsnetwork.com/ata-mg-prod1303747.html",
+              "whatItContributes": "展會產品頁。寫約 93% 乙醯牛磺酸與 6.5% 鎂。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US11053194B2",
+              "url": "https://patents.google.com/patent/US11053194B2/en",
+              "whatItContributes": "二水合物製程專利與分子式。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "other",
+              "publisher": "iHerb 台灣站",
+              "title": "Life Extension, Calm-Mag, Magnesium Acetyl Taurinate",
+              "url": "https://tw.iherb.com/pr/life-extension-calm-mag-magnesium-acetyl-taurinate-30-vegetarian-capsules/115911",
+              "whatItContributes": "台灣成品販售頁。標示 750 mg ATA Mg®。這是成品，不是原料代理頁。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "other",
+              "publisher": "EFSA",
+              "title": "EFSA opinion on magnesium acetyl taurate",
+              "url": "https://www.efsa.europa.eu/en/efsajournal/pub/947",
+              "whatItContributes": "2009 年意見。使用量每日 250 至 750 mg 鎂乙醯牛磺酸。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-24 以 ATA Mg、ATAMg、ATA Mg®、magnesium acetyltaurinate、magnesium acetyl taurinate、乙醯牛磺酸鎂、鎂乙醯牛磺酸、Synapharm，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 atamg.com、synapharm.com、Vitafoods Asia 2026 展前記、AIDP 產品頁、綠茵特殊成分頁、怡得保健原料頁、統園產品頁、iHerb 台灣站 Calm-Mag 成品頁。AIDP 是美國經銷，不是台灣公司。iHerb 台灣站成品頁寫 Magnesium (from 750 mg of ATA Mg® Magnesium Acetyl-Taurate)，那是成品販售，不是原料代理。露天賣場「美國原廠Life Extension台灣授權經銷商」在搜尋摘要出現，頁面這次沒有打開，關係待確認。綠茵頁有複合甘胺酸鎂，沒有寫 ATA Mg。怡得植物萃取頁沒有寫 ATA Mg。統園產品頁沒有寫 ATA Mg。發布前又以「ATA Mg 台灣代理」「乙醯牛磺酸鎂 經銷」「Synapharm Taiwan distributor」複查，仍沒有台灣原料代理頁。成品販售與原料代理分開記。查核日 2026-12-24。",
+            "supplierCountry": "比利時",
+            "supplierName": "Synapharm Industrial Synthesis（比利時 Grâce-Hollogne／Alleur。專利權人寫 SYNAPHARM INDUSTRIAL SYNTHESIS）",
+            "taiwanPartyName": "成品販售：iHerb 台灣站 Life Extension Calm-Mag（標示 750 mg ATA Mg®）。沒有寫 Synapharm 原料代理或經銷"
+          },
+          "tfda": {
+            "evidenceNotes": "ATA Mg、乙醯牛磺酸鎂、magnesium acetyltaurinate 在原料與添加物都是 0 筆。鎂酵母與氧化鎂等鎂鹽是另外的列名，每日鎂上限不是這支化合物的列名。牛磺酸是添加物，不是乙醯牛磺酸鎂。查無不是准用。查詢日 2026-12-24。",
+            "lookupDate": "2026-12-24",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": false,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-24 連線 consumer.fda.gov.tw 在 TLS 握手失敗，沒有取得官方 HTML。查無 ATA Mg 的結論來自查詢助手，並以開放資料 InfoId 4 與 InfoId 61 交叉看到鎂酵母、鎂鹽與牛磺酸是另外的列名。資料時間 2026-12-24 06:08。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "ATA Mg",
+                "matchedName": "",
+                "note": "商品名以完整詞查是 0 筆。乙醯牛磺酸鎂、acetyltaurinate 同樣 0 筆。單查 ATA 會撞到學名或外文名含 ata 的其他原料，不是這支。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "鎂",
+                "matchedName": "鎂酵母",
+                "note": "這是鎂酵母，不是 ATA Mg。",
+                "restrictionNote": "外文名 Magnesium yeast。學名 Saccharomyces cerevisiae。部位菌體。備註寫鎂之每日最高攝食量不得超過 600 mg。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "鎂",
+                "matchedName": "氧化鎂；磷酸鎂；碳酸鎂",
+                "note": "列名的是其他鎂鹽，不是這張卡。",
+                "restrictionNote": "營養添加劑氧化鎂寫一般食品每日鎂總含量不得高於 600 mg。其餘是品質改良或營養添加的鎂鹽，沒有乙醯牛磺酸鎂。",
+                "resultCount": 26,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "牛磺酸",
+                "matchedName": "牛磺酸",
+                "note": "這是牛磺酸添加物，不是乙醯化後的鎂鹽。",
+                "restrictionNote": "外文名 Taurine。使用食品範圍及限量寫本品可於各類食品中視實際需要適量使用。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "乙醯牛磺酸",
+                "matchedName": "",
+                "note": "更新歷程沒有乙醯牛磺酸、ATA Mg 或 acetyltaurinate。查詢助手資料時間 2026-12-24 06:08。原料 1707 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Nutrition Insight 2026-12-01 的 Balchem 收購 Everwell 產業稿看到 Celadrin，再對原廠頁、船井成品頁、2002 年試驗與 Imagenetix 專利。船井乳霜是成品使用，不是原料代理。統園與登盛的 Balchem 原料頁沒有寫 Celadrin。",
+            "scoutDate": "2026-12-24"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Everwell 產品頁：寫鯨蠟化脂肪酸用於關節舒適與活動，並寫口服與外用兩種劑型。這些是供應商句子。",
+              "Nutrition Insight 2026-12-01：把 Celadrin 列在 Everwell 關節與行動力組合，沒有另寫每日毫克。",
+              "Journal of Rheumatology 2002：64 名膝骨關節炎患者，Celadrin 膠囊每日 6 粒、每粒 350 mg，另含卵磷脂與魚油，68 日。文中寫膝屈曲角度與 Lequesne 指數優於安慰劑。這是含魚油的試驗配方，不是現行植物來源規格的單獨劑量。"
+            ],
+            "dosageNote": "每日 6 粒 350 mg 是 2002 年試驗與舊資料的用量，不是平台上限。平台沒有這支的列名。現行植物來源規格的每日毫克這次沒有在原廠頁讀到。",
+            "suggestedDosage": "2002 年試驗寫每日 6 粒、每粒 350 mg Celadrin，並另含卵磷脂與魚油。Ashland 舊資料寫口服軟膠囊每日 6 粒 350 mg。Everwell 頁沒有另寫現行植物來源規格的每日毫克。NCT07695714 寫每日 4 粒植物來源鯨蠟化脂肪酸，試驗尚未完成。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "celadrin",
+          "images": [
+            {
+              "caption": "Everwell Celadrin 產品頁的圖。讀取日 2026-12-24 可下載，為 JPEG。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://everwellhealth.com/wp-content/uploads/2025/12/celadrin-tile-2-scaled.jpg"
+            }
+          ],
+          "literature": {
+            "note": "這一筆是臨床。試驗配方含魚油與卵磷脂，不是現行植物來源粉末的單獨試驗。NCT07695714 尚未完成，不當成已發表結果。",
+            "refs": [
+              {
+                "note": "J Rheumatol 2002。每日 6 粒、68 日。試驗膠囊另含魚油。讀取日 2026-12-24。",
+                "title": "Cetylated Fatty Acids Improve Knee Function in Patients with Osteoarthritis",
+                "url": "https://www.jrheum.org/content/jrheum/29/8/1708.full.pdf"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "cetylated fatty acid complex",
+            "commonZh": "鯨蠟化脂肪酸複合物",
+            "scientific": "不適用植物學名。2002 年試驗寫 Celadrin 是橄欖油與鯨蠟化脂肪酸的混合物，脂肪酸含 cetyl myristoleate、cetyl myristate、cetyl palmitoleate、cetyl laurate、cetyl palmitate、cetyl oleate。現行 Everwell 頁寫植物來源。Ashland 舊資料寫牛脂或棕櫚來源。兩處來源句子不一致，都留下。不是已收錄的橄欖果渣萃取 Hytolive。",
+            "trade": "Celadrin（Everwell Health／Nutrition21 的商品名。頁上寫 Celadrin®。船井成品頁寫船井®celadrin適立勁關健乳霜，那是成品名）"
+          },
+          "patent": {
+            "note": "船井成品頁寫美國專利 Celadrin。這次打開 US7776914B2 與 US7612111B2。US7776914B2 頁面寫已屆滿。沒有核 Everwell 名下是否另有現行專利，也沒有核台灣對應案。",
+            "refs": [
+              {
+                "note": "權利人 Imagenetix。請求項寫鯨蠟化脂肪酸。Google Patents 寫預期屆滿 2024-03-22，狀態 Expired。讀取日 2026-12-24。",
+                "title": "US7776914B2 Esterified fatty acid composition",
+                "url": "https://patents.google.com/patent/US7776914B2/en"
+              },
+              {
+                "note": "權利人 Imagenetix。說明书写 Celadrin 相關酯化脂肪酸組成。核准日 2009-11-03。讀取日 2026-12-24。",
+                "title": "US7612111B2 Esterified fatty acid composition",
+                "url": "https://patents.google.com/patent/US7612111B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-24",
+              "channel": "industry_report",
+              "publisher": "Nutrition Insight",
+              "title": "Balchem inks US$725M Everwell Health deal and closes US$200M Innophos buy",
+              "url": "https://www.nutritioninsight.com/news/balchem-everwell-health-innophos-acquisition.html",
+              "whatItContributes": "2026-12-01。產業稿列出 Everwell 組合含 Celadrin，並寫收購預計 2026 年底完成。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "supplier_site",
+              "publisher": "Everwell Health",
+              "title": "Celadrin",
+              "url": "https://everwellhealth.com/celadrin/",
+              "whatItContributes": "原廠頁。寫植物來源鯨蠟化脂肪酸、口服與外用劑型。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "other",
+              "publisher": "船井生醫",
+              "title": "船井 celadrin 適立勁關健乳霜 EX",
+              "url": "https://www.funaicare.com/item/care-ecx3",
+              "whatItContributes": "台灣成品頁。寫使用美國專利 Celadrin。這是外用乳霜，不是原料代理頁。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "other",
+              "publisher": "FindCompany（資料來源經濟部智慧財產局）",
+              "title": "Celadrin Flexible action 及圖（彩色）商標資訊",
+              "url": "https://www.findcompany.com.tw/index.php/trademark/02049491_108028880",
+              "whatItContributes": "註冊 02049491。權利人船井生醫股份有限公司。商標權不是原料代理契約。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "paper",
+              "publisher": "Journal of Rheumatology",
+              "title": "Cetylated Fatty Acids Improve Knee Function in Patients with Osteoarthritis",
+              "url": "https://www.jrheum.org/content/jrheum/29/8/1708.full.pdf",
+              "whatItContributes": "2002 年口服試驗。配方含魚油。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US7776914B2",
+              "url": "https://patents.google.com/patent/US7776914B2/en",
+              "whatItContributes": "Imagenetix 酯化脂肪酸專利。頁面寫已屆滿。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "supplier_site",
+              "publisher": "Everwell Health",
+              "title": "Everwell Health Acquires Proprietary Cetylated Fatty Acid Technology",
+              "url": "https://everwellhealth.com/everwell-health-acquires-proprietary-cetylated-fatty-acid-technology/",
+              "whatItContributes": "2025-02-20。寫取得 Celadrin 品牌與植物來源鯨蠟化脂肪酸技術。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-24 以 Celadrin、Celadrin®、鯨蠟化脂肪酸、cetylated fatty acids、適立勁、Everwell、Nutrition21，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Everwell 產品頁、Nutrition Insight 2026-12-01、船井成品頁、船井商標資料、綠茵代理頁、統園產品頁、登盛關節與礦物質頁。船井成品頁寫使用美國專利 Celadrin，那是外用乳霜成品。商標註冊 02049491「Celadrin Flexible action」權利人寫船井生醫股份有限公司，專用期限至 2030-03-31；商標代理人不是原料經銷商。統園產品頁有 OptiMSM、VitaCholine、Hytolive，沒有寫 Celadrin。登盛關節頁有 OptiMSM，沒有寫 Celadrin。綠茵代理頁沒有寫 Celadrin。成品使用與原料代理分開記。查核日 2026-12-24。",
+            "supplierCountry": "美國",
+            "supplierName": "Everwell Health（Nutrition21。Saddle Brook, NJ。Nutrition Insight 2026-12-01 寫 Balchem 簽約收購 Everwell，交易預計 2026 年底完成）",
+            "taiwanPartyName": "船井生醫股份有限公司（成品乳霜頁寫使用美國專利 Celadrin；台灣商標 Celadrin Flexible action 權利人為船井生醫。沒有寫原料代理或經銷）"
+          },
+          "tfda": {
+            "evidenceNotes": "Celadrin、鯨蠟化脂肪酸、cetylated fatty acid 在原料與添加物都是 0 筆。添加物脂肪酸酯是乳化或加工用的其他酯類，不是這張卡。查無不是准用。查詢日 2026-12-24。",
+            "lookupDate": "2026-12-24",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": false,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-24 連線 consumer.fda.gov.tw 在 TLS 握手失敗，沒有取得官方 HTML。查無結論來自查詢助手，並以開放資料 InfoId 4 與 InfoId 61 交叉看到 Celadrin 0 筆。資料時間 2026-12-24 06:08。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Celadrin",
+                "matchedName": "",
+                "note": "商品名 0 筆。鯨蠟化脂肪酸、cetylated 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "脂肪酸",
+                "matchedName": "",
+                "note": "原料分頁以脂肪酸沒有打到這支複合物。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Celadrin",
+                "matchedName": "",
+                "note": "商品名在添加物 0 筆。鯨蠟同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "脂肪酸酯",
+                "matchedName": "脂肪酸甘油酯；脂肪酸蔗糖酯；脂肪酸山梨醇酐酯",
+                "note": "命中的不是 Celadrin。",
+                "restrictionNote": "這些是乳化或加工用添加物，不是鯨蠟化脂肪酸複合物。",
+                "resultCount": 6,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Celadrin",
+                "matchedName": "",
+                "note": "更新歷程沒有 Celadrin 或鯨蠟化脂肪酸。查詢助手資料時間 2026-12-24 06:08。原料 1707 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Nutrition Insight 2026-12-01 的 Balchem 收購 Everwell 產業稿看到 Zinmax，再對原廠頁、NXT 原料頁、印度經銷頁、綠茵特殊成分頁與 1987 年吸收試驗。吡啶甲酸鉻已另有 Chromax 卡。綠茵的複合甘胺酸鋅不是這支。",
+            "scoutDate": "2026-12-24"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Everwell 產品頁：寫吡啶甲酸鋅吸收優於其他鋅形式，並寫免疫、生長、視覺與皮膚方向。這些是供應商句子。",
+              "Nutrition Insight 2026-12-01：把 Zinmax 列在 Everwell 組合，沒有另寫每日毫克。",
+              "Barrie 等 1987，PMID 3630857：15 名健康成人交叉試驗，每日元素鋅 50 mg，吡啶甲酸鋅、檸檬酸鋅、葡萄糖酸鋅或安慰劑各四週。文中寫吡啶甲酸鋅組的頭髮、尿與紅血球鋅上升，檸檬酸鋅與葡萄糖酸鋅沒有顯著變化。這是吡啶甲酸鋅化合物的文獻，沒有寫 Zinmax 這個商品名。"
+            ],
+            "dosageNote": "50 mg 元素鋅是文獻與成品標示的用量，高於台灣已列名鋅鹽常見的每日鋅 30 mg 上限。吡啶甲酸鋅本身沒有列名，不能把 30 mg 寫成這支的平台上限，也不能把 50 mg 寫成台灣可用劑量。",
+            "suggestedDosage": "Barrie 1987 用每日元素鋅 50 mg。Wonder Laboratories 成品標示寫 Zinmax 吡啶甲酸鋅、元素鋅 50 mg、每日 1 粒。Everwell 原料頁沒有另寫原料每日毫克。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "zinmax",
+          "images": [
+            {
+              "caption": "Everwell Zinmax 產品頁的圖。讀取日 2026-12-24 可下載，為 JPEG。",
+              "localPath": "",
+              "source": "official_site",
+              "url": "https://everwellhealth.com/wp-content/uploads/2025/12/zinmax-tile-3.jpg"
+            }
+          ],
+          "literature": {
+            "note": "這一筆是臨床，但是吡啶甲酸鋅化合物的吸收比較，論文沒有寫 Zinmax 商品名。2024 年 Nutrients 綜述轉述同一試驗，沒有另列。",
+            "refs": [
+              {
+                "note": "Agents Actions 1987。PMID 3630857。每日元素鋅 50 mg、四週交叉。讀取日 2026-12-24。",
+                "title": "Comparative absorption of zinc picolinate, zinc citrate and zinc gluconate in humans",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/3630857/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "zinc picolinate",
+            "commonZh": "吡啶甲酸鋅",
+            "scientific": "不適用植物學名。化合物是吡啶甲酸鋅，CAS 17949-65-4。USRE33988E 請求項寫 zinc picolinate。不是已收錄的吡啶甲酸鉻 Chromax，也不是綠茵頁的複合甘胺酸鋅，更不是鋅酵母。",
+            "trade": "Zinmax（Everwell Health／Nutrition21 的商品名。頁上寫 Zinmax®。Wonder Laboratories 成品標示寫 Zinmax is a registered trademark of Nutrition 21）"
+          },
+          "patent": {
+            "note": "USRE33988E 是美國農業部的金屬吡啶甲酸鹽專利，請求項含吡啶甲酸鋅。Wonder 成品標示寫該專利並寫 Nutrition 21 商標。這次沒有核該再發證是否仍有效，也沒有核 Zinmax 現行專利，不標成已核過的有專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-24",
+              "channel": "industry_report",
+              "publisher": "Nutrition Insight",
+              "title": "Balchem inks US$725M Everwell Health deal and closes US$200M Innophos buy",
+              "url": "https://www.nutritioninsight.com/news/balchem-everwell-health-innophos-acquisition.html",
+              "whatItContributes": "2026-12-01。產業稿列出 Everwell 組合含 Zinmax。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "supplier_site",
+              "publisher": "Everwell Health",
+              "title": "Zinmax",
+              "url": "https://everwellhealth.com/zinmax/",
+              "whatItContributes": "原廠頁。寫吡啶甲酸鋅、吸收比較的公司句子。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "other",
+              "publisher": "NXT Ingredients",
+              "title": "Zinmax by Everwell Health",
+              "url": "https://nxtingredients.com/specialty-ingredient/zinmax-by-nutrition21/",
+              "whatItContributes": "原料頁。成分寫 Zinc Picolinate，供應商 Everwell Health。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "other",
+              "publisher": "S. A. Ingredients",
+              "title": "Zinmax Bioavailable Zinc Picolinate",
+              "url": "https://www.saingred.com/principals-partners/zinmax-bioavailable-zinc-picolinate/",
+              "whatItContributes": "印度經銷頁列出 Zinmax。不是台灣公司。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "paper",
+              "publisher": "PubMed",
+              "title": "Comparative absorption of zinc picolinate, zinc citrate and zinc gluconate in humans",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/3630857/",
+              "whatItContributes": "1987 年人體吸收比較。每日元素鋅 50 mg。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "other",
+              "publisher": "綠茵生技",
+              "title": "綠茵特殊成分系列",
+              "url": "https://www.greenynbio.com/product/agent/special/",
+              "whatItContributes": "台灣頁列出 Chromax 吡啶甲酸鉻與複合甘胺酸鋅。沒有寫 Zinmax。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-24 以 Zinmax、Zinmax®、吡啶甲酸鋅、zinc picolinate、Nutrition21、Everwell，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Everwell 產品頁、Nutrition Insight 2026-12-01、NXT 原料頁、S. A. Ingredients 印度經銷頁、綠茵特殊成分頁、統園產品頁、登盛維生素礦物質頁。綠茵特殊成分頁有吡啶甲酸鉻 Chromax 與複合甘胺酸鋅，沒有寫 Zinmax 或吡啶甲酸鋅。統園產品頁有 VitaCholine、OptiMSM，沒有寫 Zinmax。登盛礦物質頁有葡萄糖酸鋅、檸檬酸鋅與鋅酵母，沒有寫 Zinmax 或吡啶甲酸鋅。S. A. Ingredients 是印度公司，不是台灣公司。台灣比價頁看得到 Swanson、NOW 等吡啶甲酸鋅成品，頁上沒有寫 Zinmax。同化合物成品不等於 Zinmax 品牌代理。發布前又以「Zinmax 台灣代理」「吡啶甲酸鋅 經銷」「zinc picolinate Taiwan distributor」與 site:.tw 複查，仍沒有 Zinmax 台灣關聯頁。查詢範圍與日期如上，查核日 2026-12-24。",
+            "supplierCountry": "美國",
+            "supplierName": "Everwell Health（Nutrition21。Saddle Brook, NJ。Nutrition Insight 2026-12-01 寫 Balchem 簽約收購 Everwell）",
+            "taiwanPartyName": "本次查無台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "Zinmax、吡啶甲酸鋅、Zinc Picolinate 在原料與添加物都是 0 筆。吡啶甲酸鉻是添加物另一筆。鋅酵母與醋酸鋅等鋅鹽也是另外的列名，每日鋅 30 mg 不是這支的列名。查無不是准用。查詢日 2026-12-24。",
+            "lookupDate": "2026-12-24",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": false,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-24 連線 consumer.fda.gov.tw 在 TLS 握手失敗，沒有取得官方 HTML。查無結論來自查詢助手，並以開放資料 InfoId 4 與 InfoId 61 交叉看到吡啶甲酸鋅 0 筆、吡啶甲酸鉻是另外一筆。資料時間 2026-12-24 06:08。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Zinmax",
+                "matchedName": "",
+                "note": "商品名 0 筆。吡啶甲酸鋅、Zinc Picolinate 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "鋅酵母",
+                "matchedName": "鋅酵母",
+                "note": "這是鋅酵母，不是吡啶甲酸鋅。",
+                "restrictionNote": "學名 Saccharomyces cerevisiae。部位菌體。備註寫鋅之每日最高攝食量不得超過 30 mg。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "吡啶甲酸鋅",
+                "matchedName": "",
+                "note": "吡啶甲酸鋅在添加物 0 筆。Zinmax 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "吡啶甲酸",
+                "matchedName": "吡啶甲酸鉻",
+                "note": "已收錄的 Chromax 是吡啶甲酸鉻，不是這張卡。",
+                "restrictionNote": "外文名 Chromium Picolinate。這是鉻鹽，不是鋅鹽。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "鋅",
+                "matchedName": "醋酸鋅；甘胺酸鋅；檸檬酸鋅",
+                "note": "列名的是其他鋅鹽。",
+                "restrictionNote": "營養添加劑鋅鹽多寫膠囊錠狀每日鋅總含量不得高於 30 mg。沒有吡啶甲酸鋅。",
+                "resultCount": 18,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Zinmax",
+                "matchedName": "",
+                "note": "更新歷程沒有 Zinmax 或吡啶甲酸鋅。查詢助手資料時間 2026-12-24 06:08。原料 1707 筆、添加物 804 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-24 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-23",
       "example": false,
       "notes": "正式五筆。主管道：Fermotein、DE111 為新聞；WEEP 蜂膠、MussLift 為展覽；Lc-G22 為產業報導。未收未確認項目：納豆激酶（id 16424）、麥角硫因純化物（id 17744）、唾液酸純化物（id 16550）、垂柳（WEEP 關鍵字誤中，id 16319）。少孢根黴菌不是 Fermotein。淡菜與綠唇貽貝的學名沒有寫在 MussLift 頁上。KT-11 不是 Lc-G22。",
@@ -45184,6 +46125,189 @@ window.INGREDIENT_CATALOG = {
     {
       "discovery": {
         "channel": "exhibition",
+        "notes": "從 Vitafoods Asia 2026 展前記的 Synapharm 攤位進入 atamg.com、公司頁、展會產品頁與兩件美國專利。成品乙醯牛磺酸鎂膠囊的代購頁不是原料代理。綠茵的複合甘胺酸鎂與怡得的氧化鎂、牛磺酸都不是這支。",
+        "scoutDate": "2026-12-24"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "atamg.com：寫鎂與乙醯牛磺酸的化合物，並寫壓力、焦慮與經前症候群方向。頁上寫每日 770 mg、19 名女性、三個月經週期的研究報告，以及每日兩次 350 mg 的偏頭痛個案。這些是供應商頁的句子。",
+          "NutraIngredients 2026-08-25 展前記：寫 ATA Mg 可提高吸收，並增加體內鎂與乙醯牛磺酸濃度，用於壓力管理、女性健康。沒有臨床終點表。",
+          "EFSA 2009 意見：評估鎂乙醯牛磺酸作為補充品鎂來源，使用量寫每日 250 至 750 mg，提供鎂 17 至 51 mg。這是安全性意見，不是功效結論。"
+        ],
+        "dosageNote": "770 mg 是供應商引用的研究用量，250 至 750 mg 是 EFSA 意見裡的使用量，都不是台灣平台上限。平台沒有這支的列名。鎂酵母與氧化鎂的每日鎂 600 mg 是另外兩筆的限制。",
+        "suggestedDosage": "供應商頁寫經前研究用每日 770 mg，分早晚兩次。個案寫每日兩次 350 mg。EFSA 意見寫的使用量是每日 250 至 750 mg。成品頁另有每粒 821 mg 的寫法。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "ata-mg",
+      "images": [
+        {
+          "caption": "atamg.com 首頁圖。讀取日 2026-12-24 可下載，為 PNG。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://cdn.sanity.io/images/gfy230pv/production/adc4003c4617af86dd175ce791fadfa989639f71-1281x720.png?w=1200&auto=format"
+        }
+      ],
+      "literature": {
+        "note": "官網引用的經前研究寫 Study report，個案寫研討會摘要。這次沒有打開以 ATA Mg 為受試物、且刊在同儕期刊的全文。EFSA 2009 是安全性意見，不當成功效文獻。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "magnesium acetyltaurinate (magnesium N-acetyltaurinate)",
+        "commonZh": "鎂乙醯牛磺酸鹽（乙醯牛磺酸鎂）",
+        "scientific": "不適用植物學名。US11053194B2 寫 magnesium N-acetyltaurinate dihydrate，分子式 C8H20MgN2O10S2，分子量 392.677。不是已收錄的 Magtein 鎂 L-蘇糖酸鹽，也不是添加物氧化鎂或牛磺酸本身。",
+        "trade": "ATA Mg（Synapharm 的商品名。頁上寫 ATA Mg®、ATAMg®。US12383520B2 寫市售二水合物即 ATAMg®）"
+      },
+      "patent": {
+        "note": "展前記與官網寫專利成分。這次打開 US11053194B2 與 US12383520B2。沒有核台灣對應案。",
+        "refs": [
+          {
+            "note": "權利人 Synapharm Industrial Synthesis。製程專利，寫二水合物。核准日 2021-07-06。讀取日 2026-12-24。",
+            "title": "US11053194B2 Production process for magnesium N-acetyl taurinate",
+            "url": "https://patents.google.com/patent/US11053194B2/en"
+          },
+          {
+            "note": "權利人 Synapharm Industrial Synthesis。說明書寫二水合物即 ATAMg®。核准日 2025-08-12。讀取日 2026-12-24。",
+            "title": "US12383520B2 Compound and composition for use in the treatment of premenstrual syndrome",
+            "url": "https://patents.google.com/patent/US12383520B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-24",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "Vitafoods Asia 2026 show floor preview: Exhibitors M-Z",
+          "url": "https://www.nutraingredients.com/Article/2026/08/25/vitafoods-asia-2026-show-floor-preview-exhibitors-m-z/",
+          "whatItContributes": "2026-08-25。Synapharm 攤位 H1-B36 展示 ATA Mg 鎂乙醯牛磺酸。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "supplier_site",
+          "publisher": "Synapharm",
+          "title": "Magnesium Acetyltaurinate ATA Mg",
+          "url": "https://atamg.com/home/",
+          "whatItContributes": "原廠頁。化合物說明、770 mg 經前研究句子、NDI 1139 與 Health Canada 的公司句子。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "supplier_site",
+          "publisher": "Synapharm",
+          "title": "Synapharm",
+          "url": "https://synapharm.com/",
+          "whatItContributes": "公司頁。寫 ATA Mg 是鎂 N-乙醯牛磺酸，比利時地址。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "exhibition",
+          "publisher": "Ingredients Network",
+          "title": "ATA Mg",
+          "url": "https://www.ingredientsnetwork.com/ata-mg-prod1303747.html",
+          "whatItContributes": "展會產品頁。寫約 93% 乙醯牛磺酸與 6.5% 鎂。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US11053194B2",
+          "url": "https://patents.google.com/patent/US11053194B2/en",
+          "whatItContributes": "二水合物製程專利與分子式。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "other",
+          "publisher": "iHerb 台灣站",
+          "title": "Life Extension, Calm-Mag, Magnesium Acetyl Taurinate",
+          "url": "https://tw.iherb.com/pr/life-extension-calm-mag-magnesium-acetyl-taurinate-30-vegetarian-capsules/115911",
+          "whatItContributes": "台灣成品販售頁。標示 750 mg ATA Mg®。這是成品，不是原料代理頁。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "other",
+          "publisher": "EFSA",
+          "title": "EFSA opinion on magnesium acetyl taurate",
+          "url": "https://www.efsa.europa.eu/en/efsajournal/pub/947",
+          "whatItContributes": "2009 年意見。使用量每日 250 至 750 mg 鎂乙醯牛磺酸。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-24 以 ATA Mg、ATAMg、ATA Mg®、magnesium acetyltaurinate、magnesium acetyl taurinate、乙醯牛磺酸鎂、鎂乙醯牛磺酸、Synapharm，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 atamg.com、synapharm.com、Vitafoods Asia 2026 展前記、AIDP 產品頁、綠茵特殊成分頁、怡得保健原料頁、統園產品頁、iHerb 台灣站 Calm-Mag 成品頁。AIDP 是美國經銷，不是台灣公司。iHerb 台灣站成品頁寫 Magnesium (from 750 mg of ATA Mg® Magnesium Acetyl-Taurate)，那是成品販售，不是原料代理。露天賣場「美國原廠Life Extension台灣授權經銷商」在搜尋摘要出現，頁面這次沒有打開，關係待確認。綠茵頁有複合甘胺酸鎂，沒有寫 ATA Mg。怡得植物萃取頁沒有寫 ATA Mg。統園產品頁沒有寫 ATA Mg。發布前又以「ATA Mg 台灣代理」「乙醯牛磺酸鎂 經銷」「Synapharm Taiwan distributor」複查，仍沒有台灣原料代理頁。成品販售與原料代理分開記。查核日 2026-12-24。",
+        "supplierCountry": "比利時",
+        "supplierName": "Synapharm Industrial Synthesis（比利時 Grâce-Hollogne／Alleur。專利權人寫 SYNAPHARM INDUSTRIAL SYNTHESIS）",
+        "taiwanPartyName": "成品販售：iHerb 台灣站 Life Extension Calm-Mag（標示 750 mg ATA Mg®）。沒有寫 Synapharm 原料代理或經銷"
+      },
+      "tfda": {
+        "evidenceNotes": "ATA Mg、乙醯牛磺酸鎂、magnesium acetyltaurinate 在原料與添加物都是 0 筆。鎂酵母與氧化鎂等鎂鹽是另外的列名，每日鎂上限不是這支化合物的列名。牛磺酸是添加物，不是乙醯牛磺酸鎂。查無不是准用。查詢日 2026-12-24。",
+        "lookupDate": "2026-12-24",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": false,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-24 連線 consumer.fda.gov.tw 在 TLS 握手失敗，沒有取得官方 HTML。查無 ATA Mg 的結論來自查詢助手，並以開放資料 InfoId 4 與 InfoId 61 交叉看到鎂酵母、鎂鹽與牛磺酸是另外的列名。資料時間 2026-12-24 06:08。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "ATA Mg",
+            "matchedName": "",
+            "note": "商品名以完整詞查是 0 筆。乙醯牛磺酸鎂、acetyltaurinate 同樣 0 筆。單查 ATA 會撞到學名或外文名含 ata 的其他原料，不是這支。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "鎂",
+            "matchedName": "鎂酵母",
+            "note": "這是鎂酵母，不是 ATA Mg。",
+            "restrictionNote": "外文名 Magnesium yeast。學名 Saccharomyces cerevisiae。部位菌體。備註寫鎂之每日最高攝食量不得超過 600 mg。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "鎂",
+            "matchedName": "氧化鎂；磷酸鎂；碳酸鎂",
+            "note": "列名的是其他鎂鹽，不是這張卡。",
+            "restrictionNote": "營養添加劑氧化鎂寫一般食品每日鎂總含量不得高於 600 mg。其餘是品質改良或營養添加的鎂鹽，沒有乙醯牛磺酸鎂。",
+            "resultCount": 26,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "牛磺酸",
+            "matchedName": "牛磺酸",
+            "note": "這是牛磺酸添加物，不是乙醯化後的鎂鹽。",
+            "restrictionNote": "外文名 Taurine。使用食品範圍及限量寫本品可於各類食品中視實際需要適量使用。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "乙醯牛磺酸",
+            "matchedName": "",
+            "note": "更新歷程沒有乙醯牛磺酸、ATA Mg 或 acetyltaurinate。查詢助手資料時間 2026-12-24 06:08。原料 1707 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
         "notes": "從展會產品頁的仕琦 AyuFlex 進入，再對到仕琦產品頁、2026-04-29 研討會稿、2017 年試驗與 US10500240B2。專利權利人寫 Natreon，商品頁寫 Kerry。毗黎勒不是這張卡。",
         "scoutDate": "2026-12-18"
       },
@@ -48081,6 +49205,197 @@ window.INGREDIENT_CATALOG = {
             "keyword": "丙胺酸",
             "matchedName": "",
             "note": "助手更新歷程沒有丙胺酸、beta-alanine 或 CarnoSyn 的異動。資料時間戳 2026-12-02 06:14。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 Nutrition Insight 2026-12-01 的 Balchem 收購 Everwell 產業稿看到 Celadrin，再對原廠頁、船井成品頁、2002 年試驗與 Imagenetix 專利。船井乳霜是成品使用，不是原料代理。統園與登盛的 Balchem 原料頁沒有寫 Celadrin。",
+        "scoutDate": "2026-12-24"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Everwell 產品頁：寫鯨蠟化脂肪酸用於關節舒適與活動，並寫口服與外用兩種劑型。這些是供應商句子。",
+          "Nutrition Insight 2026-12-01：把 Celadrin 列在 Everwell 關節與行動力組合，沒有另寫每日毫克。",
+          "Journal of Rheumatology 2002：64 名膝骨關節炎患者，Celadrin 膠囊每日 6 粒、每粒 350 mg，另含卵磷脂與魚油，68 日。文中寫膝屈曲角度與 Lequesne 指數優於安慰劑。這是含魚油的試驗配方，不是現行植物來源規格的單獨劑量。"
+        ],
+        "dosageNote": "每日 6 粒 350 mg 是 2002 年試驗與舊資料的用量，不是平台上限。平台沒有這支的列名。現行植物來源規格的每日毫克這次沒有在原廠頁讀到。",
+        "suggestedDosage": "2002 年試驗寫每日 6 粒、每粒 350 mg Celadrin，並另含卵磷脂與魚油。Ashland 舊資料寫口服軟膠囊每日 6 粒 350 mg。Everwell 頁沒有另寫現行植物來源規格的每日毫克。NCT07695714 寫每日 4 粒植物來源鯨蠟化脂肪酸，試驗尚未完成。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "celadrin",
+      "images": [
+        {
+          "caption": "Everwell Celadrin 產品頁的圖。讀取日 2026-12-24 可下載，為 JPEG。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://everwellhealth.com/wp-content/uploads/2025/12/celadrin-tile-2-scaled.jpg"
+        }
+      ],
+      "literature": {
+        "note": "這一筆是臨床。試驗配方含魚油與卵磷脂，不是現行植物來源粉末的單獨試驗。NCT07695714 尚未完成，不當成已發表結果。",
+        "refs": [
+          {
+            "note": "J Rheumatol 2002。每日 6 粒、68 日。試驗膠囊另含魚油。讀取日 2026-12-24。",
+            "title": "Cetylated Fatty Acids Improve Knee Function in Patients with Osteoarthritis",
+            "url": "https://www.jrheum.org/content/jrheum/29/8/1708.full.pdf"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "cetylated fatty acid complex",
+        "commonZh": "鯨蠟化脂肪酸複合物",
+        "scientific": "不適用植物學名。2002 年試驗寫 Celadrin 是橄欖油與鯨蠟化脂肪酸的混合物，脂肪酸含 cetyl myristoleate、cetyl myristate、cetyl palmitoleate、cetyl laurate、cetyl palmitate、cetyl oleate。現行 Everwell 頁寫植物來源。Ashland 舊資料寫牛脂或棕櫚來源。兩處來源句子不一致，都留下。不是已收錄的橄欖果渣萃取 Hytolive。",
+        "trade": "Celadrin（Everwell Health／Nutrition21 的商品名。頁上寫 Celadrin®。船井成品頁寫船井®celadrin適立勁關健乳霜，那是成品名）"
+      },
+      "patent": {
+        "note": "船井成品頁寫美國專利 Celadrin。這次打開 US7776914B2 與 US7612111B2。US7776914B2 頁面寫已屆滿。沒有核 Everwell 名下是否另有現行專利，也沒有核台灣對應案。",
+        "refs": [
+          {
+            "note": "權利人 Imagenetix。請求項寫鯨蠟化脂肪酸。Google Patents 寫預期屆滿 2024-03-22，狀態 Expired。讀取日 2026-12-24。",
+            "title": "US7776914B2 Esterified fatty acid composition",
+            "url": "https://patents.google.com/patent/US7776914B2/en"
+          },
+          {
+            "note": "權利人 Imagenetix。說明书写 Celadrin 相關酯化脂肪酸組成。核准日 2009-11-03。讀取日 2026-12-24。",
+            "title": "US7612111B2 Esterified fatty acid composition",
+            "url": "https://patents.google.com/patent/US7612111B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-24",
+          "channel": "industry_report",
+          "publisher": "Nutrition Insight",
+          "title": "Balchem inks US$725M Everwell Health deal and closes US$200M Innophos buy",
+          "url": "https://www.nutritioninsight.com/news/balchem-everwell-health-innophos-acquisition.html",
+          "whatItContributes": "2026-12-01。產業稿列出 Everwell 組合含 Celadrin，並寫收購預計 2026 年底完成。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "supplier_site",
+          "publisher": "Everwell Health",
+          "title": "Celadrin",
+          "url": "https://everwellhealth.com/celadrin/",
+          "whatItContributes": "原廠頁。寫植物來源鯨蠟化脂肪酸、口服與外用劑型。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "other",
+          "publisher": "船井生醫",
+          "title": "船井 celadrin 適立勁關健乳霜 EX",
+          "url": "https://www.funaicare.com/item/care-ecx3",
+          "whatItContributes": "台灣成品頁。寫使用美國專利 Celadrin。這是外用乳霜，不是原料代理頁。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "other",
+          "publisher": "FindCompany（資料來源經濟部智慧財產局）",
+          "title": "Celadrin Flexible action 及圖（彩色）商標資訊",
+          "url": "https://www.findcompany.com.tw/index.php/trademark/02049491_108028880",
+          "whatItContributes": "註冊 02049491。權利人船井生醫股份有限公司。商標權不是原料代理契約。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "paper",
+          "publisher": "Journal of Rheumatology",
+          "title": "Cetylated Fatty Acids Improve Knee Function in Patients with Osteoarthritis",
+          "url": "https://www.jrheum.org/content/jrheum/29/8/1708.full.pdf",
+          "whatItContributes": "2002 年口服試驗。配方含魚油。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US7776914B2",
+          "url": "https://patents.google.com/patent/US7776914B2/en",
+          "whatItContributes": "Imagenetix 酯化脂肪酸專利。頁面寫已屆滿。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "supplier_site",
+          "publisher": "Everwell Health",
+          "title": "Everwell Health Acquires Proprietary Cetylated Fatty Acid Technology",
+          "url": "https://everwellhealth.com/everwell-health-acquires-proprietary-cetylated-fatty-acid-technology/",
+          "whatItContributes": "2025-02-20。寫取得 Celadrin 品牌與植物來源鯨蠟化脂肪酸技術。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-24 以 Celadrin、Celadrin®、鯨蠟化脂肪酸、cetylated fatty acids、適立勁、Everwell、Nutrition21，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Everwell 產品頁、Nutrition Insight 2026-12-01、船井成品頁、船井商標資料、綠茵代理頁、統園產品頁、登盛關節與礦物質頁。船井成品頁寫使用美國專利 Celadrin，那是外用乳霜成品。商標註冊 02049491「Celadrin Flexible action」權利人寫船井生醫股份有限公司，專用期限至 2030-03-31；商標代理人不是原料經銷商。統園產品頁有 OptiMSM、VitaCholine、Hytolive，沒有寫 Celadrin。登盛關節頁有 OptiMSM，沒有寫 Celadrin。綠茵代理頁沒有寫 Celadrin。成品使用與原料代理分開記。查核日 2026-12-24。",
+        "supplierCountry": "美國",
+        "supplierName": "Everwell Health（Nutrition21。Saddle Brook, NJ。Nutrition Insight 2026-12-01 寫 Balchem 簽約收購 Everwell，交易預計 2026 年底完成）",
+        "taiwanPartyName": "船井生醫股份有限公司（成品乳霜頁寫使用美國專利 Celadrin；台灣商標 Celadrin Flexible action 權利人為船井生醫。沒有寫原料代理或經銷）"
+      },
+      "tfda": {
+        "evidenceNotes": "Celadrin、鯨蠟化脂肪酸、cetylated fatty acid 在原料與添加物都是 0 筆。添加物脂肪酸酯是乳化或加工用的其他酯類，不是這張卡。查無不是准用。查詢日 2026-12-24。",
+        "lookupDate": "2026-12-24",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": false,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-24 連線 consumer.fda.gov.tw 在 TLS 握手失敗，沒有取得官方 HTML。查無結論來自查詢助手，並以開放資料 InfoId 4 與 InfoId 61 交叉看到 Celadrin 0 筆。資料時間 2026-12-24 06:08。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Celadrin",
+            "matchedName": "",
+            "note": "商品名 0 筆。鯨蠟化脂肪酸、cetylated 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "脂肪酸",
+            "matchedName": "",
+            "note": "原料分頁以脂肪酸沒有打到這支複合物。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Celadrin",
+            "matchedName": "",
+            "note": "商品名在添加物 0 筆。鯨蠟同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "脂肪酸酯",
+            "matchedName": "脂肪酸甘油酯；脂肪酸蔗糖酯；脂肪酸山梨醇酐酯",
+            "note": "命中的不是 Celadrin。",
+            "restrictionNote": "這些是乳化或加工用添加物，不是鯨蠟化脂肪酸複合物。",
+            "resultCount": 6,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Celadrin",
+            "matchedName": "",
+            "note": "更新歷程沒有 Celadrin 或鯨蠟化脂肪酸。查詢助手資料時間 2026-12-24 06:08。原料 1707 筆、添加物 804 筆。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -65842,6 +67157,191 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2026-12-22 的 Rohto METAP GEAR 新聞看到球蛋白胜肽，再對 MG Pharma 產品頁、バルバル規格、Rohto 成品頁、US8394769B2 與 1998 年人體試驗。平台血紅蛋白與血紅素鐵是另外兩筆。1998 年論文的原料是牛源，沒有把它寫成豬源 METAP 的同一規格。",
+        "scoutDate": "2026-12-24"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "MG Pharma 產品頁：寫 VVYP 四胜肽對餐後中性脂肪上升有抑制作用，並寫血糖上升抑制與血壓上升抑制。頁上人體試驗寫空腹中性脂肪 110–150 mg/dL 的 6 人，高脂飲食併 1 g 球蛋白胜肽，曲線下面積較安慰劑約低 60%。這些是供應商頁的句子。",
+          "NutraIngredients 2026-12-22：寫 METAP 是酵素分解球蛋白蛋白所得的胜肽混合物，並轉述 VVYP 對中性脂肪上升的抑制活性。成品新聞寫的是 Rohto 的 METAP GEAR，不是原料每日劑量本身。",
+          "Journal of Nutrition 1998，PMID 9430602：健康男性高脂飲食併 1 g 或 4 g 球蛋白消化物。文中寫乳糜微粒三酸甘油酯上升受抑制。該試驗的原料寫牛紅血球酵素水解、Hankyu Kyoei Bussan，不是這次核過的豬源 METAP 規格。"
+        ],
+        "dosageNote": "0.5～1 g 是原料資料庫與成品標示的用量，不是平台上限。平台血紅蛋白這一筆沒有毫克上限。1998 年論文的 1 g 與 4 g 是牛源球蛋白消化物，沒有把它寫成 METAP 的核准劑量。",
+        "suggestedDosage": "バルバル寫一日攝取目安量 0.5～1 g，規格 VVYP 6 mg 以上／g。Rohto METAP GEAR ONMODE 寫每包 METAP 1,000 mg。MG Pharma 頁的人體試驗用 1 g。"
+      },
+      "evidenceLevels": [
+        "cell",
+        "animal",
+        "clinical"
+      ],
+      "example": false,
+      "id": "metap",
+      "images": [
+        {
+          "caption": "MG Pharma メタップ產品頁的球蛋白胜肽圖。讀取日 2026-12-24 可下載，為 JPEG。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://www.mgpharma.co.jp/wp-content/uploads/2020/12/img_globin_peptide_01.jpg"
+        }
+      ],
+      "literature": {
+        "note": "1998 年論文的原料寫牛源，不是這次核過的豬源 METAP。MG Pharma 頁另有 6 人、1 g 的人體試驗描述，沒有另開期刊全文。產品頁的細胞與小鼠句子不另列成文獻出處。",
+        "refs": [
+          {
+            "note": "J Nutr 1998。PMID 9430602。牛紅血球球蛋白消化物，1 g 與 4 g。讀取日 2026-12-24。",
+            "title": "Suppressive Effect of Globin Digest on Postprandial Hyperlipidemia in Male Volunteers",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9430602/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "porcine globin peptide (globin digest)",
+        "commonZh": "豬血紅蛋白酵素水解胜肽（球蛋白胜肽）",
+        "scientific": "不適用植物學名。バルバル寫使用部位ブタ赤血球，基原是健康豬的紅血球血紅蛋白。原廠產品頁寫赤血球ヘモグロビン主由歐洲進口、使用健康確認過的豬源紅血球。不是平台血紅蛋白這一筆的完整蛋白，也不是血紅素鐵。",
+        "trade": "METAP（エムジーファーマ／MG Pharma 的商品名。頁上寫メタップ®。Rohto 成品頁寫 METAP GEAR。バルバル寫一般名グロビンペプチド）"
+      },
+      "patent": {
+        "note": "バルバル寫專利取得済 7 件。這次打開 US8394769B2 與 EP1824501B1。US8394769B2 頁面寫已因未繳年費失效。沒有核台灣對應案。",
+        "refs": [
+          {
+            "note": "權利人 MG Pharma Inc.。說明書寫球蛋白蛋白水解物含 VVYP。核准日 2013-03-12。Google Patents 寫 Expired - Fee Related，到期日 2029-07-11。讀取日 2026-12-24。",
+            "title": "US8394769B2 Anti-hypertensive agent",
+            "url": "https://patents.google.com/patent/US8394769B2/en"
+          },
+          {
+            "note": "權利人 MG PHARMA INC.。請求項寫 VVYP 或含該胜肽的球蛋白水解物用於高血糖相關食品組成。讀取日 2026-12-24。",
+            "title": "EP1824501B1 Protein hydrolysate with antidiabetic effect",
+            "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP1824501NWB1/document.html"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-24",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "Rohto Group debuts sports nutrition range featuring globin peptide",
+          "url": "https://www.nutraingredients.com/Article/2026/12/22/rohto-group-debuts-sports-nutrition-range/",
+          "whatItContributes": "2026-12-22。Rohto 推出含 METAP 球蛋白胜肽的 METAP GEAR。並轉述 VVYP 與 2008 年 1 g 人體試驗。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "supplier_site",
+          "publisher": "MG Pharma",
+          "title": "メタップ®",
+          "url": "https://www.mgpharma.co.jp/products/%e3%83%a1%e3%82%bf%e3%83%83%e3%83%97/",
+          "whatItContributes": "原廠產品頁。酵素水解球蛋白、VVYP、豬源紅血球血紅蛋白、10 kg 包裝。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "other",
+          "publisher": "BALBAL",
+          "title": "メタップ® バルバル原料頁",
+          "url": "https://bal-bal.com/material/detail/1124822",
+          "whatItContributes": "規格 VVYP 6 mg 以上／g，一日目安 0.5～1 g，使用部位ブタ赤血球，專利 7 件。海外使用実績寫未調査。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "other",
+          "publisher": "Rohto Pharmaceutical",
+          "title": "METAP GEAR ONMODE",
+          "url": "https://jp.rohto.com/metapgear/onmode/",
+          "whatItContributes": "成品頁。每包 METAP 1,000 mg，另含肌酸。1 日 1～2 包是成品用法。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "paper",
+          "publisher": "PubMed",
+          "title": "Globin digest postprandial hyperlipidemia trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9430602/",
+          "whatItContributes": "1998 年人體試驗。牛源球蛋白消化物 1 g 與 4 g。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US8394769B2",
+          "url": "https://patents.google.com/patent/US8394769B2/en",
+          "whatItContributes": "MG Pharma 的 VVYP 與球蛋白水解物專利。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-24 以 METAP、メタップ、METAP GEAR、グロビンペプチド、globin peptide、血紅蛋白胜肽、球蛋白胜肽、MG Pharma、エムジーファーマ，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開原廠產品頁、バルバル原料頁、Rohto METAP GEAR 成品頁、NutraIngredients 2026-12-22、綠茵代理原料頁與日本血紅素鐵2%頁、統園產品頁、登盛維生素礦物質頁。綠茵日本血紅素鐵2%頁沒有寫 METAP 或球蛋白胜肽。統園產品頁有 VitaCholine、OptiMSM，沒有寫 METAP。登盛礦物質頁有葡萄糖酸鋅與鋅酵母，沒有寫 METAP。發布前又以「METAP 台灣代理」「グロビンペプチド 經銷」「globin peptide Taiwan distributor」與 site:.tw 複查，仍沒有台灣關聯頁。查詢範圍與日期如上，查核日 2026-12-24。",
+        "supplierCountry": "日本",
+        "supplierName": "エムジーファーマ株式会社（MG Pharma。バルバル寫大阪府茨木市彩都あさぎ7丁目7番25号。最終加工國寫兵庫縣。主成分原產國寫荷蘭）",
+        "taiwanPartyName": "本次查無台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "METAP、グロビンペプチド、球蛋白胜肽在原料與添加物都是 0 筆。血紅蛋白命中可供食品使用的「血紅蛋白；血紅素」，部位由家禽、畜類之血漿所製取。這張卡是豬紅血球血紅蛋白的酵素水解胜肽，不是那筆完整蛋白，也不是血紅素鐵。查詢日 2026-12-24。",
+        "lookupDate": "2026-12-24",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-24 連線 consumer.fda.gov.tw 在 TLS 握手失敗，沒有取得官方 HTML。血紅蛋白與血紅素鐵依查詢助手，並以食藥署開放資料 InfoId 4 交叉看到這兩筆可供食品使用。METAP 與球蛋白胜肽在開放資料 0 筆。資料時間 2026-12-24 06:08。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "METAP",
+            "matchedName": "",
+            "note": "商品名 0 筆。グロビンペプチド、球蛋白胜肽、血紅蛋白胜肽同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "血紅蛋白",
+            "matchedName": "血紅蛋白；血紅素",
+            "note": "列名的是完整血紅蛋白，不是這張卡的酵素水解胜肽。",
+            "restrictionNote": "外文名 Hemoglobin, Haemoglobin。部位由家禽、畜類之血漿所製取。大分類可供食品使用之原料。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "血紅素鐵",
+            "matchedName": "血紅素鐵",
+            "note": "這是血紅素鐵，不是 METAP。",
+            "restrictionNote": "外文名 Heme iron。部位由家禽、畜類之血液經加工製得。備註寫每日食用限量以產品中鐵之總含量計為 22.5 毫克。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "METAP",
+            "matchedName": "偏磷酸鉀；偏磷酸鈉；三偏磷酸鈉",
+            "note": "METAP 四個字母出現在 Metaphosphate 裡。グロビンペプチド、血紅蛋白在添加物 0 筆。",
+            "restrictionNote": "命中的是英文品名含 metaphosphate 的磷酸鹽添加物，不是 METAP。",
+            "resultCount": 5,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "METAP",
+            "matchedName": "",
+            "note": "更新歷程沒有 METAP、球蛋白胜肽或血紅蛋白。查詢助手資料時間 2026-12-24 06:08。原料 1707 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
         "channel": "industry_report",
         "notes": "從 All4Nutra 2026-11-20 的 SupplySide 長壽原料整理進到 miricell.co、PubMed 摘要與生資原料頁。γ-穀維素不是這支。小麥胚芽亞精胺試驗沒有算成 Miricell 的證據。",
         "scoutDate": "2026-12-01"
@@ -76059,6 +77559,192 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Vitafoods Asia 2026 展前記的 Leroy 攤位進入 SalmoFer 官網、宸品產品頁、LinkedIn 合作稿與登錄試驗。平台血紅素鐵來源限家禽、畜類血液，鮭魚列名部位不含血液。綠茵的日本血紅素鐵 2% 與和益的血紅素鐵萃取物都沒有寫 SalmoFer。",
+        "scoutDate": "2026-12-24"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "SalmoFer 官網：寫血紅素鐵形式、吸收路徑與非血紅素鐵不同，並寫初步臨床沒有腸胃副作用。這些是供應商句子。",
+          "宸品中文頁：寫天然血紅素鐵，並把生物利用率寫成 25–30%，對照非血紅素鐵 3–15%。這是台灣產品頁的比較句，不是這次讀到的論文摘要原文。",
+          "NutraIngredients 2025-06-03：轉述初步資料，停經前女性單次 9 mg、其後每日 6 mg、八週，血清鐵與鐵蛋白上升，沒有腸胃副作用。文中寫試驗仍在進行。"
+        ],
+        "dosageNote": "9 mg 與 6 mg 是登錄試驗與新聞轉述的用量，不是平台上限。平台血紅素鐵的每日鐵 22.5 毫克只適用家禽、畜類血液來源，不能直接套到這張鮭魚血卡。",
+        "suggestedDosage": "ClinicalTrials.gov NCT07199244 寫第 1 日 9 mg SalmoFer，其後每日 6 mg、56 日。NutraIngredients 2025-06-03 寫單次 9 mg、其後每日 6 mg、八週。官網與宸品頁沒有另寫每日毫克。"
+      },
+      "evidenceLevels": [],
+      "example": false,
+      "id": "salmofer",
+      "images": [
+        {
+          "caption": "SalmoFer 官網的粉末圖。讀取日 2026-12-24 可下載，為 PNG。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://images.squarespace-cdn.com/content/v1/67d3537a8e5fed6dc76d376a/760661fc-b554-4855-9c36-bfd767318bb2/SalmoFer_Spiral-Powder_low.png"
+        },
+        {
+          "caption": "宸品 SalmoFer 產品頁的圖。讀取日 2026-12-24 可下載，為 JPEG。",
+          "localPath": "",
+          "source": "other",
+          "url": "https://www.champion-bio.com/upload/catalog_list_pic/twL_catalog_25J17_du8xprqnmq.jpg"
+        }
+      ],
+      "literature": {
+        "note": "NCT07199244 是登錄試驗，結果尚未張貼。NutraIngredients 與產品型錄寫的是初步數據，不當成已發表文獻。這次沒有打開以 SalmoFer 為受試物的期刊全文。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "names": {
+        "commonEn": "salmon heme iron (salmon blood protein)",
+        "commonZh": "鮭魚血紅素鐵（鮭魚血蛋白）",
+        "scientific": "宸品中英文頁寫大西洋鮭魚 Salmo salar。NutraIngredients 2025-06-03 一處寫 wild-caught salmon，Lerøy 與宸品頁寫挪威鮭魚，沒有在這次打開的頁再寫野生。平台鮭魚這一筆學名含 Salmo salar L. 與 Oncorhynchus keta，部位傳統供食部位（含精巢、鼻軟骨），沒有寫血液。不是綠茵頁的日本血紅素鐵 2%，也不是已收錄的 Lipofer 焦磷酸鐵。",
+        "trade": "SalmoFer（Lerøy Seafood Group／100%Fish 的商品名。頁上寫 SalmoFer®。宸品中文頁寫 SalmoFer® 鮭魚血蛋白）"
+      },
+      "patent": {
+        "note": "NutraIngredients 2025-06-03 引公司的話，說分離血液的技術沒有專利。挪威專利局頁看得到 SalmoFer 文字商標，權利人 Lerøy Seafood Group ASA。商標不是專利。這次沒有把專利檢索做完，不標成無專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-24",
+          "channel": "exhibition",
+          "publisher": "宸品股份有限公司",
+          "title": "2026 BIO Asia–Taiwan 亞洲生技大展暨新品發表研討會圓滿落幕",
+          "url": "https://www.champion-bio.com/tw/news-detail/bio-asia-taiwan_2026/",
+          "whatItContributes": "2026-07-21 展後稿列出 SalmoFer，並寫公司除代理國際食品及相關原料外亦提供原料供應。沒有把 SalmoFer 寫成獨家代理。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "exhibition",
+          "publisher": "NutraIngredients",
+          "title": "Vitafoods Asia 2026 show floor preview: Exhibitors H-P",
+          "url": "https://www.nutraingredients.com/Article/2026/08/25/vitafoods-asia-2026-show-floor-preview-exhibitors-h-p/",
+          "whatItContributes": "2026-08-25。Leroy Seafood 攤位 H5-D50 展示 SalmoFer 海洋血紅素鐵。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "supplier_site",
+          "publisher": "SalmoFer",
+          "title": "SalmoFer",
+          "url": "https://www.salmofer.com/",
+          "whatItContributes": "原廠頁。挪威鮭魚來源、血紅素鐵、粉末原料、美國自評 GRAS、歐盟非新穎食品的公司句子。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "other",
+          "publisher": "宸品股份有限公司",
+          "title": "SalmoFer® 鮭魚血蛋白",
+          "url": "https://www.champion-bio.com/tw/product-detail/SalmoFer_tw/",
+          "whatItContributes": "台灣產品頁。寫 Salmo salar、Lerøy 100% Fish，並寫提供大量原料。沒有寫代理或獨家。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "other",
+          "publisher": "Champion Co., Ltd.",
+          "title": "SalmoFer",
+          "url": "https://www.champion-bio.com/product-detail/SalmoFer_en/",
+          "whatItContributes": "英文產品頁。寫 provide SalmoFer in bulk。沒有寫 exclusive agent。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "industry_report",
+          "publisher": "NutraIngredients",
+          "title": "Reinventing iron supplementation from salmon",
+          "url": "https://www.nutraingredients.com/Article/2025/06/03/reinventing-iron-supplementation-from-salmon/",
+          "whatItContributes": "2025-06-03。寫鮭魚血來源、初步人體數據，並引公司的話稱製程沒有專利。文中有一處寫 wild-caught。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "other",
+          "publisher": "ClinicalTrials.gov",
+          "title": "NCT07199244",
+          "url": "https://clinicaltrials.gov/study/NCT07199244",
+          "whatItContributes": "第 1 日 9 mg、其後每日 6 mg、56 日。狀態 Active not recruiting，結果未張貼。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "supplier_site",
+          "publisher": "Lerøy Seafood Group",
+          "title": "Making use of salmon blood",
+          "url": "https://www.leroyseafood.com/en/about-us/news/making-use-of-salmon-blood/",
+          "whatItContributes": "2024-04-22。寫利用鮭魚血中的血紅蛋白做成 SalmoFer。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-24 以 SalmoFer、SalmoFer®、鮭魚血蛋白、鮭魚血紅素鐵、salmon heme iron、Lerøy、100%Fish，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 SalmoFer 官網、Lerøy 2024-04-22 稿、Vitafoods Asia 2026 展前記、宸品中英文產品頁、宸品 2026 BIO Asia 展後稿、SalmoFer LinkedIn、綠茵日本血紅素鐵2%頁。宸品中文頁寫提供大量高品質的鮭魚血蛋白，沒有寫代理或獨家。展後稿寫公司除代理國際食品及相關原料外，並列出 SalmoFer，沒有把 SalmoFer 寫成獨家代理。LinkedIn 寫 partner Champion launching SalmoFer in Taiwan，沒有寫 exclusive agent。三處句子不完全相同，都留下，關係不升成原廠證實的獨家代理。綠茵日本血紅素鐵2%頁沒有寫 SalmoFer。查核日 2026-12-24。",
+        "supplierCountry": "挪威",
+        "supplierName": "Lerøy Seafood Group（100%Fish。NutraIngredients 寫挪威。SalmoFer 官網寫 A product from Lerøy Seafood Group）",
+        "taiwanPartyName": "宸品股份有限公司（中英文產品頁列出 SalmoFer 並寫提供大量原料；SalmoFer LinkedIn 寫 partner Champion launching SalmoFer in Taiwan。產品頁沒有寫獨家或總代理）"
+      },
+      "tfda": {
+        "evidenceNotes": "SalmoFer、鮭魚血蛋白、鮭魚血紅素鐵在原料與添加物都是 0 筆。血紅素鐵命中可供食品使用的一筆，部位由家禽、畜類之血液經加工製得，每日鐵 22.5 毫克。鮭魚命中傳統供食部位，沒有寫血液。查無不是准用。查詢日 2026-12-24。",
+        "lookupDate": "2026-12-24",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": false,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-24 連線 consumer.fda.gov.tw 在 TLS 握手失敗，沒有取得官方 HTML。查無 SalmoFer 的結論來自查詢助手，並以開放資料 InfoId 4 交叉看到血紅素鐵來源限家禽、畜類血液，鮭魚部位是傳統供食部位。資料時間 2026-12-24 06:08。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "SalmoFer",
+            "matchedName": "",
+            "note": "商品名 0 筆。鮭魚血蛋白、鮭魚血紅素鐵同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "血紅素鐵",
+            "matchedName": "血紅素鐵",
+            "note": "列名來源是家禽、畜類血液，不是鮭魚血液。",
+            "restrictionNote": "外文名 Heme iron。部位由家禽、畜類之血液經加工製得。備註寫本規定所定血紅素鐵原料係由家禽、畜類之血液經加工製得；每日食用限量以產品中鐵之總含量計為 22.5 毫克。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "鮭魚",
+            "matchedName": "鮭魚",
+            "note": "部位沒有寫血液。",
+            "restrictionNote": "外文名 Salmon。學名 Salmo salar L., Oncorhynchus keta。部位傳統供食部位（含精巢、鼻軟骨）。大分類可供食品使用之原料。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "血紅素鐵",
+            "matchedName": "",
+            "note": "血紅素鐵在添加物 0 筆。SalmoFer、鮭魚血同樣 0 筆。鐵鹽添加物是另外的營養添加劑，不是這張卡。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "SalmoFer",
+            "matchedName": "",
+            "note": "更新歷程沒有 SalmoFer、鮭魚血或血紅素鐵。查詢助手資料時間 2026-12-24 06:08。原料 1707 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
         "channel": "news",
         "notes": "從 2026-07-08 的新聞稿追到 NuLiv 產品頁、美國專利、兩篇已讀摘要的人體論文，以及麥司克的可力氧壯頁。不是已收錄的 JointIQ，也不是西洋參。",
         "scoutDate": "2026-12-08"
@@ -82823,6 +84509,188 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 Nutrition Insight 2026-12-01 的 Balchem 收購 Everwell 產業稿看到 Zinmax，再對原廠頁、NXT 原料頁、印度經銷頁、綠茵特殊成分頁與 1987 年吸收試驗。吡啶甲酸鉻已另有 Chromax 卡。綠茵的複合甘胺酸鋅不是這支。",
+        "scoutDate": "2026-12-24"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Everwell 產品頁：寫吡啶甲酸鋅吸收優於其他鋅形式，並寫免疫、生長、視覺與皮膚方向。這些是供應商句子。",
+          "Nutrition Insight 2026-12-01：把 Zinmax 列在 Everwell 組合，沒有另寫每日毫克。",
+          "Barrie 等 1987，PMID 3630857：15 名健康成人交叉試驗，每日元素鋅 50 mg，吡啶甲酸鋅、檸檬酸鋅、葡萄糖酸鋅或安慰劑各四週。文中寫吡啶甲酸鋅組的頭髮、尿與紅血球鋅上升，檸檬酸鋅與葡萄糖酸鋅沒有顯著變化。這是吡啶甲酸鋅化合物的文獻，沒有寫 Zinmax 這個商品名。"
+        ],
+        "dosageNote": "50 mg 元素鋅是文獻與成品標示的用量，高於台灣已列名鋅鹽常見的每日鋅 30 mg 上限。吡啶甲酸鋅本身沒有列名，不能把 30 mg 寫成這支的平台上限，也不能把 50 mg 寫成台灣可用劑量。",
+        "suggestedDosage": "Barrie 1987 用每日元素鋅 50 mg。Wonder Laboratories 成品標示寫 Zinmax 吡啶甲酸鋅、元素鋅 50 mg、每日 1 粒。Everwell 原料頁沒有另寫原料每日毫克。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "zinmax",
+      "images": [
+        {
+          "caption": "Everwell Zinmax 產品頁的圖。讀取日 2026-12-24 可下載，為 JPEG。",
+          "localPath": "",
+          "source": "official_site",
+          "url": "https://everwellhealth.com/wp-content/uploads/2025/12/zinmax-tile-3.jpg"
+        }
+      ],
+      "literature": {
+        "note": "這一筆是臨床，但是吡啶甲酸鋅化合物的吸收比較，論文沒有寫 Zinmax 商品名。2024 年 Nutrients 綜述轉述同一試驗，沒有另列。",
+        "refs": [
+          {
+            "note": "Agents Actions 1987。PMID 3630857。每日元素鋅 50 mg、四週交叉。讀取日 2026-12-24。",
+            "title": "Comparative absorption of zinc picolinate, zinc citrate and zinc gluconate in humans",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/3630857/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "zinc picolinate",
+        "commonZh": "吡啶甲酸鋅",
+        "scientific": "不適用植物學名。化合物是吡啶甲酸鋅，CAS 17949-65-4。USRE33988E 請求項寫 zinc picolinate。不是已收錄的吡啶甲酸鉻 Chromax，也不是綠茵頁的複合甘胺酸鋅，更不是鋅酵母。",
+        "trade": "Zinmax（Everwell Health／Nutrition21 的商品名。頁上寫 Zinmax®。Wonder Laboratories 成品標示寫 Zinmax is a registered trademark of Nutrition 21）"
+      },
+      "patent": {
+        "note": "USRE33988E 是美國農業部的金屬吡啶甲酸鹽專利，請求項含吡啶甲酸鋅。Wonder 成品標示寫該專利並寫 Nutrition 21 商標。這次沒有核該再發證是否仍有效，也沒有核 Zinmax 現行專利，不標成已核過的有專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-24",
+          "channel": "industry_report",
+          "publisher": "Nutrition Insight",
+          "title": "Balchem inks US$725M Everwell Health deal and closes US$200M Innophos buy",
+          "url": "https://www.nutritioninsight.com/news/balchem-everwell-health-innophos-acquisition.html",
+          "whatItContributes": "2026-12-01。產業稿列出 Everwell 組合含 Zinmax。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "supplier_site",
+          "publisher": "Everwell Health",
+          "title": "Zinmax",
+          "url": "https://everwellhealth.com/zinmax/",
+          "whatItContributes": "原廠頁。寫吡啶甲酸鋅、吸收比較的公司句子。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "other",
+          "publisher": "NXT Ingredients",
+          "title": "Zinmax by Everwell Health",
+          "url": "https://nxtingredients.com/specialty-ingredient/zinmax-by-nutrition21/",
+          "whatItContributes": "原料頁。成分寫 Zinc Picolinate，供應商 Everwell Health。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "other",
+          "publisher": "S. A. Ingredients",
+          "title": "Zinmax Bioavailable Zinc Picolinate",
+          "url": "https://www.saingred.com/principals-partners/zinmax-bioavailable-zinc-picolinate/",
+          "whatItContributes": "印度經銷頁列出 Zinmax。不是台灣公司。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "paper",
+          "publisher": "PubMed",
+          "title": "Comparative absorption of zinc picolinate, zinc citrate and zinc gluconate in humans",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3630857/",
+          "whatItContributes": "1987 年人體吸收比較。每日元素鋅 50 mg。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "other",
+          "publisher": "綠茵生技",
+          "title": "綠茵特殊成分系列",
+          "url": "https://www.greenynbio.com/product/agent/special/",
+          "whatItContributes": "台灣頁列出 Chromax 吡啶甲酸鉻與複合甘胺酸鋅。沒有寫 Zinmax。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-24 以 Zinmax、Zinmax®、吡啶甲酸鋅、zinc picolinate、Nutrition21、Everwell，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Everwell 產品頁、Nutrition Insight 2026-12-01、NXT 原料頁、S. A. Ingredients 印度經銷頁、綠茵特殊成分頁、統園產品頁、登盛維生素礦物質頁。綠茵特殊成分頁有吡啶甲酸鉻 Chromax 與複合甘胺酸鋅，沒有寫 Zinmax 或吡啶甲酸鋅。統園產品頁有 VitaCholine、OptiMSM，沒有寫 Zinmax。登盛礦物質頁有葡萄糖酸鋅、檸檬酸鋅與鋅酵母，沒有寫 Zinmax 或吡啶甲酸鋅。S. A. Ingredients 是印度公司，不是台灣公司。台灣比價頁看得到 Swanson、NOW 等吡啶甲酸鋅成品，頁上沒有寫 Zinmax。同化合物成品不等於 Zinmax 品牌代理。發布前又以「Zinmax 台灣代理」「吡啶甲酸鋅 經銷」「zinc picolinate Taiwan distributor」與 site:.tw 複查，仍沒有 Zinmax 台灣關聯頁。查詢範圍與日期如上，查核日 2026-12-24。",
+        "supplierCountry": "美國",
+        "supplierName": "Everwell Health（Nutrition21。Saddle Brook, NJ。Nutrition Insight 2026-12-01 寫 Balchem 簽約收購 Everwell）",
+        "taiwanPartyName": "本次查無台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "Zinmax、吡啶甲酸鋅、Zinc Picolinate 在原料與添加物都是 0 筆。吡啶甲酸鉻是添加物另一筆。鋅酵母與醋酸鋅等鋅鹽也是另外的列名，每日鋅 30 mg 不是這支的列名。查無不是准用。查詢日 2026-12-24。",
+        "lookupDate": "2026-12-24",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": false,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-24 連線 consumer.fda.gov.tw 在 TLS 握手失敗，沒有取得官方 HTML。查無結論來自查詢助手，並以開放資料 InfoId 4 與 InfoId 61 交叉看到吡啶甲酸鋅 0 筆、吡啶甲酸鉻是另外一筆。資料時間 2026-12-24 06:08。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Zinmax",
+            "matchedName": "",
+            "note": "商品名 0 筆。吡啶甲酸鋅、Zinc Picolinate 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "鋅酵母",
+            "matchedName": "鋅酵母",
+            "note": "這是鋅酵母，不是吡啶甲酸鋅。",
+            "restrictionNote": "學名 Saccharomyces cerevisiae。部位菌體。備註寫鋅之每日最高攝食量不得超過 30 mg。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "吡啶甲酸鋅",
+            "matchedName": "",
+            "note": "吡啶甲酸鋅在添加物 0 筆。Zinmax 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "吡啶甲酸",
+            "matchedName": "吡啶甲酸鉻",
+            "note": "已收錄的 Chromax 是吡啶甲酸鉻，不是這張卡。",
+            "restrictionNote": "外文名 Chromium Picolinate。這是鉻鹽，不是鋅鹽。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "鋅",
+            "matchedName": "醋酸鋅；甘胺酸鋅；檸檬酸鋅",
+            "note": "列名的是其他鋅鹽。",
+            "restrictionNote": "營養添加劑鋅鹽多寫膠囊錠狀每日鋅總含量不得高於 30 mg。沒有吡啶甲酸鋅。",
+            "resultCount": 18,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Zinmax",
+            "matchedName": "",
+            "note": "更新歷程沒有 Zinmax 或吡啶甲酸鋅。查詢助手資料時間 2026-12-24 06:08。原料 1707 筆、添加物 804 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
       }
     },
     {

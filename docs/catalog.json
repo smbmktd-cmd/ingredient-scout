@@ -6,6 +6,967 @@
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-25",
+      "example": false,
+      "notes": "正式五筆。主管道：Niagen、ProAntro 為新聞；Lactium、Benolea 為展覽；DeltaGold 為產業報導。未收未確認項目：菸醯胺單核苷酸、富含生育三烯酚之棕櫚油萃取物、牛樟樹。Lactium 不是已收錄的 Prodiet Hydrolysate B40。Benolea 不是已收錄的 Hytolive。DeltaGold 不是已收錄的 VitaliG。菸鹼醯胺添加物不是 Niagen。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 Ingredia Health 的 SupplySide Global 2026 頁看到 Lactium，再對壓力頁、睡眠頁、2019 年睡眠試驗、US5846939A 與晟桂台灣頁。已收錄的 Prodiet Hydrolysate B40 是同公司另一支微膠束酪蛋白水解物，沒有併進這張卡。",
+            "scoutDate": "2026-12-25"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Ingredia 壓力頁：寫 Lactium 是含 α-casozepine 的乳蛋白水解物，並寫 1999 至 2018 年 9 項臨床、超過 500 名成人。頁上寫壓力測試後血漿皮質醇與血壓上升較安慰劑組低。這些是供應商頁的句子。",
+              "Ingredia 睡眠頁：寫 9 項臨床裡有 2 項關於睡眠品質，並寫輕至中度睡眠困擾者的睡眠時間較安慰劑改善。",
+              "Nutrients 2019，PMC6682925：雙盲隨機交叉，48 人，Lactium 300 mg／日、四週。睡眠日誌的總睡眠時間、睡眠效率、入睡時間與夜間清醒在 Lactium 期有改善；量表與安慰劑沒有顯著組間差。"
+            ],
+            "dosageNote": "150 mg 與 300 mg 是供應商頁與文獻劑量，不是平台上限。id 17615 沒有每日毫克限制。",
+            "suggestedDosage": "Ingredia 壓力頁寫 150 mg／日、30 天；300 mg／日、15 至 30 天；以及壓力事件前一天與當天 600 mg／日、共 2 天。睡眠頁寫 300 mg／日、30 天。2019 年睡眠試驗用 300 mg／日、四週。晟桂頁寫建議用量 150 mg／天。"
+          },
+          "evidenceLevels": [
+            "animal",
+            "clinical"
+          ],
+          "example": false,
+          "id": "lactium",
+          "images": [
+            {
+              "caption": "Ingredia Health SupplySide Global 2026 頁的展會圖。讀取日 2026-12-25 可下載，為 JPEG。",
+              "localPath": "assets/lactium-supplyside-2026.jpg",
+              "source": "exhibition",
+              "url": "https://ingredia-health.com/wp-content/uploads/2026/10/SupplySide-Global-2026.jpg"
+            }
+          ],
+          "literature": {
+            "note": "Ingredia 寫一共 9 項臨床。這張卡的證據等級只標這篇已讀全文的 2019 年試驗。供應商頁的 9 項與 500 人沒有逐篇打開。",
+            "refs": [
+              {
+                "note": "Nutrients 2019。Lactium 300 mg／日、四週交叉試驗。讀取日 2026-12-25。",
+                "title": "A Double-Blind, Randomized, Placebo-Controlled Crossover Clinical Study of the Effects of Alpha-s1 Casein Hydrolysate on Sleep Disturbance",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6682925/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "milk protein hydrolysate containing alpha-casozepine",
+            "commonZh": "酪蛋白水解物（含 α-casozepine 十胜肽）",
+            "scientific": "不適用植物學名。Ingredia 壓力頁寫這是含 α-casozepine 的乳蛋白水解物。平台列名是酪蛋白水解物，不是這個商品名。",
+            "trade": "Lactium（Ingredia 的商品名。頁上寫 Lactium®。晟桂頁寫法國酪蛋白胜肽 Lactium®。不是已收錄的 Prodiet Hydrolysate B40）"
+          },
+          "patent": {
+            "note": "晟桂頁寫專利水解技術。這次打開 US5846939A。沒有核台灣對應案。",
+            "refs": [
+              {
+                "note": "1998-12-08 公開。Google Patents 寫 Expired - Lifetime。現行權利人寫 Ingredia SA。請求項是具 benzodiazepine 樣活性的十胜肽用於醫藥與食品補充品。讀取日 2026-12-25。",
+                "title": "US5846939A Use of a decapeptide with benzodiazepine-type activity for preparing medicines and food supplements",
+                "url": "https://patents.google.com/patent/US5846939A"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-25",
+              "channel": "exhibition",
+              "publisher": "Ingredia Health",
+              "title": "Supply Side Global 2026 edition",
+              "url": "https://ingredia-health.com/supply-side-global-2026-edition/",
+              "whatItContributes": "2026-10-05 稿。拉斯維加斯 2026-10-28 至 10-30，攤位 7737，列出 Lactium 用於壓力管理。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "supplier_site",
+              "publisher": "Ingredia Health",
+              "title": "Stress",
+              "url": "https://ingredia-health.com/human/stress/",
+              "whatItContributes": "乳蛋白水解物、α-casozepine、9 項臨床，以及 150／300／600 mg 劑量。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "supplier_site",
+              "publisher": "Ingredia Health",
+              "title": "Sleep",
+              "url": "https://ingredia-health.com/human/sleep/",
+              "whatItContributes": "睡眠頁寫 300 mg／日、30 天，以及 2 項睡眠臨床。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "paper",
+              "publisher": "Nutrients",
+              "title": "Alpha-s1 casein hydrolysate sleep crossover trial",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6682925/",
+              "whatItContributes": "300 mg／日、四週。睡眠日誌與活動紀錄的部分指標。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US5846939A",
+              "url": "https://patents.google.com/patent/US5846939A",
+              "whatItContributes": "十胜肽用於食品補充品的美國專利，狀態寫已屆期。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "other",
+              "publisher": "晟桂草本",
+              "title": "晟桂 Lactium 原料頁",
+              "url": "https://www.msunrich.com.tw/article_detail/201",
+              "whatItContributes": "寫法國 Ingredia、α-casozepine，以及建議用量 150 mg／天。沒有寫代理字樣。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "other",
+              "publisher": "晟桂草本",
+              "title": "Lactium 台灣官方網站",
+              "url": "https://www.lactium.com.tw/",
+              "whatItContributes": "頁尾寫晟桂草本科研股份有限公司。內容寫 Ingredia 與紓壓助眠。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-25 以 Lactium、Lactium®、酪蛋白胜肽、α-casozepine、Ingredia，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開晟桂 Lactium 原料頁、晟桂原料供應頁、lactium.com.tw、Ingredia SupplySide 2026 頁、綠茵代理頁、統園機能性素材頁、登盛關於頁。晟桂頁寫提供法國 Ingredia 專利 Lactium® 酪蛋白胜肽原料供應，並列台灣 B2B 原料與樣品。lactium.com.tw 頁尾寫晟桂草本科研股份有限公司。打開的晟桂頁沒有寫代理或總代理，原廠展會頁也沒有點名台灣公司，所以關係維持未確認。綠茵代理頁有法國橄欖葉萃取 Oleavita，沒有寫 Lactium。統園紓壓舒眠列有 PharmaGABA 與 ETAS，沒有寫 Lactium。登盛關於頁沒有寫 Lactium。發布前又以「Lactium 台灣代理」「酪蛋白胜肽 經銷」「Ingredia Taiwan distributor」複查，仍是晟桂供應頁。查核日 2026-12-25。",
+            "supplierCountry": "法國",
+            "supplierName": "Ingredia（Ingredia Health。壓力頁寫 Made in France）",
+            "taiwanPartyName": "晟桂草本科研股份有限公司"
+          },
+          "tfda": {
+            "evidenceNotes": "Lactium 與 casozepine 在原料、添加物都是 0 筆。酪蛋白水解物（id 17615）有列，外文 Casein Hydrolysates，部位由牛乳所製取，備註空白，沒有未確認標記。這張卡是含 α-casozepine 的乳蛋白水解物，對到這筆一般名，不是商品名列名。查詢日 2026-12-25。",
+            "lookupDate": "2026-12-25",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-25 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。酪蛋白水解物依查詢助手 details id 17615，並以食藥署開放資料 InfoId 4 交叉看到同一筆可供食品使用。Lactium 在開放資料 0 筆。資料時間 2026-12-25 06:01。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Lactium",
+                "matchedName": "",
+                "note": "商品名 0 筆。casozepine、α-casozepine 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "酪蛋白水解物",
+                "matchedName": "酪蛋白水解物",
+                "note": "一般名有列，沒有寫 Lactium 或 α-casozepine。",
+                "restrictionNote": "id 17615：外文 Casein Hydrolysates。部位由牛乳所製取。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "酪蛋白",
+                "matchedName": "酪蛋白；酪蛋白水解物；酪蛋白磷酸胜肽",
+                "note": "同區三筆都沒有未確認標記。",
+                "restrictionNote": "三筆都在禽、畜類及其來源製取之原料。酪蛋白與酪蛋白磷酸胜肽不是這張卡的水解物規格。",
+                "resultCount": 3,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "酪蛋白",
+                "matchedName": "酪蛋白鈣",
+                "note": "這是酪蛋白鈣，不是 Lactium。Lactium 在添加物 0 筆。",
+                "restrictionNote": "營養添加劑。形態屬膠囊狀、錠狀且標示有每日食用限量之食品，在每日食用量中，其鈣之總含量不得高於 1800 mg。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Lactium",
+                "matchedName": "",
+                "note": "更新歷程沒有 Lactium 或酪蛋白水解物。資料時間戳 fetched 2026-12-25 06:01，detailsScraped 2026-12-25 06:07。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2026-12-01 的 Niagen Bioscience 新聞進到原料頁、兩篇人體試驗與 US11274117B2，再對亞旭與卓昇台灣頁。NMN 是未確認項目，沒有併進這張卡。菸鹼醯胺添加物也沒有當成這支的列名。",
+            "scoutDate": "2026-12-25"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Niagen Bioscience 原料頁：寫 Niagen 是專利保護的菸鹼醯胺核苷氯化物，並寫可提高 NAD+。頁上寫 50 項以上臨床與 USP NR Chloride 專論。這些是供應商頁的句子。",
+              "NutraIngredients 2026-12-01：寫 Niagen Bioscience 就 FDA 對 NMN 的立場提起訴訟，法院駁回政府的不受理動議。這篇新聞談的是 NMN 與 DSHEA，不是 Niagen 的每日劑量。",
+              "Nature Communications 2016，PMID 27721479：單次口服 100、300、1000 mg NR，血液 NAD+ 代謝物呈劑量相關上升。",
+              "Nature Communications 2018，PMC5876407：隨機交叉，NR 500 mg、一日兩次、六週，血液 NAD+ 上升。文中寫這個劑量超過當時標示建議量。"
+            ],
+            "dosageNote": "文獻劑量不是台灣法規上限。平台沒有菸鹼醯胺核苷這一筆。添加物菸鹼醯胺的 100 mg N.E. 不能套到這支。",
+            "suggestedDosage": "2016 年試驗用單次 100、300、1000 mg。2018 年試驗用 500 mg、一日兩次，合計每日 1000 mg。原廠原料頁這次沒有寫每日毫克。"
+          },
+          "evidenceLevels": [
+            "animal",
+            "clinical"
+          ],
+          "example": false,
+          "id": "niagen",
+          "images": [
+            {
+              "caption": "Niagen Bioscience 官網分享圖。讀取日 2026-12-25 可下載，為 PNG。",
+              "localPath": "assets/niagen-ingredient.png",
+              "source": "official_site",
+              "url": "https://www.niagenbioscience.com/cdn/shop/files/NB_Social_1200x628_opt-2_1200x628.png?v=1741884465"
+            }
+          ],
+          "literature": {
+            "note": "原廠寫 50 項以上臨床。這張卡只標這兩篇已讀摘要或全文的人體試驗。",
+            "refs": [
+              {
+                "note": "Nat Commun 2016。PMID 27721479。單次 100、300、1000 mg。讀取日 2026-12-25。",
+                "title": "Nicotinamide riboside is uniquely and orally bioavailable in mice and humans",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/27721479/"
+              },
+              {
+                "note": "Nat Commun 2018。NIAGEN 500 mg、一日兩次、六週。讀取日 2026-12-25。",
+                "title": "Chronic nicotinamide riboside supplementation is well-tolerated and elevates NAD+ in healthy middle-aged and older adults",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5876407/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "nicotinamide riboside chloride",
+            "commonZh": "菸鹼醯胺核苷氯化物",
+            "scientific": "不適用植物學名。化合物是菸鹼醯胺核苷氯化物。原廠寫專利保護的 nicotinamide riboside。不是添加物菸鹼醯胺，也不是未確認的菸醯胺單核苷酸。",
+            "trade": "Niagen（Niagen Bioscience，原 ChromaDex 的商品名。頁上寫 Niagen®。消費品牌 Tru Niagen 是成品名，不是另一支原料）"
+          },
+          "patent": {
+            "note": "原廠寫專利保護。這次打開 US11274117B2。沒有核台灣對應案。",
+            "refs": [
+              {
+                "note": "2022-03-15 核准。Google Patents 寫 Active。現行權利人寫 ChromaDex Inc。讀取日 2026-12-25。",
+                "title": "US11274117B2 Efficient and scalable syntheses of nicotinoyl ribosides and reduced nicotinoyl ribosides, modified derivatives thereof, phosphorylated analogs thereof, adenylyl dinucleotide conjugates thereof, and novel crystalline forms thereof",
+                "url": "https://patents.google.com/patent/US11274117B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-25",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "Niagen lawsuit challenges FDA’s reversal on NMN, with broader DSHEA implications",
+              "url": "https://www.nutraingredients.com/Article/2026/12/01/niagen-lawsuit-challenges-fdas-reversal-on-nmn-with-broader-dshea-implications/",
+              "whatItContributes": "2026-12-01。Niagen Bioscience 就 NMN 與 DSHEA 的訴訟進度。用來對到公司現名，不是劑量來源。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "supplier_site",
+              "publisher": "Niagen Bioscience",
+              "title": "Niagen (Nicotinamide Riboside)",
+              "url": "https://www.niagenbioscience.com/pages/niagen-ingredient",
+              "whatItContributes": "專利 NR 氯化物、USP 專論、NAD+ 說法。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "supplier_site",
+              "publisher": "Niagen Bioscience",
+              "title": "Niagen Bioscience homepage",
+              "url": "https://www.niagenbioscience.com/",
+              "whatItContributes": "公司現名 Formerly ChromaDex，以及分享圖。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "paper",
+              "publisher": "Nature Communications",
+              "title": "Nicotinamide riboside oral bioavailability",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27721479/",
+              "whatItContributes": "單次 100、300、1000 mg 的人體藥動。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "paper",
+              "publisher": "Nature Communications",
+              "title": "Chronic nicotinamide riboside supplementation",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5876407/",
+              "whatItContributes": "NIAGEN 每日 1000 mg、六週的耐受與 NAD+。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US11274117B2",
+              "url": "https://patents.google.com/patent/US11274117B2/en",
+              "whatItContributes": "ChromaDex 的 NR 合成與晶型專利，狀態寫有效。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "other",
+              "publisher": "亞旭生物科技",
+              "title": "亞旭 ChromaDex 品牌頁",
+              "url": "https://www.abscience.com.tw/brand/chromadex/",
+              "whatItContributes": "該公司自述 ChromaDex 台灣代理商。沒有寫 Niagen。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "other",
+              "publisher": "卓昇有限公司",
+              "title": "卓昇 ChromaDex 品牌頁",
+              "url": "https://www.interlab.com.tw/product-category/chromadex/",
+              "whatItContributes": "轉述 Niagen 是 ChromaDex 旗艦成分。產品項目空白。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-25 以 Niagen、Niagen®、菸鹼醯胺核苷、nicotinamide riboside、ChromaDex、Niagen Bioscience、Tru Niagen，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開亞旭 ChromaDex 頁、卓昇 ChromaDex 頁、Niagen Bioscience 原料頁、Tru Niagen 國際通路頁、綠茵代理頁、統園機能性素材頁、登盛關於頁。亞旭頁標題寫「ChromaDex 台灣代理商」，內文介紹 ChromaDex 業務，沒有點名 Niagen。卓昇頁轉述 ChromaDex 是菸鹼醯胺核苷創新者、旗艦成分 Niagen，產品項目寫找不到。兩處都沒有原廠點名。Tru Niagen 國際頁列香港與澳門屈臣氏，沒有列台灣。iHerb 台灣站與比價頁看得到 Tru Niagen 成品，成品販售不等於原料代理。統園、綠茵、登盛打開的頁面沒有寫 Niagen。發布前又以「Niagen 台灣代理」「菸鹼醯胺核苷 經銷」「nicotinamide riboside Taiwan distributor」複查，沒有新的原料代理頁。查核日 2026-12-25。",
+            "supplierCountry": "美國",
+            "supplierName": "Niagen Bioscience（原 ChromaDex。2018 年試驗寫 Irvine, CA）",
+            "taiwanPartyName": "亞旭生物科技股份有限公司（該公司自述 ChromaDex 台灣代理商；打開的頁面沒有寫 Niagen 或菸鹼醯胺核苷）。卓昇有限公司的 ChromaDex 品牌頁轉述 Niagen 是旗艦成分，產品項目空白"
+          },
+          "tfda": {
+            "evidenceNotes": "Niagen、菸鹼醯胺核苷、nicotinamide riboside 在原料與添加物都是 0 筆，也沒有未確認標記。添加物菸鹼醯胺與抗壞血酸菸鹼醯胺是另外兩筆。原料「菸醯胺單核苷酸」是未確認分類，不是這張卡。查無不是准用。查詢日 2026-12-25。",
+            "lookupDate": "2026-12-25",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-25 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查無依查詢助手，並以食藥署開放資料 InfoId 4 與 61 交叉：菸鹼醯胺核苷與 Niagen 都是 0 筆；添加物菸鹼醯胺仍在。資料時間 2026-12-25 06:01。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Niagen",
+                "matchedName": "",
+                "note": "商品名 0 筆。菸鹼醯胺核苷、nicotinamide riboside、nicotinamide riboside chloride 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "菸醯胺單核苷酸",
+                "matchedName": "菸醯胺單核苷酸",
+                "note": "這是 NMN，不是菸鹼醯胺核苷。NMN 未收進本日名單。",
+                "restrictionNote": "未確認安全性尚不得使用之原料。外文 β−Nicotinamide Mononucleotide (NMN)。部位純化物。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "菸鹼醯胺",
+                "matchedName": "菸鹼醯胺；抗壞血酸菸鹼醯胺",
+                "note": "這兩筆是菸鹼醯胺型態，不是菸鹼醯胺核苷。Niagen 在添加物 0 筆。",
+                "restrictionNote": "菸鹼醯胺：膠囊錠狀每日菸鹼素總含量不得高於 100 mg N.E.；其他一般食品每日或每 300 g 不得高於 25.5 mg N.E.。",
+                "resultCount": 2,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "nicotinamide riboside",
+                "matchedName": "",
+                "note": "添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Niagen",
+                "matchedName": "",
+                "note": "更新歷程沒有 Niagen 或菸鹼醯胺核苷。資料時間戳 2026-12-25 06:01。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Nutrition Insight 2026-12-01 的 Everwell 組合看到 DeltaGold，再對原廠頁、2015 年劑量試驗、US6350453B1 與必爾思頁。棕櫚生育三烯酚是未確認項目，沒有併進這張卡。已收錄的 VitaliG 是同公司另一支。",
+            "scoutDate": "2026-12-25"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Everwell 產品頁：寫 DeltaGold 是胭脂樹來源的生育三烯酚，支持心血管、代謝與骨骼相關說法。這些是供應商頁的句子。",
+              "Nutrition Insight 2026-12-01：寫 Everwell 品牌原料組合包括 DeltaGold，Balchem 簽約收購 Everwell。",
+              "Journal of Advances in Medicine and Medical Research 摘要：31 名高膽固醇受試者，δ-生育三烯酚 125、250、500、750 mg／日各四週。文中寫 250 mg／日對總膽固醇、LDL 與三酸甘油酯的降幅最大。Nutraceutical Business Review 2015 寫該試驗使用 American River Nutrition 的 DeltaGold。"
+            ],
+            "dosageNote": "250 mg 是文獻劑量，不是平台上限。id 17268 沒有毫克，只寫香辛調味、適量。棕櫚未確認那一筆的限制不能套到這支。",
+            "suggestedDosage": "上述劑量試驗用 125 至 750 mg／日，文中把 250 mg／日寫成該試驗的最適劑量。Everwell 產品頁這次沒有寫每日毫克。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "deltagold",
+          "images": [
+            {
+              "caption": "Everwell DeltaGold 產品頁的型錄圖。讀取日 2026-12-25 可下載，為 JPEG。",
+              "localPath": "assets/deltagold-brochure.jpg",
+              "source": "official_site",
+              "url": "https://everwellhealth.com/wp-content/uploads/2026/01/DeltaGold-Brochure.jpg"
+            }
+          ],
+          "literature": {
+            "note": "期刊摘要沒有寫商品名。商品名對照來自 2015 年產業報導。",
+            "refs": [
+              {
+                "note": "2015 年卷期。摘要寫 31 人、125 至 750 mg／日。讀取日 2026-12-25。",
+                "title": "Dose-dependent Modulation of Lipid Parameters, Cytokines and RNA by δ-tocotrienol in Hypercholesterolemic Subjects Restricted to AHA Step-1 Diet",
+                "url": "https://journaljammr.com/index.php/JAMMR/article/view/1211"
+              },
+              {
+                "note": "2015-01-12。寫試驗使用 American River Nutrition 的 DeltaGold，約 90% delta、10% gamma。讀取日 2026-12-25。",
+                "title": "Clinical study confirms cardiovascular benefits of annatto tocotrienols",
+                "url": "https://nutraceuticalbusinessreview.com/clinical-study-confirms-cardiovascular-benefits-of-annatto-tocotrienols--104638"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "annatto-derived tocotrienols",
+            "commonZh": "生育三烯酚（胭脂樹來源）",
+            "scientific": "Bixa orellana。Everwell 頁寫來自 annatto，富含 delta 與 gamma 生育三烯酚。Nutraceutical Business Review 2015 寫 DeltaGold 約 90% delta、10% gamma。不是未確認的棕櫚油生育三烯酚萃取物。",
+            "trade": "DeltaGold（Everwell Health 的商品名。頁上寫 DeltaGold®。必爾思頁寫美國 ARN 研發。不是已收錄的 VitaliG）"
+          },
+          "patent": {
+            "note": "必爾思頁另寫 2005/0037102、2006/0241174，這次沒有打開那兩件公開文本。已收錄的 VitaliG 用的是另一件 US7989006B2，沒有併成這支的第二件。",
+            "refs": [
+              {
+                "note": "2002-02-26 公開。Google Patents 寫 Expired - Lifetime。權利人寫 American River Nutrition Inc。標題同時涵蓋生育三烯酚與香葉基香葉醇。讀取日 2026-12-25。",
+                "title": "US6350453B1 Tocotrienols and geranylgeraniol from Bixa orellana byproducts",
+                "url": "https://patents.google.com/patent/US6350453B1"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-25",
+              "channel": "industry_report",
+              "publisher": "Nutrition Insight",
+              "title": "Balchem inks US$725M Everwell Health deal and closes US$200M Innophos buy",
+              "url": "https://www.nutritioninsight.com/news/balchem-everwell-health-innophos-acquisition.html",
+              "whatItContributes": "2026-12-01。Everwell 品牌組合列出 DeltaGold。Balchem 簽約收購 Everwell。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "supplier_site",
+              "publisher": "Everwell Health",
+              "title": "DeltaGold",
+              "url": "https://everwellhealth.com/deltagold/",
+              "whatItContributes": "胭脂樹來源、delta 與 gamma 生育三烯酚，以及心血管、代謝、骨骼說法。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "paper",
+              "publisher": "Journal of Advances in Medicine and Medical Research",
+              "title": "Dose-dependent δ-tocotrienol lipid trial",
+              "url": "https://journaljammr.com/index.php/JAMMR/article/view/1211",
+              "whatItContributes": "125 至 750 mg／日，文中寫 250 mg／日效果最大。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "industry_report",
+              "publisher": "Nutraceutical Business Review",
+              "title": "Clinical study confirms cardiovascular benefits of annatto tocotrienols",
+              "url": "https://nutraceuticalbusinessreview.com/clinical-study-confirms-cardiovascular-benefits-of-annatto-tocotrienols--104638",
+              "whatItContributes": "把上述試驗對到 DeltaGold，並寫約 90% delta、10% gamma。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US6350453B1",
+              "url": "https://patents.google.com/patent/US6350453B1",
+              "whatItContributes": "American River Nutrition 的胭脂樹副產物生育三烯酚專利，狀態寫已屆期。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "other",
+              "publisher": "必爾思生物科技",
+              "title": "必爾思服務頁",
+              "url": "http://www.biosis.com.tw/servicer.html",
+              "whatItContributes": "把 DeltaGold 列在品牌原料。沒有寫代理字樣。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-25 以 DeltaGold、DeltaGold®、生育三烯酚、tocotrienol、胭脂樹、annatto、American River、Everwell，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開必爾思服務頁與英文服務頁、Everwell DeltaGold 頁、Nutrition Insight 2026-12-01、綠茵代理頁、統園機能性素材頁、登盛關於頁。必爾思頁把「專利婀娜多萃取物 (DeltaGold®)」列在專業安心品牌原料，寫美國 ARN 研發，沒有寫代理或總代理。原廠頁沒有點名台灣公司。統園有 Hytolive，沒有寫 DeltaGold。綠茵與登盛打開的頁面沒有寫 DeltaGold。台灣零售頁看得到 Eannatto 成品，成品販售不等於原料代理。已收錄的 VitaliG 是同公司香葉基香葉醇，不是這支。發布前又以「DeltaGold 台灣代理」「生育三烯酚 經銷」「annatto tocotrienol Taiwan distributor」複查，仍是必爾思列名頁。查核日 2026-12-25。",
+            "supplierCountry": "美國",
+            "supplierName": "Everwell Health（原 American River Nutrition。Nutrition Insight 2026-12-01 寫 Balchem 簽約收購 Everwell，地址 Saddle Brook, New Jersey）",
+            "taiwanPartyName": "必爾思生物科技有限公司"
+          },
+          "tfda": {
+            "evidenceNotes": "DeltaGold 與生育三烯酚商品名在原料、添加物都是 0 筆。紅木；胭脂樹（id 17268）種子有列，備註只寫香辛調味、適量。生育三烯酚關鍵字落到未確認的「富含生育三烯酚之棕櫚油萃取物」（id 16416），那是棕櫚來源，不是胭脂樹這支。濃縮生育三烯酚不能直接套成種子調味列名。查詢日 2026-12-25。",
+            "lookupDate": "2026-12-25",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-25 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。紅木與棕櫚生育三烯酚依查詢助手 details id 17268、16416，並以食藥署開放資料 InfoId 4 交叉看到這兩筆。DeltaGold 在開放資料 0 筆。資料時間 2026-12-25 06:01。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "DeltaGold",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "生育三烯酚",
+                "matchedName": "富含生育三烯酚之棕櫚油萃取物",
+                "note": "這是棕櫚來源，不是 DeltaGold。棕櫚這筆未收進本日名單。",
+                "restrictionNote": "id 16416：未確認安全性尚不得使用之原料。學名 Elaeis guineensis L.。部位由棕櫚油製取。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "紅木",
+                "matchedName": "紅木；胭脂樹",
+                "note": "有列名的是種子調味，不是生育三烯酚濃縮物。",
+                "restrictionNote": "id 17268：annatto, lipstick tree。Bixa orellana。部位種子。可作為賦予食品特殊香味或風味，惟該等品項僅以達香辛調味目的，適量使用為宜。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Bixa orellana",
+                "matchedName": "紅木；胭脂樹",
+                "note": "學名對到種子調味列名。",
+                "restrictionNote": "與「紅木」同一筆。香辛調味、適量。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "生育三烯酚",
+                "matchedName": "",
+                "note": "添加物 0 筆。DeltaGold、tocotrienol 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "DeltaGold",
+                "matchedName": "",
+                "note": "更新歷程沒有 DeltaGold、生育三烯酚或紅木。資料時間戳 2026-12-25 06:01。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 橄欖葉參展名單看到 IFF Health Sciences，再對手冊、2008 年試驗與大自然台灣頁。已收錄的 Hytolive 是果渣羥基酪醇，沒有併進這張卡。創百的 Euromed 橄欖葉也沒有寫成 Benolea。",
+            "scoutDate": "2026-12-25"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "IFF 手冊：寫 Benolea EFLA 943 是橄欖葉萃取，標準化 Oleuropein 16–24%，建議 500–1000 mg／日，並寫支持血壓與膽固醇相關說法。這些是供應商手冊的句子。",
+              "大自然產品頁：寫西班牙 Olea europaea 橄欖葉、HyperPure 純化、Oleuropein 16–24%、多酚 ≥30%。",
+              "Phytotherapy Research 2008 摘要：開放試驗，邊緣性高血壓同卵雙胞胎，EFLA943 500 或 1000 mg／日、8 週。文中寫 1000 mg 組血壓下降，LDL 有劑量相關差異。"
+            ],
+            "dosageNote": "500–1000 mg 是供應商與文獻劑量，不是平台上限。id 16682 沒有毫克限制。果渣那一筆的羥基酪醇 20 毫克不能套到葉萃取。",
+            "suggestedDosage": "IFF 手冊寫 500–1000 mg／日。2008 年試驗用 500 或 1000 mg／日、8 週。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "benolea",
+          "images": [
+            {
+              "caption": "大自然 Benolea 產品頁的原料圖。讀取日 2026-12-25 可下載，為 JPEG。",
+              "localPath": "assets/benolea-healthmate.jpg",
+              "source": "other",
+              "url": "https://www.healthmate.com.tw/web/image/product.template/3/image_1024"
+            }
+          ],
+          "literature": {
+            "note": "IFF 手冊另引 2011、2012 年文獻，這次沒有打開全文。大自然頁的 2002 年大鼠文獻不列入臨床等級。",
+            "refs": [
+              {
+                "note": "Phytother Res 2008。EFLA943 500 或 1000 mg／日、8 週。讀取日 2026-12-25。",
+                "title": "Food supplementation with an olive (Olea europaea L.) leaf extract reduces blood pressure in borderline hypertensive monozygotic twins",
+                "url": "https://www.olivelife.gr/wp-content/uploads/2021/08/Food-Supplementation-with-an-Olive-Olea-europaea-L.-Leaf-Extract-Reduces-Blood-Pressure-in-Borderline-Hypertensive-Monozygotic-Twins.pdf"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "olive leaf extract",
+            "commonZh": "橄欖葉萃取物",
+            "scientific": "Olea europaea L.。IFF 手冊與大自然頁都寫橄欖葉。大自然頁寫西班牙來源。不是橄欖果實渣，也不是統園頁的 Hytolive。",
+            "trade": "Benolea（IFF Health Sciences 的商品名。手冊寫 Benolea® EFLA® 943。大自然頁寫 Benolea® 專利橄欖葉。不是已收錄的 Hytolive）"
+          },
+          "patent": {
+            "note": "大自然頁與 IFF 手冊寫 HyperPure 專利純化。這次沒有打開專利號頁，維持 unknown。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-25",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global",
+              "title": "SupplySide Global 2026: Exhibitors, Olive Leaf",
+              "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/public/Exhibitors.aspx?SubCatID=1873",
+              "whatItContributes": "橄欖葉分類參展名單列 IFF Health Sciences，攤位 6449。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "supplier_site",
+              "publisher": "IFF Health Sciences",
+              "title": "Benolea handout",
+              "url": "https://healthsciences.iff.com/fileadmin/user_upload/Editor/Documents/Benolea_-_Handout_-_Care4U_-_IFF_Health.pdf",
+              "whatItContributes": "EFLA 943、Oleuropein 16–24%、500–1000 mg／日。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "paper",
+              "publisher": "Phytotherapy Research",
+              "title": "Olive leaf extract twin trial",
+              "url": "https://www.olivelife.gr/wp-content/uploads/2021/08/Food-Supplementation-with-an-Olive-Olea-europaea-L.-Leaf-Extract-Reduces-Blood-Pressure-in-Borderline-Hypertensive-Monozygotic-Twins.pdf",
+              "whatItContributes": "EFLA943 500 與 1000 mg 的雙胞胎試驗摘要與方法。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "other",
+              "publisher": "大自然生技素材",
+              "title": "Benolea 專利橄欖葉",
+              "url": "https://www.healthmate.com.tw/zh_TW/shop/benolea-olive-leaf-extract-65",
+              "whatItContributes": "台灣產品頁。西班牙來源、16–24%、多酚 ≥30%。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "other",
+              "publisher": "大自然生技素材",
+              "title": "大自然關於我們",
+              "url": "https://www.healthmate.com.tw/zh_TW/company-profile",
+              "whatItContributes": "該公司自述 IFF Health 在台專業代理。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "other",
+              "publisher": "創百",
+              "title": "創百橄欖葉萃取物",
+              "url": "https://www.chambio.com/products/olive-leaf-extract/",
+              "whatItContributes": "台灣頁寫 Euromed 橄欖葉，沒有寫 Benolea。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-25 以 Benolea、Benolea®、EFLA 943、橄欖葉、olive leaf、IFF、Frutarom，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開大自然 Benolea 產品頁、大自然關於我們、IFF Benolea 手冊、SupplySide 橄欖葉參展名單、創百橄欖葉頁、綠茵代理頁、統園機能性素材頁。大自然關於我們寫目前為 IFF Health（原 Frutarom Health）在台專業代理，歷史沿革寫 1998/11 成為 IFF 等原料台灣代理商。這是該公司自述，沒有看到原廠點名。大自然產品頁列出 Benolea® 專利橄欖葉，規格 Oleuropein 16–24%、多酚 ≥30%。創百橄欖葉頁寫 Euromed，沒有寫 Benolea。綠茵代理頁有法國橄欖葉萃取 Oleavita，沒有寫 Benolea。統園有 Hytolive，沒有寫 Benolea。同化合物或同部位不等於這個商品名的代理。發布前又以「Benolea 台灣代理」「橄欖葉萃取 經銷」「olive leaf Taiwan distributor」複查，仍是大自然產品頁。查核日 2026-12-25。",
+            "supplierCountry": "美國",
+            "supplierName": "IFF Health Sciences（原 Frutarom Health。SupplySide Global 2026 攤位頁寫 Ridgefield, NJ）",
+            "taiwanPartyName": "大自然生技素材有限公司"
+          },
+          "tfda": {
+            "evidenceNotes": "Benolea 與橄欖葉在原料是 0 筆。關鍵字「橄欖」落到 id 16682，學名含 Olea europaea L.，部位根、莖、葉，備註寫果實可供為一般食品原料，沒有未確認標記。這張卡是葉萃取，對到葉這一部位。油橄欖果實渣萃取物是另外一筆。查詢日 2026-12-25。",
+            "lookupDate": "2026-12-25",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-25 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。橄欖 id 16682 依查詢助手 details，並以食藥署開放資料 InfoId 4 交叉看到同一筆，部位根、莖、葉。Benolea 在開放資料 0 筆。資料時間 2026-12-25 06:01。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Benolea",
+                "matchedName": "",
+                "note": "商品名 0 筆。橄欖葉、oleuropein、橄欖苦苷同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "橄欖",
+                "matchedName": "橄欖；菲律賓橄欖；橄欖油；油橄欖果實渣萃取物(含羥基酪醇)",
+                "note": "四筆都沒有未確認標記。果渣那一筆不是這張卡。",
+                "restrictionNote": "id 16682 橄欖：部位根、莖、葉。果實可供為一般食品原料。油橄欖果實渣萃取物另有羥基酪醇 15–40%、每日以羥基酪醇計 20 毫克以下等限制。",
+                "resultCount": 4,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Olea europaea",
+                "matchedName": "橄欖；橄欖油；油橄欖果實渣萃取物(含羥基酪醇)",
+                "note": "沒有單獨的橄欖葉商品名列。",
+                "restrictionNote": "葉對到 id 16682 的根、莖、葉。",
+                "resultCount": 3,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "橄欖",
+                "matchedName": "迷迭香萃取物",
+                "note": "關鍵字誤中迷迭香，不是橄欖葉。Benolea 在添加物 0 筆。",
+                "restrictionNote": "抗氧化劑。使用範圍與限量寫鼠尾草酸與鼠尾草酚。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "橄欖",
+                "matchedName": "油橄欖果實渣萃取物(含羥基酪醇)",
+                "note": "異動的是果渣規格，不是 id 16682 橄欖葉部位。Benolea 商品名在更新歷程 0 筆。",
+                "restrictionNote": "2026-12-24 06:24 更新歷程有 id 17387 的附件欄異動。",
+                "resultCount": 1,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 Fermedics 2026-11-10 的 Repha HEPAROM 新聞看到 ProAntro，再對官網 FAQ、2022 年人體試驗、US9365481B2、國鼎英文官網與商標資料。牛樟樹是未確認項目，沒有併進這張卡。",
+            "scoutDate": "2026-12-25"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Fermedics 2026-11-10：寫 ProAntro 是固態發酵六個月的牛樟芝菌絲體，標準化三萜 ≥1.5%、antroquinonol ≥0.3%，建議每日 300 mg。成品 HEPAROM 每份含 ProAntro 300 mg。這些是經銷稿的句子。",
+              "ProAntro FAQ：寫 80 名韓國受試者、每日 300 mg、12 週，看 ALT、AST 與 TG；另寫 30 人、每日最高 3000 mg、90 天的安全試驗。",
+              "Frontiers in Pharmacology 2022：隨機雙盲，80 人，Golden-Antrodia camphorata 300 mg／日、12 週。文中寫 AST、ALT 與三酸甘油酯較安慰劑下降。"
+            ],
+            "dosageNote": "300 mg 是供應商與文獻劑量，不是平台上限。id 17427 沒有毫克限制，但有備查與標示要求。",
+            "suggestedDosage": "Fermedics 與 FAQ 寫建議每日 300 mg。2022 年試驗用 300 mg／日、12 週。FAQ 的安全試驗寫每日最高 3000 mg、90 天。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "proantro",
+          "images": [
+            {
+              "caption": "ProAntro FAQ 頁的分享圖。讀取日 2026-12-25 可下載，為 JPEG。",
+              "localPath": "assets/proantro-clinical.jpg",
+              "source": "official_site",
+              "url": "https://uni-storage.wasateam.com/general/1779954271JC7ry/1200%20X630%20ProAntro%20%281%29.jpg"
+            }
+          ],
+          "literature": {
+            "note": "FAQ 另寫日本酒精代謝與疲勞試驗，這次沒有打開那些全文。官網的細胞與動物句子不另列成文獻出處。",
+            "refs": [
+              {
+                "note": "Front Pharmacol 2022。300 mg／日、12 週、80 人。讀取日 2026-12-25。",
+                "title": "Clinical Benefits of Golden-Antrodia Camphorata Containing Antroquinonol in Liver Protection and Liver Fat Reduction After Alcoholic Hepatitis",
+                "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2022.757494/full"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "freeze-dried Antrodia camphorata mycelium",
+            "commonZh": "牛樟芝菌絲體（固態發酵凍乾）",
+            "scientific": "Antrodia camphorata。平台並列 Antrodia cinnamomea、Taiwanofungus camphoratus。FAQ 寫這支完全來自菌絲體。不是未確認的牛樟樹。",
+            "trade": "ProAntro（國鼎生物科技的商品名。頁上寫 ProAntro®。Fermedics 寫 Golden Biotech）"
+          },
+          "patent": {
+            "note": "Fermedics 寫專利固態發酵。這次打開的是國鼎的環己烯酮組成專利，不是發酵製程本身的請求項核對。",
+            "refs": [
+              {
+                "note": "2016-06-14 核准。Google Patents 寫 Active。權利人寫 Golden Biotechnology Corp。說明書寫環己烯酮化合物可自 Antrodia camphorata 萃取。讀取日 2026-12-25。",
+                "title": "US9365481B2 Cyclohexenone compositions and process for making thereof",
+                "url": "https://patents.google.com/patent/US9365481B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-25",
+              "channel": "news",
+              "publisher": "Fermedics",
+              "title": "Repha Launches HEPAROM Leberkomplex featuring ProAntro",
+              "url": "https://fermedics.com/2026/11/10/repha-launches-heparom-leberkomplex-proantro/",
+              "whatItContributes": "2026-11-10。德國 Repha 成品使用 ProAntro 300 mg。並寫台灣合作夥伴 Golden Biotech、規格與每日 300 mg。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "news",
+              "publisher": "Fermedics",
+              "title": "Fermedics Secures Exclusive Distribution Rights for ProAntro in Key European Territories",
+              "url": "https://fermedics.com/2024/03/19/exclusive-distribution-rights-proantro/",
+              "whatItContributes": "Golden Biotechnology Corporation 位於台北。歐洲部分地區獨家經銷。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "supplier_site",
+              "publisher": "ProAntro",
+              "title": "ProAntro",
+              "url": "https://www.proantro.com/",
+              "whatItContributes": "牛樟芝原料應用、歐盟 Novel Food 說法，以及臨床摘要。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "supplier_site",
+              "publisher": "ProAntro",
+              "title": "ProAntro FAQs",
+              "url": "https://www.proantro.com/faq",
+              "whatItContributes": "凍乾菌絲體、固態發酵、300 mg 與 3000 mg 試驗描述。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "paper",
+              "publisher": "Frontiers in Pharmacology",
+              "title": "Golden-Antrodia camphorata liver trial",
+              "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2022.757494/full",
+              "whatItContributes": "300 mg／日、12 週的人體試驗。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US9365481B2",
+              "url": "https://patents.google.com/patent/US9365481B2/en",
+              "whatItContributes": "國鼎的牛樟芝環己烯酮專利，狀態寫有效。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "other",
+              "publisher": "Golden Biotechnology",
+              "title": "Golden Biotechnology Corporation",
+              "url": "https://www.goldenbiotech.com/en",
+              "whatItContributes": "英文官網地址在新北淡水。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "other",
+              "publisher": "FindCompany",
+              "title": "ProAntro 商標資料",
+              "url": "https://www.findcompany.com.tw/trademark/02460654_113080163",
+              "whatItContributes": "註冊號 02460654，權利人國鼎生物科技股份有限公司。"
+            }
+          ],
+          "supply": {
+            "relationship": "supplier_is_taiwan",
+            "relationshipNote": "2026-12-25 以 ProAntro、ProAntro®、牛樟芝、Antrodia camphorata、國鼎、Golden Biotechnology，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 ProAntro 官網與 FAQ、Fermedics 2026-11-10 與 2024-03-19 稿、Golden Biotechnology 英文官網、ProAntro 商標資料、統園機能性素材頁、綠茵代理頁。Fermedics 寫台灣合作夥伴 Golden Biotech，並寫該公司取得歐洲部分地區獨家經銷。商標註冊 02460654 ProAntro 權利人寫國鼎生物科技股份有限公司。Golden Biotechnology 英文官網地址在新北淡水。國鼎中文站這次連線沒有取得頁面，成品經銷名單沒有寫進這張原料卡。統園有 AHCC，沒有寫 ProAntro。發布前又以「ProAntro 台灣」「牛樟芝菌絲體 原料 國鼎」複查，供應商仍是國鼎。查核日 2026-12-25。",
+            "supplierCountry": "台灣",
+            "supplierName": "國鼎生物科技股份有限公司（Golden Biotechnology Corporation。官網寫新北市淡水）",
+            "taiwanPartyName": "國鼎生物科技股份有限公司"
+          },
+          "tfda": {
+            "evidenceNotes": "牛樟芝（id 17427）有列，學名 Antrodia camphorata、Antrodia cinnamomea、Taiwanofungus camphoratus，部位子實體、菌絲體，沒有未確認標記。備註要求備查加工規格與 90 天餵食毒性，並標示警語與使用部位、培養方式。ProAntro 商品名是 0 筆。牛樟樹是未確認分類，不是這張卡。查詢日 2026-12-25。",
+            "lookupDate": "2026-12-25",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-25 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。牛樟芝依查詢助手 details id 17427，並以食藥署開放資料 InfoId 4 交叉看到同一筆與完整備註。ProAntro 在開放資料 0 筆。資料時間 2026-12-25 06:01。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "ProAntro",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "牛樟芝",
+                "matchedName": "牛樟芝；牛樟菇；牛樟菰",
+                "note": "可供食品使用，仍須看備註。",
+                "restrictionNote": "id 17427：部位子實體、菌絲體。自 105 年 7 月 11 日起須具備加工過程、規格及 90 天餵食毒性試驗報告等，上市前備查。自 106 年 1 月 11 日起須標示「嬰幼兒、孕婦、哺餵母乳者，如欲食用本產品，請洽詢醫師或醫療專業人員」，並標示子實體或菌絲體及其培養方式。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "牛樟",
+                "matchedName": "牛樟樹；牛樟芝；牛樟菇；牛樟菰",
+                "note": "未確認的是牛樟樹，不是牛樟芝菌絲體。牛樟樹未收進本日名單。",
+                "restrictionNote": "牛樟樹：未確認安全性尚不得使用之原料。學名 Cinnamomum kanehirae、Cinnamomum micranthum。部位葉、樹枝。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "牛樟芝",
+                "matchedName": "",
+                "note": "添加物 0 筆。ProAntro 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "牛樟芝",
+                "matchedName": "牛樟芝；牛樟菇；牛樟菰",
+                "note": "異動內容是附件下載欄，列名與備註仍在。資料時間戳 2026-12-25 06:01。",
+                "restrictionNote": "2026-12-24 06:24 更新歷程有 id 17427 的附件欄異動。",
+                "resultCount": 1,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-25 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-24",
       "example": false,
       "notes": "正式五筆。主管道：METAP 為新聞；SalmoFer、ATA Mg 為展覽；Celadrin、Zinmax 為產業報導。未收未確認項目：玉米葉、吡咯喹啉醌二鈉鹽、神經醯胺純化物、東革阿里、芒果葉、假馬齒莧、NMN、納豆激酶。血紅蛋白與血紅素鐵不是 METAP。家禽畜類血紅素鐵不是 SalmoFer。吡啶甲酸鉻不是 Zinmax。",
@@ -46833,6 +47794,178 @@
     {
       "discovery": {
         "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 橄欖葉參展名單看到 IFF Health Sciences，再對手冊、2008 年試驗與大自然台灣頁。已收錄的 Hytolive 是果渣羥基酪醇，沒有併進這張卡。創百的 Euromed 橄欖葉也沒有寫成 Benolea。",
+        "scoutDate": "2026-12-25"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "IFF 手冊：寫 Benolea EFLA 943 是橄欖葉萃取，標準化 Oleuropein 16–24%，建議 500–1000 mg／日，並寫支持血壓與膽固醇相關說法。這些是供應商手冊的句子。",
+          "大自然產品頁：寫西班牙 Olea europaea 橄欖葉、HyperPure 純化、Oleuropein 16–24%、多酚 ≥30%。",
+          "Phytotherapy Research 2008 摘要：開放試驗，邊緣性高血壓同卵雙胞胎，EFLA943 500 或 1000 mg／日、8 週。文中寫 1000 mg 組血壓下降，LDL 有劑量相關差異。"
+        ],
+        "dosageNote": "500–1000 mg 是供應商與文獻劑量，不是平台上限。id 16682 沒有毫克限制。果渣那一筆的羥基酪醇 20 毫克不能套到葉萃取。",
+        "suggestedDosage": "IFF 手冊寫 500–1000 mg／日。2008 年試驗用 500 或 1000 mg／日、8 週。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "benolea",
+      "images": [
+        {
+          "caption": "大自然 Benolea 產品頁的原料圖。讀取日 2026-12-25 可下載，為 JPEG。",
+          "localPath": "assets/benolea-healthmate.jpg",
+          "source": "other",
+          "url": "https://www.healthmate.com.tw/web/image/product.template/3/image_1024"
+        }
+      ],
+      "literature": {
+        "note": "IFF 手冊另引 2011、2012 年文獻，這次沒有打開全文。大自然頁的 2002 年大鼠文獻不列入臨床等級。",
+        "refs": [
+          {
+            "note": "Phytother Res 2008。EFLA943 500 或 1000 mg／日、8 週。讀取日 2026-12-25。",
+            "title": "Food supplementation with an olive (Olea europaea L.) leaf extract reduces blood pressure in borderline hypertensive monozygotic twins",
+            "url": "https://www.olivelife.gr/wp-content/uploads/2021/08/Food-Supplementation-with-an-Olive-Olea-europaea-L.-Leaf-Extract-Reduces-Blood-Pressure-in-Borderline-Hypertensive-Monozygotic-Twins.pdf"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "olive leaf extract",
+        "commonZh": "橄欖葉萃取物",
+        "scientific": "Olea europaea L.。IFF 手冊與大自然頁都寫橄欖葉。大自然頁寫西班牙來源。不是橄欖果實渣，也不是統園頁的 Hytolive。",
+        "trade": "Benolea（IFF Health Sciences 的商品名。手冊寫 Benolea® EFLA® 943。大自然頁寫 Benolea® 專利橄欖葉。不是已收錄的 Hytolive）"
+      },
+      "patent": {
+        "note": "大自然頁與 IFF 手冊寫 HyperPure 專利純化。這次沒有打開專利號頁，維持 unknown。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-25",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global",
+          "title": "SupplySide Global 2026: Exhibitors, Olive Leaf",
+          "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/public/Exhibitors.aspx?SubCatID=1873",
+          "whatItContributes": "橄欖葉分類參展名單列 IFF Health Sciences，攤位 6449。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "supplier_site",
+          "publisher": "IFF Health Sciences",
+          "title": "Benolea handout",
+          "url": "https://healthsciences.iff.com/fileadmin/user_upload/Editor/Documents/Benolea_-_Handout_-_Care4U_-_IFF_Health.pdf",
+          "whatItContributes": "EFLA 943、Oleuropein 16–24%、500–1000 mg／日。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "paper",
+          "publisher": "Phytotherapy Research",
+          "title": "Olive leaf extract twin trial",
+          "url": "https://www.olivelife.gr/wp-content/uploads/2021/08/Food-Supplementation-with-an-Olive-Olea-europaea-L.-Leaf-Extract-Reduces-Blood-Pressure-in-Borderline-Hypertensive-Monozygotic-Twins.pdf",
+          "whatItContributes": "EFLA943 500 與 1000 mg 的雙胞胎試驗摘要與方法。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "other",
+          "publisher": "大自然生技素材",
+          "title": "Benolea 專利橄欖葉",
+          "url": "https://www.healthmate.com.tw/zh_TW/shop/benolea-olive-leaf-extract-65",
+          "whatItContributes": "台灣產品頁。西班牙來源、16–24%、多酚 ≥30%。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "other",
+          "publisher": "大自然生技素材",
+          "title": "大自然關於我們",
+          "url": "https://www.healthmate.com.tw/zh_TW/company-profile",
+          "whatItContributes": "該公司自述 IFF Health 在台專業代理。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "other",
+          "publisher": "創百",
+          "title": "創百橄欖葉萃取物",
+          "url": "https://www.chambio.com/products/olive-leaf-extract/",
+          "whatItContributes": "台灣頁寫 Euromed 橄欖葉，沒有寫 Benolea。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-25 以 Benolea、Benolea®、EFLA 943、橄欖葉、olive leaf、IFF、Frutarom，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開大自然 Benolea 產品頁、大自然關於我們、IFF Benolea 手冊、SupplySide 橄欖葉參展名單、創百橄欖葉頁、綠茵代理頁、統園機能性素材頁。大自然關於我們寫目前為 IFF Health（原 Frutarom Health）在台專業代理，歷史沿革寫 1998/11 成為 IFF 等原料台灣代理商。這是該公司自述，沒有看到原廠點名。大自然產品頁列出 Benolea® 專利橄欖葉，規格 Oleuropein 16–24%、多酚 ≥30%。創百橄欖葉頁寫 Euromed，沒有寫 Benolea。綠茵代理頁有法國橄欖葉萃取 Oleavita，沒有寫 Benolea。統園有 Hytolive，沒有寫 Benolea。同化合物或同部位不等於這個商品名的代理。發布前又以「Benolea 台灣代理」「橄欖葉萃取 經銷」「olive leaf Taiwan distributor」複查，仍是大自然產品頁。查核日 2026-12-25。",
+        "supplierCountry": "美國",
+        "supplierName": "IFF Health Sciences（原 Frutarom Health。SupplySide Global 2026 攤位頁寫 Ridgefield, NJ）",
+        "taiwanPartyName": "大自然生技素材有限公司"
+      },
+      "tfda": {
+        "evidenceNotes": "Benolea 與橄欖葉在原料是 0 筆。關鍵字「橄欖」落到 id 16682，學名含 Olea europaea L.，部位根、莖、葉，備註寫果實可供為一般食品原料，沒有未確認標記。這張卡是葉萃取，對到葉這一部位。油橄欖果實渣萃取物是另外一筆。查詢日 2026-12-25。",
+        "lookupDate": "2026-12-25",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-25 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。橄欖 id 16682 依查詢助手 details，並以食藥署開放資料 InfoId 4 交叉看到同一筆，部位根、莖、葉。Benolea 在開放資料 0 筆。資料時間 2026-12-25 06:01。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Benolea",
+            "matchedName": "",
+            "note": "商品名 0 筆。橄欖葉、oleuropein、橄欖苦苷同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "橄欖",
+            "matchedName": "橄欖；菲律賓橄欖；橄欖油；油橄欖果實渣萃取物(含羥基酪醇)",
+            "note": "四筆都沒有未確認標記。果渣那一筆不是這張卡。",
+            "restrictionNote": "id 16682 橄欖：部位根、莖、葉。果實可供為一般食品原料。油橄欖果實渣萃取物另有羥基酪醇 15–40%、每日以羥基酪醇計 20 毫克以下等限制。",
+            "resultCount": 4,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Olea europaea",
+            "matchedName": "橄欖；橄欖油；油橄欖果實渣萃取物(含羥基酪醇)",
+            "note": "沒有單獨的橄欖葉商品名列。",
+            "restrictionNote": "葉對到 id 16682 的根、莖、葉。",
+            "resultCount": 3,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "橄欖",
+            "matchedName": "迷迭香萃取物",
+            "note": "關鍵字誤中迷迭香，不是橄欖葉。Benolea 在添加物 0 筆。",
+            "restrictionNote": "抗氧化劑。使用範圍與限量寫鼠尾草酸與鼠尾草酚。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "橄欖",
+            "matchedName": "油橄欖果實渣萃取物(含羥基酪醇)",
+            "note": "異動的是果渣規格，不是 id 16682 橄欖葉部位。Benolea 商品名在更新歷程 0 筆。",
+            "restrictionNote": "2026-12-24 06:24 更新歷程有 id 17387 的附件欄異動。",
+            "resultCount": 1,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
         "notes": "從 2026 亞洲美容保養生技保健大展的和聚香檸檬頁進入，再對 Bionap 產品頁、和聚產品頁與 Foods 2024。專利欄兩處不一致，都留下。",
         "scoutDate": "2026-11-15"
       },
@@ -53040,6 +54173,199 @@
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 Nutrition Insight 2026-12-01 的 Everwell 組合看到 DeltaGold，再對原廠頁、2015 年劑量試驗、US6350453B1 與必爾思頁。棕櫚生育三烯酚是未確認項目，沒有併進這張卡。已收錄的 VitaliG 是同公司另一支。",
+        "scoutDate": "2026-12-25"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Everwell 產品頁：寫 DeltaGold 是胭脂樹來源的生育三烯酚，支持心血管、代謝與骨骼相關說法。這些是供應商頁的句子。",
+          "Nutrition Insight 2026-12-01：寫 Everwell 品牌原料組合包括 DeltaGold，Balchem 簽約收購 Everwell。",
+          "Journal of Advances in Medicine and Medical Research 摘要：31 名高膽固醇受試者，δ-生育三烯酚 125、250、500、750 mg／日各四週。文中寫 250 mg／日對總膽固醇、LDL 與三酸甘油酯的降幅最大。Nutraceutical Business Review 2015 寫該試驗使用 American River Nutrition 的 DeltaGold。"
+        ],
+        "dosageNote": "250 mg 是文獻劑量，不是平台上限。id 17268 沒有毫克，只寫香辛調味、適量。棕櫚未確認那一筆的限制不能套到這支。",
+        "suggestedDosage": "上述劑量試驗用 125 至 750 mg／日，文中把 250 mg／日寫成該試驗的最適劑量。Everwell 產品頁這次沒有寫每日毫克。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "deltagold",
+      "images": [
+        {
+          "caption": "Everwell DeltaGold 產品頁的型錄圖。讀取日 2026-12-25 可下載，為 JPEG。",
+          "localPath": "assets/deltagold-brochure.jpg",
+          "source": "official_site",
+          "url": "https://everwellhealth.com/wp-content/uploads/2026/01/DeltaGold-Brochure.jpg"
+        }
+      ],
+      "literature": {
+        "note": "期刊摘要沒有寫商品名。商品名對照來自 2015 年產業報導。",
+        "refs": [
+          {
+            "note": "2015 年卷期。摘要寫 31 人、125 至 750 mg／日。讀取日 2026-12-25。",
+            "title": "Dose-dependent Modulation of Lipid Parameters, Cytokines and RNA by δ-tocotrienol in Hypercholesterolemic Subjects Restricted to AHA Step-1 Diet",
+            "url": "https://journaljammr.com/index.php/JAMMR/article/view/1211"
+          },
+          {
+            "note": "2015-01-12。寫試驗使用 American River Nutrition 的 DeltaGold，約 90% delta、10% gamma。讀取日 2026-12-25。",
+            "title": "Clinical study confirms cardiovascular benefits of annatto tocotrienols",
+            "url": "https://nutraceuticalbusinessreview.com/clinical-study-confirms-cardiovascular-benefits-of-annatto-tocotrienols--104638"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "annatto-derived tocotrienols",
+        "commonZh": "生育三烯酚（胭脂樹來源）",
+        "scientific": "Bixa orellana。Everwell 頁寫來自 annatto，富含 delta 與 gamma 生育三烯酚。Nutraceutical Business Review 2015 寫 DeltaGold 約 90% delta、10% gamma。不是未確認的棕櫚油生育三烯酚萃取物。",
+        "trade": "DeltaGold（Everwell Health 的商品名。頁上寫 DeltaGold®。必爾思頁寫美國 ARN 研發。不是已收錄的 VitaliG）"
+      },
+      "patent": {
+        "note": "必爾思頁另寫 2005/0037102、2006/0241174，這次沒有打開那兩件公開文本。已收錄的 VitaliG 用的是另一件 US7989006B2，沒有併成這支的第二件。",
+        "refs": [
+          {
+            "note": "2002-02-26 公開。Google Patents 寫 Expired - Lifetime。權利人寫 American River Nutrition Inc。標題同時涵蓋生育三烯酚與香葉基香葉醇。讀取日 2026-12-25。",
+            "title": "US6350453B1 Tocotrienols and geranylgeraniol from Bixa orellana byproducts",
+            "url": "https://patents.google.com/patent/US6350453B1"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-25",
+          "channel": "industry_report",
+          "publisher": "Nutrition Insight",
+          "title": "Balchem inks US$725M Everwell Health deal and closes US$200M Innophos buy",
+          "url": "https://www.nutritioninsight.com/news/balchem-everwell-health-innophos-acquisition.html",
+          "whatItContributes": "2026-12-01。Everwell 品牌組合列出 DeltaGold。Balchem 簽約收購 Everwell。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "supplier_site",
+          "publisher": "Everwell Health",
+          "title": "DeltaGold",
+          "url": "https://everwellhealth.com/deltagold/",
+          "whatItContributes": "胭脂樹來源、delta 與 gamma 生育三烯酚，以及心血管、代謝、骨骼說法。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "paper",
+          "publisher": "Journal of Advances in Medicine and Medical Research",
+          "title": "Dose-dependent δ-tocotrienol lipid trial",
+          "url": "https://journaljammr.com/index.php/JAMMR/article/view/1211",
+          "whatItContributes": "125 至 750 mg／日，文中寫 250 mg／日效果最大。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "industry_report",
+          "publisher": "Nutraceutical Business Review",
+          "title": "Clinical study confirms cardiovascular benefits of annatto tocotrienols",
+          "url": "https://nutraceuticalbusinessreview.com/clinical-study-confirms-cardiovascular-benefits-of-annatto-tocotrienols--104638",
+          "whatItContributes": "把上述試驗對到 DeltaGold，並寫約 90% delta、10% gamma。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US6350453B1",
+          "url": "https://patents.google.com/patent/US6350453B1",
+          "whatItContributes": "American River Nutrition 的胭脂樹副產物生育三烯酚專利，狀態寫已屆期。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "other",
+          "publisher": "必爾思生物科技",
+          "title": "必爾思服務頁",
+          "url": "http://www.biosis.com.tw/servicer.html",
+          "whatItContributes": "把 DeltaGold 列在品牌原料。沒有寫代理字樣。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-25 以 DeltaGold、DeltaGold®、生育三烯酚、tocotrienol、胭脂樹、annatto、American River、Everwell，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開必爾思服務頁與英文服務頁、Everwell DeltaGold 頁、Nutrition Insight 2026-12-01、綠茵代理頁、統園機能性素材頁、登盛關於頁。必爾思頁把「專利婀娜多萃取物 (DeltaGold®)」列在專業安心品牌原料，寫美國 ARN 研發，沒有寫代理或總代理。原廠頁沒有點名台灣公司。統園有 Hytolive，沒有寫 DeltaGold。綠茵與登盛打開的頁面沒有寫 DeltaGold。台灣零售頁看得到 Eannatto 成品，成品販售不等於原料代理。已收錄的 VitaliG 是同公司香葉基香葉醇，不是這支。發布前又以「DeltaGold 台灣代理」「生育三烯酚 經銷」「annatto tocotrienol Taiwan distributor」複查，仍是必爾思列名頁。查核日 2026-12-25。",
+        "supplierCountry": "美國",
+        "supplierName": "Everwell Health（原 American River Nutrition。Nutrition Insight 2026-12-01 寫 Balchem 簽約收購 Everwell，地址 Saddle Brook, New Jersey）",
+        "taiwanPartyName": "必爾思生物科技有限公司"
+      },
+      "tfda": {
+        "evidenceNotes": "DeltaGold 與生育三烯酚商品名在原料、添加物都是 0 筆。紅木；胭脂樹（id 17268）種子有列，備註只寫香辛調味、適量。生育三烯酚關鍵字落到未確認的「富含生育三烯酚之棕櫚油萃取物」（id 16416），那是棕櫚來源，不是胭脂樹這支。濃縮生育三烯酚不能直接套成種子調味列名。查詢日 2026-12-25。",
+        "lookupDate": "2026-12-25",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-25 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。紅木與棕櫚生育三烯酚依查詢助手 details id 17268、16416，並以食藥署開放資料 InfoId 4 交叉看到這兩筆。DeltaGold 在開放資料 0 筆。資料時間 2026-12-25 06:01。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "DeltaGold",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "生育三烯酚",
+            "matchedName": "富含生育三烯酚之棕櫚油萃取物",
+            "note": "這是棕櫚來源，不是 DeltaGold。棕櫚這筆未收進本日名單。",
+            "restrictionNote": "id 16416：未確認安全性尚不得使用之原料。學名 Elaeis guineensis L.。部位由棕櫚油製取。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "紅木",
+            "matchedName": "紅木；胭脂樹",
+            "note": "有列名的是種子調味，不是生育三烯酚濃縮物。",
+            "restrictionNote": "id 17268：annatto, lipstick tree。Bixa orellana。部位種子。可作為賦予食品特殊香味或風味，惟該等品項僅以達香辛調味目的，適量使用為宜。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Bixa orellana",
+            "matchedName": "紅木；胭脂樹",
+            "note": "學名對到種子調味列名。",
+            "restrictionNote": "與「紅木」同一筆。香辛調味、適量。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "生育三烯酚",
+            "matchedName": "",
+            "note": "添加物 0 筆。DeltaGold、tocotrienol 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "DeltaGold",
+            "matchedName": "",
+            "note": "更新歷程沒有 DeltaGold、生育三烯酚或紅木。資料時間戳 2026-12-25 06:01。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
       }
     },
     {
@@ -61881,6 +63207,193 @@
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 Ingredia Health 的 SupplySide Global 2026 頁看到 Lactium，再對壓力頁、睡眠頁、2019 年睡眠試驗、US5846939A 與晟桂台灣頁。已收錄的 Prodiet Hydrolysate B40 是同公司另一支微膠束酪蛋白水解物，沒有併進這張卡。",
+        "scoutDate": "2026-12-25"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Ingredia 壓力頁：寫 Lactium 是含 α-casozepine 的乳蛋白水解物，並寫 1999 至 2018 年 9 項臨床、超過 500 名成人。頁上寫壓力測試後血漿皮質醇與血壓上升較安慰劑組低。這些是供應商頁的句子。",
+          "Ingredia 睡眠頁：寫 9 項臨床裡有 2 項關於睡眠品質，並寫輕至中度睡眠困擾者的睡眠時間較安慰劑改善。",
+          "Nutrients 2019，PMC6682925：雙盲隨機交叉，48 人，Lactium 300 mg／日、四週。睡眠日誌的總睡眠時間、睡眠效率、入睡時間與夜間清醒在 Lactium 期有改善；量表與安慰劑沒有顯著組間差。"
+        ],
+        "dosageNote": "150 mg 與 300 mg 是供應商頁與文獻劑量，不是平台上限。id 17615 沒有每日毫克限制。",
+        "suggestedDosage": "Ingredia 壓力頁寫 150 mg／日、30 天；300 mg／日、15 至 30 天；以及壓力事件前一天與當天 600 mg／日、共 2 天。睡眠頁寫 300 mg／日、30 天。2019 年睡眠試驗用 300 mg／日、四週。晟桂頁寫建議用量 150 mg／天。"
+      },
+      "evidenceLevels": [
+        "animal",
+        "clinical"
+      ],
+      "example": false,
+      "id": "lactium",
+      "images": [
+        {
+          "caption": "Ingredia Health SupplySide Global 2026 頁的展會圖。讀取日 2026-12-25 可下載，為 JPEG。",
+          "localPath": "assets/lactium-supplyside-2026.jpg",
+          "source": "exhibition",
+          "url": "https://ingredia-health.com/wp-content/uploads/2026/10/SupplySide-Global-2026.jpg"
+        }
+      ],
+      "literature": {
+        "note": "Ingredia 寫一共 9 項臨床。這張卡的證據等級只標這篇已讀全文的 2019 年試驗。供應商頁的 9 項與 500 人沒有逐篇打開。",
+        "refs": [
+          {
+            "note": "Nutrients 2019。Lactium 300 mg／日、四週交叉試驗。讀取日 2026-12-25。",
+            "title": "A Double-Blind, Randomized, Placebo-Controlled Crossover Clinical Study of the Effects of Alpha-s1 Casein Hydrolysate on Sleep Disturbance",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6682925/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "milk protein hydrolysate containing alpha-casozepine",
+        "commonZh": "酪蛋白水解物（含 α-casozepine 十胜肽）",
+        "scientific": "不適用植物學名。Ingredia 壓力頁寫這是含 α-casozepine 的乳蛋白水解物。平台列名是酪蛋白水解物，不是這個商品名。",
+        "trade": "Lactium（Ingredia 的商品名。頁上寫 Lactium®。晟桂頁寫法國酪蛋白胜肽 Lactium®。不是已收錄的 Prodiet Hydrolysate B40）"
+      },
+      "patent": {
+        "note": "晟桂頁寫專利水解技術。這次打開 US5846939A。沒有核台灣對應案。",
+        "refs": [
+          {
+            "note": "1998-12-08 公開。Google Patents 寫 Expired - Lifetime。現行權利人寫 Ingredia SA。請求項是具 benzodiazepine 樣活性的十胜肽用於醫藥與食品補充品。讀取日 2026-12-25。",
+            "title": "US5846939A Use of a decapeptide with benzodiazepine-type activity for preparing medicines and food supplements",
+            "url": "https://patents.google.com/patent/US5846939A"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-25",
+          "channel": "exhibition",
+          "publisher": "Ingredia Health",
+          "title": "Supply Side Global 2026 edition",
+          "url": "https://ingredia-health.com/supply-side-global-2026-edition/",
+          "whatItContributes": "2026-10-05 稿。拉斯維加斯 2026-10-28 至 10-30，攤位 7737，列出 Lactium 用於壓力管理。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "supplier_site",
+          "publisher": "Ingredia Health",
+          "title": "Stress",
+          "url": "https://ingredia-health.com/human/stress/",
+          "whatItContributes": "乳蛋白水解物、α-casozepine、9 項臨床，以及 150／300／600 mg 劑量。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "supplier_site",
+          "publisher": "Ingredia Health",
+          "title": "Sleep",
+          "url": "https://ingredia-health.com/human/sleep/",
+          "whatItContributes": "睡眠頁寫 300 mg／日、30 天，以及 2 項睡眠臨床。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "paper",
+          "publisher": "Nutrients",
+          "title": "Alpha-s1 casein hydrolysate sleep crossover trial",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6682925/",
+          "whatItContributes": "300 mg／日、四週。睡眠日誌與活動紀錄的部分指標。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US5846939A",
+          "url": "https://patents.google.com/patent/US5846939A",
+          "whatItContributes": "十胜肽用於食品補充品的美國專利，狀態寫已屆期。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "other",
+          "publisher": "晟桂草本",
+          "title": "晟桂 Lactium 原料頁",
+          "url": "https://www.msunrich.com.tw/article_detail/201",
+          "whatItContributes": "寫法國 Ingredia、α-casozepine，以及建議用量 150 mg／天。沒有寫代理字樣。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "other",
+          "publisher": "晟桂草本",
+          "title": "Lactium 台灣官方網站",
+          "url": "https://www.lactium.com.tw/",
+          "whatItContributes": "頁尾寫晟桂草本科研股份有限公司。內容寫 Ingredia 與紓壓助眠。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-25 以 Lactium、Lactium®、酪蛋白胜肽、α-casozepine、Ingredia，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開晟桂 Lactium 原料頁、晟桂原料供應頁、lactium.com.tw、Ingredia SupplySide 2026 頁、綠茵代理頁、統園機能性素材頁、登盛關於頁。晟桂頁寫提供法國 Ingredia 專利 Lactium® 酪蛋白胜肽原料供應，並列台灣 B2B 原料與樣品。lactium.com.tw 頁尾寫晟桂草本科研股份有限公司。打開的晟桂頁沒有寫代理或總代理，原廠展會頁也沒有點名台灣公司，所以關係維持未確認。綠茵代理頁有法國橄欖葉萃取 Oleavita，沒有寫 Lactium。統園紓壓舒眠列有 PharmaGABA 與 ETAS，沒有寫 Lactium。登盛關於頁沒有寫 Lactium。發布前又以「Lactium 台灣代理」「酪蛋白胜肽 經銷」「Ingredia Taiwan distributor」複查，仍是晟桂供應頁。查核日 2026-12-25。",
+        "supplierCountry": "法國",
+        "supplierName": "Ingredia（Ingredia Health。壓力頁寫 Made in France）",
+        "taiwanPartyName": "晟桂草本科研股份有限公司"
+      },
+      "tfda": {
+        "evidenceNotes": "Lactium 與 casozepine 在原料、添加物都是 0 筆。酪蛋白水解物（id 17615）有列，外文 Casein Hydrolysates，部位由牛乳所製取，備註空白，沒有未確認標記。這張卡是含 α-casozepine 的乳蛋白水解物，對到這筆一般名，不是商品名列名。查詢日 2026-12-25。",
+        "lookupDate": "2026-12-25",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-25 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。酪蛋白水解物依查詢助手 details id 17615，並以食藥署開放資料 InfoId 4 交叉看到同一筆可供食品使用。Lactium 在開放資料 0 筆。資料時間 2026-12-25 06:01。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Lactium",
+            "matchedName": "",
+            "note": "商品名 0 筆。casozepine、α-casozepine 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "酪蛋白水解物",
+            "matchedName": "酪蛋白水解物",
+            "note": "一般名有列，沒有寫 Lactium 或 α-casozepine。",
+            "restrictionNote": "id 17615：外文 Casein Hydrolysates。部位由牛乳所製取。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "酪蛋白",
+            "matchedName": "酪蛋白；酪蛋白水解物；酪蛋白磷酸胜肽",
+            "note": "同區三筆都沒有未確認標記。",
+            "restrictionNote": "三筆都在禽、畜類及其來源製取之原料。酪蛋白與酪蛋白磷酸胜肽不是這張卡的水解物規格。",
+            "resultCount": 3,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "酪蛋白",
+            "matchedName": "酪蛋白鈣",
+            "note": "這是酪蛋白鈣，不是 Lactium。Lactium 在添加物 0 筆。",
+            "restrictionNote": "營養添加劑。形態屬膠囊狀、錠狀且標示有每日食用限量之食品，在每日食用量中，其鈣之總含量不得高於 1800 mg。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Lactium",
+            "matchedName": "",
+            "note": "更新歷程沒有 Lactium 或酪蛋白水解物。資料時間戳 fetched 2026-12-25 06:01，detailsScraped 2026-12-25 06:07。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "news",
         "notes": "從 FoodNavigator 2026-10-20 的自認 GRAS 新聞進入 Better Dairy 科學頁、FAQ、bioRxiv 預印本與 EP4642904A1。酵母菌體列名沒有拿來當成這支蛋白已列名。乳鐵蛋白是另一支原料。",
         "scoutDate": "2026-11-23"
@@ -69958,6 +71471,207 @@
     },
     {
       "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2026-12-01 的 Niagen Bioscience 新聞進到原料頁、兩篇人體試驗與 US11274117B2，再對亞旭與卓昇台灣頁。NMN 是未確認項目，沒有併進這張卡。菸鹼醯胺添加物也沒有當成這支的列名。",
+        "scoutDate": "2026-12-25"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Niagen Bioscience 原料頁：寫 Niagen 是專利保護的菸鹼醯胺核苷氯化物，並寫可提高 NAD+。頁上寫 50 項以上臨床與 USP NR Chloride 專論。這些是供應商頁的句子。",
+          "NutraIngredients 2026-12-01：寫 Niagen Bioscience 就 FDA 對 NMN 的立場提起訴訟，法院駁回政府的不受理動議。這篇新聞談的是 NMN 與 DSHEA，不是 Niagen 的每日劑量。",
+          "Nature Communications 2016，PMID 27721479：單次口服 100、300、1000 mg NR，血液 NAD+ 代謝物呈劑量相關上升。",
+          "Nature Communications 2018，PMC5876407：隨機交叉，NR 500 mg、一日兩次、六週，血液 NAD+ 上升。文中寫這個劑量超過當時標示建議量。"
+        ],
+        "dosageNote": "文獻劑量不是台灣法規上限。平台沒有菸鹼醯胺核苷這一筆。添加物菸鹼醯胺的 100 mg N.E. 不能套到這支。",
+        "suggestedDosage": "2016 年試驗用單次 100、300、1000 mg。2018 年試驗用 500 mg、一日兩次，合計每日 1000 mg。原廠原料頁這次沒有寫每日毫克。"
+      },
+      "evidenceLevels": [
+        "animal",
+        "clinical"
+      ],
+      "example": false,
+      "id": "niagen",
+      "images": [
+        {
+          "caption": "Niagen Bioscience 官網分享圖。讀取日 2026-12-25 可下載，為 PNG。",
+          "localPath": "assets/niagen-ingredient.png",
+          "source": "official_site",
+          "url": "https://www.niagenbioscience.com/cdn/shop/files/NB_Social_1200x628_opt-2_1200x628.png?v=1741884465"
+        }
+      ],
+      "literature": {
+        "note": "原廠寫 50 項以上臨床。這張卡只標這兩篇已讀摘要或全文的人體試驗。",
+        "refs": [
+          {
+            "note": "Nat Commun 2016。PMID 27721479。單次 100、300、1000 mg。讀取日 2026-12-25。",
+            "title": "Nicotinamide riboside is uniquely and orally bioavailable in mice and humans",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/27721479/"
+          },
+          {
+            "note": "Nat Commun 2018。NIAGEN 500 mg、一日兩次、六週。讀取日 2026-12-25。",
+            "title": "Chronic nicotinamide riboside supplementation is well-tolerated and elevates NAD+ in healthy middle-aged and older adults",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5876407/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "nicotinamide riboside chloride",
+        "commonZh": "菸鹼醯胺核苷氯化物",
+        "scientific": "不適用植物學名。化合物是菸鹼醯胺核苷氯化物。原廠寫專利保護的 nicotinamide riboside。不是添加物菸鹼醯胺，也不是未確認的菸醯胺單核苷酸。",
+        "trade": "Niagen（Niagen Bioscience，原 ChromaDex 的商品名。頁上寫 Niagen®。消費品牌 Tru Niagen 是成品名，不是另一支原料）"
+      },
+      "patent": {
+        "note": "原廠寫專利保護。這次打開 US11274117B2。沒有核台灣對應案。",
+        "refs": [
+          {
+            "note": "2022-03-15 核准。Google Patents 寫 Active。現行權利人寫 ChromaDex Inc。讀取日 2026-12-25。",
+            "title": "US11274117B2 Efficient and scalable syntheses of nicotinoyl ribosides and reduced nicotinoyl ribosides, modified derivatives thereof, phosphorylated analogs thereof, adenylyl dinucleotide conjugates thereof, and novel crystalline forms thereof",
+            "url": "https://patents.google.com/patent/US11274117B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-25",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "Niagen lawsuit challenges FDA’s reversal on NMN, with broader DSHEA implications",
+          "url": "https://www.nutraingredients.com/Article/2026/12/01/niagen-lawsuit-challenges-fdas-reversal-on-nmn-with-broader-dshea-implications/",
+          "whatItContributes": "2026-12-01。Niagen Bioscience 就 NMN 與 DSHEA 的訴訟進度。用來對到公司現名，不是劑量來源。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "supplier_site",
+          "publisher": "Niagen Bioscience",
+          "title": "Niagen (Nicotinamide Riboside)",
+          "url": "https://www.niagenbioscience.com/pages/niagen-ingredient",
+          "whatItContributes": "專利 NR 氯化物、USP 專論、NAD+ 說法。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "supplier_site",
+          "publisher": "Niagen Bioscience",
+          "title": "Niagen Bioscience homepage",
+          "url": "https://www.niagenbioscience.com/",
+          "whatItContributes": "公司現名 Formerly ChromaDex，以及分享圖。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "paper",
+          "publisher": "Nature Communications",
+          "title": "Nicotinamide riboside oral bioavailability",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27721479/",
+          "whatItContributes": "單次 100、300、1000 mg 的人體藥動。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "paper",
+          "publisher": "Nature Communications",
+          "title": "Chronic nicotinamide riboside supplementation",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5876407/",
+          "whatItContributes": "NIAGEN 每日 1000 mg、六週的耐受與 NAD+。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US11274117B2",
+          "url": "https://patents.google.com/patent/US11274117B2/en",
+          "whatItContributes": "ChromaDex 的 NR 合成與晶型專利，狀態寫有效。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "other",
+          "publisher": "亞旭生物科技",
+          "title": "亞旭 ChromaDex 品牌頁",
+          "url": "https://www.abscience.com.tw/brand/chromadex/",
+          "whatItContributes": "該公司自述 ChromaDex 台灣代理商。沒有寫 Niagen。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "other",
+          "publisher": "卓昇有限公司",
+          "title": "卓昇 ChromaDex 品牌頁",
+          "url": "https://www.interlab.com.tw/product-category/chromadex/",
+          "whatItContributes": "轉述 Niagen 是 ChromaDex 旗艦成分。產品項目空白。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-25 以 Niagen、Niagen®、菸鹼醯胺核苷、nicotinamide riboside、ChromaDex、Niagen Bioscience、Tru Niagen，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開亞旭 ChromaDex 頁、卓昇 ChromaDex 頁、Niagen Bioscience 原料頁、Tru Niagen 國際通路頁、綠茵代理頁、統園機能性素材頁、登盛關於頁。亞旭頁標題寫「ChromaDex 台灣代理商」，內文介紹 ChromaDex 業務，沒有點名 Niagen。卓昇頁轉述 ChromaDex 是菸鹼醯胺核苷創新者、旗艦成分 Niagen，產品項目寫找不到。兩處都沒有原廠點名。Tru Niagen 國際頁列香港與澳門屈臣氏，沒有列台灣。iHerb 台灣站與比價頁看得到 Tru Niagen 成品，成品販售不等於原料代理。統園、綠茵、登盛打開的頁面沒有寫 Niagen。發布前又以「Niagen 台灣代理」「菸鹼醯胺核苷 經銷」「nicotinamide riboside Taiwan distributor」複查，沒有新的原料代理頁。查核日 2026-12-25。",
+        "supplierCountry": "美國",
+        "supplierName": "Niagen Bioscience（原 ChromaDex。2018 年試驗寫 Irvine, CA）",
+        "taiwanPartyName": "亞旭生物科技股份有限公司（該公司自述 ChromaDex 台灣代理商；打開的頁面沒有寫 Niagen 或菸鹼醯胺核苷）。卓昇有限公司的 ChromaDex 品牌頁轉述 Niagen 是旗艦成分，產品項目空白"
+      },
+      "tfda": {
+        "evidenceNotes": "Niagen、菸鹼醯胺核苷、nicotinamide riboside 在原料與添加物都是 0 筆，也沒有未確認標記。添加物菸鹼醯胺與抗壞血酸菸鹼醯胺是另外兩筆。原料「菸醯胺單核苷酸」是未確認分類，不是這張卡。查無不是准用。查詢日 2026-12-25。",
+        "lookupDate": "2026-12-25",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-25 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查無依查詢助手，並以食藥署開放資料 InfoId 4 與 61 交叉：菸鹼醯胺核苷與 Niagen 都是 0 筆；添加物菸鹼醯胺仍在。資料時間 2026-12-25 06:01。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Niagen",
+            "matchedName": "",
+            "note": "商品名 0 筆。菸鹼醯胺核苷、nicotinamide riboside、nicotinamide riboside chloride 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "菸醯胺單核苷酸",
+            "matchedName": "菸醯胺單核苷酸",
+            "note": "這是 NMN，不是菸鹼醯胺核苷。NMN 未收進本日名單。",
+            "restrictionNote": "未確認安全性尚不得使用之原料。外文 β−Nicotinamide Mononucleotide (NMN)。部位純化物。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "菸鹼醯胺",
+            "matchedName": "菸鹼醯胺；抗壞血酸菸鹼醯胺",
+            "note": "這兩筆是菸鹼醯胺型態，不是菸鹼醯胺核苷。Niagen 在添加物 0 筆。",
+            "restrictionNote": "菸鹼醯胺：膠囊錠狀每日菸鹼素總含量不得高於 100 mg N.E.；其他一般食品每日或每 300 g 不得高於 25.5 mg N.E.。",
+            "resultCount": 2,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "nicotinamide riboside",
+            "matchedName": "",
+            "note": "添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Niagen",
+            "matchedName": "",
+            "note": "更新歷程沒有 Niagen 或菸鹼醯胺核苷。資料時間戳 2026-12-25 06:01。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
         "channel": "exhibition",
         "notes": "從 Fi Europe 2026 的 NIROX 展品頁進入，再對到 Ingredients Network 的同文與高仲的迷迭香萃取頁。高仲沒有寫這個商標。迷迭香精油不是這張卡。",
         "scoutDate": "2026-12-18"
@@ -74341,6 +76055,200 @@
           }
         ],
         "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 Fermedics 2026-11-10 的 Repha HEPAROM 新聞看到 ProAntro，再對官網 FAQ、2022 年人體試驗、US9365481B2、國鼎英文官網與商標資料。牛樟樹是未確認項目，沒有併進這張卡。",
+        "scoutDate": "2026-12-25"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Fermedics 2026-11-10：寫 ProAntro 是固態發酵六個月的牛樟芝菌絲體，標準化三萜 ≥1.5%、antroquinonol ≥0.3%，建議每日 300 mg。成品 HEPAROM 每份含 ProAntro 300 mg。這些是經銷稿的句子。",
+          "ProAntro FAQ：寫 80 名韓國受試者、每日 300 mg、12 週，看 ALT、AST 與 TG；另寫 30 人、每日最高 3000 mg、90 天的安全試驗。",
+          "Frontiers in Pharmacology 2022：隨機雙盲，80 人，Golden-Antrodia camphorata 300 mg／日、12 週。文中寫 AST、ALT 與三酸甘油酯較安慰劑下降。"
+        ],
+        "dosageNote": "300 mg 是供應商與文獻劑量，不是平台上限。id 17427 沒有毫克限制，但有備查與標示要求。",
+        "suggestedDosage": "Fermedics 與 FAQ 寫建議每日 300 mg。2022 年試驗用 300 mg／日、12 週。FAQ 的安全試驗寫每日最高 3000 mg、90 天。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "proantro",
+      "images": [
+        {
+          "caption": "ProAntro FAQ 頁的分享圖。讀取日 2026-12-25 可下載，為 JPEG。",
+          "localPath": "assets/proantro-clinical.jpg",
+          "source": "official_site",
+          "url": "https://uni-storage.wasateam.com/general/1779954271JC7ry/1200%20X630%20ProAntro%20%281%29.jpg"
+        }
+      ],
+      "literature": {
+        "note": "FAQ 另寫日本酒精代謝與疲勞試驗，這次沒有打開那些全文。官網的細胞與動物句子不另列成文獻出處。",
+        "refs": [
+          {
+            "note": "Front Pharmacol 2022。300 mg／日、12 週、80 人。讀取日 2026-12-25。",
+            "title": "Clinical Benefits of Golden-Antrodia Camphorata Containing Antroquinonol in Liver Protection and Liver Fat Reduction After Alcoholic Hepatitis",
+            "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2022.757494/full"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "freeze-dried Antrodia camphorata mycelium",
+        "commonZh": "牛樟芝菌絲體（固態發酵凍乾）",
+        "scientific": "Antrodia camphorata。平台並列 Antrodia cinnamomea、Taiwanofungus camphoratus。FAQ 寫這支完全來自菌絲體。不是未確認的牛樟樹。",
+        "trade": "ProAntro（國鼎生物科技的商品名。頁上寫 ProAntro®。Fermedics 寫 Golden Biotech）"
+      },
+      "patent": {
+        "note": "Fermedics 寫專利固態發酵。這次打開的是國鼎的環己烯酮組成專利，不是發酵製程本身的請求項核對。",
+        "refs": [
+          {
+            "note": "2016-06-14 核准。Google Patents 寫 Active。權利人寫 Golden Biotechnology Corp。說明書寫環己烯酮化合物可自 Antrodia camphorata 萃取。讀取日 2026-12-25。",
+            "title": "US9365481B2 Cyclohexenone compositions and process for making thereof",
+            "url": "https://patents.google.com/patent/US9365481B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-25",
+          "channel": "news",
+          "publisher": "Fermedics",
+          "title": "Repha Launches HEPAROM Leberkomplex featuring ProAntro",
+          "url": "https://fermedics.com/2026/11/10/repha-launches-heparom-leberkomplex-proantro/",
+          "whatItContributes": "2026-11-10。德國 Repha 成品使用 ProAntro 300 mg。並寫台灣合作夥伴 Golden Biotech、規格與每日 300 mg。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "news",
+          "publisher": "Fermedics",
+          "title": "Fermedics Secures Exclusive Distribution Rights for ProAntro in Key European Territories",
+          "url": "https://fermedics.com/2024/03/19/exclusive-distribution-rights-proantro/",
+          "whatItContributes": "Golden Biotechnology Corporation 位於台北。歐洲部分地區獨家經銷。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "supplier_site",
+          "publisher": "ProAntro",
+          "title": "ProAntro",
+          "url": "https://www.proantro.com/",
+          "whatItContributes": "牛樟芝原料應用、歐盟 Novel Food 說法，以及臨床摘要。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "supplier_site",
+          "publisher": "ProAntro",
+          "title": "ProAntro FAQs",
+          "url": "https://www.proantro.com/faq",
+          "whatItContributes": "凍乾菌絲體、固態發酵、300 mg 與 3000 mg 試驗描述。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "paper",
+          "publisher": "Frontiers in Pharmacology",
+          "title": "Golden-Antrodia camphorata liver trial",
+          "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2022.757494/full",
+          "whatItContributes": "300 mg／日、12 週的人體試驗。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US9365481B2",
+          "url": "https://patents.google.com/patent/US9365481B2/en",
+          "whatItContributes": "國鼎的牛樟芝環己烯酮專利，狀態寫有效。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "other",
+          "publisher": "Golden Biotechnology",
+          "title": "Golden Biotechnology Corporation",
+          "url": "https://www.goldenbiotech.com/en",
+          "whatItContributes": "英文官網地址在新北淡水。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "other",
+          "publisher": "FindCompany",
+          "title": "ProAntro 商標資料",
+          "url": "https://www.findcompany.com.tw/trademark/02460654_113080163",
+          "whatItContributes": "註冊號 02460654，權利人國鼎生物科技股份有限公司。"
+        }
+      ],
+      "supply": {
+        "relationship": "supplier_is_taiwan",
+        "relationshipNote": "2026-12-25 以 ProAntro、ProAntro®、牛樟芝、Antrodia camphorata、國鼎、Golden Biotechnology，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 ProAntro 官網與 FAQ、Fermedics 2026-11-10 與 2024-03-19 稿、Golden Biotechnology 英文官網、ProAntro 商標資料、統園機能性素材頁、綠茵代理頁。Fermedics 寫台灣合作夥伴 Golden Biotech，並寫該公司取得歐洲部分地區獨家經銷。商標註冊 02460654 ProAntro 權利人寫國鼎生物科技股份有限公司。Golden Biotechnology 英文官網地址在新北淡水。國鼎中文站這次連線沒有取得頁面，成品經銷名單沒有寫進這張原料卡。統園有 AHCC，沒有寫 ProAntro。發布前又以「ProAntro 台灣」「牛樟芝菌絲體 原料 國鼎」複查，供應商仍是國鼎。查核日 2026-12-25。",
+        "supplierCountry": "台灣",
+        "supplierName": "國鼎生物科技股份有限公司（Golden Biotechnology Corporation。官網寫新北市淡水）",
+        "taiwanPartyName": "國鼎生物科技股份有限公司"
+      },
+      "tfda": {
+        "evidenceNotes": "牛樟芝（id 17427）有列，學名 Antrodia camphorata、Antrodia cinnamomea、Taiwanofungus camphoratus，部位子實體、菌絲體，沒有未確認標記。備註要求備查加工規格與 90 天餵食毒性，並標示警語與使用部位、培養方式。ProAntro 商品名是 0 筆。牛樟樹是未確認分類，不是這張卡。查詢日 2026-12-25。",
+        "lookupDate": "2026-12-25",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-25 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。牛樟芝依查詢助手 details id 17427，並以食藥署開放資料 InfoId 4 交叉看到同一筆與完整備註。ProAntro 在開放資料 0 筆。資料時間 2026-12-25 06:01。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "ProAntro",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "牛樟芝",
+            "matchedName": "牛樟芝；牛樟菇；牛樟菰",
+            "note": "可供食品使用，仍須看備註。",
+            "restrictionNote": "id 17427：部位子實體、菌絲體。自 105 年 7 月 11 日起須具備加工過程、規格及 90 天餵食毒性試驗報告等，上市前備查。自 106 年 1 月 11 日起須標示「嬰幼兒、孕婦、哺餵母乳者，如欲食用本產品，請洽詢醫師或醫療專業人員」，並標示子實體或菌絲體及其培養方式。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "牛樟",
+            "matchedName": "牛樟樹；牛樟芝；牛樟菇；牛樟菰",
+            "note": "未確認的是牛樟樹，不是牛樟芝菌絲體。牛樟樹未收進本日名單。",
+            "restrictionNote": "牛樟樹：未確認安全性尚不得使用之原料。學名 Cinnamomum kanehirae、Cinnamomum micranthum。部位葉、樹枝。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "牛樟芝",
+            "matchedName": "",
+            "note": "添加物 0 筆。ProAntro 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "牛樟芝",
+            "matchedName": "牛樟芝；牛樟菇；牛樟菰",
+            "note": "異動內容是附件下載欄，列名與備註仍在。資料時間戳 2026-12-25 06:01。",
+            "restrictionNote": "2026-12-24 06:24 更新歷程有 id 17427 的附件欄異動。",
+            "resultCount": 1,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
       }
     },
     {

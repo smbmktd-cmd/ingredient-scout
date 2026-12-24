@@ -1,0 +1,172 @@
+{
+  "id": "benolea",
+  "example": false,
+  "names": {
+    "commonZh": "橄欖葉萃取物",
+    "commonEn": "olive leaf extract",
+    "trade": "Benolea（IFF Health Sciences 的商品名。手冊寫 Benolea® EFLA® 943。大自然頁寫 Benolea® 專利橄欖葉。不是已收錄的 Hytolive）",
+    "scientific": "Olea europaea L.。IFF 手冊與大自然頁都寫橄欖葉。大自然頁寫西班牙來源。不是橄欖果實渣，也不是統園頁的 Hytolive。"
+  },
+  "supply": {
+    "supplierName": "IFF Health Sciences（原 Frutarom Health。SupplySide Global 2026 攤位頁寫 Ridgefield, NJ）",
+    "supplierCountry": "美國",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "大自然生技素材有限公司",
+    "relationshipNote": "2026-12-25 以 Benolea、Benolea®、EFLA 943、橄欖葉、olive leaf、IFF、Frutarom，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開大自然 Benolea 產品頁、大自然關於我們、IFF Benolea 手冊、SupplySide 橄欖葉參展名單、創百橄欖葉頁、綠茵代理頁、統園機能性素材頁。大自然關於我們寫目前為 IFF Health（原 Frutarom Health）在台專業代理，歷史沿革寫 1998/11 成為 IFF 等原料台灣代理商。這是該公司自述，沒有看到原廠點名。大自然產品頁列出 Benolea® 專利橄欖葉，規格 Oleuropein 16–24%、多酚 ≥30%。創百橄欖葉頁寫 Euromed，沒有寫 Benolea。綠茵代理頁有法國橄欖葉萃取 Oleavita，沒有寫 Benolea。統園有 Hytolive，沒有寫 Benolea。同化合物或同部位不等於這個商品名的代理。發布前又以「Benolea 台灣代理」「橄欖葉萃取 經銷」「olive leaf Taiwan distributor」複查，仍是大自然產品頁。查核日 2026-12-25。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "Benolea 與橄欖葉在原料是 0 筆。關鍵字「橄欖」落到 id 16682，學名含 Olea europaea L.，部位根、莖、葉，備註寫果實可供為一般食品原料，沒有未確認標記。這張卡是葉萃取，對到葉這一部位。油橄欖果實渣萃取物是另外一筆。查詢日 2026-12-25。",
+    "lookupDate": "2026-12-25",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Benolea",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。橄欖葉、oleuropein、橄欖苦苷同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "橄欖",
+        "category": "",
+        "resultCount": 4,
+        "matchedName": "橄欖；菲律賓橄欖；橄欖油；油橄欖果實渣萃取物(含羥基酪醇)",
+        "restrictionNote": "id 16682 橄欖：部位根、莖、葉。果實可供為一般食品原料。油橄欖果實渣萃取物另有羥基酪醇 15–40%、每日以羥基酪醇計 20 毫克以下等限制。",
+        "unconfirmedSafety": false,
+        "note": "四筆都沒有未確認標記。果渣那一筆不是這張卡。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Olea europaea",
+        "category": "",
+        "resultCount": 3,
+        "matchedName": "橄欖；橄欖油；油橄欖果實渣萃取物(含羥基酪醇)",
+        "restrictionNote": "葉對到 id 16682 的根、莖、葉。",
+        "unconfirmedSafety": false,
+        "note": "沒有單獨的橄欖葉商品名列。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "橄欖",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "迷迭香萃取物",
+        "restrictionNote": "抗氧化劑。使用範圍與限量寫鼠尾草酸與鼠尾草酚。",
+        "unconfirmedSafety": false,
+        "note": "關鍵字誤中迷迭香，不是橄欖葉。Benolea 在添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "橄欖",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "油橄欖果實渣萃取物(含羥基酪醇)",
+        "restrictionNote": "2026-12-24 06:24 更新歷程有 id 17387 的附件欄異動。",
+        "unconfirmedSafety": false,
+        "note": "異動的是果渣規格，不是 id 16682 橄欖葉部位。Benolea 商品名在更新歷程 0 筆。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-25 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。橄欖 id 16682 依查詢助手 details，並以食藥署開放資料 InfoId 4 交叉看到同一筆，部位根、莖、葉。Benolea 在開放資料 0 筆。資料時間 2026-12-25 06:01。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "IFF 手冊：寫 Benolea EFLA 943 是橄欖葉萃取，標準化 Oleuropein 16–24%，建議 500–1000 mg／日，並寫支持血壓與膽固醇相關說法。這些是供應商手冊的句子。",
+      "大自然產品頁：寫西班牙 Olea europaea 橄欖葉、HyperPure 純化、Oleuropein 16–24%、多酚 ≥30%。",
+      "Phytotherapy Research 2008 摘要：開放試驗，邊緣性高血壓同卵雙胞胎，EFLA943 500 或 1000 mg／日、8 週。文中寫 1000 mg 組血壓下降，LDL 有劑量相關差異。"
+    ],
+    "suggestedDosage": "IFF 手冊寫 500–1000 mg／日。2008 年試驗用 500 或 1000 mg／日、8 週。",
+    "dosageNote": "500–1000 mg 是供應商與文獻劑量，不是平台上限。id 16682 沒有毫克限制。果渣那一筆的羥基酪醇 20 毫克不能套到葉萃取。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "大自然頁與 IFF 手冊寫 HyperPure 專利純化。這次沒有打開專利號頁，維持 unknown。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Food supplementation with an olive (Olea europaea L.) leaf extract reduces blood pressure in borderline hypertensive monozygotic twins",
+        "url": "https://www.olivelife.gr/wp-content/uploads/2021/08/Food-Supplementation-with-an-Olive-Olea-europaea-L.-Leaf-Extract-Reduces-Blood-Pressure-in-Borderline-Hypertensive-Monozygotic-Twins.pdf",
+        "note": "Phytother Res 2008。EFLA943 500 或 1000 mg／日、8 週。讀取日 2026-12-25。"
+      }
+    ],
+    "note": "IFF 手冊另引 2011、2012 年文獻，這次沒有打開全文。大自然頁的 2002 年大鼠文獻不列入臨床等級。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.healthmate.com.tw/web/image/product.template/3/image_1024",
+      "localPath": "assets/benolea-healthmate.jpg",
+      "caption": "大自然 Benolea 產品頁的原料圖。讀取日 2026-12-25 可下載，為 JPEG。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SupplySide Global 2026: Exhibitors, Olive Leaf",
+      "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/public/Exhibitors.aspx?SubCatID=1873",
+      "publisher": "SupplySide Global",
+      "channel": "exhibition",
+      "accessed": "2026-12-25",
+      "whatItContributes": "橄欖葉分類參展名單列 IFF Health Sciences，攤位 6449。"
+    },
+    {
+      "title": "Benolea handout",
+      "url": "https://healthsciences.iff.com/fileadmin/user_upload/Editor/Documents/Benolea_-_Handout_-_Care4U_-_IFF_Health.pdf",
+      "publisher": "IFF Health Sciences",
+      "channel": "supplier_site",
+      "accessed": "2026-12-25",
+      "whatItContributes": "EFLA 943、Oleuropein 16–24%、500–1000 mg／日。"
+    },
+    {
+      "title": "Olive leaf extract twin trial",
+      "url": "https://www.olivelife.gr/wp-content/uploads/2021/08/Food-Supplementation-with-an-Olive-Olea-europaea-L.-Leaf-Extract-Reduces-Blood-Pressure-in-Borderline-Hypertensive-Monozygotic-Twins.pdf",
+      "publisher": "Phytotherapy Research",
+      "channel": "paper",
+      "accessed": "2026-12-25",
+      "whatItContributes": "EFLA943 500 與 1000 mg 的雙胞胎試驗摘要與方法。"
+    },
+    {
+      "title": "Benolea 專利橄欖葉",
+      "url": "https://www.healthmate.com.tw/zh_TW/shop/benolea-olive-leaf-extract-65",
+      "publisher": "大自然生技素材",
+      "channel": "other",
+      "accessed": "2026-12-25",
+      "whatItContributes": "台灣產品頁。西班牙來源、16–24%、多酚 ≥30%。"
+    },
+    {
+      "title": "大自然關於我們",
+      "url": "https://www.healthmate.com.tw/zh_TW/company-profile",
+      "publisher": "大自然生技素材",
+      "channel": "other",
+      "accessed": "2026-12-25",
+      "whatItContributes": "該公司自述 IFF Health 在台專業代理。"
+    },
+    {
+      "title": "創百橄欖葉萃取物",
+      "url": "https://www.chambio.com/products/olive-leaf-extract/",
+      "publisher": "創百",
+      "channel": "other",
+      "accessed": "2026-12-25",
+      "whatItContributes": "台灣頁寫 Euromed 橄欖葉，沒有寫 Benolea。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-25",
+    "notes": "從 SupplySide Global 2026 橄欖葉參展名單看到 IFF Health Sciences，再對手冊、2008 年試驗與大自然台灣頁。已收錄的 Hytolive 是果渣羥基酪醇，沒有併進這張卡。創百的 Euromed 橄欖葉也沒有寫成 Benolea。"
+  }
+}

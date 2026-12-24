@@ -1,0 +1,193 @@
+{
+  "id": "deltagold",
+  "example": false,
+  "names": {
+    "commonZh": "生育三烯酚（胭脂樹來源）",
+    "commonEn": "annatto-derived tocotrienols",
+    "trade": "DeltaGold（Everwell Health 的商品名。頁上寫 DeltaGold®。必爾思頁寫美國 ARN 研發。不是已收錄的 VitaliG）",
+    "scientific": "Bixa orellana。Everwell 頁寫來自 annatto，富含 delta 與 gamma 生育三烯酚。Nutraceutical Business Review 2015 寫 DeltaGold 約 90% delta、10% gamma。不是未確認的棕櫚油生育三烯酚萃取物。"
+  },
+  "supply": {
+    "supplierName": "Everwell Health（原 American River Nutrition。Nutrition Insight 2026-12-01 寫 Balchem 簽約收購 Everwell，地址 Saddle Brook, New Jersey）",
+    "supplierCountry": "美國",
+    "relationship": "unknown",
+    "taiwanPartyName": "必爾思生物科技有限公司",
+    "relationshipNote": "2026-12-25 以 DeltaGold、DeltaGold®、生育三烯酚、tocotrienol、胭脂樹、annatto、American River、Everwell，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開必爾思服務頁與英文服務頁、Everwell DeltaGold 頁、Nutrition Insight 2026-12-01、綠茵代理頁、統園機能性素材頁、登盛關於頁。必爾思頁把「專利婀娜多萃取物 (DeltaGold®)」列在專業安心品牌原料，寫美國 ARN 研發，沒有寫代理或總代理。原廠頁沒有點名台灣公司。統園有 Hytolive，沒有寫 DeltaGold。綠茵與登盛打開的頁面沒有寫 DeltaGold。台灣零售頁看得到 Eannatto 成品，成品販售不等於原料代理。已收錄的 VitaliG 是同公司香葉基香葉醇，不是這支。發布前又以「DeltaGold 台灣代理」「生育三烯酚 經銷」「annatto tocotrienol Taiwan distributor」複查，仍是必爾思列名頁。查核日 2026-12-25。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "DeltaGold 與生育三烯酚商品名在原料、添加物都是 0 筆。紅木；胭脂樹（id 17268）種子有列，備註只寫香辛調味、適量。生育三烯酚關鍵字落到未確認的「富含生育三烯酚之棕櫚油萃取物」（id 16416），那是棕櫚來源，不是胭脂樹這支。濃縮生育三烯酚不能直接套成種子調味列名。查詢日 2026-12-25。",
+    "lookupDate": "2026-12-25",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "DeltaGold",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "生育三烯酚",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "富含生育三烯酚之棕櫚油萃取物",
+        "restrictionNote": "id 16416：未確認安全性尚不得使用之原料。學名 Elaeis guineensis L.。部位由棕櫚油製取。",
+        "unconfirmedSafety": true,
+        "note": "這是棕櫚來源，不是 DeltaGold。棕櫚這筆未收進本日名單。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "紅木",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "紅木；胭脂樹",
+        "restrictionNote": "id 17268：annatto, lipstick tree。Bixa orellana。部位種子。可作為賦予食品特殊香味或風味，惟該等品項僅以達香辛調味目的，適量使用為宜。",
+        "unconfirmedSafety": false,
+        "note": "有列名的是種子調味，不是生育三烯酚濃縮物。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Bixa orellana",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "紅木；胭脂樹",
+        "restrictionNote": "與「紅木」同一筆。香辛調味、適量。",
+        "unconfirmedSafety": false,
+        "note": "學名對到種子調味列名。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "生育三烯酚",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。DeltaGold、tocotrienol 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "DeltaGold",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 DeltaGold、生育三烯酚或紅木。資料時間戳 2026-12-25 06:01。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-25 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。紅木與棕櫚生育三烯酚依查詢助手 details id 17268、16416，並以食藥署開放資料 InfoId 4 交叉看到這兩筆。DeltaGold 在開放資料 0 筆。資料時間 2026-12-25 06:01。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Everwell 產品頁：寫 DeltaGold 是胭脂樹來源的生育三烯酚，支持心血管、代謝與骨骼相關說法。這些是供應商頁的句子。",
+      "Nutrition Insight 2026-12-01：寫 Everwell 品牌原料組合包括 DeltaGold，Balchem 簽約收購 Everwell。",
+      "Journal of Advances in Medicine and Medical Research 摘要：31 名高膽固醇受試者，δ-生育三烯酚 125、250、500、750 mg／日各四週。文中寫 250 mg／日對總膽固醇、LDL 與三酸甘油酯的降幅最大。Nutraceutical Business Review 2015 寫該試驗使用 American River Nutrition 的 DeltaGold。"
+    ],
+    "suggestedDosage": "上述劑量試驗用 125 至 750 mg／日，文中把 250 mg／日寫成該試驗的最適劑量。Everwell 產品頁這次沒有寫每日毫克。",
+    "dosageNote": "250 mg 是文獻劑量，不是平台上限。id 17268 沒有毫克，只寫香辛調味、適量。棕櫚未確認那一筆的限制不能套到這支。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US6350453B1 Tocotrienols and geranylgeraniol from Bixa orellana byproducts",
+        "url": "https://patents.google.com/patent/US6350453B1",
+        "note": "2002-02-26 公開。Google Patents 寫 Expired - Lifetime。權利人寫 American River Nutrition Inc。標題同時涵蓋生育三烯酚與香葉基香葉醇。讀取日 2026-12-25。"
+      }
+    ],
+    "note": "必爾思頁另寫 2005/0037102、2006/0241174，這次沒有打開那兩件公開文本。已收錄的 VitaliG 用的是另一件 US7989006B2，沒有併成這支的第二件。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Dose-dependent Modulation of Lipid Parameters, Cytokines and RNA by δ-tocotrienol in Hypercholesterolemic Subjects Restricted to AHA Step-1 Diet",
+        "url": "https://journaljammr.com/index.php/JAMMR/article/view/1211",
+        "note": "2015 年卷期。摘要寫 31 人、125 至 750 mg／日。讀取日 2026-12-25。"
+      },
+      {
+        "title": "Clinical study confirms cardiovascular benefits of annatto tocotrienols",
+        "url": "https://nutraceuticalbusinessreview.com/clinical-study-confirms-cardiovascular-benefits-of-annatto-tocotrienols--104638",
+        "note": "2015-01-12。寫試驗使用 American River Nutrition 的 DeltaGold，約 90% delta、10% gamma。讀取日 2026-12-25。"
+      }
+    ],
+    "note": "期刊摘要沒有寫商品名。商品名對照來自 2015 年產業報導。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://everwellhealth.com/wp-content/uploads/2026/01/DeltaGold-Brochure.jpg",
+      "localPath": "assets/deltagold-brochure.jpg",
+      "caption": "Everwell DeltaGold 產品頁的型錄圖。讀取日 2026-12-25 可下載，為 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Balchem inks US$725M Everwell Health deal and closes US$200M Innophos buy",
+      "url": "https://www.nutritioninsight.com/news/balchem-everwell-health-innophos-acquisition.html",
+      "publisher": "Nutrition Insight",
+      "channel": "industry_report",
+      "accessed": "2026-12-25",
+      "whatItContributes": "2026-12-01。Everwell 品牌組合列出 DeltaGold。Balchem 簽約收購 Everwell。"
+    },
+    {
+      "title": "DeltaGold",
+      "url": "https://everwellhealth.com/deltagold/",
+      "publisher": "Everwell Health",
+      "channel": "supplier_site",
+      "accessed": "2026-12-25",
+      "whatItContributes": "胭脂樹來源、delta 與 gamma 生育三烯酚，以及心血管、代謝、骨骼說法。"
+    },
+    {
+      "title": "Dose-dependent δ-tocotrienol lipid trial",
+      "url": "https://journaljammr.com/index.php/JAMMR/article/view/1211",
+      "publisher": "Journal of Advances in Medicine and Medical Research",
+      "channel": "paper",
+      "accessed": "2026-12-25",
+      "whatItContributes": "125 至 750 mg／日，文中寫 250 mg／日效果最大。"
+    },
+    {
+      "title": "Clinical study confirms cardiovascular benefits of annatto tocotrienols",
+      "url": "https://nutraceuticalbusinessreview.com/clinical-study-confirms-cardiovascular-benefits-of-annatto-tocotrienols--104638",
+      "publisher": "Nutraceutical Business Review",
+      "channel": "industry_report",
+      "accessed": "2026-12-25",
+      "whatItContributes": "把上述試驗對到 DeltaGold，並寫約 90% delta、10% gamma。"
+    },
+    {
+      "title": "US6350453B1",
+      "url": "https://patents.google.com/patent/US6350453B1",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-25",
+      "whatItContributes": "American River Nutrition 的胭脂樹副產物生育三烯酚專利，狀態寫已屆期。"
+    },
+    {
+      "title": "必爾思服務頁",
+      "url": "http://www.biosis.com.tw/servicer.html",
+      "publisher": "必爾思生物科技",
+      "channel": "other",
+      "accessed": "2026-12-25",
+      "whatItContributes": "把 DeltaGold 列在品牌原料。沒有寫代理字樣。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-25",
+    "notes": "從 Nutrition Insight 2026-12-01 的 Everwell 組合看到 DeltaGold，再對原廠頁、2015 年劑量試驗、US6350453B1 與必爾思頁。棕櫚生育三烯酚是未確認項目，沒有併進這張卡。已收錄的 VitaliG 是同公司另一支。"
+  }
+}

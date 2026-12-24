@@ -1,0 +1,194 @@
+{
+  "id": "proantro",
+  "example": false,
+  "names": {
+    "commonZh": "牛樟芝菌絲體（固態發酵凍乾）",
+    "commonEn": "freeze-dried Antrodia camphorata mycelium",
+    "trade": "ProAntro（國鼎生物科技的商品名。頁上寫 ProAntro®。Fermedics 寫 Golden Biotech）",
+    "scientific": "Antrodia camphorata。平台並列 Antrodia cinnamomea、Taiwanofungus camphoratus。FAQ 寫這支完全來自菌絲體。不是未確認的牛樟樹。"
+  },
+  "supply": {
+    "supplierName": "國鼎生物科技股份有限公司（Golden Biotechnology Corporation。官網寫新北市淡水）",
+    "supplierCountry": "台灣",
+    "relationship": "supplier_is_taiwan",
+    "taiwanPartyName": "國鼎生物科技股份有限公司",
+    "relationshipNote": "2026-12-25 以 ProAntro、ProAntro®、牛樟芝、Antrodia camphorata、國鼎、Golden Biotechnology，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 ProAntro 官網與 FAQ、Fermedics 2026-11-10 與 2024-03-19 稿、Golden Biotechnology 英文官網、ProAntro 商標資料、統園機能性素材頁、綠茵代理頁。Fermedics 寫台灣合作夥伴 Golden Biotech，並寫該公司取得歐洲部分地區獨家經銷。商標註冊 02460654 ProAntro 權利人寫國鼎生物科技股份有限公司。Golden Biotechnology 英文官網地址在新北淡水。國鼎中文站這次連線沒有取得頁面，成品經銷名單沒有寫進這張原料卡。統園有 AHCC，沒有寫 ProAntro。發布前又以「ProAntro 台灣」「牛樟芝菌絲體 原料 國鼎」複查，供應商仍是國鼎。查核日 2026-12-25。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "牛樟芝（id 17427）有列，學名 Antrodia camphorata、Antrodia cinnamomea、Taiwanofungus camphoratus，部位子實體、菌絲體，沒有未確認標記。備註要求備查加工規格與 90 天餵食毒性，並標示警語與使用部位、培養方式。ProAntro 商品名是 0 筆。牛樟樹是未確認分類，不是這張卡。查詢日 2026-12-25。",
+    "lookupDate": "2026-12-25",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "ProAntro",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "牛樟芝",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "牛樟芝；牛樟菇；牛樟菰",
+        "restrictionNote": "id 17427：部位子實體、菌絲體。自 105 年 7 月 11 日起須具備加工過程、規格及 90 天餵食毒性試驗報告等，上市前備查。自 106 年 1 月 11 日起須標示「嬰幼兒、孕婦、哺餵母乳者，如欲食用本產品，請洽詢醫師或醫療專業人員」，並標示子實體或菌絲體及其培養方式。",
+        "unconfirmedSafety": false,
+        "note": "可供食品使用，仍須看備註。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "牛樟",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "牛樟樹；牛樟芝；牛樟菇；牛樟菰",
+        "restrictionNote": "牛樟樹：未確認安全性尚不得使用之原料。學名 Cinnamomum kanehirae、Cinnamomum micranthum。部位葉、樹枝。",
+        "unconfirmedSafety": true,
+        "note": "未確認的是牛樟樹，不是牛樟芝菌絲體。牛樟樹未收進本日名單。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "牛樟芝",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。ProAntro 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "牛樟芝",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "牛樟芝；牛樟菇；牛樟菰",
+        "restrictionNote": "2026-12-24 06:24 更新歷程有 id 17427 的附件欄異動。",
+        "unconfirmedSafety": false,
+        "note": "異動內容是附件下載欄，列名與備註仍在。資料時間戳 2026-12-25 06:01。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-25 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。牛樟芝依查詢助手 details id 17427，並以食藥署開放資料 InfoId 4 交叉看到同一筆與完整備註。ProAntro 在開放資料 0 筆。資料時間 2026-12-25 06:01。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Fermedics 2026-11-10：寫 ProAntro 是固態發酵六個月的牛樟芝菌絲體，標準化三萜 ≥1.5%、antroquinonol ≥0.3%，建議每日 300 mg。成品 HEPAROM 每份含 ProAntro 300 mg。這些是經銷稿的句子。",
+      "ProAntro FAQ：寫 80 名韓國受試者、每日 300 mg、12 週，看 ALT、AST 與 TG；另寫 30 人、每日最高 3000 mg、90 天的安全試驗。",
+      "Frontiers in Pharmacology 2022：隨機雙盲，80 人，Golden-Antrodia camphorata 300 mg／日、12 週。文中寫 AST、ALT 與三酸甘油酯較安慰劑下降。"
+    ],
+    "suggestedDosage": "Fermedics 與 FAQ 寫建議每日 300 mg。2022 年試驗用 300 mg／日、12 週。FAQ 的安全試驗寫每日最高 3000 mg、90 天。",
+    "dosageNote": "300 mg 是供應商與文獻劑量，不是平台上限。id 17427 沒有毫克限制，但有備查與標示要求。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US9365481B2 Cyclohexenone compositions and process for making thereof",
+        "url": "https://patents.google.com/patent/US9365481B2/en",
+        "note": "2016-06-14 核准。Google Patents 寫 Active。權利人寫 Golden Biotechnology Corp。說明書寫環己烯酮化合物可自 Antrodia camphorata 萃取。讀取日 2026-12-25。"
+      }
+    ],
+    "note": "Fermedics 寫專利固態發酵。這次打開的是國鼎的環己烯酮組成專利，不是發酵製程本身的請求項核對。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Clinical Benefits of Golden-Antrodia Camphorata Containing Antroquinonol in Liver Protection and Liver Fat Reduction After Alcoholic Hepatitis",
+        "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2022.757494/full",
+        "note": "Front Pharmacol 2022。300 mg／日、12 週、80 人。讀取日 2026-12-25。"
+      }
+    ],
+    "note": "FAQ 另寫日本酒精代謝與疲勞試驗，這次沒有打開那些全文。官網的細胞與動物句子不另列成文獻出處。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://uni-storage.wasateam.com/general/1779954271JC7ry/1200%20X630%20ProAntro%20%281%29.jpg",
+      "localPath": "assets/proantro-clinical.jpg",
+      "caption": "ProAntro FAQ 頁的分享圖。讀取日 2026-12-25 可下載，為 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Repha Launches HEPAROM Leberkomplex featuring ProAntro",
+      "url": "https://fermedics.com/2026/11/10/repha-launches-heparom-leberkomplex-proantro/",
+      "publisher": "Fermedics",
+      "channel": "news",
+      "accessed": "2026-12-25",
+      "whatItContributes": "2026-11-10。德國 Repha 成品使用 ProAntro 300 mg。並寫台灣合作夥伴 Golden Biotech、規格與每日 300 mg。"
+    },
+    {
+      "title": "Fermedics Secures Exclusive Distribution Rights for ProAntro in Key European Territories",
+      "url": "https://fermedics.com/2024/03/19/exclusive-distribution-rights-proantro/",
+      "publisher": "Fermedics",
+      "channel": "news",
+      "accessed": "2026-12-25",
+      "whatItContributes": "Golden Biotechnology Corporation 位於台北。歐洲部分地區獨家經銷。"
+    },
+    {
+      "title": "ProAntro",
+      "url": "https://www.proantro.com/",
+      "publisher": "ProAntro",
+      "channel": "supplier_site",
+      "accessed": "2026-12-25",
+      "whatItContributes": "牛樟芝原料應用、歐盟 Novel Food 說法，以及臨床摘要。"
+    },
+    {
+      "title": "ProAntro FAQs",
+      "url": "https://www.proantro.com/faq",
+      "publisher": "ProAntro",
+      "channel": "supplier_site",
+      "accessed": "2026-12-25",
+      "whatItContributes": "凍乾菌絲體、固態發酵、300 mg 與 3000 mg 試驗描述。"
+    },
+    {
+      "title": "Golden-Antrodia camphorata liver trial",
+      "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2022.757494/full",
+      "publisher": "Frontiers in Pharmacology",
+      "channel": "paper",
+      "accessed": "2026-12-25",
+      "whatItContributes": "300 mg／日、12 週的人體試驗。"
+    },
+    {
+      "title": "US9365481B2",
+      "url": "https://patents.google.com/patent/US9365481B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-25",
+      "whatItContributes": "國鼎的牛樟芝環己烯酮專利，狀態寫有效。"
+    },
+    {
+      "title": "Golden Biotechnology Corporation",
+      "url": "https://www.goldenbiotech.com/en",
+      "publisher": "Golden Biotechnology",
+      "channel": "other",
+      "accessed": "2026-12-25",
+      "whatItContributes": "英文官網地址在新北淡水。"
+    },
+    {
+      "title": "ProAntro 商標資料",
+      "url": "https://www.findcompany.com.tw/trademark/02460654_113080163",
+      "publisher": "FindCompany",
+      "channel": "other",
+      "accessed": "2026-12-25",
+      "whatItContributes": "註冊號 02460654，權利人國鼎生物科技股份有限公司。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-25",
+    "notes": "從 Fermedics 2026-11-10 的 Repha HEPAROM 新聞看到 ProAntro，再對官網 FAQ、2022 年人體試驗、US9365481B2、國鼎英文官網與商標資料。牛樟樹是未確認項目，沒有併進這張卡。"
+  }
+}

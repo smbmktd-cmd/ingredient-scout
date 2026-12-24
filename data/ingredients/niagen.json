@@ -1,0 +1,201 @@
+{
+  "id": "niagen",
+  "example": false,
+  "names": {
+    "commonZh": "菸鹼醯胺核苷氯化物",
+    "commonEn": "nicotinamide riboside chloride",
+    "trade": "Niagen（Niagen Bioscience，原 ChromaDex 的商品名。頁上寫 Niagen®。消費品牌 Tru Niagen 是成品名，不是另一支原料）",
+    "scientific": "不適用植物學名。化合物是菸鹼醯胺核苷氯化物。原廠寫專利保護的 nicotinamide riboside。不是添加物菸鹼醯胺，也不是未確認的菸醯胺單核苷酸。"
+  },
+  "supply": {
+    "supplierName": "Niagen Bioscience（原 ChromaDex。2018 年試驗寫 Irvine, CA）",
+    "supplierCountry": "美國",
+    "relationship": "unknown",
+    "taiwanPartyName": "亞旭生物科技股份有限公司（該公司自述 ChromaDex 台灣代理商；打開的頁面沒有寫 Niagen 或菸鹼醯胺核苷）。卓昇有限公司的 ChromaDex 品牌頁轉述 Niagen 是旗艦成分，產品項目空白",
+    "relationshipNote": "2026-12-25 以 Niagen、Niagen®、菸鹼醯胺核苷、nicotinamide riboside、ChromaDex、Niagen Bioscience、Tru Niagen，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開亞旭 ChromaDex 頁、卓昇 ChromaDex 頁、Niagen Bioscience 原料頁、Tru Niagen 國際通路頁、綠茵代理頁、統園機能性素材頁、登盛關於頁。亞旭頁標題寫「ChromaDex 台灣代理商」，內文介紹 ChromaDex 業務，沒有點名 Niagen。卓昇頁轉述 ChromaDex 是菸鹼醯胺核苷創新者、旗艦成分 Niagen，產品項目寫找不到。兩處都沒有原廠點名。Tru Niagen 國際頁列香港與澳門屈臣氏，沒有列台灣。iHerb 台灣站與比價頁看得到 Tru Niagen 成品，成品販售不等於原料代理。統園、綠茵、登盛打開的頁面沒有寫 Niagen。發布前又以「Niagen 台灣代理」「菸鹼醯胺核苷 經銷」「nicotinamide riboside Taiwan distributor」複查，沒有新的原料代理頁。查核日 2026-12-25。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "Niagen、菸鹼醯胺核苷、nicotinamide riboside 在原料與添加物都是 0 筆，也沒有未確認標記。添加物菸鹼醯胺與抗壞血酸菸鹼醯胺是另外兩筆。原料「菸醯胺單核苷酸」是未確認分類，不是這張卡。查無不是准用。查詢日 2026-12-25。",
+    "lookupDate": "2026-12-25",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Niagen",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。菸鹼醯胺核苷、nicotinamide riboside、nicotinamide riboside chloride 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "菸醯胺單核苷酸",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "菸醯胺單核苷酸",
+        "restrictionNote": "未確認安全性尚不得使用之原料。外文 β−Nicotinamide Mononucleotide (NMN)。部位純化物。",
+        "unconfirmedSafety": true,
+        "note": "這是 NMN，不是菸鹼醯胺核苷。NMN 未收進本日名單。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "菸鹼醯胺",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "菸鹼醯胺；抗壞血酸菸鹼醯胺",
+        "restrictionNote": "菸鹼醯胺：膠囊錠狀每日菸鹼素總含量不得高於 100 mg N.E.；其他一般食品每日或每 300 g 不得高於 25.5 mg N.E.。",
+        "unconfirmedSafety": false,
+        "note": "這兩筆是菸鹼醯胺型態，不是菸鹼醯胺核苷。Niagen 在添加物 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "nicotinamide riboside",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Niagen",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 Niagen 或菸鹼醯胺核苷。資料時間戳 2026-12-25 06:01。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-25 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。查無依查詢助手，並以食藥署開放資料 InfoId 4 與 61 交叉：菸鹼醯胺核苷與 Niagen 都是 0 筆；添加物菸鹼醯胺仍在。資料時間 2026-12-25 06:01。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Niagen Bioscience 原料頁：寫 Niagen 是專利保護的菸鹼醯胺核苷氯化物，並寫可提高 NAD+。頁上寫 50 項以上臨床與 USP NR Chloride 專論。這些是供應商頁的句子。",
+      "NutraIngredients 2026-12-01：寫 Niagen Bioscience 就 FDA 對 NMN 的立場提起訴訟，法院駁回政府的不受理動議。這篇新聞談的是 NMN 與 DSHEA，不是 Niagen 的每日劑量。",
+      "Nature Communications 2016，PMID 27721479：單次口服 100、300、1000 mg NR，血液 NAD+ 代謝物呈劑量相關上升。",
+      "Nature Communications 2018，PMC5876407：隨機交叉，NR 500 mg、一日兩次、六週，血液 NAD+ 上升。文中寫這個劑量超過當時標示建議量。"
+    ],
+    "suggestedDosage": "2016 年試驗用單次 100、300、1000 mg。2018 年試驗用 500 mg、一日兩次，合計每日 1000 mg。原廠原料頁這次沒有寫每日毫克。",
+    "dosageNote": "文獻劑量不是台灣法規上限。平台沒有菸鹼醯胺核苷這一筆。添加物菸鹼醯胺的 100 mg N.E. 不能套到這支。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US11274117B2 Efficient and scalable syntheses of nicotinoyl ribosides and reduced nicotinoyl ribosides, modified derivatives thereof, phosphorylated analogs thereof, adenylyl dinucleotide conjugates thereof, and novel crystalline forms thereof",
+        "url": "https://patents.google.com/patent/US11274117B2/en",
+        "note": "2022-03-15 核准。Google Patents 寫 Active。現行權利人寫 ChromaDex Inc。讀取日 2026-12-25。"
+      }
+    ],
+    "note": "原廠寫專利保護。這次打開 US11274117B2。沒有核台灣對應案。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Nicotinamide riboside is uniquely and orally bioavailable in mice and humans",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27721479/",
+        "note": "Nat Commun 2016。PMID 27721479。單次 100、300、1000 mg。讀取日 2026-12-25。"
+      },
+      {
+        "title": "Chronic nicotinamide riboside supplementation is well-tolerated and elevates NAD+ in healthy middle-aged and older adults",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5876407/",
+        "note": "Nat Commun 2018。NIAGEN 500 mg、一日兩次、六週。讀取日 2026-12-25。"
+      }
+    ],
+    "note": "原廠寫 50 項以上臨床。這張卡只標這兩篇已讀摘要或全文的人體試驗。"
+  },
+  "evidenceLevels": [
+    "animal",
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.niagenbioscience.com/cdn/shop/files/NB_Social_1200x628_opt-2_1200x628.png?v=1741884465",
+      "localPath": "assets/niagen-ingredient.png",
+      "caption": "Niagen Bioscience 官網分享圖。讀取日 2026-12-25 可下載，為 PNG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Niagen lawsuit challenges FDA’s reversal on NMN, with broader DSHEA implications",
+      "url": "https://www.nutraingredients.com/Article/2026/12/01/niagen-lawsuit-challenges-fdas-reversal-on-nmn-with-broader-dshea-implications/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-25",
+      "whatItContributes": "2026-12-01。Niagen Bioscience 就 NMN 與 DSHEA 的訴訟進度。用來對到公司現名，不是劑量來源。"
+    },
+    {
+      "title": "Niagen (Nicotinamide Riboside)",
+      "url": "https://www.niagenbioscience.com/pages/niagen-ingredient",
+      "publisher": "Niagen Bioscience",
+      "channel": "supplier_site",
+      "accessed": "2026-12-25",
+      "whatItContributes": "專利 NR 氯化物、USP 專論、NAD+ 說法。"
+    },
+    {
+      "title": "Niagen Bioscience homepage",
+      "url": "https://www.niagenbioscience.com/",
+      "publisher": "Niagen Bioscience",
+      "channel": "supplier_site",
+      "accessed": "2026-12-25",
+      "whatItContributes": "公司現名 Formerly ChromaDex，以及分享圖。"
+    },
+    {
+      "title": "Nicotinamide riboside oral bioavailability",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27721479/",
+      "publisher": "Nature Communications",
+      "channel": "paper",
+      "accessed": "2026-12-25",
+      "whatItContributes": "單次 100、300、1000 mg 的人體藥動。"
+    },
+    {
+      "title": "Chronic nicotinamide riboside supplementation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5876407/",
+      "publisher": "Nature Communications",
+      "channel": "paper",
+      "accessed": "2026-12-25",
+      "whatItContributes": "NIAGEN 每日 1000 mg、六週的耐受與 NAD+。"
+    },
+    {
+      "title": "US11274117B2",
+      "url": "https://patents.google.com/patent/US11274117B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-25",
+      "whatItContributes": "ChromaDex 的 NR 合成與晶型專利，狀態寫有效。"
+    },
+    {
+      "title": "亞旭 ChromaDex 品牌頁",
+      "url": "https://www.abscience.com.tw/brand/chromadex/",
+      "publisher": "亞旭生物科技",
+      "channel": "other",
+      "accessed": "2026-12-25",
+      "whatItContributes": "該公司自述 ChromaDex 台灣代理商。沒有寫 Niagen。"
+    },
+    {
+      "title": "卓昇 ChromaDex 品牌頁",
+      "url": "https://www.interlab.com.tw/product-category/chromadex/",
+      "publisher": "卓昇有限公司",
+      "channel": "other",
+      "accessed": "2026-12-25",
+      "whatItContributes": "轉述 Niagen 是 ChromaDex 旗艦成分。產品項目空白。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-25",
+    "notes": "從 NutraIngredients 2026-12-01 的 Niagen Bioscience 新聞進到原料頁、兩篇人體試驗與 US11274117B2，再對亞旭與卓昇台灣頁。NMN 是未確認項目，沒有併進這張卡。菸鹼醯胺添加物也沒有當成這支的列名。"
+  }
+}

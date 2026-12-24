@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-25",
+  "example": false,
+  "title": "2026-12-25 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：Niagen、ProAntro 為新聞；Lactium、Benolea 為展覽；DeltaGold 為產業報導。未收未確認項目：菸醯胺單核苷酸、富含生育三烯酚之棕櫚油萃取物、牛樟樹。Lactium 不是已收錄的 Prodiet Hydrolysate B40。Benolea 不是已收錄的 Hytolive。DeltaGold 不是已收錄的 VitaliG。菸鹼醯胺添加物不是 Niagen。",
+  "picks": [
+    "lactium",
+    "niagen",
+    "deltagold",
+    "benolea",
+    "proantro"
+  ]
+}

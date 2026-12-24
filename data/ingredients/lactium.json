@@ -1,0 +1,187 @@
+{
+  "id": "lactium",
+  "example": false,
+  "names": {
+    "commonZh": "酪蛋白水解物（含 α-casozepine 十胜肽）",
+    "commonEn": "milk protein hydrolysate containing alpha-casozepine",
+    "trade": "Lactium（Ingredia 的商品名。頁上寫 Lactium®。晟桂頁寫法國酪蛋白胜肽 Lactium®。不是已收錄的 Prodiet Hydrolysate B40）",
+    "scientific": "不適用植物學名。Ingredia 壓力頁寫這是含 α-casozepine 的乳蛋白水解物。平台列名是酪蛋白水解物，不是這個商品名。"
+  },
+  "supply": {
+    "supplierName": "Ingredia（Ingredia Health。壓力頁寫 Made in France）",
+    "supplierCountry": "法國",
+    "relationship": "unknown",
+    "taiwanPartyName": "晟桂草本科研股份有限公司",
+    "relationshipNote": "2026-12-25 以 Lactium、Lactium®、酪蛋白胜肽、α-casozepine、Ingredia，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開晟桂 Lactium 原料頁、晟桂原料供應頁、lactium.com.tw、Ingredia SupplySide 2026 頁、綠茵代理頁、統園機能性素材頁、登盛關於頁。晟桂頁寫提供法國 Ingredia 專利 Lactium® 酪蛋白胜肽原料供應，並列台灣 B2B 原料與樣品。lactium.com.tw 頁尾寫晟桂草本科研股份有限公司。打開的晟桂頁沒有寫代理或總代理，原廠展會頁也沒有點名台灣公司，所以關係維持未確認。綠茵代理頁有法國橄欖葉萃取 Oleavita，沒有寫 Lactium。統園紓壓舒眠列有 PharmaGABA 與 ETAS，沒有寫 Lactium。登盛關於頁沒有寫 Lactium。發布前又以「Lactium 台灣代理」「酪蛋白胜肽 經銷」「Ingredia Taiwan distributor」複查，仍是晟桂供應頁。查核日 2026-12-25。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "Lactium 與 casozepine 在原料、添加物都是 0 筆。酪蛋白水解物（id 17615）有列，外文 Casein Hydrolysates，部位由牛乳所製取，備註空白，沒有未確認標記。這張卡是含 α-casozepine 的乳蛋白水解物，對到這筆一般名，不是商品名列名。查詢日 2026-12-25。",
+    "lookupDate": "2026-12-25",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Lactium",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。casozepine、α-casozepine 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "酪蛋白水解物",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "酪蛋白水解物",
+        "restrictionNote": "id 17615：外文 Casein Hydrolysates。部位由牛乳所製取。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "一般名有列，沒有寫 Lactium 或 α-casozepine。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "酪蛋白",
+        "category": "",
+        "resultCount": 3,
+        "matchedName": "酪蛋白；酪蛋白水解物；酪蛋白磷酸胜肽",
+        "restrictionNote": "三筆都在禽、畜類及其來源製取之原料。酪蛋白與酪蛋白磷酸胜肽不是這張卡的水解物規格。",
+        "unconfirmedSafety": false,
+        "note": "同區三筆都沒有未確認標記。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "酪蛋白",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "酪蛋白鈣",
+        "restrictionNote": "營養添加劑。形態屬膠囊狀、錠狀且標示有每日食用限量之食品，在每日食用量中，其鈣之總含量不得高於 1800 mg。",
+        "unconfirmedSafety": false,
+        "note": "這是酪蛋白鈣，不是 Lactium。Lactium 在添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Lactium",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 Lactium 或酪蛋白水解物。資料時間戳 fetched 2026-12-25 06:01，detailsScraped 2026-12-25 06:07。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-25 連線 consumer.fda.gov.tw 在 TLS 握手出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。酪蛋白水解物依查詢助手 details id 17615，並以食藥署開放資料 InfoId 4 交叉看到同一筆可供食品使用。Lactium 在開放資料 0 筆。資料時間 2026-12-25 06:01。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Ingredia 壓力頁：寫 Lactium 是含 α-casozepine 的乳蛋白水解物，並寫 1999 至 2018 年 9 項臨床、超過 500 名成人。頁上寫壓力測試後血漿皮質醇與血壓上升較安慰劑組低。這些是供應商頁的句子。",
+      "Ingredia 睡眠頁：寫 9 項臨床裡有 2 項關於睡眠品質，並寫輕至中度睡眠困擾者的睡眠時間較安慰劑改善。",
+      "Nutrients 2019，PMC6682925：雙盲隨機交叉，48 人，Lactium 300 mg／日、四週。睡眠日誌的總睡眠時間、睡眠效率、入睡時間與夜間清醒在 Lactium 期有改善；量表與安慰劑沒有顯著組間差。"
+    ],
+    "suggestedDosage": "Ingredia 壓力頁寫 150 mg／日、30 天；300 mg／日、15 至 30 天；以及壓力事件前一天與當天 600 mg／日、共 2 天。睡眠頁寫 300 mg／日、30 天。2019 年睡眠試驗用 300 mg／日、四週。晟桂頁寫建議用量 150 mg／天。",
+    "dosageNote": "150 mg 與 300 mg 是供應商頁與文獻劑量，不是平台上限。id 17615 沒有每日毫克限制。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US5846939A Use of a decapeptide with benzodiazepine-type activity for preparing medicines and food supplements",
+        "url": "https://patents.google.com/patent/US5846939A",
+        "note": "1998-12-08 公開。Google Patents 寫 Expired - Lifetime。現行權利人寫 Ingredia SA。請求項是具 benzodiazepine 樣活性的十胜肽用於醫藥與食品補充品。讀取日 2026-12-25。"
+      }
+    ],
+    "note": "晟桂頁寫專利水解技術。這次打開 US5846939A。沒有核台灣對應案。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "A Double-Blind, Randomized, Placebo-Controlled Crossover Clinical Study of the Effects of Alpha-s1 Casein Hydrolysate on Sleep Disturbance",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6682925/",
+        "note": "Nutrients 2019。Lactium 300 mg／日、四週交叉試驗。讀取日 2026-12-25。"
+      }
+    ],
+    "note": "Ingredia 寫一共 9 項臨床。這張卡的證據等級只標這篇已讀全文的 2019 年試驗。供應商頁的 9 項與 500 人沒有逐篇打開。"
+  },
+  "evidenceLevels": [
+    "animal",
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://ingredia-health.com/wp-content/uploads/2026/10/SupplySide-Global-2026.jpg",
+      "localPath": "assets/lactium-supplyside-2026.jpg",
+      "caption": "Ingredia Health SupplySide Global 2026 頁的展會圖。讀取日 2026-12-25 可下載，為 JPEG。",
+      "source": "exhibition"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Supply Side Global 2026 edition",
+      "url": "https://ingredia-health.com/supply-side-global-2026-edition/",
+      "publisher": "Ingredia Health",
+      "channel": "exhibition",
+      "accessed": "2026-12-25",
+      "whatItContributes": "2026-10-05 稿。拉斯維加斯 2026-10-28 至 10-30，攤位 7737，列出 Lactium 用於壓力管理。"
+    },
+    {
+      "title": "Stress",
+      "url": "https://ingredia-health.com/human/stress/",
+      "publisher": "Ingredia Health",
+      "channel": "supplier_site",
+      "accessed": "2026-12-25",
+      "whatItContributes": "乳蛋白水解物、α-casozepine、9 項臨床，以及 150／300／600 mg 劑量。"
+    },
+    {
+      "title": "Sleep",
+      "url": "https://ingredia-health.com/human/sleep/",
+      "publisher": "Ingredia Health",
+      "channel": "supplier_site",
+      "accessed": "2026-12-25",
+      "whatItContributes": "睡眠頁寫 300 mg／日、30 天，以及 2 項睡眠臨床。"
+    },
+    {
+      "title": "Alpha-s1 casein hydrolysate sleep crossover trial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6682925/",
+      "publisher": "Nutrients",
+      "channel": "paper",
+      "accessed": "2026-12-25",
+      "whatItContributes": "300 mg／日、四週。睡眠日誌與活動紀錄的部分指標。"
+    },
+    {
+      "title": "US5846939A",
+      "url": "https://patents.google.com/patent/US5846939A",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-25",
+      "whatItContributes": "十胜肽用於食品補充品的美國專利，狀態寫已屆期。"
+    },
+    {
+      "title": "晟桂 Lactium 原料頁",
+      "url": "https://www.msunrich.com.tw/article_detail/201",
+      "publisher": "晟桂草本",
+      "channel": "other",
+      "accessed": "2026-12-25",
+      "whatItContributes": "寫法國 Ingredia、α-casozepine，以及建議用量 150 mg／天。沒有寫代理字樣。"
+    },
+    {
+      "title": "Lactium 台灣官方網站",
+      "url": "https://www.lactium.com.tw/",
+      "publisher": "晟桂草本",
+      "channel": "other",
+      "accessed": "2026-12-25",
+      "whatItContributes": "頁尾寫晟桂草本科研股份有限公司。內容寫 Ingredia 與紓壓助眠。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-25",
+    "notes": "從 Ingredia Health 的 SupplySide Global 2026 頁看到 Lactium，再對壓力頁、睡眠頁、2019 年睡眠試驗、US5846939A 與晟桂台灣頁。已收錄的 Prodiet Hydrolysate B40 是同公司另一支微膠束酪蛋白水解物，沒有併進這張卡。"
+  }
+}

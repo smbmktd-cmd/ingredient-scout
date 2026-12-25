@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-26",
+  "example": false,
+  "title": "2026-12-26 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：EYEMUSE 為新聞；Pantesin、PEAK ATP、Gugulipid 為展覽；Slimaluma 為產業報導。未收未確認項目：S-腺苷甲硫胺酸、沒藥（Commiphora myrrha／molmol）。Pantesin 不是添加物本多酸鈣。EYEMUSE 不是已收錄的 Plenibiotic 或 Sakulora。PEAK ATP 不是肌酸或 myHMB。Slimaluma 不是 ODILIA。Gugulipid 不是未確認的沒藥。",
+  "picks": [
+    "eyemuse",
+    "pantesin",
+    "peak-atp",
+    "gugulipid",
+    "slimaluma"
+  ]
+}

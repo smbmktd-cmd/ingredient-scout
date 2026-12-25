@@ -7,6 +7,885 @@ window.INGREDIENT_CATALOG = {
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-26",
+      "example": false,
+      "notes": "正式五筆。主管道：EYEMUSE 為新聞；Pantesin、PEAK ATP、Gugulipid 為展覽；Slimaluma 為產業報導。未收未確認項目：S-腺苷甲硫胺酸、沒藥（Commiphora myrrha／molmol）。Pantesin 不是添加物本多酸鈣。EYEMUSE 不是已收錄的 Plenibiotic 或 Sakulora。PEAK ATP 不是肌酸或 myHMB。Slimaluma 不是 ODILIA。Gugulipid 不是未確認的沒藥。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 PR Newswire 2026-03-05 的 EYEMUSE 軟糖新聞進到品牌頁、2018 年眼睛疲勞試驗、Kirin 頁與 JP2005139160A。Plenibiotic 的 327 與 Sakulora 的 Shidare 是其他菌株，沒有併進這張卡。",
+            "scoutDate": "2026-12-26"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Kyowa 品牌頁：寫 EYEMUSE 是熱處理副乾酪乳桿菌，並寫可支持眼睛機能、減少螢幕相關眼睛疲勞。這些是供應商頁的句子。",
+              "Nutrients 2018，10(8):1058：62 人、每日 50 mg 熱殺死 KW3110、八週。高疲勞亞組第四週閃爍融合頻率優於安慰劑。作者寫還需要更多試驗。",
+              "PR Newswire 2026-03-05：寫 Zen Nutrients 的護眼軟糖使用 EYEMUSE。這是成品消息，不是劑量來源。"
+            ],
+            "dosageNote": "50 mg 是文獻劑量，不是平台上限。乳酸菌列名沒有每日毫克限制。",
+            "suggestedDosage": "2018 年與 2020 年試驗用每日 50 mg 熱殺死 KW3110、八週。Kirin 頁寫 50 mg 約相當於 1400 億個菌。"
+          },
+          "evidenceLevels": [
+            "in_vitro",
+            "clinical"
+          ],
+          "example": false,
+          "id": "eyemuse",
+          "images": [
+            {
+              "caption": "PR Newswire 2026-03-05 稿的 EYEMUSE 圖。讀取日 2026-12-26 可下載，為 JPEG。",
+              "localPath": "assets/eyemuse-logo.jpg",
+              "source": "other",
+              "url": "https://mma.prnewswire.com/media/2927406/Kyowa_Hakko_USA_Eyemuse_Logo.jpg?p=facebook"
+            }
+          ],
+          "literature": {
+            "note": "科學頁另列 2020 年 IJMS 與 2018 年 Nutrients 10(12):1991。這張卡的證據等級只標這篇已讀全文的 2018 年試驗。",
+            "refs": [
+              {
+                "note": "Nutrients 2018。每日 50 mg、八週。讀取日 2026-12-26。",
+                "title": "Effect of Heat-Killed Lactobacillus paracasei KW3110 Ingestion on Ocular Disorders Caused by Visual Display Terminal (VDT) Loads",
+                "url": "https://www.mdpi.com/2072-6643/10/8/1058"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "heat-killed Lacticaseibacillus paracasei KW3110",
+            "commonZh": "熱處理副乾酪乳桿菌 KW3110",
+            "scientific": "Lacticaseibacillus paracasei KW3110。舊名 Lactobacillus paracasei KW3110。Kirin 頁寫 2020 年改名。不是植物乳植桿菌 299v。",
+            "trade": "EYEMUSE（Kyowa Hakko 的商品名。頁上寫 EYEMUSE®。不是已收錄的 Plenibiotic 327 或 Sakulora Shidare）"
+          },
+          "patent": {
+            "note": "新聞稿寫有專利。這次打開 JP2005139160A，狀態寫 Pending。沒有核台灣對應案。",
+            "refs": [
+              {
+                "note": "2005-06-02 公開。Google Patents 寫 Pending。申請人寫 Kirin Brewery。說明書用 L. paracasei KW3110。讀取日 2026-12-26。",
+                "title": "JP2005139160A Antiallergic composition",
+                "url": "https://patents.google.com/patent/JP2005139160A/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-26",
+              "channel": "news",
+              "publisher": "PR Newswire",
+              "title": "Kyowa Hakko's EYEMUSE Postbiotic Featured in The World's First Postbiotic Eye Gummy",
+              "url": "https://www.prnewswire.com/news-releases/kyowa-hakkos-eyemuse-postbiotic-featured-in-the-worlds-first-postbiotic-eye-gummy-302705786.html",
+              "whatItContributes": "2026-03-05。EYEMUSE 用於護眼軟糖，並寫菌株 KW3110。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "supplier_site",
+              "publisher": "Kyowa Hakko U.S.A.",
+              "title": "EYEMUSE - Clinically Studied Paraprobiotic for Eye Health",
+              "url": "https://kyowa-usa.com/ingredients/branded-ingredients/eyemuse-lacticaseibacillus-paracasei",
+              "whatItContributes": "熱處理副乾酪乳桿菌、眼睛疲勞與藍光說法。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "supplier_site",
+              "publisher": "Kyowa Hakko U.S.A.",
+              "title": "EYEMUSE Science",
+              "url": "https://eyemusehealth.com/science",
+              "whatItContributes": "三篇研究編號，以及 88 人與 62 人試驗摘要。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "paper",
+              "publisher": "Nutrients",
+              "title": "Heat-killed KW3110 VDT eye fatigue trial",
+              "url": "https://www.mdpi.com/2072-6643/10/8/1058",
+              "whatItContributes": "每日 50 mg、八週。高疲勞亞組的閃爍融合頻率。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "supplier_site",
+              "publisher": "Kirin Holdings",
+              "title": "Kirin KW3110 research report",
+              "url": "https://health.kirin.co.jp/kw/index.html",
+              "whatItContributes": "學名改名、50 mg 安全性試驗出處。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "JP2005139160A",
+              "url": "https://patents.google.com/patent/JP2005139160A/en",
+              "whatItContributes": "Kirin 的 KW3110 抗過敏組成物公開案，狀態寫 Pending。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-26 以 EYEMUSE、EYEMUSE®、KW3110、副乾酪乳桿菌 KW3110、Lacticaseibacillus paracasei KW3110、Kyowa Hakko、Kirin，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Kyowa 品牌頁、EYEMUSE 科學頁、PR Newswire 2026-03-05、Kirin KW3110 頁、台灣協和麒麟官網、統園機能性素材頁、綠茵代理頁、生資原料列表、漢馨原料總覽、登盛關於頁。台灣協和麒麟頁沒有 EYEMUSE。統園有 K-1 與 K-2 熱去活乳酸菌，沒有 KW3110。綠茵、生資、漢馨、登盛打開的頁面沒有 EYEMUSE。同菌種不等於這個菌株的代理。發布前又以「EYEMUSE 台灣代理」「KW3110 經銷」「Lacticaseibacillus paracasei Taiwan distributor」複查，仍沒有原料代理頁。查詢範圍是上述商品名、中英文菌株名與台灣代理經銷詞，並已打開公司頁。查核日 2026-12-26。",
+            "supplierCountry": "日本",
+            "supplierName": "Kyowa Hakko（菌株由 Kirin 發現。TraceGains 寫小岩井乳業製造）",
+            "taiwanPartyName": "本次查無台灣關聯廠商"
+          },
+          "tfda": {
+            "evidenceNotes": "EYEMUSE 與 KW3110 在原料是 0 筆。乳酸菌有列：id 17517 是 Lactobacillus paracasei，id 17721 含 Lacticaseibacillus paracasei subsp. paracasei，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。這張卡對到副乾酪乳桿菌菌體，不是菌株編號列名。查詢日 2026-12-26。",
+            "lookupDate": "2026-12-26",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-26 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF，沒有取得官方 HTML。副乾酪乳桿菌依查詢助手 details id 17517 與 17721，並以食藥署開放資料 InfoId 4 交叉看到同一筆可供食品使用。EYEMUSE 在開放資料 0 筆。資料時間 2026-12-26 06:08。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "EYEMUSE",
+                "matchedName": "",
+                "note": "商品名 0 筆。KW3110 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "paracasei",
+                "matchedName": "乳酸菌",
+                "note": "沒有寫 KW3110 或熱處理。",
+                "restrictionNote": "id 17517 學名 Lactobacillus paracasei。id 17721 學名 Lactobacillus paracasei subsp. paracasei, Lacticaseibacillus paracasei subsp. paracasei。部位菌體。備註可供為食品原料或食品加工使用。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "EYEMUSE",
+                "matchedName": "",
+                "note": "添加物 0 筆。KW3110、paracasei 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "EYEMUSE",
+                "matchedName": "",
+                "note": "更新歷程沒有 EYEMUSE。資料時間戳 2026-12-26 06:08。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 女性健康贊助頁看到 Pantesin，再對 Kyowa 品牌頁、兩篇人體試驗與元宙藥品頁。本多酸鈣不是這張卡。已收錄的 Cognizin、Setria 是同集團其他商品名。",
+            "scoutDate": "2026-12-26"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Kyowa 品牌頁：寫 Pantesin 是泛硫乙胺，並寫有助維持膽固醇平衡。這些是供應商頁的句子。",
+              "Nutrition & Metabolism 2011，PMID 21925346：120 人、泛硫乙胺每日 600 mg 八週再改 900 mg 八週。與安慰劑比，總膽固醇降 3%、LDL-C 降 4%。摘要寫絕對幅度小。",
+              "Vascular Health and Risk Management 2014，PMC3942300：32 人、同樣 600 再 900 mg。泛硫乙胺組 LDL-C 自基線降 11%，安慰劑組第 16 週升 3%。"
+            ],
+            "dosageNote": "文獻劑量不是台灣法規上限。平台沒有泛硫乙胺這一筆。添加物本多酸鈣的營養補充條件不能套到這支。",
+            "suggestedDosage": "2011 年與 2014 年試驗用每日 600 mg 八週，其後每日 900 mg 八週。Kyowa 品牌頁這次沒有寫每日毫克。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "pantesin",
+          "images": [
+            {
+              "caption": "Kyowa Hakko 的 Pantesin 品牌頁圖。讀取日 2026-12-26 可下載，本地轉成 JPEG。",
+              "localPath": "assets/pantesin-kyowa.jpg",
+              "source": "official_site",
+              "url": "https://kyowa-usa.com/storage/app/media/.resized/88f/patnesin-header-mobile-88f41caceedd290f0c53c78c31a76c1c.webp"
+            }
+          ],
+          "literature": {
+            "note": "原廠寫 35 年以上研究。這張卡只標這兩篇已讀摘要或全文的人體試驗。",
+            "refs": [
+              {
+                "note": "Nutr Metab 2011。PMID 21925346。每日 600 mg 再 900 mg。讀取日 2026-12-26。",
+                "title": "Pantethine favorably alters LDL cholesterol metabolism in low- to moderate-cardiovascular risk North American subjects",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/21925346/"
+              },
+              {
+                "note": "Vasc Health Risk Manag 2014。PMC3942300。讀取日 2026-12-26。",
+                "title": "Pantethine favorably alters total, LDL and non-HDL cholesterol in subjects eligible for statin therapy",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3942300/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "pantethine",
+            "commonZh": "泛硫乙胺",
+            "scientific": "不適用植物學名。化合物是泛硫乙胺，泛酸（維生素 B5）衍生物。不是添加物本多酸鈣或本多酸鈉。",
+            "trade": "Pantesin（Kyowa Pharma Chemical 的商品名。頁上寫 Pantesin®。規格有 LQ80 與 HF55）"
+          },
+          "patent": {
+            "note": "2026-12-26 以 Pantesin、pantethine、Kyowa Pharma 查 Google Patents。打開 WO2011030727A1，那是外用泛硫乙胺磷酸酯，不是這張食品原料卡。沒有對到現行有效的食品原料專利號，所以不寫成無專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-26",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global",
+              "title": "Official Category Sponsors",
+              "url": "https://www.supplysideglobal.com/official-category-sponsors/",
+              "whatItContributes": "2026 女性健康類別贊助寫 Kyowa 攤位，並列 Pantesin Pantethine。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "supplier_site",
+              "publisher": "Kyowa Hakko U.S.A.",
+              "title": "Pantesin: Support for heart healthy cholesterol levels",
+              "url": "https://kyowa-usa.com/ingredients/branded-ingredients/pantesin-pantethine",
+              "whatItContributes": "泛硫乙胺、LQ80 與 HF55，以及北美經銷。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "supplier_site",
+              "publisher": "Kyowa Hakko U.S.A.",
+              "title": "About Pantesin Pantethine",
+              "url": "https://pantesin.com/about",
+              "whatItContributes": "全球由 Kyowa Pharma Chemical 供應，北美由 Kyowa Hakko U.S.A. 經銷。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "paper",
+              "publisher": "Nutrition & Metabolism",
+              "title": "Pantethine 2011 North American trial",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/21925346/",
+              "whatItContributes": "600 mg 再 900 mg。總膽固醇與 LDL-C 的小幅下降。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "paper",
+              "publisher": "Vascular Health and Risk Management",
+              "title": "Pantethine 2014 statin-eligible trial",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3942300/",
+              "whatItContributes": "32 人。LDL-C 自基線降 11%。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "other",
+              "publisher": "元宙化學製藥",
+              "title": "Patamin F.C. Tablets",
+              "url": "https://yuanchou.com.tw/Products/Patamin%20F.C.%20Tablets/8?lang=en-US",
+              "whatItContributes": "藥品頁寫 Pantethine 100 mg 與藥品許可。不是 Pantesin 原料代理。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-26 以 Pantesin、Pantesin®、泛硫乙胺、pantethine、Kyowa Pharma、協和，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Kyowa 品牌頁、pantesin.com、SupplySide 贊助頁、台灣協和麒麟官網、元宙 Patamin 頁、統園機能性素材頁、綠茵代理頁、生資原料列表、漢馨原料總覽、登盛關於頁。元宙頁寫 Pantethine 100 mg 與衛署藥製字第057403號，適應症寫 Hypopantothenosis，這是藥品，不是食品原料代理。台灣協和麒麟頁沒有 Pantesin。統園有 my HMB，沒有 Pantesin。綠茵有 Sabinsa 的 BioPerine 與薑黃，沒有 Pantesin。生資列表沒有 Pantesin。漢馨總覽沒有 Pantesin。登盛沒有寫 Pantesin。成品跨境販售不等於原料代理。發布前又以「Pantesin 台灣代理」「泛硫乙胺 經銷」「pantethine Taiwan distributor」複查，仍沒有原料代理頁。查核日 2026-12-26。",
+            "supplierCountry": "日本",
+            "supplierName": "Kyowa Pharma Chemical（北美由 Kyowa Hakko U.S.A. 經銷）",
+            "taiwanPartyName": "元宙化學製藥股份有限公司（藥品 Patamin，成分 Pantethine 100 mg，不是 Pantesin 原料代理）。台灣協和麒麟股份有限公司官網只有藥品事業聯絡資料，沒有寫 Pantesin"
+          },
+          "tfda": {
+            "evidenceNotes": "Pantesin、泛硫乙胺、pantethine 在原料與添加物都是 0 筆，也沒有未確認標記。添加物本多酸鈣與本多酸鈉是另外兩筆。查無不是准用。台灣另有泛硫乙胺藥品許可，那不是這次食品原料查詢的結論。查詢日 2026-12-26。",
+            "lookupDate": "2026-12-26",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-26 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF，沒有取得官方 HTML。查無依查詢助手，並以食藥署開放資料 InfoId 4 與 61 交叉：泛硫乙胺與 Pantesin 都是 0 筆；添加物本多酸鈣仍在。資料時間 2026-12-26 06:08。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Pantesin",
+                "matchedName": "",
+                "note": "商品名 0 筆。泛硫乙胺、pantethine 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "本多酸",
+                "matchedName": "本多酸鈉；本多酸鈣",
+                "note": "這兩筆是泛酸鹽，不是泛硫乙胺。Pantesin 在添加物 0 筆。",
+                "restrictionNote": "營養添加劑。本多酸鈣：本品可於各類食品中視實際需要適量使用。限於補充食品中不足之營養素時使用。",
+                "resultCount": 2,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "pantethine",
+                "matchedName": "",
+                "note": "添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Pantesin",
+                "matchedName": "",
+                "note": "更新歷程沒有 Pantesin 或泛硫乙胺。資料時間戳 fetched 2026-12-26 06:08，detailsScraped 2026-12-25 06:07。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 的 TSI 展商頁看到 PEAK ATP，再對關於頁、2013 年試驗、US7629329B2、Nutritional Outlook 與統園、ProHealth 台灣頁。myHMB 與 Creapure 已收錄，沒有併進這張卡。SAMe 是未確認項目，沒有收。",
+            "scoutDate": "2026-12-26"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "PEAK ATP 關於頁：寫這是腺苷 5'-三磷酸二鈉，並寫可支持肌力、爆發力與疲勞。這些是供應商頁的句子。",
+              "Nutrition & Metabolism 2013，PMC3849389：阻力訓練男性、每日 400 mg、十二週。總肌力增加 55.3 kg，安慰劑 22.4 kg。垂直跳功率與肌肉厚度也較高。",
+              "Nutritional Outlook 2026-07-30：寫 Solaray UNLIMIT 系列含 PEAK ATP。這篇產業報導用來對到近期產品使用，不是劑量來源。"
+            ],
+            "dosageNote": "400 mg 是供應商與文獻劑量，不是台灣法規上限。平台沒有腺苷三磷酸這一筆。添加物單磷酸鹽的奶粉限量不能套到這支。",
+            "suggestedDosage": "關於頁寫運動前 30 至 60 分鐘 400 mg。2013 年試驗用每日 400 mg、十二週。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "peak-atp",
+          "images": [
+            {
+              "caption": "PEAK ATP 關於頁圖片。讀取日 2026-12-26 可下載，為 JPEG。",
+              "localPath": "assets/peak-atp.jpg",
+              "source": "official_site",
+              "url": "https://www.peakatp.com/wp-content/uploads/woman_wallball.jpg"
+            }
+          ],
+          "literature": {
+            "note": "原廠寫多項臨床。這張卡只標這篇已讀全文的 2013 年試驗。",
+            "refs": [
+              {
+                "note": "Nutr Metab 2013。每日 400 mg、十二週。讀取日 2026-12-26。",
+                "title": "Effects of oral adenosine-5′-triphosphate supplementation on athletic performance, skeletal muscle hypertrophy and recovery in resistance-trained men",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3849389/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "adenosine 5'-triphosphate disodium",
+            "commonZh": "腺苷三磷酸二鈉",
+            "scientific": "不適用植物學名。化合物是腺苷 5'-三磷酸二鈉。不是添加物 5'-腺核苷單磷酸鹽，也不是未確認的 S-腺苷甲硫胺酸。",
+            "trade": "PEAK ATP（TSI Group 的商品名。頁上寫 PEAK ATP®。不是已收錄的肌酸 Creapure 或 myHMB）"
+          },
+          "patent": {
+            "note": "原廠頁仍寫專利原料。這次打開的 US7629329B2 狀態寫已屆期。沒有核台灣對應案。",
+            "refs": [
+              {
+                "note": "2009-12-08 核准。Google Patents 寫 Expired - Lifetime，調整屆期 2025-05-20。現行權利人寫 TSI Group Co Ltd。請求項寫投予 ATP 以增加肌力。讀取日 2026-12-26。",
+                "title": "US7629329B2 Method for increasing muscle mass and strength through administration of adenosine triphosphate",
+                "url": "https://patents.google.com/patent/US7629329B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-26",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global",
+              "title": "TSI Group Co., Ltd. exhibitor page",
+              "url": "https://attendees.supplysideshow.com/event/supplyside-global-2026-1/exhibitor/RXhoaWJpdG9yXzI0NTQ5MDE=",
+              "whatItContributes": "攤位 5873，展品列 PEAK ATP，類別含 ATP。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "supplier_site",
+              "publisher": "TSI Group",
+              "title": "About PEAK ATP",
+              "url": "https://www.peakatp.com/about/",
+              "whatItContributes": "ATP 二鈉、獨家供應，以及 400 mg 用法。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "industry_report",
+              "publisher": "Nutritional Outlook",
+              "title": "Solaray Launches UNLIMIT Line",
+              "url": "https://www.nutritionaloutlook.com/view/solaray-launches-unlimit-line-creatine-nmn-liposomal-nad",
+              "whatItContributes": "2026-07-30。UNLIMIT 系列把 PEAK ATP 列在附加配方。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "paper",
+              "publisher": "Nutrition & Metabolism",
+              "title": "Oral ATP resistance-training trial",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3849389/",
+              "whatItContributes": "每日 400 mg、十二週的肌力、功率與肌肉厚度。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US7629329B2",
+              "url": "https://patents.google.com/patent/US7629329B2/en",
+              "whatItContributes": "TSI 的 ATP 肌力專利，狀態寫已屆期。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "other",
+              "publisher": "統園企業",
+              "title": "統園機能性素材頁",
+              "url": "https://www.tyig.com.tw/web/product/product.jsp?lang=tw",
+              "whatItContributes": "列出 my HMB®，沒有寫 PEAK ATP。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "other",
+              "publisher": "ProHealth",
+              "title": "ProHealth Longevity ATP",
+              "url": "https://tw.prohealth.com/products/prohealth-longevity-atp-400mg-90-capsules-ph649",
+              "whatItContributes": "台灣站成品寫每份 400 mg PEAK ATP。成品販售不是原料代理。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-26 以 PEAK ATP、PEAK ATP®、PeakATP、腺苷三磷酸、ATP 二鈉、TSI，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 PEAK ATP 關於頁、TSI SupplySide 展商頁、統園機能性素材頁、ProHealth 台灣成品頁、綠茵代理頁、生資原料列表、漢馨原料總覽、登盛關於頁。統園頁列出 3-羥基-3-甲基丁酸鈣 my HMB®，沒有寫 PEAK ATP 或 TSI。ProHealth 台灣頁寫每份 400 mg PEAK ATP，這是成品。綠茵、生資、漢馨、登盛打開的頁面沒有 PEAK ATP。同集團另一支商品的列名不能升格成這支的代理。發布前又以「PEAK ATP 台灣代理」「三磷酸腺苷 經銷」「ATP disodium Taiwan distributor」複查，仍沒有原料代理頁。查核日 2026-12-26。",
+            "supplierCountry": "美國",
+            "supplierName": "TSI Group Co., Ltd.（關於頁寫獨家供應。展商頁寫 Missoula, MT）",
+            "taiwanPartyName": "統園企業股份有限公司（機能性素材頁列出 my HMB®，沒有寫 PEAK ATP）。ProHealth 台灣站販售含 PeakATP 的成品，成品販售不等於原料代理"
+          },
+          "tfda": {
+            "evidenceNotes": "PEAK ATP、腺苷三磷酸、ATP 在原料與添加物都是 0 筆。添加物 5'-腺核苷單磷酸鹽是另外一筆。原料 S-腺苷甲硫胺酸是未確認分類，不是這張卡。查無不是准用。查詢日 2026-12-26。",
+            "lookupDate": "2026-12-26",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-26 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF，沒有取得官方 HTML。查無依查詢助手，並以食藥署開放資料 InfoId 4 與 61 交叉：PEAK ATP 與腺苷三磷酸都是 0 筆；添加物 5’-腺核苷單磷酸鹽仍在。資料時間 2026-12-26 06:08。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "PEAK ATP",
+                "matchedName": "",
+                "note": "商品名 0 筆。腺苷三磷酸、三磷酸腺苷同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "腺苷",
+                "matchedName": "S-腺苷甲硫胺酸",
+                "note": "這是 SAMe，不是 ATP 二鈉。SAMe 未收進本日名單。",
+                "restrictionNote": "未確認安全性尚不得使用之原料。外文 S-Adenosyl-L-Methionine (SAMe)。部位純化物。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "腺核苷",
+                "matchedName": "5’-腺核苷單磷酸鹽",
+                "note": "這是單磷酸鹽，不是 ATP 二鈉。PEAK ATP 在添加物 0 筆。",
+                "restrictionNote": "營養添加劑。特殊營養食品視實際需要適量使用。三歲以下幼兒奶粉用量為 1.50 mg／100 大卡以下。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "PEAK ATP",
+                "matchedName": "",
+                "note": "更新歷程沒有 PEAK ATP 或腺苷三磷酸。資料時間戳 2026-12-26 06:08。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "not_found"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 的 Sabinsa 展商頁看到 Gugulipid，再對品牌頁、2003 年 JAMA 試驗、US6436991B1 與晶華、綠茵台灣頁。未確認的沒藥是另一個種，沒有收進本日名單。",
+            "scoutDate": "2026-12-26"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Sabinsa 品牌頁：寫 Gugulipid 來自 Commiphora mukul 樹脂，並寫有助維持已在正常範圍的膽固醇。建議用法寫 2.5% 規格每日三次、每次 1000 mg。這些是供應商頁的句子。",
+              "JAMA 2003，PMID 12915429：103 人、2.5% guggulipid 每次 1000 mg 或 2000 mg、一日三次、八週。安慰劑組 LDL-C 降 5%，兩組 guggulipid 分別升 4% 與 5%。6 人出現過敏皮疹。作者寫短期沒有改善膽固醇，LDL-C 甚至可能上升。"
+            ],
+            "dosageNote": "供應商劑量與文獻劑量都不是台灣法規上限。平台沒有 Commiphora mukul 這一筆。未確認沒藥的限制不能直接改寫成這支的准用或禁用結論。",
+            "suggestedDosage": "Sabinsa 頁寫 2.5% 規格每日三次、每次 1000 mg，提供 25 mg guggulsterones。2003 年試驗用每次 1000 mg 或 2000 mg、一日三次。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "gugulipid",
+          "images": [
+            {
+              "caption": "Sabinsa Gugulipid 品牌頁橫幅。讀取日 2026-12-26 可下載，本地轉成 JPEG。",
+              "localPath": "assets/gugulipid-sabinsa.jpg",
+              "source": "official_site",
+              "url": "https://sabinsa.com/wp-content/uploads/2026/11/gugulipid-main-banner-image-01.webp"
+            }
+          ],
+          "literature": {
+            "note": "供應商頁寫有多中心臨床。這張卡只標這篇已讀摘要的 2003 年隨機試驗，結果與供應商膽固醇句子不一致，兩處都留下。",
+            "refs": [
+              {
+                "note": "JAMA 2003。PMID 12915429。2.5% guggulipid。讀取日 2026-12-26。",
+                "title": "Guggulipid for the treatment of hypercholesterolemia: a randomized controlled trial",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/12915429/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "guggul gum resin extract",
+            "commonZh": "印度穆庫爾沒藥樹脂萃取物",
+            "scientific": "Sabinsa 頁寫 Commiphora mukul。不是未確認分類的沒藥 Commiphora myrrha 或 Commiphora molmol。",
+            "trade": "Gugulipid（Sabinsa 的商品名。頁上寫 Gugulipid®。規格有 2.5% 與 7.5% guggulsterones）"
+          },
+          "patent": {
+            "note": "Sabinsa 亞洲目錄把 Gugulipid 連到 US 6,436,991。這次打開 US6436991B1，狀態寫已屆期。沒有核台灣對應案。",
+            "refs": [
+              {
+                "note": "2002-08-20 核准。Google Patents 寫 Expired - Lifetime。權利人寫 Sami Chemicals and Extracts Ltd 與 Sabinsa Corp。讀取日 2026-12-26。",
+                "title": "US6436991B1 Composition and method containing products extracted from Commiphora sp.",
+                "url": "https://patents.google.com/patent/US6436991B1/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-26",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global",
+              "title": "Sabinsa Corporation SupplySide Global 2026 booth",
+              "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=152803&FromPage=Exhibitors.aspx&IndexInList=1013&ListByBooth=true&Nav=False&ParentBoothID=",
+              "whatItContributes": "攤位 4654，品牌欄列出 Gugulipid(r)。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "supplier_site",
+              "publisher": "Sabinsa",
+              "title": "Gugulipid",
+              "url": "https://sabinsa.com/brand/gugulipid",
+              "whatItContributes": "Commiphora mukul、2.5% 與 7.5%，以及每日三次 1000 mg。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "paper",
+              "publisher": "JAMA",
+              "title": "Guggulipid for the treatment of hypercholesterolemia",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/12915429/",
+              "whatItContributes": "八週隨機試驗。LDL-C 沒有下降，並有皮疹。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US6436991B1",
+              "url": "https://patents.google.com/patent/US6436991B1/en",
+              "whatItContributes": "Commiphora 萃取專利，狀態寫已屆期。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "other",
+              "publisher": "晶華股份有限公司",
+              "title": "晶華 Sabinsa 頁",
+              "url": "https://79964160.tw66.com.tw/web/NMD?postId=229441",
+              "whatItContributes": "標題自述 Sabinsa 獨家總代理。沒有寫 Gugulipid。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "other",
+              "publisher": "綠茵生技",
+              "title": "綠茵代理原料頁",
+              "url": "https://www.greenynbio.com/product/agent/",
+              "whatItContributes": "有 Sabinsa 的 BioPerine 與薑黃。沒有 Gugulipid。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-26 以 Gugulipid、Gugulipid®、guggul、印度穆庫爾沒藥、Commiphora mukul、Sabinsa，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Sabinsa 品牌頁、SupplySide 展商頁、晶華 Sabinsa 頁、綠茵代理頁、和聚 Sabinsa 彙整頁、統園機能性素材頁、生資原料列表、漢馨原料總覽、登盛關於頁。晶華頁標題寫「Sabinsa保健原料-晶華獨家總代理」，內文只介紹 Sabinsa，沒有寫 Gugulipid，這是該公司自述，不能升格成原廠證實。綠茵頁寫 BioPerine 與薑黃是 Sabinsa 旗下，沒有寫 Gugulipid。和聚彙整頁這次沒有列出產品。統園、生資、漢馨、登盛打開的頁面沒有 Gugulipid。同公司其他商品不是這支的代理。發布前又以「Gugulipid 台灣代理」「古古爾 經銷」「guggul Taiwan distributor」複查，仍沒有把這一支寫成代理的頁。查核日 2026-12-26。",
+            "supplierCountry": "美國",
+            "supplierName": "Sabinsa Corporation（頁上寫 East Windsor, NJ）",
+            "taiwanPartyName": "晶華股份有限公司（該公司頁標題自述 Sabinsa 保健原料獨家總代理，內文沒有點名 Gugulipid）。綠茵生技代理頁有 Sabinsa 的 BioPerine 與薑黃，沒有寫 Gugulipid"
+          },
+          "tfda": {
+            "evidenceNotes": "Gugulipid、guggul、Commiphora mukul 在原料與添加物都是 0 筆。關鍵字「沒藥」落到未確認的沒藥（id 16482），學名 Commiphora molmol、Commiphora myrrha，部位樹脂。那是另一個種，不是 mukul 這支。不能把未確認的沒藥直接套成 Gugulipid，也不能把查無寫成准用。查詢日 2026-12-26。",
+            "lookupDate": "2026-12-26",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-26 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF，沒有取得官方 HTML。沒藥未確認依查詢助手 details id 16482，並以食藥署開放資料 InfoId 4 交叉看到同一筆。Gugulipid 與 Commiphora mukul 在開放資料 0 筆。資料時間 2026-12-26 06:08。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Gugulipid",
+                "matchedName": "",
+                "note": "商品名 0 筆。guggul、Commiphora mukul 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "沒藥",
+                "matchedName": "沒藥",
+                "note": "未確認的是 myrrha／molmol，不是 mukul。沒藥未收進本日名單。",
+                "restrictionNote": "id 16482：未確認安全性尚不得使用之原料。學名 Commiphora molmol、Commiphora myrrha。部位樹脂。備註寫未經確認其食用安全性前，不得供為食品原料使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": true
+              },
+              {
+                "category": "",
+                "keyword": "沒藥",
+                "matchedName": "",
+                "note": "添加物 0 筆。Gugulipid 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Gugulipid",
+                "matchedName": "",
+                "note": "更新歷程沒有 Gugulipid。資料時間戳 2026-12-26 06:08。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 IHR 的 Saanroo Slimaluma 目錄進到產品頁、2021 年試驗、US7976880B2 與台灣限量公告，再對禾鑫與漢和的一般原料頁。ODILIA 是 Opuntia 葉狀莖，沒有併進這張卡。",
+            "scoutDate": "2026-12-26"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Saanroo 產品頁：寫 Slimaluma 是印度仙人掌地上部萃取，並列體重管理與代謝。頁上寫每日 1 g。這些是供應商頁的句子。",
+              "Scientific Reports 2021，PMC7991653：83 人完成、每日兩粒 500 mg Slimaluma、十六週。萃取組熱量攝取與腰圍下降，安慰劑組體重上升。論文寫原料由 Gencor Pacific 提供。",
+              "IHR 目錄：寫 Saanroo 供應、每日約 1 g。這是產業目錄句子，不是法規上限。"
+            ],
+            "dosageNote": "1 g 是供應商與文獻劑量。平台 id 16836 的每日上限是五十毫克，並須標示孕婦及嬰幼兒不宜食用。文獻劑量高於這個上限。",
+            "suggestedDosage": "Saanroo 頁與 IHR 目錄寫每日 1 g。2021 年試驗用每日 1000 mg，分兩次 500 mg。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "slimaluma",
+          "images": [
+            {
+              "caption": "Saanroo Slimaluma 產品頁圖。讀取日 2026-12-26 可下載，為 JPEG。",
+              "localPath": "assets/slimaluma-saanroo.jpg",
+              "source": "official_site",
+              "url": "https://cdn.prod.website-files.com/6adc724705cdb2f7f66a4532/6adc724705cdb2f7f66a4779_Pillar%20Image-57.jpg"
+            }
+          ],
+          "literature": {
+            "note": "Saanroo 寫四篇人體試驗。這張卡只標這篇已讀全文的 2021 年試驗。",
+            "refs": [
+              {
+                "note": "Sci Rep 2021。Slimaluma 每日 1000 mg、十六週。讀取日 2026-12-26。",
+                "title": "The effect of an orally-dosed Caralluma Fimbriata extract on appetite control and body composition in overweight adults",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7991653/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Caralluma fimbriata aerial-part extract",
+            "commonZh": "印度仙人掌地上植株萃取物",
+            "scientific": "Caralluma fimbriata。Saanroo 寫乾燥地上部的水醇萃取，標準化孕烷糖苷 25–29%。不是 Opuntia ficus-indica。",
+            "trade": "Slimaluma（Saanroo，前稱 Gencor 的商品名。頁上寫 Slimaluma®。不是已收錄的仙人掌葉狀莖萃取 ODILIA）"
+          },
+          "patent": {
+            "note": "Saanroo 頁仍寫專利原料。這次打開的 US7976880B2 狀態寫已屆期。沒有核台灣對應案。",
+            "refs": [
+              {
+                "note": "2011-07-12 核准。Google Patents 寫 Expired - Lifetime，調整屆期 2024-07-15。請求項寫孕烷糖苷或印度仙人掌萃取可用於食品添加。讀取日 2026-12-26。",
+                "title": "US7976880B2 Pregnane glycoside compositions and Caralluma extract products and uses thereof",
+                "url": "https://patents.google.com/patent/US7976880B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-26",
+              "channel": "industry_report",
+              "publisher": "IHR Magazine",
+              "title": "Slimaluma by Saanroo",
+              "url": "https://ihrmagazine.com/ingredient-directory/saanroo-health-sciences/slimaluma/",
+              "whatItContributes": "產業目錄寫地上部萃取、孕烷糖苷 25–29%，以及每日約 1 g。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "supplier_site",
+              "publisher": "Saanroo",
+              "title": "Slimaluma",
+              "url": "https://www.saanroo.com/ingredients/slimaluma",
+              "whatItContributes": "水醇萃取、印度種植、每日 1 g，以及四篇文獻標題。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "paper",
+              "publisher": "Scientific Reports",
+              "title": "Caralluma fimbriata extract 2021 trial",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7991653/",
+              "whatItContributes": "Slimaluma 每日 1000 mg。熱量攝取與腰圍。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US7976880B2",
+              "url": "https://patents.google.com/patent/US7976880B2/en",
+              "whatItContributes": "印度仙人掌萃取與孕烷糖苷專利，狀態寫已屆期。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "other",
+              "publisher": "衛生福利部",
+              "title": "食品原料印度仙人掌使用限制",
+              "url": "https://www.mohw.gov.tw/dl-56733-0e328171-80e2-4095-b69d-8ef6721edb02.html",
+              "whatItContributes": "每日五十毫克，以及孕婦及嬰幼兒不宜食用。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "other",
+              "publisher": "禾鑫生技",
+              "title": "禾鑫生技原料列表",
+              "url": "https://www.harmony-bio.com.tw/index.php/load_page/get_product_list/3",
+              "whatItContributes": "列出印度仙人掌粉與每日限量 50 毫克。沒有寫 Slimaluma。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "other",
+              "publisher": "漢和健康事業",
+              "title": "漢和機能原料頁",
+              "url": "https://www.kanwa.com.tw/pages/functional-food-materials",
+              "whatItContributes": "列出印度仙人掌萃取物。沒有寫 Slimaluma。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-26 以 Slimaluma、Slimaluma®、印度仙人掌、Caralluma fimbriata、Saanroo、Gencor，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Saanroo 產品頁、IHR 目錄、禾鑫產品列表、漢和機能原料頁、茂世品牌原料頁、統園機能性素材頁、綠茵代理頁、生資原料列表、漢馨原料總覽、登盛關於頁。禾鑫頁寫印度仙人掌、學名 Caralluma fimbriata、每日限量 50 毫克以下，沒有寫 Slimaluma 或 Saanroo。漢和頁寫印度仙人掌萃取物、糖苷皂苷 20% 或 40%，也沒有寫 Slimaluma。同化合物不等於這個商品名的代理。茂世有 Cactinea 仙人掌粉，學名是 Opuntia，不是這支。統園、綠茵、生資、漢馨、登盛打開的頁面沒有 Slimaluma。2014 年邊境查驗資料寫茂世興業曾報驗 GENCOR 印度仙人掌萃取物，現行品牌頁沒有這支，不把舊報驗當成現在的代理。發布前又以「Slimaluma 台灣代理」「印度仙人掌 經銷」「Caralluma Taiwan distributor」複查，仍是禾鑫與漢和的一般原料頁。查核日 2026-12-26。",
+            "supplierCountry": "美國",
+            "supplierName": "Saanroo（頁上寫專利原料由加州 GE Nutrients 開發、Green Chem 製造。地址 Austin, TX）",
+            "taiwanPartyName": "禾鑫生技素材有限公司（產品列表有印度仙人掌 Caralluma Fimbriata powder，沒有寫 Slimaluma）。漢和健康事業（機能原料頁有印度仙人掌萃取物，沒有寫 Slimaluma）"
+          },
+          "tfda": {
+            "evidenceNotes": "印度仙人掌地上植株萃取物（id 16836）有列，學名 Caralluma fimbriata，部位地上植株，沒有未確認標記。備註寫每日食用限量五十毫克，並須標示「孕婦及嬰幼兒不宜食用」。Slimaluma 商品名是 0 筆。供應商與文獻的每日 1 g 高於這個上限。查詢日 2026-12-26。",
+            "lookupDate": "2026-12-26",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-26 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF，沒有取得官方 HTML。印度仙人掌依查詢助手 details id 16836，並以食藥署開放資料 InfoId 4 與衛福部使用限制頁交叉看到每日五十毫克與警語。Slimaluma 在開放資料 0 筆。資料時間 2026-12-26 06:08。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Slimaluma",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "印度仙人掌",
+                "matchedName": "印度仙人掌地上植株萃取物；桑黃菌絲體",
+                "note": "有列名，仍須看限量與警語。",
+                "restrictionNote": "id 16836：每日食用限量五十毫克。須標示「孕婦及嬰幼兒不宜食用」。桑黃是同一公告的另一筆，不是這張卡。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Caralluma fimbriata",
+                "matchedName": "印度仙人掌地上植株萃取物；桑黃菌絲體",
+                "note": "學名對到 id 16836。",
+                "restrictionNote": "與「印度仙人掌」同一組結果。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "印度仙人掌",
+                "matchedName": "",
+                "note": "添加物 0 筆。Slimaluma 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "印度仙人掌",
+                "matchedName": "",
+                "note": "這次更新歷程關鍵字沒有另列印度仙人掌異動。資料時間戳 2026-12-26 06:08。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-26 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-25",
       "example": false,
       "notes": "正式五筆。主管道：Niagen、ProAntro 為新聞；Lactium、Benolea 為展覽；DeltaGold 為產業報導。未收未確認項目：菸醯胺單核苷酸、富含生育三烯酚之棕櫚油萃取物、牛樟樹。Lactium 不是已收錄的 Prodiet Hydrolysate B40。Benolea 不是已收錄的 Hytolive。DeltaGold 不是已收錄的 VitaliG。菸鹼醯胺添加物不是 Niagen。",
@@ -56015,6 +56894,175 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "news",
+        "notes": "從 PR Newswire 2026-03-05 的 EYEMUSE 軟糖新聞進到品牌頁、2018 年眼睛疲勞試驗、Kirin 頁與 JP2005139160A。Plenibiotic 的 327 與 Sakulora 的 Shidare 是其他菌株，沒有併進這張卡。",
+        "scoutDate": "2026-12-26"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Kyowa 品牌頁：寫 EYEMUSE 是熱處理副乾酪乳桿菌，並寫可支持眼睛機能、減少螢幕相關眼睛疲勞。這些是供應商頁的句子。",
+          "Nutrients 2018，10(8):1058：62 人、每日 50 mg 熱殺死 KW3110、八週。高疲勞亞組第四週閃爍融合頻率優於安慰劑。作者寫還需要更多試驗。",
+          "PR Newswire 2026-03-05：寫 Zen Nutrients 的護眼軟糖使用 EYEMUSE。這是成品消息，不是劑量來源。"
+        ],
+        "dosageNote": "50 mg 是文獻劑量，不是平台上限。乳酸菌列名沒有每日毫克限制。",
+        "suggestedDosage": "2018 年與 2020 年試驗用每日 50 mg 熱殺死 KW3110、八週。Kirin 頁寫 50 mg 約相當於 1400 億個菌。"
+      },
+      "evidenceLevels": [
+        "in_vitro",
+        "clinical"
+      ],
+      "example": false,
+      "id": "eyemuse",
+      "images": [
+        {
+          "caption": "PR Newswire 2026-03-05 稿的 EYEMUSE 圖。讀取日 2026-12-26 可下載，為 JPEG。",
+          "localPath": "assets/eyemuse-logo.jpg",
+          "source": "other",
+          "url": "https://mma.prnewswire.com/media/2927406/Kyowa_Hakko_USA_Eyemuse_Logo.jpg?p=facebook"
+        }
+      ],
+      "literature": {
+        "note": "科學頁另列 2020 年 IJMS 與 2018 年 Nutrients 10(12):1991。這張卡的證據等級只標這篇已讀全文的 2018 年試驗。",
+        "refs": [
+          {
+            "note": "Nutrients 2018。每日 50 mg、八週。讀取日 2026-12-26。",
+            "title": "Effect of Heat-Killed Lactobacillus paracasei KW3110 Ingestion on Ocular Disorders Caused by Visual Display Terminal (VDT) Loads",
+            "url": "https://www.mdpi.com/2072-6643/10/8/1058"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "heat-killed Lacticaseibacillus paracasei KW3110",
+        "commonZh": "熱處理副乾酪乳桿菌 KW3110",
+        "scientific": "Lacticaseibacillus paracasei KW3110。舊名 Lactobacillus paracasei KW3110。Kirin 頁寫 2020 年改名。不是植物乳植桿菌 299v。",
+        "trade": "EYEMUSE（Kyowa Hakko 的商品名。頁上寫 EYEMUSE®。不是已收錄的 Plenibiotic 327 或 Sakulora Shidare）"
+      },
+      "patent": {
+        "note": "新聞稿寫有專利。這次打開 JP2005139160A，狀態寫 Pending。沒有核台灣對應案。",
+        "refs": [
+          {
+            "note": "2005-06-02 公開。Google Patents 寫 Pending。申請人寫 Kirin Brewery。說明書用 L. paracasei KW3110。讀取日 2026-12-26。",
+            "title": "JP2005139160A Antiallergic composition",
+            "url": "https://patents.google.com/patent/JP2005139160A/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-26",
+          "channel": "news",
+          "publisher": "PR Newswire",
+          "title": "Kyowa Hakko's EYEMUSE Postbiotic Featured in The World's First Postbiotic Eye Gummy",
+          "url": "https://www.prnewswire.com/news-releases/kyowa-hakkos-eyemuse-postbiotic-featured-in-the-worlds-first-postbiotic-eye-gummy-302705786.html",
+          "whatItContributes": "2026-03-05。EYEMUSE 用於護眼軟糖，並寫菌株 KW3110。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "supplier_site",
+          "publisher": "Kyowa Hakko U.S.A.",
+          "title": "EYEMUSE - Clinically Studied Paraprobiotic for Eye Health",
+          "url": "https://kyowa-usa.com/ingredients/branded-ingredients/eyemuse-lacticaseibacillus-paracasei",
+          "whatItContributes": "熱處理副乾酪乳桿菌、眼睛疲勞與藍光說法。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "supplier_site",
+          "publisher": "Kyowa Hakko U.S.A.",
+          "title": "EYEMUSE Science",
+          "url": "https://eyemusehealth.com/science",
+          "whatItContributes": "三篇研究編號，以及 88 人與 62 人試驗摘要。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "paper",
+          "publisher": "Nutrients",
+          "title": "Heat-killed KW3110 VDT eye fatigue trial",
+          "url": "https://www.mdpi.com/2072-6643/10/8/1058",
+          "whatItContributes": "每日 50 mg、八週。高疲勞亞組的閃爍融合頻率。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "supplier_site",
+          "publisher": "Kirin Holdings",
+          "title": "Kirin KW3110 research report",
+          "url": "https://health.kirin.co.jp/kw/index.html",
+          "whatItContributes": "學名改名、50 mg 安全性試驗出處。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "JP2005139160A",
+          "url": "https://patents.google.com/patent/JP2005139160A/en",
+          "whatItContributes": "Kirin 的 KW3110 抗過敏組成物公開案，狀態寫 Pending。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-26 以 EYEMUSE、EYEMUSE®、KW3110、副乾酪乳桿菌 KW3110、Lacticaseibacillus paracasei KW3110、Kyowa Hakko、Kirin，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Kyowa 品牌頁、EYEMUSE 科學頁、PR Newswire 2026-03-05、Kirin KW3110 頁、台灣協和麒麟官網、統園機能性素材頁、綠茵代理頁、生資原料列表、漢馨原料總覽、登盛關於頁。台灣協和麒麟頁沒有 EYEMUSE。統園有 K-1 與 K-2 熱去活乳酸菌，沒有 KW3110。綠茵、生資、漢馨、登盛打開的頁面沒有 EYEMUSE。同菌種不等於這個菌株的代理。發布前又以「EYEMUSE 台灣代理」「KW3110 經銷」「Lacticaseibacillus paracasei Taiwan distributor」複查，仍沒有原料代理頁。查詢範圍是上述商品名、中英文菌株名與台灣代理經銷詞，並已打開公司頁。查核日 2026-12-26。",
+        "supplierCountry": "日本",
+        "supplierName": "Kyowa Hakko（菌株由 Kirin 發現。TraceGains 寫小岩井乳業製造）",
+        "taiwanPartyName": "本次查無台灣關聯廠商"
+      },
+      "tfda": {
+        "evidenceNotes": "EYEMUSE 與 KW3110 在原料是 0 筆。乳酸菌有列：id 17517 是 Lactobacillus paracasei，id 17721 含 Lacticaseibacillus paracasei subsp. paracasei，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。這張卡對到副乾酪乳桿菌菌體，不是菌株編號列名。查詢日 2026-12-26。",
+        "lookupDate": "2026-12-26",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-26 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF，沒有取得官方 HTML。副乾酪乳桿菌依查詢助手 details id 17517 與 17721，並以食藥署開放資料 InfoId 4 交叉看到同一筆可供食品使用。EYEMUSE 在開放資料 0 筆。資料時間 2026-12-26 06:08。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "EYEMUSE",
+            "matchedName": "",
+            "note": "商品名 0 筆。KW3110 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "paracasei",
+            "matchedName": "乳酸菌",
+            "note": "沒有寫 KW3110 或熱處理。",
+            "restrictionNote": "id 17517 學名 Lactobacillus paracasei。id 17721 學名 Lactobacillus paracasei subsp. paracasei, Lacticaseibacillus paracasei subsp. paracasei。部位菌體。備註可供為食品原料或食品加工使用。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "EYEMUSE",
+            "matchedName": "",
+            "note": "添加物 0 筆。KW3110、paracasei 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "EYEMUSE",
+            "matchedName": "",
+            "note": "更新歷程沒有 EYEMUSE。資料時間戳 2026-12-26 06:08。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "industry_report",
         "notes": "從 WholeFoods Magazine 2025-09-26 的原料綜述進到 Feiolix 科學頁、2026 年 FERDINAND 論文與 US10149880B2，再對統園、生動力與若亞方舟。番石榴葉不是這個果實。論文的體重與空腹血糖結果沒有改成供應商頁的說法。",
         "scoutDate": "2026-12-06"
@@ -59151,6 +60199,173 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 的 Sabinsa 展商頁看到 Gugulipid，再對品牌頁、2003 年 JAMA 試驗、US6436991B1 與晶華、綠茵台灣頁。未確認的沒藥是另一個種，沒有收進本日名單。",
+        "scoutDate": "2026-12-26"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Sabinsa 品牌頁：寫 Gugulipid 來自 Commiphora mukul 樹脂，並寫有助維持已在正常範圍的膽固醇。建議用法寫 2.5% 規格每日三次、每次 1000 mg。這些是供應商頁的句子。",
+          "JAMA 2003，PMID 12915429：103 人、2.5% guggulipid 每次 1000 mg 或 2000 mg、一日三次、八週。安慰劑組 LDL-C 降 5%，兩組 guggulipid 分別升 4% 與 5%。6 人出現過敏皮疹。作者寫短期沒有改善膽固醇，LDL-C 甚至可能上升。"
+        ],
+        "dosageNote": "供應商劑量與文獻劑量都不是台灣法規上限。平台沒有 Commiphora mukul 這一筆。未確認沒藥的限制不能直接改寫成這支的准用或禁用結論。",
+        "suggestedDosage": "Sabinsa 頁寫 2.5% 規格每日三次、每次 1000 mg，提供 25 mg guggulsterones。2003 年試驗用每次 1000 mg 或 2000 mg、一日三次。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "gugulipid",
+      "images": [
+        {
+          "caption": "Sabinsa Gugulipid 品牌頁橫幅。讀取日 2026-12-26 可下載，本地轉成 JPEG。",
+          "localPath": "assets/gugulipid-sabinsa.jpg",
+          "source": "official_site",
+          "url": "https://sabinsa.com/wp-content/uploads/2026/11/gugulipid-main-banner-image-01.webp"
+        }
+      ],
+      "literature": {
+        "note": "供應商頁寫有多中心臨床。這張卡只標這篇已讀摘要的 2003 年隨機試驗，結果與供應商膽固醇句子不一致，兩處都留下。",
+        "refs": [
+          {
+            "note": "JAMA 2003。PMID 12915429。2.5% guggulipid。讀取日 2026-12-26。",
+            "title": "Guggulipid for the treatment of hypercholesterolemia: a randomized controlled trial",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/12915429/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "guggul gum resin extract",
+        "commonZh": "印度穆庫爾沒藥樹脂萃取物",
+        "scientific": "Sabinsa 頁寫 Commiphora mukul。不是未確認分類的沒藥 Commiphora myrrha 或 Commiphora molmol。",
+        "trade": "Gugulipid（Sabinsa 的商品名。頁上寫 Gugulipid®。規格有 2.5% 與 7.5% guggulsterones）"
+      },
+      "patent": {
+        "note": "Sabinsa 亞洲目錄把 Gugulipid 連到 US 6,436,991。這次打開 US6436991B1，狀態寫已屆期。沒有核台灣對應案。",
+        "refs": [
+          {
+            "note": "2002-08-20 核准。Google Patents 寫 Expired - Lifetime。權利人寫 Sami Chemicals and Extracts Ltd 與 Sabinsa Corp。讀取日 2026-12-26。",
+            "title": "US6436991B1 Composition and method containing products extracted from Commiphora sp.",
+            "url": "https://patents.google.com/patent/US6436991B1/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-26",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global",
+          "title": "Sabinsa Corporation SupplySide Global 2026 booth",
+          "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=152803&FromPage=Exhibitors.aspx&IndexInList=1013&ListByBooth=true&Nav=False&ParentBoothID=",
+          "whatItContributes": "攤位 4654，品牌欄列出 Gugulipid(r)。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "supplier_site",
+          "publisher": "Sabinsa",
+          "title": "Gugulipid",
+          "url": "https://sabinsa.com/brand/gugulipid",
+          "whatItContributes": "Commiphora mukul、2.5% 與 7.5%，以及每日三次 1000 mg。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "paper",
+          "publisher": "JAMA",
+          "title": "Guggulipid for the treatment of hypercholesterolemia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12915429/",
+          "whatItContributes": "八週隨機試驗。LDL-C 沒有下降，並有皮疹。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US6436991B1",
+          "url": "https://patents.google.com/patent/US6436991B1/en",
+          "whatItContributes": "Commiphora 萃取專利，狀態寫已屆期。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "other",
+          "publisher": "晶華股份有限公司",
+          "title": "晶華 Sabinsa 頁",
+          "url": "https://79964160.tw66.com.tw/web/NMD?postId=229441",
+          "whatItContributes": "標題自述 Sabinsa 獨家總代理。沒有寫 Gugulipid。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "other",
+          "publisher": "綠茵生技",
+          "title": "綠茵代理原料頁",
+          "url": "https://www.greenynbio.com/product/agent/",
+          "whatItContributes": "有 Sabinsa 的 BioPerine 與薑黃。沒有 Gugulipid。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-26 以 Gugulipid、Gugulipid®、guggul、印度穆庫爾沒藥、Commiphora mukul、Sabinsa，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Sabinsa 品牌頁、SupplySide 展商頁、晶華 Sabinsa 頁、綠茵代理頁、和聚 Sabinsa 彙整頁、統園機能性素材頁、生資原料列表、漢馨原料總覽、登盛關於頁。晶華頁標題寫「Sabinsa保健原料-晶華獨家總代理」，內文只介紹 Sabinsa，沒有寫 Gugulipid，這是該公司自述，不能升格成原廠證實。綠茵頁寫 BioPerine 與薑黃是 Sabinsa 旗下，沒有寫 Gugulipid。和聚彙整頁這次沒有列出產品。統園、生資、漢馨、登盛打開的頁面沒有 Gugulipid。同公司其他商品不是這支的代理。發布前又以「Gugulipid 台灣代理」「古古爾 經銷」「guggul Taiwan distributor」複查，仍沒有把這一支寫成代理的頁。查核日 2026-12-26。",
+        "supplierCountry": "美國",
+        "supplierName": "Sabinsa Corporation（頁上寫 East Windsor, NJ）",
+        "taiwanPartyName": "晶華股份有限公司（該公司頁標題自述 Sabinsa 保健原料獨家總代理，內文沒有點名 Gugulipid）。綠茵生技代理頁有 Sabinsa 的 BioPerine 與薑黃，沒有寫 Gugulipid"
+      },
+      "tfda": {
+        "evidenceNotes": "Gugulipid、guggul、Commiphora mukul 在原料與添加物都是 0 筆。關鍵字「沒藥」落到未確認的沒藥（id 16482），學名 Commiphora molmol、Commiphora myrrha，部位樹脂。那是另一個種，不是 mukul 這支。不能把未確認的沒藥直接套成 Gugulipid，也不能把查無寫成准用。查詢日 2026-12-26。",
+        "lookupDate": "2026-12-26",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-26 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF，沒有取得官方 HTML。沒藥未確認依查詢助手 details id 16482，並以食藥署開放資料 InfoId 4 交叉看到同一筆。Gugulipid 與 Commiphora mukul 在開放資料 0 筆。資料時間 2026-12-26 06:08。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Gugulipid",
+            "matchedName": "",
+            "note": "商品名 0 筆。guggul、Commiphora mukul 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "沒藥",
+            "matchedName": "沒藥",
+            "note": "未確認的是 myrrha／molmol，不是 mukul。沒藥未收進本日名單。",
+            "restrictionNote": "id 16482：未確認安全性尚不得使用之原料。學名 Commiphora molmol、Commiphora myrrha。部位樹脂。備註寫未經確認其食用安全性前，不得供為食品原料使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "沒藥",
+            "matchedName": "",
+            "note": "添加物 0 筆。Gugulipid 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Gugulipid",
+            "matchedName": "",
+            "note": "更新歷程沒有 Gugulipid。資料時間戳 2026-12-26 06:08。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
       }
     },
     {
@@ -74194,6 +75409,173 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 女性健康贊助頁看到 Pantesin，再對 Kyowa 品牌頁、兩篇人體試驗與元宙藥品頁。本多酸鈣不是這張卡。已收錄的 Cognizin、Setria 是同集團其他商品名。",
+        "scoutDate": "2026-12-26"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Kyowa 品牌頁：寫 Pantesin 是泛硫乙胺，並寫有助維持膽固醇平衡。這些是供應商頁的句子。",
+          "Nutrition & Metabolism 2011，PMID 21925346：120 人、泛硫乙胺每日 600 mg 八週再改 900 mg 八週。與安慰劑比，總膽固醇降 3%、LDL-C 降 4%。摘要寫絕對幅度小。",
+          "Vascular Health and Risk Management 2014，PMC3942300：32 人、同樣 600 再 900 mg。泛硫乙胺組 LDL-C 自基線降 11%，安慰劑組第 16 週升 3%。"
+        ],
+        "dosageNote": "文獻劑量不是台灣法規上限。平台沒有泛硫乙胺這一筆。添加物本多酸鈣的營養補充條件不能套到這支。",
+        "suggestedDosage": "2011 年與 2014 年試驗用每日 600 mg 八週，其後每日 900 mg 八週。Kyowa 品牌頁這次沒有寫每日毫克。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "pantesin",
+      "images": [
+        {
+          "caption": "Kyowa Hakko 的 Pantesin 品牌頁圖。讀取日 2026-12-26 可下載，本地轉成 JPEG。",
+          "localPath": "assets/pantesin-kyowa.jpg",
+          "source": "official_site",
+          "url": "https://kyowa-usa.com/storage/app/media/.resized/88f/patnesin-header-mobile-88f41caceedd290f0c53c78c31a76c1c.webp"
+        }
+      ],
+      "literature": {
+        "note": "原廠寫 35 年以上研究。這張卡只標這兩篇已讀摘要或全文的人體試驗。",
+        "refs": [
+          {
+            "note": "Nutr Metab 2011。PMID 21925346。每日 600 mg 再 900 mg。讀取日 2026-12-26。",
+            "title": "Pantethine favorably alters LDL cholesterol metabolism in low- to moderate-cardiovascular risk North American subjects",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/21925346/"
+          },
+          {
+            "note": "Vasc Health Risk Manag 2014。PMC3942300。讀取日 2026-12-26。",
+            "title": "Pantethine favorably alters total, LDL and non-HDL cholesterol in subjects eligible for statin therapy",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3942300/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "pantethine",
+        "commonZh": "泛硫乙胺",
+        "scientific": "不適用植物學名。化合物是泛硫乙胺，泛酸（維生素 B5）衍生物。不是添加物本多酸鈣或本多酸鈉。",
+        "trade": "Pantesin（Kyowa Pharma Chemical 的商品名。頁上寫 Pantesin®。規格有 LQ80 與 HF55）"
+      },
+      "patent": {
+        "note": "2026-12-26 以 Pantesin、pantethine、Kyowa Pharma 查 Google Patents。打開 WO2011030727A1，那是外用泛硫乙胺磷酸酯，不是這張食品原料卡。沒有對到現行有效的食品原料專利號，所以不寫成無專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-26",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global",
+          "title": "Official Category Sponsors",
+          "url": "https://www.supplysideglobal.com/official-category-sponsors/",
+          "whatItContributes": "2026 女性健康類別贊助寫 Kyowa 攤位，並列 Pantesin Pantethine。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "supplier_site",
+          "publisher": "Kyowa Hakko U.S.A.",
+          "title": "Pantesin: Support for heart healthy cholesterol levels",
+          "url": "https://kyowa-usa.com/ingredients/branded-ingredients/pantesin-pantethine",
+          "whatItContributes": "泛硫乙胺、LQ80 與 HF55，以及北美經銷。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "supplier_site",
+          "publisher": "Kyowa Hakko U.S.A.",
+          "title": "About Pantesin Pantethine",
+          "url": "https://pantesin.com/about",
+          "whatItContributes": "全球由 Kyowa Pharma Chemical 供應，北美由 Kyowa Hakko U.S.A. 經銷。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "paper",
+          "publisher": "Nutrition & Metabolism",
+          "title": "Pantethine 2011 North American trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21925346/",
+          "whatItContributes": "600 mg 再 900 mg。總膽固醇與 LDL-C 的小幅下降。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "paper",
+          "publisher": "Vascular Health and Risk Management",
+          "title": "Pantethine 2014 statin-eligible trial",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3942300/",
+          "whatItContributes": "32 人。LDL-C 自基線降 11%。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "other",
+          "publisher": "元宙化學製藥",
+          "title": "Patamin F.C. Tablets",
+          "url": "https://yuanchou.com.tw/Products/Patamin%20F.C.%20Tablets/8?lang=en-US",
+          "whatItContributes": "藥品頁寫 Pantethine 100 mg 與藥品許可。不是 Pantesin 原料代理。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-26 以 Pantesin、Pantesin®、泛硫乙胺、pantethine、Kyowa Pharma、協和，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Kyowa 品牌頁、pantesin.com、SupplySide 贊助頁、台灣協和麒麟官網、元宙 Patamin 頁、統園機能性素材頁、綠茵代理頁、生資原料列表、漢馨原料總覽、登盛關於頁。元宙頁寫 Pantethine 100 mg 與衛署藥製字第057403號，適應症寫 Hypopantothenosis，這是藥品，不是食品原料代理。台灣協和麒麟頁沒有 Pantesin。統園有 my HMB，沒有 Pantesin。綠茵有 Sabinsa 的 BioPerine 與薑黃，沒有 Pantesin。生資列表沒有 Pantesin。漢馨總覽沒有 Pantesin。登盛沒有寫 Pantesin。成品跨境販售不等於原料代理。發布前又以「Pantesin 台灣代理」「泛硫乙胺 經銷」「pantethine Taiwan distributor」複查，仍沒有原料代理頁。查核日 2026-12-26。",
+        "supplierCountry": "日本",
+        "supplierName": "Kyowa Pharma Chemical（北美由 Kyowa Hakko U.S.A. 經銷）",
+        "taiwanPartyName": "元宙化學製藥股份有限公司（藥品 Patamin，成分 Pantethine 100 mg，不是 Pantesin 原料代理）。台灣協和麒麟股份有限公司官網只有藥品事業聯絡資料，沒有寫 Pantesin"
+      },
+      "tfda": {
+        "evidenceNotes": "Pantesin、泛硫乙胺、pantethine 在原料與添加物都是 0 筆，也沒有未確認標記。添加物本多酸鈣與本多酸鈉是另外兩筆。查無不是准用。台灣另有泛硫乙胺藥品許可，那不是這次食品原料查詢的結論。查詢日 2026-12-26。",
+        "lookupDate": "2026-12-26",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-26 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF，沒有取得官方 HTML。查無依查詢助手，並以食藥署開放資料 InfoId 4 與 61 交叉：泛硫乙胺與 Pantesin 都是 0 筆；添加物本多酸鈣仍在。資料時間 2026-12-26 06:08。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Pantesin",
+            "matchedName": "",
+            "note": "商品名 0 筆。泛硫乙胺、pantethine 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "本多酸",
+            "matchedName": "本多酸鈉；本多酸鈣",
+            "note": "這兩筆是泛酸鹽，不是泛硫乙胺。Pantesin 在添加物 0 筆。",
+            "restrictionNote": "營養添加劑。本多酸鈣：本品可於各類食品中視實際需要適量使用。限於補充食品中不足之營養素時使用。",
+            "resultCount": 2,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "pantethine",
+            "matchedName": "",
+            "note": "添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Pantesin",
+            "matchedName": "",
+            "note": "更新歷程沒有 Pantesin 或泛硫乙胺。資料時間戳 fetched 2026-12-26 06:08，detailsScraped 2026-12-25 06:07。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
         "channel": "news",
         "notes": "從 NutraIngredients 2026-04-24 的亞太法規回顧進入 ParActin，再對常見問答、PubMed 30968986 與 US8084495B2。台灣關聯查到澄豐的商標與公司登記，沒有產品頁，關係留待確認。2026-10-19 另有澳洲品牌回收穿心蓮藥品的報導，內文這次沒有點名 ParActin，不併進這張卡的試驗結論。",
         "scoutDate": "2026-11-17"
@@ -74537,6 +75919,182 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 的 TSI 展商頁看到 PEAK ATP，再對關於頁、2013 年試驗、US7629329B2、Nutritional Outlook 與統園、ProHealth 台灣頁。myHMB 與 Creapure 已收錄，沒有併進這張卡。SAMe 是未確認項目，沒有收。",
+        "scoutDate": "2026-12-26"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "PEAK ATP 關於頁：寫這是腺苷 5'-三磷酸二鈉，並寫可支持肌力、爆發力與疲勞。這些是供應商頁的句子。",
+          "Nutrition & Metabolism 2013，PMC3849389：阻力訓練男性、每日 400 mg、十二週。總肌力增加 55.3 kg，安慰劑 22.4 kg。垂直跳功率與肌肉厚度也較高。",
+          "Nutritional Outlook 2026-07-30：寫 Solaray UNLIMIT 系列含 PEAK ATP。這篇產業報導用來對到近期產品使用，不是劑量來源。"
+        ],
+        "dosageNote": "400 mg 是供應商與文獻劑量，不是台灣法規上限。平台沒有腺苷三磷酸這一筆。添加物單磷酸鹽的奶粉限量不能套到這支。",
+        "suggestedDosage": "關於頁寫運動前 30 至 60 分鐘 400 mg。2013 年試驗用每日 400 mg、十二週。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "peak-atp",
+      "images": [
+        {
+          "caption": "PEAK ATP 關於頁圖片。讀取日 2026-12-26 可下載，為 JPEG。",
+          "localPath": "assets/peak-atp.jpg",
+          "source": "official_site",
+          "url": "https://www.peakatp.com/wp-content/uploads/woman_wallball.jpg"
+        }
+      ],
+      "literature": {
+        "note": "原廠寫多項臨床。這張卡只標這篇已讀全文的 2013 年試驗。",
+        "refs": [
+          {
+            "note": "Nutr Metab 2013。每日 400 mg、十二週。讀取日 2026-12-26。",
+            "title": "Effects of oral adenosine-5′-triphosphate supplementation on athletic performance, skeletal muscle hypertrophy and recovery in resistance-trained men",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3849389/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "adenosine 5'-triphosphate disodium",
+        "commonZh": "腺苷三磷酸二鈉",
+        "scientific": "不適用植物學名。化合物是腺苷 5'-三磷酸二鈉。不是添加物 5'-腺核苷單磷酸鹽，也不是未確認的 S-腺苷甲硫胺酸。",
+        "trade": "PEAK ATP（TSI Group 的商品名。頁上寫 PEAK ATP®。不是已收錄的肌酸 Creapure 或 myHMB）"
+      },
+      "patent": {
+        "note": "原廠頁仍寫專利原料。這次打開的 US7629329B2 狀態寫已屆期。沒有核台灣對應案。",
+        "refs": [
+          {
+            "note": "2009-12-08 核准。Google Patents 寫 Expired - Lifetime，調整屆期 2025-05-20。現行權利人寫 TSI Group Co Ltd。請求項寫投予 ATP 以增加肌力。讀取日 2026-12-26。",
+            "title": "US7629329B2 Method for increasing muscle mass and strength through administration of adenosine triphosphate",
+            "url": "https://patents.google.com/patent/US7629329B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-26",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global",
+          "title": "TSI Group Co., Ltd. exhibitor page",
+          "url": "https://attendees.supplysideshow.com/event/supplyside-global-2026-1/exhibitor/RXhoaWJpdG9yXzI0NTQ5MDE=",
+          "whatItContributes": "攤位 5873，展品列 PEAK ATP，類別含 ATP。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "supplier_site",
+          "publisher": "TSI Group",
+          "title": "About PEAK ATP",
+          "url": "https://www.peakatp.com/about/",
+          "whatItContributes": "ATP 二鈉、獨家供應，以及 400 mg 用法。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "industry_report",
+          "publisher": "Nutritional Outlook",
+          "title": "Solaray Launches UNLIMIT Line",
+          "url": "https://www.nutritionaloutlook.com/view/solaray-launches-unlimit-line-creatine-nmn-liposomal-nad",
+          "whatItContributes": "2026-07-30。UNLIMIT 系列把 PEAK ATP 列在附加配方。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "paper",
+          "publisher": "Nutrition & Metabolism",
+          "title": "Oral ATP resistance-training trial",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3849389/",
+          "whatItContributes": "每日 400 mg、十二週的肌力、功率與肌肉厚度。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US7629329B2",
+          "url": "https://patents.google.com/patent/US7629329B2/en",
+          "whatItContributes": "TSI 的 ATP 肌力專利，狀態寫已屆期。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "other",
+          "publisher": "統園企業",
+          "title": "統園機能性素材頁",
+          "url": "https://www.tyig.com.tw/web/product/product.jsp?lang=tw",
+          "whatItContributes": "列出 my HMB®，沒有寫 PEAK ATP。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "other",
+          "publisher": "ProHealth",
+          "title": "ProHealth Longevity ATP",
+          "url": "https://tw.prohealth.com/products/prohealth-longevity-atp-400mg-90-capsules-ph649",
+          "whatItContributes": "台灣站成品寫每份 400 mg PEAK ATP。成品販售不是原料代理。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-26 以 PEAK ATP、PEAK ATP®、PeakATP、腺苷三磷酸、ATP 二鈉、TSI，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 PEAK ATP 關於頁、TSI SupplySide 展商頁、統園機能性素材頁、ProHealth 台灣成品頁、綠茵代理頁、生資原料列表、漢馨原料總覽、登盛關於頁。統園頁列出 3-羥基-3-甲基丁酸鈣 my HMB®，沒有寫 PEAK ATP 或 TSI。ProHealth 台灣頁寫每份 400 mg PEAK ATP，這是成品。綠茵、生資、漢馨、登盛打開的頁面沒有 PEAK ATP。同集團另一支商品的列名不能升格成這支的代理。發布前又以「PEAK ATP 台灣代理」「三磷酸腺苷 經銷」「ATP disodium Taiwan distributor」複查，仍沒有原料代理頁。查核日 2026-12-26。",
+        "supplierCountry": "美國",
+        "supplierName": "TSI Group Co., Ltd.（關於頁寫獨家供應。展商頁寫 Missoula, MT）",
+        "taiwanPartyName": "統園企業股份有限公司（機能性素材頁列出 my HMB®，沒有寫 PEAK ATP）。ProHealth 台灣站販售含 PeakATP 的成品，成品販售不等於原料代理"
+      },
+      "tfda": {
+        "evidenceNotes": "PEAK ATP、腺苷三磷酸、ATP 在原料與添加物都是 0 筆。添加物 5'-腺核苷單磷酸鹽是另外一筆。原料 S-腺苷甲硫胺酸是未確認分類，不是這張卡。查無不是准用。查詢日 2026-12-26。",
+        "lookupDate": "2026-12-26",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-26 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF，沒有取得官方 HTML。查無依查詢助手，並以食藥署開放資料 InfoId 4 與 61 交叉：PEAK ATP 與腺苷三磷酸都是 0 筆；添加物 5’-腺核苷單磷酸鹽仍在。資料時間 2026-12-26 06:08。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "PEAK ATP",
+            "matchedName": "",
+            "note": "商品名 0 筆。腺苷三磷酸、三磷酸腺苷同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "腺苷",
+            "matchedName": "S-腺苷甲硫胺酸",
+            "note": "這是 SAMe，不是 ATP 二鈉。SAMe 未收進本日名單。",
+            "restrictionNote": "未確認安全性尚不得使用之原料。外文 S-Adenosyl-L-Methionine (SAMe)。部位純化物。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": true
+          },
+          {
+            "category": "",
+            "keyword": "腺核苷",
+            "matchedName": "5’-腺核苷單磷酸鹽",
+            "note": "這是單磷酸鹽，不是 ATP 二鈉。PEAK ATP 在添加物 0 筆。",
+            "restrictionNote": "營養添加劑。特殊營養食品視實際需要適量使用。三歲以下幼兒奶粉用量為 1.50 mg／100 大卡以下。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "PEAK ATP",
+            "matchedName": "",
+            "note": "更新歷程沒有 PEAK ATP 或腺苷三磷酸。資料時間戳 2026-12-26 06:08。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "not_found"
       }
     },
     {
@@ -80775,6 +82333,192 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 IHR 的 Saanroo Slimaluma 目錄進到產品頁、2021 年試驗、US7976880B2 與台灣限量公告，再對禾鑫與漢和的一般原料頁。ODILIA 是 Opuntia 葉狀莖，沒有併進這張卡。",
+        "scoutDate": "2026-12-26"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Saanroo 產品頁：寫 Slimaluma 是印度仙人掌地上部萃取，並列體重管理與代謝。頁上寫每日 1 g。這些是供應商頁的句子。",
+          "Scientific Reports 2021，PMC7991653：83 人完成、每日兩粒 500 mg Slimaluma、十六週。萃取組熱量攝取與腰圍下降，安慰劑組體重上升。論文寫原料由 Gencor Pacific 提供。",
+          "IHR 目錄：寫 Saanroo 供應、每日約 1 g。這是產業目錄句子，不是法規上限。"
+        ],
+        "dosageNote": "1 g 是供應商與文獻劑量。平台 id 16836 的每日上限是五十毫克，並須標示孕婦及嬰幼兒不宜食用。文獻劑量高於這個上限。",
+        "suggestedDosage": "Saanroo 頁與 IHR 目錄寫每日 1 g。2021 年試驗用每日 1000 mg，分兩次 500 mg。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "slimaluma",
+      "images": [
+        {
+          "caption": "Saanroo Slimaluma 產品頁圖。讀取日 2026-12-26 可下載，為 JPEG。",
+          "localPath": "assets/slimaluma-saanroo.jpg",
+          "source": "official_site",
+          "url": "https://cdn.prod.website-files.com/6adc724705cdb2f7f66a4532/6adc724705cdb2f7f66a4779_Pillar%20Image-57.jpg"
+        }
+      ],
+      "literature": {
+        "note": "Saanroo 寫四篇人體試驗。這張卡只標這篇已讀全文的 2021 年試驗。",
+        "refs": [
+          {
+            "note": "Sci Rep 2021。Slimaluma 每日 1000 mg、十六週。讀取日 2026-12-26。",
+            "title": "The effect of an orally-dosed Caralluma Fimbriata extract on appetite control and body composition in overweight adults",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7991653/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Caralluma fimbriata aerial-part extract",
+        "commonZh": "印度仙人掌地上植株萃取物",
+        "scientific": "Caralluma fimbriata。Saanroo 寫乾燥地上部的水醇萃取，標準化孕烷糖苷 25–29%。不是 Opuntia ficus-indica。",
+        "trade": "Slimaluma（Saanroo，前稱 Gencor 的商品名。頁上寫 Slimaluma®。不是已收錄的仙人掌葉狀莖萃取 ODILIA）"
+      },
+      "patent": {
+        "note": "Saanroo 頁仍寫專利原料。這次打開的 US7976880B2 狀態寫已屆期。沒有核台灣對應案。",
+        "refs": [
+          {
+            "note": "2011-07-12 核准。Google Patents 寫 Expired - Lifetime，調整屆期 2024-07-15。請求項寫孕烷糖苷或印度仙人掌萃取可用於食品添加。讀取日 2026-12-26。",
+            "title": "US7976880B2 Pregnane glycoside compositions and Caralluma extract products and uses thereof",
+            "url": "https://patents.google.com/patent/US7976880B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-26",
+          "channel": "industry_report",
+          "publisher": "IHR Magazine",
+          "title": "Slimaluma by Saanroo",
+          "url": "https://ihrmagazine.com/ingredient-directory/saanroo-health-sciences/slimaluma/",
+          "whatItContributes": "產業目錄寫地上部萃取、孕烷糖苷 25–29%，以及每日約 1 g。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "supplier_site",
+          "publisher": "Saanroo",
+          "title": "Slimaluma",
+          "url": "https://www.saanroo.com/ingredients/slimaluma",
+          "whatItContributes": "水醇萃取、印度種植、每日 1 g，以及四篇文獻標題。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "paper",
+          "publisher": "Scientific Reports",
+          "title": "Caralluma fimbriata extract 2021 trial",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7991653/",
+          "whatItContributes": "Slimaluma 每日 1000 mg。熱量攝取與腰圍。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US7976880B2",
+          "url": "https://patents.google.com/patent/US7976880B2/en",
+          "whatItContributes": "印度仙人掌萃取與孕烷糖苷專利，狀態寫已屆期。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "other",
+          "publisher": "衛生福利部",
+          "title": "食品原料印度仙人掌使用限制",
+          "url": "https://www.mohw.gov.tw/dl-56733-0e328171-80e2-4095-b69d-8ef6721edb02.html",
+          "whatItContributes": "每日五十毫克，以及孕婦及嬰幼兒不宜食用。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "other",
+          "publisher": "禾鑫生技",
+          "title": "禾鑫生技原料列表",
+          "url": "https://www.harmony-bio.com.tw/index.php/load_page/get_product_list/3",
+          "whatItContributes": "列出印度仙人掌粉與每日限量 50 毫克。沒有寫 Slimaluma。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "other",
+          "publisher": "漢和健康事業",
+          "title": "漢和機能原料頁",
+          "url": "https://www.kanwa.com.tw/pages/functional-food-materials",
+          "whatItContributes": "列出印度仙人掌萃取物。沒有寫 Slimaluma。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-26 以 Slimaluma、Slimaluma®、印度仙人掌、Caralluma fimbriata、Saanroo、Gencor，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Saanroo 產品頁、IHR 目錄、禾鑫產品列表、漢和機能原料頁、茂世品牌原料頁、統園機能性素材頁、綠茵代理頁、生資原料列表、漢馨原料總覽、登盛關於頁。禾鑫頁寫印度仙人掌、學名 Caralluma fimbriata、每日限量 50 毫克以下，沒有寫 Slimaluma 或 Saanroo。漢和頁寫印度仙人掌萃取物、糖苷皂苷 20% 或 40%，也沒有寫 Slimaluma。同化合物不等於這個商品名的代理。茂世有 Cactinea 仙人掌粉，學名是 Opuntia，不是這支。統園、綠茵、生資、漢馨、登盛打開的頁面沒有 Slimaluma。2014 年邊境查驗資料寫茂世興業曾報驗 GENCOR 印度仙人掌萃取物，現行品牌頁沒有這支，不把舊報驗當成現在的代理。發布前又以「Slimaluma 台灣代理」「印度仙人掌 經銷」「Caralluma Taiwan distributor」複查，仍是禾鑫與漢和的一般原料頁。查核日 2026-12-26。",
+        "supplierCountry": "美國",
+        "supplierName": "Saanroo（頁上寫專利原料由加州 GE Nutrients 開發、Green Chem 製造。地址 Austin, TX）",
+        "taiwanPartyName": "禾鑫生技素材有限公司（產品列表有印度仙人掌 Caralluma Fimbriata powder，沒有寫 Slimaluma）。漢和健康事業（機能原料頁有印度仙人掌萃取物，沒有寫 Slimaluma）"
+      },
+      "tfda": {
+        "evidenceNotes": "印度仙人掌地上植株萃取物（id 16836）有列，學名 Caralluma fimbriata，部位地上植株，沒有未確認標記。備註寫每日食用限量五十毫克，並須標示「孕婦及嬰幼兒不宜食用」。Slimaluma 商品名是 0 筆。供應商與文獻的每日 1 g 高於這個上限。查詢日 2026-12-26。",
+        "lookupDate": "2026-12-26",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-26 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF，沒有取得官方 HTML。印度仙人掌依查詢助手 details id 16836，並以食藥署開放資料 InfoId 4 與衛福部使用限制頁交叉看到每日五十毫克與警語。Slimaluma 在開放資料 0 筆。資料時間 2026-12-26 06:08。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Slimaluma",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "印度仙人掌",
+            "matchedName": "印度仙人掌地上植株萃取物；桑黃菌絲體",
+            "note": "有列名，仍須看限量與警語。",
+            "restrictionNote": "id 16836：每日食用限量五十毫克。須標示「孕婦及嬰幼兒不宜食用」。桑黃是同一公告的另一筆，不是這張卡。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Caralluma fimbriata",
+            "matchedName": "印度仙人掌地上植株萃取物；桑黃菌絲體",
+            "note": "學名對到 id 16836。",
+            "restrictionNote": "與「印度仙人掌」同一組結果。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "印度仙人掌",
+            "matchedName": "",
+            "note": "添加物 0 筆。Slimaluma 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "印度仙人掌",
+            "matchedName": "",
+            "note": "這次更新歷程關鍵字沒有另列印度仙人掌異動。資料時間戳 2026-12-26 06:08。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
       }
     },
     {

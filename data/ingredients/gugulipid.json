@@ -1,0 +1,167 @@
+{
+  "id": "gugulipid",
+  "example": false,
+  "names": {
+    "commonZh": "印度穆庫爾沒藥樹脂萃取物",
+    "commonEn": "guggul gum resin extract",
+    "trade": "Gugulipid（Sabinsa 的商品名。頁上寫 Gugulipid®。規格有 2.5% 與 7.5% guggulsterones）",
+    "scientific": "Sabinsa 頁寫 Commiphora mukul。不是未確認分類的沒藥 Commiphora myrrha 或 Commiphora molmol。"
+  },
+  "supply": {
+    "supplierName": "Sabinsa Corporation（頁上寫 East Windsor, NJ）",
+    "supplierCountry": "美國",
+    "relationship": "unknown",
+    "taiwanPartyName": "晶華股份有限公司（該公司頁標題自述 Sabinsa 保健原料獨家總代理，內文沒有點名 Gugulipid）。綠茵生技代理頁有 Sabinsa 的 BioPerine 與薑黃，沒有寫 Gugulipid",
+    "relationshipNote": "2026-12-26 以 Gugulipid、Gugulipid®、guggul、印度穆庫爾沒藥、Commiphora mukul、Sabinsa，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Sabinsa 品牌頁、SupplySide 展商頁、晶華 Sabinsa 頁、綠茵代理頁、和聚 Sabinsa 彙整頁、統園機能性素材頁、生資原料列表、漢馨原料總覽、登盛關於頁。晶華頁標題寫「Sabinsa保健原料-晶華獨家總代理」，內文只介紹 Sabinsa，沒有寫 Gugulipid，這是該公司自述，不能升格成原廠證實。綠茵頁寫 BioPerine 與薑黃是 Sabinsa 旗下，沒有寫 Gugulipid。和聚彙整頁這次沒有列出產品。統園、生資、漢馨、登盛打開的頁面沒有 Gugulipid。同公司其他商品不是這支的代理。發布前又以「Gugulipid 台灣代理」「古古爾 經銷」「guggul Taiwan distributor」複查，仍沒有把這一支寫成代理的頁。查核日 2026-12-26。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "Gugulipid、guggul、Commiphora mukul 在原料與添加物都是 0 筆。關鍵字「沒藥」落到未確認的沒藥（id 16482），學名 Commiphora molmol、Commiphora myrrha，部位樹脂。那是另一個種，不是 mukul 這支。不能把未確認的沒藥直接套成 Gugulipid，也不能把查無寫成准用。查詢日 2026-12-26。",
+    "lookupDate": "2026-12-26",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Gugulipid",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。guggul、Commiphora mukul 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "沒藥",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "沒藥",
+        "restrictionNote": "id 16482：未確認安全性尚不得使用之原料。學名 Commiphora molmol、Commiphora myrrha。部位樹脂。備註寫未經確認其食用安全性前，不得供為食品原料使用。",
+        "unconfirmedSafety": true,
+        "note": "未確認的是 myrrha／molmol，不是 mukul。沒藥未收進本日名單。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "沒藥",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。Gugulipid 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Gugulipid",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 Gugulipid。資料時間戳 2026-12-26 06:08。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-26 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF，沒有取得官方 HTML。沒藥未確認依查詢助手 details id 16482，並以食藥署開放資料 InfoId 4 交叉看到同一筆。Gugulipid 與 Commiphora mukul 在開放資料 0 筆。資料時間 2026-12-26 06:08。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Sabinsa 品牌頁：寫 Gugulipid 來自 Commiphora mukul 樹脂，並寫有助維持已在正常範圍的膽固醇。建議用法寫 2.5% 規格每日三次、每次 1000 mg。這些是供應商頁的句子。",
+      "JAMA 2003，PMID 12915429：103 人、2.5% guggulipid 每次 1000 mg 或 2000 mg、一日三次、八週。安慰劑組 LDL-C 降 5%，兩組 guggulipid 分別升 4% 與 5%。6 人出現過敏皮疹。作者寫短期沒有改善膽固醇，LDL-C 甚至可能上升。"
+    ],
+    "suggestedDosage": "Sabinsa 頁寫 2.5% 規格每日三次、每次 1000 mg，提供 25 mg guggulsterones。2003 年試驗用每次 1000 mg 或 2000 mg、一日三次。",
+    "dosageNote": "供應商劑量與文獻劑量都不是台灣法規上限。平台沒有 Commiphora mukul 這一筆。未確認沒藥的限制不能直接改寫成這支的准用或禁用結論。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US6436991B1 Composition and method containing products extracted from Commiphora sp.",
+        "url": "https://patents.google.com/patent/US6436991B1/en",
+        "note": "2002-08-20 核准。Google Patents 寫 Expired - Lifetime。權利人寫 Sami Chemicals and Extracts Ltd 與 Sabinsa Corp。讀取日 2026-12-26。"
+      }
+    ],
+    "note": "Sabinsa 亞洲目錄把 Gugulipid 連到 US 6,436,991。這次打開 US6436991B1，狀態寫已屆期。沒有核台灣對應案。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Guggulipid for the treatment of hypercholesterolemia: a randomized controlled trial",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12915429/",
+        "note": "JAMA 2003。PMID 12915429。2.5% guggulipid。讀取日 2026-12-26。"
+      }
+    ],
+    "note": "供應商頁寫有多中心臨床。這張卡只標這篇已讀摘要的 2003 年隨機試驗，結果與供應商膽固醇句子不一致，兩處都留下。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://sabinsa.com/wp-content/uploads/2026/11/gugulipid-main-banner-image-01.webp",
+      "localPath": "assets/gugulipid-sabinsa.jpg",
+      "caption": "Sabinsa Gugulipid 品牌頁橫幅。讀取日 2026-12-26 可下載，本地轉成 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sabinsa Corporation SupplySide Global 2026 booth",
+      "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=152803&FromPage=Exhibitors.aspx&IndexInList=1013&ListByBooth=true&Nav=False&ParentBoothID=",
+      "publisher": "SupplySide Global",
+      "channel": "exhibition",
+      "accessed": "2026-12-26",
+      "whatItContributes": "攤位 4654，品牌欄列出 Gugulipid(r)。"
+    },
+    {
+      "title": "Gugulipid",
+      "url": "https://sabinsa.com/brand/gugulipid",
+      "publisher": "Sabinsa",
+      "channel": "supplier_site",
+      "accessed": "2026-12-26",
+      "whatItContributes": "Commiphora mukul、2.5% 與 7.5%，以及每日三次 1000 mg。"
+    },
+    {
+      "title": "Guggulipid for the treatment of hypercholesterolemia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12915429/",
+      "publisher": "JAMA",
+      "channel": "paper",
+      "accessed": "2026-12-26",
+      "whatItContributes": "八週隨機試驗。LDL-C 沒有下降，並有皮疹。"
+    },
+    {
+      "title": "US6436991B1",
+      "url": "https://patents.google.com/patent/US6436991B1/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-26",
+      "whatItContributes": "Commiphora 萃取專利，狀態寫已屆期。"
+    },
+    {
+      "title": "晶華 Sabinsa 頁",
+      "url": "https://79964160.tw66.com.tw/web/NMD?postId=229441",
+      "publisher": "晶華股份有限公司",
+      "channel": "other",
+      "accessed": "2026-12-26",
+      "whatItContributes": "標題自述 Sabinsa 獨家總代理。沒有寫 Gugulipid。"
+    },
+    {
+      "title": "綠茵代理原料頁",
+      "url": "https://www.greenynbio.com/product/agent/",
+      "publisher": "綠茵生技",
+      "channel": "other",
+      "accessed": "2026-12-26",
+      "whatItContributes": "有 Sabinsa 的 BioPerine 與薑黃。沒有 Gugulipid。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-26",
+    "notes": "從 SupplySide Global 2026 的 Sabinsa 展商頁看到 Gugulipid，再對品牌頁、2003 年 JAMA 試驗、US6436991B1 與晶華、綠茵台灣頁。未確認的沒藥是另一個種，沒有收進本日名單。"
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "id": "peak-atp",
+  "example": false,
+  "names": {
+    "commonZh": "腺苷三磷酸二鈉",
+    "commonEn": "adenosine 5'-triphosphate disodium",
+    "trade": "PEAK ATP（TSI Group 的商品名。頁上寫 PEAK ATP®。不是已收錄的肌酸 Creapure 或 myHMB）",
+    "scientific": "不適用植物學名。化合物是腺苷 5'-三磷酸二鈉。不是添加物 5'-腺核苷單磷酸鹽，也不是未確認的 S-腺苷甲硫胺酸。"
+  },
+  "supply": {
+    "supplierName": "TSI Group Co., Ltd.（關於頁寫獨家供應。展商頁寫 Missoula, MT）",
+    "supplierCountry": "美國",
+    "relationship": "unknown",
+    "taiwanPartyName": "統園企業股份有限公司（機能性素材頁列出 my HMB®，沒有寫 PEAK ATP）。ProHealth 台灣站販售含 PeakATP 的成品，成品販售不等於原料代理",
+    "relationshipNote": "2026-12-26 以 PEAK ATP、PEAK ATP®、PeakATP、腺苷三磷酸、ATP 二鈉、TSI，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 PEAK ATP 關於頁、TSI SupplySide 展商頁、統園機能性素材頁、ProHealth 台灣成品頁、綠茵代理頁、生資原料列表、漢馨原料總覽、登盛關於頁。統園頁列出 3-羥基-3-甲基丁酸鈣 my HMB®，沒有寫 PEAK ATP 或 TSI。ProHealth 台灣頁寫每份 400 mg PEAK ATP，這是成品。綠茵、生資、漢馨、登盛打開的頁面沒有 PEAK ATP。同集團另一支商品的列名不能升格成這支的代理。發布前又以「PEAK ATP 台灣代理」「三磷酸腺苷 經銷」「ATP disodium Taiwan distributor」複查，仍沒有原料代理頁。查核日 2026-12-26。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "PEAK ATP、腺苷三磷酸、ATP 在原料與添加物都是 0 筆。添加物 5'-腺核苷單磷酸鹽是另外一筆。原料 S-腺苷甲硫胺酸是未確認分類，不是這張卡。查無不是准用。查詢日 2026-12-26。",
+    "lookupDate": "2026-12-26",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "PEAK ATP",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。腺苷三磷酸、三磷酸腺苷同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "腺苷",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "S-腺苷甲硫胺酸",
+        "restrictionNote": "未確認安全性尚不得使用之原料。外文 S-Adenosyl-L-Methionine (SAMe)。部位純化物。",
+        "unconfirmedSafety": true,
+        "note": "這是 SAMe，不是 ATP 二鈉。SAMe 未收進本日名單。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "腺核苷",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "5’-腺核苷單磷酸鹽",
+        "restrictionNote": "營養添加劑。特殊營養食品視實際需要適量使用。三歲以下幼兒奶粉用量為 1.50 mg／100 大卡以下。",
+        "unconfirmedSafety": false,
+        "note": "這是單磷酸鹽，不是 ATP 二鈉。PEAK ATP 在添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "PEAK ATP",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 PEAK ATP 或腺苷三磷酸。資料時間戳 2026-12-26 06:08。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-26 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF，沒有取得官方 HTML。查無依查詢助手，並以食藥署開放資料 InfoId 4 與 61 交叉：PEAK ATP 與腺苷三磷酸都是 0 筆；添加物 5’-腺核苷單磷酸鹽仍在。資料時間 2026-12-26 06:08。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "PEAK ATP 關於頁：寫這是腺苷 5'-三磷酸二鈉，並寫可支持肌力、爆發力與疲勞。這些是供應商頁的句子。",
+      "Nutrition & Metabolism 2013，PMC3849389：阻力訓練男性、每日 400 mg、十二週。總肌力增加 55.3 kg，安慰劑 22.4 kg。垂直跳功率與肌肉厚度也較高。",
+      "Nutritional Outlook 2026-07-30：寫 Solaray UNLIMIT 系列含 PEAK ATP。這篇產業報導用來對到近期產品使用，不是劑量來源。"
+    ],
+    "suggestedDosage": "關於頁寫運動前 30 至 60 分鐘 400 mg。2013 年試驗用每日 400 mg、十二週。",
+    "dosageNote": "400 mg 是供應商與文獻劑量，不是台灣法規上限。平台沒有腺苷三磷酸這一筆。添加物單磷酸鹽的奶粉限量不能套到這支。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US7629329B2 Method for increasing muscle mass and strength through administration of adenosine triphosphate",
+        "url": "https://patents.google.com/patent/US7629329B2/en",
+        "note": "2009-12-08 核准。Google Patents 寫 Expired - Lifetime，調整屆期 2025-05-20。現行權利人寫 TSI Group Co Ltd。請求項寫投予 ATP 以增加肌力。讀取日 2026-12-26。"
+      }
+    ],
+    "note": "原廠頁仍寫專利原料。這次打開的 US7629329B2 狀態寫已屆期。沒有核台灣對應案。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effects of oral adenosine-5′-triphosphate supplementation on athletic performance, skeletal muscle hypertrophy and recovery in resistance-trained men",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3849389/",
+        "note": "Nutr Metab 2013。每日 400 mg、十二週。讀取日 2026-12-26。"
+      }
+    ],
+    "note": "原廠寫多項臨床。這張卡只標這篇已讀全文的 2013 年試驗。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.peakatp.com/wp-content/uploads/woman_wallball.jpg",
+      "localPath": "assets/peak-atp.jpg",
+      "caption": "PEAK ATP 關於頁圖片。讀取日 2026-12-26 可下載，為 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "TSI Group Co., Ltd. exhibitor page",
+      "url": "https://attendees.supplysideshow.com/event/supplyside-global-2026-1/exhibitor/RXhoaWJpdG9yXzI0NTQ5MDE=",
+      "publisher": "SupplySide Global",
+      "channel": "exhibition",
+      "accessed": "2026-12-26",
+      "whatItContributes": "攤位 5873，展品列 PEAK ATP，類別含 ATP。"
+    },
+    {
+      "title": "About PEAK ATP",
+      "url": "https://www.peakatp.com/about/",
+      "publisher": "TSI Group",
+      "channel": "supplier_site",
+      "accessed": "2026-12-26",
+      "whatItContributes": "ATP 二鈉、獨家供應，以及 400 mg 用法。"
+    },
+    {
+      "title": "Solaray Launches UNLIMIT Line",
+      "url": "https://www.nutritionaloutlook.com/view/solaray-launches-unlimit-line-creatine-nmn-liposomal-nad",
+      "publisher": "Nutritional Outlook",
+      "channel": "industry_report",
+      "accessed": "2026-12-26",
+      "whatItContributes": "2026-07-30。UNLIMIT 系列把 PEAK ATP 列在附加配方。"
+    },
+    {
+      "title": "Oral ATP resistance-training trial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3849389/",
+      "publisher": "Nutrition & Metabolism",
+      "channel": "paper",
+      "accessed": "2026-12-26",
+      "whatItContributes": "每日 400 mg、十二週的肌力、功率與肌肉厚度。"
+    },
+    {
+      "title": "US7629329B2",
+      "url": "https://patents.google.com/patent/US7629329B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-26",
+      "whatItContributes": "TSI 的 ATP 肌力專利，狀態寫已屆期。"
+    },
+    {
+      "title": "統園機能性素材頁",
+      "url": "https://www.tyig.com.tw/web/product/product.jsp?lang=tw",
+      "publisher": "統園企業",
+      "channel": "other",
+      "accessed": "2026-12-26",
+      "whatItContributes": "列出 my HMB®，沒有寫 PEAK ATP。"
+    },
+    {
+      "title": "ProHealth Longevity ATP",
+      "url": "https://tw.prohealth.com/products/prohealth-longevity-atp-400mg-90-capsules-ph649",
+      "publisher": "ProHealth",
+      "channel": "other",
+      "accessed": "2026-12-26",
+      "whatItContributes": "台灣站成品寫每份 400 mg PEAK ATP。成品販售不是原料代理。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-26",
+    "notes": "從 SupplySide Global 2026 的 TSI 展商頁看到 PEAK ATP，再對關於頁、2013 年試驗、US7629329B2、Nutritional Outlook 與統園、ProHealth 台灣頁。myHMB 與 Creapure 已收錄，沒有併進這張卡。SAMe 是未確認項目，沒有收。"
+  }
+}

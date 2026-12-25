@@ -1,0 +1,186 @@
+{
+  "id": "slimaluma",
+  "example": false,
+  "names": {
+    "commonZh": "印度仙人掌地上植株萃取物",
+    "commonEn": "Caralluma fimbriata aerial-part extract",
+    "trade": "Slimaluma（Saanroo，前稱 Gencor 的商品名。頁上寫 Slimaluma®。不是已收錄的仙人掌葉狀莖萃取 ODILIA）",
+    "scientific": "Caralluma fimbriata。Saanroo 寫乾燥地上部的水醇萃取，標準化孕烷糖苷 25–29%。不是 Opuntia ficus-indica。"
+  },
+  "supply": {
+    "supplierName": "Saanroo（頁上寫專利原料由加州 GE Nutrients 開發、Green Chem 製造。地址 Austin, TX）",
+    "supplierCountry": "美國",
+    "relationship": "unknown",
+    "taiwanPartyName": "禾鑫生技素材有限公司（產品列表有印度仙人掌 Caralluma Fimbriata powder，沒有寫 Slimaluma）。漢和健康事業（機能原料頁有印度仙人掌萃取物，沒有寫 Slimaluma）",
+    "relationshipNote": "2026-12-26 以 Slimaluma、Slimaluma®、印度仙人掌、Caralluma fimbriata、Saanroo、Gencor，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Saanroo 產品頁、IHR 目錄、禾鑫產品列表、漢和機能原料頁、茂世品牌原料頁、統園機能性素材頁、綠茵代理頁、生資原料列表、漢馨原料總覽、登盛關於頁。禾鑫頁寫印度仙人掌、學名 Caralluma fimbriata、每日限量 50 毫克以下，沒有寫 Slimaluma 或 Saanroo。漢和頁寫印度仙人掌萃取物、糖苷皂苷 20% 或 40%，也沒有寫 Slimaluma。同化合物不等於這個商品名的代理。茂世有 Cactinea 仙人掌粉，學名是 Opuntia，不是這支。統園、綠茵、生資、漢馨、登盛打開的頁面沒有 Slimaluma。2014 年邊境查驗資料寫茂世興業曾報驗 GENCOR 印度仙人掌萃取物，現行品牌頁沒有這支，不把舊報驗當成現在的代理。發布前又以「Slimaluma 台灣代理」「印度仙人掌 經銷」「Caralluma Taiwan distributor」複查，仍是禾鑫與漢和的一般原料頁。查核日 2026-12-26。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "印度仙人掌地上植株萃取物（id 16836）有列，學名 Caralluma fimbriata，部位地上植株，沒有未確認標記。備註寫每日食用限量五十毫克，並須標示「孕婦及嬰幼兒不宜食用」。Slimaluma 商品名是 0 筆。供應商與文獻的每日 1 g 高於這個上限。查詢日 2026-12-26。",
+    "lookupDate": "2026-12-26",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Slimaluma",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "印度仙人掌",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "印度仙人掌地上植株萃取物；桑黃菌絲體",
+        "restrictionNote": "id 16836：每日食用限量五十毫克。須標示「孕婦及嬰幼兒不宜食用」。桑黃是同一公告的另一筆，不是這張卡。",
+        "unconfirmedSafety": false,
+        "note": "有列名，仍須看限量與警語。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Caralluma fimbriata",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "印度仙人掌地上植株萃取物；桑黃菌絲體",
+        "restrictionNote": "與「印度仙人掌」同一組結果。",
+        "unconfirmedSafety": false,
+        "note": "學名對到 id 16836。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "印度仙人掌",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。Slimaluma 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "印度仙人掌",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "這次更新歷程關鍵字沒有另列印度仙人掌異動。資料時間戳 2026-12-26 06:08。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-26 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF，沒有取得官方 HTML。印度仙人掌依查詢助手 details id 16836，並以食藥署開放資料 InfoId 4 與衛福部使用限制頁交叉看到每日五十毫克與警語。Slimaluma 在開放資料 0 筆。資料時間 2026-12-26 06:08。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Saanroo 產品頁：寫 Slimaluma 是印度仙人掌地上部萃取，並列體重管理與代謝。頁上寫每日 1 g。這些是供應商頁的句子。",
+      "Scientific Reports 2021，PMC7991653：83 人完成、每日兩粒 500 mg Slimaluma、十六週。萃取組熱量攝取與腰圍下降，安慰劑組體重上升。論文寫原料由 Gencor Pacific 提供。",
+      "IHR 目錄：寫 Saanroo 供應、每日約 1 g。這是產業目錄句子，不是法規上限。"
+    ],
+    "suggestedDosage": "Saanroo 頁與 IHR 目錄寫每日 1 g。2021 年試驗用每日 1000 mg，分兩次 500 mg。",
+    "dosageNote": "1 g 是供應商與文獻劑量。平台 id 16836 的每日上限是五十毫克，並須標示孕婦及嬰幼兒不宜食用。文獻劑量高於這個上限。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US7976880B2 Pregnane glycoside compositions and Caralluma extract products and uses thereof",
+        "url": "https://patents.google.com/patent/US7976880B2/en",
+        "note": "2011-07-12 核准。Google Patents 寫 Expired - Lifetime，調整屆期 2024-07-15。請求項寫孕烷糖苷或印度仙人掌萃取可用於食品添加。讀取日 2026-12-26。"
+      }
+    ],
+    "note": "Saanroo 頁仍寫專利原料。這次打開的 US7976880B2 狀態寫已屆期。沒有核台灣對應案。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "The effect of an orally-dosed Caralluma Fimbriata extract on appetite control and body composition in overweight adults",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7991653/",
+        "note": "Sci Rep 2021。Slimaluma 每日 1000 mg、十六週。讀取日 2026-12-26。"
+      }
+    ],
+    "note": "Saanroo 寫四篇人體試驗。這張卡只標這篇已讀全文的 2021 年試驗。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://cdn.prod.website-files.com/6adc724705cdb2f7f66a4532/6adc724705cdb2f7f66a4779_Pillar%20Image-57.jpg",
+      "localPath": "assets/slimaluma-saanroo.jpg",
+      "caption": "Saanroo Slimaluma 產品頁圖。讀取日 2026-12-26 可下載，為 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slimaluma by Saanroo",
+      "url": "https://ihrmagazine.com/ingredient-directory/saanroo-health-sciences/slimaluma/",
+      "publisher": "IHR Magazine",
+      "channel": "industry_report",
+      "accessed": "2026-12-26",
+      "whatItContributes": "產業目錄寫地上部萃取、孕烷糖苷 25–29%，以及每日約 1 g。"
+    },
+    {
+      "title": "Slimaluma",
+      "url": "https://www.saanroo.com/ingredients/slimaluma",
+      "publisher": "Saanroo",
+      "channel": "supplier_site",
+      "accessed": "2026-12-26",
+      "whatItContributes": "水醇萃取、印度種植、每日 1 g，以及四篇文獻標題。"
+    },
+    {
+      "title": "Caralluma fimbriata extract 2021 trial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7991653/",
+      "publisher": "Scientific Reports",
+      "channel": "paper",
+      "accessed": "2026-12-26",
+      "whatItContributes": "Slimaluma 每日 1000 mg。熱量攝取與腰圍。"
+    },
+    {
+      "title": "US7976880B2",
+      "url": "https://patents.google.com/patent/US7976880B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-26",
+      "whatItContributes": "印度仙人掌萃取與孕烷糖苷專利，狀態寫已屆期。"
+    },
+    {
+      "title": "食品原料印度仙人掌使用限制",
+      "url": "https://www.mohw.gov.tw/dl-56733-0e328171-80e2-4095-b69d-8ef6721edb02.html",
+      "publisher": "衛生福利部",
+      "channel": "other",
+      "accessed": "2026-12-26",
+      "whatItContributes": "每日五十毫克，以及孕婦及嬰幼兒不宜食用。"
+    },
+    {
+      "title": "禾鑫生技原料列表",
+      "url": "https://www.harmony-bio.com.tw/index.php/load_page/get_product_list/3",
+      "publisher": "禾鑫生技",
+      "channel": "other",
+      "accessed": "2026-12-26",
+      "whatItContributes": "列出印度仙人掌粉與每日限量 50 毫克。沒有寫 Slimaluma。"
+    },
+    {
+      "title": "漢和機能原料頁",
+      "url": "https://www.kanwa.com.tw/pages/functional-food-materials",
+      "publisher": "漢和健康事業",
+      "channel": "other",
+      "accessed": "2026-12-26",
+      "whatItContributes": "列出印度仙人掌萃取物。沒有寫 Slimaluma。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-26",
+    "notes": "從 IHR 的 Saanroo Slimaluma 目錄進到產品頁、2021 年試驗、US7976880B2 與台灣限量公告，再對禾鑫與漢和的一般原料頁。ODILIA 是 Opuntia 葉狀莖，沒有併進這張卡。"
+  }
+}

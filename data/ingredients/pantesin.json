@@ -1,0 +1,167 @@
+{
+  "id": "pantesin",
+  "example": false,
+  "names": {
+    "commonZh": "泛硫乙胺",
+    "commonEn": "pantethine",
+    "trade": "Pantesin（Kyowa Pharma Chemical 的商品名。頁上寫 Pantesin®。規格有 LQ80 與 HF55）",
+    "scientific": "不適用植物學名。化合物是泛硫乙胺，泛酸（維生素 B5）衍生物。不是添加物本多酸鈣或本多酸鈉。"
+  },
+  "supply": {
+    "supplierName": "Kyowa Pharma Chemical（北美由 Kyowa Hakko U.S.A. 經銷）",
+    "supplierCountry": "日本",
+    "relationship": "unknown",
+    "taiwanPartyName": "元宙化學製藥股份有限公司（藥品 Patamin，成分 Pantethine 100 mg，不是 Pantesin 原料代理）。台灣協和麒麟股份有限公司官網只有藥品事業聯絡資料，沒有寫 Pantesin",
+    "relationshipNote": "2026-12-26 以 Pantesin、Pantesin®、泛硫乙胺、pantethine、Kyowa Pharma、協和，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Kyowa 品牌頁、pantesin.com、SupplySide 贊助頁、台灣協和麒麟官網、元宙 Patamin 頁、統園機能性素材頁、綠茵代理頁、生資原料列表、漢馨原料總覽、登盛關於頁。元宙頁寫 Pantethine 100 mg 與衛署藥製字第057403號，適應症寫 Hypopantothenosis，這是藥品，不是食品原料代理。台灣協和麒麟頁沒有 Pantesin。統園有 my HMB，沒有 Pantesin。綠茵有 Sabinsa 的 BioPerine 與薑黃，沒有 Pantesin。生資列表沒有 Pantesin。漢馨總覽沒有 Pantesin。登盛沒有寫 Pantesin。成品跨境販售不等於原料代理。發布前又以「Pantesin 台灣代理」「泛硫乙胺 經銷」「pantethine Taiwan distributor」複查，仍沒有原料代理頁。查核日 2026-12-26。"
+  },
+  "tfda": {
+    "usable": "not_found",
+    "evidenceNotes": "Pantesin、泛硫乙胺、pantethine 在原料與添加物都是 0 筆，也沒有未確認標記。添加物本多酸鈣與本多酸鈉是另外兩筆。查無不是准用。台灣另有泛硫乙胺藥品許可，那不是這次食品原料查詢的結論。查詢日 2026-12-26。",
+    "lookupDate": "2026-12-26",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Pantesin",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。泛硫乙胺、pantethine 同樣 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "本多酸",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "本多酸鈉；本多酸鈣",
+        "restrictionNote": "營養添加劑。本多酸鈣：本品可於各類食品中視實際需要適量使用。限於補充食品中不足之營養素時使用。",
+        "unconfirmedSafety": false,
+        "note": "這兩筆是泛酸鹽，不是泛硫乙胺。Pantesin 在添加物 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "pantethine",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Pantesin",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 Pantesin 或泛硫乙胺。資料時間戳 fetched 2026-12-26 06:08，detailsScraped 2026-12-25 06:07。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-26 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF，沒有取得官方 HTML。查無依查詢助手，並以食藥署開放資料 InfoId 4 與 61 交叉：泛硫乙胺與 Pantesin 都是 0 筆；添加物本多酸鈣仍在。資料時間 2026-12-26 06:08。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Kyowa 品牌頁：寫 Pantesin 是泛硫乙胺，並寫有助維持膽固醇平衡。這些是供應商頁的句子。",
+      "Nutrition & Metabolism 2011，PMID 21925346：120 人、泛硫乙胺每日 600 mg 八週再改 900 mg 八週。與安慰劑比，總膽固醇降 3%、LDL-C 降 4%。摘要寫絕對幅度小。",
+      "Vascular Health and Risk Management 2014，PMC3942300：32 人、同樣 600 再 900 mg。泛硫乙胺組 LDL-C 自基線降 11%，安慰劑組第 16 週升 3%。"
+    ],
+    "suggestedDosage": "2011 年與 2014 年試驗用每日 600 mg 八週，其後每日 900 mg 八週。Kyowa 品牌頁這次沒有寫每日毫克。",
+    "dosageNote": "文獻劑量不是台灣法規上限。平台沒有泛硫乙胺這一筆。添加物本多酸鈣的營養補充條件不能套到這支。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-26 以 Pantesin、pantethine、Kyowa Pharma 查 Google Patents。打開 WO2011030727A1，那是外用泛硫乙胺磷酸酯，不是這張食品原料卡。沒有對到現行有效的食品原料專利號，所以不寫成無專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Pantethine favorably alters LDL cholesterol metabolism in low- to moderate-cardiovascular risk North American subjects",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21925346/",
+        "note": "Nutr Metab 2011。PMID 21925346。每日 600 mg 再 900 mg。讀取日 2026-12-26。"
+      },
+      {
+        "title": "Pantethine favorably alters total, LDL and non-HDL cholesterol in subjects eligible for statin therapy",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3942300/",
+        "note": "Vasc Health Risk Manag 2014。PMC3942300。讀取日 2026-12-26。"
+      }
+    ],
+    "note": "原廠寫 35 年以上研究。這張卡只標這兩篇已讀摘要或全文的人體試驗。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://kyowa-usa.com/storage/app/media/.resized/88f/patnesin-header-mobile-88f41caceedd290f0c53c78c31a76c1c.webp",
+      "localPath": "assets/pantesin-kyowa.jpg",
+      "caption": "Kyowa Hakko 的 Pantesin 品牌頁圖。讀取日 2026-12-26 可下載，本地轉成 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Official Category Sponsors",
+      "url": "https://www.supplysideglobal.com/official-category-sponsors/",
+      "publisher": "SupplySide Global",
+      "channel": "exhibition",
+      "accessed": "2026-12-26",
+      "whatItContributes": "2026 女性健康類別贊助寫 Kyowa 攤位，並列 Pantesin Pantethine。"
+    },
+    {
+      "title": "Pantesin: Support for heart healthy cholesterol levels",
+      "url": "https://kyowa-usa.com/ingredients/branded-ingredients/pantesin-pantethine",
+      "publisher": "Kyowa Hakko U.S.A.",
+      "channel": "supplier_site",
+      "accessed": "2026-12-26",
+      "whatItContributes": "泛硫乙胺、LQ80 與 HF55，以及北美經銷。"
+    },
+    {
+      "title": "About Pantesin Pantethine",
+      "url": "https://pantesin.com/about",
+      "publisher": "Kyowa Hakko U.S.A.",
+      "channel": "supplier_site",
+      "accessed": "2026-12-26",
+      "whatItContributes": "全球由 Kyowa Pharma Chemical 供應，北美由 Kyowa Hakko U.S.A. 經銷。"
+    },
+    {
+      "title": "Pantethine 2011 North American trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21925346/",
+      "publisher": "Nutrition & Metabolism",
+      "channel": "paper",
+      "accessed": "2026-12-26",
+      "whatItContributes": "600 mg 再 900 mg。總膽固醇與 LDL-C 的小幅下降。"
+    },
+    {
+      "title": "Pantethine 2014 statin-eligible trial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3942300/",
+      "publisher": "Vascular Health and Risk Management",
+      "channel": "paper",
+      "accessed": "2026-12-26",
+      "whatItContributes": "32 人。LDL-C 自基線降 11%。"
+    },
+    {
+      "title": "Patamin F.C. Tablets",
+      "url": "https://yuanchou.com.tw/Products/Patamin%20F.C.%20Tablets/8?lang=en-US",
+      "publisher": "元宙化學製藥",
+      "channel": "other",
+      "accessed": "2026-12-26",
+      "whatItContributes": "藥品頁寫 Pantethine 100 mg 與藥品許可。不是 Pantesin 原料代理。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-26",
+    "notes": "從 SupplySide Global 2026 女性健康贊助頁看到 Pantesin，再對 Kyowa 品牌頁、兩篇人體試驗與元宙藥品頁。本多酸鈣不是這張卡。已收錄的 Cognizin、Setria 是同集團其他商品名。"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "id": "eyemuse",
+  "example": false,
+  "names": {
+    "commonZh": "熱處理副乾酪乳桿菌 KW3110",
+    "commonEn": "heat-killed Lacticaseibacillus paracasei KW3110",
+    "trade": "EYEMUSE（Kyowa Hakko 的商品名。頁上寫 EYEMUSE®。不是已收錄的 Plenibiotic 327 或 Sakulora Shidare）",
+    "scientific": "Lacticaseibacillus paracasei KW3110。舊名 Lactobacillus paracasei KW3110。Kirin 頁寫 2020 年改名。不是植物乳植桿菌 299v。"
+  },
+  "supply": {
+    "supplierName": "Kyowa Hakko（菌株由 Kirin 發現。TraceGains 寫小岩井乳業製造）",
+    "supplierCountry": "日本",
+    "relationship": "unknown",
+    "taiwanPartyName": "本次查無台灣關聯廠商",
+    "relationshipNote": "2026-12-26 以 EYEMUSE、EYEMUSE®、KW3110、副乾酪乳桿菌 KW3110、Lacticaseibacillus paracasei KW3110、Kyowa Hakko、Kirin，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Kyowa 品牌頁、EYEMUSE 科學頁、PR Newswire 2026-03-05、Kirin KW3110 頁、台灣協和麒麟官網、統園機能性素材頁、綠茵代理頁、生資原料列表、漢馨原料總覽、登盛關於頁。台灣協和麒麟頁沒有 EYEMUSE。統園有 K-1 與 K-2 熱去活乳酸菌，沒有 KW3110。綠茵、生資、漢馨、登盛打開的頁面沒有 EYEMUSE。同菌種不等於這個菌株的代理。發布前又以「EYEMUSE 台灣代理」「KW3110 經銷」「Lacticaseibacillus paracasei Taiwan distributor」複查，仍沒有原料代理頁。查詢範圍是上述商品名、中英文菌株名與台灣代理經銷詞，並已打開公司頁。查核日 2026-12-26。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "EYEMUSE 與 KW3110 在原料是 0 筆。乳酸菌有列：id 17517 是 Lactobacillus paracasei，id 17721 含 Lacticaseibacillus paracasei subsp. paracasei，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。這張卡對到副乾酪乳桿菌菌體，不是菌株編號列名。查詢日 2026-12-26。",
+    "lookupDate": "2026-12-26",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "EYEMUSE",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。KW3110 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "paracasei",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "id 17517 學名 Lactobacillus paracasei。id 17721 學名 Lactobacillus paracasei subsp. paracasei, Lacticaseibacillus paracasei subsp. paracasei。部位菌體。備註可供為食品原料或食品加工使用。",
+        "unconfirmedSafety": false,
+        "note": "沒有寫 KW3110 或熱處理。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "EYEMUSE",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。KW3110、paracasei 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "EYEMUSE",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 EYEMUSE。資料時間戳 2026-12-26 06:08。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-26 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF，沒有取得官方 HTML。副乾酪乳桿菌依查詢助手 details id 17517 與 17721，並以食藥署開放資料 InfoId 4 交叉看到同一筆可供食品使用。EYEMUSE 在開放資料 0 筆。資料時間 2026-12-26 06:08。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Kyowa 品牌頁：寫 EYEMUSE 是熱處理副乾酪乳桿菌，並寫可支持眼睛機能、減少螢幕相關眼睛疲勞。這些是供應商頁的句子。",
+      "Nutrients 2018，10(8):1058：62 人、每日 50 mg 熱殺死 KW3110、八週。高疲勞亞組第四週閃爍融合頻率優於安慰劑。作者寫還需要更多試驗。",
+      "PR Newswire 2026-03-05：寫 Zen Nutrients 的護眼軟糖使用 EYEMUSE。這是成品消息，不是劑量來源。"
+    ],
+    "suggestedDosage": "2018 年與 2020 年試驗用每日 50 mg 熱殺死 KW3110、八週。Kirin 頁寫 50 mg 約相當於 1400 億個菌。",
+    "dosageNote": "50 mg 是文獻劑量，不是平台上限。乳酸菌列名沒有每日毫克限制。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "JP2005139160A Antiallergic composition",
+        "url": "https://patents.google.com/patent/JP2005139160A/en",
+        "note": "2005-06-02 公開。Google Patents 寫 Pending。申請人寫 Kirin Brewery。說明書用 L. paracasei KW3110。讀取日 2026-12-26。"
+      }
+    ],
+    "note": "新聞稿寫有專利。這次打開 JP2005139160A，狀態寫 Pending。沒有核台灣對應案。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effect of Heat-Killed Lactobacillus paracasei KW3110 Ingestion on Ocular Disorders Caused by Visual Display Terminal (VDT) Loads",
+        "url": "https://www.mdpi.com/2072-6643/10/8/1058",
+        "note": "Nutrients 2018。每日 50 mg、八週。讀取日 2026-12-26。"
+      }
+    ],
+    "note": "科學頁另列 2020 年 IJMS 與 2018 年 Nutrients 10(12):1991。這張卡的證據等級只標這篇已讀全文的 2018 年試驗。"
+  },
+  "evidenceLevels": [
+    "in_vitro",
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://mma.prnewswire.com/media/2927406/Kyowa_Hakko_USA_Eyemuse_Logo.jpg?p=facebook",
+      "localPath": "assets/eyemuse-logo.jpg",
+      "caption": "PR Newswire 2026-03-05 稿的 EYEMUSE 圖。讀取日 2026-12-26 可下載，為 JPEG。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kyowa Hakko's EYEMUSE Postbiotic Featured in The World's First Postbiotic Eye Gummy",
+      "url": "https://www.prnewswire.com/news-releases/kyowa-hakkos-eyemuse-postbiotic-featured-in-the-worlds-first-postbiotic-eye-gummy-302705786.html",
+      "publisher": "PR Newswire",
+      "channel": "news",
+      "accessed": "2026-12-26",
+      "whatItContributes": "2026-03-05。EYEMUSE 用於護眼軟糖，並寫菌株 KW3110。"
+    },
+    {
+      "title": "EYEMUSE - Clinically Studied Paraprobiotic for Eye Health",
+      "url": "https://kyowa-usa.com/ingredients/branded-ingredients/eyemuse-lacticaseibacillus-paracasei",
+      "publisher": "Kyowa Hakko U.S.A.",
+      "channel": "supplier_site",
+      "accessed": "2026-12-26",
+      "whatItContributes": "熱處理副乾酪乳桿菌、眼睛疲勞與藍光說法。"
+    },
+    {
+      "title": "EYEMUSE Science",
+      "url": "https://eyemusehealth.com/science",
+      "publisher": "Kyowa Hakko U.S.A.",
+      "channel": "supplier_site",
+      "accessed": "2026-12-26",
+      "whatItContributes": "三篇研究編號，以及 88 人與 62 人試驗摘要。"
+    },
+    {
+      "title": "Heat-killed KW3110 VDT eye fatigue trial",
+      "url": "https://www.mdpi.com/2072-6643/10/8/1058",
+      "publisher": "Nutrients",
+      "channel": "paper",
+      "accessed": "2026-12-26",
+      "whatItContributes": "每日 50 mg、八週。高疲勞亞組的閃爍融合頻率。"
+    },
+    {
+      "title": "Kirin KW3110 research report",
+      "url": "https://health.kirin.co.jp/kw/index.html",
+      "publisher": "Kirin Holdings",
+      "channel": "supplier_site",
+      "accessed": "2026-12-26",
+      "whatItContributes": "學名改名、50 mg 安全性試驗出處。"
+    },
+    {
+      "title": "JP2005139160A",
+      "url": "https://patents.google.com/patent/JP2005139160A/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-26",
+      "whatItContributes": "Kirin 的 KW3110 抗過敏組成物公開案，狀態寫 Pending。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-26",
+    "notes": "從 PR Newswire 2026-03-05 的 EYEMUSE 軟糖新聞進到品牌頁、2018 年眼睛疲勞試驗、Kirin 頁與 JP2005139160A。Plenibiotic 的 327 與 Sakulora 的 Shidare 是其他菌株，沒有併進這張卡。"
+  }
+}

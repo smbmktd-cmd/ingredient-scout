@@ -1,0 +1,173 @@
+{
+  "id": "bioriginal-borage",
+  "example": false,
+  "names": {
+    "commonZh": "琉璃苣種子油（高 GLA）",
+    "commonEn": "borage seed oil (high GLA)",
+    "trade": "無另一個獨立商標。Bioriginal 產品頁的品名是 High GLA Borage Oil，並寫自然含 25% GLA。舊規格 BioAsteri 不是這次產品頁的主名稱",
+    "scientific": "Borago officinalis L.。Bioriginal 頁寫種子油。平台琉璃苣這一筆的部位是花、葉、種子。不是黑醋栗油，也不是月見草油。"
+  },
+  "supply": {
+    "supplierName": "Bioriginal Food & Science Corp.（產品頁寫薩斯卡通。亞洲窗口寫橫濱 Bioriginal Asia）",
+    "supplierCountry": "加拿大",
+    "relationship": "unknown",
+    "taiwanPartyName": "宸品股份有限公司（原料頁有琉璃苣油，學名 Borago officinalis，沒有寫 Bioriginal）。登盛企業股份有限公司（天然油脂列表有琉璃苣油，沒有寫 Bioriginal）。元弘草本科研（天然油類頁有荷蘭與中國琉璃苣油，沒有寫 Bioriginal）",
+    "relationshipNote": "2026-12-27 以 Bioriginal、High GLA Borage Oil、BioAsteri、琉璃苣油、borage oil、Borago officinalis，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Bioriginal 產品頁、上市稿、聯絡頁、Nutritional Outlook 報導、宸品琉璃苣油頁、登盛天然油脂頁、元弘天然油類頁、豐煜植物油頁、漢馨機能油脂頁、統園機能性素材頁。宸品、登盛、元弘、豐煜都有一般琉璃苣油，沒有寫 Bioriginal 或 High GLA 25%。同化合物不等於這個供應商的代理。Bioriginal 聯絡頁的亞洲地址在日本橫濱，不是台灣公司。發布前又以「Bioriginal 台灣代理」「琉璃苣油 經銷」「borage oil Taiwan distributor」複查，仍是一般原料頁。查核日 2026-12-27。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "琉璃苣（id 16873）有列，學名 Borago officinalis L.，部位花、葉、種子，沒有未確認標記。High GLA Borage Oil 商品描述是 0 筆。列名沒有寫每日毫克上限。查詢日 2026-12-27。",
+    "lookupDate": "2026-12-27",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "琉璃苣",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "琉璃苣",
+        "restrictionNote": "id 16873。外文名 Borage。學名 Borago officinalis L.。部位花、葉、種子。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "borage、Borago 命中同一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Bioriginal",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "供應商名 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "琉璃苣",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "琉璃苣",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有琉璃苣。資料時間戳 2026-12-27 06:00。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-27 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。琉璃苣依查詢助手 details id 16873，並以食藥署開放資料 InfoId 4 交叉看到同一筆可供食品使用。資料時間 2026-12-27 06:00。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Bioriginal 產品頁：寫高 GLA 琉璃苣油自然含 25% GLA，並列人體與寵物配方。這些是供應商頁的句子。",
+      "Annals of Internal Medicine 1993，PMID 8214997：37 名類風濕關節炎患者、琉璃苣油提供每日 1.4 g GLA、二十四週。壓痛與腫脹關節數下降。作者寫這不是美國核准的疾病治療。",
+      "Evidence-Based Complementary and Alternative Medicine 2014，PMID 24803948：膠囊由 Bioriginal 提供。琉璃苣油組每日 1.8 g GLA。三組疾病活動都下降，組間沒有差異。"
+    ],
+    "suggestedDosage": "1993 年試驗用每日 1.4 g GLA。2014 年試驗用每日 1.8 g GLA。Bioriginal 產品頁這次沒有寫每日毫克。",
+    "dosageNote": "1.4 g 與 1.8 g 是文獻的 GLA 量，不是平台上限。琉璃苣列名沒有每日毫克限制。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Canadian PBR application 25-11982 proposed denomination Fortuna",
+        "url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/bor/bor138e.pdf",
+        "note": "2025-03-20 申請。申請人寫 Bioriginal Food & Science Corp.。說明寫依 GLA 含量等性狀選育。這是植物育種者權申請，不是已核准專利。讀取日 2026-12-27。"
+      }
+    ],
+    "note": "產品頁寫專利申請中的專屬品種。這次打開加拿大植物育種者權申請 Fortuna。沒有對到已核准的發明專利號。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Treatment of rheumatoid arthritis with gammalinolenic acid",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8214997/",
+        "note": "Ann Intern Med 1993。每日 1.4 g GLA，來自琉璃苣油。讀取日 2026-12-27。"
+      },
+      {
+        "title": "Treatment of Rheumatoid Arthritis with Marine and Botanical Oils",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24803948/",
+        "note": "2014 年。膠囊由 Bioriginal 提供。讀取日 2026-12-27。"
+      }
+    ],
+    "note": "這張卡標這兩篇已讀摘要的人體試驗。不是把類風濕結果寫成一般保健結論。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.bioriginal.com/isl/uploads/2025/05/high_GLA_borage_oil-flowers_seeds.jpg",
+      "localPath": "assets/borage-bioriginal.jpg",
+      "caption": "Bioriginal High GLA Borage Oil 產品頁圖。讀取日 2026-12-27 可下載，為 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bioriginal Launches Industry-First Non-GMO High GLA Borage Oil",
+      "url": "https://www.bioriginal.com/bioriginal-launches-industry-first-non-gmo-high-gla-borage-oil/",
+      "publisher": "Bioriginal",
+      "channel": "news",
+      "accessed": "2026-12-27",
+      "whatItContributes": "2025-05-07 上市稿。25% GLA、冷壓、品種專利申請中。"
+    },
+    {
+      "title": "Industry's first non-GMO high GLA borage oil announced by Bioriginal",
+      "url": "https://www.nutritionaloutlook.com/view/industry-s-first-non-gmo-high-gla-borage-oil-announced-by-bioriginal",
+      "publisher": "Nutritional Outlook",
+      "channel": "news",
+      "accessed": "2026-12-27",
+      "whatItContributes": "2025-05-14 產業新聞，轉述上市稿。"
+    },
+    {
+      "title": "High GLA Borage Oil",
+      "url": "https://www.bioriginal.com/products/high-gla-borage-oil/",
+      "publisher": "Bioriginal",
+      "channel": "supplier_site",
+      "accessed": "2026-12-27",
+      "whatItContributes": "25% GLA、冷壓、加拿大西部種植。"
+    },
+    {
+      "title": "Borage GLA rheumatoid arthritis trial 1993",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8214997/",
+      "publisher": "Annals of Internal Medicine",
+      "channel": "paper",
+      "accessed": "2026-12-27",
+      "whatItContributes": "每日 1.4 g GLA、二十四週。"
+    },
+    {
+      "title": "Fortuna PBR application",
+      "url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/bor/bor138e.pdf",
+      "publisher": "Canadian Food Inspection Agency",
+      "channel": "patent",
+      "accessed": "2026-12-27",
+      "whatItContributes": "Bioriginal 的琉璃苣品種權申請。"
+    },
+    {
+      "title": "宸品琉璃苣油",
+      "url": "https://www.champion-bio.com/tw/product-detail/borage_oil/",
+      "publisher": "宸品股份有限公司",
+      "channel": "other",
+      "accessed": "2026-12-27",
+      "whatItContributes": "列出琉璃苣油與學名。沒有寫 Bioriginal。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-27",
+    "notes": "從 Bioriginal 2025-05-07 上市稿與 Nutritional Outlook 報導進到產品頁、兩篇 GLA 試驗、Fortuna 品種權申請與台灣一般琉璃苣油頁。月見草油是另一張卡。"
+  }
+}

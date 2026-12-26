@@ -1,0 +1,168 @@
+{
+  "id": "vitablue",
+  "example": false,
+  "names": {
+    "commonZh": "北美藍莓果實萃取物",
+    "commonEn": "North American blueberry fruit extract",
+    "trade": "VitaBlue（FutureCeuticals 的商品名。產品列表寫 VitaBlue Blueberry Extract。不是已收錄的山桑子 Mirtoselect 或蔓越莓 Cran d'Or）",
+    "scientific": "FutureCeuticals 產品列表寫 North American blueberry，沒有在該列印學名。NXT 目錄寫 Vaccinium corymbosum 果實。平台藍莓果實這一筆同時列 Vaccinium angustifolium 與 Vaccinium corymbosum。不是藍莓葉，葉是未確認分類。"
+  },
+  "supply": {
+    "supplierName": "VDF FutureCeuticals（產品列表寫 Momence, IL）",
+    "supplierCountry": "美國",
+    "relationship": "unknown",
+    "taiwanPartyName": "利統股份有限公司（首頁自述獨家代理美國 FutureCeuticals，FutureCeuticals 品牌頁列出 VitaCran、Coffeeberry、Spectra，沒有寫 VitaBlue）。和司特與登盛有一般藍莓萃取物，沒有寫 VitaBlue",
+    "relationshipNote": "2026-12-27 以 VitaBlue、VitaBlue®、藍莓萃取、blueberry extract、Vaccinium corymbosum、Vaccinium angustifolium、FutureCeuticals，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 FutureCeuticals 產品列表、專利聲明頁、SupplySide 展商頁、NXT 目錄、利統首頁、利統 FutureCeuticals 品牌頁、利統食品科技頁、和司特藍莓萃取頁、登盛原料總覽、統園機能性素材頁。利統首頁寫獨家代理美國 FutureCeuticals，這是該公司自述。品牌頁與食品科技頁列出的 FutureCeuticals 品項沒有 VitaBlue。同公司其他商品不是這支的代理。和司特頁寫藍莓萃取物與平台果實列名，沒有寫 VitaBlue。登盛總覽有藍莓萃取物，也沒有寫 VitaBlue。發布前又以「VitaBlue 台灣代理」「藍莓萃取 經銷」「FutureCeuticals Taiwan distributor」複查，仍沒有把 VitaBlue 寫成代理的頁。查核日 2026-12-27。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "藍莓果實（id 17207）有列，學名 Vaccinium angustifolium、Vaccinium corymbosum，部位果實，沒有未確認標記。藍莓葉（id 16369）是未確認分類，不是這張果實萃取卡。VitaBlue 商品名是 0 筆。查詢日 2026-12-27。",
+    "lookupDate": "2026-12-27",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "VitaBlue",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "藍莓",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "藍莓",
+        "restrictionNote": "id 17207：可供食品使用，部位果實。id 16369：未確認安全性，部位葉。",
+        "unconfirmedSafety": false,
+        "note": "果實那一筆沒有未確認標記。葉那一筆未收進本日名單。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "藍莓",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。VitaBlue 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "藍莓",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "這次更新歷程關鍵字沒有另列藍莓異動。資料時間戳 2026-12-27 06:00。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-27 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。藍莓果實依查詢助手 details id 17207，並以食藥署開放資料 InfoId 4 交叉看到果實可供、葉未確認。VitaBlue 在開放資料 0 筆。資料時間 2026-12-27 06:00。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "FutureCeuticals 產品列表：寫 VitaBlue 是北美藍莓萃取粉，標準化花青素 15%。這一列沒有寫每日毫克。這些是供應商列表的句子。",
+      "NXT 目錄：寫全果野生藍莓粉、Vaccinium corymbosum、花青素至少 25%，並列 250 至 500 mg。與原廠列表的 15% 不一致，兩處都留下。",
+      "American Journal of Clinical Nutrition 2023，PMID 36972800：61 名 65 至 80 歲成人、每日 26 g 冷凍乾燥野生藍莓粉（302 mg 花青素）、十二週。立即回憶與轉換作業優於安慰劑。這篇用的是藍莓粉，沒有寫 VitaBlue。"
+    ],
+    "suggestedDosage": "NXT 目錄寫 250 至 500 mg。2023 年試驗用每日 26 g 冷凍乾燥野生藍莓粉。FutureCeuticals 產品列表這次沒有寫每日毫克。",
+    "dosageNote": "250 至 500 mg 是經銷目錄句子。26 g 是藍莓粉文獻劑量，不是 VitaBlue 規格。平台藍莓果實沒有每日毫克上限。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-27 打開 FutureCeuticals 專利聲明頁，列出 elevATP、FruiteX-B、CognatiQ 等，沒有 VitaBlue。商標紀錄不是這次的專利結論。沒有對到現行有效的 VitaBlue 專利號，所以不寫成無專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Wild blueberry (poly)phenols can improve vascular function and cognitive performance in healthy older individuals",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36972800/",
+        "note": "Am J Clin Nutr 2023。PMID 36972800。每日 26 g 野生藍莓粉。讀取日 2026-12-27。"
+      },
+      {
+        "title": "Wild Blueberry Extract",
+        "url": "https://www.nutraceuticalsworld.com/breaking-news/wild-blueberry-extract/",
+        "note": "2003-09-01。寫 VitaBlue 的體外 COX-2 抑制。不是人體試驗。讀取日 2026-12-27。"
+      }
+    ],
+    "note": "這次沒有打開點名 VitaBlue 的人體試驗。臨床等級來自野生藍莓粉試驗，不是這支商品名的試驗。"
+  },
+  "evidenceLevels": [
+    "in_vitro",
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://nxtingredients.com/wp-content/uploads/2025/05/Vitablue-by-FutureCeuticals-Thumbnail-min.png",
+      "localPath": "assets/vitablue-nxt.jpg",
+      "caption": "NXT Ingredients 的 VitaBlue 目錄圖。讀取日 2026-12-27 可下載，本地轉成 JPEG。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FutureCeuticals SupplySide Global 2026 booth",
+      "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=155443&FromPage=Exhibitors.aspx&IndexInList=607&ListByBooth=true&Nav=False&ParentBoothID=",
+      "publisher": "SupplySide Global",
+      "channel": "exhibition",
+      "accessed": "2026-12-27",
+      "whatItContributes": "攤位 4354，類別含 Fruit: Blueberries。品牌欄沒有寫 VitaBlue。"
+    },
+    {
+      "title": "FutureCeuticals products",
+      "url": "https://www.futureceuticals.com/products?dc6e3d3b_page=2",
+      "publisher": "FutureCeuticals",
+      "channel": "supplier_site",
+      "accessed": "2026-12-27",
+      "whatItContributes": "列出 VitaBlue Blueberry Extract，北美藍莓、花青素 15%。"
+    },
+    {
+      "title": "VitaBlue by FutureCeuticals",
+      "url": "https://nxtingredients.com/specialty-ingredient/vitablue-by-futureceuticals/",
+      "publisher": "NXT Ingredients",
+      "channel": "industry_report",
+      "accessed": "2026-12-27",
+      "whatItContributes": "寫全果粉、corymbosum、花青素至少 25%，以及 250 至 500 mg。"
+    },
+    {
+      "title": "Wild blueberry cognition trial 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36972800/",
+      "publisher": "American Journal of Clinical Nutrition",
+      "channel": "paper",
+      "accessed": "2026-12-27",
+      "whatItContributes": "26 g 野生藍莓粉。立即回憶與血管功能。"
+    },
+    {
+      "title": "VDF FutureCeuticals Patent Notice",
+      "url": "https://www.futureceuticals.com/patents",
+      "publisher": "FutureCeuticals",
+      "channel": "patent",
+      "accessed": "2026-12-27",
+      "whatItContributes": "專利清單沒有 VitaBlue。"
+    },
+    {
+      "title": "Future Ceuticals 原料品牌頁",
+      "url": "https://www.lytone.com/functional-food/1/FutureCeuticals",
+      "publisher": "利統股份有限公司",
+      "channel": "other",
+      "accessed": "2026-12-27",
+      "whatItContributes": "列出 VitaCran、Coffeeberry、Spectra。沒有寫 VitaBlue。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-27",
+    "notes": "從 SupplySide Global 2026 FutureCeuticals 展商頁的藍莓類別進到產品列表的 VitaBlue，再對 NXT 目錄、2023 年藍莓粉試驗與利統頁。山桑子與蔓越莓是其他學名，沒有併進這張卡。藍莓葉未確認，這支寫的是果實。"
+  }
+}

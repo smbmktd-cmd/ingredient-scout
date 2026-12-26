@@ -1,0 +1,168 @@
+{
+  "id": "glisodin",
+  "example": false,
+  "names": {
+    "commonZh": "甜瓜來源超氧化物歧化酶與小麥醇溶蛋白複合物",
+    "commonEn": "melon-derived superoxide dismutase with wheat gliadin",
+    "trade": "GliSODin（ISOCELL Laboratories 的商品名。頁上寫 GliSODin®。麥司克頁寫可力氧舒®。北美由 PLT Health Solutions 銷售）",
+    "scientific": "Cucumis melo L.。PLT 頁寫甜瓜萃取，再與小麥 Triticum 的 gliadin 結合。不是香瓜茄 Solanum muricatum。"
+  },
+  "supply": {
+    "supplierName": "ISOCELL Laboratories（PLT 產品頁寫北美銷售 GliSODin）",
+    "supplierCountry": "法國",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "麥司克股份有限公司（關於頁自述代理天然原料，合作夥伴頁列出 IsoCell 與 PLT，產品頁列出 GliSODin® 可力氧舒®）。友信醫療集團成品雲飛選擇寫引進 GliSODin，成品採用不等於原料代理",
+    "relationshipNote": "2026-12-27 以 GliSODin、GliSODin®、可力氧舒、超氧化物歧化酶、甜瓜 SOD、Cucumis melo、ISOCELL、PLT，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 PLT 產品頁、ISOCELL 實驗室頁、IHR 目錄、SupplySide PLT 展商頁、麥司克產品頁、關於頁、合作夥伴頁、友信成品報導、統園機能性素材頁、登盛原料總覽。麥司克關於頁寫代理的素材，合作夥伴列 IsoCell 與 PLT，產品頁點名 GliSODin。這是該公司自述，原廠這次打開的頁沒有點名麥司克，不升格成原廠證實的獨家。友信報導是成品。統園、登盛打開的頁面沒有 GliSODin。發布前又以「GliSODin 台灣代理」「可力氧舒 經銷」「melon SOD Taiwan distributor」複查，仍是麥司克產品頁與友信成品。查核日 2026-12-27。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "GliSODin 在原料與添加物都是 0 筆。哈密瓜、網紋甜瓜、洋香瓜（id 17092）有列，學名 Cucumis melo L.，部位果實，沒有未確認標記。這張卡對到甜瓜果實，不是 SOD 酵素單獨列名。小麥醇溶蛋白沒有另列成這支的限制。查詢日 2026-12-27。",
+    "lookupDate": "2026-12-27",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "GliSODin",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "哈密瓜",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "哈密瓜；網紋甜瓜；洋香瓜",
+        "restrictionNote": "id 17092。學名 Cucumis melo L.。部位果實。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "Cucumis、甜瓜命中同一筆。香瓜另會撞到香瓜茄，那不是這張卡。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "GliSODin",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。哈密瓜同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "GliSODin",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 GliSODin。資料時間戳 2026-12-27 06:00。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-27 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。甜瓜依查詢助手 details id 17092，並以食藥署開放資料 InfoId 4 交叉看到同一筆果實列名。GliSODin 在開放資料 0 筆。資料時間 2026-12-27 06:00。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "PLT 產品頁：寫 GliSODin 是甜瓜萃取 SOD 與小麥 gliadin 的組合，並列抗氧化、皮膚與免疫。頁上寫每日 500 mg。這些是供應商頁的句子。",
+      "PMC9598269：國際級划船選手、每日 500 mg、六週。補充組肌酸激酶與 IL-6 較低。論文寫原料由 ISOCELL NUTRA 製造。",
+      "IHR 目錄：寫 PLT 供應、甜瓜 SOD 加小麥醇溶蛋白，並提醒含小麥。這是產業目錄句子。"
+    ],
+    "suggestedDosage": "PLT 頁寫每日 500 mg。2022 年划船試驗用每日 500 mg、六週。",
+    "dosageNote": "500 mg 是供應商與文獻劑量，不是平台上限。甜瓜果實列名沒有每日毫克限制。含小麥，不是無麩質原料。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US6045809A Pharmaceutical compositions containing a superoxide dismutase",
+        "url": "https://patents.google.com/patent/US6045809A/en",
+        "note": "2000-04-04 核准。Google Patents 寫 Expired - Lifetime。權利人寫 Fractales Biotech 與 Isocell。請求項是 SOD 與醇溶蛋白或其聚合物膜。讀取日 2026-12-27。"
+      }
+    ],
+    "note": "原廠寫專利活性成分。這次打開的 US6045809A 狀態寫已屆期。沒有核台灣對應案。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effects of 6-Week Supplementation with GliSODin on Parameters of Muscle Damages, Metabolic, and Work Performance at International Level Rowers",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9598269/",
+        "note": "2022 年。每日 500 mg、六週。讀取日 2026-12-27。"
+      }
+    ],
+    "note": "PLT 頁另寫高壓氧與紫外線試驗。這張卡只標這篇已讀全文的划船試驗。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.plthealth.com/hubfs/PLTHealth-Feb2023-Theme/images/Glisodin-Tile-01.jpg",
+      "localPath": "assets/glisodin-plt.jpg",
+      "caption": "PLT Health Solutions 的 GliSODin 產品頁圖。讀取日 2026-12-27 可下載，為 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PLT Health Solutions SupplySide Global 2026 booth",
+      "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=152930&FromPage=Exhibitors.aspx&IndexInList=962&ListByBooth=true&Nav=False&ParentBoothID=",
+      "publisher": "SupplySide Global",
+      "channel": "exhibition",
+      "accessed": "2026-12-27",
+      "whatItContributes": "攤位 4855 品牌欄列出 GliSODin。"
+    },
+    {
+      "title": "GliSODin by PLT Health Solutions",
+      "url": "https://ihrmagazine.com/ingredient-directory/plt-health-solutions/glisodin/",
+      "publisher": "IHR Magazine",
+      "channel": "industry_report",
+      "accessed": "2026-12-27",
+      "whatItContributes": "產業目錄寫甜瓜 SOD 與小麥 gliadin，並提醒含小麥。"
+    },
+    {
+      "title": "PLT Health GliSODin",
+      "url": "https://www.plthealth.com/product-catalog/glisodin",
+      "publisher": "PLT Health Solutions",
+      "channel": "supplier_site",
+      "accessed": "2026-12-27",
+      "whatItContributes": "每日 500 mg、Cucumis melo 與 Triticum gliadin。"
+    },
+    {
+      "title": "GliSODin rower trial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9598269/",
+      "publisher": "Journal / PMC",
+      "channel": "paper",
+      "accessed": "2026-12-27",
+      "whatItContributes": "每日 500 mg、六週。肌酸激酶與 IL-6。"
+    },
+    {
+      "title": "US6045809A",
+      "url": "https://patents.google.com/patent/US6045809A/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-27",
+      "whatItContributes": "SOD 與醇溶蛋白組成物，狀態寫已屆期。"
+    },
+    {
+      "title": "GliSODin®可力氧舒®",
+      "url": "https://www.maxcarecorp.com/%E5%8F%AF%E5%8A%9B%E6%B0%A7%E8%88%92",
+      "publisher": "麥司克股份有限公司",
+      "channel": "other",
+      "accessed": "2026-12-27",
+      "whatItContributes": "列出 GliSODin 可力氧舒，並寫法國普羅旺斯香瓜萃取。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-27",
+    "notes": "從 IHR 的 PLT GliSODin 目錄進到產品頁、SupplySide 展商頁、划船試驗、US6045809A 與麥司克頁。香瓜茄不是甜瓜。"
+  }
+}

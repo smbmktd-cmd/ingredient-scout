@@ -7,6 +7,870 @@ window.INGREDIENT_CATALOG = {
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-27",
+      "example": false,
+      "notes": "正式五筆。主管道：Bioriginal 琉璃苣油、Rigel 月見草油為新聞；Polycan、VitaBlue 為展覽；GliSODin 為產業報導。未收未確認項目：藍莓葉、假馬齒莧、松葉菊、芒果葉、瓜胺酸。Polycan 不是 Wellmune 或 OatWell。VitaBlue 不是山桑子或蔓越莓。月見草油不是琉璃苣油。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 Bioriginal 2025-05-07 上市稿與 Nutritional Outlook 報導進到產品頁、兩篇 GLA 試驗、Fortuna 品種權申請與台灣一般琉璃苣油頁。月見草油是另一張卡。",
+            "scoutDate": "2026-12-27"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Bioriginal 產品頁：寫高 GLA 琉璃苣油自然含 25% GLA，並列人體與寵物配方。這些是供應商頁的句子。",
+              "Annals of Internal Medicine 1993，PMID 8214997：37 名類風濕關節炎患者、琉璃苣油提供每日 1.4 g GLA、二十四週。壓痛與腫脹關節數下降。作者寫這不是美國核准的疾病治療。",
+              "Evidence-Based Complementary and Alternative Medicine 2014，PMID 24803948：膠囊由 Bioriginal 提供。琉璃苣油組每日 1.8 g GLA。三組疾病活動都下降，組間沒有差異。"
+            ],
+            "dosageNote": "1.4 g 與 1.8 g 是文獻的 GLA 量，不是平台上限。琉璃苣列名沒有每日毫克限制。",
+            "suggestedDosage": "1993 年試驗用每日 1.4 g GLA。2014 年試驗用每日 1.8 g GLA。Bioriginal 產品頁這次沒有寫每日毫克。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "bioriginal-borage",
+          "images": [
+            {
+              "caption": "Bioriginal High GLA Borage Oil 產品頁圖。讀取日 2026-12-27 可下載，為 JPEG。",
+              "localPath": "assets/borage-bioriginal.jpg",
+              "source": "official_site",
+              "url": "https://www.bioriginal.com/isl/uploads/2025/05/high_GLA_borage_oil-flowers_seeds.jpg"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這兩篇已讀摘要的人體試驗。不是把類風濕結果寫成一般保健結論。",
+            "refs": [
+              {
+                "note": "Ann Intern Med 1993。每日 1.4 g GLA，來自琉璃苣油。讀取日 2026-12-27。",
+                "title": "Treatment of rheumatoid arthritis with gammalinolenic acid",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/8214997/"
+              },
+              {
+                "note": "2014 年。膠囊由 Bioriginal 提供。讀取日 2026-12-27。",
+                "title": "Treatment of Rheumatoid Arthritis with Marine and Botanical Oils",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/24803948/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "borage seed oil (high GLA)",
+            "commonZh": "琉璃苣種子油（高 GLA）",
+            "scientific": "Borago officinalis L.。Bioriginal 頁寫種子油。平台琉璃苣這一筆的部位是花、葉、種子。不是黑醋栗油，也不是月見草油。",
+            "trade": "無另一個獨立商標。Bioriginal 產品頁的品名是 High GLA Borage Oil，並寫自然含 25% GLA。舊規格 BioAsteri 不是這次產品頁的主名稱"
+          },
+          "patent": {
+            "note": "產品頁寫專利申請中的專屬品種。這次打開加拿大植物育種者權申請 Fortuna。沒有對到已核准的發明專利號。",
+            "refs": [
+              {
+                "note": "2025-03-20 申請。申請人寫 Bioriginal Food & Science Corp.。說明寫依 GLA 含量等性狀選育。這是植物育種者權申請，不是已核准專利。讀取日 2026-12-27。",
+                "title": "Canadian PBR application 25-11982 proposed denomination Fortuna",
+                "url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/bor/bor138e.pdf"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-27",
+              "channel": "news",
+              "publisher": "Bioriginal",
+              "title": "Bioriginal Launches Industry-First Non-GMO High GLA Borage Oil",
+              "url": "https://www.bioriginal.com/bioriginal-launches-industry-first-non-gmo-high-gla-borage-oil/",
+              "whatItContributes": "2025-05-07 上市稿。25% GLA、冷壓、品種專利申請中。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "news",
+              "publisher": "Nutritional Outlook",
+              "title": "Industry's first non-GMO high GLA borage oil announced by Bioriginal",
+              "url": "https://www.nutritionaloutlook.com/view/industry-s-first-non-gmo-high-gla-borage-oil-announced-by-bioriginal",
+              "whatItContributes": "2025-05-14 產業新聞，轉述上市稿。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "supplier_site",
+              "publisher": "Bioriginal",
+              "title": "High GLA Borage Oil",
+              "url": "https://www.bioriginal.com/products/high-gla-borage-oil/",
+              "whatItContributes": "25% GLA、冷壓、加拿大西部種植。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "paper",
+              "publisher": "Annals of Internal Medicine",
+              "title": "Borage GLA rheumatoid arthritis trial 1993",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/8214997/",
+              "whatItContributes": "每日 1.4 g GLA、二十四週。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "patent",
+              "publisher": "Canadian Food Inspection Agency",
+              "title": "Fortuna PBR application",
+              "url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/bor/bor138e.pdf",
+              "whatItContributes": "Bioriginal 的琉璃苣品種權申請。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "other",
+              "publisher": "宸品股份有限公司",
+              "title": "宸品琉璃苣油",
+              "url": "https://www.champion-bio.com/tw/product-detail/borage_oil/",
+              "whatItContributes": "列出琉璃苣油與學名。沒有寫 Bioriginal。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-27 以 Bioriginal、High GLA Borage Oil、BioAsteri、琉璃苣油、borage oil、Borago officinalis，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Bioriginal 產品頁、上市稿、聯絡頁、Nutritional Outlook 報導、宸品琉璃苣油頁、登盛天然油脂頁、元弘天然油類頁、豐煜植物油頁、漢馨機能油脂頁、統園機能性素材頁。宸品、登盛、元弘、豐煜都有一般琉璃苣油，沒有寫 Bioriginal 或 High GLA 25%。同化合物不等於這個供應商的代理。Bioriginal 聯絡頁的亞洲地址在日本橫濱，不是台灣公司。發布前又以「Bioriginal 台灣代理」「琉璃苣油 經銷」「borage oil Taiwan distributor」複查，仍是一般原料頁。查核日 2026-12-27。",
+            "supplierCountry": "加拿大",
+            "supplierName": "Bioriginal Food & Science Corp.（產品頁寫薩斯卡通。亞洲窗口寫橫濱 Bioriginal Asia）",
+            "taiwanPartyName": "宸品股份有限公司（原料頁有琉璃苣油，學名 Borago officinalis，沒有寫 Bioriginal）。登盛企業股份有限公司（天然油脂列表有琉璃苣油，沒有寫 Bioriginal）。元弘草本科研（天然油類頁有荷蘭與中國琉璃苣油，沒有寫 Bioriginal）"
+          },
+          "tfda": {
+            "evidenceNotes": "琉璃苣（id 16873）有列，學名 Borago officinalis L.，部位花、葉、種子，沒有未確認標記。High GLA Borage Oil 商品描述是 0 筆。列名沒有寫每日毫克上限。查詢日 2026-12-27。",
+            "lookupDate": "2026-12-27",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-27 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。琉璃苣依查詢助手 details id 16873，並以食藥署開放資料 InfoId 4 交叉看到同一筆可供食品使用。資料時間 2026-12-27 06:00。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "琉璃苣",
+                "matchedName": "琉璃苣",
+                "note": "borage、Borago 命中同一筆。",
+                "restrictionNote": "id 16873。外文名 Borage。學名 Borago officinalis L.。部位花、葉、種子。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Bioriginal",
+                "matchedName": "",
+                "note": "供應商名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "琉璃苣",
+                "matchedName": "",
+                "note": "添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "琉璃苣",
+                "matchedName": "",
+                "note": "更新歷程沒有琉璃苣。資料時間戳 2026-12-27 06:00。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 Efamol 2026-09-04 Omega Femme 稿進到 Rigel 產品頁、1988 年試驗、紐西蘭品種權期刊與台灣一般月見草油頁。琉璃苣油是另一張卡。",
+            "scoutDate": "2026-12-27"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Efamol 產品頁：寫油來自 Rigel 種子，GLA 比一般月見草油高 33%。這些是供應商頁的句子。",
+              "Efamol 2026-09-04 Omega Femme 稿：寫每份 1000 mg 月見草油、提供 115 mg GLA。這是成品句子，不是法規上限。",
+              "Annals of the Rheumatic Diseases 1988，PMID 2833184：類風濕關節炎患者、月見草油提供每日 540 mg GLA、十二個月。主觀改善，並減少 NSAID 用量。膠囊由 Efamol Ltd 提供。作者寫沒有證據顯示它是疾病修飾藥。"
+            ],
+            "dosageNote": "1000 mg 是成品稿句子。540 mg GLA 是文獻劑量。平台月見草沒有每日毫克上限。",
+            "suggestedDosage": "Omega Femme 稿寫每日 1000 mg 月見草油、115 mg GLA。1988 年試驗用每日 540 mg GLA。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "rigel-epo",
+          "images": [
+            {
+              "caption": "Efamol 月見草油產品頁圖，畫面含 Pure Evening Primrose Oil。讀取日 2026-12-27 可下載，為 JPEG。",
+              "localPath": "assets/rigel-efamol.jpg",
+              "source": "official_site",
+              "url": "https://www.efamol.com/cdn/shop/files/Efamol_Image_NOPE_show.jpg?v=1745320496"
+            }
+          ],
+          "literature": {
+            "note": "關於頁寫超過 30 篇 Efamol 月見草油臨床試驗。這張卡只標這篇已讀摘要、且寫明 Efamol 提供膠囊的試驗。",
+            "refs": [
+              {
+                "note": "Ann Rheum Dis 1988。PMID 2833184。膠囊由 Efamol Ltd 提供。讀取日 2026-12-27。",
+                "title": "Effects of altering dietary essential fatty acids on requirements for non-steroidal anti-inflammatory drugs in patients with rheumatoid arthritis",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/2833184/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "evening primrose seed oil (Rigel variety)",
+            "commonZh": "月見草種子油（Rigel 品種）",
+            "scientific": "Oenothera biennis L.。Efamol 頁寫 Rigel 種子。平台月見草這一筆的部位是根、莖、葉、種子，備註寫月見草油為由種子製成。",
+            "trade": "Rigel（Efamol 的月見草品種與油名。頁上寫 Rigel®。成品名是 Efamol Evening Primrose Oil。不是琉璃苣油）"
+          },
+          "patent": {
+            "note": "這次打開紐西蘭品種權期刊。英國品種權紀錄這次沒有打開官方登記簿，不寫現行有效。沒有核台灣對應案。",
+            "refs": [
+              {
+                "note": "2009 年期刊列 Evening Primrose Rigel，授予號 1085，1996-05-01，權利人 Efamol Ltd。讀取日 2026-12-27。",
+                "title": "New Zealand Plant Variety Rights grant 1085 Rigel",
+                "url": "https://www.iponz.govt.nz/assets/pdf/PVR/PVR-Journal/PVR-Journal-No-116-published-14-Jan-2009.pdf"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-27",
+              "channel": "news",
+              "publisher": "Efamol",
+              "title": "Perimenopause Supplements: Meet Omega Femme",
+              "url": "https://www.efamol.com/blogs/hormone-health/perimenopause-supplements-omega-femme",
+              "whatItContributes": "2026-09-04。成品含 Rigel 月見草油 1000 mg、GLA 115 mg。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "supplier_site",
+              "publisher": "Efamol",
+              "title": "Efamol Pure Evening Primrose Oil",
+              "url": "https://www.efamol.com/pages/efamol-pure-evening-primrose-oil",
+              "whatItContributes": "Rigel 種子、GLA 高 33%、英國 GMP。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "supplier_site",
+              "publisher": "Efamol",
+              "title": "The Efamol Story",
+              "url": "https://www.efamol.com/pages/about-us",
+              "whatItContributes": "1978 年推出、Rigel 品種，以及 2026 年 Omega Femme。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "paper",
+              "publisher": "Annals of the Rheumatic Diseases",
+              "title": "Evening primrose oil rheumatoid arthritis trial 1988",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/2833184/",
+              "whatItContributes": "每日 540 mg GLA。Efamol 提供膠囊。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "patent",
+              "publisher": "Intellectual Property Office of New Zealand",
+              "title": "New Zealand Plant Variety Rights Journal No. 116",
+              "url": "https://www.iponz.govt.nz/assets/pdf/PVR/PVR-Journal/PVR-Journal-No-116-published-14-Jan-2009.pdf",
+              "whatItContributes": "Rigel 品種權授予號 1085，權利人 Efamol Ltd。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "other",
+              "publisher": "漢馨科技",
+              "title": "漢馨月見草油",
+              "url": "https://www.hansient.com.tw/product/%e6%9c%88%e8%a6%8b%e8%8d%89%e6%b2%b9/",
+              "whatItContributes": "一般月見草油，原廠寫 Hansient。沒有寫 Efamol。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-27 以 Efamol、Rigel、Rigel®、月見草油、evening primrose oil、Oenothera biennis，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Efamol 產品頁、關於頁、Omega Femme 稿、漢馨月見草油頁、登盛天然油脂頁、宸品月見草油頁、元弘天然油類頁、豐煜植物油頁、統園機能性素材頁。漢馨頁寫原廠 Hansient、產地中國。登盛、宸品、元弘、豐煜列出一般月見草油，沒有寫 Efamol 或 Rigel。同化合物不等於這個品種油的代理。Efamol 說明頁寫英國站以外可經零售夥伴購買成品，沒有點名台灣原料代理。發布前又以「Efamol 台灣代理」「Rigel 月見草 經銷」「evening primrose Taiwan distributor」複查，仍是一般原料頁。查核日 2026-12-27。",
+            "supplierCountry": "英國",
+            "supplierName": "Efamol Ltd（關於頁寫 2006 年由 Wassen International 收購。成品在英國製造）",
+            "taiwanPartyName": "漢馨科技有限公司（月見草油頁寫原廠 Hansient、產地中國，沒有寫 Efamol 或 Rigel）。登盛企業股份有限公司（天然油脂列表有月見草油，沒有寫 Efamol）。宸品與元弘也有一般月見草油，沒有寫 Rigel"
+          },
+          "tfda": {
+            "evidenceNotes": "月見草（id 16971）有列，學名 Oenothera biennis L.，部位根、莖、葉、種子，沒有未確認標記。備註寫月見草油為由種子製成。Efamol 與 Rigel 是 0 筆。查詢日 2026-12-27。",
+            "lookupDate": "2026-12-27",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-27 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。月見草依查詢助手 details id 16971，並以食藥署開放資料 InfoId 4 交叉看到種子製油的備註。Efamol 在開放資料 0 筆。資料時間 2026-12-27 06:00。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "月見草",
+                "matchedName": "月見草",
+                "note": "evening primrose、Oenothera 命中同一筆。",
+                "restrictionNote": "id 16971。外文名 Evening primrose。學名 Oenothera biennis L.。部位根、莖、葉、種子。備註寫月見草油為由種子製成。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Efamol",
+                "matchedName": "",
+                "note": "成品名 0 筆。Rigel 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "月見草",
+                "matchedName": "",
+                "note": "添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "月見草",
+                "matchedName": "",
+                "note": "更新歷程沒有月見草。資料時間戳 2026-12-27 06:00。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 Anderson 展商頁看到 Polycan，再對產品頁、2018 年試驗、韓國菌株專利與仕琦、良勵頁。Wellmune 與 OatWell 是其他來源的葡聚醣，沒有併進這張卡。",
+            "scoutDate": "2026-12-27"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Anderson 產品頁：寫 Polycan 是黑酵母發酵的後生元多醣，並列骨骼、肌肉、關節與免疫。頁上寫 25% β-1,3/1,6-glucan、每日 150 mg。這些是供應商頁的句子。",
+              "PubMed 30002717：76 人、每日一粒 Aureobasidium 胞外多醣、八週。感冒與流感症狀持續時間短於安慰劑。摘要沒有寫商品名 Polycan。",
+              "良勵頁：寫建議用量每日 120 mg、β-葡聚醣 13%。與 Anderson 頁的 150 mg、25% 不一致，兩處都留下。"
+            ],
+            "dosageNote": "150 mg 與 120 mg 都是供應商或經銷頁的句子，不是平台上限。id 17548 沒有寫每日毫克。",
+            "suggestedDosage": "Anderson 產品頁寫每日 150 mg。2018 年感冒試驗用每日一粒、八週，摘要沒有寫毫克。良勵頁寫每日 120 mg。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "polycan",
+          "images": [
+            {
+              "caption": "展昭 2027 亞洲生技大展仕琦展品頁的 Polycan 圖。讀取日 2026-12-27 可下載，本地轉成 JPEG。",
+              "localPath": "assets/polycan-chanchao.jpg",
+              "source": "exhibition",
+              "url": "https://www.chanchao.com.tw/exhibitorservicefiles/products/DMCB2026_218715_217491_L.webp"
+            }
+          ],
+          "literature": {
+            "note": "Anderson 頁另列骨骼、肌少與關節試驗標題。這張卡只標這篇已讀摘要的人體試驗。",
+            "refs": [
+              {
+                "note": "2018 年隨機雙盲安慰劑對照。76 人、八週。讀取日 2026-12-27。",
+                "title": "Ingestion of Exopolymers from Aureobasidium pullulans Reduces the Duration of Cold and Flu Symptoms",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/30002717/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "black yeast extracellular polysaccharide (beta-1,3/1,6-glucan)",
+            "commonZh": "黑酵母胞外多醣（β-1,3/1,6-葡聚醣）",
+            "scientific": "Aureobasidium pullulans SM-2001。仕琦頁與良勵頁都寫這個菌株。不是普魯蘭膠，也不是啤酒酵母 Saccharomyces cerevisiae 細胞壁葡聚醣。",
+            "trade": "Polycan（Glucan Corporation 的商品名。頁上寫 Polycan®。北美由 Anderson Advanced Ingredients 供應。不是已收錄的酵母細胞壁 Wellmune 或燕麥麩 OatWell）"
+          },
+          "patent": {
+            "note": "仕琦與良勵頁都寫有專利。這次打開菌株案已屆期，美國肌肉案仍寫 Pending。沒有核台灣對應案。",
+            "refs": [
+              {
+                "note": "公開號 KR20030039872A，2004-08-04 核准為 KR100443209B1。Google Patents 寫 Expired - Lifetime，預期屆期 2021-11-16。申請人寫株式會社 Glucan。說明書用 Aureobasidium pullulans SM-2001（KCCM 10307）。讀取日 2026-12-27。",
+                "title": "KR100443209B1 베타 글루칸을 생산하는 아우레오바시디움 속 변이주",
+                "url": "https://patents.google.com/patent/KR20030039872A"
+              },
+              {
+                "note": "2025-05-01 公開。Google Patents 寫 Pending。申請人寫 GLUCAN Inc。請求項用 SM2001 發酵物。讀取日 2026-12-27。",
+                "title": "US20250134942A1 Composition for improving muscle strength",
+                "url": "https://patents.google.com/patent/US20250134942A1/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-27",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global",
+              "title": "Anderson Advanced Ingredients SupplySide Global 2026 booth",
+              "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=152541&FromPage=Exhibitors.aspx&IndexInList=54&ListByBooth=true&Nav=False&ParentBoothID=",
+              "whatItContributes": "攤位 4248 品牌欄列出 Polycan®。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "supplier_site",
+              "publisher": "Anderson Advanced Ingredients",
+              "title": "Polycan® Beta Glucan",
+              "url": "https://advancedingredients.com/product/polycan",
+              "whatItContributes": "黑酵母發酵、25% β-葡聚醣、每日 150 mg，以及四篇試驗標題。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "paper",
+              "publisher": "PubMed",
+              "title": "Aureobasidium exopolymer cold and flu trial",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/30002717/",
+              "whatItContributes": "76 人、八週。症狀持續時間。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "KR20030039872A",
+              "url": "https://patents.google.com/patent/KR20030039872A",
+              "whatItContributes": "SM-2001 菌株案，狀態寫已屆期。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "other",
+              "publisher": "仕琦股份有限公司",
+              "title": "黑酵母發酵物 Polycan®",
+              "url": "https://www.skyrich.com.tw/product.php?act=view&no=10",
+              "whatItContributes": "列出 Polycan，並寫來自韓國 G.L.U.C.A.N 與菌株 SM-2001。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "other",
+              "publisher": "良勵生物科技",
+              "title": "黑酵母葡聚糖 Polycan",
+              "url": "https://www.pharmachief.com.tw/news_detail/92.htm",
+              "whatItContributes": "品牌原料代理分類，規格寫 β-葡聚醣 13%、每日 120 mg。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-27 以 Polycan、Polycan®、黑酵母、Aureobasidium pullulans、Glucan Corporation、Anderson Advanced Ingredients，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Anderson 產品頁、SupplySide 展商頁、仕琦產品頁、仕琦關於頁、良勵中英文頁、展昭 2027 仕琦展品頁、統園機能性素材頁、登盛原料總覽、漢馨機能油脂頁。良勵頁標題寫品牌原料代理，內文寫 Glucan Corporation 製造。仕琦頁寫來自韓國 G.L.U.C.A.N，首頁自述獨家代理，這是該公司自述，不能升格成原廠證實的獨家。兩家都留下，不判定誰是獨家。統園頁有 Wellmune，沒有 Polycan。登盛有燕麥 Beta 葡聚糖，沒有 Polycan。發布前又以「Polycan 台灣代理」「黑酵母 經銷」「Aureobasidium Taiwan distributor」複查，仍是仕琦與良勵的產品頁。查核日 2026-12-27。",
+            "supplierCountry": "韓國",
+            "supplierName": "Glucan Corporation（Anderson Advanced Ingredients 產品頁寫北美供應。仕琦頁寫產地韓國、來自 G.L.U.C.A.N）",
+            "taiwanPartyName": "良勵生物科技有限公司（頁面分類寫品牌原料代理，並列 Polycan）。仕琦股份有限公司（產品頁列出黑酵母發酵物 Polycan®，首頁自述獨家代理多國原料，產品頁沒有寫 Polycan 獨家）"
+          },
+          "tfda": {
+            "evidenceNotes": "Polycan 與黑酵母在原料是 0 筆。β-聚葡萄糖有兩筆：id 17360 是大麥、燕麥、黑麥、小麥來源；id 17548 寫由 Aureobasidium pullulans、Saccharomyces cerevisiae 製成，沒有未確認標記。這張卡對到微生物來源那一筆，不是穀物那一筆。查詢日 2026-12-27。",
+            "lookupDate": "2026-12-27",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-27 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。β-聚葡萄糖依查詢助手 details id 17548，並以食藥署開放資料 InfoId 4 交叉看到同一筆 Aureobasidium 來源。Polycan 在開放資料 0 筆。資料時間 2026-12-27 06:00。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Polycan",
+                "matchedName": "",
+                "note": "商品名 0 筆。黑酵母同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "β-聚葡萄糖",
+                "matchedName": "β-聚葡萄糖",
+                "note": "Aureobasidium 關鍵字同樣命中 id 17548，以及普魯蘭膠 id 17544。",
+                "restrictionNote": "id 17360 備註寫由大麥、燕麥、黑麥、小麥所製取。id 17548 備註寫由 Aureobasidium pullulans、Saccharomyces cerevisiae 為來源製成。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Polycan",
+                "matchedName": "",
+                "note": "添加物 0 筆。β-聚葡萄糖、Aureobasidium 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Polycan",
+                "matchedName": "",
+                "note": "更新歷程沒有 Polycan。資料時間戳 fetched 2026-12-27 06:00，detailsScraped 2026-12-25 06:07。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 FutureCeuticals 展商頁的藍莓類別進到產品列表的 VitaBlue，再對 NXT 目錄、2023 年藍莓粉試驗與利統頁。山桑子與蔓越莓是其他學名，沒有併進這張卡。藍莓葉未確認，這支寫的是果實。",
+            "scoutDate": "2026-12-27"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "FutureCeuticals 產品列表：寫 VitaBlue 是北美藍莓萃取粉，標準化花青素 15%。這一列沒有寫每日毫克。這些是供應商列表的句子。",
+              "NXT 目錄：寫全果野生藍莓粉、Vaccinium corymbosum、花青素至少 25%，並列 250 至 500 mg。與原廠列表的 15% 不一致，兩處都留下。",
+              "American Journal of Clinical Nutrition 2023，PMID 36972800：61 名 65 至 80 歲成人、每日 26 g 冷凍乾燥野生藍莓粉（302 mg 花青素）、十二週。立即回憶與轉換作業優於安慰劑。這篇用的是藍莓粉，沒有寫 VitaBlue。"
+            ],
+            "dosageNote": "250 至 500 mg 是經銷目錄句子。26 g 是藍莓粉文獻劑量，不是 VitaBlue 規格。平台藍莓果實沒有每日毫克上限。",
+            "suggestedDosage": "NXT 目錄寫 250 至 500 mg。2023 年試驗用每日 26 g 冷凍乾燥野生藍莓粉。FutureCeuticals 產品列表這次沒有寫每日毫克。"
+          },
+          "evidenceLevels": [
+            "in_vitro",
+            "clinical"
+          ],
+          "example": false,
+          "id": "vitablue",
+          "images": [
+            {
+              "caption": "NXT Ingredients 的 VitaBlue 目錄圖。讀取日 2026-12-27 可下載，本地轉成 JPEG。",
+              "localPath": "assets/vitablue-nxt.jpg",
+              "source": "other",
+              "url": "https://nxtingredients.com/wp-content/uploads/2025/05/Vitablue-by-FutureCeuticals-Thumbnail-min.png"
+            }
+          ],
+          "literature": {
+            "note": "這次沒有打開點名 VitaBlue 的人體試驗。臨床等級來自野生藍莓粉試驗，不是這支商品名的試驗。",
+            "refs": [
+              {
+                "note": "Am J Clin Nutr 2023。PMID 36972800。每日 26 g 野生藍莓粉。讀取日 2026-12-27。",
+                "title": "Wild blueberry (poly)phenols can improve vascular function and cognitive performance in healthy older individuals",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/36972800/"
+              },
+              {
+                "note": "2003-09-01。寫 VitaBlue 的體外 COX-2 抑制。不是人體試驗。讀取日 2026-12-27。",
+                "title": "Wild Blueberry Extract",
+                "url": "https://www.nutraceuticalsworld.com/breaking-news/wild-blueberry-extract/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "North American blueberry fruit extract",
+            "commonZh": "北美藍莓果實萃取物",
+            "scientific": "FutureCeuticals 產品列表寫 North American blueberry，沒有在該列印學名。NXT 目錄寫 Vaccinium corymbosum 果實。平台藍莓果實這一筆同時列 Vaccinium angustifolium 與 Vaccinium corymbosum。不是藍莓葉，葉是未確認分類。",
+            "trade": "VitaBlue（FutureCeuticals 的商品名。產品列表寫 VitaBlue Blueberry Extract。不是已收錄的山桑子 Mirtoselect 或蔓越莓 Cran d'Or）"
+          },
+          "patent": {
+            "note": "2026-12-27 打開 FutureCeuticals 專利聲明頁，列出 elevATP、FruiteX-B、CognatiQ 等，沒有 VitaBlue。商標紀錄不是這次的專利結論。沒有對到現行有效的 VitaBlue 專利號，所以不寫成無專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-27",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global",
+              "title": "FutureCeuticals SupplySide Global 2026 booth",
+              "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=155443&FromPage=Exhibitors.aspx&IndexInList=607&ListByBooth=true&Nav=False&ParentBoothID=",
+              "whatItContributes": "攤位 4354，類別含 Fruit: Blueberries。品牌欄沒有寫 VitaBlue。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "supplier_site",
+              "publisher": "FutureCeuticals",
+              "title": "FutureCeuticals products",
+              "url": "https://www.futureceuticals.com/products?dc6e3d3b_page=2",
+              "whatItContributes": "列出 VitaBlue Blueberry Extract，北美藍莓、花青素 15%。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "industry_report",
+              "publisher": "NXT Ingredients",
+              "title": "VitaBlue by FutureCeuticals",
+              "url": "https://nxtingredients.com/specialty-ingredient/vitablue-by-futureceuticals/",
+              "whatItContributes": "寫全果粉、corymbosum、花青素至少 25%，以及 250 至 500 mg。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "paper",
+              "publisher": "American Journal of Clinical Nutrition",
+              "title": "Wild blueberry cognition trial 2023",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/36972800/",
+              "whatItContributes": "26 g 野生藍莓粉。立即回憶與血管功能。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "patent",
+              "publisher": "FutureCeuticals",
+              "title": "VDF FutureCeuticals Patent Notice",
+              "url": "https://www.futureceuticals.com/patents",
+              "whatItContributes": "專利清單沒有 VitaBlue。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "other",
+              "publisher": "利統股份有限公司",
+              "title": "Future Ceuticals 原料品牌頁",
+              "url": "https://www.lytone.com/functional-food/1/FutureCeuticals",
+              "whatItContributes": "列出 VitaCran、Coffeeberry、Spectra。沒有寫 VitaBlue。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-27 以 VitaBlue、VitaBlue®、藍莓萃取、blueberry extract、Vaccinium corymbosum、Vaccinium angustifolium、FutureCeuticals，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 FutureCeuticals 產品列表、專利聲明頁、SupplySide 展商頁、NXT 目錄、利統首頁、利統 FutureCeuticals 品牌頁、利統食品科技頁、和司特藍莓萃取頁、登盛原料總覽、統園機能性素材頁。利統首頁寫獨家代理美國 FutureCeuticals，這是該公司自述。品牌頁與食品科技頁列出的 FutureCeuticals 品項沒有 VitaBlue。同公司其他商品不是這支的代理。和司特頁寫藍莓萃取物與平台果實列名，沒有寫 VitaBlue。登盛總覽有藍莓萃取物，也沒有寫 VitaBlue。發布前又以「VitaBlue 台灣代理」「藍莓萃取 經銷」「FutureCeuticals Taiwan distributor」複查，仍沒有把 VitaBlue 寫成代理的頁。查核日 2026-12-27。",
+            "supplierCountry": "美國",
+            "supplierName": "VDF FutureCeuticals（產品列表寫 Momence, IL）",
+            "taiwanPartyName": "利統股份有限公司（首頁自述獨家代理美國 FutureCeuticals，FutureCeuticals 品牌頁列出 VitaCran、Coffeeberry、Spectra，沒有寫 VitaBlue）。和司特與登盛有一般藍莓萃取物，沒有寫 VitaBlue"
+          },
+          "tfda": {
+            "evidenceNotes": "藍莓果實（id 17207）有列，學名 Vaccinium angustifolium、Vaccinium corymbosum，部位果實，沒有未確認標記。藍莓葉（id 16369）是未確認分類，不是這張果實萃取卡。VitaBlue 商品名是 0 筆。查詢日 2026-12-27。",
+            "lookupDate": "2026-12-27",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-27 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。藍莓果實依查詢助手 details id 17207，並以食藥署開放資料 InfoId 4 交叉看到果實可供、葉未確認。VitaBlue 在開放資料 0 筆。資料時間 2026-12-27 06:00。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "VitaBlue",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "藍莓",
+                "matchedName": "藍莓",
+                "note": "果實那一筆沒有未確認標記。葉那一筆未收進本日名單。",
+                "restrictionNote": "id 17207：可供食品使用，部位果實。id 16369：未確認安全性，部位葉。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "藍莓",
+                "matchedName": "",
+                "note": "添加物 0 筆。VitaBlue 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "藍莓",
+                "matchedName": "",
+                "note": "這次更新歷程關鍵字沒有另列藍莓異動。資料時間戳 2026-12-27 06:00。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 IHR 的 PLT GliSODin 目錄進到產品頁、SupplySide 展商頁、划船試驗、US6045809A 與麥司克頁。香瓜茄不是甜瓜。",
+            "scoutDate": "2026-12-27"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "PLT 產品頁：寫 GliSODin 是甜瓜萃取 SOD 與小麥 gliadin 的組合，並列抗氧化、皮膚與免疫。頁上寫每日 500 mg。這些是供應商頁的句子。",
+              "PMC9598269：國際級划船選手、每日 500 mg、六週。補充組肌酸激酶與 IL-6 較低。論文寫原料由 ISOCELL NUTRA 製造。",
+              "IHR 目錄：寫 PLT 供應、甜瓜 SOD 加小麥醇溶蛋白，並提醒含小麥。這是產業目錄句子。"
+            ],
+            "dosageNote": "500 mg 是供應商與文獻劑量，不是平台上限。甜瓜果實列名沒有每日毫克限制。含小麥，不是無麩質原料。",
+            "suggestedDosage": "PLT 頁寫每日 500 mg。2022 年划船試驗用每日 500 mg、六週。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "glisodin",
+          "images": [
+            {
+              "caption": "PLT Health Solutions 的 GliSODin 產品頁圖。讀取日 2026-12-27 可下載，為 JPEG。",
+              "localPath": "assets/glisodin-plt.jpg",
+              "source": "official_site",
+              "url": "https://www.plthealth.com/hubfs/PLTHealth-Feb2023-Theme/images/Glisodin-Tile-01.jpg"
+            }
+          ],
+          "literature": {
+            "note": "PLT 頁另寫高壓氧與紫外線試驗。這張卡只標這篇已讀全文的划船試驗。",
+            "refs": [
+              {
+                "note": "2022 年。每日 500 mg、六週。讀取日 2026-12-27。",
+                "title": "Effects of 6-Week Supplementation with GliSODin on Parameters of Muscle Damages, Metabolic, and Work Performance at International Level Rowers",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9598269/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "melon-derived superoxide dismutase with wheat gliadin",
+            "commonZh": "甜瓜來源超氧化物歧化酶與小麥醇溶蛋白複合物",
+            "scientific": "Cucumis melo L.。PLT 頁寫甜瓜萃取，再與小麥 Triticum 的 gliadin 結合。不是香瓜茄 Solanum muricatum。",
+            "trade": "GliSODin（ISOCELL Laboratories 的商品名。頁上寫 GliSODin®。麥司克頁寫可力氧舒®。北美由 PLT Health Solutions 銷售）"
+          },
+          "patent": {
+            "note": "原廠寫專利活性成分。這次打開的 US6045809A 狀態寫已屆期。沒有核台灣對應案。",
+            "refs": [
+              {
+                "note": "2000-04-04 核准。Google Patents 寫 Expired - Lifetime。權利人寫 Fractales Biotech 與 Isocell。請求項是 SOD 與醇溶蛋白或其聚合物膜。讀取日 2026-12-27。",
+                "title": "US6045809A Pharmaceutical compositions containing a superoxide dismutase",
+                "url": "https://patents.google.com/patent/US6045809A/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-27",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global",
+              "title": "PLT Health Solutions SupplySide Global 2026 booth",
+              "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=152930&FromPage=Exhibitors.aspx&IndexInList=962&ListByBooth=true&Nav=False&ParentBoothID=",
+              "whatItContributes": "攤位 4855 品牌欄列出 GliSODin。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "industry_report",
+              "publisher": "IHR Magazine",
+              "title": "GliSODin by PLT Health Solutions",
+              "url": "https://ihrmagazine.com/ingredient-directory/plt-health-solutions/glisodin/",
+              "whatItContributes": "產業目錄寫甜瓜 SOD 與小麥 gliadin，並提醒含小麥。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "supplier_site",
+              "publisher": "PLT Health Solutions",
+              "title": "PLT Health GliSODin",
+              "url": "https://www.plthealth.com/product-catalog/glisodin",
+              "whatItContributes": "每日 500 mg、Cucumis melo 與 Triticum gliadin。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "paper",
+              "publisher": "Journal / PMC",
+              "title": "GliSODin rower trial",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9598269/",
+              "whatItContributes": "每日 500 mg、六週。肌酸激酶與 IL-6。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US6045809A",
+              "url": "https://patents.google.com/patent/US6045809A/en",
+              "whatItContributes": "SOD 與醇溶蛋白組成物，狀態寫已屆期。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "other",
+              "publisher": "麥司克股份有限公司",
+              "title": "GliSODin®可力氧舒®",
+              "url": "https://www.maxcarecorp.com/%E5%8F%AF%E5%8A%9B%E6%B0%A7%E8%88%92",
+              "whatItContributes": "列出 GliSODin 可力氧舒，並寫法國普羅旺斯香瓜萃取。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-27 以 GliSODin、GliSODin®、可力氧舒、超氧化物歧化酶、甜瓜 SOD、Cucumis melo、ISOCELL、PLT，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 PLT 產品頁、ISOCELL 實驗室頁、IHR 目錄、SupplySide PLT 展商頁、麥司克產品頁、關於頁、合作夥伴頁、友信成品報導、統園機能性素材頁、登盛原料總覽。麥司克關於頁寫代理的素材，合作夥伴列 IsoCell 與 PLT，產品頁點名 GliSODin。這是該公司自述，原廠這次打開的頁沒有點名麥司克，不升格成原廠證實的獨家。友信報導是成品。統園、登盛打開的頁面沒有 GliSODin。發布前又以「GliSODin 台灣代理」「可力氧舒 經銷」「melon SOD Taiwan distributor」複查，仍是麥司克產品頁與友信成品。查核日 2026-12-27。",
+            "supplierCountry": "法國",
+            "supplierName": "ISOCELL Laboratories（PLT 產品頁寫北美銷售 GliSODin）",
+            "taiwanPartyName": "麥司克股份有限公司（關於頁自述代理天然原料，合作夥伴頁列出 IsoCell 與 PLT，產品頁列出 GliSODin® 可力氧舒®）。友信醫療集團成品雲飛選擇寫引進 GliSODin，成品採用不等於原料代理"
+          },
+          "tfda": {
+            "evidenceNotes": "GliSODin 在原料與添加物都是 0 筆。哈密瓜、網紋甜瓜、洋香瓜（id 17092）有列，學名 Cucumis melo L.，部位果實，沒有未確認標記。這張卡對到甜瓜果實，不是 SOD 酵素單獨列名。小麥醇溶蛋白沒有另列成這支的限制。查詢日 2026-12-27。",
+            "lookupDate": "2026-12-27",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-27 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。甜瓜依查詢助手 details id 17092，並以食藥署開放資料 InfoId 4 交叉看到同一筆果實列名。GliSODin 在開放資料 0 筆。資料時間 2026-12-27 06:00。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "GliSODin",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "哈密瓜",
+                "matchedName": "哈密瓜；網紋甜瓜；洋香瓜",
+                "note": "Cucumis、甜瓜命中同一筆。香瓜另會撞到香瓜茄，那不是這張卡。",
+                "restrictionNote": "id 17092。學名 Cucumis melo L.。部位果實。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "GliSODin",
+                "matchedName": "",
+                "note": "添加物 0 筆。哈密瓜同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "GliSODin",
+                "matchedName": "",
+                "note": "更新歷程沒有 GliSODin。資料時間戳 2026-12-27 06:00。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-27 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-26",
       "example": false,
       "notes": "正式五筆。主管道：EYEMUSE 為新聞；Pantesin、PEAK ATP、Gugulipid 為展覽；Slimaluma 為產業報導。未收未確認項目：S-腺苷甲硫胺酸、沒藥（Commiphora myrrha／molmol）。Pantesin 不是添加物本多酸鈣。EYEMUSE 不是已收錄的 Plenibiotic 或 Sakulora。PEAK ATP 不是肌酸或 myHMB。Slimaluma 不是 ODILIA。Gugulipid 不是未確認的沒藥。",
@@ -49670,6 +50534,179 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "news",
+        "notes": "從 Bioriginal 2025-05-07 上市稿與 Nutritional Outlook 報導進到產品頁、兩篇 GLA 試驗、Fortuna 品種權申請與台灣一般琉璃苣油頁。月見草油是另一張卡。",
+        "scoutDate": "2026-12-27"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Bioriginal 產品頁：寫高 GLA 琉璃苣油自然含 25% GLA，並列人體與寵物配方。這些是供應商頁的句子。",
+          "Annals of Internal Medicine 1993，PMID 8214997：37 名類風濕關節炎患者、琉璃苣油提供每日 1.4 g GLA、二十四週。壓痛與腫脹關節數下降。作者寫這不是美國核准的疾病治療。",
+          "Evidence-Based Complementary and Alternative Medicine 2014，PMID 24803948：膠囊由 Bioriginal 提供。琉璃苣油組每日 1.8 g GLA。三組疾病活動都下降，組間沒有差異。"
+        ],
+        "dosageNote": "1.4 g 與 1.8 g 是文獻的 GLA 量，不是平台上限。琉璃苣列名沒有每日毫克限制。",
+        "suggestedDosage": "1993 年試驗用每日 1.4 g GLA。2014 年試驗用每日 1.8 g GLA。Bioriginal 產品頁這次沒有寫每日毫克。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "bioriginal-borage",
+      "images": [
+        {
+          "caption": "Bioriginal High GLA Borage Oil 產品頁圖。讀取日 2026-12-27 可下載，為 JPEG。",
+          "localPath": "assets/borage-bioriginal.jpg",
+          "source": "official_site",
+          "url": "https://www.bioriginal.com/isl/uploads/2025/05/high_GLA_borage_oil-flowers_seeds.jpg"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這兩篇已讀摘要的人體試驗。不是把類風濕結果寫成一般保健結論。",
+        "refs": [
+          {
+            "note": "Ann Intern Med 1993。每日 1.4 g GLA，來自琉璃苣油。讀取日 2026-12-27。",
+            "title": "Treatment of rheumatoid arthritis with gammalinolenic acid",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/8214997/"
+          },
+          {
+            "note": "2014 年。膠囊由 Bioriginal 提供。讀取日 2026-12-27。",
+            "title": "Treatment of Rheumatoid Arthritis with Marine and Botanical Oils",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/24803948/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "borage seed oil (high GLA)",
+        "commonZh": "琉璃苣種子油（高 GLA）",
+        "scientific": "Borago officinalis L.。Bioriginal 頁寫種子油。平台琉璃苣這一筆的部位是花、葉、種子。不是黑醋栗油，也不是月見草油。",
+        "trade": "無另一個獨立商標。Bioriginal 產品頁的品名是 High GLA Borage Oil，並寫自然含 25% GLA。舊規格 BioAsteri 不是這次產品頁的主名稱"
+      },
+      "patent": {
+        "note": "產品頁寫專利申請中的專屬品種。這次打開加拿大植物育種者權申請 Fortuna。沒有對到已核准的發明專利號。",
+        "refs": [
+          {
+            "note": "2025-03-20 申請。申請人寫 Bioriginal Food & Science Corp.。說明寫依 GLA 含量等性狀選育。這是植物育種者權申請，不是已核准專利。讀取日 2026-12-27。",
+            "title": "Canadian PBR application 25-11982 proposed denomination Fortuna",
+            "url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/bor/bor138e.pdf"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-27",
+          "channel": "news",
+          "publisher": "Bioriginal",
+          "title": "Bioriginal Launches Industry-First Non-GMO High GLA Borage Oil",
+          "url": "https://www.bioriginal.com/bioriginal-launches-industry-first-non-gmo-high-gla-borage-oil/",
+          "whatItContributes": "2025-05-07 上市稿。25% GLA、冷壓、品種專利申請中。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "news",
+          "publisher": "Nutritional Outlook",
+          "title": "Industry's first non-GMO high GLA borage oil announced by Bioriginal",
+          "url": "https://www.nutritionaloutlook.com/view/industry-s-first-non-gmo-high-gla-borage-oil-announced-by-bioriginal",
+          "whatItContributes": "2025-05-14 產業新聞，轉述上市稿。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "supplier_site",
+          "publisher": "Bioriginal",
+          "title": "High GLA Borage Oil",
+          "url": "https://www.bioriginal.com/products/high-gla-borage-oil/",
+          "whatItContributes": "25% GLA、冷壓、加拿大西部種植。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "paper",
+          "publisher": "Annals of Internal Medicine",
+          "title": "Borage GLA rheumatoid arthritis trial 1993",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8214997/",
+          "whatItContributes": "每日 1.4 g GLA、二十四週。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "patent",
+          "publisher": "Canadian Food Inspection Agency",
+          "title": "Fortuna PBR application",
+          "url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/bor/bor138e.pdf",
+          "whatItContributes": "Bioriginal 的琉璃苣品種權申請。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "other",
+          "publisher": "宸品股份有限公司",
+          "title": "宸品琉璃苣油",
+          "url": "https://www.champion-bio.com/tw/product-detail/borage_oil/",
+          "whatItContributes": "列出琉璃苣油與學名。沒有寫 Bioriginal。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-27 以 Bioriginal、High GLA Borage Oil、BioAsteri、琉璃苣油、borage oil、Borago officinalis，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Bioriginal 產品頁、上市稿、聯絡頁、Nutritional Outlook 報導、宸品琉璃苣油頁、登盛天然油脂頁、元弘天然油類頁、豐煜植物油頁、漢馨機能油脂頁、統園機能性素材頁。宸品、登盛、元弘、豐煜都有一般琉璃苣油，沒有寫 Bioriginal 或 High GLA 25%。同化合物不等於這個供應商的代理。Bioriginal 聯絡頁的亞洲地址在日本橫濱，不是台灣公司。發布前又以「Bioriginal 台灣代理」「琉璃苣油 經銷」「borage oil Taiwan distributor」複查，仍是一般原料頁。查核日 2026-12-27。",
+        "supplierCountry": "加拿大",
+        "supplierName": "Bioriginal Food & Science Corp.（產品頁寫薩斯卡通。亞洲窗口寫橫濱 Bioriginal Asia）",
+        "taiwanPartyName": "宸品股份有限公司（原料頁有琉璃苣油，學名 Borago officinalis，沒有寫 Bioriginal）。登盛企業股份有限公司（天然油脂列表有琉璃苣油，沒有寫 Bioriginal）。元弘草本科研（天然油類頁有荷蘭與中國琉璃苣油，沒有寫 Bioriginal）"
+      },
+      "tfda": {
+        "evidenceNotes": "琉璃苣（id 16873）有列，學名 Borago officinalis L.，部位花、葉、種子，沒有未確認標記。High GLA Borage Oil 商品描述是 0 筆。列名沒有寫每日毫克上限。查詢日 2026-12-27。",
+        "lookupDate": "2026-12-27",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-27 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。琉璃苣依查詢助手 details id 16873，並以食藥署開放資料 InfoId 4 交叉看到同一筆可供食品使用。資料時間 2026-12-27 06:00。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "琉璃苣",
+            "matchedName": "琉璃苣",
+            "note": "borage、Borago 命中同一筆。",
+            "restrictionNote": "id 16873。外文名 Borage。學名 Borago officinalis L.。部位花、葉、種子。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Bioriginal",
+            "matchedName": "",
+            "note": "供應商名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "琉璃苣",
+            "matchedName": "",
+            "note": "添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "琉璃苣",
+            "matchedName": "",
+            "note": "更新歷程沒有琉璃苣。資料時間戳 2026-12-27 06:00。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "industry_report",
         "notes": "從 WholeFoods Magazine 2026-09-25 的原料巡禮進入 BioVivo 產品頁與 2026-10-06 日本上市稿，再對 PubMed 20676609。Cereboost 與 Givaudan 的萃取沒有併成這個原廠。人參果實、莖、籽的未確認列沒有併進根這一筆。",
         "scoutDate": "2026-11-27"
@@ -59351,6 +60388,174 @@ window.INGREDIENT_CATALOG = {
             "keyword": "猴頭菇",
             "matchedName": "",
             "note": "助手更新歷程（11/01–11/10）沒有這筆異動。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 IHR 的 PLT GliSODin 目錄進到產品頁、SupplySide 展商頁、划船試驗、US6045809A 與麥司克頁。香瓜茄不是甜瓜。",
+        "scoutDate": "2026-12-27"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "PLT 產品頁：寫 GliSODin 是甜瓜萃取 SOD 與小麥 gliadin 的組合，並列抗氧化、皮膚與免疫。頁上寫每日 500 mg。這些是供應商頁的句子。",
+          "PMC9598269：國際級划船選手、每日 500 mg、六週。補充組肌酸激酶與 IL-6 較低。論文寫原料由 ISOCELL NUTRA 製造。",
+          "IHR 目錄：寫 PLT 供應、甜瓜 SOD 加小麥醇溶蛋白，並提醒含小麥。這是產業目錄句子。"
+        ],
+        "dosageNote": "500 mg 是供應商與文獻劑量，不是平台上限。甜瓜果實列名沒有每日毫克限制。含小麥，不是無麩質原料。",
+        "suggestedDosage": "PLT 頁寫每日 500 mg。2022 年划船試驗用每日 500 mg、六週。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "glisodin",
+      "images": [
+        {
+          "caption": "PLT Health Solutions 的 GliSODin 產品頁圖。讀取日 2026-12-27 可下載，為 JPEG。",
+          "localPath": "assets/glisodin-plt.jpg",
+          "source": "official_site",
+          "url": "https://www.plthealth.com/hubfs/PLTHealth-Feb2023-Theme/images/Glisodin-Tile-01.jpg"
+        }
+      ],
+      "literature": {
+        "note": "PLT 頁另寫高壓氧與紫外線試驗。這張卡只標這篇已讀全文的划船試驗。",
+        "refs": [
+          {
+            "note": "2022 年。每日 500 mg、六週。讀取日 2026-12-27。",
+            "title": "Effects of 6-Week Supplementation with GliSODin on Parameters of Muscle Damages, Metabolic, and Work Performance at International Level Rowers",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9598269/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "melon-derived superoxide dismutase with wheat gliadin",
+        "commonZh": "甜瓜來源超氧化物歧化酶與小麥醇溶蛋白複合物",
+        "scientific": "Cucumis melo L.。PLT 頁寫甜瓜萃取，再與小麥 Triticum 的 gliadin 結合。不是香瓜茄 Solanum muricatum。",
+        "trade": "GliSODin（ISOCELL Laboratories 的商品名。頁上寫 GliSODin®。麥司克頁寫可力氧舒®。北美由 PLT Health Solutions 銷售）"
+      },
+      "patent": {
+        "note": "原廠寫專利活性成分。這次打開的 US6045809A 狀態寫已屆期。沒有核台灣對應案。",
+        "refs": [
+          {
+            "note": "2000-04-04 核准。Google Patents 寫 Expired - Lifetime。權利人寫 Fractales Biotech 與 Isocell。請求項是 SOD 與醇溶蛋白或其聚合物膜。讀取日 2026-12-27。",
+            "title": "US6045809A Pharmaceutical compositions containing a superoxide dismutase",
+            "url": "https://patents.google.com/patent/US6045809A/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-27",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global",
+          "title": "PLT Health Solutions SupplySide Global 2026 booth",
+          "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=152930&FromPage=Exhibitors.aspx&IndexInList=962&ListByBooth=true&Nav=False&ParentBoothID=",
+          "whatItContributes": "攤位 4855 品牌欄列出 GliSODin。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "industry_report",
+          "publisher": "IHR Magazine",
+          "title": "GliSODin by PLT Health Solutions",
+          "url": "https://ihrmagazine.com/ingredient-directory/plt-health-solutions/glisodin/",
+          "whatItContributes": "產業目錄寫甜瓜 SOD 與小麥 gliadin，並提醒含小麥。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "supplier_site",
+          "publisher": "PLT Health Solutions",
+          "title": "PLT Health GliSODin",
+          "url": "https://www.plthealth.com/product-catalog/glisodin",
+          "whatItContributes": "每日 500 mg、Cucumis melo 與 Triticum gliadin。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "paper",
+          "publisher": "Journal / PMC",
+          "title": "GliSODin rower trial",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9598269/",
+          "whatItContributes": "每日 500 mg、六週。肌酸激酶與 IL-6。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US6045809A",
+          "url": "https://patents.google.com/patent/US6045809A/en",
+          "whatItContributes": "SOD 與醇溶蛋白組成物，狀態寫已屆期。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "other",
+          "publisher": "麥司克股份有限公司",
+          "title": "GliSODin®可力氧舒®",
+          "url": "https://www.maxcarecorp.com/%E5%8F%AF%E5%8A%9B%E6%B0%A7%E8%88%92",
+          "whatItContributes": "列出 GliSODin 可力氧舒，並寫法國普羅旺斯香瓜萃取。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-27 以 GliSODin、GliSODin®、可力氧舒、超氧化物歧化酶、甜瓜 SOD、Cucumis melo、ISOCELL、PLT，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 PLT 產品頁、ISOCELL 實驗室頁、IHR 目錄、SupplySide PLT 展商頁、麥司克產品頁、關於頁、合作夥伴頁、友信成品報導、統園機能性素材頁、登盛原料總覽。麥司克關於頁寫代理的素材，合作夥伴列 IsoCell 與 PLT，產品頁點名 GliSODin。這是該公司自述，原廠這次打開的頁沒有點名麥司克，不升格成原廠證實的獨家。友信報導是成品。統園、登盛打開的頁面沒有 GliSODin。發布前又以「GliSODin 台灣代理」「可力氧舒 經銷」「melon SOD Taiwan distributor」複查，仍是麥司克產品頁與友信成品。查核日 2026-12-27。",
+        "supplierCountry": "法國",
+        "supplierName": "ISOCELL Laboratories（PLT 產品頁寫北美銷售 GliSODin）",
+        "taiwanPartyName": "麥司克股份有限公司（關於頁自述代理天然原料，合作夥伴頁列出 IsoCell 與 PLT，產品頁列出 GliSODin® 可力氧舒®）。友信醫療集團成品雲飛選擇寫引進 GliSODin，成品採用不等於原料代理"
+      },
+      "tfda": {
+        "evidenceNotes": "GliSODin 在原料與添加物都是 0 筆。哈密瓜、網紋甜瓜、洋香瓜（id 17092）有列，學名 Cucumis melo L.，部位果實，沒有未確認標記。這張卡對到甜瓜果實，不是 SOD 酵素單獨列名。小麥醇溶蛋白沒有另列成這支的限制。查詢日 2026-12-27。",
+        "lookupDate": "2026-12-27",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-27 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。甜瓜依查詢助手 details id 17092，並以食藥署開放資料 InfoId 4 交叉看到同一筆果實列名。GliSODin 在開放資料 0 筆。資料時間 2026-12-27 06:00。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "GliSODin",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "哈密瓜",
+            "matchedName": "哈密瓜；網紋甜瓜；洋香瓜",
+            "note": "Cucumis、甜瓜命中同一筆。香瓜另會撞到香瓜茄，那不是這張卡。",
+            "restrictionNote": "id 17092。學名 Cucumis melo L.。部位果實。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "GliSODin",
+            "matchedName": "",
+            "note": "添加物 0 筆。哈密瓜同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "GliSODin",
+            "matchedName": "",
+            "note": "更新歷程沒有 GliSODin。資料時間戳 2026-12-27 06:00。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -77484,6 +78689,179 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 Anderson 展商頁看到 Polycan，再對產品頁、2018 年試驗、韓國菌株專利與仕琦、良勵頁。Wellmune 與 OatWell 是其他來源的葡聚醣，沒有併進這張卡。",
+        "scoutDate": "2026-12-27"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Anderson 產品頁：寫 Polycan 是黑酵母發酵的後生元多醣，並列骨骼、肌肉、關節與免疫。頁上寫 25% β-1,3/1,6-glucan、每日 150 mg。這些是供應商頁的句子。",
+          "PubMed 30002717：76 人、每日一粒 Aureobasidium 胞外多醣、八週。感冒與流感症狀持續時間短於安慰劑。摘要沒有寫商品名 Polycan。",
+          "良勵頁：寫建議用量每日 120 mg、β-葡聚醣 13%。與 Anderson 頁的 150 mg、25% 不一致，兩處都留下。"
+        ],
+        "dosageNote": "150 mg 與 120 mg 都是供應商或經銷頁的句子，不是平台上限。id 17548 沒有寫每日毫克。",
+        "suggestedDosage": "Anderson 產品頁寫每日 150 mg。2018 年感冒試驗用每日一粒、八週，摘要沒有寫毫克。良勵頁寫每日 120 mg。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "polycan",
+      "images": [
+        {
+          "caption": "展昭 2027 亞洲生技大展仕琦展品頁的 Polycan 圖。讀取日 2026-12-27 可下載，本地轉成 JPEG。",
+          "localPath": "assets/polycan-chanchao.jpg",
+          "source": "exhibition",
+          "url": "https://www.chanchao.com.tw/exhibitorservicefiles/products/DMCB2026_218715_217491_L.webp"
+        }
+      ],
+      "literature": {
+        "note": "Anderson 頁另列骨骼、肌少與關節試驗標題。這張卡只標這篇已讀摘要的人體試驗。",
+        "refs": [
+          {
+            "note": "2018 年隨機雙盲安慰劑對照。76 人、八週。讀取日 2026-12-27。",
+            "title": "Ingestion of Exopolymers from Aureobasidium pullulans Reduces the Duration of Cold and Flu Symptoms",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30002717/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "black yeast extracellular polysaccharide (beta-1,3/1,6-glucan)",
+        "commonZh": "黑酵母胞外多醣（β-1,3/1,6-葡聚醣）",
+        "scientific": "Aureobasidium pullulans SM-2001。仕琦頁與良勵頁都寫這個菌株。不是普魯蘭膠，也不是啤酒酵母 Saccharomyces cerevisiae 細胞壁葡聚醣。",
+        "trade": "Polycan（Glucan Corporation 的商品名。頁上寫 Polycan®。北美由 Anderson Advanced Ingredients 供應。不是已收錄的酵母細胞壁 Wellmune 或燕麥麩 OatWell）"
+      },
+      "patent": {
+        "note": "仕琦與良勵頁都寫有專利。這次打開菌株案已屆期，美國肌肉案仍寫 Pending。沒有核台灣對應案。",
+        "refs": [
+          {
+            "note": "公開號 KR20030039872A，2004-08-04 核准為 KR100443209B1。Google Patents 寫 Expired - Lifetime，預期屆期 2021-11-16。申請人寫株式會社 Glucan。說明書用 Aureobasidium pullulans SM-2001（KCCM 10307）。讀取日 2026-12-27。",
+            "title": "KR100443209B1 베타 글루칸을 생산하는 아우레오바시디움 속 변이주",
+            "url": "https://patents.google.com/patent/KR20030039872A"
+          },
+          {
+            "note": "2025-05-01 公開。Google Patents 寫 Pending。申請人寫 GLUCAN Inc。請求項用 SM2001 發酵物。讀取日 2026-12-27。",
+            "title": "US20250134942A1 Composition for improving muscle strength",
+            "url": "https://patents.google.com/patent/US20250134942A1/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-27",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global",
+          "title": "Anderson Advanced Ingredients SupplySide Global 2026 booth",
+          "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=152541&FromPage=Exhibitors.aspx&IndexInList=54&ListByBooth=true&Nav=False&ParentBoothID=",
+          "whatItContributes": "攤位 4248 品牌欄列出 Polycan®。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "supplier_site",
+          "publisher": "Anderson Advanced Ingredients",
+          "title": "Polycan® Beta Glucan",
+          "url": "https://advancedingredients.com/product/polycan",
+          "whatItContributes": "黑酵母發酵、25% β-葡聚醣、每日 150 mg，以及四篇試驗標題。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "paper",
+          "publisher": "PubMed",
+          "title": "Aureobasidium exopolymer cold and flu trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30002717/",
+          "whatItContributes": "76 人、八週。症狀持續時間。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "KR20030039872A",
+          "url": "https://patents.google.com/patent/KR20030039872A",
+          "whatItContributes": "SM-2001 菌株案，狀態寫已屆期。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "other",
+          "publisher": "仕琦股份有限公司",
+          "title": "黑酵母發酵物 Polycan®",
+          "url": "https://www.skyrich.com.tw/product.php?act=view&no=10",
+          "whatItContributes": "列出 Polycan，並寫來自韓國 G.L.U.C.A.N 與菌株 SM-2001。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "other",
+          "publisher": "良勵生物科技",
+          "title": "黑酵母葡聚糖 Polycan",
+          "url": "https://www.pharmachief.com.tw/news_detail/92.htm",
+          "whatItContributes": "品牌原料代理分類，規格寫 β-葡聚醣 13%、每日 120 mg。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-27 以 Polycan、Polycan®、黑酵母、Aureobasidium pullulans、Glucan Corporation、Anderson Advanced Ingredients，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Anderson 產品頁、SupplySide 展商頁、仕琦產品頁、仕琦關於頁、良勵中英文頁、展昭 2027 仕琦展品頁、統園機能性素材頁、登盛原料總覽、漢馨機能油脂頁。良勵頁標題寫品牌原料代理，內文寫 Glucan Corporation 製造。仕琦頁寫來自韓國 G.L.U.C.A.N，首頁自述獨家代理，這是該公司自述，不能升格成原廠證實的獨家。兩家都留下，不判定誰是獨家。統園頁有 Wellmune，沒有 Polycan。登盛有燕麥 Beta 葡聚糖，沒有 Polycan。發布前又以「Polycan 台灣代理」「黑酵母 經銷」「Aureobasidium Taiwan distributor」複查，仍是仕琦與良勵的產品頁。查核日 2026-12-27。",
+        "supplierCountry": "韓國",
+        "supplierName": "Glucan Corporation（Anderson Advanced Ingredients 產品頁寫北美供應。仕琦頁寫產地韓國、來自 G.L.U.C.A.N）",
+        "taiwanPartyName": "良勵生物科技有限公司（頁面分類寫品牌原料代理，並列 Polycan）。仕琦股份有限公司（產品頁列出黑酵母發酵物 Polycan®，首頁自述獨家代理多國原料，產品頁沒有寫 Polycan 獨家）"
+      },
+      "tfda": {
+        "evidenceNotes": "Polycan 與黑酵母在原料是 0 筆。β-聚葡萄糖有兩筆：id 17360 是大麥、燕麥、黑麥、小麥來源；id 17548 寫由 Aureobasidium pullulans、Saccharomyces cerevisiae 製成，沒有未確認標記。這張卡對到微生物來源那一筆，不是穀物那一筆。查詢日 2026-12-27。",
+        "lookupDate": "2026-12-27",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-27 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。β-聚葡萄糖依查詢助手 details id 17548，並以食藥署開放資料 InfoId 4 交叉看到同一筆 Aureobasidium 來源。Polycan 在開放資料 0 筆。資料時間 2026-12-27 06:00。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Polycan",
+            "matchedName": "",
+            "note": "商品名 0 筆。黑酵母同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "β-聚葡萄糖",
+            "matchedName": "β-聚葡萄糖",
+            "note": "Aureobasidium 關鍵字同樣命中 id 17548，以及普魯蘭膠 id 17544。",
+            "restrictionNote": "id 17360 備註寫由大麥、燕麥、黑麥、小麥所製取。id 17548 備註寫由 Aureobasidium pullulans、Saccharomyces cerevisiae 為來源製成。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Polycan",
+            "matchedName": "",
+            "note": "添加物 0 筆。β-聚葡萄糖、Aureobasidium 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Polycan",
+            "matchedName": "",
+            "note": "更新歷程沒有 Polycan。資料時間戳 fetched 2026-12-27 06:00，detailsScraped 2026-12-25 06:07。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "industry_report",
         "notes": "從 Food Technology 2026-12-08 的適應原稿進入。稿點名的是 shilajit extract，沒有品牌。同段的蟲草菌絲體與絞股藍已經有別的卡。再對到 Natreon 的 PrimaVie 與 2016 年那篇用這個商品名的試驗。大醫生技的 Sensoril 是同一家公司的另一支原料。",
         "scoutDate": "2026-12-14"
@@ -79920,6 +81298,174 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 Efamol 2026-09-04 Omega Femme 稿進到 Rigel 產品頁、1988 年試驗、紐西蘭品種權期刊與台灣一般月見草油頁。琉璃苣油是另一張卡。",
+        "scoutDate": "2026-12-27"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Efamol 產品頁：寫油來自 Rigel 種子，GLA 比一般月見草油高 33%。這些是供應商頁的句子。",
+          "Efamol 2026-09-04 Omega Femme 稿：寫每份 1000 mg 月見草油、提供 115 mg GLA。這是成品句子，不是法規上限。",
+          "Annals of the Rheumatic Diseases 1988，PMID 2833184：類風濕關節炎患者、月見草油提供每日 540 mg GLA、十二個月。主觀改善，並減少 NSAID 用量。膠囊由 Efamol Ltd 提供。作者寫沒有證據顯示它是疾病修飾藥。"
+        ],
+        "dosageNote": "1000 mg 是成品稿句子。540 mg GLA 是文獻劑量。平台月見草沒有每日毫克上限。",
+        "suggestedDosage": "Omega Femme 稿寫每日 1000 mg 月見草油、115 mg GLA。1988 年試驗用每日 540 mg GLA。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "rigel-epo",
+      "images": [
+        {
+          "caption": "Efamol 月見草油產品頁圖，畫面含 Pure Evening Primrose Oil。讀取日 2026-12-27 可下載，為 JPEG。",
+          "localPath": "assets/rigel-efamol.jpg",
+          "source": "official_site",
+          "url": "https://www.efamol.com/cdn/shop/files/Efamol_Image_NOPE_show.jpg?v=1745320496"
+        }
+      ],
+      "literature": {
+        "note": "關於頁寫超過 30 篇 Efamol 月見草油臨床試驗。這張卡只標這篇已讀摘要、且寫明 Efamol 提供膠囊的試驗。",
+        "refs": [
+          {
+            "note": "Ann Rheum Dis 1988。PMID 2833184。膠囊由 Efamol Ltd 提供。讀取日 2026-12-27。",
+            "title": "Effects of altering dietary essential fatty acids on requirements for non-steroidal anti-inflammatory drugs in patients with rheumatoid arthritis",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/2833184/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "evening primrose seed oil (Rigel variety)",
+        "commonZh": "月見草種子油（Rigel 品種）",
+        "scientific": "Oenothera biennis L.。Efamol 頁寫 Rigel 種子。平台月見草這一筆的部位是根、莖、葉、種子，備註寫月見草油為由種子製成。",
+        "trade": "Rigel（Efamol 的月見草品種與油名。頁上寫 Rigel®。成品名是 Efamol Evening Primrose Oil。不是琉璃苣油）"
+      },
+      "patent": {
+        "note": "這次打開紐西蘭品種權期刊。英國品種權紀錄這次沒有打開官方登記簿，不寫現行有效。沒有核台灣對應案。",
+        "refs": [
+          {
+            "note": "2009 年期刊列 Evening Primrose Rigel，授予號 1085，1996-05-01，權利人 Efamol Ltd。讀取日 2026-12-27。",
+            "title": "New Zealand Plant Variety Rights grant 1085 Rigel",
+            "url": "https://www.iponz.govt.nz/assets/pdf/PVR/PVR-Journal/PVR-Journal-No-116-published-14-Jan-2009.pdf"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-27",
+          "channel": "news",
+          "publisher": "Efamol",
+          "title": "Perimenopause Supplements: Meet Omega Femme",
+          "url": "https://www.efamol.com/blogs/hormone-health/perimenopause-supplements-omega-femme",
+          "whatItContributes": "2026-09-04。成品含 Rigel 月見草油 1000 mg、GLA 115 mg。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "supplier_site",
+          "publisher": "Efamol",
+          "title": "Efamol Pure Evening Primrose Oil",
+          "url": "https://www.efamol.com/pages/efamol-pure-evening-primrose-oil",
+          "whatItContributes": "Rigel 種子、GLA 高 33%、英國 GMP。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "supplier_site",
+          "publisher": "Efamol",
+          "title": "The Efamol Story",
+          "url": "https://www.efamol.com/pages/about-us",
+          "whatItContributes": "1978 年推出、Rigel 品種，以及 2026 年 Omega Femme。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "paper",
+          "publisher": "Annals of the Rheumatic Diseases",
+          "title": "Evening primrose oil rheumatoid arthritis trial 1988",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2833184/",
+          "whatItContributes": "每日 540 mg GLA。Efamol 提供膠囊。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "patent",
+          "publisher": "Intellectual Property Office of New Zealand",
+          "title": "New Zealand Plant Variety Rights Journal No. 116",
+          "url": "https://www.iponz.govt.nz/assets/pdf/PVR/PVR-Journal/PVR-Journal-No-116-published-14-Jan-2009.pdf",
+          "whatItContributes": "Rigel 品種權授予號 1085，權利人 Efamol Ltd。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "other",
+          "publisher": "漢馨科技",
+          "title": "漢馨月見草油",
+          "url": "https://www.hansient.com.tw/product/%e6%9c%88%e8%a6%8b%e8%8d%89%e6%b2%b9/",
+          "whatItContributes": "一般月見草油，原廠寫 Hansient。沒有寫 Efamol。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-27 以 Efamol、Rigel、Rigel®、月見草油、evening primrose oil、Oenothera biennis，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Efamol 產品頁、關於頁、Omega Femme 稿、漢馨月見草油頁、登盛天然油脂頁、宸品月見草油頁、元弘天然油類頁、豐煜植物油頁、統園機能性素材頁。漢馨頁寫原廠 Hansient、產地中國。登盛、宸品、元弘、豐煜列出一般月見草油，沒有寫 Efamol 或 Rigel。同化合物不等於這個品種油的代理。Efamol 說明頁寫英國站以外可經零售夥伴購買成品，沒有點名台灣原料代理。發布前又以「Efamol 台灣代理」「Rigel 月見草 經銷」「evening primrose Taiwan distributor」複查，仍是一般原料頁。查核日 2026-12-27。",
+        "supplierCountry": "英國",
+        "supplierName": "Efamol Ltd（關於頁寫 2006 年由 Wassen International 收購。成品在英國製造）",
+        "taiwanPartyName": "漢馨科技有限公司（月見草油頁寫原廠 Hansient、產地中國，沒有寫 Efamol 或 Rigel）。登盛企業股份有限公司（天然油脂列表有月見草油，沒有寫 Efamol）。宸品與元弘也有一般月見草油，沒有寫 Rigel"
+      },
+      "tfda": {
+        "evidenceNotes": "月見草（id 16971）有列，學名 Oenothera biennis L.，部位根、莖、葉、種子，沒有未確認標記。備註寫月見草油為由種子製成。Efamol 與 Rigel 是 0 筆。查詢日 2026-12-27。",
+        "lookupDate": "2026-12-27",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-27 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。月見草依查詢助手 details id 16971，並以食藥署開放資料 InfoId 4 交叉看到種子製油的備註。Efamol 在開放資料 0 筆。資料時間 2026-12-27 06:00。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "月見草",
+            "matchedName": "月見草",
+            "note": "evening primrose、Oenothera 命中同一筆。",
+            "restrictionNote": "id 16971。外文名 Evening primrose。學名 Oenothera biennis L.。部位根、莖、葉、種子。備註寫月見草油為由種子製成。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Efamol",
+            "matchedName": "",
+            "note": "成品名 0 筆。Rigel 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "月見草",
+            "matchedName": "",
+            "note": "添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "月見草",
+            "matchedName": "",
+            "note": "更新歷程沒有月見草。資料時間戳 2026-12-27 06:00。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
       }
     },
     {
@@ -87222,6 +88768,174 @@ window.INGREDIENT_CATALOG = {
             "keyword": "白藜蘆醇",
             "matchedName": "",
             "note": "助手更新歷程（11/01–11/08）沒有異動。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 FutureCeuticals 展商頁的藍莓類別進到產品列表的 VitaBlue，再對 NXT 目錄、2023 年藍莓粉試驗與利統頁。山桑子與蔓越莓是其他學名，沒有併進這張卡。藍莓葉未確認，這支寫的是果實。",
+        "scoutDate": "2026-12-27"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "FutureCeuticals 產品列表：寫 VitaBlue 是北美藍莓萃取粉，標準化花青素 15%。這一列沒有寫每日毫克。這些是供應商列表的句子。",
+          "NXT 目錄：寫全果野生藍莓粉、Vaccinium corymbosum、花青素至少 25%，並列 250 至 500 mg。與原廠列表的 15% 不一致，兩處都留下。",
+          "American Journal of Clinical Nutrition 2023，PMID 36972800：61 名 65 至 80 歲成人、每日 26 g 冷凍乾燥野生藍莓粉（302 mg 花青素）、十二週。立即回憶與轉換作業優於安慰劑。這篇用的是藍莓粉，沒有寫 VitaBlue。"
+        ],
+        "dosageNote": "250 至 500 mg 是經銷目錄句子。26 g 是藍莓粉文獻劑量，不是 VitaBlue 規格。平台藍莓果實沒有每日毫克上限。",
+        "suggestedDosage": "NXT 目錄寫 250 至 500 mg。2023 年試驗用每日 26 g 冷凍乾燥野生藍莓粉。FutureCeuticals 產品列表這次沒有寫每日毫克。"
+      },
+      "evidenceLevels": [
+        "in_vitro",
+        "clinical"
+      ],
+      "example": false,
+      "id": "vitablue",
+      "images": [
+        {
+          "caption": "NXT Ingredients 的 VitaBlue 目錄圖。讀取日 2026-12-27 可下載，本地轉成 JPEG。",
+          "localPath": "assets/vitablue-nxt.jpg",
+          "source": "other",
+          "url": "https://nxtingredients.com/wp-content/uploads/2025/05/Vitablue-by-FutureCeuticals-Thumbnail-min.png"
+        }
+      ],
+      "literature": {
+        "note": "這次沒有打開點名 VitaBlue 的人體試驗。臨床等級來自野生藍莓粉試驗，不是這支商品名的試驗。",
+        "refs": [
+          {
+            "note": "Am J Clin Nutr 2023。PMID 36972800。每日 26 g 野生藍莓粉。讀取日 2026-12-27。",
+            "title": "Wild blueberry (poly)phenols can improve vascular function and cognitive performance in healthy older individuals",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36972800/"
+          },
+          {
+            "note": "2003-09-01。寫 VitaBlue 的體外 COX-2 抑制。不是人體試驗。讀取日 2026-12-27。",
+            "title": "Wild Blueberry Extract",
+            "url": "https://www.nutraceuticalsworld.com/breaking-news/wild-blueberry-extract/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "North American blueberry fruit extract",
+        "commonZh": "北美藍莓果實萃取物",
+        "scientific": "FutureCeuticals 產品列表寫 North American blueberry，沒有在該列印學名。NXT 目錄寫 Vaccinium corymbosum 果實。平台藍莓果實這一筆同時列 Vaccinium angustifolium 與 Vaccinium corymbosum。不是藍莓葉，葉是未確認分類。",
+        "trade": "VitaBlue（FutureCeuticals 的商品名。產品列表寫 VitaBlue Blueberry Extract。不是已收錄的山桑子 Mirtoselect 或蔓越莓 Cran d'Or）"
+      },
+      "patent": {
+        "note": "2026-12-27 打開 FutureCeuticals 專利聲明頁，列出 elevATP、FruiteX-B、CognatiQ 等，沒有 VitaBlue。商標紀錄不是這次的專利結論。沒有對到現行有效的 VitaBlue 專利號，所以不寫成無專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-27",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global",
+          "title": "FutureCeuticals SupplySide Global 2026 booth",
+          "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=155443&FromPage=Exhibitors.aspx&IndexInList=607&ListByBooth=true&Nav=False&ParentBoothID=",
+          "whatItContributes": "攤位 4354，類別含 Fruit: Blueberries。品牌欄沒有寫 VitaBlue。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "supplier_site",
+          "publisher": "FutureCeuticals",
+          "title": "FutureCeuticals products",
+          "url": "https://www.futureceuticals.com/products?dc6e3d3b_page=2",
+          "whatItContributes": "列出 VitaBlue Blueberry Extract，北美藍莓、花青素 15%。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "industry_report",
+          "publisher": "NXT Ingredients",
+          "title": "VitaBlue by FutureCeuticals",
+          "url": "https://nxtingredients.com/specialty-ingredient/vitablue-by-futureceuticals/",
+          "whatItContributes": "寫全果粉、corymbosum、花青素至少 25%，以及 250 至 500 mg。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "paper",
+          "publisher": "American Journal of Clinical Nutrition",
+          "title": "Wild blueberry cognition trial 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36972800/",
+          "whatItContributes": "26 g 野生藍莓粉。立即回憶與血管功能。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "patent",
+          "publisher": "FutureCeuticals",
+          "title": "VDF FutureCeuticals Patent Notice",
+          "url": "https://www.futureceuticals.com/patents",
+          "whatItContributes": "專利清單沒有 VitaBlue。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "other",
+          "publisher": "利統股份有限公司",
+          "title": "Future Ceuticals 原料品牌頁",
+          "url": "https://www.lytone.com/functional-food/1/FutureCeuticals",
+          "whatItContributes": "列出 VitaCran、Coffeeberry、Spectra。沒有寫 VitaBlue。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-27 以 VitaBlue、VitaBlue®、藍莓萃取、blueberry extract、Vaccinium corymbosum、Vaccinium angustifolium、FutureCeuticals，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 FutureCeuticals 產品列表、專利聲明頁、SupplySide 展商頁、NXT 目錄、利統首頁、利統 FutureCeuticals 品牌頁、利統食品科技頁、和司特藍莓萃取頁、登盛原料總覽、統園機能性素材頁。利統首頁寫獨家代理美國 FutureCeuticals，這是該公司自述。品牌頁與食品科技頁列出的 FutureCeuticals 品項沒有 VitaBlue。同公司其他商品不是這支的代理。和司特頁寫藍莓萃取物與平台果實列名，沒有寫 VitaBlue。登盛總覽有藍莓萃取物，也沒有寫 VitaBlue。發布前又以「VitaBlue 台灣代理」「藍莓萃取 經銷」「FutureCeuticals Taiwan distributor」複查，仍沒有把 VitaBlue 寫成代理的頁。查核日 2026-12-27。",
+        "supplierCountry": "美國",
+        "supplierName": "VDF FutureCeuticals（產品列表寫 Momence, IL）",
+        "taiwanPartyName": "利統股份有限公司（首頁自述獨家代理美國 FutureCeuticals，FutureCeuticals 品牌頁列出 VitaCran、Coffeeberry、Spectra，沒有寫 VitaBlue）。和司特與登盛有一般藍莓萃取物，沒有寫 VitaBlue"
+      },
+      "tfda": {
+        "evidenceNotes": "藍莓果實（id 17207）有列，學名 Vaccinium angustifolium、Vaccinium corymbosum，部位果實，沒有未確認標記。藍莓葉（id 16369）是未確認分類，不是這張果實萃取卡。VitaBlue 商品名是 0 筆。查詢日 2026-12-27。",
+        "lookupDate": "2026-12-27",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-27 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。藍莓果實依查詢助手 details id 17207，並以食藥署開放資料 InfoId 4 交叉看到果實可供、葉未確認。VitaBlue 在開放資料 0 筆。資料時間 2026-12-27 06:00。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "VitaBlue",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "藍莓",
+            "matchedName": "藍莓",
+            "note": "果實那一筆沒有未確認標記。葉那一筆未收進本日名單。",
+            "restrictionNote": "id 17207：可供食品使用，部位果實。id 16369：未確認安全性，部位葉。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "藍莓",
+            "matchedName": "",
+            "note": "添加物 0 筆。VitaBlue 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "藍莓",
+            "matchedName": "",
+            "note": "這次更新歷程關鍵字沒有另列藍莓異動。資料時間戳 2026-12-27 06:00。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",

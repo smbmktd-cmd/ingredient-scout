@@ -1,0 +1,168 @@
+{
+  "id": "rigel-epo",
+  "example": false,
+  "names": {
+    "commonZh": "月見草種子油（Rigel 品種）",
+    "commonEn": "evening primrose seed oil (Rigel variety)",
+    "trade": "Rigel（Efamol 的月見草品種與油名。頁上寫 Rigel®。成品名是 Efamol Evening Primrose Oil。不是琉璃苣油）",
+    "scientific": "Oenothera biennis L.。Efamol 頁寫 Rigel 種子。平台月見草這一筆的部位是根、莖、葉、種子，備註寫月見草油為由種子製成。"
+  },
+  "supply": {
+    "supplierName": "Efamol Ltd（關於頁寫 2006 年由 Wassen International 收購。成品在英國製造）",
+    "supplierCountry": "英國",
+    "relationship": "unknown",
+    "taiwanPartyName": "漢馨科技有限公司（月見草油頁寫原廠 Hansient、產地中國，沒有寫 Efamol 或 Rigel）。登盛企業股份有限公司（天然油脂列表有月見草油，沒有寫 Efamol）。宸品與元弘也有一般月見草油，沒有寫 Rigel",
+    "relationshipNote": "2026-12-27 以 Efamol、Rigel、Rigel®、月見草油、evening primrose oil、Oenothera biennis，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Efamol 產品頁、關於頁、Omega Femme 稿、漢馨月見草油頁、登盛天然油脂頁、宸品月見草油頁、元弘天然油類頁、豐煜植物油頁、統園機能性素材頁。漢馨頁寫原廠 Hansient、產地中國。登盛、宸品、元弘、豐煜列出一般月見草油，沒有寫 Efamol 或 Rigel。同化合物不等於這個品種油的代理。Efamol 說明頁寫英國站以外可經零售夥伴購買成品，沒有點名台灣原料代理。發布前又以「Efamol 台灣代理」「Rigel 月見草 經銷」「evening primrose Taiwan distributor」複查，仍是一般原料頁。查核日 2026-12-27。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "月見草（id 16971）有列，學名 Oenothera biennis L.，部位根、莖、葉、種子，沒有未確認標記。備註寫月見草油為由種子製成。Efamol 與 Rigel 是 0 筆。查詢日 2026-12-27。",
+    "lookupDate": "2026-12-27",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "月見草",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "月見草",
+        "restrictionNote": "id 16971。外文名 Evening primrose。學名 Oenothera biennis L.。部位根、莖、葉、種子。備註寫月見草油為由種子製成。",
+        "unconfirmedSafety": false,
+        "note": "evening primrose、Oenothera 命中同一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Efamol",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "成品名 0 筆。Rigel 同樣 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "月見草",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "月見草",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有月見草。資料時間戳 2026-12-27 06:00。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-27 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。月見草依查詢助手 details id 16971，並以食藥署開放資料 InfoId 4 交叉看到種子製油的備註。Efamol 在開放資料 0 筆。資料時間 2026-12-27 06:00。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Efamol 產品頁：寫油來自 Rigel 種子，GLA 比一般月見草油高 33%。這些是供應商頁的句子。",
+      "Efamol 2026-09-04 Omega Femme 稿：寫每份 1000 mg 月見草油、提供 115 mg GLA。這是成品句子，不是法規上限。",
+      "Annals of the Rheumatic Diseases 1988，PMID 2833184：類風濕關節炎患者、月見草油提供每日 540 mg GLA、十二個月。主觀改善，並減少 NSAID 用量。膠囊由 Efamol Ltd 提供。作者寫沒有證據顯示它是疾病修飾藥。"
+    ],
+    "suggestedDosage": "Omega Femme 稿寫每日 1000 mg 月見草油、115 mg GLA。1988 年試驗用每日 540 mg GLA。",
+    "dosageNote": "1000 mg 是成品稿句子。540 mg GLA 是文獻劑量。平台月見草沒有每日毫克上限。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "New Zealand Plant Variety Rights grant 1085 Rigel",
+        "url": "https://www.iponz.govt.nz/assets/pdf/PVR/PVR-Journal/PVR-Journal-No-116-published-14-Jan-2009.pdf",
+        "note": "2009 年期刊列 Evening Primrose Rigel，授予號 1085，1996-05-01，權利人 Efamol Ltd。讀取日 2026-12-27。"
+      }
+    ],
+    "note": "這次打開紐西蘭品種權期刊。英國品種權紀錄這次沒有打開官方登記簿，不寫現行有效。沒有核台灣對應案。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effects of altering dietary essential fatty acids on requirements for non-steroidal anti-inflammatory drugs in patients with rheumatoid arthritis",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2833184/",
+        "note": "Ann Rheum Dis 1988。PMID 2833184。膠囊由 Efamol Ltd 提供。讀取日 2026-12-27。"
+      }
+    ],
+    "note": "關於頁寫超過 30 篇 Efamol 月見草油臨床試驗。這張卡只標這篇已讀摘要、且寫明 Efamol 提供膠囊的試驗。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.efamol.com/cdn/shop/files/Efamol_Image_NOPE_show.jpg?v=1745320496",
+      "localPath": "assets/rigel-efamol.jpg",
+      "caption": "Efamol 月見草油產品頁圖，畫面含 Pure Evening Primrose Oil。讀取日 2026-12-27 可下載，為 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Perimenopause Supplements: Meet Omega Femme",
+      "url": "https://www.efamol.com/blogs/hormone-health/perimenopause-supplements-omega-femme",
+      "publisher": "Efamol",
+      "channel": "news",
+      "accessed": "2026-12-27",
+      "whatItContributes": "2026-09-04。成品含 Rigel 月見草油 1000 mg、GLA 115 mg。"
+    },
+    {
+      "title": "Efamol Pure Evening Primrose Oil",
+      "url": "https://www.efamol.com/pages/efamol-pure-evening-primrose-oil",
+      "publisher": "Efamol",
+      "channel": "supplier_site",
+      "accessed": "2026-12-27",
+      "whatItContributes": "Rigel 種子、GLA 高 33%、英國 GMP。"
+    },
+    {
+      "title": "The Efamol Story",
+      "url": "https://www.efamol.com/pages/about-us",
+      "publisher": "Efamol",
+      "channel": "supplier_site",
+      "accessed": "2026-12-27",
+      "whatItContributes": "1978 年推出、Rigel 品種，以及 2026 年 Omega Femme。"
+    },
+    {
+      "title": "Evening primrose oil rheumatoid arthritis trial 1988",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2833184/",
+      "publisher": "Annals of the Rheumatic Diseases",
+      "channel": "paper",
+      "accessed": "2026-12-27",
+      "whatItContributes": "每日 540 mg GLA。Efamol 提供膠囊。"
+    },
+    {
+      "title": "New Zealand Plant Variety Rights Journal No. 116",
+      "url": "https://www.iponz.govt.nz/assets/pdf/PVR/PVR-Journal/PVR-Journal-No-116-published-14-Jan-2009.pdf",
+      "publisher": "Intellectual Property Office of New Zealand",
+      "channel": "patent",
+      "accessed": "2026-12-27",
+      "whatItContributes": "Rigel 品種權授予號 1085，權利人 Efamol Ltd。"
+    },
+    {
+      "title": "漢馨月見草油",
+      "url": "https://www.hansient.com.tw/product/%e6%9c%88%e8%a6%8b%e8%8d%89%e6%b2%b9/",
+      "publisher": "漢馨科技",
+      "channel": "other",
+      "accessed": "2026-12-27",
+      "whatItContributes": "一般月見草油，原廠寫 Hansient。沒有寫 Efamol。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-27",
+    "notes": "從 Efamol 2026-09-04 Omega Femme 稿進到 Rigel 產品頁、1988 年試驗、紐西蘭品種權期刊與台灣一般月見草油頁。琉璃苣油是另一張卡。"
+  }
+}

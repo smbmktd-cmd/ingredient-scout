@@ -1,0 +1,173 @@
+{
+  "id": "polycan",
+  "example": false,
+  "names": {
+    "commonZh": "黑酵母胞外多醣（β-1,3/1,6-葡聚醣）",
+    "commonEn": "black yeast extracellular polysaccharide (beta-1,3/1,6-glucan)",
+    "trade": "Polycan（Glucan Corporation 的商品名。頁上寫 Polycan®。北美由 Anderson Advanced Ingredients 供應。不是已收錄的酵母細胞壁 Wellmune 或燕麥麩 OatWell）",
+    "scientific": "Aureobasidium pullulans SM-2001。仕琦頁與良勵頁都寫這個菌株。不是普魯蘭膠，也不是啤酒酵母 Saccharomyces cerevisiae 細胞壁葡聚醣。"
+  },
+  "supply": {
+    "supplierName": "Glucan Corporation（Anderson Advanced Ingredients 產品頁寫北美供應。仕琦頁寫產地韓國、來自 G.L.U.C.A.N）",
+    "supplierCountry": "韓國",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "良勵生物科技有限公司（頁面分類寫品牌原料代理，並列 Polycan）。仕琦股份有限公司（產品頁列出黑酵母發酵物 Polycan®，首頁自述獨家代理多國原料，產品頁沒有寫 Polycan 獨家）",
+    "relationshipNote": "2026-12-27 以 Polycan、Polycan®、黑酵母、Aureobasidium pullulans、Glucan Corporation、Anderson Advanced Ingredients，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Anderson 產品頁、SupplySide 展商頁、仕琦產品頁、仕琦關於頁、良勵中英文頁、展昭 2027 仕琦展品頁、統園機能性素材頁、登盛原料總覽、漢馨機能油脂頁。良勵頁標題寫品牌原料代理，內文寫 Glucan Corporation 製造。仕琦頁寫來自韓國 G.L.U.C.A.N，首頁自述獨家代理，這是該公司自述，不能升格成原廠證實的獨家。兩家都留下，不判定誰是獨家。統園頁有 Wellmune，沒有 Polycan。登盛有燕麥 Beta 葡聚糖，沒有 Polycan。發布前又以「Polycan 台灣代理」「黑酵母 經銷」「Aureobasidium Taiwan distributor」複查，仍是仕琦與良勵的產品頁。查核日 2026-12-27。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "Polycan 與黑酵母在原料是 0 筆。β-聚葡萄糖有兩筆：id 17360 是大麥、燕麥、黑麥、小麥來源；id 17548 寫由 Aureobasidium pullulans、Saccharomyces cerevisiae 製成，沒有未確認標記。這張卡對到微生物來源那一筆，不是穀物那一筆。查詢日 2026-12-27。",
+    "lookupDate": "2026-12-27",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Polycan",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。黑酵母同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "β-聚葡萄糖",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "β-聚葡萄糖",
+        "restrictionNote": "id 17360 備註寫由大麥、燕麥、黑麥、小麥所製取。id 17548 備註寫由 Aureobasidium pullulans、Saccharomyces cerevisiae 為來源製成。",
+        "unconfirmedSafety": false,
+        "note": "Aureobasidium 關鍵字同樣命中 id 17548，以及普魯蘭膠 id 17544。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Polycan",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。β-聚葡萄糖、Aureobasidium 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "Polycan",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 Polycan。資料時間戳 fetched 2026-12-27 06:00，detailsScraped 2026-12-25 06:07。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-27 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。β-聚葡萄糖依查詢助手 details id 17548，並以食藥署開放資料 InfoId 4 交叉看到同一筆 Aureobasidium 來源。Polycan 在開放資料 0 筆。資料時間 2026-12-27 06:00。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Anderson 產品頁：寫 Polycan 是黑酵母發酵的後生元多醣，並列骨骼、肌肉、關節與免疫。頁上寫 25% β-1,3/1,6-glucan、每日 150 mg。這些是供應商頁的句子。",
+      "PubMed 30002717：76 人、每日一粒 Aureobasidium 胞外多醣、八週。感冒與流感症狀持續時間短於安慰劑。摘要沒有寫商品名 Polycan。",
+      "良勵頁：寫建議用量每日 120 mg、β-葡聚醣 13%。與 Anderson 頁的 150 mg、25% 不一致，兩處都留下。"
+    ],
+    "suggestedDosage": "Anderson 產品頁寫每日 150 mg。2018 年感冒試驗用每日一粒、八週，摘要沒有寫毫克。良勵頁寫每日 120 mg。",
+    "dosageNote": "150 mg 與 120 mg 都是供應商或經銷頁的句子，不是平台上限。id 17548 沒有寫每日毫克。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "KR100443209B1 베타 글루칸을 생산하는 아우레오바시디움 속 변이주",
+        "url": "https://patents.google.com/patent/KR20030039872A",
+        "note": "公開號 KR20030039872A，2004-08-04 核准為 KR100443209B1。Google Patents 寫 Expired - Lifetime，預期屆期 2021-11-16。申請人寫株式會社 Glucan。說明書用 Aureobasidium pullulans SM-2001（KCCM 10307）。讀取日 2026-12-27。"
+      },
+      {
+        "title": "US20250134942A1 Composition for improving muscle strength",
+        "url": "https://patents.google.com/patent/US20250134942A1/en",
+        "note": "2025-05-01 公開。Google Patents 寫 Pending。申請人寫 GLUCAN Inc。請求項用 SM2001 發酵物。讀取日 2026-12-27。"
+      }
+    ],
+    "note": "仕琦與良勵頁都寫有專利。這次打開菌株案已屆期，美國肌肉案仍寫 Pending。沒有核台灣對應案。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Ingestion of Exopolymers from Aureobasidium pullulans Reduces the Duration of Cold and Flu Symptoms",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30002717/",
+        "note": "2018 年隨機雙盲安慰劑對照。76 人、八週。讀取日 2026-12-27。"
+      }
+    ],
+    "note": "Anderson 頁另列骨骼、肌少與關節試驗標題。這張卡只標這篇已讀摘要的人體試驗。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.chanchao.com.tw/exhibitorservicefiles/products/DMCB2026_218715_217491_L.webp",
+      "localPath": "assets/polycan-chanchao.jpg",
+      "caption": "展昭 2027 亞洲生技大展仕琦展品頁的 Polycan 圖。讀取日 2026-12-27 可下載，本地轉成 JPEG。",
+      "source": "exhibition"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Anderson Advanced Ingredients SupplySide Global 2026 booth",
+      "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=152541&FromPage=Exhibitors.aspx&IndexInList=54&ListByBooth=true&Nav=False&ParentBoothID=",
+      "publisher": "SupplySide Global",
+      "channel": "exhibition",
+      "accessed": "2026-12-27",
+      "whatItContributes": "攤位 4248 品牌欄列出 Polycan®。"
+    },
+    {
+      "title": "Polycan® Beta Glucan",
+      "url": "https://advancedingredients.com/product/polycan",
+      "publisher": "Anderson Advanced Ingredients",
+      "channel": "supplier_site",
+      "accessed": "2026-12-27",
+      "whatItContributes": "黑酵母發酵、25% β-葡聚醣、每日 150 mg，以及四篇試驗標題。"
+    },
+    {
+      "title": "Aureobasidium exopolymer cold and flu trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30002717/",
+      "publisher": "PubMed",
+      "channel": "paper",
+      "accessed": "2026-12-27",
+      "whatItContributes": "76 人、八週。症狀持續時間。"
+    },
+    {
+      "title": "KR20030039872A",
+      "url": "https://patents.google.com/patent/KR20030039872A",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-27",
+      "whatItContributes": "SM-2001 菌株案，狀態寫已屆期。"
+    },
+    {
+      "title": "黑酵母發酵物 Polycan®",
+      "url": "https://www.skyrich.com.tw/product.php?act=view&no=10",
+      "publisher": "仕琦股份有限公司",
+      "channel": "other",
+      "accessed": "2026-12-27",
+      "whatItContributes": "列出 Polycan，並寫來自韓國 G.L.U.C.A.N 與菌株 SM-2001。"
+    },
+    {
+      "title": "黑酵母葡聚糖 Polycan",
+      "url": "https://www.pharmachief.com.tw/news_detail/92.htm",
+      "publisher": "良勵生物科技",
+      "channel": "other",
+      "accessed": "2026-12-27",
+      "whatItContributes": "品牌原料代理分類，規格寫 β-葡聚醣 13%、每日 120 mg。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-27",
+    "notes": "從 SupplySide Global 2026 Anderson 展商頁看到 Polycan，再對產品頁、2018 年試驗、韓國菌株專利與仕琦、良勵頁。Wellmune 與 OatWell 是其他來源的葡聚醣，沒有併進這張卡。"
+  }
+}

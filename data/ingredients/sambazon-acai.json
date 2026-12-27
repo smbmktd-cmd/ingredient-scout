@@ -1,0 +1,154 @@
+{
+  "id": "sambazon-acai",
+  "example": false,
+  "names": {
+    "commonZh": "巴西莓果實（冷凍果泥與果昔碗用）",
+    "commonEn": "acai fruit (frozen puree for bowls)",
+    "trade": "SAMBAZON（消費品牌，頁上寫 SAMBAZON®。這次沒有看到另一個獨立原料商標。不是已收錄的西印度櫻桃 Acerowell）",
+    "scientific": "Euterpe oleracea Mart.。平台巴西莓這一筆的部位是果實。不是未確認的 Euterpe precatoria，也不是 2022 年試驗用的 Euterpe edulis。"
+  },
+  "supply": {
+    "supplierName": "SAMBAZON（2026-11-10 稿寫加州 San Clemente，並寫在亞馬遜設加工廠）",
+    "supplierCountry": "美國",
+    "relationship": "unknown",
+    "taiwanPartyName": "好市多台灣（2021 年今購百科寫賣場有 SAMBAZON 冷凍有機巴西莓果昔；2026-12-28 好市多線上 Sambazon 分類沒有商品）。優杏、綠茵、S.F.S. 有一般巴西莓萃取，沒有寫 SAMBAZON",
+    "relationshipNote": "2026-12-28 以 SAMBAZON、Sambazon、巴西莓、acai、açaí、Euterpe oleracea，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 SAMBAZON 收購稿、FoodNavigator 稿、好市多線上分類、今購百科、優杏巴西莓頁、綠茵代理目錄、S.F.S. Acai 頁、BOTO 歷史頁、NIKO 日本代理頁。好市多是成品零售線索，不是原料代理。優杏頁寫學名 Euterpe oleracea，沒有寫 SAMBAZON。綠茵目錄寫巴西莓萃取（美國），沒有寫 SAMBAZON。S.F.S. 寫 Naturex 的 Acai LE ws。BOTO 寫 2008 年成為韓國獨家經銷，NIKO 寫日本銷售代理，都不是台灣公司。同化合物不等於這個品牌的代理。發布前又以「SAMBAZON 台灣代理」「巴西莓 經銷」「acai Taiwan distributor」複查，仍沒有把 SAMBAZON 寫成台灣原料代理的頁。查核日 2026-12-28。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "巴西莓（id 16924）有列，學名 Euterpe oleracea Mart.，部位果實，沒有未確認標記。Euterpe precatoria 是未確認分類，不是這張卡。SAMBAZON 商品名是 0 筆。查詢日 2026-12-28。",
+    "lookupDate": "2026-12-28",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "巴西莓",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "巴西莓",
+        "restrictionNote": "id 16924。外文名 Acai。學名 Euterpe oleracea Mart.。部位果實。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "acai、Euterpe oleracea 命中同一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "SAMBAZON",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "品牌名 0 筆。Euterpe precatoria 另列未確認，沒有中文名。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "巴西莓",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。SAMBAZON 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "巴西莓",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有巴西莓。資料時間戳 2026-12-28 06:08。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-28 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。巴西莓依查詢助手 details id 16924，並以食藥署開放資料 InfoId 4 交叉看到同一筆果實列名。SAMBAZON 在開放資料 0 筆。資料時間 2026-12-28 06:08。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "SAMBAZON 2026-11-10 收購稿：寫公司是美國冷凍巴西莓品牌，果實野生採自亞馬遜，並取得 Regenerative Organic Certified。這是公司稿的句子。",
+      "FoodNavigator 2026-03-30：寫 SAMBAZON 是全球最大巴西莓品牌之一，日本為成長市場。稿上沒有寫每日克數。",
+      "Journal of Agricultural and Food Chemistry 2008，PMID 18693743：12 名健康成人、巴西莓果泥或澄清汁 7 mL/kg。花青素可在血漿測得，果泥組血漿抗氧化能力上升。摘要沒有寫 SAMBAZON。"
+    ],
+    "suggestedDosage": "2008 年試驗用每公斤體重 7 mL 果泥或果汁。SAMBAZON 這次打開的頁沒有寫每日毫克。今購百科寫好市多包裝是 100 公克乘 10 入、巴西莓比例 77%。",
+    "dosageNote": "7 mL/kg 是文獻劑量，不是平台上限。巴西莓果實列名沒有每日毫克限制。100 公克是 2021 年零售包裝，不是原料規格。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-28 沒有對到 SAMBAZON 名下、且這次打開核過的發明專利號。商標與有機認證不是這次的專利結論，所以不寫成無專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Pharmacokinetics of anthocyanins and antioxidant effects after the consumption of anthocyanin-rich acai juice and pulp (Euterpe oleracea Mart.) in human healthy volunteers",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18693743/",
+        "note": "J Agric Food Chem 2008。PMID 18693743。12 人急性交叉。讀取日 2026-12-28。"
+      }
+    ],
+    "note": "這張卡標這篇已讀摘要的人體試驗。試驗用的是巴西莓果泥與果汁，沒有寫 SAMBAZON。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.sambazon.com/cdn/shop/files/EnjoyTheDelicousPowersOfAcai_DefaultMetaImageV2.jpg?v=1738620841&width=1000",
+      "localPath": "assets/sambazon-acai.jpg",
+      "caption": "SAMBAZON 官網巴西莓果昔碗圖。讀取日 2026-12-28 可下載，為 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SAMBAZON Acquires Pitaya Foods, Building a Tropical Superfruits Platform",
+      "url": "https://www.sambazon.com/blogs/lifestyle/sambazon%C2%AE-acquires-pitaya-foods-building-a-tropical-superfruits-platform",
+      "publisher": "SAMBAZON",
+      "channel": "news",
+      "accessed": "2026-12-28",
+      "whatItContributes": "2026-11-10。收購稿寫巴西莓仍是業務核心，並寫野生採收與亞馬遜加工廠。"
+    },
+    {
+      "title": "Açai leader SAMBAZON eyes Japan, Middle East to drive next growth phase",
+      "url": "https://www.foodnavigator.com/Article/2026/03/30/acai-leader-sambazon-eyes-japan-middle-east-to-drive-next-growth-phase/",
+      "publisher": "FoodNavigator",
+      "channel": "news",
+      "accessed": "2026-12-28",
+      "whatItContributes": "2026-03-30。寫亞馬遜加工、日本成長，以及果實需在短時間內加工。"
+    },
+    {
+      "title": "Acai anthocyanin pharmacokinetics 2008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18693743/",
+      "publisher": "Journal of Agricultural and Food Chemistry",
+      "channel": "paper",
+      "accessed": "2026-12-28",
+      "whatItContributes": "12 人、7 mL/kg。花青素吸收與血漿抗氧化能力。"
+    },
+    {
+      "title": "巴西莓萃取物",
+      "url": "https://www.opure.org/view-product.php?id=100",
+      "publisher": "台灣優杏生物科技",
+      "channel": "other",
+      "accessed": "2026-12-28",
+      "whatItContributes": "列出巴西莓與學名 Euterpe oleracea。沒有寫 SAMBAZON。"
+    },
+    {
+      "title": "Costco好市多 SAMBAZON 冷凍有機巴西莓果昔",
+      "url": "https://www.daybuy.tw/costco/32141/",
+      "publisher": "今購百科",
+      "channel": "other",
+      "accessed": "2026-12-28",
+      "whatItContributes": "2021-04-16。寫好市多曾賣 SAMBAZON 冷凍果昔、巴西莓 77%。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-28",
+    "notes": "從 SAMBAZON 2026-11-10 收購稿與 FoodNavigator 2026-03-30 報導進到 2008 年人體試驗、台灣一般巴西莓原料頁與好市多零售紀錄。Euterpe precatoria 未確認，沒有併進這張卡。"
+  }
+}

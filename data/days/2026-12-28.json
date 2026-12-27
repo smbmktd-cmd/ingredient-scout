@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-28",
+  "example": false,
+  "title": "2026-12-28 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：SAMBAZON 巴西莓為新聞；GlycOmega、GreenIuronic 為展覽；NovaSoy、MEG-3 為產業報導。未收未確認項目：石榴果皮、石榴籽油、槐花、Euterpe precatoria、荔枝花、假馬齒莧、PQQ。GlycOmega 不是藍貽貝 MussLift。MEG-3 不是 Cetoleic 2040。GreenIuronic 不是 Hyabest。NovaSoy 不是 NaturEQ。SAMBAZON 不是 Euterpe precatoria。",
+  "picks": [
+    "sambazon-acai",
+    "glycomega",
+    "greeniuronic",
+    "novasoy",
+    "meg-3"
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "greeniuronic",
+  "example": false,
+  "names": {
+    "commonZh": "銀耳子實體萃取（高分子量多醣）",
+    "commonEn": "Tremella fuciformis fruiting-body extract (high-molecular-weight polysaccharide)",
+    "trade": "GreenIuronic（Vivatis Pharma 的商品名。頁上寫 GreenIuronic®。和聚頁寫 Greenluronic®。兩種拼法都留下。不是已收錄的 Hyabest 發酵透明質酸鈉）",
+    "scientific": "Tremella fuciformis Berk.。荃新與和聚頁都寫這個學名，部位子實體。平台白木耳、銀耳這一筆的部位也是子實體。不是黃金銀耳 Tremella mesenterica。"
+  },
+  "supply": {
+    "supplierName": "Vivatis Pharma GmbH（專利頁寫漢堡。和聚頁寫廠牌 Vivatis、產地義大利。荃新產品頁寫產地德國，食品展頁寫產地義大利）",
+    "supplierCountry": "德國",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "台灣荃新股份有限公司（2025-08-18 稿自述獨家代理 GreenIuronic®，產品頁列出該商品）。和聚國際生醫材料有限公司（產品頁列出 Greenluronic®，關於頁自述代理國際原料，沒有寫獨家）。和司特有一般銀耳萃取物，沒有寫 GreenIuronic",
+    "relationshipNote": "2026-12-28 以 GreenIuronic、Greenluronic、GreenIuronic®、銀耳、白木耳、Tremella fuciformis、Vivatis，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Vivatis 產品頁、和聚產品頁、和聚關於頁、荃新产品頁、荃新介紹稿、台北國際食品展產品頁、和司特銀耳萃取頁。荃新稿寫獨家代理，這是該公司自述，原廠這次打開的頁沒有點名荃新，不升格成原廠證實的獨家。和聚頁列出 Greenluronic，關於頁寫代理國際原料。兩家都留下，不判定誰是獨家。產地德國與義大利的句子不一致，都留下。和司特頁是一般銀耳萃取，沒有寫這個商品名。發布前又以「GreenIuronic 台灣代理」「白木耳萃取 經銷」「Tremella Taiwan distributor」複查，仍是荃新與和聚頁。查核日 2026-12-28。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "白木耳、銀耳（id 17478）有列，學名 Tremella fuciformis Berk.，部位子實體，沒有未確認標記。GreenIuronic 商品名是 0 筆。黃金銀耳是另一筆，不是這張卡。查詢日 2026-12-28。",
+    "lookupDate": "2026-12-28",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "銀耳",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "白木耳；銀耳",
+        "restrictionNote": "id 17478。學名 Tremella fuciformis Berk.。部位子實體。備註空白。另一筆是黃金銀耳。",
+        "unconfirmedSafety": false,
+        "note": "白木耳命中同一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "GreenIuronic",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。Greenluronic 同樣 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "銀耳",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。GreenIuronic 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "銀耳",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有銀耳。資料時間戳 2026-12-28 06:08。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-28 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。銀耳依查詢助手 details id 17478，並以食藥署開放資料 InfoId 4 交叉看到同一筆子實體列名。GreenIuronic 在開放資料 0 筆。資料時間 2026-12-28 06:08。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "台北國際食品展產品頁：寫 GreenIuronic 是白木耳萃取，多醣高於 80%，分子量 1500 至 4000 kDa，皮膚 100 mg／天、關節 200 mg／天。這些是展場頁的句子。",
+      "Vivatis 產品頁：寫水萃取、高分子量，並寫有 in-vivo 研究。這次打開的論文是體外，沒有對到人體試驗全文。",
+      "International Journal of Molecular Sciences 2022，PMID 35897688：體外腸道屏障與軟骨細胞模型。作者寫 GreenIuronic 可穿過屏障，並寫還需要人體研究。"
+    ],
+    "suggestedDosage": "食品展頁寫皮膚每日 100 mg、關節每日 200 mg。Vivatis 概念頁寫同樣兩個數字。這次沒有打開點名 GreenIuronic 的人體試驗劑量。",
+    "dosageNote": "100 mg 與 200 mg 是展場與供應商句子，不是平台上限。銀耳子實體列名沒有每日毫克限制。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "WO2021250566A1 Process for extracting a hyaluronic acid from a fungus, a hyaluronic acid of plant origin and use thereof",
+        "url": "https://patents.google.com/patent/WO2021250566A1/en",
+        "note": "2021-12-16 公開。申請人寫 Vivatis Pharma GmbH。請求項用真菌來源製備玻尿酸或其鹽，實施例寫 Tremella fuciformis。讀取日 2026-12-28。"
+      }
+    ],
+    "note": "食品展頁與荃新頁都寫有專利。這次打開 WO2021250566A1。請求項分子量寫 10 至 600 kDa，與產品頁 1500 至 4000 kDa 不一致，兩處都留下。沒有核台灣對應案。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "New Hyaluronic Acid from Plant Origin to Improve Joint Protection—An In Vitro Study",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9332867/",
+        "note": "Int J Mol Sci 2022。PMID 35897688。體外。讀取日 2026-12-28。"
+      }
+    ],
+    "note": "這次沒有打開點名 GreenIuronic 的人體試驗。荃新稿寫人體臨床，這次沒有對到那篇全文，所以不標 clinical。"
+  },
+  "evidenceLevels": [
+    "in_vitro",
+    "cell"
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/www.taiwantradeshow.com.tw/product/202604/T-12534167.jpg",
+      "localPath": "assets/greeniuronic-foodtaipei.jpg",
+      "caption": "台北國際食品展荃新 GreenIuronic 產品圖。讀取日 2026-12-28 可下載，為 JPEG。",
+      "source": "exhibition"
+    }
+  ],
+  "sources": [
+    {
+      "title": "台北國際食品展 GreenIuronic® 專利白木耳萃取",
+      "url": "https://www.foodtaipei.com.tw/zh-tw/product/CBA4659B8C39B7F7890EB16A13D63688C518958DC78BBE87/info.html",
+      "publisher": "台北國際食品展",
+      "channel": "exhibition",
+      "accessed": "2026-12-28",
+      "whatItContributes": "2026-04-23。荃新攤位 A0628。劑量 100 mg 與 200 mg，產地寫義大利。"
+    },
+    {
+      "title": "GreenIuronic® - High Molecular Weight",
+      "url": "https://en.vivatis.de/greeniuronic-high-molecular-weight/",
+      "publisher": "Vivatis Pharma",
+      "channel": "supplier_site",
+      "accessed": "2026-12-28",
+      "whatItContributes": "銀耳水萃取、高分子量，並寫 in-vivo 研究。"
+    },
+    {
+      "title": "GreenIuronic in vitro joint study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9332867/",
+      "publisher": "International Journal of Molecular Sciences",
+      "channel": "paper",
+      "accessed": "2026-12-28",
+      "whatItContributes": "體外腸道屏障與軟骨細胞。作者寫需要人體研究。"
+    },
+    {
+      "title": "WO2021250566A1",
+      "url": "https://patents.google.com/patent/WO2021250566A1/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-28",
+      "whatItContributes": "Vivatis 的真菌來源玻尿酸製程公開案。"
+    },
+    {
+      "title": "GreenIuronic 德國白木耳萃取",
+      "url": "https://newin.com.tw/materials/9420/",
+      "publisher": "台灣荃新",
+      "channel": "other",
+      "accessed": "2026-12-28",
+      "whatItContributes": "列出 GreenIuronic，產地寫德國，多醣高於 80%。"
+    },
+    {
+      "title": "銀耳萃取 Greenluronic®",
+      "url": "https://www.hg-bio.com.tw/products/greenluronic/",
+      "publisher": "和聚國際生醫材料",
+      "channel": "other",
+      "accessed": "2026-12-28",
+      "whatItContributes": "列出 Greenluronic，產地寫義大利。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-28",
+    "notes": "從台北國際食品展荃新產品頁看到 GreenIuronic，再對 Vivatis 頁、2022 年體外試驗、WO2021250566A1 與和聚頁。Hyabest 是發酵透明質酸鈉，沒有併進這張卡。"
+  }
+}

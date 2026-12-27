@@ -1,0 +1,154 @@
+{
+  "id": "meg-3",
+  "example": false,
+  "names": {
+    "commonZh": "濃縮魚油（EPA 與 DHA）",
+    "commonEn": "concentrated fish oil (EPA and DHA)",
+    "trade": "MEG-3（頁上寫 MEG-3®。dsm-firmenich 現行頁仍列這個商品名。宸品頁寫 KD Pharma。赫而司成品名是皇鑽®魚油。不是已收錄的 Cetoleic 2040、life'sDHA 或磷蝦油）",
+    "scientific": "不適用單一魚種學名。赫而司成品頁寫小型魚、鯷魚與沙丁魚。平台魚油這一筆學名欄空白，備註寫來源為傳統可供食用之魚類。"
+  },
+  "supply": {
+    "supplierName": "dsm-firmenich（現行產品頁列 MEG-3®。2012 年試驗寫 Ocean Nutrition Canada。宸品品牌頁寫 KD Pharma）",
+    "supplierCountry": "加拿大／荷蘭（頁面用詞不一致，都留下）",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "宸品股份有限公司（產品頁自述獨家代理 MEG-3® 魚油）。創百股份有限公司（2018-04-29 稿寫 DSM 授權成為經銷商，並列 MEG-3® Ultra）。晟桂草本科研股份有限公司（產品頁列出 MEG-3® 粉狀魚油，沒有寫代理）。台灣赫而司有限公司（成品皇鑽頁寫 MEG-3 原廠商標授權，成品採用不等於原料代理）",
+    "relationshipNote": "2026-12-28 以 MEG-3、MEG-3®、MEG-3 Ultra、魚油、fish oil、EPA、DHA、dsm-firmenich、KD Pharma、Ocean Nutrition，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 dsm-firmenich 產品頁、宸品產品頁、宸品 KD Pharma 品牌頁、創百授權稿、晟桂產品頁、赫而司成品頁。宸品頁寫獨家代理，這是該公司自述，原廠這次打開的頁沒有點名宸品，不升格成原廠證實的獨家。創百稿寫 DSM 授權經銷，並列 MEG-3 Ultra。晟桂頁列出商品，沒有寫代理。赫而司是成品。三處原料頁都留下，不判定誰是獨家。發布前又以「MEG-3 台灣代理」「魚油 經銷」「MEG-3 Taiwan distributor」複查，仍是宸品、創百、晟桂與赫而司頁。查核日 2026-12-28。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "魚油（id 16601）有列，沒有未確認標記。備註寫來源為傳統可供食用之魚類，一般食品每日 EPA 與 DHA 合計 2 公克以下。MEG-3 商品名是 0 筆。查詢日 2026-12-28。",
+    "lookupDate": "2026-12-28",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "魚油",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "魚油",
+        "restrictionNote": "id 16601。外文名 Fish oil。學名欄空白。備註寫一般食品每日 EPA 與 DHA 合計 2 公克以下。",
+        "unconfirmedSafety": false,
+        "note": "Fish oil 命中同一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "MEG-3",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "魚油",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。MEG-3 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "魚油",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有魚油。資料時間戳 2026-12-28 06:08。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-28 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。魚油依查詢助手 details id 16601，並以食藥署開放資料 InfoId 4 交叉看到 EPA 加 DHA 每日 2 公克限制。MEG-3 在開放資料 0 筆。資料時間 2026-12-28 06:08。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "dsm-firmenich 產品頁：寫 MEG-3 魚油提供 EPA 與 DHA，並列心血管相關句子。這些是供應商頁的句子。",
+      "宸品頁：寫 MEG-3 30 含 30% EPA+DHA，濃縮規格最高 50%，並有 Powder-loc 魚油粉。",
+      "JAMA 2012，PMID 22550196：201 名血液透析患者、每日 4 粒各 1 g 魚油或安慰劑、十二個月。全文寫魚油是 MEG-3，每粒 EPA 400 mg、DHA 200 mg。主要終點沒有顯著差異。移植血管失敗率與血栓事件較低。"
+    ],
+    "suggestedDosage": "JAMA 2012 試驗用每日 4 g 魚油，合計 EPA 1.6 g 加 DHA 0.8 g。赫而司成品頁寫一般保養每日 2 顆，每顆 EPA 330 mg、DHA 220 mg。平台一般食品每日 EPA 與 DHA 合計 2 公克以下。",
+    "dosageNote": "4 g 是文獻劑量。該試驗的 EPA 加 DHA 合計 2.4 g，高於這次抄到的一般食品上限。2 公克是平台限制，不是供應商建議。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-28 沒有對到 MEG-3 名下、且這次打開核過的發明專利號。赫而司頁寫分子蒸餾專利，沒有寫專利號。所以不寫成無專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effect of fish oil supplementation on graft patency and cardiovascular events among patients with new synthetic arteriovenous hemodialysis grafts: a randomized controlled trial",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22550196/",
+        "note": "JAMA 2012。PMID 22550196。PMC 全文寫 MEG-3。讀取日 2026-12-28。"
+      }
+    ],
+    "note": "PubMed 摘要沒有寫商品名。商品名來自這次打開的 PMC 全文。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.champion-bio.com/upload/catalog_list_pic/twL_catalog_23J17_5bwu6yrtws.webp",
+      "localPath": "assets/meg3-champion.jpg",
+      "caption": "宸品 MEG-3 產品頁軟膠囊圖。讀取日 2026-12-28 可下載，本地轉成 JPEG。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MEG-3®",
+      "url": "https://www.dsm-firmenich.com/en/businesses/taste-texture-health/markets-products/dairy/fresh-dairy-fermented/meg-3.html",
+      "publisher": "dsm-firmenich",
+      "channel": "industry_report",
+      "accessed": "2026-12-28",
+      "whatItContributes": "現行產品頁仍列 MEG-3 魚油與 EPA、DHA。"
+    },
+    {
+      "title": "MEG-3® 魚油原料供應",
+      "url": "https://www.champion-bio.com/tw/product-detail/fish_oil/",
+      "publisher": "宸品股份有限公司",
+      "channel": "other",
+      "accessed": "2026-12-28",
+      "whatItContributes": "自述獨家代理，並列 30% 與最高 50% 規格。"
+    },
+    {
+      "title": "DSM 帝斯曼公司授權創百成為經銷商",
+      "url": "https://www.chambio.com/news/authorized-by-dsm/",
+      "publisher": "創百股份有限公司",
+      "channel": "other",
+      "accessed": "2026-12-28",
+      "whatItContributes": "2018-04-29。寫 DSM 授權經銷，並列 MEG-3 Ultra。"
+    },
+    {
+      "title": "FISH trial fish oil hemodialysis grafts",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4046844/",
+      "publisher": "JAMA / PMC",
+      "channel": "paper",
+      "accessed": "2026-12-28",
+      "whatItContributes": "每日 4 g MEG-3。主要終點未達顯著。"
+    },
+    {
+      "title": "晟桂草本 MEG-3 粉狀魚油",
+      "url": "https://www.msunrich.com.tw/article_detail/188",
+      "publisher": "晟桂草本科研",
+      "channel": "other",
+      "accessed": "2026-12-28",
+      "whatItContributes": "列出 MEG-3 粉狀魚油。沒有寫代理。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-28",
+    "notes": "從 dsm-firmenich 的 MEG-3 產品頁進到 JAMA 試驗全文、宸品與創百頁。Cetoleic 2040 是鯨蠟烯酸濃縮，不是這張 EPA／DHA 卡。"
+  }
+}

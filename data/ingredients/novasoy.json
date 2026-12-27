@@ -1,0 +1,154 @@
+{
+  "id": "novasoy",
+  "example": false,
+  "names": {
+    "commonZh": "大豆異黃酮濃縮物",
+    "commonEn": "soy isoflavone concentrate",
+    "trade": "NovaSoy（ADM 的商品名。頁上寫 NovaSoy® 與 Novasoy®。NXT 目錄寫 Novasoy® by ADM。不是已收錄的 NaturEQ，也不是 Sharp-PS）",
+    "scientific": "Glycine max Merrill。平台大豆萃取物這一筆的部位是種子。不是大豆卵磷脂做成的磷脂醯絲胺酸，也不是非大豆發酵的 S-雌馬酚。"
+  },
+  "supply": {
+    "supplierName": "Archer Daniels Midland Company（ADM 頁寫大豆異黃酮。NXT 目錄寫 ADM）",
+    "supplierCountry": "美國",
+    "relationship": "unknown",
+    "taiwanPartyName": "宸品股份有限公司（產品頁列出 NovaSoy®，英文頁寫 Together with ADM，沒有寫代理或獨家）。新加坡商艾地盟亞太貿易股份有限公司台灣分公司（公司登記資料，這次沒有打開寫明 NovaSoy 的分公司產品頁）",
+    "relationshipNote": "2026-12-28 以 NovaSoy、Novasoy、NovaSoy®、大豆異黃酮、soy isoflavone、Glycine max、ADM，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 ADM 機能原料頁、NXT 目錄、宸品中英文產品頁、宸品品牌一覽、NOVASOY 商標頁、艾地盟台灣分公司登記頁。宸品頁列出 NovaSoy 並寫與 ADM 一起供應，沒有寫總代理或獨家。這是供應頁，不是原廠夥伴名單。艾地盟台灣分公司有登記，這次沒有打開該分公司自己的 NovaSoy 頁。同公司大豆蛋白代理不是這支異黃酮的代理。發布前又以「NovaSoy 台灣代理」「大豆異黃酮 經銷」「ADM isoflavone Taiwan distributor」複查，仍是宸品產品頁。查核日 2026-12-28。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "大豆萃取物、黃豆萃取物（id 16930）有列，學名 Glycine max Merrill，部位種子，沒有未確認標記。備註寫每日以異黃酮計 50 毫克。NovaSoy 商品名是 0 筆。添加物另有金雀異黃酮，那是合成品，不是這張種子萃取卡。查詢日 2026-12-28。",
+    "lookupDate": "2026-12-28",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "大豆萃取物",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "大豆萃取物；黃豆萃取物",
+        "restrictionNote": "id 16930。外文名 Soybean Extract。學名 Glycine max Merrill。部位種子。備註寫每日食用限量以異黃酮計為 50 毫克。",
+        "unconfirmedSafety": false,
+        "note": "黃豆萃取物命中同一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "NovaSoy",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "異黃酮",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "金雀異黃酮",
+        "restrictionNote": "添加物營養添加劑類。英文名 Synthetic Genistein。",
+        "unconfirmedSafety": false,
+        "note": "這是合成金雀異黃酮，不是 NovaSoy 種子萃取。NovaSoy 在添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "大豆萃取物",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有大豆萃取物。資料時間戳 2026-12-28 06:08。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-28 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。大豆萃取物依查詢助手 details id 16930，並以食藥署開放資料 InfoId 4 交叉看到異黃酮每日 50 毫克。NovaSoy 在開放資料 0 筆。資料時間 2026-12-28 06:08。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "NXT 目錄：寫 NovaSoy 是大豆異黃酮濃縮物，標準化染料木黃酮與大豆苷元，異黃酮至少 40%，並列 100 至 200 mg。這些是經銷目錄的句子。",
+      "宸品頁：寫建議用量每日 40 mg 大豆異黃酮。與 NXT 的 100 至 200 mg 不一致，兩處都留下。",
+      "Menopause 2013，PMID 23511704：130 名停經過渡期或停經婦女。膠囊含 Novasoy 400，由 ADM 製造並提供。最高劑量組與較高頻率組的夜間熱潮紅強度較低。作者寫還需要更大樣本。"
+    ],
+    "suggestedDosage": "宸品頁寫每日 40 mg 大豆異黃酮。NXT 目錄寫 100 至 200 mg。2013 年試驗用每日 33 至 200 mg 異黃酮。平台大豆萃取物每日以異黃酮計 50 毫克。",
+    "dosageNote": "40 mg 與 100 至 200 mg 都是供應商或經銷頁的句子。50 mg 是平台上限。NXT 與試驗的高劑量高於這次抄到的上限，不能寫成可直接使用。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-28 打開台灣商標資料，NOVASOY 註冊號 00923809，權利人 ADM，專用期限至 2031-01-15。商標不是這次的專利結論。沒有對到現行有效的 NovaSoy 發明專利號，所以不寫成無專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Impact of dose, frequency of administration, and equol production on efficacy of isoflavones for menopausal hot flashes: a pilot randomized trial",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23511704/",
+        "note": "Menopause 2013。PMID 23511704。膠囊由 ADM 提供 Novasoy 400。讀取日 2026-12-28。"
+      }
+    ],
+    "note": "這張卡標這篇已讀摘要、且寫明 Novasoy 400 的人體試驗。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://nxtingredients.com/wp-content/uploads/2025/05/Novasoy-by-ADM-Thumbnail-min.png",
+      "localPath": "assets/novasoy-nxt.jpg",
+      "caption": "NXT Ingredients 的 NovaSoy 目錄圖。讀取日 2026-12-28 可下載，本地轉成 JPEG。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Novasoy® by ADM: Women’s Health Ingredient",
+      "url": "https://nxtingredients.com/specialty-ingredient/novasoy-by-adm/",
+      "publisher": "NXT Ingredients",
+      "channel": "industry_report",
+      "accessed": "2026-12-28",
+      "whatItContributes": "異黃酮至少 40%，並列 100 至 200 mg。"
+    },
+    {
+      "title": "Natural-Source Health Solutions",
+      "url": "https://www.adm.com/en-us/products-services/human-nutrition/products/specialty-health-solutions/",
+      "publisher": "ADM",
+      "channel": "supplier_site",
+      "accessed": "2026-12-28",
+      "whatItContributes": "列出 NovaSoy 大豆異黃酮濃縮物。"
+    },
+    {
+      "title": "NovaSoy isoflavone hot flash pilot trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23511704/",
+      "publisher": "Menopause",
+      "channel": "paper",
+      "accessed": "2026-12-28",
+      "whatItContributes": "130 人。Novasoy 400。夜間熱潮紅強度。"
+    },
+    {
+      "title": "NovaSoy®大豆異黃酮",
+      "url": "https://www.champion-bio.com/tw/product-detail/novasoy_soy_isoflavones__3/",
+      "publisher": "宸品股份有限公司",
+      "channel": "other",
+      "accessed": "2026-12-28",
+      "whatItContributes": "列出 NovaSoy，建議每日 40 mg。沒有寫代理。"
+    },
+    {
+      "title": "NOVASOY 商標資訊",
+      "url": "https://www.findcompany.com.tw/trademark/00923809_088057405",
+      "publisher": "FindCompany 轉載智慧局資料",
+      "channel": "other",
+      "accessed": "2026-12-28",
+      "whatItContributes": "註冊號 00923809，權利人 ADM，專用期限 2031-01-15。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-28",
+    "notes": "從 NXT 的 NovaSoy 目錄進到 ADM 頁、2013 年試驗、宸品頁與商標資料。NaturEQ 寫不用大豆，Sharp-PS 是磷脂醯絲胺酸，都沒有併進這張卡。"
+  }
+}

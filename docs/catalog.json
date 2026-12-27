@@ -6,6 +6,810 @@
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-28",
+      "example": false,
+      "notes": "正式五筆。主管道：SAMBAZON 巴西莓為新聞；GlycOmega、GreenIuronic 為展覽；NovaSoy、MEG-3 為產業報導。未收未確認項目：石榴果皮、石榴籽油、槐花、Euterpe precatoria、荔枝花、假馬齒莧、PQQ。GlycOmega 不是藍貽貝 MussLift。MEG-3 不是 Cetoleic 2040。GreenIuronic 不是 Hyabest。NovaSoy 不是 NaturEQ。SAMBAZON 不是 Euterpe precatoria。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 SAMBAZON 2026-11-10 收購稿與 FoodNavigator 2026-03-30 報導進到 2008 年人體試驗、台灣一般巴西莓原料頁與好市多零售紀錄。Euterpe precatoria 未確認，沒有併進這張卡。",
+            "scoutDate": "2026-12-28"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "SAMBAZON 2026-11-10 收購稿：寫公司是美國冷凍巴西莓品牌，果實野生採自亞馬遜，並取得 Regenerative Organic Certified。這是公司稿的句子。",
+              "FoodNavigator 2026-03-30：寫 SAMBAZON 是全球最大巴西莓品牌之一，日本為成長市場。稿上沒有寫每日克數。",
+              "Journal of Agricultural and Food Chemistry 2008，PMID 18693743：12 名健康成人、巴西莓果泥或澄清汁 7 mL/kg。花青素可在血漿測得，果泥組血漿抗氧化能力上升。摘要沒有寫 SAMBAZON。"
+            ],
+            "dosageNote": "7 mL/kg 是文獻劑量，不是平台上限。巴西莓果實列名沒有每日毫克限制。100 公克是 2021 年零售包裝，不是原料規格。",
+            "suggestedDosage": "2008 年試驗用每公斤體重 7 mL 果泥或果汁。SAMBAZON 這次打開的頁沒有寫每日毫克。今購百科寫好市多包裝是 100 公克乘 10 入、巴西莓比例 77%。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "sambazon-acai",
+          "images": [
+            {
+              "caption": "SAMBAZON 官網巴西莓果昔碗圖。讀取日 2026-12-28 可下載，為 JPEG。",
+              "localPath": "assets/sambazon-acai.jpg",
+              "source": "official_site",
+              "url": "https://www.sambazon.com/cdn/shop/files/EnjoyTheDelicousPowersOfAcai_DefaultMetaImageV2.jpg?v=1738620841&width=1000"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這篇已讀摘要的人體試驗。試驗用的是巴西莓果泥與果汁，沒有寫 SAMBAZON。",
+            "refs": [
+              {
+                "note": "J Agric Food Chem 2008。PMID 18693743。12 人急性交叉。讀取日 2026-12-28。",
+                "title": "Pharmacokinetics of anthocyanins and antioxidant effects after the consumption of anthocyanin-rich acai juice and pulp (Euterpe oleracea Mart.) in human healthy volunteers",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/18693743/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "acai fruit (frozen puree for bowls)",
+            "commonZh": "巴西莓果實（冷凍果泥與果昔碗用）",
+            "scientific": "Euterpe oleracea Mart.。平台巴西莓這一筆的部位是果實。不是未確認的 Euterpe precatoria，也不是 2022 年試驗用的 Euterpe edulis。",
+            "trade": "SAMBAZON（消費品牌，頁上寫 SAMBAZON®。這次沒有看到另一個獨立原料商標。不是已收錄的西印度櫻桃 Acerowell）"
+          },
+          "patent": {
+            "note": "2026-12-28 沒有對到 SAMBAZON 名下、且這次打開核過的發明專利號。商標與有機認證不是這次的專利結論，所以不寫成無專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-28",
+              "channel": "news",
+              "publisher": "SAMBAZON",
+              "title": "SAMBAZON Acquires Pitaya Foods, Building a Tropical Superfruits Platform",
+              "url": "https://www.sambazon.com/blogs/lifestyle/sambazon%C2%AE-acquires-pitaya-foods-building-a-tropical-superfruits-platform",
+              "whatItContributes": "2026-11-10。收購稿寫巴西莓仍是業務核心，並寫野生採收與亞馬遜加工廠。"
+            },
+            {
+              "accessed": "2026-12-28",
+              "channel": "news",
+              "publisher": "FoodNavigator",
+              "title": "Açai leader SAMBAZON eyes Japan, Middle East to drive next growth phase",
+              "url": "https://www.foodnavigator.com/Article/2026/03/30/acai-leader-sambazon-eyes-japan-middle-east-to-drive-next-growth-phase/",
+              "whatItContributes": "2026-03-30。寫亞馬遜加工、日本成長，以及果實需在短時間內加工。"
+            },
+            {
+              "accessed": "2026-12-28",
+              "channel": "paper",
+              "publisher": "Journal of Agricultural and Food Chemistry",
+              "title": "Acai anthocyanin pharmacokinetics 2008",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18693743/",
+              "whatItContributes": "12 人、7 mL/kg。花青素吸收與血漿抗氧化能力。"
+            },
+            {
+              "accessed": "2026-12-28",
+              "channel": "other",
+              "publisher": "台灣優杏生物科技",
+              "title": "巴西莓萃取物",
+              "url": "https://www.opure.org/view-product.php?id=100",
+              "whatItContributes": "列出巴西莓與學名 Euterpe oleracea。沒有寫 SAMBAZON。"
+            },
+            {
+              "accessed": "2026-12-28",
+              "channel": "other",
+              "publisher": "今購百科",
+              "title": "Costco好市多 SAMBAZON 冷凍有機巴西莓果昔",
+              "url": "https://www.daybuy.tw/costco/32141/",
+              "whatItContributes": "2021-04-16。寫好市多曾賣 SAMBAZON 冷凍果昔、巴西莓 77%。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-28 以 SAMBAZON、Sambazon、巴西莓、acai、açaí、Euterpe oleracea，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 SAMBAZON 收購稿、FoodNavigator 稿、好市多線上分類、今購百科、優杏巴西莓頁、綠茵代理目錄、S.F.S. Acai 頁、BOTO 歷史頁、NIKO 日本代理頁。好市多是成品零售線索，不是原料代理。優杏頁寫學名 Euterpe oleracea，沒有寫 SAMBAZON。綠茵目錄寫巴西莓萃取（美國），沒有寫 SAMBAZON。S.F.S. 寫 Naturex 的 Acai LE ws。BOTO 寫 2008 年成為韓國獨家經銷，NIKO 寫日本銷售代理，都不是台灣公司。同化合物不等於這個品牌的代理。發布前又以「SAMBAZON 台灣代理」「巴西莓 經銷」「acai Taiwan distributor」複查，仍沒有把 SAMBAZON 寫成台灣原料代理的頁。查核日 2026-12-28。",
+            "supplierCountry": "美國",
+            "supplierName": "SAMBAZON（2026-11-10 稿寫加州 San Clemente，並寫在亞馬遜設加工廠）",
+            "taiwanPartyName": "好市多台灣（2021 年今購百科寫賣場有 SAMBAZON 冷凍有機巴西莓果昔；2026-12-28 好市多線上 Sambazon 分類沒有商品）。優杏、綠茵、S.F.S. 有一般巴西莓萃取，沒有寫 SAMBAZON"
+          },
+          "tfda": {
+            "evidenceNotes": "巴西莓（id 16924）有列，學名 Euterpe oleracea Mart.，部位果實，沒有未確認標記。Euterpe precatoria 是未確認分類，不是這張卡。SAMBAZON 商品名是 0 筆。查詢日 2026-12-28。",
+            "lookupDate": "2026-12-28",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-28 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。巴西莓依查詢助手 details id 16924，並以食藥署開放資料 InfoId 4 交叉看到同一筆果實列名。SAMBAZON 在開放資料 0 筆。資料時間 2026-12-28 06:08。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "巴西莓",
+                "matchedName": "巴西莓",
+                "note": "acai、Euterpe oleracea 命中同一筆。",
+                "restrictionNote": "id 16924。外文名 Acai。學名 Euterpe oleracea Mart.。部位果實。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "SAMBAZON",
+                "matchedName": "",
+                "note": "品牌名 0 筆。Euterpe precatoria 另列未確認，沒有中文名。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "巴西莓",
+                "matchedName": "",
+                "note": "添加物 0 筆。SAMBAZON 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "巴西莓",
+                "matchedName": "",
+                "note": "更新歷程沒有巴西莓。資料時間戳 2026-12-28 06:08。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 Aroma NZ 展商頁看到 GlycOmega，再對產品頁、2013 年試驗與台灣 Biolane、寵物成品頁。藍貽貝 MussLift 是另一個物種，沒有併進這張卡。",
+            "scoutDate": "2026-12-28"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Aroma 產品頁：寫 GlycOmega 是紐西蘭綠唇貽貝粉，含 omega-3、GAG 與蛋白質，並列關節與活動。頁上寫脂質至少 8%。這些是供應商頁的句子。",
+              "SupplySide Global 2026 展商頁：寫 Aroma 供應人用與寵物用綠唇貽貝粉與油，品牌欄列出 GlycOmega-PLUS 與 GlycOmega-OIL。",
+              "Inflammopharmacology 2013，PMID 22821424：38 名膝骨關節炎患者、每日 3000 mg 全綠唇貽貝萃取或葡萄糖胺硫酸鹽、十二週。兩組 WOMAC 與 Lequesne 都改善。摘要沒有寫 GlycOmega。Nutrition Insight 2012-09-05 把同一研究寫成 GlycOmega PLUS。"
+            ],
+            "dosageNote": "3000 mg 是文獻劑量，不是平台上限。綠唇貽貝貝肉列名沒有每日毫克限制。200 mg 是寵物成品句子。",
+            "suggestedDosage": "2013 年試驗用每日 3000 mg 全綠唇貽貝萃取、十二週。Aroma 產品頁這次沒有寫每日毫克。維多麗寵物頁寫每 2 粒含 GlycOmega™ Perna 200 mg，那是犬用成品。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "glycomega",
+          "images": [
+            {
+              "caption": "Aroma NZ 的 GlycOmega 產品頁粉末圖。讀取日 2026-12-28 可下載，本地轉成 JPEG。",
+              "localPath": "assets/glycomega-aroma.jpg",
+              "source": "official_site",
+              "url": "https://aromanz.com/cdn/shop/files/Rectangle_2662_f69b5c8b-fbc7-462f-9304-8e5965144ed5.png?v=1740002872"
+            }
+          ],
+          "literature": {
+            "note": "PubMed 摘要寫 whole GLM extract，沒有寫商品名。商品名來自 Nutrition Insight 對同一研究的報導。",
+            "refs": [
+              {
+                "note": "Inflammopharmacology 2013。PMID 22821424。每日 3000 mg、十二週。讀取日 2026-12-28。",
+                "title": "Green-lipped mussel extract (Perna canaliculus) and glucosamine sulphate in patients with knee osteoarthritis: therapeutic efficacy and effects on gastrointestinal microbiota profiles",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/22821424/"
+              },
+              {
+                "note": "2012-09-05。把該試驗寫成 GlycOmega PLUS。讀取日 2026-12-28。",
+                "title": "Mussel Extract Product Shown to Beat Glucosamine In Joint Pain Study",
+                "url": "https://www.nutritioninsight.com/news/mussel-extract-product-shown-to-beat-glucosamine-in-joint-pain-study.html"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "New Zealand green-lipped mussel powder",
+            "commonZh": "紐西蘭綠唇貽貝粉",
+            "scientific": "Perna canaliculus。Aroma 產品頁寫 green-lipped mussels (perna canaliculus)。平台綠唇貽貝這一筆的部位是貝肉。不是藍貽貝，也不是淡菜。",
+            "trade": "GlycOmega（Aroma NZ 的商品名。頁上寫 GlycOmega® 與 GlycOmega™。同公司另有 GlycOmega-Oil 與 Biolane，不是這張粉卡的另一個主名稱。不是已收錄的藍貽貝 MussLift）"
+          },
+          "patent": {
+            "note": "2026-12-28 沒有對到 Aroma NZ 名下、且這次打開核過的 GlycOmega 發明專利號。所以不寫成無專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-28",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global",
+              "title": "Aroma NZ SupplySide Global 2026 booth",
+              "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=155201&FromPage=Exhibitors.aspx&IndexInList=96&ListByBooth=true&Nav=False&ParentBoothID=",
+              "whatItContributes": "攤位 7126。品牌欄列出 GlycOmega-PLUS、GlycOmega-OIL 與 Biolane。"
+            },
+            {
+              "accessed": "2026-12-28",
+              "channel": "supplier_site",
+              "publisher": "Aroma NZ",
+              "title": "Green-lipped Mussel Powder (GlycOmega™)",
+              "url": "https://aromanz.com/products/green-lipped-mussel-powder-glycomega",
+              "whatItContributes": "Perna canaliculus、脂質至少 8%、粉劑 25 kg。"
+            },
+            {
+              "accessed": "2026-12-28",
+              "channel": "paper",
+              "publisher": "Inflammopharmacology",
+              "title": "Green-lipped mussel extract osteoarthritis trial 2013",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/22821424/",
+              "whatItContributes": "38 人、每日 3000 mg、十二週。摘要沒有寫商品名。"
+            },
+            {
+              "accessed": "2026-12-28",
+              "channel": "other",
+              "publisher": "維多麗／Pacifica",
+              "title": "維多麗關節保健嚼錠",
+              "url": "https://vet.pacifica.com.tw/products/%E7%B6%AD%E5%A4%9A%E9%BA%97-%E9%97%9C%E7%AF%80%E4%BF%9D%E5%81%A5%E5%9A%BC%E9%8C%A0%E4%B8%AD%E5%B0%8F%E5%9E%8B%E7%8A%AC-60%E7%B2%92",
+              "whatItContributes": "犬用成品列出 GlycOmega™ Perna 200 mg。不是原料代理頁。"
+            },
+            {
+              "accessed": "2026-12-28",
+              "channel": "other",
+              "publisher": "恒宜生技",
+              "title": "Biolane™ 紐西蘭綠貽貝",
+              "url": "https://www.hengyi-bio.com.tw/products-detail/91__4/",
+              "whatItContributes": "列出 Biolane 與學名 Perna canaliculus。沒有寫 GlycOmega。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-28 以 GlycOmega、GlycOmega-PLUS、Biolane、綠唇貽貝、綠貽貝、green-lipped mussel、Perna canaliculus、Aroma NZ，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Aroma 產品頁、SupplySide 展商頁、IEAT 商機頁、恒宜產品頁、展昭 2027 恒宜展品頁、濠隆成品頁、維多麗寵物頁、宸品凍乾綠貽貝頁、美隆水產品目錄、茂世動物萃取頁。維多麗是寵物成品。濠隆與恒宜寫的是 Biolane，不是 GlycOmega。宸品寫 Bio-Mer。IEAT 頁是紐西蘭商機窗口，聯絡人是紐西蘭貿易單位，不是台灣代理契約。同化合物不等於這個商品名的代理。發布前又以「GlycOmega 台灣代理」「綠唇貽貝 經銷」「Perna canaliculus Taiwan distributor」複查，仍沒有把 GlycOmega 寫成台灣原料代理的頁。查核日 2026-12-28。",
+            "supplierCountry": "紐西蘭",
+            "supplierName": "Aroma NZ Ltd（SupplySide 展商頁寫 Christchurch。產品頁寫 Marlborough 養殖）",
+            "taiwanPartyName": "維多麗寵物嚼錠頁列出綠唇貝萃取 GlycOmega™ Perna 200 mg，成品採用不等於原料代理。濠隆成品頁寫 Aroma 的 Biolane，沒有寫 GlycOmega。恒宜與展昭 2027 頁寫 Biolane，沒有寫 GlycOmega。宸品凍乾綠貽貝頁寫 Bio-Mer，沒有寫 Aroma"
+          },
+          "tfda": {
+            "evidenceNotes": "綠唇貽貝、紐西蘭殼菜蛤（id 16634）有列，學名 Perna canaliculus，部位貝肉，沒有未確認標記。GlycOmega 與 Aroma 是 0 筆。查詢日 2026-12-28。",
+            "lookupDate": "2026-12-28",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-28 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。綠唇貽貝依查詢助手 details id 16634，並以食藥署開放資料 InfoId 4 交叉看到同一筆貝肉列名。GlycOmega 在開放資料 0 筆。資料時間 2026-12-28 06:08。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "綠唇貽貝",
+                "matchedName": "綠唇貽貝；紐西蘭殼菜蛤",
+                "note": "Perna、green-lipped mussel 命中同一筆。",
+                "restrictionNote": "id 16634。外文名 Green Lipped Mussel。學名 Perna canaliculus。部位貝肉。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "GlycOmega",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "綠唇貽貝",
+                "matchedName": "",
+                "note": "添加物 0 筆。GlycOmega 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "綠唇貽貝",
+                "matchedName": "",
+                "note": "更新歷程沒有綠唇貽貝。資料時間戳 2026-12-28 06:08。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從台北國際食品展荃新產品頁看到 GreenIuronic，再對 Vivatis 頁、2022 年體外試驗、WO2021250566A1 與和聚頁。Hyabest 是發酵透明質酸鈉，沒有併進這張卡。",
+            "scoutDate": "2026-12-28"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "台北國際食品展產品頁：寫 GreenIuronic 是白木耳萃取，多醣高於 80%，分子量 1500 至 4000 kDa，皮膚 100 mg／天、關節 200 mg／天。這些是展場頁的句子。",
+              "Vivatis 產品頁：寫水萃取、高分子量，並寫有 in-vivo 研究。這次打開的論文是體外，沒有對到人體試驗全文。",
+              "International Journal of Molecular Sciences 2022，PMID 35897688：體外腸道屏障與軟骨細胞模型。作者寫 GreenIuronic 可穿過屏障，並寫還需要人體研究。"
+            ],
+            "dosageNote": "100 mg 與 200 mg 是展場與供應商句子，不是平台上限。銀耳子實體列名沒有每日毫克限制。",
+            "suggestedDosage": "食品展頁寫皮膚每日 100 mg、關節每日 200 mg。Vivatis 概念頁寫同樣兩個數字。這次沒有打開點名 GreenIuronic 的人體試驗劑量。"
+          },
+          "evidenceLevels": [
+            "in_vitro",
+            "cell"
+          ],
+          "example": false,
+          "id": "greeniuronic",
+          "images": [
+            {
+              "caption": "台北國際食品展荃新 GreenIuronic 產品圖。讀取日 2026-12-28 可下載，為 JPEG。",
+              "localPath": "assets/greeniuronic-foodtaipei.jpg",
+              "source": "exhibition",
+              "url": "https://storage.googleapis.com/www.taiwantradeshow.com.tw/product/202604/T-12534167.jpg"
+            }
+          ],
+          "literature": {
+            "note": "這次沒有打開點名 GreenIuronic 的人體試驗。荃新稿寫人體臨床，這次沒有對到那篇全文，所以不標 clinical。",
+            "refs": [
+              {
+                "note": "Int J Mol Sci 2022。PMID 35897688。體外。讀取日 2026-12-28。",
+                "title": "New Hyaluronic Acid from Plant Origin to Improve Joint Protection—An In Vitro Study",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9332867/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Tremella fuciformis fruiting-body extract (high-molecular-weight polysaccharide)",
+            "commonZh": "銀耳子實體萃取（高分子量多醣）",
+            "scientific": "Tremella fuciformis Berk.。荃新與和聚頁都寫這個學名，部位子實體。平台白木耳、銀耳這一筆的部位也是子實體。不是黃金銀耳 Tremella mesenterica。",
+            "trade": "GreenIuronic（Vivatis Pharma 的商品名。頁上寫 GreenIuronic®。和聚頁寫 Greenluronic®。兩種拼法都留下。不是已收錄的 Hyabest 發酵透明質酸鈉）"
+          },
+          "patent": {
+            "note": "食品展頁與荃新頁都寫有專利。這次打開 WO2021250566A1。請求項分子量寫 10 至 600 kDa，與產品頁 1500 至 4000 kDa 不一致，兩處都留下。沒有核台灣對應案。",
+            "refs": [
+              {
+                "note": "2021-12-16 公開。申請人寫 Vivatis Pharma GmbH。請求項用真菌來源製備玻尿酸或其鹽，實施例寫 Tremella fuciformis。讀取日 2026-12-28。",
+                "title": "WO2021250566A1 Process for extracting a hyaluronic acid from a fungus, a hyaluronic acid of plant origin and use thereof",
+                "url": "https://patents.google.com/patent/WO2021250566A1/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-28",
+              "channel": "exhibition",
+              "publisher": "台北國際食品展",
+              "title": "台北國際食品展 GreenIuronic® 專利白木耳萃取",
+              "url": "https://www.foodtaipei.com.tw/zh-tw/product/CBA4659B8C39B7F7890EB16A13D63688C518958DC78BBE87/info.html",
+              "whatItContributes": "2026-04-23。荃新攤位 A0628。劑量 100 mg 與 200 mg，產地寫義大利。"
+            },
+            {
+              "accessed": "2026-12-28",
+              "channel": "supplier_site",
+              "publisher": "Vivatis Pharma",
+              "title": "GreenIuronic® - High Molecular Weight",
+              "url": "https://en.vivatis.de/greeniuronic-high-molecular-weight/",
+              "whatItContributes": "銀耳水萃取、高分子量，並寫 in-vivo 研究。"
+            },
+            {
+              "accessed": "2026-12-28",
+              "channel": "paper",
+              "publisher": "International Journal of Molecular Sciences",
+              "title": "GreenIuronic in vitro joint study",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9332867/",
+              "whatItContributes": "體外腸道屏障與軟骨細胞。作者寫需要人體研究。"
+            },
+            {
+              "accessed": "2026-12-28",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "WO2021250566A1",
+              "url": "https://patents.google.com/patent/WO2021250566A1/en",
+              "whatItContributes": "Vivatis 的真菌來源玻尿酸製程公開案。"
+            },
+            {
+              "accessed": "2026-12-28",
+              "channel": "other",
+              "publisher": "台灣荃新",
+              "title": "GreenIuronic 德國白木耳萃取",
+              "url": "https://newin.com.tw/materials/9420/",
+              "whatItContributes": "列出 GreenIuronic，產地寫德國，多醣高於 80%。"
+            },
+            {
+              "accessed": "2026-12-28",
+              "channel": "other",
+              "publisher": "和聚國際生醫材料",
+              "title": "銀耳萃取 Greenluronic®",
+              "url": "https://www.hg-bio.com.tw/products/greenluronic/",
+              "whatItContributes": "列出 Greenluronic，產地寫義大利。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-28 以 GreenIuronic、Greenluronic、GreenIuronic®、銀耳、白木耳、Tremella fuciformis、Vivatis，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Vivatis 產品頁、和聚產品頁、和聚關於頁、荃新产品頁、荃新介紹稿、台北國際食品展產品頁、和司特銀耳萃取頁。荃新稿寫獨家代理，這是該公司自述，原廠這次打開的頁沒有點名荃新，不升格成原廠證實的獨家。和聚頁列出 Greenluronic，關於頁寫代理國際原料。兩家都留下，不判定誰是獨家。產地德國與義大利的句子不一致，都留下。和司特頁是一般銀耳萃取，沒有寫這個商品名。發布前又以「GreenIuronic 台灣代理」「白木耳萃取 經銷」「Tremella Taiwan distributor」複查，仍是荃新與和聚頁。查核日 2026-12-28。",
+            "supplierCountry": "德國",
+            "supplierName": "Vivatis Pharma GmbH（專利頁寫漢堡。和聚頁寫廠牌 Vivatis、產地義大利。荃新產品頁寫產地德國，食品展頁寫產地義大利）",
+            "taiwanPartyName": "台灣荃新股份有限公司（2025-08-18 稿自述獨家代理 GreenIuronic®，產品頁列出該商品）。和聚國際生醫材料有限公司（產品頁列出 Greenluronic®，關於頁自述代理國際原料，沒有寫獨家）。和司特有一般銀耳萃取物，沒有寫 GreenIuronic"
+          },
+          "tfda": {
+            "evidenceNotes": "白木耳、銀耳（id 17478）有列，學名 Tremella fuciformis Berk.，部位子實體，沒有未確認標記。GreenIuronic 商品名是 0 筆。黃金銀耳是另一筆，不是這張卡。查詢日 2026-12-28。",
+            "lookupDate": "2026-12-28",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-28 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。銀耳依查詢助手 details id 17478，並以食藥署開放資料 InfoId 4 交叉看到同一筆子實體列名。GreenIuronic 在開放資料 0 筆。資料時間 2026-12-28 06:08。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "銀耳",
+                "matchedName": "白木耳；銀耳",
+                "note": "白木耳命中同一筆。",
+                "restrictionNote": "id 17478。學名 Tremella fuciformis Berk.。部位子實體。備註空白。另一筆是黃金銀耳。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "GreenIuronic",
+                "matchedName": "",
+                "note": "商品名 0 筆。Greenluronic 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "銀耳",
+                "matchedName": "",
+                "note": "添加物 0 筆。GreenIuronic 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "銀耳",
+                "matchedName": "",
+                "note": "更新歷程沒有銀耳。資料時間戳 2026-12-28 06:08。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 NXT 的 NovaSoy 目錄進到 ADM 頁、2013 年試驗、宸品頁與商標資料。NaturEQ 寫不用大豆，Sharp-PS 是磷脂醯絲胺酸，都沒有併進這張卡。",
+            "scoutDate": "2026-12-28"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "NXT 目錄：寫 NovaSoy 是大豆異黃酮濃縮物，標準化染料木黃酮與大豆苷元，異黃酮至少 40%，並列 100 至 200 mg。這些是經銷目錄的句子。",
+              "宸品頁：寫建議用量每日 40 mg 大豆異黃酮。與 NXT 的 100 至 200 mg 不一致，兩處都留下。",
+              "Menopause 2013，PMID 23511704：130 名停經過渡期或停經婦女。膠囊含 Novasoy 400，由 ADM 製造並提供。最高劑量組與較高頻率組的夜間熱潮紅強度較低。作者寫還需要更大樣本。"
+            ],
+            "dosageNote": "40 mg 與 100 至 200 mg 都是供應商或經銷頁的句子。50 mg 是平台上限。NXT 與試驗的高劑量高於這次抄到的上限，不能寫成可直接使用。",
+            "suggestedDosage": "宸品頁寫每日 40 mg 大豆異黃酮。NXT 目錄寫 100 至 200 mg。2013 年試驗用每日 33 至 200 mg 異黃酮。平台大豆萃取物每日以異黃酮計 50 毫克。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "novasoy",
+          "images": [
+            {
+              "caption": "NXT Ingredients 的 NovaSoy 目錄圖。讀取日 2026-12-28 可下載，本地轉成 JPEG。",
+              "localPath": "assets/novasoy-nxt.jpg",
+              "source": "other",
+              "url": "https://nxtingredients.com/wp-content/uploads/2025/05/Novasoy-by-ADM-Thumbnail-min.png"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這篇已讀摘要、且寫明 Novasoy 400 的人體試驗。",
+            "refs": [
+              {
+                "note": "Menopause 2013。PMID 23511704。膠囊由 ADM 提供 Novasoy 400。讀取日 2026-12-28。",
+                "title": "Impact of dose, frequency of administration, and equol production on efficacy of isoflavones for menopausal hot flashes: a pilot randomized trial",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/23511704/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "soy isoflavone concentrate",
+            "commonZh": "大豆異黃酮濃縮物",
+            "scientific": "Glycine max Merrill。平台大豆萃取物這一筆的部位是種子。不是大豆卵磷脂做成的磷脂醯絲胺酸，也不是非大豆發酵的 S-雌馬酚。",
+            "trade": "NovaSoy（ADM 的商品名。頁上寫 NovaSoy® 與 Novasoy®。NXT 目錄寫 Novasoy® by ADM。不是已收錄的 NaturEQ，也不是 Sharp-PS）"
+          },
+          "patent": {
+            "note": "2026-12-28 打開台灣商標資料，NOVASOY 註冊號 00923809，權利人 ADM，專用期限至 2031-01-15。商標不是這次的專利結論。沒有對到現行有效的 NovaSoy 發明專利號，所以不寫成無專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-28",
+              "channel": "industry_report",
+              "publisher": "NXT Ingredients",
+              "title": "Novasoy® by ADM: Women’s Health Ingredient",
+              "url": "https://nxtingredients.com/specialty-ingredient/novasoy-by-adm/",
+              "whatItContributes": "異黃酮至少 40%，並列 100 至 200 mg。"
+            },
+            {
+              "accessed": "2026-12-28",
+              "channel": "supplier_site",
+              "publisher": "ADM",
+              "title": "Natural-Source Health Solutions",
+              "url": "https://www.adm.com/en-us/products-services/human-nutrition/products/specialty-health-solutions/",
+              "whatItContributes": "列出 NovaSoy 大豆異黃酮濃縮物。"
+            },
+            {
+              "accessed": "2026-12-28",
+              "channel": "paper",
+              "publisher": "Menopause",
+              "title": "NovaSoy isoflavone hot flash pilot trial",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/23511704/",
+              "whatItContributes": "130 人。Novasoy 400。夜間熱潮紅強度。"
+            },
+            {
+              "accessed": "2026-12-28",
+              "channel": "other",
+              "publisher": "宸品股份有限公司",
+              "title": "NovaSoy®大豆異黃酮",
+              "url": "https://www.champion-bio.com/tw/product-detail/novasoy_soy_isoflavones__3/",
+              "whatItContributes": "列出 NovaSoy，建議每日 40 mg。沒有寫代理。"
+            },
+            {
+              "accessed": "2026-12-28",
+              "channel": "other",
+              "publisher": "FindCompany 轉載智慧局資料",
+              "title": "NOVASOY 商標資訊",
+              "url": "https://www.findcompany.com.tw/trademark/00923809_088057405",
+              "whatItContributes": "註冊號 00923809，權利人 ADM，專用期限 2031-01-15。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-28 以 NovaSoy、Novasoy、NovaSoy®、大豆異黃酮、soy isoflavone、Glycine max、ADM，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 ADM 機能原料頁、NXT 目錄、宸品中英文產品頁、宸品品牌一覽、NOVASOY 商標頁、艾地盟台灣分公司登記頁。宸品頁列出 NovaSoy 並寫與 ADM 一起供應，沒有寫總代理或獨家。這是供應頁，不是原廠夥伴名單。艾地盟台灣分公司有登記，這次沒有打開該分公司自己的 NovaSoy 頁。同公司大豆蛋白代理不是這支異黃酮的代理。發布前又以「NovaSoy 台灣代理」「大豆異黃酮 經銷」「ADM isoflavone Taiwan distributor」複查，仍是宸品產品頁。查核日 2026-12-28。",
+            "supplierCountry": "美國",
+            "supplierName": "Archer Daniels Midland Company（ADM 頁寫大豆異黃酮。NXT 目錄寫 ADM）",
+            "taiwanPartyName": "宸品股份有限公司（產品頁列出 NovaSoy®，英文頁寫 Together with ADM，沒有寫代理或獨家）。新加坡商艾地盟亞太貿易股份有限公司台灣分公司（公司登記資料，這次沒有打開寫明 NovaSoy 的分公司產品頁）"
+          },
+          "tfda": {
+            "evidenceNotes": "大豆萃取物、黃豆萃取物（id 16930）有列，學名 Glycine max Merrill，部位種子，沒有未確認標記。備註寫每日以異黃酮計 50 毫克。NovaSoy 商品名是 0 筆。添加物另有金雀異黃酮，那是合成品，不是這張種子萃取卡。查詢日 2026-12-28。",
+            "lookupDate": "2026-12-28",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-28 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。大豆萃取物依查詢助手 details id 16930，並以食藥署開放資料 InfoId 4 交叉看到異黃酮每日 50 毫克。NovaSoy 在開放資料 0 筆。資料時間 2026-12-28 06:08。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "大豆萃取物",
+                "matchedName": "大豆萃取物；黃豆萃取物",
+                "note": "黃豆萃取物命中同一筆。",
+                "restrictionNote": "id 16930。外文名 Soybean Extract。學名 Glycine max Merrill。部位種子。備註寫每日食用限量以異黃酮計為 50 毫克。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "NovaSoy",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "異黃酮",
+                "matchedName": "金雀異黃酮",
+                "note": "這是合成金雀異黃酮，不是 NovaSoy 種子萃取。NovaSoy 在添加物 0 筆。",
+                "restrictionNote": "添加物營養添加劑類。英文名 Synthetic Genistein。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "大豆萃取物",
+                "matchedName": "",
+                "note": "更新歷程沒有大豆萃取物。資料時間戳 2026-12-28 06:08。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 dsm-firmenich 的 MEG-3 產品頁進到 JAMA 試驗全文、宸品與創百頁。Cetoleic 2040 是鯨蠟烯酸濃縮，不是這張 EPA／DHA 卡。",
+            "scoutDate": "2026-12-28"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "dsm-firmenich 產品頁：寫 MEG-3 魚油提供 EPA 與 DHA，並列心血管相關句子。這些是供應商頁的句子。",
+              "宸品頁：寫 MEG-3 30 含 30% EPA+DHA，濃縮規格最高 50%，並有 Powder-loc 魚油粉。",
+              "JAMA 2012，PMID 22550196：201 名血液透析患者、每日 4 粒各 1 g 魚油或安慰劑、十二個月。全文寫魚油是 MEG-3，每粒 EPA 400 mg、DHA 200 mg。主要終點沒有顯著差異。移植血管失敗率與血栓事件較低。"
+            ],
+            "dosageNote": "4 g 是文獻劑量。該試驗的 EPA 加 DHA 合計 2.4 g，高於這次抄到的一般食品上限。2 公克是平台限制，不是供應商建議。",
+            "suggestedDosage": "JAMA 2012 試驗用每日 4 g 魚油，合計 EPA 1.6 g 加 DHA 0.8 g。赫而司成品頁寫一般保養每日 2 顆，每顆 EPA 330 mg、DHA 220 mg。平台一般食品每日 EPA 與 DHA 合計 2 公克以下。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "meg-3",
+          "images": [
+            {
+              "caption": "宸品 MEG-3 產品頁軟膠囊圖。讀取日 2026-12-28 可下載，本地轉成 JPEG。",
+              "localPath": "assets/meg3-champion.jpg",
+              "source": "other",
+              "url": "https://www.champion-bio.com/upload/catalog_list_pic/twL_catalog_23J17_5bwu6yrtws.webp"
+            }
+          ],
+          "literature": {
+            "note": "PubMed 摘要沒有寫商品名。商品名來自這次打開的 PMC 全文。",
+            "refs": [
+              {
+                "note": "JAMA 2012。PMID 22550196。PMC 全文寫 MEG-3。讀取日 2026-12-28。",
+                "title": "Effect of fish oil supplementation on graft patency and cardiovascular events among patients with new synthetic arteriovenous hemodialysis grafts: a randomized controlled trial",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/22550196/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "concentrated fish oil (EPA and DHA)",
+            "commonZh": "濃縮魚油（EPA 與 DHA）",
+            "scientific": "不適用單一魚種學名。赫而司成品頁寫小型魚、鯷魚與沙丁魚。平台魚油這一筆學名欄空白，備註寫來源為傳統可供食用之魚類。",
+            "trade": "MEG-3（頁上寫 MEG-3®。dsm-firmenich 現行頁仍列這個商品名。宸品頁寫 KD Pharma。赫而司成品名是皇鑽®魚油。不是已收錄的 Cetoleic 2040、life'sDHA 或磷蝦油）"
+          },
+          "patent": {
+            "note": "2026-12-28 沒有對到 MEG-3 名下、且這次打開核過的發明專利號。赫而司頁寫分子蒸餾專利，沒有寫專利號。所以不寫成無專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-28",
+              "channel": "industry_report",
+              "publisher": "dsm-firmenich",
+              "title": "MEG-3®",
+              "url": "https://www.dsm-firmenich.com/en/businesses/taste-texture-health/markets-products/dairy/fresh-dairy-fermented/meg-3.html",
+              "whatItContributes": "現行產品頁仍列 MEG-3 魚油與 EPA、DHA。"
+            },
+            {
+              "accessed": "2026-12-28",
+              "channel": "other",
+              "publisher": "宸品股份有限公司",
+              "title": "MEG-3® 魚油原料供應",
+              "url": "https://www.champion-bio.com/tw/product-detail/fish_oil/",
+              "whatItContributes": "自述獨家代理，並列 30% 與最高 50% 規格。"
+            },
+            {
+              "accessed": "2026-12-28",
+              "channel": "other",
+              "publisher": "創百股份有限公司",
+              "title": "DSM 帝斯曼公司授權創百成為經銷商",
+              "url": "https://www.chambio.com/news/authorized-by-dsm/",
+              "whatItContributes": "2018-04-29。寫 DSM 授權經銷，並列 MEG-3 Ultra。"
+            },
+            {
+              "accessed": "2026-12-28",
+              "channel": "paper",
+              "publisher": "JAMA / PMC",
+              "title": "FISH trial fish oil hemodialysis grafts",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4046844/",
+              "whatItContributes": "每日 4 g MEG-3。主要終點未達顯著。"
+            },
+            {
+              "accessed": "2026-12-28",
+              "channel": "other",
+              "publisher": "晟桂草本科研",
+              "title": "晟桂草本 MEG-3 粉狀魚油",
+              "url": "https://www.msunrich.com.tw/article_detail/188",
+              "whatItContributes": "列出 MEG-3 粉狀魚油。沒有寫代理。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-28 以 MEG-3、MEG-3®、MEG-3 Ultra、魚油、fish oil、EPA、DHA、dsm-firmenich、KD Pharma、Ocean Nutrition，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 dsm-firmenich 產品頁、宸品產品頁、宸品 KD Pharma 品牌頁、創百授權稿、晟桂產品頁、赫而司成品頁。宸品頁寫獨家代理，這是該公司自述，原廠這次打開的頁沒有點名宸品，不升格成原廠證實的獨家。創百稿寫 DSM 授權經銷，並列 MEG-3 Ultra。晟桂頁列出商品，沒有寫代理。赫而司是成品。三處原料頁都留下，不判定誰是獨家。發布前又以「MEG-3 台灣代理」「魚油 經銷」「MEG-3 Taiwan distributor」複查，仍是宸品、創百、晟桂與赫而司頁。查核日 2026-12-28。",
+            "supplierCountry": "加拿大／荷蘭（頁面用詞不一致，都留下）",
+            "supplierName": "dsm-firmenich（現行產品頁列 MEG-3®。2012 年試驗寫 Ocean Nutrition Canada。宸品品牌頁寫 KD Pharma）",
+            "taiwanPartyName": "宸品股份有限公司（產品頁自述獨家代理 MEG-3® 魚油）。創百股份有限公司（2018-04-29 稿寫 DSM 授權成為經銷商，並列 MEG-3® Ultra）。晟桂草本科研股份有限公司（產品頁列出 MEG-3® 粉狀魚油，沒有寫代理）。台灣赫而司有限公司（成品皇鑽頁寫 MEG-3 原廠商標授權，成品採用不等於原料代理）"
+          },
+          "tfda": {
+            "evidenceNotes": "魚油（id 16601）有列，沒有未確認標記。備註寫來源為傳統可供食用之魚類，一般食品每日 EPA 與 DHA 合計 2 公克以下。MEG-3 商品名是 0 筆。查詢日 2026-12-28。",
+            "lookupDate": "2026-12-28",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-28 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。魚油依查詢助手 details id 16601，並以食藥署開放資料 InfoId 4 交叉看到 EPA 加 DHA 每日 2 公克限制。MEG-3 在開放資料 0 筆。資料時間 2026-12-28 06:08。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "魚油",
+                "matchedName": "魚油",
+                "note": "Fish oil 命中同一筆。",
+                "restrictionNote": "id 16601。外文名 Fish oil。學名欄空白。備註寫一般食品每日 EPA 與 DHA 合計 2 公克以下。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "MEG-3",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "魚油",
+                "matchedName": "",
+                "note": "添加物 0 筆。MEG-3 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "魚油",
+                "matchedName": "",
+                "note": "更新歷程沒有魚油。資料時間戳 2026-12-28 06:08。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-28 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-27",
       "example": false,
       "notes": "正式五筆。主管道：Bioriginal 琉璃苣油、Rigel 月見草油為新聞；Polycan、VitaBlue 為展覽；GliSODin 為產業報導。未收未確認項目：藍莓葉、假馬齒莧、松葉菊、芒果葉、瓜胺酸。Polycan 不是 Wellmune 或 OatWell。VitaBlue 不是山桑子或蔓越莓。月見草油不是琉璃苣油。",
@@ -60933,6 +61737,165 @@
     {
       "discovery": {
         "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 Aroma NZ 展商頁看到 GlycOmega，再對產品頁、2013 年試驗與台灣 Biolane、寵物成品頁。藍貽貝 MussLift 是另一個物種，沒有併進這張卡。",
+        "scoutDate": "2026-12-28"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Aroma 產品頁：寫 GlycOmega 是紐西蘭綠唇貽貝粉，含 omega-3、GAG 與蛋白質，並列關節與活動。頁上寫脂質至少 8%。這些是供應商頁的句子。",
+          "SupplySide Global 2026 展商頁：寫 Aroma 供應人用與寵物用綠唇貽貝粉與油，品牌欄列出 GlycOmega-PLUS 與 GlycOmega-OIL。",
+          "Inflammopharmacology 2013，PMID 22821424：38 名膝骨關節炎患者、每日 3000 mg 全綠唇貽貝萃取或葡萄糖胺硫酸鹽、十二週。兩組 WOMAC 與 Lequesne 都改善。摘要沒有寫 GlycOmega。Nutrition Insight 2012-09-05 把同一研究寫成 GlycOmega PLUS。"
+        ],
+        "dosageNote": "3000 mg 是文獻劑量，不是平台上限。綠唇貽貝貝肉列名沒有每日毫克限制。200 mg 是寵物成品句子。",
+        "suggestedDosage": "2013 年試驗用每日 3000 mg 全綠唇貽貝萃取、十二週。Aroma 產品頁這次沒有寫每日毫克。維多麗寵物頁寫每 2 粒含 GlycOmega™ Perna 200 mg，那是犬用成品。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "glycomega",
+      "images": [
+        {
+          "caption": "Aroma NZ 的 GlycOmega 產品頁粉末圖。讀取日 2026-12-28 可下載，本地轉成 JPEG。",
+          "localPath": "assets/glycomega-aroma.jpg",
+          "source": "official_site",
+          "url": "https://aromanz.com/cdn/shop/files/Rectangle_2662_f69b5c8b-fbc7-462f-9304-8e5965144ed5.png?v=1740002872"
+        }
+      ],
+      "literature": {
+        "note": "PubMed 摘要寫 whole GLM extract，沒有寫商品名。商品名來自 Nutrition Insight 對同一研究的報導。",
+        "refs": [
+          {
+            "note": "Inflammopharmacology 2013。PMID 22821424。每日 3000 mg、十二週。讀取日 2026-12-28。",
+            "title": "Green-lipped mussel extract (Perna canaliculus) and glucosamine sulphate in patients with knee osteoarthritis: therapeutic efficacy and effects on gastrointestinal microbiota profiles",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/22821424/"
+          },
+          {
+            "note": "2012-09-05。把該試驗寫成 GlycOmega PLUS。讀取日 2026-12-28。",
+            "title": "Mussel Extract Product Shown to Beat Glucosamine In Joint Pain Study",
+            "url": "https://www.nutritioninsight.com/news/mussel-extract-product-shown-to-beat-glucosamine-in-joint-pain-study.html"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "New Zealand green-lipped mussel powder",
+        "commonZh": "紐西蘭綠唇貽貝粉",
+        "scientific": "Perna canaliculus。Aroma 產品頁寫 green-lipped mussels (perna canaliculus)。平台綠唇貽貝這一筆的部位是貝肉。不是藍貽貝，也不是淡菜。",
+        "trade": "GlycOmega（Aroma NZ 的商品名。頁上寫 GlycOmega® 與 GlycOmega™。同公司另有 GlycOmega-Oil 與 Biolane，不是這張粉卡的另一個主名稱。不是已收錄的藍貽貝 MussLift）"
+      },
+      "patent": {
+        "note": "2026-12-28 沒有對到 Aroma NZ 名下、且這次打開核過的 GlycOmega 發明專利號。所以不寫成無專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-28",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global",
+          "title": "Aroma NZ SupplySide Global 2026 booth",
+          "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=155201&FromPage=Exhibitors.aspx&IndexInList=96&ListByBooth=true&Nav=False&ParentBoothID=",
+          "whatItContributes": "攤位 7126。品牌欄列出 GlycOmega-PLUS、GlycOmega-OIL 與 Biolane。"
+        },
+        {
+          "accessed": "2026-12-28",
+          "channel": "supplier_site",
+          "publisher": "Aroma NZ",
+          "title": "Green-lipped Mussel Powder (GlycOmega™)",
+          "url": "https://aromanz.com/products/green-lipped-mussel-powder-glycomega",
+          "whatItContributes": "Perna canaliculus、脂質至少 8%、粉劑 25 kg。"
+        },
+        {
+          "accessed": "2026-12-28",
+          "channel": "paper",
+          "publisher": "Inflammopharmacology",
+          "title": "Green-lipped mussel extract osteoarthritis trial 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22821424/",
+          "whatItContributes": "38 人、每日 3000 mg、十二週。摘要沒有寫商品名。"
+        },
+        {
+          "accessed": "2026-12-28",
+          "channel": "other",
+          "publisher": "維多麗／Pacifica",
+          "title": "維多麗關節保健嚼錠",
+          "url": "https://vet.pacifica.com.tw/products/%E7%B6%AD%E5%A4%9A%E9%BA%97-%E9%97%9C%E7%AF%80%E4%BF%9D%E5%81%A5%E5%9A%BC%E9%8C%A0%E4%B8%AD%E5%B0%8F%E5%9E%8B%E7%8A%AC-60%E7%B2%92",
+          "whatItContributes": "犬用成品列出 GlycOmega™ Perna 200 mg。不是原料代理頁。"
+        },
+        {
+          "accessed": "2026-12-28",
+          "channel": "other",
+          "publisher": "恒宜生技",
+          "title": "Biolane™ 紐西蘭綠貽貝",
+          "url": "https://www.hengyi-bio.com.tw/products-detail/91__4/",
+          "whatItContributes": "列出 Biolane 與學名 Perna canaliculus。沒有寫 GlycOmega。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-28 以 GlycOmega、GlycOmega-PLUS、Biolane、綠唇貽貝、綠貽貝、green-lipped mussel、Perna canaliculus、Aroma NZ，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Aroma 產品頁、SupplySide 展商頁、IEAT 商機頁、恒宜產品頁、展昭 2027 恒宜展品頁、濠隆成品頁、維多麗寵物頁、宸品凍乾綠貽貝頁、美隆水產品目錄、茂世動物萃取頁。維多麗是寵物成品。濠隆與恒宜寫的是 Biolane，不是 GlycOmega。宸品寫 Bio-Mer。IEAT 頁是紐西蘭商機窗口，聯絡人是紐西蘭貿易單位，不是台灣代理契約。同化合物不等於這個商品名的代理。發布前又以「GlycOmega 台灣代理」「綠唇貽貝 經銷」「Perna canaliculus Taiwan distributor」複查，仍沒有把 GlycOmega 寫成台灣原料代理的頁。查核日 2026-12-28。",
+        "supplierCountry": "紐西蘭",
+        "supplierName": "Aroma NZ Ltd（SupplySide 展商頁寫 Christchurch。產品頁寫 Marlborough 養殖）",
+        "taiwanPartyName": "維多麗寵物嚼錠頁列出綠唇貝萃取 GlycOmega™ Perna 200 mg，成品採用不等於原料代理。濠隆成品頁寫 Aroma 的 Biolane，沒有寫 GlycOmega。恒宜與展昭 2027 頁寫 Biolane，沒有寫 GlycOmega。宸品凍乾綠貽貝頁寫 Bio-Mer，沒有寫 Aroma"
+      },
+      "tfda": {
+        "evidenceNotes": "綠唇貽貝、紐西蘭殼菜蛤（id 16634）有列，學名 Perna canaliculus，部位貝肉，沒有未確認標記。GlycOmega 與 Aroma 是 0 筆。查詢日 2026-12-28。",
+        "lookupDate": "2026-12-28",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-28 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。綠唇貽貝依查詢助手 details id 16634，並以食藥署開放資料 InfoId 4 交叉看到同一筆貝肉列名。GlycOmega 在開放資料 0 筆。資料時間 2026-12-28 06:08。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "綠唇貽貝",
+            "matchedName": "綠唇貽貝；紐西蘭殼菜蛤",
+            "note": "Perna、green-lipped mussel 命中同一筆。",
+            "restrictionNote": "id 16634。外文名 Green Lipped Mussel。學名 Perna canaliculus。部位貝肉。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "GlycOmega",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "綠唇貽貝",
+            "matchedName": "",
+            "note": "添加物 0 筆。GlycOmega 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "綠唇貽貝",
+            "matchedName": "",
+            "note": "更新歷程沒有綠唇貽貝。資料時間戳 2026-12-28 06:08。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
         "notes": "從 NutraIngredients 2026-08-25 的 Vitafoods Asia 2026 攤位預告進入 Orisen 的 Glycostat，再對 Glykon 產品頁、Orisen 首頁、PubMed 21861717 與 US20160108456A1。台灣關聯另開九五之丹成品頁。藤莖那一筆未確認，沒有當成這個商品。",
         "scoutDate": "2026-11-17"
       },
@@ -61266,6 +62229,175 @@
           }
         ],
         "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從台北國際食品展荃新產品頁看到 GreenIuronic，再對 Vivatis 頁、2022 年體外試驗、WO2021250566A1 與和聚頁。Hyabest 是發酵透明質酸鈉，沒有併進這張卡。",
+        "scoutDate": "2026-12-28"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "台北國際食品展產品頁：寫 GreenIuronic 是白木耳萃取，多醣高於 80%，分子量 1500 至 4000 kDa，皮膚 100 mg／天、關節 200 mg／天。這些是展場頁的句子。",
+          "Vivatis 產品頁：寫水萃取、高分子量，並寫有 in-vivo 研究。這次打開的論文是體外，沒有對到人體試驗全文。",
+          "International Journal of Molecular Sciences 2022，PMID 35897688：體外腸道屏障與軟骨細胞模型。作者寫 GreenIuronic 可穿過屏障，並寫還需要人體研究。"
+        ],
+        "dosageNote": "100 mg 與 200 mg 是展場與供應商句子，不是平台上限。銀耳子實體列名沒有每日毫克限制。",
+        "suggestedDosage": "食品展頁寫皮膚每日 100 mg、關節每日 200 mg。Vivatis 概念頁寫同樣兩個數字。這次沒有打開點名 GreenIuronic 的人體試驗劑量。"
+      },
+      "evidenceLevels": [
+        "in_vitro",
+        "cell"
+      ],
+      "example": false,
+      "id": "greeniuronic",
+      "images": [
+        {
+          "caption": "台北國際食品展荃新 GreenIuronic 產品圖。讀取日 2026-12-28 可下載，為 JPEG。",
+          "localPath": "assets/greeniuronic-foodtaipei.jpg",
+          "source": "exhibition",
+          "url": "https://storage.googleapis.com/www.taiwantradeshow.com.tw/product/202604/T-12534167.jpg"
+        }
+      ],
+      "literature": {
+        "note": "這次沒有打開點名 GreenIuronic 的人體試驗。荃新稿寫人體臨床，這次沒有對到那篇全文，所以不標 clinical。",
+        "refs": [
+          {
+            "note": "Int J Mol Sci 2022。PMID 35897688。體外。讀取日 2026-12-28。",
+            "title": "New Hyaluronic Acid from Plant Origin to Improve Joint Protection—An In Vitro Study",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9332867/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Tremella fuciformis fruiting-body extract (high-molecular-weight polysaccharide)",
+        "commonZh": "銀耳子實體萃取（高分子量多醣）",
+        "scientific": "Tremella fuciformis Berk.。荃新與和聚頁都寫這個學名，部位子實體。平台白木耳、銀耳這一筆的部位也是子實體。不是黃金銀耳 Tremella mesenterica。",
+        "trade": "GreenIuronic（Vivatis Pharma 的商品名。頁上寫 GreenIuronic®。和聚頁寫 Greenluronic®。兩種拼法都留下。不是已收錄的 Hyabest 發酵透明質酸鈉）"
+      },
+      "patent": {
+        "note": "食品展頁與荃新頁都寫有專利。這次打開 WO2021250566A1。請求項分子量寫 10 至 600 kDa，與產品頁 1500 至 4000 kDa 不一致，兩處都留下。沒有核台灣對應案。",
+        "refs": [
+          {
+            "note": "2021-12-16 公開。申請人寫 Vivatis Pharma GmbH。請求項用真菌來源製備玻尿酸或其鹽，實施例寫 Tremella fuciformis。讀取日 2026-12-28。",
+            "title": "WO2021250566A1 Process for extracting a hyaluronic acid from a fungus, a hyaluronic acid of plant origin and use thereof",
+            "url": "https://patents.google.com/patent/WO2021250566A1/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-28",
+          "channel": "exhibition",
+          "publisher": "台北國際食品展",
+          "title": "台北國際食品展 GreenIuronic® 專利白木耳萃取",
+          "url": "https://www.foodtaipei.com.tw/zh-tw/product/CBA4659B8C39B7F7890EB16A13D63688C518958DC78BBE87/info.html",
+          "whatItContributes": "2026-04-23。荃新攤位 A0628。劑量 100 mg 與 200 mg，產地寫義大利。"
+        },
+        {
+          "accessed": "2026-12-28",
+          "channel": "supplier_site",
+          "publisher": "Vivatis Pharma",
+          "title": "GreenIuronic® - High Molecular Weight",
+          "url": "https://en.vivatis.de/greeniuronic-high-molecular-weight/",
+          "whatItContributes": "銀耳水萃取、高分子量，並寫 in-vivo 研究。"
+        },
+        {
+          "accessed": "2026-12-28",
+          "channel": "paper",
+          "publisher": "International Journal of Molecular Sciences",
+          "title": "GreenIuronic in vitro joint study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9332867/",
+          "whatItContributes": "體外腸道屏障與軟骨細胞。作者寫需要人體研究。"
+        },
+        {
+          "accessed": "2026-12-28",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "WO2021250566A1",
+          "url": "https://patents.google.com/patent/WO2021250566A1/en",
+          "whatItContributes": "Vivatis 的真菌來源玻尿酸製程公開案。"
+        },
+        {
+          "accessed": "2026-12-28",
+          "channel": "other",
+          "publisher": "台灣荃新",
+          "title": "GreenIuronic 德國白木耳萃取",
+          "url": "https://newin.com.tw/materials/9420/",
+          "whatItContributes": "列出 GreenIuronic，產地寫德國，多醣高於 80%。"
+        },
+        {
+          "accessed": "2026-12-28",
+          "channel": "other",
+          "publisher": "和聚國際生醫材料",
+          "title": "銀耳萃取 Greenluronic®",
+          "url": "https://www.hg-bio.com.tw/products/greenluronic/",
+          "whatItContributes": "列出 Greenluronic，產地寫義大利。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-28 以 GreenIuronic、Greenluronic、GreenIuronic®、銀耳、白木耳、Tremella fuciformis、Vivatis，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Vivatis 產品頁、和聚產品頁、和聚關於頁、荃新产品頁、荃新介紹稿、台北國際食品展產品頁、和司特銀耳萃取頁。荃新稿寫獨家代理，這是該公司自述，原廠這次打開的頁沒有點名荃新，不升格成原廠證實的獨家。和聚頁列出 Greenluronic，關於頁寫代理國際原料。兩家都留下，不判定誰是獨家。產地德國與義大利的句子不一致，都留下。和司特頁是一般銀耳萃取，沒有寫這個商品名。發布前又以「GreenIuronic 台灣代理」「白木耳萃取 經銷」「Tremella Taiwan distributor」複查，仍是荃新與和聚頁。查核日 2026-12-28。",
+        "supplierCountry": "德國",
+        "supplierName": "Vivatis Pharma GmbH（專利頁寫漢堡。和聚頁寫廠牌 Vivatis、產地義大利。荃新產品頁寫產地德國，食品展頁寫產地義大利）",
+        "taiwanPartyName": "台灣荃新股份有限公司（2025-08-18 稿自述獨家代理 GreenIuronic®，產品頁列出該商品）。和聚國際生醫材料有限公司（產品頁列出 Greenluronic®，關於頁自述代理國際原料，沒有寫獨家）。和司特有一般銀耳萃取物，沒有寫 GreenIuronic"
+      },
+      "tfda": {
+        "evidenceNotes": "白木耳、銀耳（id 17478）有列，學名 Tremella fuciformis Berk.，部位子實體，沒有未確認標記。GreenIuronic 商品名是 0 筆。黃金銀耳是另一筆，不是這張卡。查詢日 2026-12-28。",
+        "lookupDate": "2026-12-28",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-28 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。銀耳依查詢助手 details id 17478，並以食藥署開放資料 InfoId 4 交叉看到同一筆子實體列名。GreenIuronic 在開放資料 0 筆。資料時間 2026-12-28 06:08。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "銀耳",
+            "matchedName": "白木耳；銀耳",
+            "note": "白木耳命中同一筆。",
+            "restrictionNote": "id 17478。學名 Tremella fuciformis Berk.。部位子實體。備註空白。另一筆是黃金銀耳。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "GreenIuronic",
+            "matchedName": "",
+            "note": "商品名 0 筆。Greenluronic 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "銀耳",
+            "matchedName": "",
+            "note": "添加物 0 筆。GreenIuronic 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "銀耳",
+            "matchedName": "",
+            "note": "更新歷程沒有銀耳。資料時間戳 2026-12-28 06:08。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
       }
     },
     {
@@ -70505,6 +71637,160 @@
     },
     {
       "discovery": {
+        "channel": "industry_report",
+        "notes": "從 dsm-firmenich 的 MEG-3 產品頁進到 JAMA 試驗全文、宸品與創百頁。Cetoleic 2040 是鯨蠟烯酸濃縮，不是這張 EPA／DHA 卡。",
+        "scoutDate": "2026-12-28"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "dsm-firmenich 產品頁：寫 MEG-3 魚油提供 EPA 與 DHA，並列心血管相關句子。這些是供應商頁的句子。",
+          "宸品頁：寫 MEG-3 30 含 30% EPA+DHA，濃縮規格最高 50%，並有 Powder-loc 魚油粉。",
+          "JAMA 2012，PMID 22550196：201 名血液透析患者、每日 4 粒各 1 g 魚油或安慰劑、十二個月。全文寫魚油是 MEG-3，每粒 EPA 400 mg、DHA 200 mg。主要終點沒有顯著差異。移植血管失敗率與血栓事件較低。"
+        ],
+        "dosageNote": "4 g 是文獻劑量。該試驗的 EPA 加 DHA 合計 2.4 g，高於這次抄到的一般食品上限。2 公克是平台限制，不是供應商建議。",
+        "suggestedDosage": "JAMA 2012 試驗用每日 4 g 魚油，合計 EPA 1.6 g 加 DHA 0.8 g。赫而司成品頁寫一般保養每日 2 顆，每顆 EPA 330 mg、DHA 220 mg。平台一般食品每日 EPA 與 DHA 合計 2 公克以下。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "meg-3",
+      "images": [
+        {
+          "caption": "宸品 MEG-3 產品頁軟膠囊圖。讀取日 2026-12-28 可下載，本地轉成 JPEG。",
+          "localPath": "assets/meg3-champion.jpg",
+          "source": "other",
+          "url": "https://www.champion-bio.com/upload/catalog_list_pic/twL_catalog_23J17_5bwu6yrtws.webp"
+        }
+      ],
+      "literature": {
+        "note": "PubMed 摘要沒有寫商品名。商品名來自這次打開的 PMC 全文。",
+        "refs": [
+          {
+            "note": "JAMA 2012。PMID 22550196。PMC 全文寫 MEG-3。讀取日 2026-12-28。",
+            "title": "Effect of fish oil supplementation on graft patency and cardiovascular events among patients with new synthetic arteriovenous hemodialysis grafts: a randomized controlled trial",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/22550196/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "concentrated fish oil (EPA and DHA)",
+        "commonZh": "濃縮魚油（EPA 與 DHA）",
+        "scientific": "不適用單一魚種學名。赫而司成品頁寫小型魚、鯷魚與沙丁魚。平台魚油這一筆學名欄空白，備註寫來源為傳統可供食用之魚類。",
+        "trade": "MEG-3（頁上寫 MEG-3®。dsm-firmenich 現行頁仍列這個商品名。宸品頁寫 KD Pharma。赫而司成品名是皇鑽®魚油。不是已收錄的 Cetoleic 2040、life'sDHA 或磷蝦油）"
+      },
+      "patent": {
+        "note": "2026-12-28 沒有對到 MEG-3 名下、且這次打開核過的發明專利號。赫而司頁寫分子蒸餾專利，沒有寫專利號。所以不寫成無專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-28",
+          "channel": "industry_report",
+          "publisher": "dsm-firmenich",
+          "title": "MEG-3®",
+          "url": "https://www.dsm-firmenich.com/en/businesses/taste-texture-health/markets-products/dairy/fresh-dairy-fermented/meg-3.html",
+          "whatItContributes": "現行產品頁仍列 MEG-3 魚油與 EPA、DHA。"
+        },
+        {
+          "accessed": "2026-12-28",
+          "channel": "other",
+          "publisher": "宸品股份有限公司",
+          "title": "MEG-3® 魚油原料供應",
+          "url": "https://www.champion-bio.com/tw/product-detail/fish_oil/",
+          "whatItContributes": "自述獨家代理，並列 30% 與最高 50% 規格。"
+        },
+        {
+          "accessed": "2026-12-28",
+          "channel": "other",
+          "publisher": "創百股份有限公司",
+          "title": "DSM 帝斯曼公司授權創百成為經銷商",
+          "url": "https://www.chambio.com/news/authorized-by-dsm/",
+          "whatItContributes": "2018-04-29。寫 DSM 授權經銷，並列 MEG-3 Ultra。"
+        },
+        {
+          "accessed": "2026-12-28",
+          "channel": "paper",
+          "publisher": "JAMA / PMC",
+          "title": "FISH trial fish oil hemodialysis grafts",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4046844/",
+          "whatItContributes": "每日 4 g MEG-3。主要終點未達顯著。"
+        },
+        {
+          "accessed": "2026-12-28",
+          "channel": "other",
+          "publisher": "晟桂草本科研",
+          "title": "晟桂草本 MEG-3 粉狀魚油",
+          "url": "https://www.msunrich.com.tw/article_detail/188",
+          "whatItContributes": "列出 MEG-3 粉狀魚油。沒有寫代理。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-28 以 MEG-3、MEG-3®、MEG-3 Ultra、魚油、fish oil、EPA、DHA、dsm-firmenich、KD Pharma、Ocean Nutrition，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 dsm-firmenich 產品頁、宸品產品頁、宸品 KD Pharma 品牌頁、創百授權稿、晟桂產品頁、赫而司成品頁。宸品頁寫獨家代理，這是該公司自述，原廠這次打開的頁沒有點名宸品，不升格成原廠證實的獨家。創百稿寫 DSM 授權經銷，並列 MEG-3 Ultra。晟桂頁列出商品，沒有寫代理。赫而司是成品。三處原料頁都留下，不判定誰是獨家。發布前又以「MEG-3 台灣代理」「魚油 經銷」「MEG-3 Taiwan distributor」複查，仍是宸品、創百、晟桂與赫而司頁。查核日 2026-12-28。",
+        "supplierCountry": "加拿大／荷蘭（頁面用詞不一致，都留下）",
+        "supplierName": "dsm-firmenich（現行產品頁列 MEG-3®。2012 年試驗寫 Ocean Nutrition Canada。宸品品牌頁寫 KD Pharma）",
+        "taiwanPartyName": "宸品股份有限公司（產品頁自述獨家代理 MEG-3® 魚油）。創百股份有限公司（2018-04-29 稿寫 DSM 授權成為經銷商，並列 MEG-3® Ultra）。晟桂草本科研股份有限公司（產品頁列出 MEG-3® 粉狀魚油，沒有寫代理）。台灣赫而司有限公司（成品皇鑽頁寫 MEG-3 原廠商標授權，成品採用不等於原料代理）"
+      },
+      "tfda": {
+        "evidenceNotes": "魚油（id 16601）有列，沒有未確認標記。備註寫來源為傳統可供食用之魚類，一般食品每日 EPA 與 DHA 合計 2 公克以下。MEG-3 商品名是 0 筆。查詢日 2026-12-28。",
+        "lookupDate": "2026-12-28",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-28 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。魚油依查詢助手 details id 16601，並以食藥署開放資料 InfoId 4 交叉看到 EPA 加 DHA 每日 2 公克限制。MEG-3 在開放資料 0 筆。資料時間 2026-12-28 06:08。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "魚油",
+            "matchedName": "魚油",
+            "note": "Fish oil 命中同一筆。",
+            "restrictionNote": "id 16601。外文名 Fish oil。學名欄空白。備註寫一般食品每日 EPA 與 DHA 合計 2 公克以下。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "MEG-3",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "魚油",
+            "matchedName": "",
+            "note": "添加物 0 筆。MEG-3 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "魚油",
+            "matchedName": "",
+            "note": "更新歷程沒有魚油。資料時間戳 2026-12-28 06:08。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "exhibition",
         "notes": "從 SupplySide Global 2026 展前記者的 California Natural Color／MegaNatural-BP 進入，再對原廠頁、Polyphenolics 手冊、PubMed 與 PLT 的北美銷售稿。TFDA 只採用種子與果皮萃取，並受前花青素 150 mg 限制。",
         "scoutDate": "2026-11-10"
@@ -74377,6 +75663,160 @@
             "keyword": "豌豆",
             "matchedName": "",
             "note": "助手更新歷程（2026-11-01 至 2026-11-24）沒有這組字的異動。資料時間戳 2026-11-24 06:17。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 NXT 的 NovaSoy 目錄進到 ADM 頁、2013 年試驗、宸品頁與商標資料。NaturEQ 寫不用大豆，Sharp-PS 是磷脂醯絲胺酸，都沒有併進這張卡。",
+        "scoutDate": "2026-12-28"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "NXT 目錄：寫 NovaSoy 是大豆異黃酮濃縮物，標準化染料木黃酮與大豆苷元，異黃酮至少 40%，並列 100 至 200 mg。這些是經銷目錄的句子。",
+          "宸品頁：寫建議用量每日 40 mg 大豆異黃酮。與 NXT 的 100 至 200 mg 不一致，兩處都留下。",
+          "Menopause 2013，PMID 23511704：130 名停經過渡期或停經婦女。膠囊含 Novasoy 400，由 ADM 製造並提供。最高劑量組與較高頻率組的夜間熱潮紅強度較低。作者寫還需要更大樣本。"
+        ],
+        "dosageNote": "40 mg 與 100 至 200 mg 都是供應商或經銷頁的句子。50 mg 是平台上限。NXT 與試驗的高劑量高於這次抄到的上限，不能寫成可直接使用。",
+        "suggestedDosage": "宸品頁寫每日 40 mg 大豆異黃酮。NXT 目錄寫 100 至 200 mg。2013 年試驗用每日 33 至 200 mg 異黃酮。平台大豆萃取物每日以異黃酮計 50 毫克。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "novasoy",
+      "images": [
+        {
+          "caption": "NXT Ingredients 的 NovaSoy 目錄圖。讀取日 2026-12-28 可下載，本地轉成 JPEG。",
+          "localPath": "assets/novasoy-nxt.jpg",
+          "source": "other",
+          "url": "https://nxtingredients.com/wp-content/uploads/2025/05/Novasoy-by-ADM-Thumbnail-min.png"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這篇已讀摘要、且寫明 Novasoy 400 的人體試驗。",
+        "refs": [
+          {
+            "note": "Menopause 2013。PMID 23511704。膠囊由 ADM 提供 Novasoy 400。讀取日 2026-12-28。",
+            "title": "Impact of dose, frequency of administration, and equol production on efficacy of isoflavones for menopausal hot flashes: a pilot randomized trial",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23511704/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "soy isoflavone concentrate",
+        "commonZh": "大豆異黃酮濃縮物",
+        "scientific": "Glycine max Merrill。平台大豆萃取物這一筆的部位是種子。不是大豆卵磷脂做成的磷脂醯絲胺酸，也不是非大豆發酵的 S-雌馬酚。",
+        "trade": "NovaSoy（ADM 的商品名。頁上寫 NovaSoy® 與 Novasoy®。NXT 目錄寫 Novasoy® by ADM。不是已收錄的 NaturEQ，也不是 Sharp-PS）"
+      },
+      "patent": {
+        "note": "2026-12-28 打開台灣商標資料，NOVASOY 註冊號 00923809，權利人 ADM，專用期限至 2031-01-15。商標不是這次的專利結論。沒有對到現行有效的 NovaSoy 發明專利號，所以不寫成無專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-28",
+          "channel": "industry_report",
+          "publisher": "NXT Ingredients",
+          "title": "Novasoy® by ADM: Women’s Health Ingredient",
+          "url": "https://nxtingredients.com/specialty-ingredient/novasoy-by-adm/",
+          "whatItContributes": "異黃酮至少 40%，並列 100 至 200 mg。"
+        },
+        {
+          "accessed": "2026-12-28",
+          "channel": "supplier_site",
+          "publisher": "ADM",
+          "title": "Natural-Source Health Solutions",
+          "url": "https://www.adm.com/en-us/products-services/human-nutrition/products/specialty-health-solutions/",
+          "whatItContributes": "列出 NovaSoy 大豆異黃酮濃縮物。"
+        },
+        {
+          "accessed": "2026-12-28",
+          "channel": "paper",
+          "publisher": "Menopause",
+          "title": "NovaSoy isoflavone hot flash pilot trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23511704/",
+          "whatItContributes": "130 人。Novasoy 400。夜間熱潮紅強度。"
+        },
+        {
+          "accessed": "2026-12-28",
+          "channel": "other",
+          "publisher": "宸品股份有限公司",
+          "title": "NovaSoy®大豆異黃酮",
+          "url": "https://www.champion-bio.com/tw/product-detail/novasoy_soy_isoflavones__3/",
+          "whatItContributes": "列出 NovaSoy，建議每日 40 mg。沒有寫代理。"
+        },
+        {
+          "accessed": "2026-12-28",
+          "channel": "other",
+          "publisher": "FindCompany 轉載智慧局資料",
+          "title": "NOVASOY 商標資訊",
+          "url": "https://www.findcompany.com.tw/trademark/00923809_088057405",
+          "whatItContributes": "註冊號 00923809，權利人 ADM，專用期限 2031-01-15。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-28 以 NovaSoy、Novasoy、NovaSoy®、大豆異黃酮、soy isoflavone、Glycine max、ADM，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 ADM 機能原料頁、NXT 目錄、宸品中英文產品頁、宸品品牌一覽、NOVASOY 商標頁、艾地盟台灣分公司登記頁。宸品頁列出 NovaSoy 並寫與 ADM 一起供應，沒有寫總代理或獨家。這是供應頁，不是原廠夥伴名單。艾地盟台灣分公司有登記，這次沒有打開該分公司自己的 NovaSoy 頁。同公司大豆蛋白代理不是這支異黃酮的代理。發布前又以「NovaSoy 台灣代理」「大豆異黃酮 經銷」「ADM isoflavone Taiwan distributor」複查，仍是宸品產品頁。查核日 2026-12-28。",
+        "supplierCountry": "美國",
+        "supplierName": "Archer Daniels Midland Company（ADM 頁寫大豆異黃酮。NXT 目錄寫 ADM）",
+        "taiwanPartyName": "宸品股份有限公司（產品頁列出 NovaSoy®，英文頁寫 Together with ADM，沒有寫代理或獨家）。新加坡商艾地盟亞太貿易股份有限公司台灣分公司（公司登記資料，這次沒有打開寫明 NovaSoy 的分公司產品頁）"
+      },
+      "tfda": {
+        "evidenceNotes": "大豆萃取物、黃豆萃取物（id 16930）有列，學名 Glycine max Merrill，部位種子，沒有未確認標記。備註寫每日以異黃酮計 50 毫克。NovaSoy 商品名是 0 筆。添加物另有金雀異黃酮，那是合成品，不是這張種子萃取卡。查詢日 2026-12-28。",
+        "lookupDate": "2026-12-28",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-28 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。大豆萃取物依查詢助手 details id 16930，並以食藥署開放資料 InfoId 4 交叉看到異黃酮每日 50 毫克。NovaSoy 在開放資料 0 筆。資料時間 2026-12-28 06:08。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "大豆萃取物",
+            "matchedName": "大豆萃取物；黃豆萃取物",
+            "note": "黃豆萃取物命中同一筆。",
+            "restrictionNote": "id 16930。外文名 Soybean Extract。學名 Glycine max Merrill。部位種子。備註寫每日食用限量以異黃酮計為 50 毫克。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "NovaSoy",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "異黃酮",
+            "matchedName": "金雀異黃酮",
+            "note": "這是合成金雀異黃酮，不是 NovaSoy 種子萃取。NovaSoy 在添加物 0 筆。",
+            "restrictionNote": "添加物營養添加劑類。英文名 Synthetic Genistein。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "大豆萃取物",
+            "matchedName": "",
+            "note": "更新歷程沒有大豆萃取物。資料時間戳 2026-12-28 06:08。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -82752,6 +84192,160 @@
           }
         ],
         "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 SAMBAZON 2026-11-10 收購稿與 FoodNavigator 2026-03-30 報導進到 2008 年人體試驗、台灣一般巴西莓原料頁與好市多零售紀錄。Euterpe precatoria 未確認，沒有併進這張卡。",
+        "scoutDate": "2026-12-28"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "SAMBAZON 2026-11-10 收購稿：寫公司是美國冷凍巴西莓品牌，果實野生採自亞馬遜，並取得 Regenerative Organic Certified。這是公司稿的句子。",
+          "FoodNavigator 2026-03-30：寫 SAMBAZON 是全球最大巴西莓品牌之一，日本為成長市場。稿上沒有寫每日克數。",
+          "Journal of Agricultural and Food Chemistry 2008，PMID 18693743：12 名健康成人、巴西莓果泥或澄清汁 7 mL/kg。花青素可在血漿測得，果泥組血漿抗氧化能力上升。摘要沒有寫 SAMBAZON。"
+        ],
+        "dosageNote": "7 mL/kg 是文獻劑量，不是平台上限。巴西莓果實列名沒有每日毫克限制。100 公克是 2021 年零售包裝，不是原料規格。",
+        "suggestedDosage": "2008 年試驗用每公斤體重 7 mL 果泥或果汁。SAMBAZON 這次打開的頁沒有寫每日毫克。今購百科寫好市多包裝是 100 公克乘 10 入、巴西莓比例 77%。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "sambazon-acai",
+      "images": [
+        {
+          "caption": "SAMBAZON 官網巴西莓果昔碗圖。讀取日 2026-12-28 可下載，為 JPEG。",
+          "localPath": "assets/sambazon-acai.jpg",
+          "source": "official_site",
+          "url": "https://www.sambazon.com/cdn/shop/files/EnjoyTheDelicousPowersOfAcai_DefaultMetaImageV2.jpg?v=1738620841&width=1000"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這篇已讀摘要的人體試驗。試驗用的是巴西莓果泥與果汁，沒有寫 SAMBAZON。",
+        "refs": [
+          {
+            "note": "J Agric Food Chem 2008。PMID 18693743。12 人急性交叉。讀取日 2026-12-28。",
+            "title": "Pharmacokinetics of anthocyanins and antioxidant effects after the consumption of anthocyanin-rich acai juice and pulp (Euterpe oleracea Mart.) in human healthy volunteers",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18693743/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "acai fruit (frozen puree for bowls)",
+        "commonZh": "巴西莓果實（冷凍果泥與果昔碗用）",
+        "scientific": "Euterpe oleracea Mart.。平台巴西莓這一筆的部位是果實。不是未確認的 Euterpe precatoria，也不是 2022 年試驗用的 Euterpe edulis。",
+        "trade": "SAMBAZON（消費品牌，頁上寫 SAMBAZON®。這次沒有看到另一個獨立原料商標。不是已收錄的西印度櫻桃 Acerowell）"
+      },
+      "patent": {
+        "note": "2026-12-28 沒有對到 SAMBAZON 名下、且這次打開核過的發明專利號。商標與有機認證不是這次的專利結論，所以不寫成無專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-28",
+          "channel": "news",
+          "publisher": "SAMBAZON",
+          "title": "SAMBAZON Acquires Pitaya Foods, Building a Tropical Superfruits Platform",
+          "url": "https://www.sambazon.com/blogs/lifestyle/sambazon%C2%AE-acquires-pitaya-foods-building-a-tropical-superfruits-platform",
+          "whatItContributes": "2026-11-10。收購稿寫巴西莓仍是業務核心，並寫野生採收與亞馬遜加工廠。"
+        },
+        {
+          "accessed": "2026-12-28",
+          "channel": "news",
+          "publisher": "FoodNavigator",
+          "title": "Açai leader SAMBAZON eyes Japan, Middle East to drive next growth phase",
+          "url": "https://www.foodnavigator.com/Article/2026/03/30/acai-leader-sambazon-eyes-japan-middle-east-to-drive-next-growth-phase/",
+          "whatItContributes": "2026-03-30。寫亞馬遜加工、日本成長，以及果實需在短時間內加工。"
+        },
+        {
+          "accessed": "2026-12-28",
+          "channel": "paper",
+          "publisher": "Journal of Agricultural and Food Chemistry",
+          "title": "Acai anthocyanin pharmacokinetics 2008",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18693743/",
+          "whatItContributes": "12 人、7 mL/kg。花青素吸收與血漿抗氧化能力。"
+        },
+        {
+          "accessed": "2026-12-28",
+          "channel": "other",
+          "publisher": "台灣優杏生物科技",
+          "title": "巴西莓萃取物",
+          "url": "https://www.opure.org/view-product.php?id=100",
+          "whatItContributes": "列出巴西莓與學名 Euterpe oleracea。沒有寫 SAMBAZON。"
+        },
+        {
+          "accessed": "2026-12-28",
+          "channel": "other",
+          "publisher": "今購百科",
+          "title": "Costco好市多 SAMBAZON 冷凍有機巴西莓果昔",
+          "url": "https://www.daybuy.tw/costco/32141/",
+          "whatItContributes": "2021-04-16。寫好市多曾賣 SAMBAZON 冷凍果昔、巴西莓 77%。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-28 以 SAMBAZON、Sambazon、巴西莓、acai、açaí、Euterpe oleracea，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 SAMBAZON 收購稿、FoodNavigator 稿、好市多線上分類、今購百科、優杏巴西莓頁、綠茵代理目錄、S.F.S. Acai 頁、BOTO 歷史頁、NIKO 日本代理頁。好市多是成品零售線索，不是原料代理。優杏頁寫學名 Euterpe oleracea，沒有寫 SAMBAZON。綠茵目錄寫巴西莓萃取（美國），沒有寫 SAMBAZON。S.F.S. 寫 Naturex 的 Acai LE ws。BOTO 寫 2008 年成為韓國獨家經銷，NIKO 寫日本銷售代理，都不是台灣公司。同化合物不等於這個品牌的代理。發布前又以「SAMBAZON 台灣代理」「巴西莓 經銷」「acai Taiwan distributor」複查，仍沒有把 SAMBAZON 寫成台灣原料代理的頁。查核日 2026-12-28。",
+        "supplierCountry": "美國",
+        "supplierName": "SAMBAZON（2026-11-10 稿寫加州 San Clemente，並寫在亞馬遜設加工廠）",
+        "taiwanPartyName": "好市多台灣（2021 年今購百科寫賣場有 SAMBAZON 冷凍有機巴西莓果昔；2026-12-28 好市多線上 Sambazon 分類沒有商品）。優杏、綠茵、S.F.S. 有一般巴西莓萃取，沒有寫 SAMBAZON"
+      },
+      "tfda": {
+        "evidenceNotes": "巴西莓（id 16924）有列，學名 Euterpe oleracea Mart.，部位果實，沒有未確認標記。Euterpe precatoria 是未確認分類，不是這張卡。SAMBAZON 商品名是 0 筆。查詢日 2026-12-28。",
+        "lookupDate": "2026-12-28",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-28 連線 consumer.fda.gov.tw 出現 SSL UNEXPECTED_EOF_WHILE_READING，沒有取得官方 HTML。巴西莓依查詢助手 details id 16924，並以食藥署開放資料 InfoId 4 交叉看到同一筆果實列名。SAMBAZON 在開放資料 0 筆。資料時間 2026-12-28 06:08。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "巴西莓",
+            "matchedName": "巴西莓",
+            "note": "acai、Euterpe oleracea 命中同一筆。",
+            "restrictionNote": "id 16924。外文名 Acai。學名 Euterpe oleracea Mart.。部位果實。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "SAMBAZON",
+            "matchedName": "",
+            "note": "品牌名 0 筆。Euterpe precatoria 另列未確認，沒有中文名。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "巴西莓",
+            "matchedName": "",
+            "note": "添加物 0 筆。SAMBAZON 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "巴西莓",
+            "matchedName": "",
+            "note": "更新歷程沒有巴西莓。資料時間戳 2026-12-28 06:08。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
       }
     },
     {

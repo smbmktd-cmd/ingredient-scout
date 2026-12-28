@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-29",
+  "example": false,
+  "title": "2026-12-29 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：Medex 蜂王乳、卡姆果為新聞；VENETRON、Fibryxa 為展覽；CAPTEX MCT 為產業報導。未收未確認項目：NMN、硫辛酸、山竹果皮未另列、西番蓮莖。VENETRON 不是已收錄的 PharmaGABA。Fibryxa 不是 NUTRIOSE 或 Palatinose。CAPTEX 不是已收錄的魚油或藻油。蜂王乳不是蜂膠 WEEP。卡姆果不是西印度櫻桃 Acerowell。",
+  "picks": [
+    "medex-royal-jelly",
+    "camu-camu",
+    "venetron",
+    "fibryxa",
+    "captex-mct"
+  ]
+}

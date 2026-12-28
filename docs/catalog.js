@@ -7,6 +7,900 @@ window.INGREDIENT_CATALOG = {
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-29",
+      "example": false,
+      "notes": "正式五筆。主管道：Medex 蜂王乳、卡姆果為新聞；VENETRON、Fibryxa 為展覽；CAPTEX MCT 為產業報導。未收未確認項目：NMN、硫辛酸、山竹果皮未另列、西番蓮莖。VENETRON 不是已收錄的 PharmaGABA。Fibryxa 不是 NUTRIOSE 或 Palatinose。CAPTEX 不是已收錄的魚油或藻油。蜂王乳不是蜂膠 WEEP。卡姆果不是西印度櫻桃 Acerowell。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 2026 年 Medex 蜂王乳試驗全文進到 SDM 原料頁、台灣一般蜂王乳供應頁與 IEAT 商機頁。蜂膠 WEEP 是另一筆，沒有併進這張卡。",
+            "scoutDate": "2026-12-29"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Dove Medical Press 2026 全文：100 名健康成人、每日兩粒各含 334 mg 有機凍晶蜂王乳，相當於鮮王乳 2000 mg、共 98 日。主要終點沒有顯著差異。事後分析寫症狀較重組的病日與嚴重度較低。",
+              "SDM 原料頁：寫凍晶粉 10-HDA 可到 4.0–6.0%，並列膳食補充品用途。這是另一家供應商的規格，沒有寫 Medex。",
+              "英凡特頁：寫凍晶粉每日 1–2 g。這是台灣供應頁的句子，不是 Medex 試驗劑量。"
+            ],
+            "dosageNote": "2000 mg 鮮王乳當量是文獻劑量。1–2 g 是另一家凍晶粉頁的句子。都不是平台上限。蜂王乳列名沒有每日毫克限制。",
+            "suggestedDosage": "2026 年試驗用每日相當於鮮王乳 2000 mg，凍晶量每日 668 mg。英凡特頁寫凍晶粉每日 1–2 g。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "medex-royal-jelly",
+          "images": [
+            {
+              "caption": "SDM 蜂王乳原料頁凍晶粉與鮮王乳圖。讀取日 2026-12-29 可下載，本地轉成 JPEG。",
+              "localPath": "assets/royaljelly-sdm.jpg",
+              "source": "official_site",
+              "url": "https://www.sdmhealth.com/images/products/royaljelly/royaljelly.png"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這篇已讀全文、且寫明 Medex 凍晶蜂王乳的人體試驗。主要終點未達顯著，不把事後分析寫成已證實療效。",
+            "refs": [
+              {
+                "note": "Nutrition and Dietary Supplements 2026。試驗品寫 Medex。讀取日 2026-12-29。",
+                "title": "A Randomized, Triple-Blind, Placebo Controlled, Parallel Virtual Clinical Trial to Investigate the Efficacy of Royal Jelly Supplementation on Upper Respiratory Tract Infections in Healthy Adults",
+                "url": "https://www.dovepress.com/a-randomized-triple-blind-placebo-controlled-parallel-virtual-clinical-peer-reviewed-fulltext-article-NDS"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "royal jelly (lyophilized powder and fresh)",
+            "commonZh": "蜂王乳（凍晶粉與鮮王乳）",
+            "scientific": "不適用單一植物學名。試驗寫有機凍晶蜂王乳。平台蜂王乳這一筆學名欄空白。",
+            "trade": "Bio Gelée Royale Forte（Medex 的成品名。2026 年試驗寫 Bio Gelee Royale Forte。這次沒有看到另一個獨立原料商標。不是已收錄的蜂膠 WEEP）"
+          },
+          "patent": {
+            "note": "2026-12-29 沒有對到 Medex 名下、且這次打開核過的蜂王乳發明專利號。所以不寫成無專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-29",
+              "channel": "news",
+              "publisher": "Nutrition and Dietary Supplements",
+              "title": "Royal jelly URTI trial 2026",
+              "url": "https://www.dovepress.com/a-randomized-triple-blind-placebo-controlled-parallel-virtual-clinical-peer-reviewed-fulltext-article-NDS",
+              "whatItContributes": "2026 年試驗。Medex 凍晶蜂王乳。主要終點未達顯著。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "supplier_site",
+              "publisher": "SDM Nutraceuticals",
+              "title": "Royal Jelly",
+              "url": "https://www.sdmhealth.com/products/royal-jelly/",
+              "whatItContributes": "凍晶粉 10-HDA 規格與原料圖。沒有寫 Medex。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "other",
+              "publisher": "綠茵生技",
+              "title": "蜂王乳凍晶粉5%(澳洲)",
+              "url": "https://www.greenynbio.com/product/agent/animal/RoyalJelly/",
+              "whatItContributes": "列出澳洲蜂王乳凍晶粉 5%。沒有寫 Medex。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "other",
+              "publisher": "英凡特生物科技",
+              "title": "凍晶蜂王乳粉末",
+              "url": "https://www.bioinventor.com.tw/ingredients/2/1",
+              "whatItContributes": "列出澳洲凍晶粉 6% 10-HDA，建議每日 1–2 g。沒有寫 Medex。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "other",
+              "publisher": "台北市進出口商業同業公會",
+              "title": "進口代理—斯洛維尼亞—MEDEX 蜂膠產品",
+              "url": "https://www.ieatpe.org.tw/trade/ViewTrade.aspx?seq=5307",
+              "whatItContributes": "2024-07-16。寫 Medex 蜂產品含蜂王漿。聯絡窗口不是台灣代理契約。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-29 以 Medex、Gelée Royale、Bio Gelee Royale Forte、蜂王乳、蜂王漿、royal jelly、10-HDA，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Dove 試驗全文、IEAT 商機頁、綠茵代理頁、英凡特產品頁、和司特產品頁、怡得原料頁、SDM 原料頁。綠茵、英凡特、和司特與怡得是一般蜂王乳原料，沒有寫 Medex。IEAT 頁是斯洛維尼亞商機，聯絡人是奧地利辦事處。同化合物不等於這個品牌的代理。發布前又以「Medex 台灣代理」「蜂王乳 經銷」「royal jelly Taiwan distributor」複查，仍沒有把 Medex 寫成台灣原料代理的頁。查核日 2026-12-29。",
+            "supplierCountry": "斯洛維尼亞",
+            "supplierName": "Medex d.o.o.（試驗寫 Ljubljana。IEAT 頁寫 Linhartova cesta 49 A）",
+            "taiwanPartyName": "綠茵生技（代理原料頁列出蜂王乳凍晶粉5%（澳洲），沒有寫 Medex）。英凡特頁列出澳洲凍晶蜂王乳粉末 6% 10-HDA，沒有寫 Medex。和司特頁列出蜂王乳粉，沒有寫 Medex。怡得頁列出冷凍乾燥蜂王乳粉，沒有寫 Medex。IEAT 2024-07-16 頁是 Medex 進口代理商機，聯絡窗口是奧地利辦事處，不是台灣代理契約"
+          },
+          "tfda": {
+            "evidenceNotes": "蜂王乳、蜂王漿（id 16566）有列，沒有未確認標記。Medex 與 Bio Gelée Royale Forte 是 0 筆。查詢日 2026-12-29。",
+            "lookupDate": "2026-12-29",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-29 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。蜂王乳依查詢助手 details id 16566，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。Medex 在開放資料 0 筆。資料時間 2026-12-29 06:04。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "蜂王乳",
+                "matchedName": "蜂王乳；蜂王漿",
+                "note": "蜂王漿、Royal jelly 命中同一筆。",
+                "restrictionNote": "id 16566。外文名 Royal jelly。學名欄空白。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Medex",
+                "matchedName": "",
+                "note": "品牌名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "蜂王乳",
+                "matchedName": "",
+                "note": "添加物 0 筆。Medex 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "蜂王乳",
+                "matchedName": "",
+                "note": "更新歷程沒有蜂王乳。資料時間戳 2026-12-29 06:04。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 Qualia 2026-06-01 成品稿看到卡姆果，再對優比、和司特、S.F.S.、生資、遠景、城乙與大醫頁，以及 2008 與 2024 年人體試驗。西印度櫻桃 Acerowell 是另一個果實，沒有併進這張卡。",
+            "scoutDate": "2026-12-29"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Qualia 2026-06-01 稿：寫 Vitamin C+ 含卡姆果等七種來源，安慰劑對照試驗血中維生素 C 較高 25.7%。這是成品複方的句子，不是單一卡姆果原料的結果。",
+              "Journal of Cardiology 2008，PMID 18922386：20 名男性吸菸者、每日 70 ml 卡姆果汁或 1050 mg 維生素 C 錠、七日。果汁組氧化與發炎指標下降，維生素 C 錠組沒有變化。",
+              "Cell Reports Medicine 2024，PMID 39168095：30 名過重且高三酸甘油酯成人、每日 1.5 g 卡姆果膠囊或安慰劑、十二週交叉。摘要寫肝脂下降 7.43%。"
+            ],
+            "dosageNote": "70 ml 與 1.5 g 都是文獻劑量，不是平台上限。卡姆果果實列名沒有每日毫克限制。維生素 C 添加物上限不是這張果實卡的列名限制。",
+            "suggestedDosage": "2008 年試驗用每日 70 ml 果汁，對應維生素 C 1050 mg。2024 年試驗用每日 1.5 g 膠囊。優比頁寫 20 kg 原料規格，沒有寫每日克數。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "camu-camu",
+          "images": [
+            {
+              "caption": "優比有機可姆果粉產品頁果實與果汁圖。讀取日 2026-12-29 可下載，為 JPEG。",
+              "localPath": "assets/camu-ubi.jpg",
+              "source": "other",
+              "url": "https://www.ubiorganics.com/upload/product/202009281018590.jpg"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這兩篇已讀摘要的人體試驗。Qualia 試驗是複方成品，不列入這張卡的文獻出處。",
+            "refs": [
+              {
+                "note": "J Cardiol 2008。PMID 18922386。果汁對維生素 C 錠。讀取日 2026-12-29。",
+                "title": "Tropical fruit camu-camu (Myrciaria dubia) has anti-oxidative and anti-inflammatory properties",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/18922386/"
+              },
+              {
+                "note": "Cell Reports Medicine 2024。PMID 39168095。每日 1.5 g、十二週。讀取日 2026-12-29。",
+                "title": "Camu-camu decreases hepatic steatosis and liver injury markers in overweight, hypertriglyceridemic individuals: A randomized crossover trial",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/39168095/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "camu camu fruit powder",
+            "commonZh": "卡姆果果實粉",
+            "scientific": "Myrciaria dubia (H.B.K.) McVaugh。優比與和司特頁都寫這個學名，部位果實。平台卡姆果這一筆的部位也是果實。",
+            "trade": "無獨立商品名。優比頁的品名是有機可姆果粉。大醫生技頁寫 CAMU™，那是該公司成品用的授權原料名。不是已收錄的西印度櫻桃 Acerowell"
+          },
+          "patent": {
+            "note": "2026-12-29 沒有對到這次選定原料名下、且打開核過的卡姆果發明專利號。所以不寫成無專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-29",
+              "channel": "news",
+              "publisher": "PR Newswire／Qualia Life Sciences",
+              "title": "Qualia Launches Vitamin C+",
+              "url": "https://www.prnewswire.com/news-releases/qualia-launches-new-clinically-tested-qualia-vitamin-c-to-advance-how-the-body-absorbs-and-utilizes-vitamin-c-302786067.html",
+              "whatItContributes": "2026-06-01。成品複方含卡姆果。不是單一原料試驗。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "other",
+              "publisher": "優比有機／由美生機",
+              "title": "有機可姆果粉 Organic Camu Camu Powder",
+              "url": "https://www.ubiorganics.com/page/product/show.aspx?num=86",
+              "whatItContributes": "有機果實粉、產地秘魯、學名 Myrciaria dubia。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "paper",
+              "publisher": "Journal of Cardiology",
+              "title": "Camu-camu antioxidant trial 2008",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18922386/",
+              "whatItContributes": "70 ml 果汁、七日。氧化與發炎指標。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "paper",
+              "publisher": "PubMed",
+              "title": "Camu-camu hepatic steatosis crossover trial",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/39168095/",
+              "whatItContributes": "每日 1.5 g、十二週。肝脂。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "other",
+              "publisher": "和司特",
+              "title": "卡姆果萃取物",
+              "url": "https://healthtake.com.tw/catalog/skin-beauty/camu-camu-extract/",
+              "whatItContributes": "列出卡姆果萃取與平台果實列名。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "other",
+              "publisher": "S.F.S. Company Limited",
+              "title": "Camu-camu",
+              "url": "https://en.sfstaiwan.com/product-detail-2484053.html",
+              "whatItContributes": "列出 Naturex 卡姆果粉 11% 維生素 C。沒有寫獨家代理。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "other",
+              "publisher": "生資 Nutrisense",
+              "title": "卡姆果粉",
+              "url": "https://www.nutrisense.com.tw/ingredients/camu-camu-powder/",
+              "whatItContributes": "列出卡姆果粉，產地美國，維生素 C 至少 50%。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "other",
+              "publisher": "大醫生技",
+              "title": "CAMU 卡姆果",
+              "url": "https://www.greencome.com.tw/CAMU",
+              "whatItContributes": "成品頁寫 CAMU™ 原廠授權原料、維生素 C 60%。沒有寫原料代理契約。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "other",
+              "publisher": "遠景股份有限公司",
+              "title": "卡姆果",
+              "url": "https://www.food7-11.com/products/content/124/%E5%8D%A1%E5%A7%86%E6%9E%9C",
+              "whatItContributes": "列出卡姆果原料。沒有寫海外原廠獨家代理。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "other",
+              "publisher": "城乙化工 MERU",
+              "title": "卡姆果萃取粉",
+              "url": "https://www.meru.com.tw/products/sd600183",
+              "whatItContributes": "列出卡姆果萃取粉，客訂。沒有寫獨家代理。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-29 以卡姆果、可姆果、camu camu、camu-camu、Myrciaria dubia、CAMU，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開優比產品頁、和司特產品頁、S.F.S. 產品頁、生資產品頁、遠景產品頁、城乙產品頁、大醫 CAMU 頁、Qualia 新聞稿。這幾家台灣頁都是一般卡姆果原料或成品，沒有寫同一家海外原廠的獨家代理。同化合物不等於同一個品牌代理。好生技頁這次 406，不能寫成已核對。發布前又以「卡姆果 台灣代理」「camu camu 經銷」「Myrciaria Taiwan distributor」複查，仍是上述供應頁。查核日 2026-12-29。",
+            "supplierCountry": "秘魯／美國（頁面用詞不一致，都留下）",
+            "supplierName": "無單一原廠。優比頁寫秘魯有機果實粉。S.F.S. 頁寫 Naturex 果粉 11% 維生素 C。生資頁寫美國產、維生素 C 至少 50%",
+            "taiwanPartyName": "由美生機有限公司／優比有機（產品頁列出有機可姆果粉，產地秘魯）。和司特健康原料（產品頁列出卡姆果萃取物）。S.F.S. Company Limited（產品頁列出 Naturex 卡姆果粉 11% 維生素 C）。生資 Nutrisense（產品頁列出卡姆果粉，產地美國，維生素 C 至少 50%）。遠景股份有限公司（產品頁列出卡姆果）。城乙化工 MERU（產品頁列出卡姆果萃取粉，客訂）。大醫生技股份有限公司（成品頁寫 CAMU™ 原廠授權原料，成品採用不等於原料代理）。好生技 good-sa 搜尋命中巴西卡姆果頁，這次 curl 回 406，頁面未打開，待確認"
+          },
+          "tfda": {
+            "evidenceNotes": "卡姆果（id 16964）有列，學名 Myrciaria dubia (H.B.K.) McVaugh，部位果實，沒有未確認標記。CAMU 商品名是 0 筆。查詢日 2026-12-29。",
+            "lookupDate": "2026-12-29",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-29 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。卡姆果依查詢助手 details id 16964，並以食藥署開放資料 InfoId 4 交叉看到同一筆果實列名。資料時間 2026-12-29 06:04。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "卡姆果",
+                "matchedName": "卡姆果",
+                "note": "Camu Camu、Myrciaria dubia 命中同一筆。",
+                "restrictionNote": "id 16964。外文名 Camu Camu。學名 Myrciaria dubia (H.B.K.) McVaugh。部位果實。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "CAMU",
+                "matchedName": "",
+                "note": "單獨 CAMU 是 0 筆。Camu Camu 命中卡姆果。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "卡姆果",
+                "matchedName": "",
+                "note": "添加物 0 筆。維生素 C 添加物是另外的列名。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "卡姆果",
+                "matchedName": "",
+                "note": "更新歷程沒有卡姆果。資料時間戳 2026-12-29 06:04。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從台北國際食品展荃新產品頁看到 VENETRON，再對 Tokiwa 頁、2015 年試驗、US6737085B2 與優杏、若亞方舟的一般羅布麻頁。PharmaGABA 是另一個化合物，沒有併進這張卡。",
+            "scoutDate": "2026-12-29"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "台北國際食品展產品頁：寫羅布麻有助於情緒穩定、舒壓，VENETRON 定量金絲桃苷與異槲皮素。這些是展場頁的句子。",
+              "VENETRON 產品頁：寫建議每日 50 mg，並列一般型與水溶型。",
+              "Journal of Nutritional Science and Vitaminology 2015，PMID 26052150：AVLE 寫成 Venetron，每日 50 mg。摘要寫 AVLE 使非快速動眼睡眠時間增加 7.6%。該試驗同時測 GABA，不是這張卡的另一個原料。"
+            ],
+            "dosageNote": "50 mg 是供應商與文獻劑量，不是平台上限。羅布麻葉列名沒有每日毫克限制。",
+            "suggestedDosage": "VENETRON 產品頁與 2015 年試驗都寫每日 50 mg。2025 年 IJTM 試驗也用每日 50 mg、六週。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "venetron",
+          "images": [
+            {
+              "caption": "台北國際食品展荃新 VENETRON 產品圖。讀取日 2026-12-29 可下載，為 JPEG。",
+              "localPath": "assets/venetron-foodtaipei.jpg",
+              "source": "exhibition",
+              "url": "https://storage.googleapis.com/www.taiwantradeshow.com.tw/product/202604/T-36464527.jpg"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這兩篇已讀摘要、且寫明 Venetron 或 50 mg 的人體資料。",
+            "refs": [
+              {
+                "note": "J Nutr Sci Vitaminol 2015。PMID 26052150。AVLE 50 mg。讀取日 2026-12-29。",
+                "title": "The Improvement of Sleep by Oral Intake of GABA and Apocynum venetum Leaf Extract",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/26052150/"
+              },
+              {
+                "note": "IJTM 2025。每日 50 mg、六週。讀取日 2026-12-29。",
+                "title": "A Randomized, Placebo-Controlled, Double-Blind Trial to Assess the Effects of Apocynum venetum L. Venetron on Sleep and Stress",
+                "url": "https://doi.org/10.3390/ijtm5020023"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Apocynum venetum leaf extract (rafuma)",
+            "commonZh": "羅布麻葉萃取",
+            "scientific": "Apocynum venetum L.。Tokiwa 與荃新頁都寫葉。平台羅布麻這一筆的部位也是葉。",
+            "trade": "VENETRON（Tokiwa Phytochemical 的商品名。頁上寫 VENETRON®。荃新頁寫 Venetron® Rafuma Extract。不是已收錄的 PharmaGABA）"
+          },
+          "patent": {
+            "note": "食品展頁與荃新頁都寫有專利。這次打開 US6737085B2。該美國案狀態寫已屆期，不把其他日本案寫成現行有效。",
+            "refs": [
+              {
+                "note": "2004-05-18 公開。申請人寫 Tokiwa Phytochemical。請求項寫葉萃取含黃酮至少 4%。法律狀態欄寫 Expired - Lifetime。讀取日 2026-12-29。",
+                "title": "US6737085B2 Apocynum venetum extract for use as antidepressant",
+                "url": "https://patents.google.com/patent/US6737085B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-29",
+              "channel": "exhibition",
+              "publisher": "台北國際食品展",
+              "title": "台北國際食品展 VENETRON® 專利羅布麻葉萃取",
+              "url": "https://www.foodtaipei.com.tw/zh-tw/product/CBA4659B8C39B7F7F8E7B38DA1FFE131C518958DC78BBE87/info.html",
+              "whatItContributes": "2026-04-21。荃新攤位 A0628。寫 Tokiwa 製造與雙機能成分。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "supplier_site",
+              "publisher": "Tokiwa Phytochemical",
+              "title": "Rafuma",
+              "url": "https://www.tokiwaph.co.jp/en/rafuma/",
+              "whatItContributes": "商品名 VENETRON、葉、金絲桃苷與異槲皮素合計至少 4%。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "supplier_site",
+              "publisher": "VENETRON",
+              "title": "VENETRON products",
+              "url": "https://venetron.com/products/",
+              "whatItContributes": "建議每日 50 mg，並列一般型與水溶型。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "paper",
+              "publisher": "Journal of Nutritional Science and Vitaminology",
+              "title": "GABA and Apocynum venetum leaf extract sleep study",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/26052150/",
+              "whatItContributes": "Venetron 50 mg。非快速動眼睡眠時間。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "other",
+              "publisher": "台灣荃新",
+              "title": "Venetron Rafuma Extract 專利羅布麻萃取",
+              "url": "https://newin.com.tw/materials/1827/",
+              "whatItContributes": "列出 VENETRON、學名與葉。產品頁這次沒有寫獨家代理。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "other",
+              "publisher": "台灣荃新",
+              "title": "放鬆舒緩與幫助入睡｜日本VENETRON專利羅布麻萃取",
+              "url": "https://newin.com.tw/post/8279/",
+              "whatItContributes": "2025-05-09。稿上寫台灣荃新獨家代理。這是該公司自述。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "other",
+              "publisher": "台灣優杏生物科技",
+              "title": "羅布麻萃取物 Dobanel",
+              "url": "https://www.opure.org/view-product.php?id=20",
+              "whatItContributes": "列出 Dobanel 與學名 Apocynum venetum。沒有寫 VENETRON。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-29 以 VENETRON、Venetron、VENETRON®、羅布麻、rafuma、Apocynum venetum、Tokiwa，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Tokiwa Rafuma 頁、VENETRON 專頁、荃新产品頁、荃新兩則稿、台北國際食品展產品頁、優杏 Dobanel 頁、若亞方舟羅布麻頁。荃新稿寫獨家代理，這是該公司自述，原廠這次打開的頁沒有點名荃新，不升格成原廠證實的獨家。優杏與若亞方舟是同化合物的其他羅布麻萃取，不是這個商品名的代理。發布前又以「VENETRON 台灣代理」「羅布麻 經銷」「Apocynum Taiwan distributor」複查，仍是荃新、優杏與若亞方舟頁。查核日 2026-12-29。",
+            "supplierCountry": "日本",
+            "supplierName": "Tokiwa Phytochemical Co., Ltd.（產品頁寫千葉縣 Sakura。VENETRON 專頁寫 1998 年開發）",
+            "taiwanPartyName": "台灣荃新股份有限公司（產品頁列出 VENETRON，2025-05-09 與 2021-10-03 稿自述獨家代理）。優杏頁列出 Dobanel® 羅布麻萃取，沒有寫 VENETRON。若亞方舟販售中國產羅布麻萃取物 10:1，沒有寫 VENETRON"
+          },
+          "tfda": {
+            "evidenceNotes": "羅布麻（id 16865）有列，學名 Apocynum venetum L.，部位葉，沒有未確認標記。VENETRON 商品名是 0 筆。查詢日 2026-12-29。",
+            "lookupDate": "2026-12-29",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-29 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。羅布麻依查詢助手 details id 16865，並以食藥署開放資料 InfoId 4 交叉看到同一筆葉列名。VENETRON 在開放資料 0 筆。資料時間 2026-12-29 06:04。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "羅布麻",
+                "matchedName": "羅布麻",
+                "note": "Apocynum venetum 命中同一筆。",
+                "restrictionNote": "id 16865。外文名 Dogbane。學名 Apocynum venetum L.。部位葉。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "VENETRON",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "羅布麻",
+                "matchedName": "",
+                "note": "添加物 0 筆。VENETRON 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "羅布麻",
+                "matchedName": "",
+                "note": "更新歷程沒有羅布麻。資料時間戳 2026-12-29 06:04。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從漢馨 2026 台北國際食品展 TQF-FF 稿看到 Fibryxa，再對台灣長瀨頁、漢馨 2024 生技展自述台灣代理稿、2017 年試驗、US8673608B2 與 TQF 名錄。NUTRIOSE 是難消化性麥芽糊精商品，Palatinose 是異麥芽酮糖，都沒有併進這張卡。TQF 把機能性成分寫成難消化性麥芽糊精，與原廠異麥芽糊精用詞不一致，兩處都留下。",
+            "scoutDate": "2026-12-29"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "台灣長瀨 Fibryxa 簡介頁：寫主成分異麥芽糊精可補充水溶性膳食纖維，並列餐後血糖與脂質相關論文。這些是原廠台灣頁的句子。",
+              "漢馨食品展稿：寫 Fibryxa 於 2026 台北國際食品展接受 TQF-FF 授證，並列加工安定與低 FODMAP。",
+              "Food & Nutrition Research 2017，PMID 28659733：健康成人碳水化合物負荷試驗。摘要寫 5 g 異麥芽糊精對餐後血糖上升的抑制最清楚。作者含 Hayashibara。"
+            ],
+            "dosageNote": "5 g 是文獻劑量。4 公克是 TQF-FF 成品標示。都不是平台上限。異麥芽糊精列名沒有每日克數限制。",
+            "suggestedDosage": "2017 年試驗摘要寫 5 g 異麥芽糊精。TQF-FF 名錄寫 Fibryxa難消化性麥芽糊精每包膳食纖維 4 公克、每包 5 克。漢馨產品頁這次沒有寫每日克數。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "fibryxa",
+          "images": [
+            {
+              "caption": "漢馨 Fibryxa 產品頁商標圖。讀取日 2026-12-29 可下載，為 JPEG。",
+              "localPath": "assets/fibryxa-hansient.jpg",
+              "source": "other",
+              "url": "https://www.hansient.com.tw/wp-content/uploads/Fibryxa®-2026.jpg"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這篇已讀摘要的人體試驗。摘要寫 isomaltodextrin，沒有寫 Fibryxa。",
+            "refs": [
+              {
+                "note": "Food Nutr Res 2017。PMID 28659733。5 g IMD。讀取日 2026-12-29。",
+                "title": "Attenuation of postprandial blood glucose in humans consuming isomaltodextrin: carbohydrate loading studies",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/28659733/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "isomaltodextrin (soluble dietary fiber)",
+            "commonZh": "異麥芽糊精（水溶性膳食纖維）",
+            "scientific": "不適用植物學名。台灣長瀨頁寫主成分是異麥芽糊精，由玉米澱粉經酵素轉化。平台異麥芽糊精這一筆學名欄空白。",
+            "trade": "Fibryxa（Nagase Viita 的商品名。頁上寫 Fibryxa®。TQF-FF 名錄把產品寫成 Fibryxa難消化性麥芽糊精。不是已收錄的 NUTRIOSE 或 Palatinose）"
+          },
+          "patent": {
+            "note": "漢馨與台灣長瀨頁都寫有製造專利。這次打開 US8673608B2。專利寫分支 α-葡聚醣，沒有在這次讀到的欄位寫 Fibryxa 商品名。",
+            "refs": [
+              {
+                "note": "2014-03-18 公開。原申請人 Hayashibara，現行權利人欄寫 Nagase Viita。讀取日 2026-12-29。",
+                "title": "US8673608B2 Branched α-glucan, α-glucosyltransferase which forms the glucan, their preparation and uses",
+                "url": "https://patents.google.com/patent/US8673608B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-29",
+              "channel": "exhibition",
+              "publisher": "漢馨科技轉載工商時報",
+              "title": "漢馨科技食品展秀機能食品研發實力 膳食纖維獲TQF-FF授證",
+              "url": "https://www.hansient.com.tw/ctee-news-260625/",
+              "whatItContributes": "2026-06-25。寫食品展 A0622 展出 Fibryxa，並接受 TQF-FF 授證。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "supplier_site",
+              "publisher": "台灣長瀨／Nagase Viita",
+              "title": "Fibryxa 水溶性膳食纖維簡介",
+              "url": "https://group.nagase.com/tw/nagase-foods/fibryxa/info.html",
+              "whatItContributes": "主成分異麥芽糊精、玉米澱粉酵素製程，並列 2017 年人體試驗。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "paper",
+              "publisher": "Food & Nutrition Research",
+              "title": "Attenuation of postprandial blood glucose in humans consuming isomaltodextrin",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/28659733/",
+              "whatItContributes": "5 g IMD 與餐後血糖。摘要沒有寫商品名。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US8673608B2",
+              "url": "https://patents.google.com/patent/US8673608B2/en",
+              "whatItContributes": "分支 α-葡聚醣專利。現行權利人欄寫 Nagase Viita。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "other",
+              "publisher": "漢馨科技",
+              "title": "Fibryxa 水溶性膳食纖維（異麥芽糊精）",
+              "url": "https://www.hansient.com.tw/product/fibryxa-%e6%b0%b4%e6%ba%b6%e6%80%a7%e8%86%b3%e9%a3%9f%e7%ba%96%e7%b6%ad-%e7%95%b0%e9%ba%a5%e8%8a%bd%e7%b3%8a%e7%b2%be",
+              "whatItContributes": "列出 Fibryxa，原廠寫 Nagase，產地日本。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "exhibition",
+              "publisher": "漢馨科技",
+              "title": "2024生技展漢馨特別企劃 Fibryxa",
+              "url": "https://www.hansient.com.tw/2024-bioasia-fibryxa/",
+              "whatItContributes": "2024-05-23。寫歡迎蒞臨台灣代理漢馨科技。這是該公司自述。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "other",
+              "publisher": "台灣優良食品發展協會",
+              "title": "TQF-FF驗證產品名錄",
+              "url": "https://www.tqf.org.tw/ProcessValidate",
+              "whatItContributes": "2026-12-23 名錄。Fibryxa難消化性麥芽糊精，負責廠商漢馨，編號 99094SF001。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-29 以 Fibryxa、Fibryxa®、異麥芽糊精、isomaltodextrin、Nagase Viita、林原，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開台灣長瀨 Fibryxa 簡介頁、台灣長瀨產品頁、漢馨產品頁、漢馨參訪稿、漢馨 2024 生技展稿、漢馨食品展稿、TQF-FF 名錄、TOPVITA 介紹頁。漢馨 2024-05-23 稿自述台灣代理，2024-10-31 稿寫推廣，兩處用詞不一致，都留下。原廠這次打開的台灣長瀨頁沒有點名漢馨，不升格成原廠證實的獨家。台灣長瀨是集團在台窗口。TOPVITA 是成品配方頁。同化合物不等於這個商品名的代理。發布前又以「Fibryxa 台灣代理」「異麥芽糊精 經銷」「Fibryxa Taiwan distributor」複查，仍是漢馨、台灣長瀨與 TOPVITA 頁。查核日 2026-12-29。",
+            "supplierCountry": "日本",
+            "supplierName": "Nagase Viita Co., Ltd.（台灣長瀨頁寫原公司名株式會社林原。漢馨產品頁寫原廠 Nagase）",
+            "taiwanPartyName": "漢馨科技有限公司（產品頁列出 Fibryxa；2024-05-23 生技展稿寫「台灣代理漢馨科技有限公司」，這是該公司自述。2024-10-31 稿寫 Fibryxa 交由漢馨推廣，沒有寫獨家代理）。台灣長瀨官方頁列出 Fibryxa，電話 02-2773-3668。TOPVITA 介紹頁寫 Fibryxa，成品配方不等於原料代理"
+          },
+          "tfda": {
+            "evidenceNotes": "異麥芽糊精（id 17407）有列，外文名 Isomaltodextrin，備註寫由傳統可供食原料製得，沒有未確認標記。Fibryxa 商品名是 0 筆。難消化性麥芽糊精是另一筆，不是這張卡的平台對應。查詢日 2026-12-29。",
+            "lookupDate": "2026-12-29",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-29 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。異麥芽糊精依查詢助手 details id 17407，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。Fibryxa 在開放資料 0 筆。資料時間 2026-12-29 06:04。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "異麥芽糊精",
+                "matchedName": "異麥芽糊精",
+                "note": "Isomaltodextrin 命中同一筆。",
+                "restrictionNote": "id 17407。外文名 Isomaltodextrin。學名欄空白。備註寫由傳統可供食原料製得。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Fibryxa",
+                "matchedName": "",
+                "note": "商品名 0 筆。難消化性麥芽糊精另列，沒有寫 Fibryxa。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "異麥芽糊精",
+                "matchedName": "",
+                "note": "添加物 0 筆。Fibryxa 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "異麥芽糊精",
+                "matchedName": "",
+                "note": "更新歷程沒有異麥芽糊精。資料時間戳 2026-12-29 06:04。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 LBB 2026 目錄看到 CAPTEX MCT，再對 ABITEC 頁、2021 年試驗、IMCD 簽約稿與呈定、景明的其他 MCT 頁。魚油與藻油是其他脂質，沒有併進這張卡。",
+            "scoutDate": "2026-12-29"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "LBB Specialties 2026 原料指南：寫 CAPTEX MCT 可提供快速能量，並列認知、酮體與體重管理。這些是經銷目錄的句子。",
+              "ABITEC 產品頁：寫 CAPTEX 由椰子與棕櫚仁油製成，並列能量、飽足與認知相關句子。",
+              "Alzheimer's & Dementia 2021，PMID 33103819：輕度認知障礙者、含 Captex 355 的生酮飲每日兩次各 15 g、六個月。摘要寫自由與線索回憶等項目優於安慰劑。全文寫 Captex 355 為 60% C8、40% C10。"
+            ],
+            "dosageNote": "30 g 是文獻劑量，不是平台上限。中鏈三酸甘油酯列名沒有每日克數限制。",
+            "suggestedDosage": "2021 年試驗用每日兩次各 15 g kMCT，合計 30 g。ABITEC 產品頁這次沒有寫每日克數。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "captex-mct",
+          "images": [
+            {
+              "caption": "ABITEC CAPTEX 產品頁運動營養圖。讀取日 2026-12-29 可下載，為 JPEG。",
+              "localPath": "assets/captex-abitec.jpg",
+              "source": "official_site",
+              "url": "https://www.abiteccorp.com/media/1488/sports-nutrition-1-optmoz.jpg?width=2000&height=857&quality=85"
+            }
+          ],
+          "literature": {
+            "note": "PubMed 摘要寫 kMCT。商品名來自這次打開的全文方法段。",
+            "refs": [
+              {
+                "note": "Alzheimers Dement 2021。PMID 33103819。全文寫 Captex 355。讀取日 2026-12-29。",
+                "title": "A ketogenic drink improves cognition in mild cognitive impairment: Results of a 6-month RCT",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/33103819/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "medium-chain triglycerides (MCT)",
+            "commonZh": "中鏈三酸甘油酯",
+            "scientific": "不適用植物學名。ABITEC 頁寫由椰子與棕櫚仁油分餾脂肪酸製成的三酸甘油酯。平台中鏈三酸甘油酯這一筆學名欄空白，備註寫由食用油脂製取。",
+            "trade": "CAPTEX（ABITEC 的商品名。頁上寫 CAPTEX®。營養規格這次對到 CAPTEX 300、355 等。不是已收錄的魚油 MEG-3 或藻油 life'sDHA）"
+          },
+          "patent": {
+            "note": "2026-12-29 沒有對到 ABITEC 名下、且這次打開核過的 CAPTEX 發明專利號。所以不寫成無專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-29",
+              "channel": "industry_report",
+              "publisher": "LBB Specialties",
+              "title": "Ingredients Solutions Guide 2026",
+              "url": "https://www.lbbspecialties.com/wp-content/uploads/2026/10/LBBS-FN-Ingredient-Solutions-Guide.pdf",
+              "whatItContributes": "2026 年目錄列出 CAPTEX MCT by ABITEC，並寫認知與體重管理。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "supplier_site",
+              "publisher": "ABITEC",
+              "title": "CAPTEX Medium Chain Triglycerides",
+              "url": "https://www.abiteccorp.com/en/product-repository/captex-medium-chain-triglycerides/",
+              "whatItContributes": "列出 CAPTEX 300、355 等規格與 CAS。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "paper",
+              "publisher": "Alzheimer's & Dementia",
+              "title": "Ketogenic MCT drink cognition trial",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/33103819/",
+              "whatItContributes": "每日 30 g kMCT、六個月。認知項目。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "other",
+              "publisher": "ABITEC",
+              "title": "ABITEC Corporation and IMCD announce specialty lipid distribution agreement",
+              "url": "https://www.abiteccorp.com/en/news-events-and-webinars/news/abitec-corporation-and-imcd-announce-specialty-lipid-distribution-agreement/",
+              "whatItContributes": "2017-03-03。寫 IMCD 銷售範圍含台灣，並列 CAPTEX。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "other",
+              "publisher": "DKSH Discover",
+              "title": "ABITEC pharmaceutical-grade lipids",
+              "url": "https://www.dkshdiscover.com/zh_TW/promo/DKSH-PHI-Italy-ABITEC",
+              "whatItContributes": "CAPTEX 可供應市場列台灣。沒有寫台灣代理公司名。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "other",
+              "publisher": "呈定企業",
+              "title": "中鏈三酸甘油酯（MCT）",
+              "url": "https://www.chending.com.tw/catalog-detail/healthy-material__1/",
+              "whatItContributes": "列出 Kerry 與 Danisco 的 MCT。沒有寫 CAPTEX。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "other",
+              "publisher": "景明化工",
+              "title": "MCT Oil, Coconut, USP/FCC",
+              "url": "https://www.echochemical.com/products-general-detail/MCT-Oil-Coconut-1/",
+              "whatItContributes": "列出一般 MCT Oil, Coconut。沒有寫 CAPTEX。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-29 以 CAPTEX、Captex、CAPTEX MCT、中鏈三酸甘油酯、MCT、ABITEC，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 ABITEC 產品頁、ABITEC 與 IMCD 簽約稿、DKSH 中英文 ABITEC 頁、IMCD 全球據點頁、呈定 MCT 頁、景明 MCT 頁、艾敏斯帝台灣公司登記頁。2017 年稿寫 IMCD 負責台灣市場，IMCD 全球據點頁這次沒有列出台灣辦公室。DKSH 頁寫可供應台灣，沒有寫台灣代理公司名。呈定與景明是其他 MCT 品牌或一般規格。網站與登記資料互相不能單獨當成現行代理契約。關係維持 unknown，名稱寫待確認。發布前又以「CAPTEX 台灣代理」「中鏈三酸甘油酯 經銷」「ABITEC Taiwan distributor」複查，仍沒有寫明現行 CAPTEX 台灣代理的產品頁。查核日 2026-12-29。",
+            "supplierCountry": "美國",
+            "supplierName": "ABITEC Corporation（產品頁列 CAPTEX 系列。LBB 2026 目錄寫 CAPTEX MCT by ABITEC）",
+            "taiwanPartyName": "待確認。ABITEC 2017-03-03 稿寫與 IMCD 簽約，把 CAPTEX 等脂質銷到台灣。DKSH 產品頁把 CAPTEX 可供應市場寫進台灣。艾敏斯帝台灣有限公司有公司登記，這次沒有打開寫明 CAPTEX 的分公司產品頁。呈定頁列 Kerry NUTRIVIE MCT 與 Danisco Grindsted MCT 60X，沒有寫 CAPTEX。景明化工列一般 MCT Oil，沒有寫 CAPTEX"
+          },
+          "tfda": {
+            "evidenceNotes": "中鏈三酸甘油酯（id 17322）有列，備註寫由食用油脂製取，沒有未確認標記。CAPTEX 商品名是 0 筆。查詢日 2026-12-29。",
+            "lookupDate": "2026-12-29",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-29 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。中鏈三酸甘油酯依查詢助手 details id 17322，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。CAPTEX 在開放資料 0 筆。資料時間 2026-12-29 06:04。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "中鏈三酸甘油酯",
+                "matchedName": "中鏈三酸甘油酯",
+                "note": "Medium-chain triglyceride 命中同一筆。",
+                "restrictionNote": "id 17322。外文名 Medium-chain triglyceride。學名欄空白。備註寫由食用油脂製取。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "CAPTEX",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "中鏈三酸甘油酯",
+                "matchedName": "",
+                "note": "添加物 0 筆。CAPTEX 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "中鏈三酸甘油酯",
+                "matchedName": "",
+                "note": "更新歷程沒有中鏈三酸甘油酯。資料時間戳 2026-12-29 06:04。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-29 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-28",
       "example": false,
       "notes": "正式五筆。主管道：SAMBAZON 巴西莓為新聞；GlycOmega、GreenIuronic 為展覽；NovaSoy、MEG-3 為產業報導。未收未確認項目：石榴果皮、石榴籽油、槐花、Euterpe precatoria、荔枝花、假馬齒莧、PQQ。GlycOmega 不是藍貽貝 MussLift。MEG-3 不是 Cetoleic 2040。GreenIuronic 不是 Hyabest。NovaSoy 不是 NaturEQ。SAMBAZON 不是 Euterpe precatoria。",
@@ -52359,6 +53253,205 @@ window.INGREDIENT_CATALOG = {
     {
       "discovery": {
         "channel": "news",
+        "notes": "從 Qualia 2026-06-01 成品稿看到卡姆果，再對優比、和司特、S.F.S.、生資、遠景、城乙與大醫頁，以及 2008 與 2024 年人體試驗。西印度櫻桃 Acerowell 是另一個果實，沒有併進這張卡。",
+        "scoutDate": "2026-12-29"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Qualia 2026-06-01 稿：寫 Vitamin C+ 含卡姆果等七種來源，安慰劑對照試驗血中維生素 C 較高 25.7%。這是成品複方的句子，不是單一卡姆果原料的結果。",
+          "Journal of Cardiology 2008，PMID 18922386：20 名男性吸菸者、每日 70 ml 卡姆果汁或 1050 mg 維生素 C 錠、七日。果汁組氧化與發炎指標下降，維生素 C 錠組沒有變化。",
+          "Cell Reports Medicine 2024，PMID 39168095：30 名過重且高三酸甘油酯成人、每日 1.5 g 卡姆果膠囊或安慰劑、十二週交叉。摘要寫肝脂下降 7.43%。"
+        ],
+        "dosageNote": "70 ml 與 1.5 g 都是文獻劑量，不是平台上限。卡姆果果實列名沒有每日毫克限制。維生素 C 添加物上限不是這張果實卡的列名限制。",
+        "suggestedDosage": "2008 年試驗用每日 70 ml 果汁，對應維生素 C 1050 mg。2024 年試驗用每日 1.5 g 膠囊。優比頁寫 20 kg 原料規格，沒有寫每日克數。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "camu-camu",
+      "images": [
+        {
+          "caption": "優比有機可姆果粉產品頁果實與果汁圖。讀取日 2026-12-29 可下載，為 JPEG。",
+          "localPath": "assets/camu-ubi.jpg",
+          "source": "other",
+          "url": "https://www.ubiorganics.com/upload/product/202009281018590.jpg"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這兩篇已讀摘要的人體試驗。Qualia 試驗是複方成品，不列入這張卡的文獻出處。",
+        "refs": [
+          {
+            "note": "J Cardiol 2008。PMID 18922386。果汁對維生素 C 錠。讀取日 2026-12-29。",
+            "title": "Tropical fruit camu-camu (Myrciaria dubia) has anti-oxidative and anti-inflammatory properties",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18922386/"
+          },
+          {
+            "note": "Cell Reports Medicine 2024。PMID 39168095。每日 1.5 g、十二週。讀取日 2026-12-29。",
+            "title": "Camu-camu decreases hepatic steatosis and liver injury markers in overweight, hypertriglyceridemic individuals: A randomized crossover trial",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39168095/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "camu camu fruit powder",
+        "commonZh": "卡姆果果實粉",
+        "scientific": "Myrciaria dubia (H.B.K.) McVaugh。優比與和司特頁都寫這個學名，部位果實。平台卡姆果這一筆的部位也是果實。",
+        "trade": "無獨立商品名。優比頁的品名是有機可姆果粉。大醫生技頁寫 CAMU™，那是該公司成品用的授權原料名。不是已收錄的西印度櫻桃 Acerowell"
+      },
+      "patent": {
+        "note": "2026-12-29 沒有對到這次選定原料名下、且打開核過的卡姆果發明專利號。所以不寫成無專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-29",
+          "channel": "news",
+          "publisher": "PR Newswire／Qualia Life Sciences",
+          "title": "Qualia Launches Vitamin C+",
+          "url": "https://www.prnewswire.com/news-releases/qualia-launches-new-clinically-tested-qualia-vitamin-c-to-advance-how-the-body-absorbs-and-utilizes-vitamin-c-302786067.html",
+          "whatItContributes": "2026-06-01。成品複方含卡姆果。不是單一原料試驗。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "other",
+          "publisher": "優比有機／由美生機",
+          "title": "有機可姆果粉 Organic Camu Camu Powder",
+          "url": "https://www.ubiorganics.com/page/product/show.aspx?num=86",
+          "whatItContributes": "有機果實粉、產地秘魯、學名 Myrciaria dubia。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "paper",
+          "publisher": "Journal of Cardiology",
+          "title": "Camu-camu antioxidant trial 2008",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18922386/",
+          "whatItContributes": "70 ml 果汁、七日。氧化與發炎指標。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "paper",
+          "publisher": "PubMed",
+          "title": "Camu-camu hepatic steatosis crossover trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39168095/",
+          "whatItContributes": "每日 1.5 g、十二週。肝脂。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "other",
+          "publisher": "和司特",
+          "title": "卡姆果萃取物",
+          "url": "https://healthtake.com.tw/catalog/skin-beauty/camu-camu-extract/",
+          "whatItContributes": "列出卡姆果萃取與平台果實列名。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "other",
+          "publisher": "S.F.S. Company Limited",
+          "title": "Camu-camu",
+          "url": "https://en.sfstaiwan.com/product-detail-2484053.html",
+          "whatItContributes": "列出 Naturex 卡姆果粉 11% 維生素 C。沒有寫獨家代理。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "other",
+          "publisher": "生資 Nutrisense",
+          "title": "卡姆果粉",
+          "url": "https://www.nutrisense.com.tw/ingredients/camu-camu-powder/",
+          "whatItContributes": "列出卡姆果粉，產地美國，維生素 C 至少 50%。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "other",
+          "publisher": "大醫生技",
+          "title": "CAMU 卡姆果",
+          "url": "https://www.greencome.com.tw/CAMU",
+          "whatItContributes": "成品頁寫 CAMU™ 原廠授權原料、維生素 C 60%。沒有寫原料代理契約。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "other",
+          "publisher": "遠景股份有限公司",
+          "title": "卡姆果",
+          "url": "https://www.food7-11.com/products/content/124/%E5%8D%A1%E5%A7%86%E6%9E%9C",
+          "whatItContributes": "列出卡姆果原料。沒有寫海外原廠獨家代理。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "other",
+          "publisher": "城乙化工 MERU",
+          "title": "卡姆果萃取粉",
+          "url": "https://www.meru.com.tw/products/sd600183",
+          "whatItContributes": "列出卡姆果萃取粉，客訂。沒有寫獨家代理。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-29 以卡姆果、可姆果、camu camu、camu-camu、Myrciaria dubia、CAMU，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開優比產品頁、和司特產品頁、S.F.S. 產品頁、生資產品頁、遠景產品頁、城乙產品頁、大醫 CAMU 頁、Qualia 新聞稿。這幾家台灣頁都是一般卡姆果原料或成品，沒有寫同一家海外原廠的獨家代理。同化合物不等於同一個品牌代理。好生技頁這次 406，不能寫成已核對。發布前又以「卡姆果 台灣代理」「camu camu 經銷」「Myrciaria Taiwan distributor」複查，仍是上述供應頁。查核日 2026-12-29。",
+        "supplierCountry": "秘魯／美國（頁面用詞不一致，都留下）",
+        "supplierName": "無單一原廠。優比頁寫秘魯有機果實粉。S.F.S. 頁寫 Naturex 果粉 11% 維生素 C。生資頁寫美國產、維生素 C 至少 50%",
+        "taiwanPartyName": "由美生機有限公司／優比有機（產品頁列出有機可姆果粉，產地秘魯）。和司特健康原料（產品頁列出卡姆果萃取物）。S.F.S. Company Limited（產品頁列出 Naturex 卡姆果粉 11% 維生素 C）。生資 Nutrisense（產品頁列出卡姆果粉，產地美國，維生素 C 至少 50%）。遠景股份有限公司（產品頁列出卡姆果）。城乙化工 MERU（產品頁列出卡姆果萃取粉，客訂）。大醫生技股份有限公司（成品頁寫 CAMU™ 原廠授權原料，成品採用不等於原料代理）。好生技 good-sa 搜尋命中巴西卡姆果頁，這次 curl 回 406，頁面未打開，待確認"
+      },
+      "tfda": {
+        "evidenceNotes": "卡姆果（id 16964）有列，學名 Myrciaria dubia (H.B.K.) McVaugh，部位果實，沒有未確認標記。CAMU 商品名是 0 筆。查詢日 2026-12-29。",
+        "lookupDate": "2026-12-29",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-29 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。卡姆果依查詢助手 details id 16964，並以食藥署開放資料 InfoId 4 交叉看到同一筆果實列名。資料時間 2026-12-29 06:04。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "卡姆果",
+            "matchedName": "卡姆果",
+            "note": "Camu Camu、Myrciaria dubia 命中同一筆。",
+            "restrictionNote": "id 16964。外文名 Camu Camu。學名 Myrciaria dubia (H.B.K.) McVaugh。部位果實。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "CAMU",
+            "matchedName": "",
+            "note": "單獨 CAMU 是 0 筆。Camu Camu 命中卡姆果。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "卡姆果",
+            "matchedName": "",
+            "note": "添加物 0 筆。維生素 C 添加物是另外的列名。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "卡姆果",
+            "matchedName": "",
+            "note": "更新歷程沒有卡姆果。資料時間戳 2026-12-29 06:04。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
         "notes": "從 NutraIngredients 2026-11-05 的 Capsifen 認知報導進入，再對 Akay 產品頁、PMC13765294 與大島成品頁。專利打開 US8785380B2，確認是薑黃素請求項，沒有改記成辣椒素專利。台灣關聯另開漢馨的 Akay Clovinol 頁，確認不是 Capsifen。",
         "scoutDate": "2026-11-19"
       },
@@ -52523,6 +53616,176 @@ window.INGREDIENT_CATALOG = {
             "keyword": "辣椒",
             "matchedName": "",
             "note": "助手更新歷程（2026-11-01 至 2026-11-18）沒有這筆異動。資料時間戳 2026-11-18 06:20。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 LBB 2026 目錄看到 CAPTEX MCT，再對 ABITEC 頁、2021 年試驗、IMCD 簽約稿與呈定、景明的其他 MCT 頁。魚油與藻油是其他脂質，沒有併進這張卡。",
+        "scoutDate": "2026-12-29"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "LBB Specialties 2026 原料指南：寫 CAPTEX MCT 可提供快速能量，並列認知、酮體與體重管理。這些是經銷目錄的句子。",
+          "ABITEC 產品頁：寫 CAPTEX 由椰子與棕櫚仁油製成，並列能量、飽足與認知相關句子。",
+          "Alzheimer's & Dementia 2021，PMID 33103819：輕度認知障礙者、含 Captex 355 的生酮飲每日兩次各 15 g、六個月。摘要寫自由與線索回憶等項目優於安慰劑。全文寫 Captex 355 為 60% C8、40% C10。"
+        ],
+        "dosageNote": "30 g 是文獻劑量，不是平台上限。中鏈三酸甘油酯列名沒有每日克數限制。",
+        "suggestedDosage": "2021 年試驗用每日兩次各 15 g kMCT，合計 30 g。ABITEC 產品頁這次沒有寫每日克數。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "captex-mct",
+      "images": [
+        {
+          "caption": "ABITEC CAPTEX 產品頁運動營養圖。讀取日 2026-12-29 可下載，為 JPEG。",
+          "localPath": "assets/captex-abitec.jpg",
+          "source": "official_site",
+          "url": "https://www.abiteccorp.com/media/1488/sports-nutrition-1-optmoz.jpg?width=2000&height=857&quality=85"
+        }
+      ],
+      "literature": {
+        "note": "PubMed 摘要寫 kMCT。商品名來自這次打開的全文方法段。",
+        "refs": [
+          {
+            "note": "Alzheimers Dement 2021。PMID 33103819。全文寫 Captex 355。讀取日 2026-12-29。",
+            "title": "A ketogenic drink improves cognition in mild cognitive impairment: Results of a 6-month RCT",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/33103819/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "medium-chain triglycerides (MCT)",
+        "commonZh": "中鏈三酸甘油酯",
+        "scientific": "不適用植物學名。ABITEC 頁寫由椰子與棕櫚仁油分餾脂肪酸製成的三酸甘油酯。平台中鏈三酸甘油酯這一筆學名欄空白，備註寫由食用油脂製取。",
+        "trade": "CAPTEX（ABITEC 的商品名。頁上寫 CAPTEX®。營養規格這次對到 CAPTEX 300、355 等。不是已收錄的魚油 MEG-3 或藻油 life'sDHA）"
+      },
+      "patent": {
+        "note": "2026-12-29 沒有對到 ABITEC 名下、且這次打開核過的 CAPTEX 發明專利號。所以不寫成無專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-29",
+          "channel": "industry_report",
+          "publisher": "LBB Specialties",
+          "title": "Ingredients Solutions Guide 2026",
+          "url": "https://www.lbbspecialties.com/wp-content/uploads/2026/10/LBBS-FN-Ingredient-Solutions-Guide.pdf",
+          "whatItContributes": "2026 年目錄列出 CAPTEX MCT by ABITEC，並寫認知與體重管理。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "supplier_site",
+          "publisher": "ABITEC",
+          "title": "CAPTEX Medium Chain Triglycerides",
+          "url": "https://www.abiteccorp.com/en/product-repository/captex-medium-chain-triglycerides/",
+          "whatItContributes": "列出 CAPTEX 300、355 等規格與 CAS。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "paper",
+          "publisher": "Alzheimer's & Dementia",
+          "title": "Ketogenic MCT drink cognition trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33103819/",
+          "whatItContributes": "每日 30 g kMCT、六個月。認知項目。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "other",
+          "publisher": "ABITEC",
+          "title": "ABITEC Corporation and IMCD announce specialty lipid distribution agreement",
+          "url": "https://www.abiteccorp.com/en/news-events-and-webinars/news/abitec-corporation-and-imcd-announce-specialty-lipid-distribution-agreement/",
+          "whatItContributes": "2017-03-03。寫 IMCD 銷售範圍含台灣，並列 CAPTEX。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "other",
+          "publisher": "DKSH Discover",
+          "title": "ABITEC pharmaceutical-grade lipids",
+          "url": "https://www.dkshdiscover.com/zh_TW/promo/DKSH-PHI-Italy-ABITEC",
+          "whatItContributes": "CAPTEX 可供應市場列台灣。沒有寫台灣代理公司名。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "other",
+          "publisher": "呈定企業",
+          "title": "中鏈三酸甘油酯（MCT）",
+          "url": "https://www.chending.com.tw/catalog-detail/healthy-material__1/",
+          "whatItContributes": "列出 Kerry 與 Danisco 的 MCT。沒有寫 CAPTEX。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "other",
+          "publisher": "景明化工",
+          "title": "MCT Oil, Coconut, USP/FCC",
+          "url": "https://www.echochemical.com/products-general-detail/MCT-Oil-Coconut-1/",
+          "whatItContributes": "列出一般 MCT Oil, Coconut。沒有寫 CAPTEX。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-29 以 CAPTEX、Captex、CAPTEX MCT、中鏈三酸甘油酯、MCT、ABITEC，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 ABITEC 產品頁、ABITEC 與 IMCD 簽約稿、DKSH 中英文 ABITEC 頁、IMCD 全球據點頁、呈定 MCT 頁、景明 MCT 頁、艾敏斯帝台灣公司登記頁。2017 年稿寫 IMCD 負責台灣市場，IMCD 全球據點頁這次沒有列出台灣辦公室。DKSH 頁寫可供應台灣，沒有寫台灣代理公司名。呈定與景明是其他 MCT 品牌或一般規格。網站與登記資料互相不能單獨當成現行代理契約。關係維持 unknown，名稱寫待確認。發布前又以「CAPTEX 台灣代理」「中鏈三酸甘油酯 經銷」「ABITEC Taiwan distributor」複查，仍沒有寫明現行 CAPTEX 台灣代理的產品頁。查核日 2026-12-29。",
+        "supplierCountry": "美國",
+        "supplierName": "ABITEC Corporation（產品頁列 CAPTEX 系列。LBB 2026 目錄寫 CAPTEX MCT by ABITEC）",
+        "taiwanPartyName": "待確認。ABITEC 2017-03-03 稿寫與 IMCD 簽約，把 CAPTEX 等脂質銷到台灣。DKSH 產品頁把 CAPTEX 可供應市場寫進台灣。艾敏斯帝台灣有限公司有公司登記，這次沒有打開寫明 CAPTEX 的分公司產品頁。呈定頁列 Kerry NUTRIVIE MCT 與 Danisco Grindsted MCT 60X，沒有寫 CAPTEX。景明化工列一般 MCT Oil，沒有寫 CAPTEX"
+      },
+      "tfda": {
+        "evidenceNotes": "中鏈三酸甘油酯（id 17322）有列，備註寫由食用油脂製取，沒有未確認標記。CAPTEX 商品名是 0 筆。查詢日 2026-12-29。",
+        "lookupDate": "2026-12-29",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-29 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。中鏈三酸甘油酯依查詢助手 details id 17322，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。CAPTEX 在開放資料 0 筆。資料時間 2026-12-29 06:04。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "中鏈三酸甘油酯",
+            "matchedName": "中鏈三酸甘油酯",
+            "note": "Medium-chain triglyceride 命中同一筆。",
+            "restrictionNote": "id 17322。外文名 Medium-chain triglyceride。學名欄空白。備註寫由食用油脂製取。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "CAPTEX",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "中鏈三酸甘油酯",
+            "matchedName": "",
+            "note": "添加物 0 筆。CAPTEX 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "中鏈三酸甘油酯",
+            "matchedName": "",
+            "note": "更新歷程沒有中鏈三酸甘油酯。資料時間戳 2026-12-29 06:04。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -59596,6 +60859,182 @@ window.INGREDIENT_CATALOG = {
             "keyword": "阿拉伯膠",
             "matchedName": "",
             "note": "助手更新歷程（2026-11-01 至 2026-11-30）沒有阿拉伯膠或 Fibregum 的異動。資料時間戳 2026-11-30 06:17。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從漢馨 2026 台北國際食品展 TQF-FF 稿看到 Fibryxa，再對台灣長瀨頁、漢馨 2024 生技展自述台灣代理稿、2017 年試驗、US8673608B2 與 TQF 名錄。NUTRIOSE 是難消化性麥芽糊精商品，Palatinose 是異麥芽酮糖，都沒有併進這張卡。TQF 把機能性成分寫成難消化性麥芽糊精，與原廠異麥芽糊精用詞不一致，兩處都留下。",
+        "scoutDate": "2026-12-29"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "台灣長瀨 Fibryxa 簡介頁：寫主成分異麥芽糊精可補充水溶性膳食纖維，並列餐後血糖與脂質相關論文。這些是原廠台灣頁的句子。",
+          "漢馨食品展稿：寫 Fibryxa 於 2026 台北國際食品展接受 TQF-FF 授證，並列加工安定與低 FODMAP。",
+          "Food & Nutrition Research 2017，PMID 28659733：健康成人碳水化合物負荷試驗。摘要寫 5 g 異麥芽糊精對餐後血糖上升的抑制最清楚。作者含 Hayashibara。"
+        ],
+        "dosageNote": "5 g 是文獻劑量。4 公克是 TQF-FF 成品標示。都不是平台上限。異麥芽糊精列名沒有每日克數限制。",
+        "suggestedDosage": "2017 年試驗摘要寫 5 g 異麥芽糊精。TQF-FF 名錄寫 Fibryxa難消化性麥芽糊精每包膳食纖維 4 公克、每包 5 克。漢馨產品頁這次沒有寫每日克數。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "fibryxa",
+      "images": [
+        {
+          "caption": "漢馨 Fibryxa 產品頁商標圖。讀取日 2026-12-29 可下載，為 JPEG。",
+          "localPath": "assets/fibryxa-hansient.jpg",
+          "source": "other",
+          "url": "https://www.hansient.com.tw/wp-content/uploads/Fibryxa®-2026.jpg"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這篇已讀摘要的人體試驗。摘要寫 isomaltodextrin，沒有寫 Fibryxa。",
+        "refs": [
+          {
+            "note": "Food Nutr Res 2017。PMID 28659733。5 g IMD。讀取日 2026-12-29。",
+            "title": "Attenuation of postprandial blood glucose in humans consuming isomaltodextrin: carbohydrate loading studies",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/28659733/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "isomaltodextrin (soluble dietary fiber)",
+        "commonZh": "異麥芽糊精（水溶性膳食纖維）",
+        "scientific": "不適用植物學名。台灣長瀨頁寫主成分是異麥芽糊精，由玉米澱粉經酵素轉化。平台異麥芽糊精這一筆學名欄空白。",
+        "trade": "Fibryxa（Nagase Viita 的商品名。頁上寫 Fibryxa®。TQF-FF 名錄把產品寫成 Fibryxa難消化性麥芽糊精。不是已收錄的 NUTRIOSE 或 Palatinose）"
+      },
+      "patent": {
+        "note": "漢馨與台灣長瀨頁都寫有製造專利。這次打開 US8673608B2。專利寫分支 α-葡聚醣，沒有在這次讀到的欄位寫 Fibryxa 商品名。",
+        "refs": [
+          {
+            "note": "2014-03-18 公開。原申請人 Hayashibara，現行權利人欄寫 Nagase Viita。讀取日 2026-12-29。",
+            "title": "US8673608B2 Branched α-glucan, α-glucosyltransferase which forms the glucan, their preparation and uses",
+            "url": "https://patents.google.com/patent/US8673608B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-29",
+          "channel": "exhibition",
+          "publisher": "漢馨科技轉載工商時報",
+          "title": "漢馨科技食品展秀機能食品研發實力 膳食纖維獲TQF-FF授證",
+          "url": "https://www.hansient.com.tw/ctee-news-260625/",
+          "whatItContributes": "2026-06-25。寫食品展 A0622 展出 Fibryxa，並接受 TQF-FF 授證。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "supplier_site",
+          "publisher": "台灣長瀨／Nagase Viita",
+          "title": "Fibryxa 水溶性膳食纖維簡介",
+          "url": "https://group.nagase.com/tw/nagase-foods/fibryxa/info.html",
+          "whatItContributes": "主成分異麥芽糊精、玉米澱粉酵素製程，並列 2017 年人體試驗。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "paper",
+          "publisher": "Food & Nutrition Research",
+          "title": "Attenuation of postprandial blood glucose in humans consuming isomaltodextrin",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28659733/",
+          "whatItContributes": "5 g IMD 與餐後血糖。摘要沒有寫商品名。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US8673608B2",
+          "url": "https://patents.google.com/patent/US8673608B2/en",
+          "whatItContributes": "分支 α-葡聚醣專利。現行權利人欄寫 Nagase Viita。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "other",
+          "publisher": "漢馨科技",
+          "title": "Fibryxa 水溶性膳食纖維（異麥芽糊精）",
+          "url": "https://www.hansient.com.tw/product/fibryxa-%e6%b0%b4%e6%ba%b6%e6%80%a7%e8%86%b3%e9%a3%9f%e7%ba%96%e7%b6%ad-%e7%95%b0%e9%ba%a5%e8%8a%bd%e7%b3%8a%e7%b2%be",
+          "whatItContributes": "列出 Fibryxa，原廠寫 Nagase，產地日本。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "exhibition",
+          "publisher": "漢馨科技",
+          "title": "2024生技展漢馨特別企劃 Fibryxa",
+          "url": "https://www.hansient.com.tw/2024-bioasia-fibryxa/",
+          "whatItContributes": "2024-05-23。寫歡迎蒞臨台灣代理漢馨科技。這是該公司自述。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "other",
+          "publisher": "台灣優良食品發展協會",
+          "title": "TQF-FF驗證產品名錄",
+          "url": "https://www.tqf.org.tw/ProcessValidate",
+          "whatItContributes": "2026-12-23 名錄。Fibryxa難消化性麥芽糊精，負責廠商漢馨，編號 99094SF001。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-29 以 Fibryxa、Fibryxa®、異麥芽糊精、isomaltodextrin、Nagase Viita、林原，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開台灣長瀨 Fibryxa 簡介頁、台灣長瀨產品頁、漢馨產品頁、漢馨參訪稿、漢馨 2024 生技展稿、漢馨食品展稿、TQF-FF 名錄、TOPVITA 介紹頁。漢馨 2024-05-23 稿自述台灣代理，2024-10-31 稿寫推廣，兩處用詞不一致，都留下。原廠這次打開的台灣長瀨頁沒有點名漢馨，不升格成原廠證實的獨家。台灣長瀨是集團在台窗口。TOPVITA 是成品配方頁。同化合物不等於這個商品名的代理。發布前又以「Fibryxa 台灣代理」「異麥芽糊精 經銷」「Fibryxa Taiwan distributor」複查，仍是漢馨、台灣長瀨與 TOPVITA 頁。查核日 2026-12-29。",
+        "supplierCountry": "日本",
+        "supplierName": "Nagase Viita Co., Ltd.（台灣長瀨頁寫原公司名株式會社林原。漢馨產品頁寫原廠 Nagase）",
+        "taiwanPartyName": "漢馨科技有限公司（產品頁列出 Fibryxa；2024-05-23 生技展稿寫「台灣代理漢馨科技有限公司」，這是該公司自述。2024-10-31 稿寫 Fibryxa 交由漢馨推廣，沒有寫獨家代理）。台灣長瀨官方頁列出 Fibryxa，電話 02-2773-3668。TOPVITA 介紹頁寫 Fibryxa，成品配方不等於原料代理"
+      },
+      "tfda": {
+        "evidenceNotes": "異麥芽糊精（id 17407）有列，外文名 Isomaltodextrin，備註寫由傳統可供食原料製得，沒有未確認標記。Fibryxa 商品名是 0 筆。難消化性麥芽糊精是另一筆，不是這張卡的平台對應。查詢日 2026-12-29。",
+        "lookupDate": "2026-12-29",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-29 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。異麥芽糊精依查詢助手 details id 17407，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。Fibryxa 在開放資料 0 筆。資料時間 2026-12-29 06:04。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "異麥芽糊精",
+            "matchedName": "異麥芽糊精",
+            "note": "Isomaltodextrin 命中同一筆。",
+            "restrictionNote": "id 17407。外文名 Isomaltodextrin。學名欄空白。備註寫由傳統可供食原料製得。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Fibryxa",
+            "matchedName": "",
+            "note": "商品名 0 筆。難消化性麥芽糊精另列，沒有寫 Fibryxa。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "異麥芽糊精",
+            "matchedName": "",
+            "note": "添加物 0 筆。Fibryxa 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "異麥芽糊精",
+            "matchedName": "",
+            "note": "更新歷程沒有異麥芽糊精。資料時間戳 2026-12-29 06:04。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -71650,6 +73089,160 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "listed_food_additive"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 2026 年 Medex 蜂王乳試驗全文進到 SDM 原料頁、台灣一般蜂王乳供應頁與 IEAT 商機頁。蜂膠 WEEP 是另一筆，沒有併進這張卡。",
+        "scoutDate": "2026-12-29"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Dove Medical Press 2026 全文：100 名健康成人、每日兩粒各含 334 mg 有機凍晶蜂王乳，相當於鮮王乳 2000 mg、共 98 日。主要終點沒有顯著差異。事後分析寫症狀較重組的病日與嚴重度較低。",
+          "SDM 原料頁：寫凍晶粉 10-HDA 可到 4.0–6.0%，並列膳食補充品用途。這是另一家供應商的規格，沒有寫 Medex。",
+          "英凡特頁：寫凍晶粉每日 1–2 g。這是台灣供應頁的句子，不是 Medex 試驗劑量。"
+        ],
+        "dosageNote": "2000 mg 鮮王乳當量是文獻劑量。1–2 g 是另一家凍晶粉頁的句子。都不是平台上限。蜂王乳列名沒有每日毫克限制。",
+        "suggestedDosage": "2026 年試驗用每日相當於鮮王乳 2000 mg，凍晶量每日 668 mg。英凡特頁寫凍晶粉每日 1–2 g。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "medex-royal-jelly",
+      "images": [
+        {
+          "caption": "SDM 蜂王乳原料頁凍晶粉與鮮王乳圖。讀取日 2026-12-29 可下載，本地轉成 JPEG。",
+          "localPath": "assets/royaljelly-sdm.jpg",
+          "source": "official_site",
+          "url": "https://www.sdmhealth.com/images/products/royaljelly/royaljelly.png"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這篇已讀全文、且寫明 Medex 凍晶蜂王乳的人體試驗。主要終點未達顯著，不把事後分析寫成已證實療效。",
+        "refs": [
+          {
+            "note": "Nutrition and Dietary Supplements 2026。試驗品寫 Medex。讀取日 2026-12-29。",
+            "title": "A Randomized, Triple-Blind, Placebo Controlled, Parallel Virtual Clinical Trial to Investigate the Efficacy of Royal Jelly Supplementation on Upper Respiratory Tract Infections in Healthy Adults",
+            "url": "https://www.dovepress.com/a-randomized-triple-blind-placebo-controlled-parallel-virtual-clinical-peer-reviewed-fulltext-article-NDS"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "royal jelly (lyophilized powder and fresh)",
+        "commonZh": "蜂王乳（凍晶粉與鮮王乳）",
+        "scientific": "不適用單一植物學名。試驗寫有機凍晶蜂王乳。平台蜂王乳這一筆學名欄空白。",
+        "trade": "Bio Gelée Royale Forte（Medex 的成品名。2026 年試驗寫 Bio Gelee Royale Forte。這次沒有看到另一個獨立原料商標。不是已收錄的蜂膠 WEEP）"
+      },
+      "patent": {
+        "note": "2026-12-29 沒有對到 Medex 名下、且這次打開核過的蜂王乳發明專利號。所以不寫成無專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-29",
+          "channel": "news",
+          "publisher": "Nutrition and Dietary Supplements",
+          "title": "Royal jelly URTI trial 2026",
+          "url": "https://www.dovepress.com/a-randomized-triple-blind-placebo-controlled-parallel-virtual-clinical-peer-reviewed-fulltext-article-NDS",
+          "whatItContributes": "2026 年試驗。Medex 凍晶蜂王乳。主要終點未達顯著。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "supplier_site",
+          "publisher": "SDM Nutraceuticals",
+          "title": "Royal Jelly",
+          "url": "https://www.sdmhealth.com/products/royal-jelly/",
+          "whatItContributes": "凍晶粉 10-HDA 規格與原料圖。沒有寫 Medex。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "other",
+          "publisher": "綠茵生技",
+          "title": "蜂王乳凍晶粉5%(澳洲)",
+          "url": "https://www.greenynbio.com/product/agent/animal/RoyalJelly/",
+          "whatItContributes": "列出澳洲蜂王乳凍晶粉 5%。沒有寫 Medex。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "other",
+          "publisher": "英凡特生物科技",
+          "title": "凍晶蜂王乳粉末",
+          "url": "https://www.bioinventor.com.tw/ingredients/2/1",
+          "whatItContributes": "列出澳洲凍晶粉 6% 10-HDA，建議每日 1–2 g。沒有寫 Medex。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "other",
+          "publisher": "台北市進出口商業同業公會",
+          "title": "進口代理—斯洛維尼亞—MEDEX 蜂膠產品",
+          "url": "https://www.ieatpe.org.tw/trade/ViewTrade.aspx?seq=5307",
+          "whatItContributes": "2024-07-16。寫 Medex 蜂產品含蜂王漿。聯絡窗口不是台灣代理契約。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-29 以 Medex、Gelée Royale、Bio Gelee Royale Forte、蜂王乳、蜂王漿、royal jelly、10-HDA，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Dove 試驗全文、IEAT 商機頁、綠茵代理頁、英凡特產品頁、和司特產品頁、怡得原料頁、SDM 原料頁。綠茵、英凡特、和司特與怡得是一般蜂王乳原料，沒有寫 Medex。IEAT 頁是斯洛維尼亞商機，聯絡人是奧地利辦事處。同化合物不等於這個品牌的代理。發布前又以「Medex 台灣代理」「蜂王乳 經銷」「royal jelly Taiwan distributor」複查，仍沒有把 Medex 寫成台灣原料代理的頁。查核日 2026-12-29。",
+        "supplierCountry": "斯洛維尼亞",
+        "supplierName": "Medex d.o.o.（試驗寫 Ljubljana。IEAT 頁寫 Linhartova cesta 49 A）",
+        "taiwanPartyName": "綠茵生技（代理原料頁列出蜂王乳凍晶粉5%（澳洲），沒有寫 Medex）。英凡特頁列出澳洲凍晶蜂王乳粉末 6% 10-HDA，沒有寫 Medex。和司特頁列出蜂王乳粉，沒有寫 Medex。怡得頁列出冷凍乾燥蜂王乳粉，沒有寫 Medex。IEAT 2024-07-16 頁是 Medex 進口代理商機，聯絡窗口是奧地利辦事處，不是台灣代理契約"
+      },
+      "tfda": {
+        "evidenceNotes": "蜂王乳、蜂王漿（id 16566）有列，沒有未確認標記。Medex 與 Bio Gelée Royale Forte 是 0 筆。查詢日 2026-12-29。",
+        "lookupDate": "2026-12-29",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-29 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。蜂王乳依查詢助手 details id 16566，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。Medex 在開放資料 0 筆。資料時間 2026-12-29 06:04。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "蜂王乳",
+            "matchedName": "蜂王乳；蜂王漿",
+            "note": "蜂王漿、Royal jelly 命中同一筆。",
+            "restrictionNote": "id 16566。外文名 Royal jelly。學名欄空白。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Medex",
+            "matchedName": "",
+            "note": "品牌名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "蜂王乳",
+            "matchedName": "",
+            "note": "添加物 0 筆。Medex 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "蜂王乳",
+            "matchedName": "",
+            "note": "更新歷程沒有蜂王乳。資料時間戳 2026-12-29 06:04。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
       }
     },
     {
@@ -90021,6 +91614,187 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "listed_food_additive"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從台北國際食品展荃新產品頁看到 VENETRON，再對 Tokiwa 頁、2015 年試驗、US6737085B2 與優杏、若亞方舟的一般羅布麻頁。PharmaGABA 是另一個化合物，沒有併進這張卡。",
+        "scoutDate": "2026-12-29"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "台北國際食品展產品頁：寫羅布麻有助於情緒穩定、舒壓，VENETRON 定量金絲桃苷與異槲皮素。這些是展場頁的句子。",
+          "VENETRON 產品頁：寫建議每日 50 mg，並列一般型與水溶型。",
+          "Journal of Nutritional Science and Vitaminology 2015，PMID 26052150：AVLE 寫成 Venetron，每日 50 mg。摘要寫 AVLE 使非快速動眼睡眠時間增加 7.6%。該試驗同時測 GABA，不是這張卡的另一個原料。"
+        ],
+        "dosageNote": "50 mg 是供應商與文獻劑量，不是平台上限。羅布麻葉列名沒有每日毫克限制。",
+        "suggestedDosage": "VENETRON 產品頁與 2015 年試驗都寫每日 50 mg。2025 年 IJTM 試驗也用每日 50 mg、六週。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "venetron",
+      "images": [
+        {
+          "caption": "台北國際食品展荃新 VENETRON 產品圖。讀取日 2026-12-29 可下載，為 JPEG。",
+          "localPath": "assets/venetron-foodtaipei.jpg",
+          "source": "exhibition",
+          "url": "https://storage.googleapis.com/www.taiwantradeshow.com.tw/product/202604/T-36464527.jpg"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這兩篇已讀摘要、且寫明 Venetron 或 50 mg 的人體資料。",
+        "refs": [
+          {
+            "note": "J Nutr Sci Vitaminol 2015。PMID 26052150。AVLE 50 mg。讀取日 2026-12-29。",
+            "title": "The Improvement of Sleep by Oral Intake of GABA and Apocynum venetum Leaf Extract",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26052150/"
+          },
+          {
+            "note": "IJTM 2025。每日 50 mg、六週。讀取日 2026-12-29。",
+            "title": "A Randomized, Placebo-Controlled, Double-Blind Trial to Assess the Effects of Apocynum venetum L. Venetron on Sleep and Stress",
+            "url": "https://doi.org/10.3390/ijtm5020023"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Apocynum venetum leaf extract (rafuma)",
+        "commonZh": "羅布麻葉萃取",
+        "scientific": "Apocynum venetum L.。Tokiwa 與荃新頁都寫葉。平台羅布麻這一筆的部位也是葉。",
+        "trade": "VENETRON（Tokiwa Phytochemical 的商品名。頁上寫 VENETRON®。荃新頁寫 Venetron® Rafuma Extract。不是已收錄的 PharmaGABA）"
+      },
+      "patent": {
+        "note": "食品展頁與荃新頁都寫有專利。這次打開 US6737085B2。該美國案狀態寫已屆期，不把其他日本案寫成現行有效。",
+        "refs": [
+          {
+            "note": "2004-05-18 公開。申請人寫 Tokiwa Phytochemical。請求項寫葉萃取含黃酮至少 4%。法律狀態欄寫 Expired - Lifetime。讀取日 2026-12-29。",
+            "title": "US6737085B2 Apocynum venetum extract for use as antidepressant",
+            "url": "https://patents.google.com/patent/US6737085B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-29",
+          "channel": "exhibition",
+          "publisher": "台北國際食品展",
+          "title": "台北國際食品展 VENETRON® 專利羅布麻葉萃取",
+          "url": "https://www.foodtaipei.com.tw/zh-tw/product/CBA4659B8C39B7F7F8E7B38DA1FFE131C518958DC78BBE87/info.html",
+          "whatItContributes": "2026-04-21。荃新攤位 A0628。寫 Tokiwa 製造與雙機能成分。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "supplier_site",
+          "publisher": "Tokiwa Phytochemical",
+          "title": "Rafuma",
+          "url": "https://www.tokiwaph.co.jp/en/rafuma/",
+          "whatItContributes": "商品名 VENETRON、葉、金絲桃苷與異槲皮素合計至少 4%。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "supplier_site",
+          "publisher": "VENETRON",
+          "title": "VENETRON products",
+          "url": "https://venetron.com/products/",
+          "whatItContributes": "建議每日 50 mg，並列一般型與水溶型。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "paper",
+          "publisher": "Journal of Nutritional Science and Vitaminology",
+          "title": "GABA and Apocynum venetum leaf extract sleep study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26052150/",
+          "whatItContributes": "Venetron 50 mg。非快速動眼睡眠時間。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "other",
+          "publisher": "台灣荃新",
+          "title": "Venetron Rafuma Extract 專利羅布麻萃取",
+          "url": "https://newin.com.tw/materials/1827/",
+          "whatItContributes": "列出 VENETRON、學名與葉。產品頁這次沒有寫獨家代理。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "other",
+          "publisher": "台灣荃新",
+          "title": "放鬆舒緩與幫助入睡｜日本VENETRON專利羅布麻萃取",
+          "url": "https://newin.com.tw/post/8279/",
+          "whatItContributes": "2025-05-09。稿上寫台灣荃新獨家代理。這是該公司自述。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "other",
+          "publisher": "台灣優杏生物科技",
+          "title": "羅布麻萃取物 Dobanel",
+          "url": "https://www.opure.org/view-product.php?id=20",
+          "whatItContributes": "列出 Dobanel 與學名 Apocynum venetum。沒有寫 VENETRON。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-29 以 VENETRON、Venetron、VENETRON®、羅布麻、rafuma、Apocynum venetum、Tokiwa，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Tokiwa Rafuma 頁、VENETRON 專頁、荃新产品頁、荃新兩則稿、台北國際食品展產品頁、優杏 Dobanel 頁、若亞方舟羅布麻頁。荃新稿寫獨家代理，這是該公司自述，原廠這次打開的頁沒有點名荃新，不升格成原廠證實的獨家。優杏與若亞方舟是同化合物的其他羅布麻萃取，不是這個商品名的代理。發布前又以「VENETRON 台灣代理」「羅布麻 經銷」「Apocynum Taiwan distributor」複查，仍是荃新、優杏與若亞方舟頁。查核日 2026-12-29。",
+        "supplierCountry": "日本",
+        "supplierName": "Tokiwa Phytochemical Co., Ltd.（產品頁寫千葉縣 Sakura。VENETRON 專頁寫 1998 年開發）",
+        "taiwanPartyName": "台灣荃新股份有限公司（產品頁列出 VENETRON，2025-05-09 與 2021-10-03 稿自述獨家代理）。優杏頁列出 Dobanel® 羅布麻萃取，沒有寫 VENETRON。若亞方舟販售中國產羅布麻萃取物 10:1，沒有寫 VENETRON"
+      },
+      "tfda": {
+        "evidenceNotes": "羅布麻（id 16865）有列，學名 Apocynum venetum L.，部位葉，沒有未確認標記。VENETRON 商品名是 0 筆。查詢日 2026-12-29。",
+        "lookupDate": "2026-12-29",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-29 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。羅布麻依查詢助手 details id 16865，並以食藥署開放資料 InfoId 4 交叉看到同一筆葉列名。VENETRON 在開放資料 0 筆。資料時間 2026-12-29 06:04。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "羅布麻",
+            "matchedName": "羅布麻",
+            "note": "Apocynum venetum 命中同一筆。",
+            "restrictionNote": "id 16865。外文名 Dogbane。學名 Apocynum venetum L.。部位葉。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "VENETRON",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "羅布麻",
+            "matchedName": "",
+            "note": "添加物 0 筆。VENETRON 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "羅布麻",
+            "matchedName": "",
+            "note": "更新歷程沒有羅布麻。資料時間戳 2026-12-29 06:04。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
       }
     },
     {

@@ -1,0 +1,170 @@
+{
+  "id": "captex-mct",
+  "example": false,
+  "names": {
+    "commonZh": "中鏈三酸甘油酯",
+    "commonEn": "medium-chain triglycerides (MCT)",
+    "trade": "CAPTEX（ABITEC 的商品名。頁上寫 CAPTEX®。營養規格這次對到 CAPTEX 300、355 等。不是已收錄的魚油 MEG-3 或藻油 life'sDHA）",
+    "scientific": "不適用植物學名。ABITEC 頁寫由椰子與棕櫚仁油分餾脂肪酸製成的三酸甘油酯。平台中鏈三酸甘油酯這一筆學名欄空白，備註寫由食用油脂製取。"
+  },
+  "supply": {
+    "supplierName": "ABITEC Corporation（產品頁列 CAPTEX 系列。LBB 2026 目錄寫 CAPTEX MCT by ABITEC）",
+    "supplierCountry": "美國",
+    "relationship": "unknown",
+    "taiwanPartyName": "待確認。ABITEC 2017-03-03 稿寫與 IMCD 簽約，把 CAPTEX 等脂質銷到台灣。DKSH 產品頁把 CAPTEX 可供應市場寫進台灣。艾敏斯帝台灣有限公司有公司登記，這次沒有打開寫明 CAPTEX 的分公司產品頁。呈定頁列 Kerry NUTRIVIE MCT 與 Danisco Grindsted MCT 60X，沒有寫 CAPTEX。景明化工列一般 MCT Oil，沒有寫 CAPTEX",
+    "relationshipNote": "2026-12-29 以 CAPTEX、Captex、CAPTEX MCT、中鏈三酸甘油酯、MCT、ABITEC，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 ABITEC 產品頁、ABITEC 與 IMCD 簽約稿、DKSH 中英文 ABITEC 頁、IMCD 全球據點頁、呈定 MCT 頁、景明 MCT 頁、艾敏斯帝台灣公司登記頁。2017 年稿寫 IMCD 負責台灣市場，IMCD 全球據點頁這次沒有列出台灣辦公室。DKSH 頁寫可供應台灣，沒有寫台灣代理公司名。呈定與景明是其他 MCT 品牌或一般規格。網站與登記資料互相不能單獨當成現行代理契約。關係維持 unknown，名稱寫待確認。發布前又以「CAPTEX 台灣代理」「中鏈三酸甘油酯 經銷」「ABITEC Taiwan distributor」複查，仍沒有寫明現行 CAPTEX 台灣代理的產品頁。查核日 2026-12-29。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "中鏈三酸甘油酯（id 17322）有列，備註寫由食用油脂製取，沒有未確認標記。CAPTEX 商品名是 0 筆。查詢日 2026-12-29。",
+    "lookupDate": "2026-12-29",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "中鏈三酸甘油酯",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "中鏈三酸甘油酯",
+        "restrictionNote": "id 17322。外文名 Medium-chain triglyceride。學名欄空白。備註寫由食用油脂製取。",
+        "unconfirmedSafety": false,
+        "note": "Medium-chain triglyceride 命中同一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "CAPTEX",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "中鏈三酸甘油酯",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。CAPTEX 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "中鏈三酸甘油酯",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有中鏈三酸甘油酯。資料時間戳 2026-12-29 06:04。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-29 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。中鏈三酸甘油酯依查詢助手 details id 17322，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。CAPTEX 在開放資料 0 筆。資料時間 2026-12-29 06:04。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "LBB Specialties 2026 原料指南：寫 CAPTEX MCT 可提供快速能量，並列認知、酮體與體重管理。這些是經銷目錄的句子。",
+      "ABITEC 產品頁：寫 CAPTEX 由椰子與棕櫚仁油製成，並列能量、飽足與認知相關句子。",
+      "Alzheimer's & Dementia 2021，PMID 33103819：輕度認知障礙者、含 Captex 355 的生酮飲每日兩次各 15 g、六個月。摘要寫自由與線索回憶等項目優於安慰劑。全文寫 Captex 355 為 60% C8、40% C10。"
+    ],
+    "suggestedDosage": "2021 年試驗用每日兩次各 15 g kMCT，合計 30 g。ABITEC 產品頁這次沒有寫每日克數。",
+    "dosageNote": "30 g 是文獻劑量，不是平台上限。中鏈三酸甘油酯列名沒有每日克數限制。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-29 沒有對到 ABITEC 名下、且這次打開核過的 CAPTEX 發明專利號。所以不寫成無專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "A ketogenic drink improves cognition in mild cognitive impairment: Results of a 6-month RCT",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33103819/",
+        "note": "Alzheimers Dement 2021。PMID 33103819。全文寫 Captex 355。讀取日 2026-12-29。"
+      }
+    ],
+    "note": "PubMed 摘要寫 kMCT。商品名來自這次打開的全文方法段。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.abiteccorp.com/media/1488/sports-nutrition-1-optmoz.jpg?width=2000&height=857&quality=85",
+      "localPath": "assets/captex-abitec.jpg",
+      "caption": "ABITEC CAPTEX 產品頁運動營養圖。讀取日 2026-12-29 可下載，為 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ingredients Solutions Guide 2026",
+      "url": "https://www.lbbspecialties.com/wp-content/uploads/2026/10/LBBS-FN-Ingredient-Solutions-Guide.pdf",
+      "publisher": "LBB Specialties",
+      "channel": "industry_report",
+      "accessed": "2026-12-29",
+      "whatItContributes": "2026 年目錄列出 CAPTEX MCT by ABITEC，並寫認知與體重管理。"
+    },
+    {
+      "title": "CAPTEX Medium Chain Triglycerides",
+      "url": "https://www.abiteccorp.com/en/product-repository/captex-medium-chain-triglycerides/",
+      "publisher": "ABITEC",
+      "channel": "supplier_site",
+      "accessed": "2026-12-29",
+      "whatItContributes": "列出 CAPTEX 300、355 等規格與 CAS。"
+    },
+    {
+      "title": "Ketogenic MCT drink cognition trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33103819/",
+      "publisher": "Alzheimer's & Dementia",
+      "channel": "paper",
+      "accessed": "2026-12-29",
+      "whatItContributes": "每日 30 g kMCT、六個月。認知項目。"
+    },
+    {
+      "title": "ABITEC Corporation and IMCD announce specialty lipid distribution agreement",
+      "url": "https://www.abiteccorp.com/en/news-events-and-webinars/news/abitec-corporation-and-imcd-announce-specialty-lipid-distribution-agreement/",
+      "publisher": "ABITEC",
+      "channel": "other",
+      "accessed": "2026-12-29",
+      "whatItContributes": "2017-03-03。寫 IMCD 銷售範圍含台灣，並列 CAPTEX。"
+    },
+    {
+      "title": "ABITEC pharmaceutical-grade lipids",
+      "url": "https://www.dkshdiscover.com/zh_TW/promo/DKSH-PHI-Italy-ABITEC",
+      "publisher": "DKSH Discover",
+      "channel": "other",
+      "accessed": "2026-12-29",
+      "whatItContributes": "CAPTEX 可供應市場列台灣。沒有寫台灣代理公司名。"
+    },
+    {
+      "title": "中鏈三酸甘油酯（MCT）",
+      "url": "https://www.chending.com.tw/catalog-detail/healthy-material__1/",
+      "publisher": "呈定企業",
+      "channel": "other",
+      "accessed": "2026-12-29",
+      "whatItContributes": "列出 Kerry 與 Danisco 的 MCT。沒有寫 CAPTEX。"
+    },
+    {
+      "title": "MCT Oil, Coconut, USP/FCC",
+      "url": "https://www.echochemical.com/products-general-detail/MCT-Oil-Coconut-1/",
+      "publisher": "景明化工",
+      "channel": "other",
+      "accessed": "2026-12-29",
+      "whatItContributes": "列出一般 MCT Oil, Coconut。沒有寫 CAPTEX。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-29",
+    "notes": "從 LBB 2026 目錄看到 CAPTEX MCT，再對 ABITEC 頁、2021 年試驗、IMCD 簽約稿與呈定、景明的其他 MCT 頁。魚油與藻油是其他脂質，沒有併進這張卡。"
+  }
+}

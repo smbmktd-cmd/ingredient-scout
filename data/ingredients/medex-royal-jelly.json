@@ -1,0 +1,154 @@
+{
+  "id": "medex-royal-jelly",
+  "example": false,
+  "names": {
+    "commonZh": "蜂王乳（凍晶粉與鮮王乳）",
+    "commonEn": "royal jelly (lyophilized powder and fresh)",
+    "trade": "Bio Gelée Royale Forte（Medex 的成品名。2026 年試驗寫 Bio Gelee Royale Forte。這次沒有看到另一個獨立原料商標。不是已收錄的蜂膠 WEEP）",
+    "scientific": "不適用單一植物學名。試驗寫有機凍晶蜂王乳。平台蜂王乳這一筆學名欄空白。"
+  },
+  "supply": {
+    "supplierName": "Medex d.o.o.（試驗寫 Ljubljana。IEAT 頁寫 Linhartova cesta 49 A）",
+    "supplierCountry": "斯洛維尼亞",
+    "relationship": "unknown",
+    "taiwanPartyName": "綠茵生技（代理原料頁列出蜂王乳凍晶粉5%（澳洲），沒有寫 Medex）。英凡特頁列出澳洲凍晶蜂王乳粉末 6% 10-HDA，沒有寫 Medex。和司特頁列出蜂王乳粉，沒有寫 Medex。怡得頁列出冷凍乾燥蜂王乳粉，沒有寫 Medex。IEAT 2024-07-16 頁是 Medex 進口代理商機，聯絡窗口是奧地利辦事處，不是台灣代理契約",
+    "relationshipNote": "2026-12-29 以 Medex、Gelée Royale、Bio Gelee Royale Forte、蜂王乳、蜂王漿、royal jelly、10-HDA，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Dove 試驗全文、IEAT 商機頁、綠茵代理頁、英凡特產品頁、和司特產品頁、怡得原料頁、SDM 原料頁。綠茵、英凡特、和司特與怡得是一般蜂王乳原料，沒有寫 Medex。IEAT 頁是斯洛維尼亞商機，聯絡人是奧地利辦事處。同化合物不等於這個品牌的代理。發布前又以「Medex 台灣代理」「蜂王乳 經銷」「royal jelly Taiwan distributor」複查，仍沒有把 Medex 寫成台灣原料代理的頁。查核日 2026-12-29。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "蜂王乳、蜂王漿（id 16566）有列，沒有未確認標記。Medex 與 Bio Gelée Royale Forte 是 0 筆。查詢日 2026-12-29。",
+    "lookupDate": "2026-12-29",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "蜂王乳",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "蜂王乳；蜂王漿",
+        "restrictionNote": "id 16566。外文名 Royal jelly。學名欄空白。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "蜂王漿、Royal jelly 命中同一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Medex",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "品牌名 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "蜂王乳",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。Medex 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "蜂王乳",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有蜂王乳。資料時間戳 2026-12-29 06:04。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-29 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。蜂王乳依查詢助手 details id 16566，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。Medex 在開放資料 0 筆。資料時間 2026-12-29 06:04。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Dove Medical Press 2026 全文：100 名健康成人、每日兩粒各含 334 mg 有機凍晶蜂王乳，相當於鮮王乳 2000 mg、共 98 日。主要終點沒有顯著差異。事後分析寫症狀較重組的病日與嚴重度較低。",
+      "SDM 原料頁：寫凍晶粉 10-HDA 可到 4.0–6.0%，並列膳食補充品用途。這是另一家供應商的規格，沒有寫 Medex。",
+      "英凡特頁：寫凍晶粉每日 1–2 g。這是台灣供應頁的句子，不是 Medex 試驗劑量。"
+    ],
+    "suggestedDosage": "2026 年試驗用每日相當於鮮王乳 2000 mg，凍晶量每日 668 mg。英凡特頁寫凍晶粉每日 1–2 g。",
+    "dosageNote": "2000 mg 鮮王乳當量是文獻劑量。1–2 g 是另一家凍晶粉頁的句子。都不是平台上限。蜂王乳列名沒有每日毫克限制。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-29 沒有對到 Medex 名下、且這次打開核過的蜂王乳發明專利號。所以不寫成無專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "A Randomized, Triple-Blind, Placebo Controlled, Parallel Virtual Clinical Trial to Investigate the Efficacy of Royal Jelly Supplementation on Upper Respiratory Tract Infections in Healthy Adults",
+        "url": "https://www.dovepress.com/a-randomized-triple-blind-placebo-controlled-parallel-virtual-clinical-peer-reviewed-fulltext-article-NDS",
+        "note": "Nutrition and Dietary Supplements 2026。試驗品寫 Medex。讀取日 2026-12-29。"
+      }
+    ],
+    "note": "這張卡標這篇已讀全文、且寫明 Medex 凍晶蜂王乳的人體試驗。主要終點未達顯著，不把事後分析寫成已證實療效。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.sdmhealth.com/images/products/royaljelly/royaljelly.png",
+      "localPath": "assets/royaljelly-sdm.jpg",
+      "caption": "SDM 蜂王乳原料頁凍晶粉與鮮王乳圖。讀取日 2026-12-29 可下載，本地轉成 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Royal jelly URTI trial 2026",
+      "url": "https://www.dovepress.com/a-randomized-triple-blind-placebo-controlled-parallel-virtual-clinical-peer-reviewed-fulltext-article-NDS",
+      "publisher": "Nutrition and Dietary Supplements",
+      "channel": "news",
+      "accessed": "2026-12-29",
+      "whatItContributes": "2026 年試驗。Medex 凍晶蜂王乳。主要終點未達顯著。"
+    },
+    {
+      "title": "Royal Jelly",
+      "url": "https://www.sdmhealth.com/products/royal-jelly/",
+      "publisher": "SDM Nutraceuticals",
+      "channel": "supplier_site",
+      "accessed": "2026-12-29",
+      "whatItContributes": "凍晶粉 10-HDA 規格與原料圖。沒有寫 Medex。"
+    },
+    {
+      "title": "蜂王乳凍晶粉5%(澳洲)",
+      "url": "https://www.greenynbio.com/product/agent/animal/RoyalJelly/",
+      "publisher": "綠茵生技",
+      "channel": "other",
+      "accessed": "2026-12-29",
+      "whatItContributes": "列出澳洲蜂王乳凍晶粉 5%。沒有寫 Medex。"
+    },
+    {
+      "title": "凍晶蜂王乳粉末",
+      "url": "https://www.bioinventor.com.tw/ingredients/2/1",
+      "publisher": "英凡特生物科技",
+      "channel": "other",
+      "accessed": "2026-12-29",
+      "whatItContributes": "列出澳洲凍晶粉 6% 10-HDA，建議每日 1–2 g。沒有寫 Medex。"
+    },
+    {
+      "title": "進口代理—斯洛維尼亞—MEDEX 蜂膠產品",
+      "url": "https://www.ieatpe.org.tw/trade/ViewTrade.aspx?seq=5307",
+      "publisher": "台北市進出口商業同業公會",
+      "channel": "other",
+      "accessed": "2026-12-29",
+      "whatItContributes": "2024-07-16。寫 Medex 蜂產品含蜂王漿。聯絡窗口不是台灣代理契約。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-29",
+    "notes": "從 2026 年 Medex 蜂王乳試驗全文進到 SDM 原料頁、台灣一般蜂王乳供應頁與 IEAT 商機頁。蜂膠 WEEP 是另一筆，沒有併進這張卡。"
+  }
+}

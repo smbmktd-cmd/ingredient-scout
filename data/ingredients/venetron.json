@@ -1,0 +1,181 @@
+{
+  "id": "venetron",
+  "example": false,
+  "names": {
+    "commonZh": "羅布麻葉萃取",
+    "commonEn": "Apocynum venetum leaf extract (rafuma)",
+    "trade": "VENETRON（Tokiwa Phytochemical 的商品名。頁上寫 VENETRON®。荃新頁寫 Venetron® Rafuma Extract。不是已收錄的 PharmaGABA）",
+    "scientific": "Apocynum venetum L.。Tokiwa 與荃新頁都寫葉。平台羅布麻這一筆的部位也是葉。"
+  },
+  "supply": {
+    "supplierName": "Tokiwa Phytochemical Co., Ltd.（產品頁寫千葉縣 Sakura。VENETRON 專頁寫 1998 年開發）",
+    "supplierCountry": "日本",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "台灣荃新股份有限公司（產品頁列出 VENETRON，2025-05-09 與 2021-10-03 稿自述獨家代理）。優杏頁列出 Dobanel® 羅布麻萃取，沒有寫 VENETRON。若亞方舟販售中國產羅布麻萃取物 10:1，沒有寫 VENETRON",
+    "relationshipNote": "2026-12-29 以 VENETRON、Venetron、VENETRON®、羅布麻、rafuma、Apocynum venetum、Tokiwa，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Tokiwa Rafuma 頁、VENETRON 專頁、荃新产品頁、荃新兩則稿、台北國際食品展產品頁、優杏 Dobanel 頁、若亞方舟羅布麻頁。荃新稿寫獨家代理，這是該公司自述，原廠這次打開的頁沒有點名荃新，不升格成原廠證實的獨家。優杏與若亞方舟是同化合物的其他羅布麻萃取，不是這個商品名的代理。發布前又以「VENETRON 台灣代理」「羅布麻 經銷」「Apocynum Taiwan distributor」複查，仍是荃新、優杏與若亞方舟頁。查核日 2026-12-29。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "羅布麻（id 16865）有列，學名 Apocynum venetum L.，部位葉，沒有未確認標記。VENETRON 商品名是 0 筆。查詢日 2026-12-29。",
+    "lookupDate": "2026-12-29",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "羅布麻",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "羅布麻",
+        "restrictionNote": "id 16865。外文名 Dogbane。學名 Apocynum venetum L.。部位葉。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "Apocynum venetum 命中同一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "VENETRON",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "羅布麻",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。VENETRON 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "羅布麻",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有羅布麻。資料時間戳 2026-12-29 06:04。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-29 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。羅布麻依查詢助手 details id 16865，並以食藥署開放資料 InfoId 4 交叉看到同一筆葉列名。VENETRON 在開放資料 0 筆。資料時間 2026-12-29 06:04。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "台北國際食品展產品頁：寫羅布麻有助於情緒穩定、舒壓，VENETRON 定量金絲桃苷與異槲皮素。這些是展場頁的句子。",
+      "VENETRON 產品頁：寫建議每日 50 mg，並列一般型與水溶型。",
+      "Journal of Nutritional Science and Vitaminology 2015，PMID 26052150：AVLE 寫成 Venetron，每日 50 mg。摘要寫 AVLE 使非快速動眼睡眠時間增加 7.6%。該試驗同時測 GABA，不是這張卡的另一個原料。"
+    ],
+    "suggestedDosage": "VENETRON 產品頁與 2015 年試驗都寫每日 50 mg。2025 年 IJTM 試驗也用每日 50 mg、六週。",
+    "dosageNote": "50 mg 是供應商與文獻劑量，不是平台上限。羅布麻葉列名沒有每日毫克限制。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US6737085B2 Apocynum venetum extract for use as antidepressant",
+        "url": "https://patents.google.com/patent/US6737085B2/en",
+        "note": "2004-05-18 公開。申請人寫 Tokiwa Phytochemical。請求項寫葉萃取含黃酮至少 4%。法律狀態欄寫 Expired - Lifetime。讀取日 2026-12-29。"
+      }
+    ],
+    "note": "食品展頁與荃新頁都寫有專利。這次打開 US6737085B2。該美國案狀態寫已屆期，不把其他日本案寫成現行有效。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "The Improvement of Sleep by Oral Intake of GABA and Apocynum venetum Leaf Extract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26052150/",
+        "note": "J Nutr Sci Vitaminol 2015。PMID 26052150。AVLE 50 mg。讀取日 2026-12-29。"
+      },
+      {
+        "title": "A Randomized, Placebo-Controlled, Double-Blind Trial to Assess the Effects of Apocynum venetum L. Venetron on Sleep and Stress",
+        "url": "https://doi.org/10.3390/ijtm5020023",
+        "note": "IJTM 2025。每日 50 mg、六週。讀取日 2026-12-29。"
+      }
+    ],
+    "note": "這張卡標這兩篇已讀摘要、且寫明 Venetron 或 50 mg 的人體資料。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/www.taiwantradeshow.com.tw/product/202604/T-36464527.jpg",
+      "localPath": "assets/venetron-foodtaipei.jpg",
+      "caption": "台北國際食品展荃新 VENETRON 產品圖。讀取日 2026-12-29 可下載，為 JPEG。",
+      "source": "exhibition"
+    }
+  ],
+  "sources": [
+    {
+      "title": "台北國際食品展 VENETRON® 專利羅布麻葉萃取",
+      "url": "https://www.foodtaipei.com.tw/zh-tw/product/CBA4659B8C39B7F7F8E7B38DA1FFE131C518958DC78BBE87/info.html",
+      "publisher": "台北國際食品展",
+      "channel": "exhibition",
+      "accessed": "2026-12-29",
+      "whatItContributes": "2026-04-21。荃新攤位 A0628。寫 Tokiwa 製造與雙機能成分。"
+    },
+    {
+      "title": "Rafuma",
+      "url": "https://www.tokiwaph.co.jp/en/rafuma/",
+      "publisher": "Tokiwa Phytochemical",
+      "channel": "supplier_site",
+      "accessed": "2026-12-29",
+      "whatItContributes": "商品名 VENETRON、葉、金絲桃苷與異槲皮素合計至少 4%。"
+    },
+    {
+      "title": "VENETRON products",
+      "url": "https://venetron.com/products/",
+      "publisher": "VENETRON",
+      "channel": "supplier_site",
+      "accessed": "2026-12-29",
+      "whatItContributes": "建議每日 50 mg，並列一般型與水溶型。"
+    },
+    {
+      "title": "GABA and Apocynum venetum leaf extract sleep study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26052150/",
+      "publisher": "Journal of Nutritional Science and Vitaminology",
+      "channel": "paper",
+      "accessed": "2026-12-29",
+      "whatItContributes": "Venetron 50 mg。非快速動眼睡眠時間。"
+    },
+    {
+      "title": "Venetron Rafuma Extract 專利羅布麻萃取",
+      "url": "https://newin.com.tw/materials/1827/",
+      "publisher": "台灣荃新",
+      "channel": "other",
+      "accessed": "2026-12-29",
+      "whatItContributes": "列出 VENETRON、學名與葉。產品頁這次沒有寫獨家代理。"
+    },
+    {
+      "title": "放鬆舒緩與幫助入睡｜日本VENETRON專利羅布麻萃取",
+      "url": "https://newin.com.tw/post/8279/",
+      "publisher": "台灣荃新",
+      "channel": "other",
+      "accessed": "2026-12-29",
+      "whatItContributes": "2025-05-09。稿上寫台灣荃新獨家代理。這是該公司自述。"
+    },
+    {
+      "title": "羅布麻萃取物 Dobanel",
+      "url": "https://www.opure.org/view-product.php?id=20",
+      "publisher": "台灣優杏生物科技",
+      "channel": "other",
+      "accessed": "2026-12-29",
+      "whatItContributes": "列出 Dobanel 與學名 Apocynum venetum。沒有寫 VENETRON。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-29",
+    "notes": "從台北國際食品展荃新產品頁看到 VENETRON，再對 Tokiwa 頁、2015 年試驗、US6737085B2 與優杏、若亞方舟的一般羅布麻頁。PharmaGABA 是另一個化合物，沒有併進這張卡。"
+  }
+}

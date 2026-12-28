@@ -1,0 +1,176 @@
+{
+  "id": "fibryxa",
+  "example": false,
+  "names": {
+    "commonZh": "異麥芽糊精（水溶性膳食纖維）",
+    "commonEn": "isomaltodextrin (soluble dietary fiber)",
+    "trade": "Fibryxa（Nagase Viita 的商品名。頁上寫 Fibryxa®。TQF-FF 名錄把產品寫成 Fibryxa難消化性麥芽糊精。不是已收錄的 NUTRIOSE 或 Palatinose）",
+    "scientific": "不適用植物學名。台灣長瀨頁寫主成分是異麥芽糊精，由玉米澱粉經酵素轉化。平台異麥芽糊精這一筆學名欄空白。"
+  },
+  "supply": {
+    "supplierName": "Nagase Viita Co., Ltd.（台灣長瀨頁寫原公司名株式會社林原。漢馨產品頁寫原廠 Nagase）",
+    "supplierCountry": "日本",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "漢馨科技有限公司（產品頁列出 Fibryxa；2024-05-23 生技展稿寫「台灣代理漢馨科技有限公司」，這是該公司自述。2024-10-31 稿寫 Fibryxa 交由漢馨推廣，沒有寫獨家代理）。台灣長瀨官方頁列出 Fibryxa，電話 02-2773-3668。TOPVITA 介紹頁寫 Fibryxa，成品配方不等於原料代理",
+    "relationshipNote": "2026-12-29 以 Fibryxa、Fibryxa®、異麥芽糊精、isomaltodextrin、Nagase Viita、林原，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開台灣長瀨 Fibryxa 簡介頁、台灣長瀨產品頁、漢馨產品頁、漢馨參訪稿、漢馨 2024 生技展稿、漢馨食品展稿、TQF-FF 名錄、TOPVITA 介紹頁。漢馨 2024-05-23 稿自述台灣代理，2024-10-31 稿寫推廣，兩處用詞不一致，都留下。原廠這次打開的台灣長瀨頁沒有點名漢馨，不升格成原廠證實的獨家。台灣長瀨是集團在台窗口。TOPVITA 是成品配方頁。同化合物不等於這個商品名的代理。發布前又以「Fibryxa 台灣代理」「異麥芽糊精 經銷」「Fibryxa Taiwan distributor」複查，仍是漢馨、台灣長瀨與 TOPVITA 頁。查核日 2026-12-29。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "異麥芽糊精（id 17407）有列，外文名 Isomaltodextrin，備註寫由傳統可供食原料製得，沒有未確認標記。Fibryxa 商品名是 0 筆。難消化性麥芽糊精是另一筆，不是這張卡的平台對應。查詢日 2026-12-29。",
+    "lookupDate": "2026-12-29",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "異麥芽糊精",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "異麥芽糊精",
+        "restrictionNote": "id 17407。外文名 Isomaltodextrin。學名欄空白。備註寫由傳統可供食原料製得。",
+        "unconfirmedSafety": false,
+        "note": "Isomaltodextrin 命中同一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Fibryxa",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。難消化性麥芽糊精另列，沒有寫 Fibryxa。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "異麥芽糊精",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。Fibryxa 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "異麥芽糊精",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有異麥芽糊精。資料時間戳 2026-12-29 06:04。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-29 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。異麥芽糊精依查詢助手 details id 17407，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。Fibryxa 在開放資料 0 筆。資料時間 2026-12-29 06:04。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "台灣長瀨 Fibryxa 簡介頁：寫主成分異麥芽糊精可補充水溶性膳食纖維，並列餐後血糖與脂質相關論文。這些是原廠台灣頁的句子。",
+      "漢馨食品展稿：寫 Fibryxa 於 2026 台北國際食品展接受 TQF-FF 授證，並列加工安定與低 FODMAP。",
+      "Food & Nutrition Research 2017，PMID 28659733：健康成人碳水化合物負荷試驗。摘要寫 5 g 異麥芽糊精對餐後血糖上升的抑制最清楚。作者含 Hayashibara。"
+    ],
+    "suggestedDosage": "2017 年試驗摘要寫 5 g 異麥芽糊精。TQF-FF 名錄寫 Fibryxa難消化性麥芽糊精每包膳食纖維 4 公克、每包 5 克。漢馨產品頁這次沒有寫每日克數。",
+    "dosageNote": "5 g 是文獻劑量。4 公克是 TQF-FF 成品標示。都不是平台上限。異麥芽糊精列名沒有每日克數限制。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US8673608B2 Branched α-glucan, α-glucosyltransferase which forms the glucan, their preparation and uses",
+        "url": "https://patents.google.com/patent/US8673608B2/en",
+        "note": "2014-03-18 公開。原申請人 Hayashibara，現行權利人欄寫 Nagase Viita。讀取日 2026-12-29。"
+      }
+    ],
+    "note": "漢馨與台灣長瀨頁都寫有製造專利。這次打開 US8673608B2。專利寫分支 α-葡聚醣，沒有在這次讀到的欄位寫 Fibryxa 商品名。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Attenuation of postprandial blood glucose in humans consuming isomaltodextrin: carbohydrate loading studies",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28659733/",
+        "note": "Food Nutr Res 2017。PMID 28659733。5 g IMD。讀取日 2026-12-29。"
+      }
+    ],
+    "note": "這張卡標這篇已讀摘要的人體試驗。摘要寫 isomaltodextrin，沒有寫 Fibryxa。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.hansient.com.tw/wp-content/uploads/Fibryxa®-2026.jpg",
+      "localPath": "assets/fibryxa-hansient.jpg",
+      "caption": "漢馨 Fibryxa 產品頁商標圖。讀取日 2026-12-29 可下載，為 JPEG。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "漢馨科技食品展秀機能食品研發實力 膳食纖維獲TQF-FF授證",
+      "url": "https://www.hansient.com.tw/ctee-news-260625/",
+      "publisher": "漢馨科技轉載工商時報",
+      "channel": "exhibition",
+      "accessed": "2026-12-29",
+      "whatItContributes": "2026-06-25。寫食品展 A0622 展出 Fibryxa，並接受 TQF-FF 授證。"
+    },
+    {
+      "title": "Fibryxa 水溶性膳食纖維簡介",
+      "url": "https://group.nagase.com/tw/nagase-foods/fibryxa/info.html",
+      "publisher": "台灣長瀨／Nagase Viita",
+      "channel": "supplier_site",
+      "accessed": "2026-12-29",
+      "whatItContributes": "主成分異麥芽糊精、玉米澱粉酵素製程，並列 2017 年人體試驗。"
+    },
+    {
+      "title": "Attenuation of postprandial blood glucose in humans consuming isomaltodextrin",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28659733/",
+      "publisher": "Food & Nutrition Research",
+      "channel": "paper",
+      "accessed": "2026-12-29",
+      "whatItContributes": "5 g IMD 與餐後血糖。摘要沒有寫商品名。"
+    },
+    {
+      "title": "US8673608B2",
+      "url": "https://patents.google.com/patent/US8673608B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-29",
+      "whatItContributes": "分支 α-葡聚醣專利。現行權利人欄寫 Nagase Viita。"
+    },
+    {
+      "title": "Fibryxa 水溶性膳食纖維（異麥芽糊精）",
+      "url": "https://www.hansient.com.tw/product/fibryxa-%e6%b0%b4%e6%ba%b6%e6%80%a7%e8%86%b3%e9%a3%9f%e7%ba%96%e7%b6%ad-%e7%95%b0%e9%ba%a5%e8%8a%bd%e7%b3%8a%e7%b2%be",
+      "publisher": "漢馨科技",
+      "channel": "other",
+      "accessed": "2026-12-29",
+      "whatItContributes": "列出 Fibryxa，原廠寫 Nagase，產地日本。"
+    },
+    {
+      "title": "2024生技展漢馨特別企劃 Fibryxa",
+      "url": "https://www.hansient.com.tw/2024-bioasia-fibryxa/",
+      "publisher": "漢馨科技",
+      "channel": "exhibition",
+      "accessed": "2026-12-29",
+      "whatItContributes": "2024-05-23。寫歡迎蒞臨台灣代理漢馨科技。這是該公司自述。"
+    },
+    {
+      "title": "TQF-FF驗證產品名錄",
+      "url": "https://www.tqf.org.tw/ProcessValidate",
+      "publisher": "台灣優良食品發展協會",
+      "channel": "other",
+      "accessed": "2026-12-29",
+      "whatItContributes": "2026-12-23 名錄。Fibryxa難消化性麥芽糊精，負責廠商漢馨，編號 99094SF001。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-29",
+    "notes": "從漢馨 2026 台北國際食品展 TQF-FF 稿看到 Fibryxa，再對台灣長瀨頁、漢馨 2024 生技展自述台灣代理稿、2017 年試驗、US8673608B2 與 TQF 名錄。NUTRIOSE 是難消化性麥芽糊精商品，Palatinose 是異麥芽酮糖，都沒有併進這張卡。TQF 把機能性成分寫成難消化性麥芽糊精，與原廠異麥芽糊精用詞不一致，兩處都留下。"
+  }
+}

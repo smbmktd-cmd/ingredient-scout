@@ -1,0 +1,196 @@
+{
+  "id": "twk10",
+  "example": false,
+  "names": {
+    "commonZh": "植物乳植桿菌 TWK10",
+    "commonEn": "Lactiplantibacillus plantarum TWK10",
+    "trade": "TWK10（生合生物科技的菌株商品名。頁上寫 TWK10®。專利寫 Lactobacillus plantarum LP10，寄存編號 CGMCC 13008。不是已收錄的 LP299V 或 LP815）",
+    "scientific": "Lactiplantibacillus plantarum TWK10。舊名 Lactobacillus plantarum TWK10。平台乳酸菌這一筆的學名含 Lactobacillus plantarum 與 Lactiplantibacillus plantarum，部位菌體。"
+  },
+  "supply": {
+    "supplierName": "生合生物科技股份有限公司（Synbio Tech Inc.。官網寫高雄市路竹區北嶺六路82號）",
+    "supplierCountry": "台灣",
+    "relationship": "supplier_is_taiwan",
+    "taiwanPartyName": "生合生物科技股份有限公司（原廠即台灣供應商）。VITABOX 成品頁販售 TWK10 乳酸菌膠囊，原料產地寫台灣，成品採用不等於原料代理",
+    "relationshipNote": "2026-12-30 以 TWK10、TWK10®、植物乳桿菌、Lactiplantibacillus plantarum、Lactobacillus plantarum、生合，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開生合官網、twk10.com、twk10.com 英文聯絡頁、VITABOX 成品頁、NutraIngredients 2026-05-07 得獎稿。生合是台灣原廠，不是海外品牌的台灣代理。VITABOX 是成品通路。2020 年稿寫 Lonza 在美加、歐洲與巴西獨家銷售，那不是台灣代理。發布前又以「TWK10 台灣代理」「TWK10 Taiwan distributor」複查，仍是生合與成品頁。查核日 2026-12-30。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "乳酸菌（id 17518）有列，學名含 Lactobacillus plantarum 與 Lactiplantibacillus plantarum，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。TWK10 商品名是 0 筆。查詢日 2026-12-30。",
+    "lookupDate": "2026-12-30",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "TWK10",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "菌株商品名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Lactiplantibacillus plantarum",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "id 17518。學名 Lactobacillus plantarum, Lactiplantibacillus plantarum。部位菌體。備註：可供為食品原料或食品加工使用。",
+        "unconfirmedSafety": false,
+        "note": "現用學名命中同一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Lactobacillus plantarum",
+        "category": "",
+        "resultCount": 3,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "id 17518 含 Lactobacillus plantarum 與 Lactiplantibacillus plantarum。另有 Lactobacillus plantarum subsp. Plantarum，以及字串含 plantarum 的 Lactobacillus paraplantarum。",
+        "unconfirmedSafety": false,
+        "note": "舊學名 3 筆，都沒有未確認標記。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "TWK10",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。乳酸菌同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "TWK10",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 TWK10。資料時間戳 2026-12-30 06:19。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。植物乳桿菌依查詢助手 details id 17518，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。TWK10 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "NutraIngredients 2026-05-07：TWK10 獲 Europe Awards 運動營養原料獎。評審寫人體資料支持耐力、恢復與蛋白質吸收。這是獎項稿的句子，不是這次重做的試驗。",
+      "Nutrients 2019，PMC6893516：54 名健康成人、每日 3×10^10 或 9×10^10 CFU、六週。摘要寫力竭時間增加，高劑量組體脂肪下降、肌肉量上升。",
+      "Nutrients 2021，PMC8305125：衰弱長者、每日 2×10^10 或 6×10^10 CFU、十八週。摘要寫高劑量組握力與肌肉量有改善。"
+    ],
+    "suggestedDosage": "2019 年試驗用每日 3×10^10 或 9×10^10 CFU。2021 年試驗用每日 2×10^10 或 6×10^10 CFU。VITABOX 成品頁寫每粒總菌數至少 1×10^9，早晚各 1 粒。",
+    "dosageNote": "10^10 級是文獻劑量。成品頁的 1×10^9 是該成品標示，不是平台上限。乳酸菌列名沒有每日 CFU 限制。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US10188685B2 Use of Lactobacillus plantarum composition for manufacturing anti-fatigue probiotic composition to improve exercise performance",
+        "url": "https://patents.google.com/patent/US10188685B2/en",
+        "note": "2019-01-29 核准。受讓人寫 National Taiwan Sport University 與 Synbio Tech Inc.。請求項寫 Lactobacillus plantarum LP10，寄存編號 CGMCC 13008，每日至少 10^10 CFU。"
+      },
+      {
+        "title": "US10792317B2 Method for reducing body fat by administering Lactobacillus plantarum",
+        "url": "https://patents.google.com/patent/US10792317B2/en",
+        "note": "2020-10-06 核准。同一寄存編號。請求項寫每日至少 3×10^10 CFU，並寫活菌與死菌。"
+      }
+    ],
+    "note": "這次打開這兩件美國專利。舊產品列表另寫 I 583388 等號碼，這次沒有逐一打開台灣專利全文，不把未打開的號碼寫進 refs。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effect of Lactobacillus plantarum TWK10 on Exercise Physiological Adaptation, Performance, and Body Composition in Healthy Humans",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6893516/",
+        "note": "Nutrients 2019。PMC6893516。讀取日 2026-12-30。"
+      },
+      {
+        "title": "Lactobacillus plantarum TWK10 Improves Muscle Mass and Functional Performance in Frail Older Adults: A Randomized, Double-Blind Clinical Trial",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8305125/",
+        "note": "Nutrients 2021。PMC8305125。NCT04893746。讀取日 2026-12-30。"
+      }
+    ],
+    "note": "這張卡標這兩篇已讀全文或摘要、且寫明 TWK10 的人體試驗。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://twk10.com/wp-content/themes/twk10-com/common/img/top/hero/hero_01.webp",
+      "localPath": "assets/twk10-hero.jpg",
+      "caption": "twk10.com 首頁主視覺，寫 TWK10 與 Lactiplantibacillus plantarum。讀取日 2026-12-30 可下載，本地轉成 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NutraIngredients Europe Awards 2026 winners announced!",
+      "url": "https://www.nutraingredients.com/Article/2026/05/07/nutraingredients-awards-2026-winners-announced/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-30",
+      "whatItContributes": "2026-05-07。Sports Nutrition 原料獎寫 L. plantarum TWK10 by Synbio Tech。"
+    },
+    {
+      "title": "TWK10 臨床實證益生菌原料",
+      "url": "https://twk10.com/",
+      "publisher": "生合生物科技",
+      "channel": "supplier_site",
+      "accessed": "2026-12-30",
+      "whatItContributes": "菌株專頁。寫人體臨床、專利與應用劑型。"
+    },
+    {
+      "title": "生合生物科技",
+      "url": "https://www.synbiotech.com/",
+      "publisher": "生合生物科技",
+      "channel": "supplier_site",
+      "accessed": "2026-12-30",
+      "whatItContributes": "2026-05-29 新聞標題寫 TWK10 獲 2026 運動營養第一名。地址在高雄路竹。"
+    },
+    {
+      "title": "TWK10 exercise trial 2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6893516/",
+      "publisher": "Nutrients",
+      "channel": "paper",
+      "accessed": "2026-12-30",
+      "whatItContributes": "健康成人六週試驗。劑量與力竭時間。"
+    },
+    {
+      "title": "TWK10 frail older adults trial 2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8305125/",
+      "publisher": "Nutrients",
+      "channel": "paper",
+      "accessed": "2026-12-30",
+      "whatItContributes": "衰弱長者十八週試驗。"
+    },
+    {
+      "title": "US10188685B2",
+      "url": "https://patents.google.com/patent/US10188685B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-30",
+      "whatItContributes": "LP10／CGMCC 13008 與運動表現請求項。"
+    },
+    {
+      "title": "【抗疲勞專科】TWK10 乳酸菌膠囊",
+      "url": "https://shop.vitabox.com.tw/products/twk10-probiotic",
+      "publisher": "VITABOX",
+      "channel": "other",
+      "accessed": "2026-12-30",
+      "whatItContributes": "台灣成品頁。原料產地寫台灣。成品採用不是原料代理契約。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-30",
+    "notes": "從 NutraIngredients 2026-05-07 歐洲獎項稿看到 TWK10，再對生合官網、菌株專頁、2019 與 2021 年人體試驗及兩件美國專利。LP299V 與 LP815 是另外的植物乳桿菌株，沒有併進這張卡。"
+  }
+}

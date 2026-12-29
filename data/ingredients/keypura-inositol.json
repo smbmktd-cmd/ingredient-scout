@@ -1,0 +1,175 @@
+{
+  "id": "keypura-inositol",
+  "example": false,
+  "names": {
+    "commonZh": "精密發酵肌醇",
+    "commonEn": "precision-fermented myo-inositol",
+    "trade": "KeyPura（DMC Biotechnologies 的商品名。頁上寫 KeyPura™。系列含 myo-inositol 與 D-chiro-inositol。不是已收錄的 Lustriva）",
+    "scientific": "不適用植物學名。化合物是肌醇，主要異構物為 myo-inositol。DMC 頁寫由純化葡萄糖以精密發酵製成。平台添加物這一筆品名是肌醇，外文名 Inositol。"
+  },
+  "supply": {
+    "supplierName": "DMC Biotechnologies（DMC 頁寫 Morrisville, NC。美國與加拿大由 LBB Specialties 經銷）",
+    "supplierCountry": "美國",
+    "relationship": "unknown",
+    "taiwanPartyName": "和司特股份有限公司（食品添加物登錄肌醇 TFAA1N003293002，沒有寫 KeyPura）。上鼎生技（產品頁列出肌醇 Ref. 17044H，寫台灣製造，沒有寫 KeyPura）。本次查無 KeyPura 台灣代理",
+    "relationshipNote": "2026-12-30 以 KeyPura、KeyPura™、DMC Biotechnologies、肌醇、inositol、myo-inositol、LBB Specialties，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 DMC 肌醇頁、DMC 常見問答、LBB 產品頁、LBB 2026-04-07 合作稿、NutraIngredients 2026-05-21 報導、和司特目錄頁、添加物登錄轉載頁、上鼎產品頁。LBB 稿只寫美國與加拿大經銷。和司特與上鼎是一般肌醇，沒有寫 KeyPura。同化合物不等於這個品牌的代理。發布前又以「KeyPura 台灣代理」「肌醇 台灣 經銷」「inositol Taiwan distributor」複查，仍沒有把 KeyPura 寫成台灣原料代理的頁。查核日 2026-12-30。"
+  },
+  "tfda": {
+    "usable": "listed_food_additive",
+    "evidenceNotes": "原料分頁肌醇、Inositol、KeyPura 都是 0 筆。添加物命中肌醇（id 228），類別營養添加劑，可於各類食品中視實際需要適量使用，限制是補充食品中不足之營養素。查詢日 2026-12-30。",
+    "lookupDate": "2026-12-30",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "肌醇",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "原料 0 筆。Inositol、KeyPura 同樣 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "肌醇",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "肌醇",
+        "restrictionNote": "id 228。外文名 Inositol。類別 (八) 營養添加劑。使用食品範圍及限量：本品可於各類食品中視實際需要適量使用。使用限制：限於補充食品中不足之營養素時使用。",
+        "unconfirmedSafety": false,
+        "note": "Inositol 命中同一筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "KeyPura",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "肌醇",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有肌醇。資料時間戳 2026-12-30 06:19。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。肌醇依查詢助手 details id 228，並以食藥署開放資料 InfoId 61 交叉看到同一筆營養添加劑。KeyPura 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "LBB 產品頁：寫 myo-inositol 與胰島素敏感性、葡萄糖代謝及女性生殖健康有關。這是經銷頁的句子。",
+      "DMC 肌醇頁：寫常見添加量每日 2–4 g。這是供應商頁的句子，不是 KeyPura 專屬試驗。",
+      "Unfer 等人 2016 年系統性回顧，PMC5097808：表列多項 PCOS 試驗用每日 myo-inositol 4 g 加葉酸。這是一般肌醇文獻，試驗品沒有寫 KeyPura。"
+    ],
+    "suggestedDosage": "DMC 頁寫常見添加量每日 2–4 g。2016 年回顧表列的多項試驗用每日 4 g myo-inositol。添加物規格寫視實際需要適量使用。",
+    "dosageNote": "2–4 g 是供應商頁與文獻常見量，不是平台上限。添加物限制是補充食品中不足之營養素，沒有另寫每日毫克。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-30 搜尋看到 DMC 的肌醇發酵公開案線索，但 WIPO 頁這次沒有讀到全文，所以不把未打開的號碼寫成已核專利，也不寫成無。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effects of Inositol(s) in Women with PCOS: A Systematic Review of Randomized Controlled Trials",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5097808/",
+        "note": "International Journal of Endocrinology 2016。PMC5097808。表列每日 4 g。讀取日 2026-12-30。"
+      },
+      {
+        "title": "Metabolic and hormonal effects of myo-inositol in women with polycystic ovary syndrome: a double-blind trial",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19499845/",
+        "note": "PMID 19499845。摘要寫 42 名 PCOS 女性。劑量以 2016 年回顧表列的每日 4 g 對上。讀取日 2026-12-30。"
+      }
+    ],
+    "note": "文獻是一般 myo-inositol，不是 KeyPura 批號的專屬試驗。DMC 常見問答也寫研究結果不宜直接當成 KeyPura 的健康宣稱。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://dmcbio.com/wp-content/uploads/2022/03/1-1-1440w.jpg",
+      "localPath": "assets/keypura-dmc.jpg",
+      "caption": "DMC 肌醇產品頁主視覺。讀取日 2026-12-30 可下載，為 JPEG。圖面是公司形象，沒有印 KeyPura 粉體。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Precision fermentation shakes up inositol category as demand for cleaner sourcing grows",
+      "url": "https://www.nutraingredients.com/Article/2026/05/21/precision-fermentation-shakes-up-inositol-category-as-demand-for-cleaner-sourcing-grows/",
+      "publisher": "NutraIngredients",
+      "channel": "industry_report",
+      "accessed": "2026-12-30",
+      "whatItContributes": "2026-05-21。寫 LBB 與 DMC 把精密發酵肌醇帶進美國市場。"
+    },
+    {
+      "title": "KeyPura Fermented Inositols",
+      "url": "https://www.lbbspecialties.com/food-and-nutrition/ingredients/keypura-fermented-inositols/",
+      "publisher": "LBB Specialties",
+      "channel": "supplier_site",
+      "accessed": "2026-12-30",
+      "whatItContributes": "商品名、發酵製程與應用劑型。"
+    },
+    {
+      "title": "Myo-Inositol",
+      "url": "https://dmcbio.com/myo-inositol/",
+      "publisher": "DMC Biotechnologies",
+      "channel": "supplier_site",
+      "accessed": "2026-12-30",
+      "whatItContributes": "KeyPura myo-inositol。寫常見添加量每日 2–4 g。"
+    },
+    {
+      "title": "LBB Specialties and DMC Biotechnologies Partner",
+      "url": "https://www.lbbspecialties.com/news/lbb-specialties-and-dmc-biotechnologies-partner-to-bring-fermented-inositols-to-the-u-s-market/",
+      "publisher": "LBB Specialties",
+      "channel": "news",
+      "accessed": "2026-12-30",
+      "whatItContributes": "2026-04-07。經銷範圍寫美國與加拿大。"
+    },
+    {
+      "title": "Effects of Inositol(s) in Women with PCOS",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5097808/",
+      "publisher": "International Journal of Endocrinology",
+      "channel": "paper",
+      "accessed": "2026-12-30",
+      "whatItContributes": "系統性回顧。表列每日 4 g myo-inositol。"
+    },
+    {
+      "title": "【肌醇】食品添加物產品登錄碼 TFAA1N003293002",
+      "url": "https://foodadditives.iwiki.tw/209053/",
+      "publisher": "食品添加物合法業者資訊網",
+      "channel": "other",
+      "accessed": "2026-12-30",
+      "whatItContributes": "和司特登錄肌醇。沒有寫 KeyPura。"
+    },
+    {
+      "title": "Inositol（肌醇）Ref. 17044H",
+      "url": "https://www.stbioinc.com/products/17044h-inositol",
+      "publisher": "上鼎生技",
+      "channel": "other",
+      "accessed": "2026-12-30",
+      "whatItContributes": "列出肌醇，寫台灣製造。沒有寫 KeyPura。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-30",
+    "notes": "從 NutraIngredients 2026-05-21 產業報導看到 KeyPura，再對 LBB、DMC 頁、添加物列名與 2016 年肌醇回顧。Lustriva 是肌醇穩定精胺酸矽酸鹽複方，沒有併進這張卡。"
+  }
+}

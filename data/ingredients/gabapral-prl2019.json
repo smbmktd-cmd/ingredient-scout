@@ -1,0 +1,170 @@
+{
+  "id": "gabapral-prl2019",
+  "example": false,
+  "names": {
+    "commonZh": "青春雙歧桿菌 PRL2019",
+    "commonEn": "Bifidobacterium adolescentis PRL2019",
+    "trade": "Gabapral（PharmExtracta 的成品名。頁上寫 Gabapral®。菌株寫 PRL2019。不是已收錄的其他雙歧桿菌）",
+    "scientific": "Bifidobacterium adolescentis PRL2019。平台乳酸菌這一筆的學名是 Bifidobacterium adolescentis，部位菌體。"
+  },
+  "supply": {
+    "supplierName": "PharmExtracta S.p.A.（產品頁寫 Via Natta 28, Pontenure, Italy）",
+    "supplierCountry": "義大利",
+    "relationship": "unknown",
+    "taiwanPartyName": "麗豐實業股份有限公司（原料頁列出青春雙歧桿菌 Bifidobacterium adolescentis，沒有寫 PRL2019 或 Gabapral）。和司特／Probiotical 台灣頁（菌株表列出 Bifidobacterium adolescentis，沒有寫 PRL2019）。本次查無 Gabapral 或 PRL2019 台灣代理",
+    "relationshipNote": "2026-12-30 以 Gabapral、Gabapral®、PRL2019、Bifidobacterium adolescentis、青春雙歧桿菌、PharmExtracta，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 PharmExtracta 產品頁、CPHI 產品頁、麗豐原料頁、Probiotical 台灣菌株頁。麗豐與 Probiotical 台灣頁是同種其他菌株或未標菌株編號的原料，不是 PRL2019。同化合物不等於這個菌株商品的代理。發布前又以「Gabapral 台灣代理」「PRL2019 Taiwan distributor」「青春雙歧桿菌 台灣 原料」複查，仍沒有把 Gabapral 寫成台灣代理的頁。查核日 2026-12-30。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "乳酸菌（id 17551）有列，學名 Bifidobacterium adolescentis，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。Gabapral 與 PRL2019 是 0 筆。查詢日 2026-12-30。",
+    "lookupDate": "2026-12-30",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "Bifidobacterium adolescentis",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "id 17551。學名 Bifidobacterium adolescentis。部位菌體。備註：可供為食品原料或食品加工使用。",
+        "unconfirmedSafety": false,
+        "note": "adolescentis 命中同一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Gabapral",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "成品名 0 筆。PRL2019 同樣 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Gabapral",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。Bifidobacterium adolescentis 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "adolescentis",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 adolescentis。資料時間戳 2026-12-30 06:19。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。青春雙歧桿菌依查詢助手 details id 17551，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。Gabapral 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "NutraIngredients 2026-05-07：Gabapral 獲 Europe Awards 微生物相調節產品獎。評審寫兒童腹痛與腸腦軸。這是獎項稿的句子。",
+      "Microorganisms 2025，PMC11945947：72 名 Rome IV 兒童 IBS，每日一包含 20×10^9 CFU PRL2019 或安慰劑，十二週。摘要寫完全緩解 52.8% 對 19.4%。",
+      "PharmExtracta 產品頁：每包 200 億 CFU，建議每日 1 包、至少 90 日。這是成品頁的用法。"
+    ],
+    "suggestedDosage": "2025 年試驗與產品頁都寫每日一包、20×10^9 CFU、十二週或至少 90 日。滴劑頁寫每日 10 滴、10×10^9 活菌。",
+    "dosageNote": "20×10^9 CFU 是文獻與成品頁劑量，不是平台上限。乳酸菌列名沒有每日 CFU 限制。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-30 沒有對到 PharmExtracta 或 PRL2019 名下、且這次打開核過的發明專利號。搜到的 GABA 菌專利是其他菌株，不寫進這張卡。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Bifidobacterium adolescentis PRL2019 in Pediatric Irritable Bowel Syndrome: A Multicentric, Randomized, Double-Blind, Placebo-Controlled Trial",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11945947/",
+        "note": "Microorganisms 2025。PMC11945947。PMID 40142519。試驗品寫 Gabapral。讀取日 2026-12-30。"
+      }
+    ],
+    "note": "這張卡標這篇已讀全文、且寫明 Gabapral／PRL2019 的兒童試驗。樣本 72 人，論文自己寫還需要更大樣本。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.pharmextracta.com/wp-content/uploads/2025/10/Gabapral-spa-600x600-1.webp",
+      "localPath": "assets/gabapral-pharmextracta.jpg",
+      "caption": "PharmExtracta Gabapral 棒包產品頁盒裝圖。讀取日 2026-12-30 可下載，本地轉成 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NutraIngredients Europe Awards 2026 winners announced!",
+      "url": "https://www.nutraingredients.com/Article/2026/05/07/nutraingredients-awards-2026-winners-announced/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-30",
+      "whatItContributes": "2026-05-07。Microbiome Modulation 產品獎寫 Gabapral by PharmExtracta。"
+    },
+    {
+      "title": "Gabapral Stick Packs",
+      "url": "https://www.pharmextracta.com/en/product/gabapral-stick/",
+      "publisher": "PharmExtracta",
+      "channel": "supplier_site",
+      "accessed": "2026-12-30",
+      "whatItContributes": "每包 20 billion CFU。每日 1 包、至少 90 日。"
+    },
+    {
+      "title": "Gabapral gocce",
+      "url": "https://www.pharmextracta.com/prodotto/gabapral-gocce/",
+      "publisher": "PharmExtracta",
+      "channel": "supplier_site",
+      "accessed": "2026-12-30",
+      "whatItContributes": "滴劑頁寫每日 10 滴、10 billion 活菌。"
+    },
+    {
+      "title": "PRL2019 pediatric IBS trial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11945947/",
+      "publisher": "Microorganisms",
+      "channel": "paper",
+      "accessed": "2026-12-30",
+      "whatItContributes": "72 名兒童、十二週。完全緩解比例。"
+    },
+    {
+      "title": "Clinical Study Confirms Efficacy of Gabapral in Pediatric IBS",
+      "url": "https://www.pharmextracta.com/en/insights/gabapral-new-clinical-data-confirm-its-potential-in-pediatric-ibs/",
+      "publisher": "PharmExtracta",
+      "channel": "news",
+      "accessed": "2026-12-30",
+      "whatItContributes": "公司稿轉述 2025 年試驗。劑量寫每日一包、十二週。"
+    },
+    {
+      "title": "保健食品原料",
+      "url": "https://tw.newbellus.com/shop/health-supplement-ingredients-50",
+      "publisher": "麗豐實業",
+      "channel": "other",
+      "accessed": "2026-12-30",
+      "whatItContributes": "列出青春雙歧桿菌。沒有寫 PRL2019。"
+    },
+    {
+      "title": "菌株資訊 - Probiotical",
+      "url": "https://www.probiotical.com.tw/autopage/3",
+      "publisher": "和司特／Probiotical 台灣頁",
+      "channel": "other",
+      "accessed": "2026-12-30",
+      "whatItContributes": "單株表列出 Bifidobacterium adolescentis。沒有寫 PRL2019。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-30",
+    "notes": "從 NutraIngredients 2026-05-07 歐洲獎項稿看到 Gabapral，再對產品頁、2025 年兒童試驗與台灣同種原料頁。其他已收錄雙歧桿菌是不同菌株，沒有併進這張卡。"
+  }
+}

@@ -6,6 +6,938 @@
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-30",
+      "example": false,
+      "notes": "正式五筆。主管道：TWK10、Gabapral 為新聞；紅麴、RoiBoost 為展覽；KeyPura 肌醇為產業報導。未收未確認項目：槐樹（Elissara 複方）、虎乳菇、神經醯胺純化物、東革阿里、卡琪花蒂瑪。TWK10 不是已收錄的 LP299V 或 LP815。紅麴不是納豆激酶。KeyPura 不是 Lustriva。RoiBoost 不是南非醉茄。Gabapral 不是已收錄的其他雙歧桿菌。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2026-05-07 歐洲獎項稿看到 TWK10，再對生合官網、菌株專頁、2019 與 2021 年人體試驗及兩件美國專利。LP299V 與 LP815 是另外的植物乳桿菌株，沒有併進這張卡。",
+            "scoutDate": "2026-12-30"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "NutraIngredients 2026-05-07：TWK10 獲 Europe Awards 運動營養原料獎。評審寫人體資料支持耐力、恢復與蛋白質吸收。這是獎項稿的句子，不是這次重做的試驗。",
+              "Nutrients 2019，PMC6893516：54 名健康成人、每日 3×10^10 或 9×10^10 CFU、六週。摘要寫力竭時間增加，高劑量組體脂肪下降、肌肉量上升。",
+              "Nutrients 2021，PMC8305125：衰弱長者、每日 2×10^10 或 6×10^10 CFU、十八週。摘要寫高劑量組握力與肌肉量有改善。"
+            ],
+            "dosageNote": "10^10 級是文獻劑量。成品頁的 1×10^9 是該成品標示，不是平台上限。乳酸菌列名沒有每日 CFU 限制。",
+            "suggestedDosage": "2019 年試驗用每日 3×10^10 或 9×10^10 CFU。2021 年試驗用每日 2×10^10 或 6×10^10 CFU。VITABOX 成品頁寫每粒總菌數至少 1×10^9，早晚各 1 粒。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "twk10",
+          "images": [
+            {
+              "caption": "twk10.com 首頁主視覺，寫 TWK10 與 Lactiplantibacillus plantarum。讀取日 2026-12-30 可下載，本地轉成 JPEG。",
+              "localPath": "assets/twk10-hero.jpg",
+              "source": "official_site",
+              "url": "https://twk10.com/wp-content/themes/twk10-com/common/img/top/hero/hero_01.webp"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這兩篇已讀全文或摘要、且寫明 TWK10 的人體試驗。",
+            "refs": [
+              {
+                "note": "Nutrients 2019。PMC6893516。讀取日 2026-12-30。",
+                "title": "Effect of Lactobacillus plantarum TWK10 on Exercise Physiological Adaptation, Performance, and Body Composition in Healthy Humans",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6893516/"
+              },
+              {
+                "note": "Nutrients 2021。PMC8305125。NCT04893746。讀取日 2026-12-30。",
+                "title": "Lactobacillus plantarum TWK10 Improves Muscle Mass and Functional Performance in Frail Older Adults: A Randomized, Double-Blind Clinical Trial",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8305125/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Lactiplantibacillus plantarum TWK10",
+            "commonZh": "植物乳植桿菌 TWK10",
+            "scientific": "Lactiplantibacillus plantarum TWK10。舊名 Lactobacillus plantarum TWK10。平台乳酸菌這一筆的學名含 Lactobacillus plantarum 與 Lactiplantibacillus plantarum，部位菌體。",
+            "trade": "TWK10（生合生物科技的菌株商品名。頁上寫 TWK10®。專利寫 Lactobacillus plantarum LP10，寄存編號 CGMCC 13008。不是已收錄的 LP299V 或 LP815）"
+          },
+          "patent": {
+            "note": "這次打開這兩件美國專利。舊產品列表另寫 I 583388 等號碼，這次沒有逐一打開台灣專利全文，不把未打開的號碼寫進 refs。",
+            "refs": [
+              {
+                "note": "2019-01-29 核准。受讓人寫 National Taiwan Sport University 與 Synbio Tech Inc.。請求項寫 Lactobacillus plantarum LP10，寄存編號 CGMCC 13008，每日至少 10^10 CFU。",
+                "title": "US10188685B2 Use of Lactobacillus plantarum composition for manufacturing anti-fatigue probiotic composition to improve exercise performance",
+                "url": "https://patents.google.com/patent/US10188685B2/en"
+              },
+              {
+                "note": "2020-10-06 核准。同一寄存編號。請求項寫每日至少 3×10^10 CFU，並寫活菌與死菌。",
+                "title": "US10792317B2 Method for reducing body fat by administering Lactobacillus plantarum",
+                "url": "https://patents.google.com/patent/US10792317B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-30",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "NutraIngredients Europe Awards 2026 winners announced!",
+              "url": "https://www.nutraingredients.com/Article/2026/05/07/nutraingredients-awards-2026-winners-announced/",
+              "whatItContributes": "2026-05-07。Sports Nutrition 原料獎寫 L. plantarum TWK10 by Synbio Tech。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "supplier_site",
+              "publisher": "生合生物科技",
+              "title": "TWK10 臨床實證益生菌原料",
+              "url": "https://twk10.com/",
+              "whatItContributes": "菌株專頁。寫人體臨床、專利與應用劑型。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "supplier_site",
+              "publisher": "生合生物科技",
+              "title": "生合生物科技",
+              "url": "https://www.synbiotech.com/",
+              "whatItContributes": "2026-05-29 新聞標題寫 TWK10 獲 2026 運動營養第一名。地址在高雄路竹。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "paper",
+              "publisher": "Nutrients",
+              "title": "TWK10 exercise trial 2019",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6893516/",
+              "whatItContributes": "健康成人六週試驗。劑量與力竭時間。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "paper",
+              "publisher": "Nutrients",
+              "title": "TWK10 frail older adults trial 2021",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8305125/",
+              "whatItContributes": "衰弱長者十八週試驗。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US10188685B2",
+              "url": "https://patents.google.com/patent/US10188685B2/en",
+              "whatItContributes": "LP10／CGMCC 13008 與運動表現請求項。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "other",
+              "publisher": "VITABOX",
+              "title": "【抗疲勞專科】TWK10 乳酸菌膠囊",
+              "url": "https://shop.vitabox.com.tw/products/twk10-probiotic",
+              "whatItContributes": "台灣成品頁。原料產地寫台灣。成品採用不是原料代理契約。"
+            }
+          ],
+          "supply": {
+            "relationship": "supplier_is_taiwan",
+            "relationshipNote": "2026-12-30 以 TWK10、TWK10®、植物乳桿菌、Lactiplantibacillus plantarum、Lactobacillus plantarum、生合，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開生合官網、twk10.com、twk10.com 英文聯絡頁、VITABOX 成品頁、NutraIngredients 2026-05-07 得獎稿。生合是台灣原廠，不是海外品牌的台灣代理。VITABOX 是成品通路。2020 年稿寫 Lonza 在美加、歐洲與巴西獨家銷售，那不是台灣代理。發布前又以「TWK10 台灣代理」「TWK10 Taiwan distributor」複查，仍是生合與成品頁。查核日 2026-12-30。",
+            "supplierCountry": "台灣",
+            "supplierName": "生合生物科技股份有限公司（Synbio Tech Inc.。官網寫高雄市路竹區北嶺六路82號）",
+            "taiwanPartyName": "生合生物科技股份有限公司（原廠即台灣供應商）。VITABOX 成品頁販售 TWK10 乳酸菌膠囊，原料產地寫台灣，成品採用不等於原料代理"
+          },
+          "tfda": {
+            "evidenceNotes": "乳酸菌（id 17518）有列，學名含 Lactobacillus plantarum 與 Lactiplantibacillus plantarum，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。TWK10 商品名是 0 筆。查詢日 2026-12-30。",
+            "lookupDate": "2026-12-30",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。植物乳桿菌依查詢助手 details id 17518，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。TWK10 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "TWK10",
+                "matchedName": "",
+                "note": "菌株商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Lactiplantibacillus plantarum",
+                "matchedName": "乳酸菌",
+                "note": "現用學名命中同一筆。",
+                "restrictionNote": "id 17518。學名 Lactobacillus plantarum, Lactiplantibacillus plantarum。部位菌體。備註：可供為食品原料或食品加工使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Lactobacillus plantarum",
+                "matchedName": "乳酸菌",
+                "note": "舊學名 3 筆，都沒有未確認標記。",
+                "restrictionNote": "id 17518 含 Lactobacillus plantarum 與 Lactiplantibacillus plantarum。另有 Lactobacillus plantarum subsp. Plantarum，以及字串含 plantarum 的 Lactobacillus paraplantarum。",
+                "resultCount": 3,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "TWK10",
+                "matchedName": "",
+                "note": "添加物 0 筆。乳酸菌同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "TWK10",
+                "matchedName": "",
+                "note": "更新歷程沒有 TWK10。資料時間戳 2026-12-30 06:19。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從漢馨 2026 台北國際食品展 A0622 頁看到紅麴，再對產品頁、2024 年代理聲明、金穎、長利、生資頁，以及 2016 年人體試驗與健康食品規格標準。納豆激酶是另一筆，沒有併進這張卡。",
+            "scoutDate": "2026-12-30"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "漢馨產品頁：寫 Monacolin-K 與膽固醇控制有關。這是供應商頁的句子。",
+              "Nutrition Research 2016，PMID 27865358：142 名未用他汀、LDL-C 偏高成人，每日 3 mg monacolin K 加 200 μg 葉酸，十二週。摘要寫 LDL-C 下降 14.8%。",
+              "食藥署紅麴健康食品規格標準：健康食品每日 monacolin K 至少 4.8 mg、不得超過 15 mg，citrinin 低於 2 ppm。這是健康食品規格，不是一般原料列名的食用上限。"
+            ],
+            "dosageNote": "3 mg 是文獻劑量。4.8–15 mg 是健康食品規格。百分比是各供應頁規格。都不是平台原料列名的每日毫克限制。生資頁另寫紅麴保健食品不可與斯達丁類藥物同時使用，這是該公司警語。",
+            "suggestedDosage": "2016 年試驗用每日 3 mg monacolin K。健康食品規格寫每日 4.8–15 mg monacolin K。金穎頁寫 1.5% 與 2% Monacolin K。長利頁寫 1.5% 與 2.0%。生資頁寫至少 2.5%。漢馨這次打開的產品頁沒有寫百分比或每日克數。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "red-yeast-rice",
+          "images": [
+            {
+              "caption": "金穎紅麴發酵粉末產品頁粉末圖。讀取日 2026-12-30 可下載，為 JPEG。這是台灣自產頁的圖，不是漢馨產品照。",
+              "localPath": "assets/redyeast-geneferm.jpg",
+              "source": "other",
+              "url": "https://www.geneferm.com/images/service/ingredients/ferm03-1.jpg"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這篇已讀摘要的人體試驗。試驗品不是漢馨、金穎或長利的特定批號。",
+            "refs": [
+              {
+                "note": "Nutrition Research 2016。PMID 27865358。讀取日 2026-12-30。",
+                "title": "Low daily dose of 3 mg monacolin K from RYR reduces the concentration of LDL-C in a randomized, placebo-controlled intervention",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/27865358/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "red yeast rice powder",
+            "commonZh": "紅麴粉末",
+            "scientific": "平台紅麴這一筆的學名含 Monascus anka、Monascus barkeri、Monascus pilosus、Monascus purpureus、Monascus ruber，部位菌體。金穎與長利頁寫 Monascus pilosus。",
+            "trade": "無獨立商品名。漢馨產品頁的品名是紅麴。金穎頁寫紅麴發酵粉末，規格 MK15、MK20。長利頁寫紅麴 Anka。生資頁寫紅麴粉。"
+          },
+          "patent": {
+            "note": "漢馨產品頁寫專利有，但沒有印專利號。2026-12-30 沒有打開這次選定貨源名下、且核過號碼的紅麴發明專利。所以不寫成有專利，也不寫成無。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-30",
+              "channel": "exhibition",
+              "publisher": "漢馨科技",
+              "title": "想了解高品質食品用料，歡迎親身蒞臨漢馨科技A0622攤位@2026台北國際食品展",
+              "url": "https://www.hansient.com.tw/food-taipei-2026/",
+              "whatItContributes": "2026-06-10。攤位 A0622，展示項目寫血脂管理新應用｜紅麴。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "supplier_site",
+              "publisher": "漢馨科技",
+              "title": "紅麴",
+              "url": "https://www.hansient.com.tw/product/red-yeast-rice-%e7%b4%85%e9%ba%b4/",
+              "whatItContributes": "產品頁寫產地中國、橘黴素未檢出、專利有但沒有號碼。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "other",
+              "publisher": "漢馨科技",
+              "title": "漢馨科技 – 針對紅麴原料之說明",
+              "url": "https://www.hansient.com.tw/20240325-2/",
+              "whatItContributes": "2024-03-25。自述代理紅麴原料，來源非小林製藥，並寫橘黴素檢驗。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "other",
+              "publisher": "金穎生物科技",
+              "title": "紅麴粉末(含Monakolin K)",
+              "url": "https://www.geneferm.com/zh-tw/service_ferm03.html",
+              "whatItContributes": "學名 Monascus pilosus。MK15、MK20。沒有寫漢馨。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "other",
+              "publisher": "長利奈米",
+              "title": "保健機能原料│紅麴Anka",
+              "url": "https://www.everserve.com.tw/article_d.php?id=749&lang=tw&tb=4",
+              "whatItContributes": "產地台灣。1.5% 與 2.0% Monacolin K。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "other",
+              "publisher": "生資 Nutrisense",
+              "title": "紅麴粉",
+              "url": "https://www.nutrisense.com.tw/ingredients/red-yeast-rice-powder/",
+              "whatItContributes": "產地中國，Monacolin K 至少 2.5%。沒有寫漢馨。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "paper",
+              "publisher": "Nutrition Research",
+              "title": "Low daily dose of 3 mg monacolin K from RYR",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27865358/",
+              "whatItContributes": "每日 3 mg monacolin K、十二週。LDL-C。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "other",
+              "publisher": "衛生福利部食品藥物管理署",
+              "title": "紅麴健康食品規格標準",
+              "url": "https://www.fda.gov.tw/TC/siteListContent.aspx?id=42060",
+              "whatItContributes": "健康食品每日 monacolin K 4.8–15 mg，citrinin 低於 2 ppm。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-30 以紅麴、紅曲、red yeast rice、Monascus、Anka、Monacolin K、漢馨、金穎、長利，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開漢馨產品頁、漢馨 2024 聲明、漢馨 2026 食品展頁、金穎產品頁、長利產品頁、生資產品頁。漢馨聲明寫「本公司所代理的紅麴原料」，這是該公司自述，沒有打開中國原廠點名漢馨的頁，不升格成原廠證實或獨家。產品頁同時寫原廠 Hansient，兩處都留下。金穎與長利是同化合物的台灣製造商，不是漢馨這條貨的代理。生資是另一家列出紅麴粉的台灣供應頁。發布前又以「紅麴 台灣代理」「red yeast rice Taiwan distributor」複查，仍是上述頁。查核日 2026-12-30。",
+            "supplierCountry": "台灣／中國（頁面用詞不一致，都留下）",
+            "supplierName": "無單一原廠。漢馨產品頁寫原廠 Hansient、產地中國。金穎與長利是台灣自產。生資頁寫產地中國、Monacolin K 至少 2.5%",
+            "taiwanPartyName": "漢馨科技有限公司（2024-03-25 聲明自述代理紅麴原料，產品頁寫產地中國）。金穎生物科技（產品頁列出紅麴發酵粉末，自產）。長利奈米生物科技（產品頁列出紅麴 Anka，產地台灣，自產）。生資 Nutrisense（產品頁列出紅麴粉，產地中國，沒有寫漢馨）"
+          },
+          "tfda": {
+            "evidenceNotes": "紅麴（id 17522）有列，外文名 Anka，學名含 Monascus pilosus 與 Monascus purpureus，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。健康食品規格標準另訂 monacolin K 與橘黴素，那不是這筆原料列名本身的每日上限。查詢日 2026-12-30。",
+            "lookupDate": "2026-12-30",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。紅麴依查詢助手 details id 17522，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。另打開食藥署紅麴健康食品規格標準頁。資料時間 2026-12-30 06:19。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "紅麴",
+                "matchedName": "紅麴",
+                "note": "Monascus 命中同一筆。",
+                "restrictionNote": "id 17522。外文名 Anka。學名 Monascus anka, Monascus barkeri, Monascus pilosus, Monascus purpureus, Monascus ruber。部位菌體。備註：可供為食品原料或食品加工使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Anka",
+                "matchedName": "紅麴",
+                "note": "Anka 字串 2 筆，只有紅麴是這張卡。",
+                "restrictionNote": "紅麴這一筆外文名是 Anka。另一筆是羅漢果，外文名含 Rakanka，不是紅麴。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "紅麴",
+                "matchedName": "",
+                "note": "添加物 0 筆。紅麴色素若另案管理，這次沒有在添加物分頁看到紅麴品名。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "紅麴",
+                "matchedName": "",
+                "note": "更新歷程沒有紅麴。資料時間戳 2026-12-30 06:19。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 NutraIngredients 2026-05-21 產業報導看到 KeyPura，再對 LBB、DMC 頁、添加物列名與 2016 年肌醇回顧。Lustriva 是肌醇穩定精胺酸矽酸鹽複方，沒有併進這張卡。",
+            "scoutDate": "2026-12-30"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "LBB 產品頁：寫 myo-inositol 與胰島素敏感性、葡萄糖代謝及女性生殖健康有關。這是經銷頁的句子。",
+              "DMC 肌醇頁：寫常見添加量每日 2–4 g。這是供應商頁的句子，不是 KeyPura 專屬試驗。",
+              "Unfer 等人 2016 年系統性回顧，PMC5097808：表列多項 PCOS 試驗用每日 myo-inositol 4 g 加葉酸。這是一般肌醇文獻，試驗品沒有寫 KeyPura。"
+            ],
+            "dosageNote": "2–4 g 是供應商頁與文獻常見量，不是平台上限。添加物限制是補充食品中不足之營養素，沒有另寫每日毫克。",
+            "suggestedDosage": "DMC 頁寫常見添加量每日 2–4 g。2016 年回顧表列的多項試驗用每日 4 g myo-inositol。添加物規格寫視實際需要適量使用。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "keypura-inositol",
+          "images": [
+            {
+              "caption": "DMC 肌醇產品頁主視覺。讀取日 2026-12-30 可下載，為 JPEG。圖面是公司形象，沒有印 KeyPura 粉體。",
+              "localPath": "assets/keypura-dmc.jpg",
+              "source": "official_site",
+              "url": "https://dmcbio.com/wp-content/uploads/2022/03/1-1-1440w.jpg"
+            }
+          ],
+          "literature": {
+            "note": "文獻是一般 myo-inositol，不是 KeyPura 批號的專屬試驗。DMC 常見問答也寫研究結果不宜直接當成 KeyPura 的健康宣稱。",
+            "refs": [
+              {
+                "note": "International Journal of Endocrinology 2016。PMC5097808。表列每日 4 g。讀取日 2026-12-30。",
+                "title": "Effects of Inositol(s) in Women with PCOS: A Systematic Review of Randomized Controlled Trials",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5097808/"
+              },
+              {
+                "note": "PMID 19499845。摘要寫 42 名 PCOS 女性。劑量以 2016 年回顧表列的每日 4 g 對上。讀取日 2026-12-30。",
+                "title": "Metabolic and hormonal effects of myo-inositol in women with polycystic ovary syndrome: a double-blind trial",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/19499845/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "precision-fermented myo-inositol",
+            "commonZh": "精密發酵肌醇",
+            "scientific": "不適用植物學名。化合物是肌醇，主要異構物為 myo-inositol。DMC 頁寫由純化葡萄糖以精密發酵製成。平台添加物這一筆品名是肌醇，外文名 Inositol。",
+            "trade": "KeyPura（DMC Biotechnologies 的商品名。頁上寫 KeyPura™。系列含 myo-inositol 與 D-chiro-inositol。不是已收錄的 Lustriva）"
+          },
+          "patent": {
+            "note": "2026-12-30 搜尋看到 DMC 的肌醇發酵公開案線索，但 WIPO 頁這次沒有讀到全文，所以不把未打開的號碼寫成已核專利，也不寫成無。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-30",
+              "channel": "industry_report",
+              "publisher": "NutraIngredients",
+              "title": "Precision fermentation shakes up inositol category as demand for cleaner sourcing grows",
+              "url": "https://www.nutraingredients.com/Article/2026/05/21/precision-fermentation-shakes-up-inositol-category-as-demand-for-cleaner-sourcing-grows/",
+              "whatItContributes": "2026-05-21。寫 LBB 與 DMC 把精密發酵肌醇帶進美國市場。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "supplier_site",
+              "publisher": "LBB Specialties",
+              "title": "KeyPura Fermented Inositols",
+              "url": "https://www.lbbspecialties.com/food-and-nutrition/ingredients/keypura-fermented-inositols/",
+              "whatItContributes": "商品名、發酵製程與應用劑型。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "supplier_site",
+              "publisher": "DMC Biotechnologies",
+              "title": "Myo-Inositol",
+              "url": "https://dmcbio.com/myo-inositol/",
+              "whatItContributes": "KeyPura myo-inositol。寫常見添加量每日 2–4 g。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "news",
+              "publisher": "LBB Specialties",
+              "title": "LBB Specialties and DMC Biotechnologies Partner",
+              "url": "https://www.lbbspecialties.com/news/lbb-specialties-and-dmc-biotechnologies-partner-to-bring-fermented-inositols-to-the-u-s-market/",
+              "whatItContributes": "2026-04-07。經銷範圍寫美國與加拿大。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "paper",
+              "publisher": "International Journal of Endocrinology",
+              "title": "Effects of Inositol(s) in Women with PCOS",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5097808/",
+              "whatItContributes": "系統性回顧。表列每日 4 g myo-inositol。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "other",
+              "publisher": "食品添加物合法業者資訊網",
+              "title": "【肌醇】食品添加物產品登錄碼 TFAA1N003293002",
+              "url": "https://foodadditives.iwiki.tw/209053/",
+              "whatItContributes": "和司特登錄肌醇。沒有寫 KeyPura。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "other",
+              "publisher": "上鼎生技",
+              "title": "Inositol（肌醇）Ref. 17044H",
+              "url": "https://www.stbioinc.com/products/17044h-inositol",
+              "whatItContributes": "列出肌醇，寫台灣製造。沒有寫 KeyPura。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-30 以 KeyPura、KeyPura™、DMC Biotechnologies、肌醇、inositol、myo-inositol、LBB Specialties，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 DMC 肌醇頁、DMC 常見問答、LBB 產品頁、LBB 2026-04-07 合作稿、NutraIngredients 2026-05-21 報導、和司特目錄頁、添加物登錄轉載頁、上鼎產品頁。LBB 稿只寫美國與加拿大經銷。和司特與上鼎是一般肌醇，沒有寫 KeyPura。同化合物不等於這個品牌的代理。發布前又以「KeyPura 台灣代理」「肌醇 台灣 經銷」「inositol Taiwan distributor」複查，仍沒有把 KeyPura 寫成台灣原料代理的頁。查核日 2026-12-30。",
+            "supplierCountry": "美國",
+            "supplierName": "DMC Biotechnologies（DMC 頁寫 Morrisville, NC。美國與加拿大由 LBB Specialties 經銷）",
+            "taiwanPartyName": "和司特股份有限公司（食品添加物登錄肌醇 TFAA1N003293002，沒有寫 KeyPura）。上鼎生技（產品頁列出肌醇 Ref. 17044H，寫台灣製造，沒有寫 KeyPura）。本次查無 KeyPura 台灣代理"
+          },
+          "tfda": {
+            "evidenceNotes": "原料分頁肌醇、Inositol、KeyPura 都是 0 筆。添加物命中肌醇（id 228），類別營養添加劑，可於各類食品中視實際需要適量使用，限制是補充食品中不足之營養素。查詢日 2026-12-30。",
+            "lookupDate": "2026-12-30",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。肌醇依查詢助手 details id 228，並以食藥署開放資料 InfoId 61 交叉看到同一筆營養添加劑。KeyPura 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "肌醇",
+                "matchedName": "",
+                "note": "原料 0 筆。Inositol、KeyPura 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "肌醇",
+                "matchedName": "肌醇",
+                "note": "Inositol 命中同一筆。",
+                "restrictionNote": "id 228。外文名 Inositol。類別 (八) 營養添加劑。使用食品範圍及限量：本品可於各類食品中視實際需要適量使用。使用限制：限於補充食品中不足之營養素時使用。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "KeyPura",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "肌醇",
+                "matchedName": "",
+                "note": "更新歷程沒有肌醇。資料時間戳 2026-12-30 06:19。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_additive"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 的 Rooibos 展商分類看到 Nexus Wise 攤位 5186，再對 RoiBoost 產品頁、台灣一般博士茶供應頁與 GLARE 試驗。官方展商產品清單這次沒有印 RoiBoost 商品名，所以不把展品清單寫成已點名這支。南非醉茄是另一個原料。",
+            "scoutDate": "2026-12-30"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Nexus Wise 產品頁：寫 RoiBoost 含 aspalathin 與 nothofagin，並寫支持葡萄糖代謝。這是供應商頁的句子。",
+              "GLARE 研究 2021：19 名前期糖尿病成人，急性交叉給予博士茶萃取。主要終點整體沒有顯著差異。次分析寫較不健康亞組的口服處置指數上升。試驗品沒有寫 RoiBoost。",
+              "Phytomedicine 2012，PMID 23083813：aspalathin 濃縮綠博士茶萃取的急性研究，人體以外還有細胞與大鼠資料。這不是 RoiBoost 批號。"
+            ],
+            "dosageNote": "這張卡沒有讀到 RoiBoost 的供應商每日劑量。GLARE 是另一支博士茶萃取的急性試驗。平台葉、莖列名沒有每日毫克限制。",
+            "suggestedDosage": "Nexus Wise 這次打開的產品頁沒有寫每日毫克。GLARE 研究這次讀到的摘要沒有寫萃取物克數。仁友頁寫 Green Rooibos Extract，沒有寫 RoiBoost 劑量。"
+          },
+          "evidenceLevels": [
+            "in_vitro",
+            "animal",
+            "clinical"
+          ],
+          "example": false,
+          "id": "roiboost",
+          "images": [
+            {
+              "caption": "Nexus Wise RoiBoost 產品頁標誌圖，寫 Rooibos Tea Extract。讀取日 2026-12-30 可下載，本地轉成 JPEG。",
+              "localPath": "assets/roiboost-nexuswise.jpg",
+              "source": "official_site",
+              "url": "https://nexuswise.com/wp-content/uploads/2022/02/Roiboost.png"
+            },
+            {
+              "caption": "S.F.S. 博士茶產品頁茶葉圖。讀取日 2026-12-30 可下載，為 JPEG。這是台灣供應頁的圖，沒有寫 RoiBoost。",
+              "localPath": "assets/rooibos-sfs.jpg",
+              "source": "other",
+              "url": "https://static.iyp.tw/40101/products/photooriginal-1846972-bccmc.jpg"
+            }
+          ],
+          "literature": {
+            "note": "人體資料是一般博士茶萃取，不是 RoiBoost 專屬試驗。供應商頁的血糖句子不升成已證實療效。",
+            "refs": [
+              {
+                "note": "Functional Foods in Health and Disease 2021。讀取日 2026-12-30。試驗品不是 RoiBoost。",
+                "title": "Hypoglycemic effects of antioxidant-rich plant extracts on postprandial glycemic responses in participants with prediabetes (GLARE study)",
+                "url": "https://doi.org/10.31989/ffhd.v11i11.829"
+              },
+              {
+                "note": "Phytomedicine 2012。PMID 23083813。讀取日 2026-12-30。",
+                "title": "Acute assessment of an aspalathin-enriched green rooibos (Aspalathus linearis) extract with hypoglycemic potential",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/23083813/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "fermented rooibos extract",
+            "commonZh": "南非國寶茶發酵萃取物",
+            "scientific": "Aspalathus linearis。Nexus Wise 頁寫 South African rooibos，亦稱 red bush。平台南非歪豆茶、博士茶這一筆的部位是葉、莖。",
+            "trade": "RoiBoost（Nexus Wise 的商品名。頁上寫 RoiBoost®。不是已收錄的南非醉茄 KSM-66）"
+          },
+          "patent": {
+            "note": "2026-12-30 沒有對到 RoiBoost 名下、且這次打開核過的發明專利號。所以不寫成無專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-30",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global",
+              "title": "SupplySide Global 2026 Exhibitors, Rooibos",
+              "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/Exhibitors.aspx?SubCatID=1907",
+              "whatItContributes": "Rooibos 分類列出 Nexus Wise SDN BHD，攤位 5186。這頁沒有印 RoiBoost 商品名。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "supplier_site",
+              "publisher": "Nexus Wise International",
+              "title": "Roiboost",
+              "url": "https://nexuswise.com/ingredients/roiboost/",
+              "whatItContributes": "學名 Aspalathus linearis。寫發酵、aspalathin、nothofagin 與葡萄糖代謝。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "exhibition",
+              "publisher": "Nexus Wise International",
+              "title": "Meet Nexus Wise at Global Trade Shows 2026",
+              "url": "https://nexuswise.com/global-trade-shows-2026/",
+              "whatItContributes": "寫 SupplySide Global 2026 攤位 5186。這頁的產品亮點沒有點名 RoiBoost。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "paper",
+              "publisher": "Functional Foods in Health and Disease",
+              "title": "GLARE study",
+              "url": "https://doi.org/10.31989/ffhd.v11i11.829",
+              "whatItContributes": "前期糖尿病成人急性試驗。主要終點整體未達顯著。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "paper",
+              "publisher": "Phytomedicine",
+              "title": "Aspalathin-enriched green rooibos extract",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/23083813/",
+              "whatItContributes": "綠博士茶萃取與 aspalathin 的急性資料。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "other",
+              "publisher": "崴達國際",
+              "title": "Restake 降噪五菇萃取物",
+              "url": "https://www.wedar.com/product/restake",
+              "whatItContributes": "製造廠商寫 Nexus Wise。沒有寫 RoiBoost。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "other",
+              "publisher": "宸品",
+              "title": "路易波斯茶 (南非國寶茶)",
+              "url": "https://www.champion-bio.com/tw/product-detail/rooibos_tea/",
+              "whatItContributes": "列出 Rooibos Limited 博士茶。沒有寫 RoiBoost。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "other",
+              "publisher": "仁友興業",
+              "title": "保健食品原料",
+              "url": "https://www.jimroyal-trade.com/product/nutritional-ingredients/",
+              "whatItContributes": "列出 Green Rooibos Extract。沒有寫 RoiBoost。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "other",
+              "publisher": "S.F.S. Company Limited",
+              "title": "Rooibos Tea",
+              "url": "https://en.sfstaiwan.com/product-detail-2484069.html",
+              "whatItContributes": "列出 Naturex 博士茶萃取，多酚 15%。沒有寫 RoiBoost。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-30 以 RoiBoost、RoiBoost®、Roiboost、博士茶、南非國寶茶、rooibos、Aspalathus linearis、Nexus Wise，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Nexus Wise 產品頁、SupplySide Global 2026 展商頁、崴達 Restake 頁、宸品博士茶頁、仁友原料表、S.F.S. 產品頁、樂酷產品頁。崴達頁寫 Restake 製造廠商是 Nexus Wise，沒有列 RoiBoost。其餘台灣頁是一般博士茶或萃取，沒有寫 RoiBoost。同化合物不等於這個品牌的代理。發布前又以「RoiBoost 台灣代理」「博士茶萃取 台灣 經銷」「rooibos Taiwan distributor」複查，仍沒有 RoiBoost 台灣代理頁。查核日 2026-12-30。",
+            "supplierCountry": "馬來西亞（原料植物來源寫南非）",
+            "supplierName": "Nexus Wise International（產品頁寫 Petaling Jaya, Selangor, Malaysia）",
+            "taiwanPartyName": "崴達國際（產品頁列出 Nexus Wise 的 Restake，沒有寫 RoiBoost）。宸品（產品頁列出 Rooibos Limited 博士茶，沒有寫 RoiBoost）。仁友興業（原料表列出 Green Rooibos Extract，沒有寫 RoiBoost）。S.F.S.（產品頁列出 Naturex 博士茶萃取，沒有寫 RoiBoost）。樂酷（產品頁列出 MASTER TEA 南非國寶茶，沒有寫 RoiBoost）。本次查無 RoiBoost 台灣代理"
+          },
+          "tfda": {
+            "evidenceNotes": "南非歪豆茶、博士茶（id 16669）有列，學名 Aspalathus linearis (Burm. f.) R. Dahlgr.，部位葉、莖，分類是供茶包、膳食調理包或萃取後作為原料，備註空白，沒有未確認標記。RoiBoost 商品名是 0 筆。查詢日 2026-12-30。",
+            "lookupDate": "2026-12-30",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。博士茶依查詢助手 details id 16669，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。RoiBoost 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "博士茶",
+                "matchedName": "南非歪豆茶；博士茶",
+                "note": "Rooibos、Aspalathus linearis 命中同一筆。",
+                "restrictionNote": "id 16669。外文名 Rooibos tea。學名 Aspalathus linearis (Burm. f.) R. Dahlgr.。部位葉、莖。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "RoiBoost",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "博士茶",
+                "matchedName": "",
+                "note": "添加物 0 筆。RoiBoost 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "博士茶",
+                "matchedName": "",
+                "note": "更新歷程沒有博士茶。資料時間戳 2026-12-30 06:19。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2026-05-07 歐洲獎項稿看到 Gabapral，再對產品頁、2025 年兒童試驗與台灣同種原料頁。其他已收錄雙歧桿菌是不同菌株，沒有併進這張卡。",
+            "scoutDate": "2026-12-30"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "NutraIngredients 2026-05-07：Gabapral 獲 Europe Awards 微生物相調節產品獎。評審寫兒童腹痛與腸腦軸。這是獎項稿的句子。",
+              "Microorganisms 2025，PMC11945947：72 名 Rome IV 兒童 IBS，每日一包含 20×10^9 CFU PRL2019 或安慰劑，十二週。摘要寫完全緩解 52.8% 對 19.4%。",
+              "PharmExtracta 產品頁：每包 200 億 CFU，建議每日 1 包、至少 90 日。這是成品頁的用法。"
+            ],
+            "dosageNote": "20×10^9 CFU 是文獻與成品頁劑量，不是平台上限。乳酸菌列名沒有每日 CFU 限制。",
+            "suggestedDosage": "2025 年試驗與產品頁都寫每日一包、20×10^9 CFU、十二週或至少 90 日。滴劑頁寫每日 10 滴、10×10^9 活菌。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "gabapral-prl2019",
+          "images": [
+            {
+              "caption": "PharmExtracta Gabapral 棒包產品頁盒裝圖。讀取日 2026-12-30 可下載，本地轉成 JPEG。",
+              "localPath": "assets/gabapral-pharmextracta.jpg",
+              "source": "official_site",
+              "url": "https://www.pharmextracta.com/wp-content/uploads/2025/10/Gabapral-spa-600x600-1.webp"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這篇已讀全文、且寫明 Gabapral／PRL2019 的兒童試驗。樣本 72 人，論文自己寫還需要更大樣本。",
+            "refs": [
+              {
+                "note": "Microorganisms 2025。PMC11945947。PMID 40142519。試驗品寫 Gabapral。讀取日 2026-12-30。",
+                "title": "Bifidobacterium adolescentis PRL2019 in Pediatric Irritable Bowel Syndrome: A Multicentric, Randomized, Double-Blind, Placebo-Controlled Trial",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11945947/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Bifidobacterium adolescentis PRL2019",
+            "commonZh": "青春雙歧桿菌 PRL2019",
+            "scientific": "Bifidobacterium adolescentis PRL2019。平台乳酸菌這一筆的學名是 Bifidobacterium adolescentis，部位菌體。",
+            "trade": "Gabapral（PharmExtracta 的成品名。頁上寫 Gabapral®。菌株寫 PRL2019。不是已收錄的其他雙歧桿菌）"
+          },
+          "patent": {
+            "note": "2026-12-30 沒有對到 PharmExtracta 或 PRL2019 名下、且這次打開核過的發明專利號。搜到的 GABA 菌專利是其他菌株，不寫進這張卡。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-30",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "NutraIngredients Europe Awards 2026 winners announced!",
+              "url": "https://www.nutraingredients.com/Article/2026/05/07/nutraingredients-awards-2026-winners-announced/",
+              "whatItContributes": "2026-05-07。Microbiome Modulation 產品獎寫 Gabapral by PharmExtracta。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "supplier_site",
+              "publisher": "PharmExtracta",
+              "title": "Gabapral Stick Packs",
+              "url": "https://www.pharmextracta.com/en/product/gabapral-stick/",
+              "whatItContributes": "每包 20 billion CFU。每日 1 包、至少 90 日。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "supplier_site",
+              "publisher": "PharmExtracta",
+              "title": "Gabapral gocce",
+              "url": "https://www.pharmextracta.com/prodotto/gabapral-gocce/",
+              "whatItContributes": "滴劑頁寫每日 10 滴、10 billion 活菌。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "paper",
+              "publisher": "Microorganisms",
+              "title": "PRL2019 pediatric IBS trial",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11945947/",
+              "whatItContributes": "72 名兒童、十二週。完全緩解比例。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "news",
+              "publisher": "PharmExtracta",
+              "title": "Clinical Study Confirms Efficacy of Gabapral in Pediatric IBS",
+              "url": "https://www.pharmextracta.com/en/insights/gabapral-new-clinical-data-confirm-its-potential-in-pediatric-ibs/",
+              "whatItContributes": "公司稿轉述 2025 年試驗。劑量寫每日一包、十二週。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "other",
+              "publisher": "麗豐實業",
+              "title": "保健食品原料",
+              "url": "https://tw.newbellus.com/shop/health-supplement-ingredients-50",
+              "whatItContributes": "列出青春雙歧桿菌。沒有寫 PRL2019。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "other",
+              "publisher": "和司特／Probiotical 台灣頁",
+              "title": "菌株資訊 - Probiotical",
+              "url": "https://www.probiotical.com.tw/autopage/3",
+              "whatItContributes": "單株表列出 Bifidobacterium adolescentis。沒有寫 PRL2019。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-30 以 Gabapral、Gabapral®、PRL2019、Bifidobacterium adolescentis、青春雙歧桿菌、PharmExtracta，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 PharmExtracta 產品頁、CPHI 產品頁、麗豐原料頁、Probiotical 台灣菌株頁。麗豐與 Probiotical 台灣頁是同種其他菌株或未標菌株編號的原料，不是 PRL2019。同化合物不等於這個菌株商品的代理。發布前又以「Gabapral 台灣代理」「PRL2019 Taiwan distributor」「青春雙歧桿菌 台灣 原料」複查，仍沒有把 Gabapral 寫成台灣代理的頁。查核日 2026-12-30。",
+            "supplierCountry": "義大利",
+            "supplierName": "PharmExtracta S.p.A.（產品頁寫 Via Natta 28, Pontenure, Italy）",
+            "taiwanPartyName": "麗豐實業股份有限公司（原料頁列出青春雙歧桿菌 Bifidobacterium adolescentis，沒有寫 PRL2019 或 Gabapral）。和司特／Probiotical 台灣頁（菌株表列出 Bifidobacterium adolescentis，沒有寫 PRL2019）。本次查無 Gabapral 或 PRL2019 台灣代理"
+          },
+          "tfda": {
+            "evidenceNotes": "乳酸菌（id 17551）有列，學名 Bifidobacterium adolescentis，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。Gabapral 與 PRL2019 是 0 筆。查詢日 2026-12-30。",
+            "lookupDate": "2026-12-30",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。青春雙歧桿菌依查詢助手 details id 17551，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。Gabapral 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "Bifidobacterium adolescentis",
+                "matchedName": "乳酸菌",
+                "note": "adolescentis 命中同一筆。",
+                "restrictionNote": "id 17551。學名 Bifidobacterium adolescentis。部位菌體。備註：可供為食品原料或食品加工使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Gabapral",
+                "matchedName": "",
+                "note": "成品名 0 筆。PRL2019 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Gabapral",
+                "matchedName": "",
+                "note": "添加物 0 筆。Bifidobacterium adolescentis 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "adolescentis",
+                "matchedName": "",
+                "note": "更新歷程沒有 adolescentis。資料時間戳 2026-12-30 06:19。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-30 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-29",
       "example": false,
       "notes": "正式五筆。主管道：Medex 蜂王乳、卡姆果為新聞；VENETRON、Fibryxa 為展覽；CAPTEX MCT 為產業報導。未收未確認項目：NMN、硫辛酸、山竹果皮未另列、西番蓮莖。VENETRON 不是已收錄的 PharmaGABA。Fibryxa 不是 NUTRIOSE 或 Palatinose。CAPTEX 不是已收錄的魚油或藻油。蜂王乳不是蜂膠 WEEP。卡姆果不是西印度櫻桃 Acerowell。",
@@ -61867,6 +62799,176 @@
     },
     {
       "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2026-05-07 歐洲獎項稿看到 Gabapral，再對產品頁、2025 年兒童試驗與台灣同種原料頁。其他已收錄雙歧桿菌是不同菌株，沒有併進這張卡。",
+        "scoutDate": "2026-12-30"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "NutraIngredients 2026-05-07：Gabapral 獲 Europe Awards 微生物相調節產品獎。評審寫兒童腹痛與腸腦軸。這是獎項稿的句子。",
+          "Microorganisms 2025，PMC11945947：72 名 Rome IV 兒童 IBS，每日一包含 20×10^9 CFU PRL2019 或安慰劑，十二週。摘要寫完全緩解 52.8% 對 19.4%。",
+          "PharmExtracta 產品頁：每包 200 億 CFU，建議每日 1 包、至少 90 日。這是成品頁的用法。"
+        ],
+        "dosageNote": "20×10^9 CFU 是文獻與成品頁劑量，不是平台上限。乳酸菌列名沒有每日 CFU 限制。",
+        "suggestedDosage": "2025 年試驗與產品頁都寫每日一包、20×10^9 CFU、十二週或至少 90 日。滴劑頁寫每日 10 滴、10×10^9 活菌。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "gabapral-prl2019",
+      "images": [
+        {
+          "caption": "PharmExtracta Gabapral 棒包產品頁盒裝圖。讀取日 2026-12-30 可下載，本地轉成 JPEG。",
+          "localPath": "assets/gabapral-pharmextracta.jpg",
+          "source": "official_site",
+          "url": "https://www.pharmextracta.com/wp-content/uploads/2025/10/Gabapral-spa-600x600-1.webp"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這篇已讀全文、且寫明 Gabapral／PRL2019 的兒童試驗。樣本 72 人，論文自己寫還需要更大樣本。",
+        "refs": [
+          {
+            "note": "Microorganisms 2025。PMC11945947。PMID 40142519。試驗品寫 Gabapral。讀取日 2026-12-30。",
+            "title": "Bifidobacterium adolescentis PRL2019 in Pediatric Irritable Bowel Syndrome: A Multicentric, Randomized, Double-Blind, Placebo-Controlled Trial",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11945947/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Bifidobacterium adolescentis PRL2019",
+        "commonZh": "青春雙歧桿菌 PRL2019",
+        "scientific": "Bifidobacterium adolescentis PRL2019。平台乳酸菌這一筆的學名是 Bifidobacterium adolescentis，部位菌體。",
+        "trade": "Gabapral（PharmExtracta 的成品名。頁上寫 Gabapral®。菌株寫 PRL2019。不是已收錄的其他雙歧桿菌）"
+      },
+      "patent": {
+        "note": "2026-12-30 沒有對到 PharmExtracta 或 PRL2019 名下、且這次打開核過的發明專利號。搜到的 GABA 菌專利是其他菌株，不寫進這張卡。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-30",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "NutraIngredients Europe Awards 2026 winners announced!",
+          "url": "https://www.nutraingredients.com/Article/2026/05/07/nutraingredients-awards-2026-winners-announced/",
+          "whatItContributes": "2026-05-07。Microbiome Modulation 產品獎寫 Gabapral by PharmExtracta。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "supplier_site",
+          "publisher": "PharmExtracta",
+          "title": "Gabapral Stick Packs",
+          "url": "https://www.pharmextracta.com/en/product/gabapral-stick/",
+          "whatItContributes": "每包 20 billion CFU。每日 1 包、至少 90 日。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "supplier_site",
+          "publisher": "PharmExtracta",
+          "title": "Gabapral gocce",
+          "url": "https://www.pharmextracta.com/prodotto/gabapral-gocce/",
+          "whatItContributes": "滴劑頁寫每日 10 滴、10 billion 活菌。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "paper",
+          "publisher": "Microorganisms",
+          "title": "PRL2019 pediatric IBS trial",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11945947/",
+          "whatItContributes": "72 名兒童、十二週。完全緩解比例。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "news",
+          "publisher": "PharmExtracta",
+          "title": "Clinical Study Confirms Efficacy of Gabapral in Pediatric IBS",
+          "url": "https://www.pharmextracta.com/en/insights/gabapral-new-clinical-data-confirm-its-potential-in-pediatric-ibs/",
+          "whatItContributes": "公司稿轉述 2025 年試驗。劑量寫每日一包、十二週。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "other",
+          "publisher": "麗豐實業",
+          "title": "保健食品原料",
+          "url": "https://tw.newbellus.com/shop/health-supplement-ingredients-50",
+          "whatItContributes": "列出青春雙歧桿菌。沒有寫 PRL2019。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "other",
+          "publisher": "和司特／Probiotical 台灣頁",
+          "title": "菌株資訊 - Probiotical",
+          "url": "https://www.probiotical.com.tw/autopage/3",
+          "whatItContributes": "單株表列出 Bifidobacterium adolescentis。沒有寫 PRL2019。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-30 以 Gabapral、Gabapral®、PRL2019、Bifidobacterium adolescentis、青春雙歧桿菌、PharmExtracta，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 PharmExtracta 產品頁、CPHI 產品頁、麗豐原料頁、Probiotical 台灣菌株頁。麗豐與 Probiotical 台灣頁是同種其他菌株或未標菌株編號的原料，不是 PRL2019。同化合物不等於這個菌株商品的代理。發布前又以「Gabapral 台灣代理」「PRL2019 Taiwan distributor」「青春雙歧桿菌 台灣 原料」複查，仍沒有把 Gabapral 寫成台灣代理的頁。查核日 2026-12-30。",
+        "supplierCountry": "義大利",
+        "supplierName": "PharmExtracta S.p.A.（產品頁寫 Via Natta 28, Pontenure, Italy）",
+        "taiwanPartyName": "麗豐實業股份有限公司（原料頁列出青春雙歧桿菌 Bifidobacterium adolescentis，沒有寫 PRL2019 或 Gabapral）。和司特／Probiotical 台灣頁（菌株表列出 Bifidobacterium adolescentis，沒有寫 PRL2019）。本次查無 Gabapral 或 PRL2019 台灣代理"
+      },
+      "tfda": {
+        "evidenceNotes": "乳酸菌（id 17551）有列，學名 Bifidobacterium adolescentis，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。Gabapral 與 PRL2019 是 0 筆。查詢日 2026-12-30。",
+        "lookupDate": "2026-12-30",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。青春雙歧桿菌依查詢助手 details id 17551，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。Gabapral 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "Bifidobacterium adolescentis",
+            "matchedName": "乳酸菌",
+            "note": "adolescentis 命中同一筆。",
+            "restrictionNote": "id 17551。學名 Bifidobacterium adolescentis。部位菌體。備註：可供為食品原料或食品加工使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Gabapral",
+            "matchedName": "",
+            "note": "成品名 0 筆。PRL2019 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Gabapral",
+            "matchedName": "",
+            "note": "添加物 0 筆。Bifidobacterium adolescentis 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "adolescentis",
+            "matchedName": "",
+            "note": "更新歷程沒有 adolescentis。資料時間戳 2026-12-30 06:19。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "exhibition",
         "notes": "從 NutraIngredients 2026-10-14 的 SupplySide Global 展場預告進入 Gingeren，再對 Ennature 產品頁、Cureus 摘要與商業報導。台灣關聯沒有對到產品頁。同預告裡的 Aspargize 是另一種植物，沒有放進這張卡。",
         "scoutDate": "2026-11-16"
@@ -67605,6 +68707,181 @@
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 NutraIngredients 2026-05-21 產業報導看到 KeyPura，再對 LBB、DMC 頁、添加物列名與 2016 年肌醇回顧。Lustriva 是肌醇穩定精胺酸矽酸鹽複方，沒有併進這張卡。",
+        "scoutDate": "2026-12-30"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "LBB 產品頁：寫 myo-inositol 與胰島素敏感性、葡萄糖代謝及女性生殖健康有關。這是經銷頁的句子。",
+          "DMC 肌醇頁：寫常見添加量每日 2–4 g。這是供應商頁的句子，不是 KeyPura 專屬試驗。",
+          "Unfer 等人 2016 年系統性回顧，PMC5097808：表列多項 PCOS 試驗用每日 myo-inositol 4 g 加葉酸。這是一般肌醇文獻，試驗品沒有寫 KeyPura。"
+        ],
+        "dosageNote": "2–4 g 是供應商頁與文獻常見量，不是平台上限。添加物限制是補充食品中不足之營養素，沒有另寫每日毫克。",
+        "suggestedDosage": "DMC 頁寫常見添加量每日 2–4 g。2016 年回顧表列的多項試驗用每日 4 g myo-inositol。添加物規格寫視實際需要適量使用。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "keypura-inositol",
+      "images": [
+        {
+          "caption": "DMC 肌醇產品頁主視覺。讀取日 2026-12-30 可下載，為 JPEG。圖面是公司形象，沒有印 KeyPura 粉體。",
+          "localPath": "assets/keypura-dmc.jpg",
+          "source": "official_site",
+          "url": "https://dmcbio.com/wp-content/uploads/2022/03/1-1-1440w.jpg"
+        }
+      ],
+      "literature": {
+        "note": "文獻是一般 myo-inositol，不是 KeyPura 批號的專屬試驗。DMC 常見問答也寫研究結果不宜直接當成 KeyPura 的健康宣稱。",
+        "refs": [
+          {
+            "note": "International Journal of Endocrinology 2016。PMC5097808。表列每日 4 g。讀取日 2026-12-30。",
+            "title": "Effects of Inositol(s) in Women with PCOS: A Systematic Review of Randomized Controlled Trials",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5097808/"
+          },
+          {
+            "note": "PMID 19499845。摘要寫 42 名 PCOS 女性。劑量以 2016 年回顧表列的每日 4 g 對上。讀取日 2026-12-30。",
+            "title": "Metabolic and hormonal effects of myo-inositol in women with polycystic ovary syndrome: a double-blind trial",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19499845/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "precision-fermented myo-inositol",
+        "commonZh": "精密發酵肌醇",
+        "scientific": "不適用植物學名。化合物是肌醇，主要異構物為 myo-inositol。DMC 頁寫由純化葡萄糖以精密發酵製成。平台添加物這一筆品名是肌醇，外文名 Inositol。",
+        "trade": "KeyPura（DMC Biotechnologies 的商品名。頁上寫 KeyPura™。系列含 myo-inositol 與 D-chiro-inositol。不是已收錄的 Lustriva）"
+      },
+      "patent": {
+        "note": "2026-12-30 搜尋看到 DMC 的肌醇發酵公開案線索，但 WIPO 頁這次沒有讀到全文，所以不把未打開的號碼寫成已核專利，也不寫成無。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-30",
+          "channel": "industry_report",
+          "publisher": "NutraIngredients",
+          "title": "Precision fermentation shakes up inositol category as demand for cleaner sourcing grows",
+          "url": "https://www.nutraingredients.com/Article/2026/05/21/precision-fermentation-shakes-up-inositol-category-as-demand-for-cleaner-sourcing-grows/",
+          "whatItContributes": "2026-05-21。寫 LBB 與 DMC 把精密發酵肌醇帶進美國市場。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "supplier_site",
+          "publisher": "LBB Specialties",
+          "title": "KeyPura Fermented Inositols",
+          "url": "https://www.lbbspecialties.com/food-and-nutrition/ingredients/keypura-fermented-inositols/",
+          "whatItContributes": "商品名、發酵製程與應用劑型。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "supplier_site",
+          "publisher": "DMC Biotechnologies",
+          "title": "Myo-Inositol",
+          "url": "https://dmcbio.com/myo-inositol/",
+          "whatItContributes": "KeyPura myo-inositol。寫常見添加量每日 2–4 g。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "news",
+          "publisher": "LBB Specialties",
+          "title": "LBB Specialties and DMC Biotechnologies Partner",
+          "url": "https://www.lbbspecialties.com/news/lbb-specialties-and-dmc-biotechnologies-partner-to-bring-fermented-inositols-to-the-u-s-market/",
+          "whatItContributes": "2026-04-07。經銷範圍寫美國與加拿大。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "paper",
+          "publisher": "International Journal of Endocrinology",
+          "title": "Effects of Inositol(s) in Women with PCOS",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5097808/",
+          "whatItContributes": "系統性回顧。表列每日 4 g myo-inositol。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "other",
+          "publisher": "食品添加物合法業者資訊網",
+          "title": "【肌醇】食品添加物產品登錄碼 TFAA1N003293002",
+          "url": "https://foodadditives.iwiki.tw/209053/",
+          "whatItContributes": "和司特登錄肌醇。沒有寫 KeyPura。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "other",
+          "publisher": "上鼎生技",
+          "title": "Inositol（肌醇）Ref. 17044H",
+          "url": "https://www.stbioinc.com/products/17044h-inositol",
+          "whatItContributes": "列出肌醇，寫台灣製造。沒有寫 KeyPura。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-30 以 KeyPura、KeyPura™、DMC Biotechnologies、肌醇、inositol、myo-inositol、LBB Specialties，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 DMC 肌醇頁、DMC 常見問答、LBB 產品頁、LBB 2026-04-07 合作稿、NutraIngredients 2026-05-21 報導、和司特目錄頁、添加物登錄轉載頁、上鼎產品頁。LBB 稿只寫美國與加拿大經銷。和司特與上鼎是一般肌醇，沒有寫 KeyPura。同化合物不等於這個品牌的代理。發布前又以「KeyPura 台灣代理」「肌醇 台灣 經銷」「inositol Taiwan distributor」複查，仍沒有把 KeyPura 寫成台灣原料代理的頁。查核日 2026-12-30。",
+        "supplierCountry": "美國",
+        "supplierName": "DMC Biotechnologies（DMC 頁寫 Morrisville, NC。美國與加拿大由 LBB Specialties 經銷）",
+        "taiwanPartyName": "和司特股份有限公司（食品添加物登錄肌醇 TFAA1N003293002，沒有寫 KeyPura）。上鼎生技（產品頁列出肌醇 Ref. 17044H，寫台灣製造，沒有寫 KeyPura）。本次查無 KeyPura 台灣代理"
+      },
+      "tfda": {
+        "evidenceNotes": "原料分頁肌醇、Inositol、KeyPura 都是 0 筆。添加物命中肌醇（id 228），類別營養添加劑，可於各類食品中視實際需要適量使用，限制是補充食品中不足之營養素。查詢日 2026-12-30。",
+        "lookupDate": "2026-12-30",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。肌醇依查詢助手 details id 228，並以食藥署開放資料 InfoId 61 交叉看到同一筆營養添加劑。KeyPura 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "肌醇",
+            "matchedName": "",
+            "note": "原料 0 筆。Inositol、KeyPura 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "肌醇",
+            "matchedName": "肌醇",
+            "note": "Inositol 命中同一筆。",
+            "restrictionNote": "id 228。外文名 Inositol。類別 (八) 營養添加劑。使用食品範圍及限量：本品可於各類食品中視實際需要適量使用。使用限制：限於補充食品中不足之營養素時使用。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "KeyPura",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "肌醇",
+            "matchedName": "",
+            "note": "更新歷程沒有肌醇。資料時間戳 2026-12-30 06:19。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_additive"
       }
     },
     {
@@ -83221,6 +84498,184 @@
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從漢馨 2026 台北國際食品展 A0622 頁看到紅麴，再對產品頁、2024 年代理聲明、金穎、長利、生資頁，以及 2016 年人體試驗與健康食品規格標準。納豆激酶是另一筆，沒有併進這張卡。",
+        "scoutDate": "2026-12-30"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "漢馨產品頁：寫 Monacolin-K 與膽固醇控制有關。這是供應商頁的句子。",
+          "Nutrition Research 2016，PMID 27865358：142 名未用他汀、LDL-C 偏高成人，每日 3 mg monacolin K 加 200 μg 葉酸，十二週。摘要寫 LDL-C 下降 14.8%。",
+          "食藥署紅麴健康食品規格標準：健康食品每日 monacolin K 至少 4.8 mg、不得超過 15 mg，citrinin 低於 2 ppm。這是健康食品規格，不是一般原料列名的食用上限。"
+        ],
+        "dosageNote": "3 mg 是文獻劑量。4.8–15 mg 是健康食品規格。百分比是各供應頁規格。都不是平台原料列名的每日毫克限制。生資頁另寫紅麴保健食品不可與斯達丁類藥物同時使用，這是該公司警語。",
+        "suggestedDosage": "2016 年試驗用每日 3 mg monacolin K。健康食品規格寫每日 4.8–15 mg monacolin K。金穎頁寫 1.5% 與 2% Monacolin K。長利頁寫 1.5% 與 2.0%。生資頁寫至少 2.5%。漢馨這次打開的產品頁沒有寫百分比或每日克數。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "red-yeast-rice",
+      "images": [
+        {
+          "caption": "金穎紅麴發酵粉末產品頁粉末圖。讀取日 2026-12-30 可下載，為 JPEG。這是台灣自產頁的圖，不是漢馨產品照。",
+          "localPath": "assets/redyeast-geneferm.jpg",
+          "source": "other",
+          "url": "https://www.geneferm.com/images/service/ingredients/ferm03-1.jpg"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這篇已讀摘要的人體試驗。試驗品不是漢馨、金穎或長利的特定批號。",
+        "refs": [
+          {
+            "note": "Nutrition Research 2016。PMID 27865358。讀取日 2026-12-30。",
+            "title": "Low daily dose of 3 mg monacolin K from RYR reduces the concentration of LDL-C in a randomized, placebo-controlled intervention",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/27865358/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "red yeast rice powder",
+        "commonZh": "紅麴粉末",
+        "scientific": "平台紅麴這一筆的學名含 Monascus anka、Monascus barkeri、Monascus pilosus、Monascus purpureus、Monascus ruber，部位菌體。金穎與長利頁寫 Monascus pilosus。",
+        "trade": "無獨立商品名。漢馨產品頁的品名是紅麴。金穎頁寫紅麴發酵粉末，規格 MK15、MK20。長利頁寫紅麴 Anka。生資頁寫紅麴粉。"
+      },
+      "patent": {
+        "note": "漢馨產品頁寫專利有，但沒有印專利號。2026-12-30 沒有打開這次選定貨源名下、且核過號碼的紅麴發明專利。所以不寫成有專利，也不寫成無。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-30",
+          "channel": "exhibition",
+          "publisher": "漢馨科技",
+          "title": "想了解高品質食品用料，歡迎親身蒞臨漢馨科技A0622攤位@2026台北國際食品展",
+          "url": "https://www.hansient.com.tw/food-taipei-2026/",
+          "whatItContributes": "2026-06-10。攤位 A0622，展示項目寫血脂管理新應用｜紅麴。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "supplier_site",
+          "publisher": "漢馨科技",
+          "title": "紅麴",
+          "url": "https://www.hansient.com.tw/product/red-yeast-rice-%e7%b4%85%e9%ba%b4/",
+          "whatItContributes": "產品頁寫產地中國、橘黴素未檢出、專利有但沒有號碼。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "other",
+          "publisher": "漢馨科技",
+          "title": "漢馨科技 – 針對紅麴原料之說明",
+          "url": "https://www.hansient.com.tw/20240325-2/",
+          "whatItContributes": "2024-03-25。自述代理紅麴原料，來源非小林製藥，並寫橘黴素檢驗。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "other",
+          "publisher": "金穎生物科技",
+          "title": "紅麴粉末(含Monakolin K)",
+          "url": "https://www.geneferm.com/zh-tw/service_ferm03.html",
+          "whatItContributes": "學名 Monascus pilosus。MK15、MK20。沒有寫漢馨。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "other",
+          "publisher": "長利奈米",
+          "title": "保健機能原料│紅麴Anka",
+          "url": "https://www.everserve.com.tw/article_d.php?id=749&lang=tw&tb=4",
+          "whatItContributes": "產地台灣。1.5% 與 2.0% Monacolin K。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "other",
+          "publisher": "生資 Nutrisense",
+          "title": "紅麴粉",
+          "url": "https://www.nutrisense.com.tw/ingredients/red-yeast-rice-powder/",
+          "whatItContributes": "產地中國，Monacolin K 至少 2.5%。沒有寫漢馨。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "paper",
+          "publisher": "Nutrition Research",
+          "title": "Low daily dose of 3 mg monacolin K from RYR",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27865358/",
+          "whatItContributes": "每日 3 mg monacolin K、十二週。LDL-C。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "other",
+          "publisher": "衛生福利部食品藥物管理署",
+          "title": "紅麴健康食品規格標準",
+          "url": "https://www.fda.gov.tw/TC/siteListContent.aspx?id=42060",
+          "whatItContributes": "健康食品每日 monacolin K 4.8–15 mg，citrinin 低於 2 ppm。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-30 以紅麴、紅曲、red yeast rice、Monascus、Anka、Monacolin K、漢馨、金穎、長利，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開漢馨產品頁、漢馨 2024 聲明、漢馨 2026 食品展頁、金穎產品頁、長利產品頁、生資產品頁。漢馨聲明寫「本公司所代理的紅麴原料」，這是該公司自述，沒有打開中國原廠點名漢馨的頁，不升格成原廠證實或獨家。產品頁同時寫原廠 Hansient，兩處都留下。金穎與長利是同化合物的台灣製造商，不是漢馨這條貨的代理。生資是另一家列出紅麴粉的台灣供應頁。發布前又以「紅麴 台灣代理」「red yeast rice Taiwan distributor」複查，仍是上述頁。查核日 2026-12-30。",
+        "supplierCountry": "台灣／中國（頁面用詞不一致，都留下）",
+        "supplierName": "無單一原廠。漢馨產品頁寫原廠 Hansient、產地中國。金穎與長利是台灣自產。生資頁寫產地中國、Monacolin K 至少 2.5%",
+        "taiwanPartyName": "漢馨科技有限公司（2024-03-25 聲明自述代理紅麴原料，產品頁寫產地中國）。金穎生物科技（產品頁列出紅麴發酵粉末，自產）。長利奈米生物科技（產品頁列出紅麴 Anka，產地台灣，自產）。生資 Nutrisense（產品頁列出紅麴粉，產地中國，沒有寫漢馨）"
+      },
+      "tfda": {
+        "evidenceNotes": "紅麴（id 17522）有列，外文名 Anka，學名含 Monascus pilosus 與 Monascus purpureus，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。健康食品規格標準另訂 monacolin K 與橘黴素，那不是這筆原料列名本身的每日上限。查詢日 2026-12-30。",
+        "lookupDate": "2026-12-30",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。紅麴依查詢助手 details id 17522，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。另打開食藥署紅麴健康食品規格標準頁。資料時間 2026-12-30 06:19。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "紅麴",
+            "matchedName": "紅麴",
+            "note": "Monascus 命中同一筆。",
+            "restrictionNote": "id 17522。外文名 Anka。學名 Monascus anka, Monascus barkeri, Monascus pilosus, Monascus purpureus, Monascus ruber。部位菌體。備註：可供為食品原料或食品加工使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Anka",
+            "matchedName": "紅麴",
+            "note": "Anka 字串 2 筆，只有紅麴是這張卡。",
+            "restrictionNote": "紅麴這一筆外文名是 Anka。另一筆是羅漢果，外文名含 Rakanka，不是紅麴。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "紅麴",
+            "matchedName": "",
+            "note": "添加物 0 筆。紅麴色素若另案管理，這次沒有在添加物分頁看到紅麴品名。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "紅麴",
+            "matchedName": "",
+            "note": "更新歷程沒有紅麴。資料時間戳 2026-12-30 06:19。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "news",
         "notes": "從 NutraIngredients 2026-11-10 的 RedLeaf 市場報導進入公司產品頁、2025-09-22 的試驗報導與 US20250064094A1。甜高粱糖漿沒有拿來當成這支萃取的列名。",
         "scoutDate": "2026-11-21"
@@ -84887,6 +86342,205 @@
             "keyword": "櫟",
             "matchedName": "",
             "note": "助手更新歷程（2026-11-01 至 2026-11-21）沒有這筆異動。資料時間戳 2026-11-21 06:17。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 的 Rooibos 展商分類看到 Nexus Wise 攤位 5186，再對 RoiBoost 產品頁、台灣一般博士茶供應頁與 GLARE 試驗。官方展商產品清單這次沒有印 RoiBoost 商品名，所以不把展品清單寫成已點名這支。南非醉茄是另一個原料。",
+        "scoutDate": "2026-12-30"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Nexus Wise 產品頁：寫 RoiBoost 含 aspalathin 與 nothofagin，並寫支持葡萄糖代謝。這是供應商頁的句子。",
+          "GLARE 研究 2021：19 名前期糖尿病成人，急性交叉給予博士茶萃取。主要終點整體沒有顯著差異。次分析寫較不健康亞組的口服處置指數上升。試驗品沒有寫 RoiBoost。",
+          "Phytomedicine 2012，PMID 23083813：aspalathin 濃縮綠博士茶萃取的急性研究，人體以外還有細胞與大鼠資料。這不是 RoiBoost 批號。"
+        ],
+        "dosageNote": "這張卡沒有讀到 RoiBoost 的供應商每日劑量。GLARE 是另一支博士茶萃取的急性試驗。平台葉、莖列名沒有每日毫克限制。",
+        "suggestedDosage": "Nexus Wise 這次打開的產品頁沒有寫每日毫克。GLARE 研究這次讀到的摘要沒有寫萃取物克數。仁友頁寫 Green Rooibos Extract，沒有寫 RoiBoost 劑量。"
+      },
+      "evidenceLevels": [
+        "in_vitro",
+        "animal",
+        "clinical"
+      ],
+      "example": false,
+      "id": "roiboost",
+      "images": [
+        {
+          "caption": "Nexus Wise RoiBoost 產品頁標誌圖，寫 Rooibos Tea Extract。讀取日 2026-12-30 可下載，本地轉成 JPEG。",
+          "localPath": "assets/roiboost-nexuswise.jpg",
+          "source": "official_site",
+          "url": "https://nexuswise.com/wp-content/uploads/2022/02/Roiboost.png"
+        },
+        {
+          "caption": "S.F.S. 博士茶產品頁茶葉圖。讀取日 2026-12-30 可下載，為 JPEG。這是台灣供應頁的圖，沒有寫 RoiBoost。",
+          "localPath": "assets/rooibos-sfs.jpg",
+          "source": "other",
+          "url": "https://static.iyp.tw/40101/products/photooriginal-1846972-bccmc.jpg"
+        }
+      ],
+      "literature": {
+        "note": "人體資料是一般博士茶萃取，不是 RoiBoost 專屬試驗。供應商頁的血糖句子不升成已證實療效。",
+        "refs": [
+          {
+            "note": "Functional Foods in Health and Disease 2021。讀取日 2026-12-30。試驗品不是 RoiBoost。",
+            "title": "Hypoglycemic effects of antioxidant-rich plant extracts on postprandial glycemic responses in participants with prediabetes (GLARE study)",
+            "url": "https://doi.org/10.31989/ffhd.v11i11.829"
+          },
+          {
+            "note": "Phytomedicine 2012。PMID 23083813。讀取日 2026-12-30。",
+            "title": "Acute assessment of an aspalathin-enriched green rooibos (Aspalathus linearis) extract with hypoglycemic potential",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23083813/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "fermented rooibos extract",
+        "commonZh": "南非國寶茶發酵萃取物",
+        "scientific": "Aspalathus linearis。Nexus Wise 頁寫 South African rooibos，亦稱 red bush。平台南非歪豆茶、博士茶這一筆的部位是葉、莖。",
+        "trade": "RoiBoost（Nexus Wise 的商品名。頁上寫 RoiBoost®。不是已收錄的南非醉茄 KSM-66）"
+      },
+      "patent": {
+        "note": "2026-12-30 沒有對到 RoiBoost 名下、且這次打開核過的發明專利號。所以不寫成無專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-30",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global",
+          "title": "SupplySide Global 2026 Exhibitors, Rooibos",
+          "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/Exhibitors.aspx?SubCatID=1907",
+          "whatItContributes": "Rooibos 分類列出 Nexus Wise SDN BHD，攤位 5186。這頁沒有印 RoiBoost 商品名。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "supplier_site",
+          "publisher": "Nexus Wise International",
+          "title": "Roiboost",
+          "url": "https://nexuswise.com/ingredients/roiboost/",
+          "whatItContributes": "學名 Aspalathus linearis。寫發酵、aspalathin、nothofagin 與葡萄糖代謝。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "exhibition",
+          "publisher": "Nexus Wise International",
+          "title": "Meet Nexus Wise at Global Trade Shows 2026",
+          "url": "https://nexuswise.com/global-trade-shows-2026/",
+          "whatItContributes": "寫 SupplySide Global 2026 攤位 5186。這頁的產品亮點沒有點名 RoiBoost。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "paper",
+          "publisher": "Functional Foods in Health and Disease",
+          "title": "GLARE study",
+          "url": "https://doi.org/10.31989/ffhd.v11i11.829",
+          "whatItContributes": "前期糖尿病成人急性試驗。主要終點整體未達顯著。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "paper",
+          "publisher": "Phytomedicine",
+          "title": "Aspalathin-enriched green rooibos extract",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23083813/",
+          "whatItContributes": "綠博士茶萃取與 aspalathin 的急性資料。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "other",
+          "publisher": "崴達國際",
+          "title": "Restake 降噪五菇萃取物",
+          "url": "https://www.wedar.com/product/restake",
+          "whatItContributes": "製造廠商寫 Nexus Wise。沒有寫 RoiBoost。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "other",
+          "publisher": "宸品",
+          "title": "路易波斯茶 (南非國寶茶)",
+          "url": "https://www.champion-bio.com/tw/product-detail/rooibos_tea/",
+          "whatItContributes": "列出 Rooibos Limited 博士茶。沒有寫 RoiBoost。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "other",
+          "publisher": "仁友興業",
+          "title": "保健食品原料",
+          "url": "https://www.jimroyal-trade.com/product/nutritional-ingredients/",
+          "whatItContributes": "列出 Green Rooibos Extract。沒有寫 RoiBoost。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "other",
+          "publisher": "S.F.S. Company Limited",
+          "title": "Rooibos Tea",
+          "url": "https://en.sfstaiwan.com/product-detail-2484069.html",
+          "whatItContributes": "列出 Naturex 博士茶萃取，多酚 15%。沒有寫 RoiBoost。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-30 以 RoiBoost、RoiBoost®、Roiboost、博士茶、南非國寶茶、rooibos、Aspalathus linearis、Nexus Wise，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Nexus Wise 產品頁、SupplySide Global 2026 展商頁、崴達 Restake 頁、宸品博士茶頁、仁友原料表、S.F.S. 產品頁、樂酷產品頁。崴達頁寫 Restake 製造廠商是 Nexus Wise，沒有列 RoiBoost。其餘台灣頁是一般博士茶或萃取，沒有寫 RoiBoost。同化合物不等於這個品牌的代理。發布前又以「RoiBoost 台灣代理」「博士茶萃取 台灣 經銷」「rooibos Taiwan distributor」複查，仍沒有 RoiBoost 台灣代理頁。查核日 2026-12-30。",
+        "supplierCountry": "馬來西亞（原料植物來源寫南非）",
+        "supplierName": "Nexus Wise International（產品頁寫 Petaling Jaya, Selangor, Malaysia）",
+        "taiwanPartyName": "崴達國際（產品頁列出 Nexus Wise 的 Restake，沒有寫 RoiBoost）。宸品（產品頁列出 Rooibos Limited 博士茶，沒有寫 RoiBoost）。仁友興業（原料表列出 Green Rooibos Extract，沒有寫 RoiBoost）。S.F.S.（產品頁列出 Naturex 博士茶萃取，沒有寫 RoiBoost）。樂酷（產品頁列出 MASTER TEA 南非國寶茶，沒有寫 RoiBoost）。本次查無 RoiBoost 台灣代理"
+      },
+      "tfda": {
+        "evidenceNotes": "南非歪豆茶、博士茶（id 16669）有列，學名 Aspalathus linearis (Burm. f.) R. Dahlgr.，部位葉、莖，分類是供茶包、膳食調理包或萃取後作為原料，備註空白，沒有未確認標記。RoiBoost 商品名是 0 筆。查詢日 2026-12-30。",
+        "lookupDate": "2026-12-30",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。博士茶依查詢助手 details id 16669，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。RoiBoost 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "博士茶",
+            "matchedName": "南非歪豆茶；博士茶",
+            "note": "Rooibos、Aspalathus linearis 命中同一筆。",
+            "restrictionNote": "id 16669。外文名 Rooibos tea。學名 Aspalathus linearis (Burm. f.) R. Dahlgr.。部位葉、莖。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "RoiBoost",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "博士茶",
+            "matchedName": "",
+            "note": "添加物 0 筆。RoiBoost 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "博士茶",
+            "matchedName": "",
+            "note": "更新歷程沒有博士茶。資料時間戳 2026-12-30 06:19。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -90698,6 +92352,202 @@
             "keyword": "薑黃",
             "matchedName": "",
             "note": "助手更新歷程（2026-11-01 至 2026-11-15）沒有這筆異動。資料時間戳 2026-11-15 06:21。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2026-05-07 歐洲獎項稿看到 TWK10，再對生合官網、菌株專頁、2019 與 2021 年人體試驗及兩件美國專利。LP299V 與 LP815 是另外的植物乳桿菌株，沒有併進這張卡。",
+        "scoutDate": "2026-12-30"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "NutraIngredients 2026-05-07：TWK10 獲 Europe Awards 運動營養原料獎。評審寫人體資料支持耐力、恢復與蛋白質吸收。這是獎項稿的句子，不是這次重做的試驗。",
+          "Nutrients 2019，PMC6893516：54 名健康成人、每日 3×10^10 或 9×10^10 CFU、六週。摘要寫力竭時間增加，高劑量組體脂肪下降、肌肉量上升。",
+          "Nutrients 2021，PMC8305125：衰弱長者、每日 2×10^10 或 6×10^10 CFU、十八週。摘要寫高劑量組握力與肌肉量有改善。"
+        ],
+        "dosageNote": "10^10 級是文獻劑量。成品頁的 1×10^9 是該成品標示，不是平台上限。乳酸菌列名沒有每日 CFU 限制。",
+        "suggestedDosage": "2019 年試驗用每日 3×10^10 或 9×10^10 CFU。2021 年試驗用每日 2×10^10 或 6×10^10 CFU。VITABOX 成品頁寫每粒總菌數至少 1×10^9，早晚各 1 粒。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "twk10",
+      "images": [
+        {
+          "caption": "twk10.com 首頁主視覺，寫 TWK10 與 Lactiplantibacillus plantarum。讀取日 2026-12-30 可下載，本地轉成 JPEG。",
+          "localPath": "assets/twk10-hero.jpg",
+          "source": "official_site",
+          "url": "https://twk10.com/wp-content/themes/twk10-com/common/img/top/hero/hero_01.webp"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這兩篇已讀全文或摘要、且寫明 TWK10 的人體試驗。",
+        "refs": [
+          {
+            "note": "Nutrients 2019。PMC6893516。讀取日 2026-12-30。",
+            "title": "Effect of Lactobacillus plantarum TWK10 on Exercise Physiological Adaptation, Performance, and Body Composition in Healthy Humans",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6893516/"
+          },
+          {
+            "note": "Nutrients 2021。PMC8305125。NCT04893746。讀取日 2026-12-30。",
+            "title": "Lactobacillus plantarum TWK10 Improves Muscle Mass and Functional Performance in Frail Older Adults: A Randomized, Double-Blind Clinical Trial",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8305125/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Lactiplantibacillus plantarum TWK10",
+        "commonZh": "植物乳植桿菌 TWK10",
+        "scientific": "Lactiplantibacillus plantarum TWK10。舊名 Lactobacillus plantarum TWK10。平台乳酸菌這一筆的學名含 Lactobacillus plantarum 與 Lactiplantibacillus plantarum，部位菌體。",
+        "trade": "TWK10（生合生物科技的菌株商品名。頁上寫 TWK10®。專利寫 Lactobacillus plantarum LP10，寄存編號 CGMCC 13008。不是已收錄的 LP299V 或 LP815）"
+      },
+      "patent": {
+        "note": "這次打開這兩件美國專利。舊產品列表另寫 I 583388 等號碼，這次沒有逐一打開台灣專利全文，不把未打開的號碼寫進 refs。",
+        "refs": [
+          {
+            "note": "2019-01-29 核准。受讓人寫 National Taiwan Sport University 與 Synbio Tech Inc.。請求項寫 Lactobacillus plantarum LP10，寄存編號 CGMCC 13008，每日至少 10^10 CFU。",
+            "title": "US10188685B2 Use of Lactobacillus plantarum composition for manufacturing anti-fatigue probiotic composition to improve exercise performance",
+            "url": "https://patents.google.com/patent/US10188685B2/en"
+          },
+          {
+            "note": "2020-10-06 核准。同一寄存編號。請求項寫每日至少 3×10^10 CFU，並寫活菌與死菌。",
+            "title": "US10792317B2 Method for reducing body fat by administering Lactobacillus plantarum",
+            "url": "https://patents.google.com/patent/US10792317B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-30",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "NutraIngredients Europe Awards 2026 winners announced!",
+          "url": "https://www.nutraingredients.com/Article/2026/05/07/nutraingredients-awards-2026-winners-announced/",
+          "whatItContributes": "2026-05-07。Sports Nutrition 原料獎寫 L. plantarum TWK10 by Synbio Tech。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "supplier_site",
+          "publisher": "生合生物科技",
+          "title": "TWK10 臨床實證益生菌原料",
+          "url": "https://twk10.com/",
+          "whatItContributes": "菌株專頁。寫人體臨床、專利與應用劑型。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "supplier_site",
+          "publisher": "生合生物科技",
+          "title": "生合生物科技",
+          "url": "https://www.synbiotech.com/",
+          "whatItContributes": "2026-05-29 新聞標題寫 TWK10 獲 2026 運動營養第一名。地址在高雄路竹。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "paper",
+          "publisher": "Nutrients",
+          "title": "TWK10 exercise trial 2019",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6893516/",
+          "whatItContributes": "健康成人六週試驗。劑量與力竭時間。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "paper",
+          "publisher": "Nutrients",
+          "title": "TWK10 frail older adults trial 2021",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8305125/",
+          "whatItContributes": "衰弱長者十八週試驗。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US10188685B2",
+          "url": "https://patents.google.com/patent/US10188685B2/en",
+          "whatItContributes": "LP10／CGMCC 13008 與運動表現請求項。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "other",
+          "publisher": "VITABOX",
+          "title": "【抗疲勞專科】TWK10 乳酸菌膠囊",
+          "url": "https://shop.vitabox.com.tw/products/twk10-probiotic",
+          "whatItContributes": "台灣成品頁。原料產地寫台灣。成品採用不是原料代理契約。"
+        }
+      ],
+      "supply": {
+        "relationship": "supplier_is_taiwan",
+        "relationshipNote": "2026-12-30 以 TWK10、TWK10®、植物乳桿菌、Lactiplantibacillus plantarum、Lactobacillus plantarum、生合，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開生合官網、twk10.com、twk10.com 英文聯絡頁、VITABOX 成品頁、NutraIngredients 2026-05-07 得獎稿。生合是台灣原廠，不是海外品牌的台灣代理。VITABOX 是成品通路。2020 年稿寫 Lonza 在美加、歐洲與巴西獨家銷售，那不是台灣代理。發布前又以「TWK10 台灣代理」「TWK10 Taiwan distributor」複查，仍是生合與成品頁。查核日 2026-12-30。",
+        "supplierCountry": "台灣",
+        "supplierName": "生合生物科技股份有限公司（Synbio Tech Inc.。官網寫高雄市路竹區北嶺六路82號）",
+        "taiwanPartyName": "生合生物科技股份有限公司（原廠即台灣供應商）。VITABOX 成品頁販售 TWK10 乳酸菌膠囊，原料產地寫台灣，成品採用不等於原料代理"
+      },
+      "tfda": {
+        "evidenceNotes": "乳酸菌（id 17518）有列，學名含 Lactobacillus plantarum 與 Lactiplantibacillus plantarum，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。TWK10 商品名是 0 筆。查詢日 2026-12-30。",
+        "lookupDate": "2026-12-30",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。植物乳桿菌依查詢助手 details id 17518，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。TWK10 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "TWK10",
+            "matchedName": "",
+            "note": "菌株商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Lactiplantibacillus plantarum",
+            "matchedName": "乳酸菌",
+            "note": "現用學名命中同一筆。",
+            "restrictionNote": "id 17518。學名 Lactobacillus plantarum, Lactiplantibacillus plantarum。部位菌體。備註：可供為食品原料或食品加工使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Lactobacillus plantarum",
+            "matchedName": "乳酸菌",
+            "note": "舊學名 3 筆，都沒有未確認標記。",
+            "restrictionNote": "id 17518 含 Lactobacillus plantarum 與 Lactiplantibacillus plantarum。另有 Lactobacillus plantarum subsp. Plantarum，以及字串含 plantarum 的 Lactobacillus paraplantarum。",
+            "resultCount": 3,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "TWK10",
+            "matchedName": "",
+            "note": "添加物 0 筆。乳酸菌同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "TWK10",
+            "matchedName": "",
+            "note": "更新歷程沒有 TWK10。資料時間戳 2026-12-30 06:19。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",

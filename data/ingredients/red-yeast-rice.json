@@ -1,0 +1,178 @@
+{
+  "id": "red-yeast-rice",
+  "example": false,
+  "names": {
+    "commonZh": "紅麴粉末",
+    "commonEn": "red yeast rice powder",
+    "trade": "無獨立商品名。漢馨產品頁的品名是紅麴。金穎頁寫紅麴發酵粉末，規格 MK15、MK20。長利頁寫紅麴 Anka。生資頁寫紅麴粉。",
+    "scientific": "平台紅麴這一筆的學名含 Monascus anka、Monascus barkeri、Monascus pilosus、Monascus purpureus、Monascus ruber，部位菌體。金穎與長利頁寫 Monascus pilosus。"
+  },
+  "supply": {
+    "supplierName": "無單一原廠。漢馨產品頁寫原廠 Hansient、產地中國。金穎與長利是台灣自產。生資頁寫產地中國、Monacolin K 至少 2.5%",
+    "supplierCountry": "台灣／中國（頁面用詞不一致，都留下）",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "漢馨科技有限公司（2024-03-25 聲明自述代理紅麴原料，產品頁寫產地中國）。金穎生物科技（產品頁列出紅麴發酵粉末，自產）。長利奈米生物科技（產品頁列出紅麴 Anka，產地台灣，自產）。生資 Nutrisense（產品頁列出紅麴粉，產地中國，沒有寫漢馨）",
+    "relationshipNote": "2026-12-30 以紅麴、紅曲、red yeast rice、Monascus、Anka、Monacolin K、漢馨、金穎、長利，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開漢馨產品頁、漢馨 2024 聲明、漢馨 2026 食品展頁、金穎產品頁、長利產品頁、生資產品頁。漢馨聲明寫「本公司所代理的紅麴原料」，這是該公司自述，沒有打開中國原廠點名漢馨的頁，不升格成原廠證實或獨家。產品頁同時寫原廠 Hansient，兩處都留下。金穎與長利是同化合物的台灣製造商，不是漢馨這條貨的代理。生資是另一家列出紅麴粉的台灣供應頁。發布前又以「紅麴 台灣代理」「red yeast rice Taiwan distributor」複查，仍是上述頁。查核日 2026-12-30。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "紅麴（id 17522）有列，外文名 Anka，學名含 Monascus pilosus 與 Monascus purpureus，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。健康食品規格標準另訂 monacolin K 與橘黴素，那不是這筆原料列名本身的每日上限。查詢日 2026-12-30。",
+    "lookupDate": "2026-12-30",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "紅麴",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "紅麴",
+        "restrictionNote": "id 17522。外文名 Anka。學名 Monascus anka, Monascus barkeri, Monascus pilosus, Monascus purpureus, Monascus ruber。部位菌體。備註：可供為食品原料或食品加工使用。",
+        "unconfirmedSafety": false,
+        "note": "Monascus 命中同一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Anka",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "紅麴",
+        "restrictionNote": "紅麴這一筆外文名是 Anka。另一筆是羅漢果，外文名含 Rakanka，不是紅麴。",
+        "unconfirmedSafety": false,
+        "note": "Anka 字串 2 筆，只有紅麴是這張卡。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "紅麴",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。紅麴色素若另案管理，這次沒有在添加物分頁看到紅麴品名。"
+      },
+      {
+        "tab": "history",
+        "keyword": "紅麴",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有紅麴。資料時間戳 2026-12-30 06:19。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。紅麴依查詢助手 details id 17522，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。另打開食藥署紅麴健康食品規格標準頁。資料時間 2026-12-30 06:19。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "漢馨產品頁：寫 Monacolin-K 與膽固醇控制有關。這是供應商頁的句子。",
+      "Nutrition Research 2016，PMID 27865358：142 名未用他汀、LDL-C 偏高成人，每日 3 mg monacolin K 加 200 μg 葉酸，十二週。摘要寫 LDL-C 下降 14.8%。",
+      "食藥署紅麴健康食品規格標準：健康食品每日 monacolin K 至少 4.8 mg、不得超過 15 mg，citrinin 低於 2 ppm。這是健康食品規格，不是一般原料列名的食用上限。"
+    ],
+    "suggestedDosage": "2016 年試驗用每日 3 mg monacolin K。健康食品規格寫每日 4.8–15 mg monacolin K。金穎頁寫 1.5% 與 2% Monacolin K。長利頁寫 1.5% 與 2.0%。生資頁寫至少 2.5%。漢馨這次打開的產品頁沒有寫百分比或每日克數。",
+    "dosageNote": "3 mg 是文獻劑量。4.8–15 mg 是健康食品規格。百分比是各供應頁規格。都不是平台原料列名的每日毫克限制。生資頁另寫紅麴保健食品不可與斯達丁類藥物同時使用，這是該公司警語。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "漢馨產品頁寫專利有，但沒有印專利號。2026-12-30 沒有打開這次選定貨源名下、且核過號碼的紅麴發明專利。所以不寫成有專利，也不寫成無。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Low daily dose of 3 mg monacolin K from RYR reduces the concentration of LDL-C in a randomized, placebo-controlled intervention",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27865358/",
+        "note": "Nutrition Research 2016。PMID 27865358。讀取日 2026-12-30。"
+      }
+    ],
+    "note": "這張卡標這篇已讀摘要的人體試驗。試驗品不是漢馨、金穎或長利的特定批號。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.geneferm.com/images/service/ingredients/ferm03-1.jpg",
+      "localPath": "assets/redyeast-geneferm.jpg",
+      "caption": "金穎紅麴發酵粉末產品頁粉末圖。讀取日 2026-12-30 可下載，為 JPEG。這是台灣自產頁的圖，不是漢馨產品照。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "想了解高品質食品用料，歡迎親身蒞臨漢馨科技A0622攤位@2026台北國際食品展",
+      "url": "https://www.hansient.com.tw/food-taipei-2026/",
+      "publisher": "漢馨科技",
+      "channel": "exhibition",
+      "accessed": "2026-12-30",
+      "whatItContributes": "2026-06-10。攤位 A0622，展示項目寫血脂管理新應用｜紅麴。"
+    },
+    {
+      "title": "紅麴",
+      "url": "https://www.hansient.com.tw/product/red-yeast-rice-%e7%b4%85%e9%ba%b4/",
+      "publisher": "漢馨科技",
+      "channel": "supplier_site",
+      "accessed": "2026-12-30",
+      "whatItContributes": "產品頁寫產地中國、橘黴素未檢出、專利有但沒有號碼。"
+    },
+    {
+      "title": "漢馨科技 – 針對紅麴原料之說明",
+      "url": "https://www.hansient.com.tw/20240325-2/",
+      "publisher": "漢馨科技",
+      "channel": "other",
+      "accessed": "2026-12-30",
+      "whatItContributes": "2024-03-25。自述代理紅麴原料，來源非小林製藥，並寫橘黴素檢驗。"
+    },
+    {
+      "title": "紅麴粉末(含Monakolin K)",
+      "url": "https://www.geneferm.com/zh-tw/service_ferm03.html",
+      "publisher": "金穎生物科技",
+      "channel": "other",
+      "accessed": "2026-12-30",
+      "whatItContributes": "學名 Monascus pilosus。MK15、MK20。沒有寫漢馨。"
+    },
+    {
+      "title": "保健機能原料│紅麴Anka",
+      "url": "https://www.everserve.com.tw/article_d.php?id=749&lang=tw&tb=4",
+      "publisher": "長利奈米",
+      "channel": "other",
+      "accessed": "2026-12-30",
+      "whatItContributes": "產地台灣。1.5% 與 2.0% Monacolin K。"
+    },
+    {
+      "title": "紅麴粉",
+      "url": "https://www.nutrisense.com.tw/ingredients/red-yeast-rice-powder/",
+      "publisher": "生資 Nutrisense",
+      "channel": "other",
+      "accessed": "2026-12-30",
+      "whatItContributes": "產地中國，Monacolin K 至少 2.5%。沒有寫漢馨。"
+    },
+    {
+      "title": "Low daily dose of 3 mg monacolin K from RYR",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27865358/",
+      "publisher": "Nutrition Research",
+      "channel": "paper",
+      "accessed": "2026-12-30",
+      "whatItContributes": "每日 3 mg monacolin K、十二週。LDL-C。"
+    },
+    {
+      "title": "紅麴健康食品規格標準",
+      "url": "https://www.fda.gov.tw/TC/siteListContent.aspx?id=42060",
+      "publisher": "衛生福利部食品藥物管理署",
+      "channel": "other",
+      "accessed": "2026-12-30",
+      "whatItContributes": "健康食品每日 monacolin K 4.8–15 mg，citrinin 低於 2 ppm。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-30",
+    "notes": "從漢馨 2026 台北國際食品展 A0622 頁看到紅麴，再對產品頁、2024 年代理聲明、金穎、長利、生資頁，以及 2016 年人體試驗與健康食品規格標準。納豆激酶是另一筆，沒有併進這張卡。"
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "id": "roiboost",
+  "example": false,
+  "names": {
+    "commonZh": "南非國寶茶發酵萃取物",
+    "commonEn": "fermented rooibos extract",
+    "trade": "RoiBoost（Nexus Wise 的商品名。頁上寫 RoiBoost®。不是已收錄的南非醉茄 KSM-66）",
+    "scientific": "Aspalathus linearis。Nexus Wise 頁寫 South African rooibos，亦稱 red bush。平台南非歪豆茶、博士茶這一筆的部位是葉、莖。"
+  },
+  "supply": {
+    "supplierName": "Nexus Wise International（產品頁寫 Petaling Jaya, Selangor, Malaysia）",
+    "supplierCountry": "馬來西亞（原料植物來源寫南非）",
+    "relationship": "unknown",
+    "taiwanPartyName": "崴達國際（產品頁列出 Nexus Wise 的 Restake，沒有寫 RoiBoost）。宸品（產品頁列出 Rooibos Limited 博士茶，沒有寫 RoiBoost）。仁友興業（原料表列出 Green Rooibos Extract，沒有寫 RoiBoost）。S.F.S.（產品頁列出 Naturex 博士茶萃取，沒有寫 RoiBoost）。樂酷（產品頁列出 MASTER TEA 南非國寶茶，沒有寫 RoiBoost）。本次查無 RoiBoost 台灣代理",
+    "relationshipNote": "2026-12-30 以 RoiBoost、RoiBoost®、Roiboost、博士茶、南非國寶茶、rooibos、Aspalathus linearis、Nexus Wise，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Nexus Wise 產品頁、SupplySide Global 2026 展商頁、崴達 Restake 頁、宸品博士茶頁、仁友原料表、S.F.S. 產品頁、樂酷產品頁。崴達頁寫 Restake 製造廠商是 Nexus Wise，沒有列 RoiBoost。其餘台灣頁是一般博士茶或萃取，沒有寫 RoiBoost。同化合物不等於這個品牌的代理。發布前又以「RoiBoost 台灣代理」「博士茶萃取 台灣 經銷」「rooibos Taiwan distributor」複查，仍沒有 RoiBoost 台灣代理頁。查核日 2026-12-30。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "南非歪豆茶、博士茶（id 16669）有列，學名 Aspalathus linearis (Burm. f.) R. Dahlgr.，部位葉、莖，分類是供茶包、膳食調理包或萃取後作為原料，備註空白，沒有未確認標記。RoiBoost 商品名是 0 筆。查詢日 2026-12-30。",
+    "lookupDate": "2026-12-30",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "博士茶",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "南非歪豆茶；博士茶",
+        "restrictionNote": "id 16669。外文名 Rooibos tea。學名 Aspalathus linearis (Burm. f.) R. Dahlgr.。部位葉、莖。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "Rooibos、Aspalathus linearis 命中同一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "RoiBoost",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "博士茶",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。RoiBoost 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "博士茶",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有博士茶。資料時間戳 2026-12-30 06:19。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-30 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。博士茶依查詢助手 details id 16669，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。RoiBoost 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Nexus Wise 產品頁：寫 RoiBoost 含 aspalathin 與 nothofagin，並寫支持葡萄糖代謝。這是供應商頁的句子。",
+      "GLARE 研究 2021：19 名前期糖尿病成人，急性交叉給予博士茶萃取。主要終點整體沒有顯著差異。次分析寫較不健康亞組的口服處置指數上升。試驗品沒有寫 RoiBoost。",
+      "Phytomedicine 2012，PMID 23083813：aspalathin 濃縮綠博士茶萃取的急性研究，人體以外還有細胞與大鼠資料。這不是 RoiBoost 批號。"
+    ],
+    "suggestedDosage": "Nexus Wise 這次打開的產品頁沒有寫每日毫克。GLARE 研究這次讀到的摘要沒有寫萃取物克數。仁友頁寫 Green Rooibos Extract，沒有寫 RoiBoost 劑量。",
+    "dosageNote": "這張卡沒有讀到 RoiBoost 的供應商每日劑量。GLARE 是另一支博士茶萃取的急性試驗。平台葉、莖列名沒有每日毫克限制。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-30 沒有對到 RoiBoost 名下、且這次打開核過的發明專利號。所以不寫成無專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Hypoglycemic effects of antioxidant-rich plant extracts on postprandial glycemic responses in participants with prediabetes (GLARE study)",
+        "url": "https://doi.org/10.31989/ffhd.v11i11.829",
+        "note": "Functional Foods in Health and Disease 2021。讀取日 2026-12-30。試驗品不是 RoiBoost。"
+      },
+      {
+        "title": "Acute assessment of an aspalathin-enriched green rooibos (Aspalathus linearis) extract with hypoglycemic potential",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23083813/",
+        "note": "Phytomedicine 2012。PMID 23083813。讀取日 2026-12-30。"
+      }
+    ],
+    "note": "人體資料是一般博士茶萃取，不是 RoiBoost 專屬試驗。供應商頁的血糖句子不升成已證實療效。"
+  },
+  "evidenceLevels": [
+    "in_vitro",
+    "animal",
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://nexuswise.com/wp-content/uploads/2022/02/Roiboost.png",
+      "localPath": "assets/roiboost-nexuswise.jpg",
+      "caption": "Nexus Wise RoiBoost 產品頁標誌圖，寫 Rooibos Tea Extract。讀取日 2026-12-30 可下載，本地轉成 JPEG。",
+      "source": "official_site"
+    },
+    {
+      "url": "https://static.iyp.tw/40101/products/photooriginal-1846972-bccmc.jpg",
+      "localPath": "assets/rooibos-sfs.jpg",
+      "caption": "S.F.S. 博士茶產品頁茶葉圖。讀取日 2026-12-30 可下載，為 JPEG。這是台灣供應頁的圖，沒有寫 RoiBoost。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SupplySide Global 2026 Exhibitors, Rooibos",
+      "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/Exhibitors.aspx?SubCatID=1907",
+      "publisher": "SupplySide Global",
+      "channel": "exhibition",
+      "accessed": "2026-12-30",
+      "whatItContributes": "Rooibos 分類列出 Nexus Wise SDN BHD，攤位 5186。這頁沒有印 RoiBoost 商品名。"
+    },
+    {
+      "title": "Roiboost",
+      "url": "https://nexuswise.com/ingredients/roiboost/",
+      "publisher": "Nexus Wise International",
+      "channel": "supplier_site",
+      "accessed": "2026-12-30",
+      "whatItContributes": "學名 Aspalathus linearis。寫發酵、aspalathin、nothofagin 與葡萄糖代謝。"
+    },
+    {
+      "title": "Meet Nexus Wise at Global Trade Shows 2026",
+      "url": "https://nexuswise.com/global-trade-shows-2026/",
+      "publisher": "Nexus Wise International",
+      "channel": "exhibition",
+      "accessed": "2026-12-30",
+      "whatItContributes": "寫 SupplySide Global 2026 攤位 5186。這頁的產品亮點沒有點名 RoiBoost。"
+    },
+    {
+      "title": "GLARE study",
+      "url": "https://doi.org/10.31989/ffhd.v11i11.829",
+      "publisher": "Functional Foods in Health and Disease",
+      "channel": "paper",
+      "accessed": "2026-12-30",
+      "whatItContributes": "前期糖尿病成人急性試驗。主要終點整體未達顯著。"
+    },
+    {
+      "title": "Aspalathin-enriched green rooibos extract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23083813/",
+      "publisher": "Phytomedicine",
+      "channel": "paper",
+      "accessed": "2026-12-30",
+      "whatItContributes": "綠博士茶萃取與 aspalathin 的急性資料。"
+    },
+    {
+      "title": "Restake 降噪五菇萃取物",
+      "url": "https://www.wedar.com/product/restake",
+      "publisher": "崴達國際",
+      "channel": "other",
+      "accessed": "2026-12-30",
+      "whatItContributes": "製造廠商寫 Nexus Wise。沒有寫 RoiBoost。"
+    },
+    {
+      "title": "路易波斯茶 (南非國寶茶)",
+      "url": "https://www.champion-bio.com/tw/product-detail/rooibos_tea/",
+      "publisher": "宸品",
+      "channel": "other",
+      "accessed": "2026-12-30",
+      "whatItContributes": "列出 Rooibos Limited 博士茶。沒有寫 RoiBoost。"
+    },
+    {
+      "title": "保健食品原料",
+      "url": "https://www.jimroyal-trade.com/product/nutritional-ingredients/",
+      "publisher": "仁友興業",
+      "channel": "other",
+      "accessed": "2026-12-30",
+      "whatItContributes": "列出 Green Rooibos Extract。沒有寫 RoiBoost。"
+    },
+    {
+      "title": "Rooibos Tea",
+      "url": "https://en.sfstaiwan.com/product-detail-2484069.html",
+      "publisher": "S.F.S. Company Limited",
+      "channel": "other",
+      "accessed": "2026-12-30",
+      "whatItContributes": "列出 Naturex 博士茶萃取，多酚 15%。沒有寫 RoiBoost。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-30",
+    "notes": "從 SupplySide Global 2026 的 Rooibos 展商分類看到 Nexus Wise 攤位 5186，再對 RoiBoost 產品頁、台灣一般博士茶供應頁與 GLARE 試驗。官方展商產品清單這次沒有印 RoiBoost 商品名，所以不把展品清單寫成已點名這支。南非醉茄是另一個原料。"
+  }
+}

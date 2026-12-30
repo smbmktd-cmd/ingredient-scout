@@ -1,0 +1,205 @@
+{
+  "id": "howaru-hn019",
+  "example": false,
+  "names": {
+    "commonZh": "乳雙歧桿菌 HN019",
+    "commonEn": "Bifidobacterium lactis HN019",
+    "trade": "HOWARU HN019（IFF 的菌株商品名。頁上寫 HOWARU® HN019™ 與 Bifidobacterium lactis HN019™。專利寫 AGAL NM97/09513。不是已收錄的 BPL1，也不是 BB-12）",
+    "scientific": "Bifidobacterium animalis subsp. lactis HN019。IFF 與呈定頁寫 Bifidobacterium lactis HN019。平台乳酸菌這一筆的學名含 Bifidobacterium lactis 與 Bifidobacterium animalis subsp. lactis，部位菌體。"
+  },
+  "supply": {
+    "supplierName": "IFF Health Sciences（HOWARU 菌株。舊文獻亦見 Danisco、DuPont、Fonterra）",
+    "supplierCountry": "美國",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "呈定企業有限公司（關於頁自述代理 IFF；經銷品牌頁把美國 IFF 列在經銷品牌；HN019 專頁寫洽詢呈定。三福生技碧而優成品含 HN019，成品採用不等於原料代理）",
+    "relationshipNote": "2026-12-31 以 HN019、HOWARU HN019、HOWARU Transit、HOWARU Smile、Bifidobacterium lactis HN019、IFF、Danisco，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 IFF HN019 頁、呈定 HOWARU 目錄、呈定 HN019 專頁、呈定經銷品牌頁、關於呈定、碧而優成品頁。呈定關於頁寫代理 IFF，經銷品牌頁寫美國 IFF，兩處用詞不一致，都留下。這次打開的 IFF 頁沒有點名呈定，不升格成原廠證實或獨家。碧而優是成品頁。發布前又以「HN019 台灣代理」「HOWARU Taiwan distributor」複查，仍是呈定與成品頁。查核日 2026-12-31。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "乳酸菌（id 17499）有列，學名含 Bifidobacterium lactis 與 Bifidobacterium animalis subsp. lactis，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。HN019 商品名是 0 筆。查詢日 2026-12-31。",
+    "lookupDate": "2026-12-31",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "HN019",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "菌株商品名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Bifidobacterium lactis",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "id 17499。學名 Bifidobacterium lactis, Bifidobacterium animalis subsp. lactis。部位菌體。備註：可供為食品原料或食品加工使用。",
+        "unconfirmedSafety": false,
+        "note": "學名命中同一筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "HN019",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "HN019",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 HN019。資料時間戳 2026-12-30 06:19。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-31 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。乳雙歧桿菌依查詢助手 details id 17499，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。HN019 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "NutraIngredients 2026-05-07：HOWARU GI Complete 獲歐洲獎微生物相調節原料獎。配方寫五株，含 HN019。這是獎項稿的句子，試驗品不是 HN019 單株。",
+      "Scandinavian Journal of Gastroenterology 2011，PMC3171707：100 名功能性腸胃症狀成人、每日 1.8×10^9 或 17.2×10^9 CFU、十四日。摘要寫全腸道通過時間下降。",
+      "IFF 產品頁：消化健康支持劑量寫每日 20 億與 170 億 CFU HN019。這是供應商頁對 2011 年試驗的劑量寫法。"
+    ],
+    "suggestedDosage": "2011 年試驗用每日 1.8×10^9 或 17.2×10^9 CFU。IFF 頁寫每日 20 億與 170 億 CFU。呈定頁寫每日 18 億與 172 億。",
+    "dosageNote": "10^9 至 10^10 級是文獻與供應商頁劑量，不是平台上限。乳酸菌列名沒有每日 CFU 限制。2025 年法國功能性便秘試驗摘要寫 HN019 沒有優於安慰劑，這次只讀到 PubMed 摘要，不把 2011 年結果寫成所有便秘族群都有效。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US6379663B1 Immunity enhancing lactic acid bacteria",
+        "url": "https://patents.google.com/patent/US6379663B1/en",
+        "note": "2002-04-30 核准。受讓人寫 New Zealand Dairy Board。說明書寫 HN019 寄存編號 AGAL NM97/09513，1997-08-18。讀取日 2026-12-31。"
+      }
+    ],
+    "note": "這次打開這件美國專利。請求項同時列其他 HN 菌株，不把那些菌株併進這張卡。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Dose-response effect of Bifidobacterium lactis HN019 on whole gut transit time and functional gastrointestinal symptoms in adults",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3171707/",
+        "note": "Scandinavian Journal of Gastroenterology 2011。PMC3171707。讀取日 2026-12-31。"
+      },
+      {
+        "title": "Effect of an 8-Week Bifidobacterium lactis HN019 Supplementation on Functional Constipation",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40320938/",
+        "note": "PubMed 40320938。摘要寫 HN019 沒有優於安慰劑。讀取日 2026-12-31。"
+      }
+    ],
+    "note": "這張卡標這兩篇已讀摘要、且寫明 HN019 的人體試驗。結果方向不一致，都留下。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.iff.com/wp-content/uploads/2025/09/IFF_HS_Our-Products_HOWARU_Signature-Strains_Strains_HN019.jpg",
+      "localPath": "assets/hn019-iff.jpg",
+      "caption": "IFF HOWARU HN019 產品頁菌株影像。讀取日 2026-12-31 可下載，為 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NutraIngredients Europe Awards 2026 winners announced!",
+      "url": "https://www.nutraingredients.com/Article/2026/05/07/nutraingredients-awards-2026-winners-announced/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-31",
+      "whatItContributes": "2026-05-07。HOWARU GI Complete 配方點名 HN019。"
+    },
+    {
+      "title": "HOWARU HN019",
+      "url": "https://www.iff.com/health-sciences/our-products/howaru-hn019/",
+      "publisher": "IFF",
+      "channel": "supplier_site",
+      "accessed": "2026-12-31",
+      "whatItContributes": "菌株專頁。寫消化、免疫、口腔方向與支持劑量。"
+    },
+    {
+      "title": "HN019 transit trial 2011",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3171707/",
+      "publisher": "Scandinavian Journal of Gastroenterology",
+      "channel": "paper",
+      "accessed": "2026-12-31",
+      "whatItContributes": "100 人、十四日。通過時間。"
+    },
+    {
+      "title": "HN019 functional constipation trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40320938/",
+      "publisher": "PubMed",
+      "channel": "paper",
+      "accessed": "2026-12-31",
+      "whatItContributes": "八週試驗摘要。主要終點沒有優於安慰劑。"
+    },
+    {
+      "title": "US6379663B1",
+      "url": "https://patents.google.com/patent/US6379663B1/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-31",
+      "whatItContributes": "HN019／AGAL NM97/09513。"
+    },
+    {
+      "title": "順暢益生菌 HN019",
+      "url": "https://www.chending.com.tw/news-detail/HN019/",
+      "publisher": "呈定企業",
+      "channel": "other",
+      "accessed": "2026-12-31",
+      "whatItContributes": "台灣原料說明頁。寫洽詢呈定。"
+    },
+    {
+      "title": "關於呈定",
+      "url": "https://www.chending.com.tw/about/",
+      "publisher": "呈定企業",
+      "channel": "other",
+      "accessed": "2026-12-31",
+      "whatItContributes": "自述代理 IFF。"
+    },
+    {
+      "title": "經銷品牌",
+      "url": "https://www.chending.com.tw/brand/",
+      "publisher": "呈定企業",
+      "channel": "other",
+      "accessed": "2026-12-31",
+      "whatItContributes": "把美國 IFF 列在經銷品牌。"
+    },
+    {
+      "title": "益生菌 Howaru",
+      "url": "https://www.chending.com.tw/cn/catalog-detail/probiotics-Howaru/",
+      "publisher": "呈定企業",
+      "channel": "other",
+      "accessed": "2026-12-31",
+      "whatItContributes": "目錄列出 HOWARU Transit 與 HOWARU Smile。"
+    },
+    {
+      "title": "Balance 消化道機能益生菌240",
+      "url": "https://www.bio1.com.tw/products/howaru-balance-240-1",
+      "publisher": "三福生技／碧而優",
+      "channel": "other",
+      "accessed": "2026-12-31",
+      "whatItContributes": "成品頁。含 HN019 與 NCFM。成品採用不是原料代理。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-31",
+    "notes": "從 NutraIngredients 2026-05-07 歐洲獎項稿看到 HOWARU GI Complete 含 HN019，再對 IFF 菌株頁、2011 年人體試驗、US6379663B1 與呈定頁。BB-12 與 BPL1 是另外的乳雙歧桿菌株，沒有併進這張卡。"
+  }
+}

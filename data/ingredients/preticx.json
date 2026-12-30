@@ -1,0 +1,192 @@
+{
+  "id": "preticx",
+  "example": false,
+  "names": {
+    "commonZh": "木寡醣（玉米芯來源）",
+    "commonEn": "xylooligosaccharide (corn cob)",
+    "trade": "PreticX（AIDP 在北美使用的商品名。頁上寫 PreticX®。製造寫山東龍力。不是已收錄的菊糖、半乳寡糖或蔗果三糖）",
+    "scientific": "不適用單一植物學名。平台木寡醣這一筆學名欄空白。UCLA 2015 年論文寫原料由玉米芯製成，製造商寫 Shandong Longlive。"
+  },
+  "supply": {
+    "supplierName": "AIDP（北美經銷 PreticX）。製造寫山東龍力 Shandong Longlive Bio-Technology",
+    "supplierCountry": "美國（經銷）／中國（製造，論文與 TraceGains 寫法）",
+    "relationship": "unknown",
+    "taiwanPartyName": "新糖城科研企業股份有限公司（產品表列出木寡糖與木寡糖漿，沒有寫 PreticX）。鉑銥貿易（原料表列出木寡糖／XOS，沒有寫 PreticX）。美陸生技（販售 95% 木寡糖純粉，沒有寫 PreticX）。若亞方舟（販售中國產木寡糖原料，沒有寫 PreticX）。本次查無 PreticX 台灣代理",
+    "relationshipNote": "2026-12-31 以 PreticX、PreticX®、木寡糖、木寡醣、XOS、xylooligosaccharide、AIDP、Longlive、龍力，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 AIDP 原料頁、NXT 目錄頁、Future Market Insights 市場頁、新糖城產品表、鉑銥原料表、美陸生技產品頁、若亞方舟產品頁。上述台灣頁是一般木寡糖，沒有寫 PreticX。同化合物不等於這個品牌的代理。勤裕營養部目錄頁這次打開沒有木寡醣字樣，不列入。發布前又以「PreticX 台灣代理」「木寡糖 台灣 經銷」「XOS Taiwan distributor」複查，仍沒有把 PreticX 寫成台灣原料代理的頁。查核日 2026-12-31。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "木寡醣（id 17353）有列，外文名 Xylooligosaccharide，學名與部位空白，備註空白，沒有未確認標記。PreticX 商品名是 0 筆。查詢日 2026-12-31。",
+    "lookupDate": "2026-12-31",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "木寡醣",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "木寡醣",
+        "restrictionNote": "id 17353。外文名 Xylooligosaccharide。學名空白。部位空白。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "木寡糖、Xylooligosaccharide 對到同一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "PreticX",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "木寡醣",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。PreticX 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "木寡醣",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有木寡醣。資料時間戳 2026-12-30 06:19。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-31 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。木寡醣依查詢助手 details id 17353，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。PreticX 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "AIDP 原料頁：寫 PreticX 可增加腸道雙歧桿菌，並寫臨床劑量低。這是經銷頁的句子。",
+      "Frontiers in Physiology 2015，PMC4528259：健康與前期糖尿病成人、每日 2 g XOS（2.8 g 的 70% 規格）、八週。摘要寫菌相改變；前期糖尿病組口服葡萄糖耐受試驗兩小時胰島素只有下降趨勢。試驗品寫龍力製造，沒有寫 PreticX 商品名。",
+      "NXT 目錄頁：寫每日 1,000–3,000 mg。這是目錄頁的區間。"
+    ],
+    "suggestedDosage": "2015 年試驗用每日 2 g XOS。NXT 頁寫每日 1,000–3,000 mg。新糖城頁寫木寡糖每日容許量 10 g，那是該公司表上的數字，不是 PreticX 規格。",
+    "dosageNote": "2 g 是文獻劑量。1,000–3,000 mg 是目錄頁區間。平台木寡醣列名沒有每日毫克限制。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US10881675B2",
+        "url": "https://patents.google.com/patent/US10881675B2/en",
+        "note": "說明書寫 PreticX 是 AIDP 的木寡醣，70% 與 95% 規格。請求項是木寡醣與奇異果萃取的組合，不是 PreticX 本身的物質專利。讀取日 2026-12-31。"
+      }
+    ],
+    "note": "這次打開這件組合專利。沒有把未打開的龍力製程專利寫進 refs。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Xylooligosaccharide supplementation alters gut bacteria in both healthy and prediabetic adults: a pilot study",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4528259/",
+        "note": "Frontiers in Physiology 2015。PMC4528259。試驗品寫龍力 XOS，沒有寫 PreticX。讀取日 2026-12-31。"
+      }
+    ],
+    "note": "人體資料是龍力木寡醣，AIDP 頁把 UCLA 研究算在 PreticX 名下。這張卡把兩處寫法都留下，不把菌相結果升成已證實的血糖療效。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://nxtingredients.com/wp-content/uploads/2026/02/PRETICX-Thumbnail.jpg",
+      "localPath": "assets/preticx-nxt.jpg",
+      "caption": "NXT Ingredients 的 PreticX 目錄縮圖。讀取日 2026-12-31 可下載，為 JPEG。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Xylo-oligosaccharides (XOS) Market Size, Share, Trends 2036",
+      "url": "https://www.futuremarketinsights.com/reports/xylo-oligosaccharides-xos-market",
+      "publisher": "Future Market Insights",
+      "channel": "industry_report",
+      "accessed": "2026-12-31",
+      "whatItContributes": "2026-11-17 更新。寫 2026 年市場規模，並點名 Longlive 與 PreticX。"
+    },
+    {
+      "title": "Ingredients Page / Ingredients",
+      "url": "https://ingredients.aidp.com/",
+      "publisher": "AIDP",
+      "channel": "supplier_site",
+      "accessed": "2026-12-31",
+      "whatItContributes": "PreticX 商品名、臨床支持與 GRAS 句子。"
+    },
+    {
+      "title": "Preticx by AIDP",
+      "url": "https://nxtingredients.com/specialty-ingredient/preticx-by-aidp/",
+      "publisher": "NXT Ingredients",
+      "channel": "other",
+      "accessed": "2026-12-31",
+      "whatItContributes": "目錄寫每日 1,000–3,000 mg。"
+    },
+    {
+      "title": "XOS pilot study 2015",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4528259/",
+      "publisher": "Frontiers in Physiology",
+      "channel": "paper",
+      "accessed": "2026-12-31",
+      "whatItContributes": "每日 2 g、八週。菌相與代謝標記。"
+    },
+    {
+      "title": "US10881675B2",
+      "url": "https://patents.google.com/patent/US10881675B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-31",
+      "whatItContributes": "PreticX 規格與奇異果組合請求項。"
+    },
+    {
+      "title": "食品級糖類",
+      "url": "https://www.sweettown.tw/auto_page.aspx?id=qqtxjdfwrdrt3",
+      "publisher": "新糖城科研",
+      "channel": "other",
+      "accessed": "2026-12-31",
+      "whatItContributes": "列出木寡糖與木寡糖漿。沒有寫 PreticX。"
+    },
+    {
+      "title": "原料資訊",
+      "url": "https://www.platirid.com/product-info",
+      "publisher": "鉑銥貿易",
+      "channel": "other",
+      "accessed": "2026-12-31",
+      "whatItContributes": "列出木寡糖／XOS。沒有寫 PreticX。"
+    },
+    {
+      "title": "天然植物纖維95％木寡糖純粉",
+      "url": "https://www.awbio.com.tw/product_1209199.html",
+      "publisher": "美陸生技",
+      "channel": "other",
+      "accessed": "2026-12-31",
+      "whatItContributes": "台灣販售頁。寫 95% 木寡糖純粉。沒有寫 PreticX。"
+    },
+    {
+      "title": "若亞方舟 木寡糖 中國 食品原料",
+      "url": "https://shop.noahsark.com.tw/product/1148",
+      "publisher": "若亞方舟國際貿易",
+      "channel": "other",
+      "accessed": "2026-12-31",
+      "whatItContributes": "台灣原料販售頁。產地寫中國。沒有寫 PreticX。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-31",
+    "notes": "從 Future Market Insights 2026-11-17 的木寡糖市場頁看到 Longlive 與 PreticX，再對 AIDP、NXT、2015 年人體試驗與台灣一般木寡糖供應頁。菊糖、半乳寡糖與蔗果三糖是另外的原料。"
+  }
+}

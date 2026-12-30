@@ -7,6 +7,979 @@ window.INGREDIENT_CATALOG = {
         "exhibition",
         "industry_report"
       ],
+      "date": "2026-12-31",
+      "example": false,
+      "notes": "正式五筆。主管道：BB-12、HN019 為新聞；BB536 為展覽；PreticX、VitaFiber IMO 為產業報導。BB536 不是已收錄的 Esflorin1。BB-12 與 HN019 不是已收錄的 BPL1。PreticX 不是菊糖、半乳寡糖或蔗果三糖。VitaFiber IMO 不是 Palatinose 或 Fibryxa。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 森永展商頁看到 BB536，再對菌株專頁、2013 年人體試驗、公開專利與登盛頁。Esflorin1 是另一株長雙歧桿菌，沒有併進這張卡。",
+            "scoutDate": "2026-12-31"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "森永臨床頁：寫 BB536 與排便、腸道菌相、免疫與杉花粉過敏有關。這是供應商頁的句子。",
+              "World Journal of Gastroenterology 2013，PMC3627880：管灌高齡住院病人、每日約 2.5×10^10 或 5×10^10 CFU、十六週。摘要寫低排便次數亞組的排便次數上升。",
+              "森永臨床頁轉述 Xiao 等人 2006：44 名杉花粉過敏成人、每日兩次共 5×10^10 CFU、十三週。摘要寫流鼻水與鼻塞分數下降。"
+            ],
+            "dosageNote": "10^10 級是文獻劑量，不是平台上限。乳酸菌列名沒有每日 CFU 限制。",
+            "suggestedDosage": "2013 年試驗用每日約 2.5×10^10 或 5×10^10 CFU。森永頁轉述的花粉試驗用每日 5×10^10 CFU。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "bb536",
+          "images": [
+            {
+              "caption": "森永益生菌原料站 BB536 頁的社群預覽圖。讀取日 2026-12-31 可下載，本地轉成 JPEG。",
+              "localPath": "assets/bb536-morinaga.jpg",
+              "source": "official_site",
+              "url": "https://morinagamilk-ingredients.com/app-files/img/symbol/ogp.png"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這篇已讀摘要、且寫明 BB536 的人體試驗。花粉與免疫句子來自森永臨床頁，對應論文這次沒有另開全文。",
+            "refs": [
+              {
+                "note": "World Journal of Gastroenterology 2013。PMC3627880。讀取日 2026-12-31。",
+                "title": "Modulatory effects of Bifidobacterium longum BB536 on defecation in elderly patients receiving enteral feeding",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3627880/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Bifidobacterium longum BB536",
+            "commonZh": "長雙歧桿菌 BB536",
+            "scientific": "Bifidobacterium longum subsp. longum BB536。森永頁寫 1969 年從健康嬰兒分離。平台乳酸菌這一筆的學名是 Bifidobacterium longum，部位菌體。",
+            "trade": "BB536（森永乳業的菌株商品名。登盛頁寫 Bifilon-50F。專利公開寫 NITE BP-02621，並寫同一細菌即 ATCC BAA-999。不是已收錄的 Esflorin1／CECT 7347）"
+          },
+          "patent": {
+            "note": "這次打開這件公開案。US7427499B2 寫的是 FERM BP-7787，頁上沒有 BB536，不寫進這張卡。",
+            "refs": [
+              {
+                "note": "2024-03-07 公開。申請人寫森永乳業。說明書寫 BB536 株寄存編號 NITE BP-02621，並寫同一細菌即 ATCC BAA-999。這次打開的是公開案，法律狀態寫 Pending。",
+                "title": "JP2024031727A Composition for activating plasmacytoid dendritic cells",
+                "url": "https://patents.google.com/patent/JP2024031727A/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-31",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global",
+              "title": "SupplySide Global 2026：Morinaga Nutritional Foods",
+              "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=154000&FromPage=Exhibitors.aspx&IndexInList=823&ListByBooth=true&Nav=False&ParentBoothID=",
+              "whatItContributes": "攤位 6557。品牌列寫 BB536、M-16V、B-3、M-63、LAC-Shield。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "supplier_site",
+              "publisher": "森永乳業",
+              "title": "B. longum BB536",
+              "url": "https://morinagamilk-ingredients.com/probiotics/bb536/",
+              "whatItContributes": "菌株專頁。寫 1969 年分離、FOSHU 與 GRAS。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "supplier_site",
+              "publisher": "森永乳業",
+              "title": "Clinical Efficacy | B. longum BB536",
+              "url": "https://morinagamilk-ingredients.com/probiotics/bb536/efficacy.html",
+              "whatItContributes": "轉述 2013 年排便試驗與花粉試驗劑量。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "paper",
+              "publisher": "World Journal of Gastroenterology",
+              "title": "BB536 defecation trial 2013",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3627880/",
+              "whatItContributes": "管灌高齡病人十六週。劑量與排便次數。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "JP2024031727A",
+              "url": "https://patents.google.com/patent/JP2024031727A/en",
+              "whatItContributes": "BB536／NITE BP-02621 與 ATCC BAA-999。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "other",
+              "publisher": "登盛企業",
+              "title": "登盛企業品牌原料 - 森永乳業",
+              "url": "https://www.masterasia.com.tw/content.php?id=6014",
+              "whatItContributes": "自述獨家名單含 BB536。Bifilon-50F。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "other",
+              "publisher": "登盛企業",
+              "title": "關於登盛",
+              "url": "https://www.masterasia.com.tw/content.php?id=5656",
+              "whatItContributes": "服務項目寫代理日本森永 BB536。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "other",
+              "publisher": "芳陞國際",
+              "title": "好好菌 森永BB536日本益生菌膠囊",
+              "url": "http://www.fwintl.com.tw/products003001.html",
+              "whatItContributes": "成品頁。寫日本森永原廠授權。成品採用不是原料代理契約。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-31 以 BB536、Bifilon-50F、長雙歧桿菌、Bifidobacterium longum、森永、Morinaga，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開森永 BB536 頁、臨床頁、SupplySide Global 2026 展商頁、登盛森永品牌頁、關於登盛、芳陞成品頁。登盛兩頁分別寫獨家與代理，都是該公司自述。這次打開的森永頁沒有點名台灣公司，不升格成原廠證實或獨家。芳陞是成品頁。發布前又以「BB536 台灣代理」「BB536 Taiwan distributor」複查，仍是登盛與成品頁。查核日 2026-12-31。",
+            "supplierCountry": "日本",
+            "supplierName": "森永乳業株式會社（Morinaga Milk Industry。SupplySide Global 2026 展商頁寫 Morinaga Nutritional Foods 為子公司）",
+            "taiwanPartyName": "登盛企業股份有限公司（森永品牌頁自述獨家益生菌名單含 BB536；關於登盛頁寫代理日本森永 BB536。芳陞國際成品頁寫日本森永原廠授權 BB536，成品採用不等於原料代理）"
+          },
+          "tfda": {
+            "evidenceNotes": "乳酸菌（id 17500）有列，學名 Bifidobacterium longum，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。BB536 商品名是 0 筆。查詢日 2026-12-31。",
+            "lookupDate": "2026-12-31",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-31 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。長雙歧桿菌依查詢助手 details id 17500，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。BB536 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "BB536",
+                "matchedName": "",
+                "note": "菌株商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Bifidobacterium longum",
+                "matchedName": "乳酸菌",
+                "note": "學名命中同一筆。",
+                "restrictionNote": "id 17500。學名 Bifidobacterium longum。部位菌體。備註：可供為食品原料或食品加工使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "BB536",
+                "matchedName": "",
+                "note": "添加物 0 筆。Bifidobacterium longum 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "BB536",
+                "matchedName": "",
+                "note": "更新歷程沒有 BB536。資料時間戳 2026-12-30 06:19。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2026-05-21 女性健康獎項稿看到 BB-12，再對 Novonesis 產品頁、2015 年人體試驗、EP2627198B1 與仕琦頁。BPL1 是另一株乳雙歧桿菌的熱處理規格，沒有併進這張卡。",
+            "scoutDate": "2026-12-31"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "NutraIngredients 2026-05-21：PharmExtracta 的 iNatal 獲女性健康創新獎。配方含 BB-12 等四株。這是獎項稿的句子，試驗品是複方，不是 BB-12 單株。",
+              "British Journal of Nutrition 2015，PMC4657032：1248 名排便次數偏低成人、每日 10^9 或 10^10 CFU、四週。摘要寫平均排便次數高於安慰劑，兩劑效果相近。",
+              "Novonesis 產品頁：寫腸道與免疫方向，並寫嬰幼兒與成人都有研究。這是供應商頁的句子。"
+            ],
+            "dosageNote": "10^9 至 10^10 CFU 是文獻劑量，不是平台上限。乳酸菌列名沒有每日 CFU 限制。",
+            "suggestedDosage": "2015 年試驗用每日 1×10^9 或 1×10^10 CFU。仕琦這次打開的產品頁沒有另寫每日 CFU。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "bb-12",
+          "images": [
+            {
+              "caption": "仕琦 BB-12 產品頁圖。讀取日 2026-12-31 可下載，為 JPEG。這是台灣供應頁的圖。",
+              "localPath": "assets/bb12-skyrich.jpg",
+              "source": "other",
+              "url": "https://www.skyrich.com.tw/data/goods/1648103518XS93D_0.jpg"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這篇已讀摘要、且寫明 BB-12 的人體試驗。iNatal 是複方，不把該獎項稿的百分比算成 BB-12 單株結果。",
+            "refs": [
+              {
+                "note": "British Journal of Nutrition 2015。PMC4657032。ISRCTN18128385。讀取日 2026-12-31。",
+                "title": "Effect of the probiotic strain Bifidobacterium animalis subsp. lactis, BB-12, on defecation frequency in healthy subjects with low defecation frequency and abdominal discomfort",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4657032/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Bifidobacterium animalis subsp. lactis BB-12",
+            "commonZh": "動物雙歧桿菌乳亞種 BB-12",
+            "scientific": "Bifidobacterium animalis subsp. lactis BB-12。Novonesis 頁亦寫 B. lactis BB-12。平台乳酸菌這一筆的學名含 Bifidobacterium lactis 與 Bifidobacterium animalis subsp. lactis，部位菌體。",
+            "trade": "BB-12（Chr. Hansen／Novonesis 的菌株商品名。頁上寫 BB-12™ 與 BB-12®。專利寫 DSM 15954。不是已收錄的 BPL1／CECT 8145）"
+          },
+          "patent": {
+            "note": "這次打開這件歐洲專利。用途請求項是搭配流感疫苗的免疫反應，不把治療用途寫成食品功效。",
+            "refs": [
+              {
+                "note": "受讓人寫 Chr. Hansen A/S。說明書與請求項寫 BB-12 寄存編號 DSM 15954。讀取日 2026-12-31。",
+                "title": "EP2627198B1 Immunoadjuvant",
+                "url": "https://patents.google.com/patent/EP2627198B1/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-31",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "Women’s health award winner aims to set new standard for microbiome support in pregnancy",
+              "url": "https://www.nutraingredients.com/Article/2026/05/21/womens-health-award-winner-aims-to-set-new-standard-for-microbiome-support-in-pregnancy/",
+              "whatItContributes": "2026-05-21。iNatal 配方點名 Bifidobacterium animalis subsp. lactis BB-12。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "supplier_site",
+              "publisher": "Novonesis",
+              "title": "B. Lactis, BB-12",
+              "url": "https://www.novonesis.com/en/biosolutions/human-health/b-lactis-bb-12",
+              "whatItContributes": "菌株專頁。寫 DSM 分類沿革與應用方向。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "paper",
+              "publisher": "British Journal of Nutrition",
+              "title": "BB-12 defecation trial 2015",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4657032/",
+              "whatItContributes": "1248 人、四週。每日 10^9 或 10^10 CFU。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "EP2627198B1",
+              "url": "https://patents.google.com/patent/EP2627198B1/en",
+              "whatItContributes": "BB-12／DSM 15954。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "other",
+              "publisher": "仕琦股份有限公司",
+              "title": "雙歧桿菌 BB-12",
+              "url": "https://www.skyrich.com.tw/product.php?act=view&no=32",
+              "whatItContributes": "自述 Novonesis 台灣代理。產品頁。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "other",
+              "publisher": "仕琦股份有限公司",
+              "title": "仕琦股份有限公司",
+              "url": "https://www.skyrich.com.tw/",
+              "whatItContributes": "首頁自述獨家代理。並列 Novonesis 菌株。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "exhibition",
+              "publisher": "展昭國際企業",
+              "title": "BB-12® 雙歧桿菌-仕琦股份有限公司-2027 亞洲美容保養．生技保健大展",
+              "url": "https://www.chanchao.com.tw/healthcos/visitorProductDetail.asp?no=217466",
+              "whatItContributes": "2027 展會產品頁。廠商寫仕琦，產品寫 BB-12。頁上沒有寫代理。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-31 以 BB-12、BB12、BB-12®、Bifidobacterium lactis、animalis subsp. lactis、Novonesis、Chr. Hansen，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Novonesis 產品頁、仕琦 BB-12 產品頁、仕琦首頁。仕琦產品頁寫「Novonesis 台灣代理」，首頁寫獨家代理，都是該公司自述。原廠頁沒有點名仕琦，不升格成原廠證實或獨家。2026 亞洲生技大展產品頁 no=209107 與參展商頁這次開啟顯示查無，不寫成已核。2027 展會產品頁 no=217466 這次打開，廠商寫仕琦，產品寫 BB-12，頁上沒有再寫代理二字。發布前又以「BB-12 台灣代理」「BB-12 Taiwan distributor」複查，仍是仕琦頁。查核日 2026-12-31。",
+            "supplierCountry": "丹麥",
+            "supplierName": "Novonesis（原 Chr. Hansen。產品頁寫 BB-12 是 Chr. Hansen A/S 的商標，屬 Novonesis Group）",
+            "taiwanPartyName": "仕琦股份有限公司（BB-12 產品頁自述 Novonesis 台灣代理；首頁自述獨家代理。這次打開的 Novonesis 頁沒有點名仕琦）"
+          },
+          "tfda": {
+            "evidenceNotes": "乳酸菌（id 17499）有列，學名含 Bifidobacterium lactis 與 Bifidobacterium animalis subsp. lactis，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。BB-12 商品名是 0 筆。查詢日 2026-12-31。",
+            "lookupDate": "2026-12-31",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-31 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。乳雙歧桿菌依查詢助手 details id 17499，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。BB-12 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "BB-12",
+                "matchedName": "",
+                "note": "菌株商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Bifidobacterium animalis subsp. lactis",
+                "matchedName": "乳酸菌",
+                "note": "Bifidobacterium lactis 命中同一筆。",
+                "restrictionNote": "id 17499。學名 Bifidobacterium lactis, Bifidobacterium animalis subsp. lactis。部位菌體。備註：可供為食品原料或食品加工使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "BB-12",
+                "matchedName": "",
+                "note": "添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "BB-12",
+                "matchedName": "",
+                "note": "更新歷程沒有 BB-12。資料時間戳 2026-12-30 06:19。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2026-05-07 歐洲獎項稿看到 HOWARU GI Complete 含 HN019，再對 IFF 菌株頁、2011 年人體試驗、US6379663B1 與呈定頁。BB-12 與 BPL1 是另外的乳雙歧桿菌株，沒有併進這張卡。",
+            "scoutDate": "2026-12-31"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "NutraIngredients 2026-05-07：HOWARU GI Complete 獲歐洲獎微生物相調節原料獎。配方寫五株，含 HN019。這是獎項稿的句子，試驗品不是 HN019 單株。",
+              "Scandinavian Journal of Gastroenterology 2011，PMC3171707：100 名功能性腸胃症狀成人、每日 1.8×10^9 或 17.2×10^9 CFU、十四日。摘要寫全腸道通過時間下降。",
+              "IFF 產品頁：消化健康支持劑量寫每日 20 億與 170 億 CFU HN019。這是供應商頁對 2011 年試驗的劑量寫法。"
+            ],
+            "dosageNote": "10^9 至 10^10 級是文獻與供應商頁劑量，不是平台上限。乳酸菌列名沒有每日 CFU 限制。2025 年法國功能性便秘試驗摘要寫 HN019 沒有優於安慰劑，這次只讀到 PubMed 摘要，不把 2011 年結果寫成所有便秘族群都有效。",
+            "suggestedDosage": "2011 年試驗用每日 1.8×10^9 或 17.2×10^9 CFU。IFF 頁寫每日 20 億與 170 億 CFU。呈定頁寫每日 18 億與 172 億。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "howaru-hn019",
+          "images": [
+            {
+              "caption": "IFF HOWARU HN019 產品頁菌株影像。讀取日 2026-12-31 可下載，為 JPEG。",
+              "localPath": "assets/hn019-iff.jpg",
+              "source": "official_site",
+              "url": "https://www.iff.com/wp-content/uploads/2025/09/IFF_HS_Our-Products_HOWARU_Signature-Strains_Strains_HN019.jpg"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這兩篇已讀摘要、且寫明 HN019 的人體試驗。結果方向不一致，都留下。",
+            "refs": [
+              {
+                "note": "Scandinavian Journal of Gastroenterology 2011。PMC3171707。讀取日 2026-12-31。",
+                "title": "Dose-response effect of Bifidobacterium lactis HN019 on whole gut transit time and functional gastrointestinal symptoms in adults",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3171707/"
+              },
+              {
+                "note": "PubMed 40320938。摘要寫 HN019 沒有優於安慰劑。讀取日 2026-12-31。",
+                "title": "Effect of an 8-Week Bifidobacterium lactis HN019 Supplementation on Functional Constipation",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/40320938/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Bifidobacterium lactis HN019",
+            "commonZh": "乳雙歧桿菌 HN019",
+            "scientific": "Bifidobacterium animalis subsp. lactis HN019。IFF 與呈定頁寫 Bifidobacterium lactis HN019。平台乳酸菌這一筆的學名含 Bifidobacterium lactis 與 Bifidobacterium animalis subsp. lactis，部位菌體。",
+            "trade": "HOWARU HN019（IFF 的菌株商品名。頁上寫 HOWARU® HN019™ 與 Bifidobacterium lactis HN019™。專利寫 AGAL NM97/09513。不是已收錄的 BPL1，也不是 BB-12）"
+          },
+          "patent": {
+            "note": "這次打開這件美國專利。請求項同時列其他 HN 菌株，不把那些菌株併進這張卡。",
+            "refs": [
+              {
+                "note": "2002-04-30 核准。受讓人寫 New Zealand Dairy Board。說明書寫 HN019 寄存編號 AGAL NM97/09513，1997-08-18。讀取日 2026-12-31。",
+                "title": "US6379663B1 Immunity enhancing lactic acid bacteria",
+                "url": "https://patents.google.com/patent/US6379663B1/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-31",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "NutraIngredients Europe Awards 2026 winners announced!",
+              "url": "https://www.nutraingredients.com/Article/2026/05/07/nutraingredients-awards-2026-winners-announced/",
+              "whatItContributes": "2026-05-07。HOWARU GI Complete 配方點名 HN019。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "supplier_site",
+              "publisher": "IFF",
+              "title": "HOWARU HN019",
+              "url": "https://www.iff.com/health-sciences/our-products/howaru-hn019/",
+              "whatItContributes": "菌株專頁。寫消化、免疫、口腔方向與支持劑量。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "paper",
+              "publisher": "Scandinavian Journal of Gastroenterology",
+              "title": "HN019 transit trial 2011",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3171707/",
+              "whatItContributes": "100 人、十四日。通過時間。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "paper",
+              "publisher": "PubMed",
+              "title": "HN019 functional constipation trial",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40320938/",
+              "whatItContributes": "八週試驗摘要。主要終點沒有優於安慰劑。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US6379663B1",
+              "url": "https://patents.google.com/patent/US6379663B1/en",
+              "whatItContributes": "HN019／AGAL NM97/09513。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "other",
+              "publisher": "呈定企業",
+              "title": "順暢益生菌 HN019",
+              "url": "https://www.chending.com.tw/news-detail/HN019/",
+              "whatItContributes": "台灣原料說明頁。寫洽詢呈定。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "other",
+              "publisher": "呈定企業",
+              "title": "關於呈定",
+              "url": "https://www.chending.com.tw/about/",
+              "whatItContributes": "自述代理 IFF。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "other",
+              "publisher": "呈定企業",
+              "title": "經銷品牌",
+              "url": "https://www.chending.com.tw/brand/",
+              "whatItContributes": "把美國 IFF 列在經銷品牌。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "other",
+              "publisher": "呈定企業",
+              "title": "益生菌 Howaru",
+              "url": "https://www.chending.com.tw/cn/catalog-detail/probiotics-Howaru/",
+              "whatItContributes": "目錄列出 HOWARU Transit 與 HOWARU Smile。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "other",
+              "publisher": "三福生技／碧而優",
+              "title": "Balance 消化道機能益生菌240",
+              "url": "https://www.bio1.com.tw/products/howaru-balance-240-1",
+              "whatItContributes": "成品頁。含 HN019 與 NCFM。成品採用不是原料代理。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2026-12-31 以 HN019、HOWARU HN019、HOWARU Transit、HOWARU Smile、Bifidobacterium lactis HN019、IFF、Danisco，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 IFF HN019 頁、呈定 HOWARU 目錄、呈定 HN019 專頁、呈定經銷品牌頁、關於呈定、碧而優成品頁。呈定關於頁寫代理 IFF，經銷品牌頁寫美國 IFF，兩處用詞不一致，都留下。這次打開的 IFF 頁沒有點名呈定，不升格成原廠證實或獨家。碧而優是成品頁。發布前又以「HN019 台灣代理」「HOWARU Taiwan distributor」複查，仍是呈定與成品頁。查核日 2026-12-31。",
+            "supplierCountry": "美國",
+            "supplierName": "IFF Health Sciences（HOWARU 菌株。舊文獻亦見 Danisco、DuPont、Fonterra）",
+            "taiwanPartyName": "呈定企業有限公司（關於頁自述代理 IFF；經銷品牌頁把美國 IFF 列在經銷品牌；HN019 專頁寫洽詢呈定。三福生技碧而優成品含 HN019，成品採用不等於原料代理）"
+          },
+          "tfda": {
+            "evidenceNotes": "乳酸菌（id 17499）有列，學名含 Bifidobacterium lactis 與 Bifidobacterium animalis subsp. lactis，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。HN019 商品名是 0 筆。查詢日 2026-12-31。",
+            "lookupDate": "2026-12-31",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-31 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。乳雙歧桿菌依查詢助手 details id 17499，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。HN019 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "HN019",
+                "matchedName": "",
+                "note": "菌株商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Bifidobacterium lactis",
+                "matchedName": "乳酸菌",
+                "note": "學名命中同一筆。",
+                "restrictionNote": "id 17499。學名 Bifidobacterium lactis, Bifidobacterium animalis subsp. lactis。部位菌體。備註：可供為食品原料或食品加工使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "HN019",
+                "matchedName": "",
+                "note": "添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "HN019",
+                "matchedName": "",
+                "note": "更新歷程沒有 HN019。資料時間戳 2026-12-30 06:19。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Future Market Insights 2026-11-17 的木寡糖市場頁看到 Longlive 與 PreticX，再對 AIDP、NXT、2015 年人體試驗與台灣一般木寡糖供應頁。菊糖、半乳寡糖與蔗果三糖是另外的原料。",
+            "scoutDate": "2026-12-31"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "AIDP 原料頁：寫 PreticX 可增加腸道雙歧桿菌，並寫臨床劑量低。這是經銷頁的句子。",
+              "Frontiers in Physiology 2015，PMC4528259：健康與前期糖尿病成人、每日 2 g XOS（2.8 g 的 70% 規格）、八週。摘要寫菌相改變；前期糖尿病組口服葡萄糖耐受試驗兩小時胰島素只有下降趨勢。試驗品寫龍力製造，沒有寫 PreticX 商品名。",
+              "NXT 目錄頁：寫每日 1,000–3,000 mg。這是目錄頁的區間。"
+            ],
+            "dosageNote": "2 g 是文獻劑量。1,000–3,000 mg 是目錄頁區間。平台木寡醣列名沒有每日毫克限制。",
+            "suggestedDosage": "2015 年試驗用每日 2 g XOS。NXT 頁寫每日 1,000–3,000 mg。新糖城頁寫木寡糖每日容許量 10 g，那是該公司表上的數字，不是 PreticX 規格。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "preticx",
+          "images": [
+            {
+              "caption": "NXT Ingredients 的 PreticX 目錄縮圖。讀取日 2026-12-31 可下載，為 JPEG。",
+              "localPath": "assets/preticx-nxt.jpg",
+              "source": "other",
+              "url": "https://nxtingredients.com/wp-content/uploads/2026/02/PRETICX-Thumbnail.jpg"
+            }
+          ],
+          "literature": {
+            "note": "人體資料是龍力木寡醣，AIDP 頁把 UCLA 研究算在 PreticX 名下。這張卡把兩處寫法都留下，不把菌相結果升成已證實的血糖療效。",
+            "refs": [
+              {
+                "note": "Frontiers in Physiology 2015。PMC4528259。試驗品寫龍力 XOS，沒有寫 PreticX。讀取日 2026-12-31。",
+                "title": "Xylooligosaccharide supplementation alters gut bacteria in both healthy and prediabetic adults: a pilot study",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4528259/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "xylooligosaccharide (corn cob)",
+            "commonZh": "木寡醣（玉米芯來源）",
+            "scientific": "不適用單一植物學名。平台木寡醣這一筆學名欄空白。UCLA 2015 年論文寫原料由玉米芯製成，製造商寫 Shandong Longlive。",
+            "trade": "PreticX（AIDP 在北美使用的商品名。頁上寫 PreticX®。製造寫山東龍力。不是已收錄的菊糖、半乳寡糖或蔗果三糖）"
+          },
+          "patent": {
+            "note": "這次打開這件組合專利。沒有把未打開的龍力製程專利寫進 refs。",
+            "refs": [
+              {
+                "note": "說明書寫 PreticX 是 AIDP 的木寡醣，70% 與 95% 規格。請求項是木寡醣與奇異果萃取的組合，不是 PreticX 本身的物質專利。讀取日 2026-12-31。",
+                "title": "US10881675B2",
+                "url": "https://patents.google.com/patent/US10881675B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-31",
+              "channel": "industry_report",
+              "publisher": "Future Market Insights",
+              "title": "Xylo-oligosaccharides (XOS) Market Size, Share, Trends 2036",
+              "url": "https://www.futuremarketinsights.com/reports/xylo-oligosaccharides-xos-market",
+              "whatItContributes": "2026-11-17 更新。寫 2026 年市場規模，並點名 Longlive 與 PreticX。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "supplier_site",
+              "publisher": "AIDP",
+              "title": "Ingredients Page / Ingredients",
+              "url": "https://ingredients.aidp.com/",
+              "whatItContributes": "PreticX 商品名、臨床支持與 GRAS 句子。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "other",
+              "publisher": "NXT Ingredients",
+              "title": "Preticx by AIDP",
+              "url": "https://nxtingredients.com/specialty-ingredient/preticx-by-aidp/",
+              "whatItContributes": "目錄寫每日 1,000–3,000 mg。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "paper",
+              "publisher": "Frontiers in Physiology",
+              "title": "XOS pilot study 2015",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4528259/",
+              "whatItContributes": "每日 2 g、八週。菌相與代謝標記。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US10881675B2",
+              "url": "https://patents.google.com/patent/US10881675B2/en",
+              "whatItContributes": "PreticX 規格與奇異果組合請求項。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "other",
+              "publisher": "新糖城科研",
+              "title": "食品級糖類",
+              "url": "https://www.sweettown.tw/auto_page.aspx?id=qqtxjdfwrdrt3",
+              "whatItContributes": "列出木寡糖與木寡糖漿。沒有寫 PreticX。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "other",
+              "publisher": "鉑銥貿易",
+              "title": "原料資訊",
+              "url": "https://www.platirid.com/product-info",
+              "whatItContributes": "列出木寡糖／XOS。沒有寫 PreticX。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "other",
+              "publisher": "美陸生技",
+              "title": "天然植物纖維95％木寡糖純粉",
+              "url": "https://www.awbio.com.tw/product_1209199.html",
+              "whatItContributes": "台灣販售頁。寫 95% 木寡糖純粉。沒有寫 PreticX。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "other",
+              "publisher": "若亞方舟國際貿易",
+              "title": "若亞方舟 木寡糖 中國 食品原料",
+              "url": "https://shop.noahsark.com.tw/product/1148",
+              "whatItContributes": "台灣原料販售頁。產地寫中國。沒有寫 PreticX。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-31 以 PreticX、PreticX®、木寡糖、木寡醣、XOS、xylooligosaccharide、AIDP、Longlive、龍力，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 AIDP 原料頁、NXT 目錄頁、Future Market Insights 市場頁、新糖城產品表、鉑銥原料表、美陸生技產品頁、若亞方舟產品頁。上述台灣頁是一般木寡糖，沒有寫 PreticX。同化合物不等於這個品牌的代理。勤裕營養部目錄頁這次打開沒有木寡醣字樣，不列入。發布前又以「PreticX 台灣代理」「木寡糖 台灣 經銷」「XOS Taiwan distributor」複查，仍沒有把 PreticX 寫成台灣原料代理的頁。查核日 2026-12-31。",
+            "supplierCountry": "美國（經銷）／中國（製造，論文與 TraceGains 寫法）",
+            "supplierName": "AIDP（北美經銷 PreticX）。製造寫山東龍力 Shandong Longlive Bio-Technology",
+            "taiwanPartyName": "新糖城科研企業股份有限公司（產品表列出木寡糖與木寡糖漿，沒有寫 PreticX）。鉑銥貿易（原料表列出木寡糖／XOS，沒有寫 PreticX）。美陸生技（販售 95% 木寡糖純粉，沒有寫 PreticX）。若亞方舟（販售中國產木寡糖原料，沒有寫 PreticX）。本次查無 PreticX 台灣代理"
+          },
+          "tfda": {
+            "evidenceNotes": "木寡醣（id 17353）有列，外文名 Xylooligosaccharide，學名與部位空白，備註空白，沒有未確認標記。PreticX 商品名是 0 筆。查詢日 2026-12-31。",
+            "lookupDate": "2026-12-31",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-31 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。木寡醣依查詢助手 details id 17353，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。PreticX 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "木寡醣",
+                "matchedName": "木寡醣",
+                "note": "木寡糖、Xylooligosaccharide 對到同一筆。",
+                "restrictionNote": "id 17353。外文名 Xylooligosaccharide。學名空白。部位空白。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "PreticX",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "木寡醣",
+                "matchedName": "",
+                "note": "添加物 0 筆。PreticX 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "木寡醣",
+                "matchedName": "",
+                "note": "更新歷程沒有木寡醣。資料時間戳 2026-12-30 06:19。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 GMI 2026 年 11 月的異麥芽寡糖市場頁看到 BioNeutra，再對 VitaFiber 產品頁、亞太經銷頁、2010 年人體試驗與台灣一般 IMO 供應頁。Palatinose 是異麥芽酮糖，Fibryxa 是異麥芽糊精，都不是這張卡。",
+            "scoutDate": "2026-12-31"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "BioNeutra 產品頁：寫 VitaFiber IMO 是益生元纖維，並寫可增加雙歧桿菌與乳酸桿菌。這是供應商頁的句子。",
+              "Nutritional Outlook 2012-05-23：轉述 BioNeutra 尚未發表的四周試驗，寫低劑量與高劑量都刺激雙歧桿菌與乳酸桿菌。稿上沒有寫克數。",
+              "Journal of Nutrition 2010，PMID 20624673：13 名便秘高齡者、每日 10 g 異麥芽寡糖、八週。摘要寫糞便雙歧桿菌上升。試驗品沒有寫 VitaFiber。"
+            ],
+            "dosageNote": "10 g 是一般異麥芽寡糖的文獻劑量。31.2 g 是供應商頁的耐受寫法。都不是平台上限。平台異麥芽寡糖列名沒有每日毫克限制。",
+            "suggestedDosage": "2010 年試驗用每日 10 g 異麥芽寡糖。BioNeutra 亞太頁寫耐受寫到每日 31.2 g。新糖城頁寫每日容許量 25 g。ClinicalTrials.gov NCT01462331 登記每日三次、每次 12 g 或 18 g，結果這次沒有讀到。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "vitafiber-imo",
+          "images": [
+            {
+              "caption": "BioNeutra 官網標誌。讀取日 2026-12-31 可下載，本地轉成 JPEG。圖面沒有印粉體。",
+              "localPath": "assets/vitafiber-bioneutra.jpg",
+              "source": "official_site",
+              "url": "https://static.wixstatic.com/media/cf83c4_8b118b6bb6de4e038405a688eb75e01b~mv2.png/v1/fill/w_558,h_102,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/BioNeutra-logo-colour-horizontal.png"
+            }
+          ],
+          "literature": {
+            "note": "人體資料是一般異麥芽寡糖。VitaFiber 四周試驗這次只讀到 2012 年新聞轉述，沒有打開期刊全文。",
+            "refs": [
+              {
+                "note": "Journal of Nutrition 2010。PMID 20624673。試驗品不是 VitaFiber。讀取日 2026-12-31。",
+                "title": "Long-term supplementation of isomalto-oligosaccharides improved colonic microflora profile, bowel function, and blood cholesterol levels in constipated elderly people",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/20624673/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "isomaltooligosaccharide (IMO)",
+            "commonZh": "異麥芽寡糖",
+            "scientific": "不適用單一植物學名。平台異麥芽寡糖這一筆學名欄空白。BioNeutra 頁寫由樹薯、豌豆或玉米澱粉經酵素轉化。",
+            "trade": "VitaFiber IMO（BioNeutra 的商品名。頁上寫 VitaFiber® IMO。不是已收錄的 Palatinose 或 Fibryxa）"
+          },
+          "patent": {
+            "note": "2026-12-31 沒有打開 BioNeutra 名下、且核過號碼的 VitaFiber 發明專利。所以不寫成有專利，也不寫成無。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-31",
+              "channel": "industry_report",
+              "publisher": "Global Market Insights",
+              "title": "Isomalto-oligosaccharide Market Size, Forecasts Report 2026-2035",
+              "url": "https://www.gminsights.com/industry-analysis/isomalto-oligosaccharide-market",
+              "whatItContributes": "2026 年 11 月。寫 2026 年市場規模，並點名 BioNeutra。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "supplier_site",
+              "publisher": "BioNeutra",
+              "title": "USA | BioNeutra North America Inc.",
+              "url": "https://www.bioneutra.ca/usa",
+              "whatItContributes": "VitaFiber IMO 規格、來源澱粉與應用。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "supplier_site",
+              "publisher": "BioNeutra",
+              "title": "ASIA PACIFIC | BioNeutra North America Inc.",
+              "url": "https://www.bioneutra.ca/asia-pacific",
+              "whatItContributes": "亞太經銷範圍與每日 31.2 g 耐受寫法。沒有列出台灣。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "news",
+              "publisher": "Nutritional Outlook",
+              "title": "Study Backs Prebiotic Effect of VitaFiber",
+              "url": "https://www.nutritionaloutlook.com/view/study-backs-prebiotic-effect-vitafiber",
+              "whatItContributes": "2012-05-23。轉述尚未發表的四周試驗。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "paper",
+              "publisher": "Journal of Nutrition",
+              "title": "IMO elderly trial 2010",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/20624673/",
+              "whatItContributes": "每日 10 g、八週。菌相與排便。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "other",
+              "publisher": "鉑銥貿易",
+              "title": "異麥芽寡醣 IMO",
+              "url": "https://www.platirid.com/imo",
+              "whatItContributes": "自述台灣區代理。沒有寫 VitaFiber。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "other",
+              "publisher": "新糖城科研",
+              "title": "食品級糖類",
+              "url": "https://www.sweettown.tw/auto_page.aspx?id=qqtxjdfwrdrt3",
+              "whatItContributes": "列出異麥芽寡糖。沒有寫 VitaFiber。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "other",
+              "publisher": "晟桂草本",
+              "title": "韓國異麥芽寡糖-韓國Bioligo™-IS850耐熱耐酸機能糖漿",
+              "url": "https://www.msunrich.com.tw/article_detail/195",
+              "whatItContributes": "自述代理韓國 Sajo CPK 的 Bioligo-IS850。不是 VitaFiber。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "other",
+              "publisher": "高仲企業",
+              "title": "異麥芽寡糖",
+              "url": "https://www.kenfirst.com.tw/Product_main.aspx?ContID=36&MenuID=23&UpMenuID=2",
+              "whatItContributes": "產品頁列出異麥芽寡糖，20KG。沒有寫 VitaFiber。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "other",
+              "publisher": "袺誠實業",
+              "title": "機能性原料 IMO",
+              "url": "http://www.jecheng.com.tw/index.php?action=products-detail&id=13",
+              "whatItContributes": "產品頁列出異麥芽寡糖 24 kg。沒有寫 VitaFiber。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "other",
+              "publisher": "詮亞股份有限公司",
+              "title": "異麥芽寡醣粉",
+              "url": "http://www.gabfood.com.tw/big5/products_show.php?category_sn=108&product_sn=335",
+              "whatItContributes": "產品頁列出異麥芽寡醣粉，10Kg。沒有寫 VitaFiber。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2026-12-31 以 VitaFiber、VitaFiber IMO、BioNeutra、異麥芽寡糖、異麥芽寡醣、IMO、isomaltooligosaccharide，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 BioNeutra 美國頁、亞太頁、GMI 市場頁、鉑銥 IMO 頁、新糖城產品表、晟桂 Bioligo 頁、高仲、袺誠、詮亞產品頁。BioNeutra 亞太頁這次讀到的經銷範圍寫印度、泰國、越南與菲律賓，沒有寫台灣。鉑銥自述台灣區代理，沒有寫原廠名稱，也沒有寫 VitaFiber。晟桂自述代理的是韓國 Bioligo，不是 VitaFiber。同化合物不等於這個品牌的代理。Myprotein 台灣站 VitaFiber 成品頁這次開啟是 404。家弘產品頁 503、生合 IMO 舊網址 404、新金山產品頁這次沒有列出 IMO，都不寫成已核供應。發布前又以「VitaFiber 台灣代理」「異麥芽寡糖 台灣 經銷」「IMO Taiwan distributor」複查，仍沒有把 VitaFiber 寫成台灣原料代理的頁。查核日 2026-12-31。",
+            "supplierCountry": "加拿大",
+            "supplierName": "BioNeutra North America Inc.（頁上寫 Edmonton, Alberta, Canada）",
+            "taiwanPartyName": "鉑銥貿易（IMO 頁自述台灣區代理，沒有寫 VitaFiber 或 BioNeutra）。新糖城科研（產品表列出異麥芽寡糖，沒有寫 VitaFiber）。晟桂草本（自述代理韓國 Sajo CPK 的 Bioligo-IS850，不是 VitaFiber）。高仲企業、袺誠實業、詮亞（產品頁列出異麥芽寡糖或異麥芽寡醣粉，沒有寫 VitaFiber）。本次查無 VitaFiber 台灣代理"
+          },
+          "tfda": {
+            "evidenceNotes": "異麥芽寡糖、異麥芽寡醣（id 17408）有列，外文名 Isomalto oligosaccharide，學名欄空白，沒有未確認標記。VitaFiber 商品名是 0 筆。查詢日 2026-12-31。",
+            "lookupDate": "2026-12-31",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2026-12-31 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。異麥芽寡糖依查詢助手 details id 17408，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。VitaFiber 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "異麥芽寡糖",
+                "matchedName": "異麥芽寡糖；異麥芽寡醣",
+                "note": "異麥芽寡醣命中同一筆。",
+                "restrictionNote": "id 17408。外文名 Isomalto oligosaccharide。學名空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "VitaFiber",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "異麥芽寡糖",
+                "matchedName": "",
+                "note": "添加物 0 筆。VitaFiber 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "異麥芽寡糖",
+                "matchedName": "",
+                "note": "更新歷程沒有異麥芽寡糖。資料時間戳 2026-12-30 06:19。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-31 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-30",
       "example": false,
       "notes": "正式五筆。主管道：TWK10、Gabapral 為新聞；紅麴、RoiBoost 為展覽；KeyPura 肌醇為產業報導。未收未確認項目：槐樹（Elissara 複方）、虎乳菇、神經醯胺純化物、東革阿里、卡琪花蒂瑪。TWK10 不是已收錄的 LP299V 或 LP815。紅麴不是納豆激酶。KeyPura 不是 Lustriva。RoiBoost 不是南非醉茄。Gabapral 不是已收錄的其他雙歧桿菌。",
@@ -51790,6 +52763,366 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2026-05-21 女性健康獎項稿看到 BB-12，再對 Novonesis 產品頁、2015 年人體試驗、EP2627198B1 與仕琦頁。BPL1 是另一株乳雙歧桿菌的熱處理規格，沒有併進這張卡。",
+        "scoutDate": "2026-12-31"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "NutraIngredients 2026-05-21：PharmExtracta 的 iNatal 獲女性健康創新獎。配方含 BB-12 等四株。這是獎項稿的句子，試驗品是複方，不是 BB-12 單株。",
+          "British Journal of Nutrition 2015，PMC4657032：1248 名排便次數偏低成人、每日 10^9 或 10^10 CFU、四週。摘要寫平均排便次數高於安慰劑，兩劑效果相近。",
+          "Novonesis 產品頁：寫腸道與免疫方向，並寫嬰幼兒與成人都有研究。這是供應商頁的句子。"
+        ],
+        "dosageNote": "10^9 至 10^10 CFU 是文獻劑量，不是平台上限。乳酸菌列名沒有每日 CFU 限制。",
+        "suggestedDosage": "2015 年試驗用每日 1×10^9 或 1×10^10 CFU。仕琦這次打開的產品頁沒有另寫每日 CFU。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "bb-12",
+      "images": [
+        {
+          "caption": "仕琦 BB-12 產品頁圖。讀取日 2026-12-31 可下載，為 JPEG。這是台灣供應頁的圖。",
+          "localPath": "assets/bb12-skyrich.jpg",
+          "source": "other",
+          "url": "https://www.skyrich.com.tw/data/goods/1648103518XS93D_0.jpg"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這篇已讀摘要、且寫明 BB-12 的人體試驗。iNatal 是複方，不把該獎項稿的百分比算成 BB-12 單株結果。",
+        "refs": [
+          {
+            "note": "British Journal of Nutrition 2015。PMC4657032。ISRCTN18128385。讀取日 2026-12-31。",
+            "title": "Effect of the probiotic strain Bifidobacterium animalis subsp. lactis, BB-12, on defecation frequency in healthy subjects with low defecation frequency and abdominal discomfort",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4657032/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Bifidobacterium animalis subsp. lactis BB-12",
+        "commonZh": "動物雙歧桿菌乳亞種 BB-12",
+        "scientific": "Bifidobacterium animalis subsp. lactis BB-12。Novonesis 頁亦寫 B. lactis BB-12。平台乳酸菌這一筆的學名含 Bifidobacterium lactis 與 Bifidobacterium animalis subsp. lactis，部位菌體。",
+        "trade": "BB-12（Chr. Hansen／Novonesis 的菌株商品名。頁上寫 BB-12™ 與 BB-12®。專利寫 DSM 15954。不是已收錄的 BPL1／CECT 8145）"
+      },
+      "patent": {
+        "note": "這次打開這件歐洲專利。用途請求項是搭配流感疫苗的免疫反應，不把治療用途寫成食品功效。",
+        "refs": [
+          {
+            "note": "受讓人寫 Chr. Hansen A/S。說明書與請求項寫 BB-12 寄存編號 DSM 15954。讀取日 2026-12-31。",
+            "title": "EP2627198B1 Immunoadjuvant",
+            "url": "https://patents.google.com/patent/EP2627198B1/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-31",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "Women’s health award winner aims to set new standard for microbiome support in pregnancy",
+          "url": "https://www.nutraingredients.com/Article/2026/05/21/womens-health-award-winner-aims-to-set-new-standard-for-microbiome-support-in-pregnancy/",
+          "whatItContributes": "2026-05-21。iNatal 配方點名 Bifidobacterium animalis subsp. lactis BB-12。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "supplier_site",
+          "publisher": "Novonesis",
+          "title": "B. Lactis, BB-12",
+          "url": "https://www.novonesis.com/en/biosolutions/human-health/b-lactis-bb-12",
+          "whatItContributes": "菌株專頁。寫 DSM 分類沿革與應用方向。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "paper",
+          "publisher": "British Journal of Nutrition",
+          "title": "BB-12 defecation trial 2015",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4657032/",
+          "whatItContributes": "1248 人、四週。每日 10^9 或 10^10 CFU。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "EP2627198B1",
+          "url": "https://patents.google.com/patent/EP2627198B1/en",
+          "whatItContributes": "BB-12／DSM 15954。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "other",
+          "publisher": "仕琦股份有限公司",
+          "title": "雙歧桿菌 BB-12",
+          "url": "https://www.skyrich.com.tw/product.php?act=view&no=32",
+          "whatItContributes": "自述 Novonesis 台灣代理。產品頁。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "other",
+          "publisher": "仕琦股份有限公司",
+          "title": "仕琦股份有限公司",
+          "url": "https://www.skyrich.com.tw/",
+          "whatItContributes": "首頁自述獨家代理。並列 Novonesis 菌株。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "exhibition",
+          "publisher": "展昭國際企業",
+          "title": "BB-12® 雙歧桿菌-仕琦股份有限公司-2027 亞洲美容保養．生技保健大展",
+          "url": "https://www.chanchao.com.tw/healthcos/visitorProductDetail.asp?no=217466",
+          "whatItContributes": "2027 展會產品頁。廠商寫仕琦，產品寫 BB-12。頁上沒有寫代理。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-31 以 BB-12、BB12、BB-12®、Bifidobacterium lactis、animalis subsp. lactis、Novonesis、Chr. Hansen，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Novonesis 產品頁、仕琦 BB-12 產品頁、仕琦首頁。仕琦產品頁寫「Novonesis 台灣代理」，首頁寫獨家代理，都是該公司自述。原廠頁沒有點名仕琦，不升格成原廠證實或獨家。2026 亞洲生技大展產品頁 no=209107 與參展商頁這次開啟顯示查無，不寫成已核。2027 展會產品頁 no=217466 這次打開，廠商寫仕琦，產品寫 BB-12，頁上沒有再寫代理二字。發布前又以「BB-12 台灣代理」「BB-12 Taiwan distributor」複查，仍是仕琦頁。查核日 2026-12-31。",
+        "supplierCountry": "丹麥",
+        "supplierName": "Novonesis（原 Chr. Hansen。產品頁寫 BB-12 是 Chr. Hansen A/S 的商標，屬 Novonesis Group）",
+        "taiwanPartyName": "仕琦股份有限公司（BB-12 產品頁自述 Novonesis 台灣代理；首頁自述獨家代理。這次打開的 Novonesis 頁沒有點名仕琦）"
+      },
+      "tfda": {
+        "evidenceNotes": "乳酸菌（id 17499）有列，學名含 Bifidobacterium lactis 與 Bifidobacterium animalis subsp. lactis，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。BB-12 商品名是 0 筆。查詢日 2026-12-31。",
+        "lookupDate": "2026-12-31",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-31 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。乳雙歧桿菌依查詢助手 details id 17499，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。BB-12 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "BB-12",
+            "matchedName": "",
+            "note": "菌株商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Bifidobacterium animalis subsp. lactis",
+            "matchedName": "乳酸菌",
+            "note": "Bifidobacterium lactis 命中同一筆。",
+            "restrictionNote": "id 17499。學名 Bifidobacterium lactis, Bifidobacterium animalis subsp. lactis。部位菌體。備註：可供為食品原料或食品加工使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "BB-12",
+            "matchedName": "",
+            "note": "添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "BB-12",
+            "matchedName": "",
+            "note": "更新歷程沒有 BB-12。資料時間戳 2026-12-30 06:19。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 森永展商頁看到 BB536，再對菌株專頁、2013 年人體試驗、公開專利與登盛頁。Esflorin1 是另一株長雙歧桿菌，沒有併進這張卡。",
+        "scoutDate": "2026-12-31"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "森永臨床頁：寫 BB536 與排便、腸道菌相、免疫與杉花粉過敏有關。這是供應商頁的句子。",
+          "World Journal of Gastroenterology 2013，PMC3627880：管灌高齡住院病人、每日約 2.5×10^10 或 5×10^10 CFU、十六週。摘要寫低排便次數亞組的排便次數上升。",
+          "森永臨床頁轉述 Xiao 等人 2006：44 名杉花粉過敏成人、每日兩次共 5×10^10 CFU、十三週。摘要寫流鼻水與鼻塞分數下降。"
+        ],
+        "dosageNote": "10^10 級是文獻劑量，不是平台上限。乳酸菌列名沒有每日 CFU 限制。",
+        "suggestedDosage": "2013 年試驗用每日約 2.5×10^10 或 5×10^10 CFU。森永頁轉述的花粉試驗用每日 5×10^10 CFU。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "bb536",
+      "images": [
+        {
+          "caption": "森永益生菌原料站 BB536 頁的社群預覽圖。讀取日 2026-12-31 可下載，本地轉成 JPEG。",
+          "localPath": "assets/bb536-morinaga.jpg",
+          "source": "official_site",
+          "url": "https://morinagamilk-ingredients.com/app-files/img/symbol/ogp.png"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這篇已讀摘要、且寫明 BB536 的人體試驗。花粉與免疫句子來自森永臨床頁，對應論文這次沒有另開全文。",
+        "refs": [
+          {
+            "note": "World Journal of Gastroenterology 2013。PMC3627880。讀取日 2026-12-31。",
+            "title": "Modulatory effects of Bifidobacterium longum BB536 on defecation in elderly patients receiving enteral feeding",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3627880/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Bifidobacterium longum BB536",
+        "commonZh": "長雙歧桿菌 BB536",
+        "scientific": "Bifidobacterium longum subsp. longum BB536。森永頁寫 1969 年從健康嬰兒分離。平台乳酸菌這一筆的學名是 Bifidobacterium longum，部位菌體。",
+        "trade": "BB536（森永乳業的菌株商品名。登盛頁寫 Bifilon-50F。專利公開寫 NITE BP-02621，並寫同一細菌即 ATCC BAA-999。不是已收錄的 Esflorin1／CECT 7347）"
+      },
+      "patent": {
+        "note": "這次打開這件公開案。US7427499B2 寫的是 FERM BP-7787，頁上沒有 BB536，不寫進這張卡。",
+        "refs": [
+          {
+            "note": "2024-03-07 公開。申請人寫森永乳業。說明書寫 BB536 株寄存編號 NITE BP-02621，並寫同一細菌即 ATCC BAA-999。這次打開的是公開案，法律狀態寫 Pending。",
+            "title": "JP2024031727A Composition for activating plasmacytoid dendritic cells",
+            "url": "https://patents.google.com/patent/JP2024031727A/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-31",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global",
+          "title": "SupplySide Global 2026：Morinaga Nutritional Foods",
+          "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=154000&FromPage=Exhibitors.aspx&IndexInList=823&ListByBooth=true&Nav=False&ParentBoothID=",
+          "whatItContributes": "攤位 6557。品牌列寫 BB536、M-16V、B-3、M-63、LAC-Shield。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "supplier_site",
+          "publisher": "森永乳業",
+          "title": "B. longum BB536",
+          "url": "https://morinagamilk-ingredients.com/probiotics/bb536/",
+          "whatItContributes": "菌株專頁。寫 1969 年分離、FOSHU 與 GRAS。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "supplier_site",
+          "publisher": "森永乳業",
+          "title": "Clinical Efficacy | B. longum BB536",
+          "url": "https://morinagamilk-ingredients.com/probiotics/bb536/efficacy.html",
+          "whatItContributes": "轉述 2013 年排便試驗與花粉試驗劑量。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "paper",
+          "publisher": "World Journal of Gastroenterology",
+          "title": "BB536 defecation trial 2013",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3627880/",
+          "whatItContributes": "管灌高齡病人十六週。劑量與排便次數。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "JP2024031727A",
+          "url": "https://patents.google.com/patent/JP2024031727A/en",
+          "whatItContributes": "BB536／NITE BP-02621 與 ATCC BAA-999。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "other",
+          "publisher": "登盛企業",
+          "title": "登盛企業品牌原料 - 森永乳業",
+          "url": "https://www.masterasia.com.tw/content.php?id=6014",
+          "whatItContributes": "自述獨家名單含 BB536。Bifilon-50F。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "other",
+          "publisher": "登盛企業",
+          "title": "關於登盛",
+          "url": "https://www.masterasia.com.tw/content.php?id=5656",
+          "whatItContributes": "服務項目寫代理日本森永 BB536。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "other",
+          "publisher": "芳陞國際",
+          "title": "好好菌 森永BB536日本益生菌膠囊",
+          "url": "http://www.fwintl.com.tw/products003001.html",
+          "whatItContributes": "成品頁。寫日本森永原廠授權。成品採用不是原料代理契約。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-31 以 BB536、Bifilon-50F、長雙歧桿菌、Bifidobacterium longum、森永、Morinaga，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開森永 BB536 頁、臨床頁、SupplySide Global 2026 展商頁、登盛森永品牌頁、關於登盛、芳陞成品頁。登盛兩頁分別寫獨家與代理，都是該公司自述。這次打開的森永頁沒有點名台灣公司，不升格成原廠證實或獨家。芳陞是成品頁。發布前又以「BB536 台灣代理」「BB536 Taiwan distributor」複查，仍是登盛與成品頁。查核日 2026-12-31。",
+        "supplierCountry": "日本",
+        "supplierName": "森永乳業株式會社（Morinaga Milk Industry。SupplySide Global 2026 展商頁寫 Morinaga Nutritional Foods 為子公司）",
+        "taiwanPartyName": "登盛企業股份有限公司（森永品牌頁自述獨家益生菌名單含 BB536；關於登盛頁寫代理日本森永 BB536。芳陞國際成品頁寫日本森永原廠授權 BB536，成品採用不等於原料代理）"
+      },
+      "tfda": {
+        "evidenceNotes": "乳酸菌（id 17500）有列，學名 Bifidobacterium longum，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。BB536 商品名是 0 筆。查詢日 2026-12-31。",
+        "lookupDate": "2026-12-31",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-31 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。長雙歧桿菌依查詢助手 details id 17500，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。BB536 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "BB536",
+            "matchedName": "",
+            "note": "菌株商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Bifidobacterium longum",
+            "matchedName": "乳酸菌",
+            "note": "學名命中同一筆。",
+            "restrictionNote": "id 17500。學名 Bifidobacterium longum。部位菌體。備註：可供為食品原料或食品加工使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "BB536",
+            "matchedName": "",
+            "note": "添加物 0 筆。Bifidobacterium longum 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "BB536",
+            "matchedName": "",
+            "note": "更新歷程沒有 BB536。資料時間戳 2026-12-30 06:19。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "exhibition",
         "notes": "從 Fi Europe 2026 創新獎決選稿進入微康中文產品頁、兩篇便秘論文與 CN113875988A。平台只有 Bacillus coagulans 的乳酸菌列，沒有 BC99。嗜黏蛋白阿克曼菌是另一筆未確認項目，沒有併進來。",
         "scoutDate": "2026-11-26"
@@ -66422,6 +67755,211 @@ window.INGREDIENT_CATALOG = {
             "keyword": "聖羅勒",
             "matchedName": "",
             "note": "助手更新歷程（11/01–11/13）沒有這筆異動。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2026-05-07 歐洲獎項稿看到 HOWARU GI Complete 含 HN019，再對 IFF 菌株頁、2011 年人體試驗、US6379663B1 與呈定頁。BB-12 與 BPL1 是另外的乳雙歧桿菌株，沒有併進這張卡。",
+        "scoutDate": "2026-12-31"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "NutraIngredients 2026-05-07：HOWARU GI Complete 獲歐洲獎微生物相調節原料獎。配方寫五株，含 HN019。這是獎項稿的句子，試驗品不是 HN019 單株。",
+          "Scandinavian Journal of Gastroenterology 2011，PMC3171707：100 名功能性腸胃症狀成人、每日 1.8×10^9 或 17.2×10^9 CFU、十四日。摘要寫全腸道通過時間下降。",
+          "IFF 產品頁：消化健康支持劑量寫每日 20 億與 170 億 CFU HN019。這是供應商頁對 2011 年試驗的劑量寫法。"
+        ],
+        "dosageNote": "10^9 至 10^10 級是文獻與供應商頁劑量，不是平台上限。乳酸菌列名沒有每日 CFU 限制。2025 年法國功能性便秘試驗摘要寫 HN019 沒有優於安慰劑，這次只讀到 PubMed 摘要，不把 2011 年結果寫成所有便秘族群都有效。",
+        "suggestedDosage": "2011 年試驗用每日 1.8×10^9 或 17.2×10^9 CFU。IFF 頁寫每日 20 億與 170 億 CFU。呈定頁寫每日 18 億與 172 億。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "howaru-hn019",
+      "images": [
+        {
+          "caption": "IFF HOWARU HN019 產品頁菌株影像。讀取日 2026-12-31 可下載，為 JPEG。",
+          "localPath": "assets/hn019-iff.jpg",
+          "source": "official_site",
+          "url": "https://www.iff.com/wp-content/uploads/2025/09/IFF_HS_Our-Products_HOWARU_Signature-Strains_Strains_HN019.jpg"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這兩篇已讀摘要、且寫明 HN019 的人體試驗。結果方向不一致，都留下。",
+        "refs": [
+          {
+            "note": "Scandinavian Journal of Gastroenterology 2011。PMC3171707。讀取日 2026-12-31。",
+            "title": "Dose-response effect of Bifidobacterium lactis HN019 on whole gut transit time and functional gastrointestinal symptoms in adults",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3171707/"
+          },
+          {
+            "note": "PubMed 40320938。摘要寫 HN019 沒有優於安慰劑。讀取日 2026-12-31。",
+            "title": "Effect of an 8-Week Bifidobacterium lactis HN019 Supplementation on Functional Constipation",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40320938/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Bifidobacterium lactis HN019",
+        "commonZh": "乳雙歧桿菌 HN019",
+        "scientific": "Bifidobacterium animalis subsp. lactis HN019。IFF 與呈定頁寫 Bifidobacterium lactis HN019。平台乳酸菌這一筆的學名含 Bifidobacterium lactis 與 Bifidobacterium animalis subsp. lactis，部位菌體。",
+        "trade": "HOWARU HN019（IFF 的菌株商品名。頁上寫 HOWARU® HN019™ 與 Bifidobacterium lactis HN019™。專利寫 AGAL NM97/09513。不是已收錄的 BPL1，也不是 BB-12）"
+      },
+      "patent": {
+        "note": "這次打開這件美國專利。請求項同時列其他 HN 菌株，不把那些菌株併進這張卡。",
+        "refs": [
+          {
+            "note": "2002-04-30 核准。受讓人寫 New Zealand Dairy Board。說明書寫 HN019 寄存編號 AGAL NM97/09513，1997-08-18。讀取日 2026-12-31。",
+            "title": "US6379663B1 Immunity enhancing lactic acid bacteria",
+            "url": "https://patents.google.com/patent/US6379663B1/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-31",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "NutraIngredients Europe Awards 2026 winners announced!",
+          "url": "https://www.nutraingredients.com/Article/2026/05/07/nutraingredients-awards-2026-winners-announced/",
+          "whatItContributes": "2026-05-07。HOWARU GI Complete 配方點名 HN019。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "supplier_site",
+          "publisher": "IFF",
+          "title": "HOWARU HN019",
+          "url": "https://www.iff.com/health-sciences/our-products/howaru-hn019/",
+          "whatItContributes": "菌株專頁。寫消化、免疫、口腔方向與支持劑量。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "paper",
+          "publisher": "Scandinavian Journal of Gastroenterology",
+          "title": "HN019 transit trial 2011",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3171707/",
+          "whatItContributes": "100 人、十四日。通過時間。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "paper",
+          "publisher": "PubMed",
+          "title": "HN019 functional constipation trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40320938/",
+          "whatItContributes": "八週試驗摘要。主要終點沒有優於安慰劑。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US6379663B1",
+          "url": "https://patents.google.com/patent/US6379663B1/en",
+          "whatItContributes": "HN019／AGAL NM97/09513。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "other",
+          "publisher": "呈定企業",
+          "title": "順暢益生菌 HN019",
+          "url": "https://www.chending.com.tw/news-detail/HN019/",
+          "whatItContributes": "台灣原料說明頁。寫洽詢呈定。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "other",
+          "publisher": "呈定企業",
+          "title": "關於呈定",
+          "url": "https://www.chending.com.tw/about/",
+          "whatItContributes": "自述代理 IFF。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "other",
+          "publisher": "呈定企業",
+          "title": "經銷品牌",
+          "url": "https://www.chending.com.tw/brand/",
+          "whatItContributes": "把美國 IFF 列在經銷品牌。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "other",
+          "publisher": "呈定企業",
+          "title": "益生菌 Howaru",
+          "url": "https://www.chending.com.tw/cn/catalog-detail/probiotics-Howaru/",
+          "whatItContributes": "目錄列出 HOWARU Transit 與 HOWARU Smile。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "other",
+          "publisher": "三福生技／碧而優",
+          "title": "Balance 消化道機能益生菌240",
+          "url": "https://www.bio1.com.tw/products/howaru-balance-240-1",
+          "whatItContributes": "成品頁。含 HN019 與 NCFM。成品採用不是原料代理。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2026-12-31 以 HN019、HOWARU HN019、HOWARU Transit、HOWARU Smile、Bifidobacterium lactis HN019、IFF、Danisco，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 IFF HN019 頁、呈定 HOWARU 目錄、呈定 HN019 專頁、呈定經銷品牌頁、關於呈定、碧而優成品頁。呈定關於頁寫代理 IFF，經銷品牌頁寫美國 IFF，兩處用詞不一致，都留下。這次打開的 IFF 頁沒有點名呈定，不升格成原廠證實或獨家。碧而優是成品頁。發布前又以「HN019 台灣代理」「HOWARU Taiwan distributor」複查，仍是呈定與成品頁。查核日 2026-12-31。",
+        "supplierCountry": "美國",
+        "supplierName": "IFF Health Sciences（HOWARU 菌株。舊文獻亦見 Danisco、DuPont、Fonterra）",
+        "taiwanPartyName": "呈定企業有限公司（關於頁自述代理 IFF；經銷品牌頁把美國 IFF 列在經銷品牌；HN019 專頁寫洽詢呈定。三福生技碧而優成品含 HN019，成品採用不等於原料代理）"
+      },
+      "tfda": {
+        "evidenceNotes": "乳酸菌（id 17499）有列，學名含 Bifidobacterium lactis 與 Bifidobacterium animalis subsp. lactis，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。HN019 商品名是 0 筆。查詢日 2026-12-31。",
+        "lookupDate": "2026-12-31",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-31 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。乳雙歧桿菌依查詢助手 details id 17499，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。HN019 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "HN019",
+            "matchedName": "",
+            "note": "菌株商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Bifidobacterium lactis",
+            "matchedName": "乳酸菌",
+            "note": "學名命中同一筆。",
+            "restrictionNote": "id 17499。學名 Bifidobacterium lactis, Bifidobacterium animalis subsp. lactis。部位菌體。備註：可供為食品原料或食品加工使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "HN019",
+            "matchedName": "",
+            "note": "添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "HN019",
+            "matchedName": "",
+            "note": "更新歷程沒有 HN019。資料時間戳 2026-12-30 06:19。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -83189,6 +84727,198 @@ window.INGREDIENT_CATALOG = {
     {
       "discovery": {
         "channel": "industry_report",
+        "notes": "從 Future Market Insights 2026-11-17 的木寡糖市場頁看到 Longlive 與 PreticX，再對 AIDP、NXT、2015 年人體試驗與台灣一般木寡糖供應頁。菊糖、半乳寡糖與蔗果三糖是另外的原料。",
+        "scoutDate": "2026-12-31"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "AIDP 原料頁：寫 PreticX 可增加腸道雙歧桿菌，並寫臨床劑量低。這是經銷頁的句子。",
+          "Frontiers in Physiology 2015，PMC4528259：健康與前期糖尿病成人、每日 2 g XOS（2.8 g 的 70% 規格）、八週。摘要寫菌相改變；前期糖尿病組口服葡萄糖耐受試驗兩小時胰島素只有下降趨勢。試驗品寫龍力製造，沒有寫 PreticX 商品名。",
+          "NXT 目錄頁：寫每日 1,000–3,000 mg。這是目錄頁的區間。"
+        ],
+        "dosageNote": "2 g 是文獻劑量。1,000–3,000 mg 是目錄頁區間。平台木寡醣列名沒有每日毫克限制。",
+        "suggestedDosage": "2015 年試驗用每日 2 g XOS。NXT 頁寫每日 1,000–3,000 mg。新糖城頁寫木寡糖每日容許量 10 g，那是該公司表上的數字，不是 PreticX 規格。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "preticx",
+      "images": [
+        {
+          "caption": "NXT Ingredients 的 PreticX 目錄縮圖。讀取日 2026-12-31 可下載，為 JPEG。",
+          "localPath": "assets/preticx-nxt.jpg",
+          "source": "other",
+          "url": "https://nxtingredients.com/wp-content/uploads/2026/02/PRETICX-Thumbnail.jpg"
+        }
+      ],
+      "literature": {
+        "note": "人體資料是龍力木寡醣，AIDP 頁把 UCLA 研究算在 PreticX 名下。這張卡把兩處寫法都留下，不把菌相結果升成已證實的血糖療效。",
+        "refs": [
+          {
+            "note": "Frontiers in Physiology 2015。PMC4528259。試驗品寫龍力 XOS，沒有寫 PreticX。讀取日 2026-12-31。",
+            "title": "Xylooligosaccharide supplementation alters gut bacteria in both healthy and prediabetic adults: a pilot study",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4528259/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "xylooligosaccharide (corn cob)",
+        "commonZh": "木寡醣（玉米芯來源）",
+        "scientific": "不適用單一植物學名。平台木寡醣這一筆學名欄空白。UCLA 2015 年論文寫原料由玉米芯製成，製造商寫 Shandong Longlive。",
+        "trade": "PreticX（AIDP 在北美使用的商品名。頁上寫 PreticX®。製造寫山東龍力。不是已收錄的菊糖、半乳寡糖或蔗果三糖）"
+      },
+      "patent": {
+        "note": "這次打開這件組合專利。沒有把未打開的龍力製程專利寫進 refs。",
+        "refs": [
+          {
+            "note": "說明書寫 PreticX 是 AIDP 的木寡醣，70% 與 95% 規格。請求項是木寡醣與奇異果萃取的組合，不是 PreticX 本身的物質專利。讀取日 2026-12-31。",
+            "title": "US10881675B2",
+            "url": "https://patents.google.com/patent/US10881675B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-31",
+          "channel": "industry_report",
+          "publisher": "Future Market Insights",
+          "title": "Xylo-oligosaccharides (XOS) Market Size, Share, Trends 2036",
+          "url": "https://www.futuremarketinsights.com/reports/xylo-oligosaccharides-xos-market",
+          "whatItContributes": "2026-11-17 更新。寫 2026 年市場規模，並點名 Longlive 與 PreticX。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "supplier_site",
+          "publisher": "AIDP",
+          "title": "Ingredients Page / Ingredients",
+          "url": "https://ingredients.aidp.com/",
+          "whatItContributes": "PreticX 商品名、臨床支持與 GRAS 句子。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "other",
+          "publisher": "NXT Ingredients",
+          "title": "Preticx by AIDP",
+          "url": "https://nxtingredients.com/specialty-ingredient/preticx-by-aidp/",
+          "whatItContributes": "目錄寫每日 1,000–3,000 mg。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "paper",
+          "publisher": "Frontiers in Physiology",
+          "title": "XOS pilot study 2015",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4528259/",
+          "whatItContributes": "每日 2 g、八週。菌相與代謝標記。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US10881675B2",
+          "url": "https://patents.google.com/patent/US10881675B2/en",
+          "whatItContributes": "PreticX 規格與奇異果組合請求項。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "other",
+          "publisher": "新糖城科研",
+          "title": "食品級糖類",
+          "url": "https://www.sweettown.tw/auto_page.aspx?id=qqtxjdfwrdrt3",
+          "whatItContributes": "列出木寡糖與木寡糖漿。沒有寫 PreticX。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "other",
+          "publisher": "鉑銥貿易",
+          "title": "原料資訊",
+          "url": "https://www.platirid.com/product-info",
+          "whatItContributes": "列出木寡糖／XOS。沒有寫 PreticX。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "other",
+          "publisher": "美陸生技",
+          "title": "天然植物纖維95％木寡糖純粉",
+          "url": "https://www.awbio.com.tw/product_1209199.html",
+          "whatItContributes": "台灣販售頁。寫 95% 木寡糖純粉。沒有寫 PreticX。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "other",
+          "publisher": "若亞方舟國際貿易",
+          "title": "若亞方舟 木寡糖 中國 食品原料",
+          "url": "https://shop.noahsark.com.tw/product/1148",
+          "whatItContributes": "台灣原料販售頁。產地寫中國。沒有寫 PreticX。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-31 以 PreticX、PreticX®、木寡糖、木寡醣、XOS、xylooligosaccharide、AIDP、Longlive、龍力，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 AIDP 原料頁、NXT 目錄頁、Future Market Insights 市場頁、新糖城產品表、鉑銥原料表、美陸生技產品頁、若亞方舟產品頁。上述台灣頁是一般木寡糖，沒有寫 PreticX。同化合物不等於這個品牌的代理。勤裕營養部目錄頁這次打開沒有木寡醣字樣，不列入。發布前又以「PreticX 台灣代理」「木寡糖 台灣 經銷」「XOS Taiwan distributor」複查，仍沒有把 PreticX 寫成台灣原料代理的頁。查核日 2026-12-31。",
+        "supplierCountry": "美國（經銷）／中國（製造，論文與 TraceGains 寫法）",
+        "supplierName": "AIDP（北美經銷 PreticX）。製造寫山東龍力 Shandong Longlive Bio-Technology",
+        "taiwanPartyName": "新糖城科研企業股份有限公司（產品表列出木寡糖與木寡糖漿，沒有寫 PreticX）。鉑銥貿易（原料表列出木寡糖／XOS，沒有寫 PreticX）。美陸生技（販售 95% 木寡糖純粉，沒有寫 PreticX）。若亞方舟（販售中國產木寡糖原料，沒有寫 PreticX）。本次查無 PreticX 台灣代理"
+      },
+      "tfda": {
+        "evidenceNotes": "木寡醣（id 17353）有列，外文名 Xylooligosaccharide，學名與部位空白，備註空白，沒有未確認標記。PreticX 商品名是 0 筆。查詢日 2026-12-31。",
+        "lookupDate": "2026-12-31",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-31 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。木寡醣依查詢助手 details id 17353，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。PreticX 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "木寡醣",
+            "matchedName": "木寡醣",
+            "note": "木寡糖、Xylooligosaccharide 對到同一筆。",
+            "restrictionNote": "id 17353。外文名 Xylooligosaccharide。學名空白。部位空白。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "PreticX",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "木寡醣",
+            "matchedName": "",
+            "note": "添加物 0 筆。PreticX 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "木寡醣",
+            "matchedName": "",
+            "note": "更新歷程沒有木寡醣。資料時間戳 2026-12-30 06:19。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
         "notes": "從 Food Technology 2026-12-08 的適應原稿進入。稿點名的是 shilajit extract，沒有品牌。同段的蟲草菌絲體與絞股藍已經有別的卡。再對到 Natreon 的 PrimaVie 與 2016 年那篇用這個商品名的試驗。大醫生技的 Sensoril 是同一家公司的另一支原料。",
         "scoutDate": "2026-12-14"
       },
@@ -94374,6 +96104,208 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 GMI 2026 年 11 月的異麥芽寡糖市場頁看到 BioNeutra，再對 VitaFiber 產品頁、亞太經銷頁、2010 年人體試驗與台灣一般 IMO 供應頁。Palatinose 是異麥芽酮糖，Fibryxa 是異麥芽糊精，都不是這張卡。",
+        "scoutDate": "2026-12-31"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "BioNeutra 產品頁：寫 VitaFiber IMO 是益生元纖維，並寫可增加雙歧桿菌與乳酸桿菌。這是供應商頁的句子。",
+          "Nutritional Outlook 2012-05-23：轉述 BioNeutra 尚未發表的四周試驗，寫低劑量與高劑量都刺激雙歧桿菌與乳酸桿菌。稿上沒有寫克數。",
+          "Journal of Nutrition 2010，PMID 20624673：13 名便秘高齡者、每日 10 g 異麥芽寡糖、八週。摘要寫糞便雙歧桿菌上升。試驗品沒有寫 VitaFiber。"
+        ],
+        "dosageNote": "10 g 是一般異麥芽寡糖的文獻劑量。31.2 g 是供應商頁的耐受寫法。都不是平台上限。平台異麥芽寡糖列名沒有每日毫克限制。",
+        "suggestedDosage": "2010 年試驗用每日 10 g 異麥芽寡糖。BioNeutra 亞太頁寫耐受寫到每日 31.2 g。新糖城頁寫每日容許量 25 g。ClinicalTrials.gov NCT01462331 登記每日三次、每次 12 g 或 18 g，結果這次沒有讀到。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "vitafiber-imo",
+      "images": [
+        {
+          "caption": "BioNeutra 官網標誌。讀取日 2026-12-31 可下載，本地轉成 JPEG。圖面沒有印粉體。",
+          "localPath": "assets/vitafiber-bioneutra.jpg",
+          "source": "official_site",
+          "url": "https://static.wixstatic.com/media/cf83c4_8b118b6bb6de4e038405a688eb75e01b~mv2.png/v1/fill/w_558,h_102,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/BioNeutra-logo-colour-horizontal.png"
+        }
+      ],
+      "literature": {
+        "note": "人體資料是一般異麥芽寡糖。VitaFiber 四周試驗這次只讀到 2012 年新聞轉述，沒有打開期刊全文。",
+        "refs": [
+          {
+            "note": "Journal of Nutrition 2010。PMID 20624673。試驗品不是 VitaFiber。讀取日 2026-12-31。",
+            "title": "Long-term supplementation of isomalto-oligosaccharides improved colonic microflora profile, bowel function, and blood cholesterol levels in constipated elderly people",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/20624673/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "isomaltooligosaccharide (IMO)",
+        "commonZh": "異麥芽寡糖",
+        "scientific": "不適用單一植物學名。平台異麥芽寡糖這一筆學名欄空白。BioNeutra 頁寫由樹薯、豌豆或玉米澱粉經酵素轉化。",
+        "trade": "VitaFiber IMO（BioNeutra 的商品名。頁上寫 VitaFiber® IMO。不是已收錄的 Palatinose 或 Fibryxa）"
+      },
+      "patent": {
+        "note": "2026-12-31 沒有打開 BioNeutra 名下、且核過號碼的 VitaFiber 發明專利。所以不寫成有專利，也不寫成無。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-31",
+          "channel": "industry_report",
+          "publisher": "Global Market Insights",
+          "title": "Isomalto-oligosaccharide Market Size, Forecasts Report 2026-2035",
+          "url": "https://www.gminsights.com/industry-analysis/isomalto-oligosaccharide-market",
+          "whatItContributes": "2026 年 11 月。寫 2026 年市場規模，並點名 BioNeutra。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "supplier_site",
+          "publisher": "BioNeutra",
+          "title": "USA | BioNeutra North America Inc.",
+          "url": "https://www.bioneutra.ca/usa",
+          "whatItContributes": "VitaFiber IMO 規格、來源澱粉與應用。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "supplier_site",
+          "publisher": "BioNeutra",
+          "title": "ASIA PACIFIC | BioNeutra North America Inc.",
+          "url": "https://www.bioneutra.ca/asia-pacific",
+          "whatItContributes": "亞太經銷範圍與每日 31.2 g 耐受寫法。沒有列出台灣。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "news",
+          "publisher": "Nutritional Outlook",
+          "title": "Study Backs Prebiotic Effect of VitaFiber",
+          "url": "https://www.nutritionaloutlook.com/view/study-backs-prebiotic-effect-vitafiber",
+          "whatItContributes": "2012-05-23。轉述尚未發表的四周試驗。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "paper",
+          "publisher": "Journal of Nutrition",
+          "title": "IMO elderly trial 2010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20624673/",
+          "whatItContributes": "每日 10 g、八週。菌相與排便。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "other",
+          "publisher": "鉑銥貿易",
+          "title": "異麥芽寡醣 IMO",
+          "url": "https://www.platirid.com/imo",
+          "whatItContributes": "自述台灣區代理。沒有寫 VitaFiber。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "other",
+          "publisher": "新糖城科研",
+          "title": "食品級糖類",
+          "url": "https://www.sweettown.tw/auto_page.aspx?id=qqtxjdfwrdrt3",
+          "whatItContributes": "列出異麥芽寡糖。沒有寫 VitaFiber。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "other",
+          "publisher": "晟桂草本",
+          "title": "韓國異麥芽寡糖-韓國Bioligo™-IS850耐熱耐酸機能糖漿",
+          "url": "https://www.msunrich.com.tw/article_detail/195",
+          "whatItContributes": "自述代理韓國 Sajo CPK 的 Bioligo-IS850。不是 VitaFiber。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "other",
+          "publisher": "高仲企業",
+          "title": "異麥芽寡糖",
+          "url": "https://www.kenfirst.com.tw/Product_main.aspx?ContID=36&MenuID=23&UpMenuID=2",
+          "whatItContributes": "產品頁列出異麥芽寡糖，20KG。沒有寫 VitaFiber。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "other",
+          "publisher": "袺誠實業",
+          "title": "機能性原料 IMO",
+          "url": "http://www.jecheng.com.tw/index.php?action=products-detail&id=13",
+          "whatItContributes": "產品頁列出異麥芽寡糖 24 kg。沒有寫 VitaFiber。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "other",
+          "publisher": "詮亞股份有限公司",
+          "title": "異麥芽寡醣粉",
+          "url": "http://www.gabfood.com.tw/big5/products_show.php?category_sn=108&product_sn=335",
+          "whatItContributes": "產品頁列出異麥芽寡醣粉，10Kg。沒有寫 VitaFiber。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2026-12-31 以 VitaFiber、VitaFiber IMO、BioNeutra、異麥芽寡糖、異麥芽寡醣、IMO、isomaltooligosaccharide，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 BioNeutra 美國頁、亞太頁、GMI 市場頁、鉑銥 IMO 頁、新糖城產品表、晟桂 Bioligo 頁、高仲、袺誠、詮亞產品頁。BioNeutra 亞太頁這次讀到的經銷範圍寫印度、泰國、越南與菲律賓，沒有寫台灣。鉑銥自述台灣區代理，沒有寫原廠名稱，也沒有寫 VitaFiber。晟桂自述代理的是韓國 Bioligo，不是 VitaFiber。同化合物不等於這個品牌的代理。Myprotein 台灣站 VitaFiber 成品頁這次開啟是 404。家弘產品頁 503、生合 IMO 舊網址 404、新金山產品頁這次沒有列出 IMO，都不寫成已核供應。發布前又以「VitaFiber 台灣代理」「異麥芽寡糖 台灣 經銷」「IMO Taiwan distributor」複查，仍沒有把 VitaFiber 寫成台灣原料代理的頁。查核日 2026-12-31。",
+        "supplierCountry": "加拿大",
+        "supplierName": "BioNeutra North America Inc.（頁上寫 Edmonton, Alberta, Canada）",
+        "taiwanPartyName": "鉑銥貿易（IMO 頁自述台灣區代理，沒有寫 VitaFiber 或 BioNeutra）。新糖城科研（產品表列出異麥芽寡糖，沒有寫 VitaFiber）。晟桂草本（自述代理韓國 Sajo CPK 的 Bioligo-IS850，不是 VitaFiber）。高仲企業、袺誠實業、詮亞（產品頁列出異麥芽寡糖或異麥芽寡醣粉，沒有寫 VitaFiber）。本次查無 VitaFiber 台灣代理"
+      },
+      "tfda": {
+        "evidenceNotes": "異麥芽寡糖、異麥芽寡醣（id 17408）有列，外文名 Isomalto oligosaccharide，學名欄空白，沒有未確認標記。VitaFiber 商品名是 0 筆。查詢日 2026-12-31。",
+        "lookupDate": "2026-12-31",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2026-12-31 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。異麥芽寡糖依查詢助手 details id 17408，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。VitaFiber 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "異麥芽寡糖",
+            "matchedName": "異麥芽寡糖；異麥芽寡醣",
+            "note": "異麥芽寡醣命中同一筆。",
+            "restrictionNote": "id 17408。外文名 Isomalto oligosaccharide。學名空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "VitaFiber",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "異麥芽寡糖",
+            "matchedName": "",
+            "note": "添加物 0 筆。VitaFiber 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "異麥芽寡糖",
+            "matchedName": "",
+            "note": "更新歷程沒有異麥芽寡糖。資料時間戳 2026-12-30 06:19。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
       }
     },
     {

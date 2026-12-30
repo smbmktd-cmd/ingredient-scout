@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-31",
+  "example": false,
+  "title": "2026-12-31 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：BB-12、HN019 為新聞；BB536 為展覽；PreticX、VitaFiber IMO 為產業報導。BB536 不是已收錄的 Esflorin1。BB-12 與 HN019 不是已收錄的 BPL1。PreticX 不是菊糖、半乳寡糖或蔗果三糖。VitaFiber IMO 不是 Palatinose 或 Fibryxa。",
+  "picks": [
+    "bb536",
+    "bb-12",
+    "howaru-hn019",
+    "preticx",
+    "vitafiber-imo"
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": "bb536",
+  "example": false,
+  "names": {
+    "commonZh": "長雙歧桿菌 BB536",
+    "commonEn": "Bifidobacterium longum BB536",
+    "trade": "BB536（森永乳業的菌株商品名。登盛頁寫 Bifilon-50F。專利公開寫 NITE BP-02621，並寫同一細菌即 ATCC BAA-999。不是已收錄的 Esflorin1／CECT 7347）",
+    "scientific": "Bifidobacterium longum subsp. longum BB536。森永頁寫 1969 年從健康嬰兒分離。平台乳酸菌這一筆的學名是 Bifidobacterium longum，部位菌體。"
+  },
+  "supply": {
+    "supplierName": "森永乳業株式會社（Morinaga Milk Industry。SupplySide Global 2026 展商頁寫 Morinaga Nutritional Foods 為子公司）",
+    "supplierCountry": "日本",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "登盛企業股份有限公司（森永品牌頁自述獨家益生菌名單含 BB536；關於登盛頁寫代理日本森永 BB536。芳陞國際成品頁寫日本森永原廠授權 BB536，成品採用不等於原料代理）",
+    "relationshipNote": "2026-12-31 以 BB536、Bifilon-50F、長雙歧桿菌、Bifidobacterium longum、森永、Morinaga，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開森永 BB536 頁、臨床頁、SupplySide Global 2026 展商頁、登盛森永品牌頁、關於登盛、芳陞成品頁。登盛兩頁分別寫獨家與代理，都是該公司自述。這次打開的森永頁沒有點名台灣公司，不升格成原廠證實或獨家。芳陞是成品頁。發布前又以「BB536 台灣代理」「BB536 Taiwan distributor」複查，仍是登盛與成品頁。查核日 2026-12-31。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "乳酸菌（id 17500）有列，學名 Bifidobacterium longum，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。BB536 商品名是 0 筆。查詢日 2026-12-31。",
+    "lookupDate": "2026-12-31",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "BB536",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "菌株商品名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Bifidobacterium longum",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "id 17500。學名 Bifidobacterium longum。部位菌體。備註：可供為食品原料或食品加工使用。",
+        "unconfirmedSafety": false,
+        "note": "學名命中同一筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "BB536",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。Bifidobacterium longum 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "BB536",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 BB536。資料時間戳 2026-12-30 06:19。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-31 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。長雙歧桿菌依查詢助手 details id 17500，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。BB536 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "森永臨床頁：寫 BB536 與排便、腸道菌相、免疫與杉花粉過敏有關。這是供應商頁的句子。",
+      "World Journal of Gastroenterology 2013，PMC3627880：管灌高齡住院病人、每日約 2.5×10^10 或 5×10^10 CFU、十六週。摘要寫低排便次數亞組的排便次數上升。",
+      "森永臨床頁轉述 Xiao 等人 2006：44 名杉花粉過敏成人、每日兩次共 5×10^10 CFU、十三週。摘要寫流鼻水與鼻塞分數下降。"
+    ],
+    "suggestedDosage": "2013 年試驗用每日約 2.5×10^10 或 5×10^10 CFU。森永頁轉述的花粉試驗用每日 5×10^10 CFU。",
+    "dosageNote": "10^10 級是文獻劑量，不是平台上限。乳酸菌列名沒有每日 CFU 限制。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "JP2024031727A Composition for activating plasmacytoid dendritic cells",
+        "url": "https://patents.google.com/patent/JP2024031727A/en",
+        "note": "2024-03-07 公開。申請人寫森永乳業。說明書寫 BB536 株寄存編號 NITE BP-02621，並寫同一細菌即 ATCC BAA-999。這次打開的是公開案，法律狀態寫 Pending。"
+      }
+    ],
+    "note": "這次打開這件公開案。US7427499B2 寫的是 FERM BP-7787，頁上沒有 BB536，不寫進這張卡。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Modulatory effects of Bifidobacterium longum BB536 on defecation in elderly patients receiving enteral feeding",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3627880/",
+        "note": "World Journal of Gastroenterology 2013。PMC3627880。讀取日 2026-12-31。"
+      }
+    ],
+    "note": "這張卡標這篇已讀摘要、且寫明 BB536 的人體試驗。花粉與免疫句子來自森永臨床頁，對應論文這次沒有另開全文。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://morinagamilk-ingredients.com/app-files/img/symbol/ogp.png",
+      "localPath": "assets/bb536-morinaga.jpg",
+      "caption": "森永益生菌原料站 BB536 頁的社群預覽圖。讀取日 2026-12-31 可下載，本地轉成 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SupplySide Global 2026：Morinaga Nutritional Foods",
+      "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/eBooth.aspx?BoothID=154000&FromPage=Exhibitors.aspx&IndexInList=823&ListByBooth=true&Nav=False&ParentBoothID=",
+      "publisher": "SupplySide Global",
+      "channel": "exhibition",
+      "accessed": "2026-12-31",
+      "whatItContributes": "攤位 6557。品牌列寫 BB536、M-16V、B-3、M-63、LAC-Shield。"
+    },
+    {
+      "title": "B. longum BB536",
+      "url": "https://morinagamilk-ingredients.com/probiotics/bb536/",
+      "publisher": "森永乳業",
+      "channel": "supplier_site",
+      "accessed": "2026-12-31",
+      "whatItContributes": "菌株專頁。寫 1969 年分離、FOSHU 與 GRAS。"
+    },
+    {
+      "title": "Clinical Efficacy | B. longum BB536",
+      "url": "https://morinagamilk-ingredients.com/probiotics/bb536/efficacy.html",
+      "publisher": "森永乳業",
+      "channel": "supplier_site",
+      "accessed": "2026-12-31",
+      "whatItContributes": "轉述 2013 年排便試驗與花粉試驗劑量。"
+    },
+    {
+      "title": "BB536 defecation trial 2013",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3627880/",
+      "publisher": "World Journal of Gastroenterology",
+      "channel": "paper",
+      "accessed": "2026-12-31",
+      "whatItContributes": "管灌高齡病人十六週。劑量與排便次數。"
+    },
+    {
+      "title": "JP2024031727A",
+      "url": "https://patents.google.com/patent/JP2024031727A/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-31",
+      "whatItContributes": "BB536／NITE BP-02621 與 ATCC BAA-999。"
+    },
+    {
+      "title": "登盛企業品牌原料 - 森永乳業",
+      "url": "https://www.masterasia.com.tw/content.php?id=6014",
+      "publisher": "登盛企業",
+      "channel": "other",
+      "accessed": "2026-12-31",
+      "whatItContributes": "自述獨家名單含 BB536。Bifilon-50F。"
+    },
+    {
+      "title": "關於登盛",
+      "url": "https://www.masterasia.com.tw/content.php?id=5656",
+      "publisher": "登盛企業",
+      "channel": "other",
+      "accessed": "2026-12-31",
+      "whatItContributes": "服務項目寫代理日本森永 BB536。"
+    },
+    {
+      "title": "好好菌 森永BB536日本益生菌膠囊",
+      "url": "http://www.fwintl.com.tw/products003001.html",
+      "publisher": "芳陞國際",
+      "channel": "other",
+      "accessed": "2026-12-31",
+      "whatItContributes": "成品頁。寫日本森永原廠授權。成品採用不是原料代理契約。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2026-12-31",
+    "notes": "從 SupplySide Global 2026 森永展商頁看到 BB536，再對菌株專頁、2013 年人體試驗、公開專利與登盛頁。Esflorin1 是另一株長雙歧桿菌，沒有併進這張卡。"
+  }
+}

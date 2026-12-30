@@ -1,0 +1,176 @@
+{
+  "id": "bb-12",
+  "example": false,
+  "names": {
+    "commonZh": "動物雙歧桿菌乳亞種 BB-12",
+    "commonEn": "Bifidobacterium animalis subsp. lactis BB-12",
+    "trade": "BB-12（Chr. Hansen／Novonesis 的菌株商品名。頁上寫 BB-12™ 與 BB-12®。專利寫 DSM 15954。不是已收錄的 BPL1／CECT 8145）",
+    "scientific": "Bifidobacterium animalis subsp. lactis BB-12。Novonesis 頁亦寫 B. lactis BB-12。平台乳酸菌這一筆的學名含 Bifidobacterium lactis 與 Bifidobacterium animalis subsp. lactis，部位菌體。"
+  },
+  "supply": {
+    "supplierName": "Novonesis（原 Chr. Hansen。產品頁寫 BB-12 是 Chr. Hansen A/S 的商標，屬 Novonesis Group）",
+    "supplierCountry": "丹麥",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "仕琦股份有限公司（BB-12 產品頁自述 Novonesis 台灣代理；首頁自述獨家代理。這次打開的 Novonesis 頁沒有點名仕琦）",
+    "relationshipNote": "2026-12-31 以 BB-12、BB12、BB-12®、Bifidobacterium lactis、animalis subsp. lactis、Novonesis、Chr. Hansen，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Novonesis 產品頁、仕琦 BB-12 產品頁、仕琦首頁。仕琦產品頁寫「Novonesis 台灣代理」，首頁寫獨家代理，都是該公司自述。原廠頁沒有點名仕琦，不升格成原廠證實或獨家。2026 亞洲生技大展產品頁 no=209107 與參展商頁這次開啟顯示查無，不寫成已核。2027 展會產品頁 no=217466 這次打開，廠商寫仕琦，產品寫 BB-12，頁上沒有再寫代理二字。發布前又以「BB-12 台灣代理」「BB-12 Taiwan distributor」複查，仍是仕琦頁。查核日 2026-12-31。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "乳酸菌（id 17499）有列，學名含 Bifidobacterium lactis 與 Bifidobacterium animalis subsp. lactis，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。BB-12 商品名是 0 筆。查詢日 2026-12-31。",
+    "lookupDate": "2026-12-31",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "BB-12",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "菌株商品名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Bifidobacterium animalis subsp. lactis",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "id 17499。學名 Bifidobacterium lactis, Bifidobacterium animalis subsp. lactis。部位菌體。備註：可供為食品原料或食品加工使用。",
+        "unconfirmedSafety": false,
+        "note": "Bifidobacterium lactis 命中同一筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "BB-12",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "BB-12",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 BB-12。資料時間戳 2026-12-30 06:19。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-31 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。乳雙歧桿菌依查詢助手 details id 17499，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。BB-12 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "NutraIngredients 2026-05-21：PharmExtracta 的 iNatal 獲女性健康創新獎。配方含 BB-12 等四株。這是獎項稿的句子，試驗品是複方，不是 BB-12 單株。",
+      "British Journal of Nutrition 2015，PMC4657032：1248 名排便次數偏低成人、每日 10^9 或 10^10 CFU、四週。摘要寫平均排便次數高於安慰劑，兩劑效果相近。",
+      "Novonesis 產品頁：寫腸道與免疫方向，並寫嬰幼兒與成人都有研究。這是供應商頁的句子。"
+    ],
+    "suggestedDosage": "2015 年試驗用每日 1×10^9 或 1×10^10 CFU。仕琦這次打開的產品頁沒有另寫每日 CFU。",
+    "dosageNote": "10^9 至 10^10 CFU 是文獻劑量，不是平台上限。乳酸菌列名沒有每日 CFU 限制。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "EP2627198B1 Immunoadjuvant",
+        "url": "https://patents.google.com/patent/EP2627198B1/en",
+        "note": "受讓人寫 Chr. Hansen A/S。說明書與請求項寫 BB-12 寄存編號 DSM 15954。讀取日 2026-12-31。"
+      }
+    ],
+    "note": "這次打開這件歐洲專利。用途請求項是搭配流感疫苗的免疫反應，不把治療用途寫成食品功效。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effect of the probiotic strain Bifidobacterium animalis subsp. lactis, BB-12, on defecation frequency in healthy subjects with low defecation frequency and abdominal discomfort",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4657032/",
+        "note": "British Journal of Nutrition 2015。PMC4657032。ISRCTN18128385。讀取日 2026-12-31。"
+      }
+    ],
+    "note": "這張卡標這篇已讀摘要、且寫明 BB-12 的人體試驗。iNatal 是複方，不把該獎項稿的百分比算成 BB-12 單株結果。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.skyrich.com.tw/data/goods/1648103518XS93D_0.jpg",
+      "localPath": "assets/bb12-skyrich.jpg",
+      "caption": "仕琦 BB-12 產品頁圖。讀取日 2026-12-31 可下載，為 JPEG。這是台灣供應頁的圖。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Women’s health award winner aims to set new standard for microbiome support in pregnancy",
+      "url": "https://www.nutraingredients.com/Article/2026/05/21/womens-health-award-winner-aims-to-set-new-standard-for-microbiome-support-in-pregnancy/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2026-12-31",
+      "whatItContributes": "2026-05-21。iNatal 配方點名 Bifidobacterium animalis subsp. lactis BB-12。"
+    },
+    {
+      "title": "B. Lactis, BB-12",
+      "url": "https://www.novonesis.com/en/biosolutions/human-health/b-lactis-bb-12",
+      "publisher": "Novonesis",
+      "channel": "supplier_site",
+      "accessed": "2026-12-31",
+      "whatItContributes": "菌株專頁。寫 DSM 分類沿革與應用方向。"
+    },
+    {
+      "title": "BB-12 defecation trial 2015",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4657032/",
+      "publisher": "British Journal of Nutrition",
+      "channel": "paper",
+      "accessed": "2026-12-31",
+      "whatItContributes": "1248 人、四週。每日 10^9 或 10^10 CFU。"
+    },
+    {
+      "title": "EP2627198B1",
+      "url": "https://patents.google.com/patent/EP2627198B1/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2026-12-31",
+      "whatItContributes": "BB-12／DSM 15954。"
+    },
+    {
+      "title": "雙歧桿菌 BB-12",
+      "url": "https://www.skyrich.com.tw/product.php?act=view&no=32",
+      "publisher": "仕琦股份有限公司",
+      "channel": "other",
+      "accessed": "2026-12-31",
+      "whatItContributes": "自述 Novonesis 台灣代理。產品頁。"
+    },
+    {
+      "title": "仕琦股份有限公司",
+      "url": "https://www.skyrich.com.tw/",
+      "publisher": "仕琦股份有限公司",
+      "channel": "other",
+      "accessed": "2026-12-31",
+      "whatItContributes": "首頁自述獨家代理。並列 Novonesis 菌株。"
+    },
+    {
+      "title": "BB-12® 雙歧桿菌-仕琦股份有限公司-2027 亞洲美容保養．生技保健大展",
+      "url": "https://www.chanchao.com.tw/healthcos/visitorProductDetail.asp?no=217466",
+      "publisher": "展昭國際企業",
+      "channel": "exhibition",
+      "accessed": "2026-12-31",
+      "whatItContributes": "2027 展會產品頁。廠商寫仕琦，產品寫 BB-12。頁上沒有寫代理。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-31",
+    "notes": "從 NutraIngredients 2026-05-21 女性健康獎項稿看到 BB-12，再對 Novonesis 產品頁、2015 年人體試驗、EP2627198B1 與仕琦頁。BPL1 是另一株乳雙歧桿菌的熱處理規格，沒有併進這張卡。"
+  }
+}

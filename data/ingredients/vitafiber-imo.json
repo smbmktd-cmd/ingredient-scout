@@ -1,0 +1,202 @@
+{
+  "id": "vitafiber-imo",
+  "example": false,
+  "names": {
+    "commonZh": "異麥芽寡糖",
+    "commonEn": "isomaltooligosaccharide (IMO)",
+    "trade": "VitaFiber IMO（BioNeutra 的商品名。頁上寫 VitaFiber® IMO。不是已收錄的 Palatinose 或 Fibryxa）",
+    "scientific": "不適用單一植物學名。平台異麥芽寡糖這一筆學名欄空白。BioNeutra 頁寫由樹薯、豌豆或玉米澱粉經酵素轉化。"
+  },
+  "supply": {
+    "supplierName": "BioNeutra North America Inc.（頁上寫 Edmonton, Alberta, Canada）",
+    "supplierCountry": "加拿大",
+    "relationship": "unknown",
+    "taiwanPartyName": "鉑銥貿易（IMO 頁自述台灣區代理，沒有寫 VitaFiber 或 BioNeutra）。新糖城科研（產品表列出異麥芽寡糖，沒有寫 VitaFiber）。晟桂草本（自述代理韓國 Sajo CPK 的 Bioligo-IS850，不是 VitaFiber）。高仲企業、袺誠實業、詮亞（產品頁列出異麥芽寡糖或異麥芽寡醣粉，沒有寫 VitaFiber）。本次查無 VitaFiber 台灣代理",
+    "relationshipNote": "2026-12-31 以 VitaFiber、VitaFiber IMO、BioNeutra、異麥芽寡糖、異麥芽寡醣、IMO、isomaltooligosaccharide，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 BioNeutra 美國頁、亞太頁、GMI 市場頁、鉑銥 IMO 頁、新糖城產品表、晟桂 Bioligo 頁、高仲、袺誠、詮亞產品頁。BioNeutra 亞太頁這次讀到的經銷範圍寫印度、泰國、越南與菲律賓，沒有寫台灣。鉑銥自述台灣區代理，沒有寫原廠名稱，也沒有寫 VitaFiber。晟桂自述代理的是韓國 Bioligo，不是 VitaFiber。同化合物不等於這個品牌的代理。Myprotein 台灣站 VitaFiber 成品頁這次開啟是 404。家弘產品頁 503、生合 IMO 舊網址 404、新金山產品頁這次沒有列出 IMO，都不寫成已核供應。發布前又以「VitaFiber 台灣代理」「異麥芽寡糖 台灣 經銷」「IMO Taiwan distributor」複查，仍沒有把 VitaFiber 寫成台灣原料代理的頁。查核日 2026-12-31。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "異麥芽寡糖、異麥芽寡醣（id 17408）有列，外文名 Isomalto oligosaccharide，學名欄空白，沒有未確認標記。VitaFiber 商品名是 0 筆。查詢日 2026-12-31。",
+    "lookupDate": "2026-12-31",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "異麥芽寡糖",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "異麥芽寡糖；異麥芽寡醣",
+        "restrictionNote": "id 17408。外文名 Isomalto oligosaccharide。學名空白。",
+        "unconfirmedSafety": false,
+        "note": "異麥芽寡醣命中同一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "VitaFiber",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "異麥芽寡糖",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。VitaFiber 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "異麥芽寡糖",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有異麥芽寡糖。資料時間戳 2026-12-30 06:19。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2026-12-31 連線 consumer.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML。異麥芽寡糖依查詢助手 details id 17408，並以食藥署開放資料 InfoId 4 交叉看到同一筆列名。VitaFiber 在開放資料 0 筆。資料時間 2026-12-30 06:19。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "BioNeutra 產品頁：寫 VitaFiber IMO 是益生元纖維，並寫可增加雙歧桿菌與乳酸桿菌。這是供應商頁的句子。",
+      "Nutritional Outlook 2012-05-23：轉述 BioNeutra 尚未發表的四周試驗，寫低劑量與高劑量都刺激雙歧桿菌與乳酸桿菌。稿上沒有寫克數。",
+      "Journal of Nutrition 2010，PMID 20624673：13 名便秘高齡者、每日 10 g 異麥芽寡糖、八週。摘要寫糞便雙歧桿菌上升。試驗品沒有寫 VitaFiber。"
+    ],
+    "suggestedDosage": "2010 年試驗用每日 10 g 異麥芽寡糖。BioNeutra 亞太頁寫耐受寫到每日 31.2 g。新糖城頁寫每日容許量 25 g。ClinicalTrials.gov NCT01462331 登記每日三次、每次 12 g 或 18 g，結果這次沒有讀到。",
+    "dosageNote": "10 g 是一般異麥芽寡糖的文獻劑量。31.2 g 是供應商頁的耐受寫法。都不是平台上限。平台異麥芽寡糖列名沒有每日毫克限制。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "2026-12-31 沒有打開 BioNeutra 名下、且核過號碼的 VitaFiber 發明專利。所以不寫成有專利，也不寫成無。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Long-term supplementation of isomalto-oligosaccharides improved colonic microflora profile, bowel function, and blood cholesterol levels in constipated elderly people",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20624673/",
+        "note": "Journal of Nutrition 2010。PMID 20624673。試驗品不是 VitaFiber。讀取日 2026-12-31。"
+      }
+    ],
+    "note": "人體資料是一般異麥芽寡糖。VitaFiber 四周試驗這次只讀到 2012 年新聞轉述，沒有打開期刊全文。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://static.wixstatic.com/media/cf83c4_8b118b6bb6de4e038405a688eb75e01b~mv2.png/v1/fill/w_558,h_102,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/BioNeutra-logo-colour-horizontal.png",
+      "localPath": "assets/vitafiber-bioneutra.jpg",
+      "caption": "BioNeutra 官網標誌。讀取日 2026-12-31 可下載，本地轉成 JPEG。圖面沒有印粉體。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Isomalto-oligosaccharide Market Size, Forecasts Report 2026-2035",
+      "url": "https://www.gminsights.com/industry-analysis/isomalto-oligosaccharide-market",
+      "publisher": "Global Market Insights",
+      "channel": "industry_report",
+      "accessed": "2026-12-31",
+      "whatItContributes": "2026 年 11 月。寫 2026 年市場規模，並點名 BioNeutra。"
+    },
+    {
+      "title": "USA | BioNeutra North America Inc.",
+      "url": "https://www.bioneutra.ca/usa",
+      "publisher": "BioNeutra",
+      "channel": "supplier_site",
+      "accessed": "2026-12-31",
+      "whatItContributes": "VitaFiber IMO 規格、來源澱粉與應用。"
+    },
+    {
+      "title": "ASIA PACIFIC | BioNeutra North America Inc.",
+      "url": "https://www.bioneutra.ca/asia-pacific",
+      "publisher": "BioNeutra",
+      "channel": "supplier_site",
+      "accessed": "2026-12-31",
+      "whatItContributes": "亞太經銷範圍與每日 31.2 g 耐受寫法。沒有列出台灣。"
+    },
+    {
+      "title": "Study Backs Prebiotic Effect of VitaFiber",
+      "url": "https://www.nutritionaloutlook.com/view/study-backs-prebiotic-effect-vitafiber",
+      "publisher": "Nutritional Outlook",
+      "channel": "news",
+      "accessed": "2026-12-31",
+      "whatItContributes": "2012-05-23。轉述尚未發表的四周試驗。"
+    },
+    {
+      "title": "IMO elderly trial 2010",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20624673/",
+      "publisher": "Journal of Nutrition",
+      "channel": "paper",
+      "accessed": "2026-12-31",
+      "whatItContributes": "每日 10 g、八週。菌相與排便。"
+    },
+    {
+      "title": "異麥芽寡醣 IMO",
+      "url": "https://www.platirid.com/imo",
+      "publisher": "鉑銥貿易",
+      "channel": "other",
+      "accessed": "2026-12-31",
+      "whatItContributes": "自述台灣區代理。沒有寫 VitaFiber。"
+    },
+    {
+      "title": "食品級糖類",
+      "url": "https://www.sweettown.tw/auto_page.aspx?id=qqtxjdfwrdrt3",
+      "publisher": "新糖城科研",
+      "channel": "other",
+      "accessed": "2026-12-31",
+      "whatItContributes": "列出異麥芽寡糖。沒有寫 VitaFiber。"
+    },
+    {
+      "title": "韓國異麥芽寡糖-韓國Bioligo™-IS850耐熱耐酸機能糖漿",
+      "url": "https://www.msunrich.com.tw/article_detail/195",
+      "publisher": "晟桂草本",
+      "channel": "other",
+      "accessed": "2026-12-31",
+      "whatItContributes": "自述代理韓國 Sajo CPK 的 Bioligo-IS850。不是 VitaFiber。"
+    },
+    {
+      "title": "異麥芽寡糖",
+      "url": "https://www.kenfirst.com.tw/Product_main.aspx?ContID=36&MenuID=23&UpMenuID=2",
+      "publisher": "高仲企業",
+      "channel": "other",
+      "accessed": "2026-12-31",
+      "whatItContributes": "產品頁列出異麥芽寡糖，20KG。沒有寫 VitaFiber。"
+    },
+    {
+      "title": "機能性原料 IMO",
+      "url": "http://www.jecheng.com.tw/index.php?action=products-detail&id=13",
+      "publisher": "袺誠實業",
+      "channel": "other",
+      "accessed": "2026-12-31",
+      "whatItContributes": "產品頁列出異麥芽寡糖 24 kg。沒有寫 VitaFiber。"
+    },
+    {
+      "title": "異麥芽寡醣粉",
+      "url": "http://www.gabfood.com.tw/big5/products_show.php?category_sn=108&product_sn=335",
+      "publisher": "詮亞股份有限公司",
+      "channel": "other",
+      "accessed": "2026-12-31",
+      "whatItContributes": "產品頁列出異麥芽寡醣粉，10Kg。沒有寫 VitaFiber。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2026-12-31",
+    "notes": "從 GMI 2026 年 11 月的異麥芽寡糖市場頁看到 BioNeutra，再對 VitaFiber 產品頁、亞太經銷頁、2010 年人體試驗與台灣一般 IMO 供應頁。Palatinose 是異麥芽酮糖，Fibryxa 是異麥芽糊精，都不是這張卡。"
+  }
+}

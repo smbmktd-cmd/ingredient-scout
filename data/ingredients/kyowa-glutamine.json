@@ -1,0 +1,208 @@
+{
+  "id": "kyowa-glutamine",
+  "example": false,
+  "names": {
+    "commonZh": "左旋麩醯胺酸",
+    "commonEn": "L-glutamine",
+    "trade": "Kyowa Quality L-Glutamine（Kyowa Hakko 的發酵麩醯胺酸。美國頁寫 Cape Girardeau 廠。不是 Sustamine 丙胺醯麩醯胺酸，也不是添加物麩酸）",
+    "scientific": "不適用植物學名。化合物是 L-glutamine。平台添加物這一筆品名是麩醯胺酸，外文名 L-Glutamine。"
+  },
+  "supply": {
+    "supplierName": "Kyowa Hakko Bio Co., Ltd.（美國頁寫 Cape Girardeau, Missouri 廠）",
+    "supplierCountry": "日本（美國頁寫美國廠生產）",
+    "relationship": "unknown",
+    "taiwanPartyName": "亨元股份有限公司（關於頁寫早期為日本協和發酵工業在台獨家代理，現已轉型；沒有寫現行麩醯胺酸代理）。裕元興業股份有限公司（添加物登錄轉載頁寫麩醯胺酸輸入與販售，沒有寫 Kyowa）。輝富生技（原料頁廠牌寫 BioKyowa，沒有寫代理）。優諾生技（原料頁寫協和美國廠，該頁這次開啟 403）。赫而司、輝雄生研、良凱生醫是成品頁。本次關係待確認",
+    "relationshipNote": "2027-01-01 以 Kyowa、Kyowa Quality、BioKyowa、麩醯胺酸、左旋麩醯胺酸、L-Glutamine、協和，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Kyowa 美國新聞頁、協和日本胺基酸頁、亨元關於頁、裕元關係企業頁、添加物登錄轉載頁、輝富原料頁、赫而司成品頁、輝雄成品頁、良凱成品頁。亨元只寫早期獨家代理。裕元登錄沒有寫 Kyowa。輝富寫廠牌 BioKyowa，沒有寫代理。優諾頁 403，只見搜尋摘要。成品採用不是原料代理。發布前又以「Kyowa 麩醯胺酸 台灣代理」「L-Glutamine Taiwan distributor」複查，關係仍待確認。查核日 2027-01-01。"
+  },
+  "tfda": {
+    "usable": "listed_food_additive",
+    "evidenceNotes": "原料分頁麩醯胺酸、L-Glutamine、Kyowa 都是 0 筆。添加物命中麩醯胺酸（id 257），類別營養添加劑，可於各類食品中視實際需要適量使用，限制是補充食品中不足之營養素。查詢日 2027-01-01。",
+    "lookupDate": "2027-01-01",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "麩醯胺酸",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "原料 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "麩醯胺酸",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "麩醯胺酸",
+        "restrictionNote": "id 257。外文名 L-Glutamine。使用範圍：本品可於各類食品中視實際需要適量使用。使用限制：限於補充食品中不足之營養素。",
+        "unconfirmedSafety": false,
+        "note": "L-Glutamine、Glutamine 對到同一筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "Kyowa",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品相關詞 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "麩醯胺酸",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有麩醯胺酸。資料時間戳 2027-01-01 06:10。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2027-01-01 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。麩醯胺酸依查詢助手 details id 257。資料時間 2027-01-01 06:10。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Kyowa 美國新聞頁：寫腸道、免疫與肌肉方向。這是供應商頁的句子。",
+      "協和日本胺基酸頁：寫胃黏膜與免疫相關文獻題名。這次沒有逐篇打開那些論文。",
+      "Nature Cancer 2026：16 名晚期胰臟癌病人、臨床級麩醯胺酸最高每日 30 g、併用化療。摘要寫腫瘤縮小與存活，並寫這是單臂第一期試驗。"
+    ],
+    "suggestedDosage": "Nature Cancer 2026 試驗最高用每日 30 g。赫而司成品頁寫一般建議每日 20–30 g，那是成品頁句子。",
+    "dosageNote": "30 g 是該癌症試驗劑量，不是一般保健建議，也不是平台上限。添加物限制是補充食品中不足之營養素、視實際需要適量使用。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US8067211B2 Method for production of L-glutamine",
+        "url": "https://patents.google.com/patent/US8067211B2/en",
+        "note": "受讓人寫 Kyowa Hakko Bio。說明書寫生產 L-glutamine 的方法。讀取日 2027-01-01。"
+      }
+    ],
+    "note": "這次打開這件製程專利。早期 US3216906A 已過期，不寫進這張卡的現行保護結論。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "l-Glutamine in combination with first-line gemcitabine and nab-paclitaxel in advanced pancreatic ductal adenocarcinoma: an open-label, single-arm, phase 1 GlutaPanc trial",
+        "url": "https://www.nature.com/articles/s43018-026-01225-z",
+        "note": "Nature Cancer 2026。讀取日 2027-01-01。試驗品寫 Endari，沒有寫 Kyowa。"
+      }
+    ],
+    "note": "這張卡標這篇已讀摘要的人體試驗。試驗品不是 Kyowa 商品名，不把癌症結果寫成一般保健功效。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.hg-bio.com.tw/wp-content/uploads/2025/09/Key-Visual_BioKyowa｜L-Glutamine-1-1024x642.png",
+      "localPath": "assets/glutamine-kyowa.jpg",
+      "caption": "輝富生技 BioKyowa L-Glutamine 原料頁主視覺。讀取日 2027-01-01 可下載，本地轉成 JPEG。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glutamine Market Size, Share, Trends 2036",
+      "url": "https://www.futuremarketinsights.com/reports/glutamine-market",
+      "publisher": "Future Market Insights",
+      "channel": "industry_report",
+      "accessed": "2027-01-01",
+      "whatItContributes": "2026-11-17 更新。頁首寫 2026 年 1.627 億美元，表內寫 5.084 億美元，兩處數字不一致，都留下。"
+    },
+    {
+      "title": "Kyowa Hakko L-Glutamine featured in Healthy Origins",
+      "url": "https://kyowa-usa.com/news/post/kyowa-hakko-l-glutamine-featured-new-healthy-origins",
+      "publisher": "Kyowa Hakko USA",
+      "channel": "supplier_site",
+      "accessed": "2027-01-01",
+      "whatItContributes": "寫美國廠發酵生產與腸道、免疫句子。"
+    },
+    {
+      "title": "L-Glutamine 氨基酸ナビ",
+      "url": "https://www.kyowahakko-bio.co.jp/rd/aminonavi/function/modal_13.html",
+      "publisher": "協和發酵生化",
+      "channel": "supplier_site",
+      "accessed": "2027-01-01",
+      "whatItContributes": "寫條件性必需胺基酸與文獻題名。"
+    },
+    {
+      "title": "GlutaPanc trial 2026",
+      "url": "https://www.nature.com/articles/s43018-026-01225-z",
+      "publisher": "Nature Cancer",
+      "channel": "paper",
+      "accessed": "2027-01-01",
+      "whatItContributes": "16 人單臂第一期。最高每日 30 g。"
+    },
+    {
+      "title": "US8067211B2",
+      "url": "https://patents.google.com/patent/US8067211B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2027-01-01",
+      "whatItContributes": "Kyowa 麩醯胺酸製程。"
+    },
+    {
+      "title": "亨元關於頁",
+      "url": "https://www.llab.com.tw/about_tw_1.php",
+      "publisher": "亨元",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "寫早期為協和在台獨家代理。沒有寫現行麩醯胺酸。"
+    },
+    {
+      "title": "裕元興關係企業",
+      "url": "https://www.lynnbros-grp.com/affiliated_tw_1.php",
+      "publisher": "裕元興業",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "寫亨元早期為協和在台獨家代理。"
+    },
+    {
+      "title": "麩醯胺酸添加物登錄",
+      "url": "https://foodadditives.iwiki.tw/137350/",
+      "publisher": "食品添加物合法業者資訊網",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "裕元登錄麩醯胺酸。沒有寫 Kyowa。"
+    },
+    {
+      "title": "Plumino L-麩醯胺酸",
+      "url": "https://www.hg-bio.com.tw/products/l-glutamine/",
+      "publisher": "輝富生技",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "原料頁。廠牌寫 BioKyowa。沒有寫代理。"
+    },
+    {
+      "title": "赫而司固力他命問答",
+      "url": "https://shop.healthwomen.com.tw/pages/l-glutamine-qa",
+      "publisher": "赫而司",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "成品頁。寫協和美國廠與商標授權。成品採用不是原料代理。"
+    },
+    {
+      "title": "BodyBoss 優固命",
+      "url": "https://www.imperialbio.com.tw/products/l_glutamine-_powder_bodyboss",
+      "publisher": "輝雄生研",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "成品頁。寫 Kyowa Quality 原料。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2027-01-01",
+    "notes": "從 Future Market Insights 2026-11-17 麩醯胺酸市場頁進入，再對 Kyowa、Nature Cancer 2026、US8067211B2 與台灣原料及成品頁。Sustamine 是另一支二肽。"
+  }
+}

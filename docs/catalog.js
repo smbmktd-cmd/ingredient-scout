@@ -7,6 +7,1025 @@ window.INGREDIENT_CATALOG = {
         "exhibition",
         "industry_report"
       ],
+      "date": "2027-01-01",
+      "example": false,
+      "notes": "正式五筆。主管道：NCFM、CNCM I-745 為新聞；BLIS K12 為展覽；Hyben Vital 玫瑰果、Kyowa 麩醯胺酸為產業報導。NCFM 不是已收錄的 HN019。CNCM I-745 不是 SB-55。BLIS K12 不是嗜熱鏈球菌列名本身。玫瑰果不是犬薔薇莖葉。麩醯胺酸不是 Sustamine。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2026-05-07 歐洲獎項稿看到 HOWARU GI Complete 含 NCFM，再對 IFF 菌株頁、2009 年兒童試驗、EP1796698B1 與呈定頁。HN019 與 La-14 是另外的菌株，沒有併進這張卡。",
+            "scoutDate": "2027-01-01"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "IFF NCFM 頁：寫消化與免疫方向，並寫單株與複方都有人體試驗。這是供應商頁的句子。",
+              "Pediatrics 2009，PMID 19651563：326 名 3–5 歲兒童、NCFM 單株或搭配 Bi-07、每日兩次、六個月。摘要寫單株組發燒發生率相對安慰劑下降 53.0%，咳嗽下降 41.4%。",
+              "IFF 頁轉述消化支持劑量寫每日 10 億至 100 億 CFU NCFM。這是供應商頁對文獻的劑量寫法。"
+            ],
+            "dosageNote": "10^9 至 10^10 級是文獻與供應商頁劑量，不是平台上限。乳酸菌列名沒有每日 CFU 限制。2009 年試驗同時有單株與複方組，不把複方結果寫成 NCFM 單株的效果。",
+            "suggestedDosage": "2009 年兒童試驗是每日兩次。IFF 頁寫消化支持每日 10 億至 100 億 CFU NCFM。碧而優成品頁寫成人每日 1 包、每包合計 240 億，那是 NCFM 加 HN019 的成品量。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "howaru-ncfm",
+          "images": [
+            {
+              "caption": "IFF HOWARU NCFM 產品頁菌株影像。讀取日 2027-01-01 可下載，為 JPEG。",
+              "localPath": "assets/ncfm-iff.jpg",
+              "source": "official_site",
+              "url": "https://www.iff.com/wp-content/uploads/2025/09/IFF_HS_Our-Products_HOWARU_Signature-Strains_Strains_NCFM.jpg"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這篇已讀摘要、且寫明 NCFM 的人體試驗。消化句子來自 IFF 頁，對應論文這次沒有另開全文。",
+            "refs": [
+              {
+                "note": "Pediatrics 2009。PMID 19651563。讀取日 2027-01-01。",
+                "title": "Probiotic effects on cold and influenza-like symptom incidence and duration in children",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/19651563/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Lactobacillus acidophilus NCFM",
+            "commonZh": "嗜酸乳桿菌 NCFM",
+            "scientific": "Lactobacillus acidophilus NCFM。IFF 頁寫 1970 年代早期從人體分離。平台乳酸菌這一筆的學名是 Lactobacillus acidophilus，部位菌體。",
+            "trade": "HOWARU NCFM（IFF 的菌株商品名。頁上寫 HOWARU® NCFM® 與 Lactobacillus acidophilus NCFM®。專利寫 ATCC PTA-4797。不是已收錄的 HN019，也不是 La-14）"
+          },
+          "patent": {
+            "note": "這次打開這件歐洲專利。EP2605669B1 也寫 NCFM 於 2003-01-03 寄存 ATCC PTA-4797。沒有把未打開的其他 NCFM 專利寫進 refs。",
+            "refs": [
+              {
+                "note": "請求項寫 ATCC PTA-4797，亦稱 Lactobacillus acidophilus NCFM。說明書寫該株由 Rhodia Chimie 寄存。讀取日 2027-01-01。",
+                "title": "EP1796698B1 Strain of Lactobacillus acidophilus having analgesic properties in the gastrointestinal system",
+                "url": "https://patents.google.com/patent/EP1796698B1/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2027-01-01",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "NutraIngredients Europe Awards 2026 winners announced!",
+              "url": "https://www.nutraingredients.com/Article/2026/05/07/nutraingredients-awards-2026-winners-announced/",
+              "whatItContributes": "2026-05-07。HOWARU GI Complete 配方點名 NCFM。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "supplier_site",
+              "publisher": "IFF",
+              "title": "HOWARU NCFM",
+              "url": "https://www.iff.com/health-sciences/our-products/howaru-ncfm/",
+              "whatItContributes": "菌株專頁。寫消化、免疫方向與支持劑量。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "paper",
+              "publisher": "Pediatrics",
+              "title": "NCFM cold symptom trial 2009",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/19651563/",
+              "whatItContributes": "326 名兒童、六個月。發燒與咳嗽發生率。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "EP1796698B1",
+              "url": "https://patents.google.com/patent/EP1796698B1/en",
+              "whatItContributes": "NCFM／ATCC PTA-4797。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "呈定企業",
+              "title": "益生菌 Howaru",
+              "url": "https://www.chending.com.tw/cn/catalog-detail/probiotics-Howaru/",
+              "whatItContributes": "目錄列出 HOWARU Dophilus。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "呈定企業",
+              "title": "關於呈定",
+              "url": "https://www.chending.com.tw/about/",
+              "whatItContributes": "自述代理 IFF。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "呈定企業",
+              "title": "經銷品牌",
+              "url": "https://www.chending.com.tw/brand/",
+              "whatItContributes": "把美國 IFF 列在經銷品牌。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "三福生技／碧而優",
+              "title": "Balance 消化道機能益生菌240",
+              "url": "https://www.bio1.com.tw/products/howaru-balance-240-1",
+              "whatItContributes": "成品頁。含 NCFM 與 HN019。成品採用不是原料代理。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "華儀生研",
+              "title": "美迪美思-高機能益生菌",
+              "url": "http://www.hua-yi-bio.com/product_inside.php?pid=86",
+              "whatItContributes": "成品頁。寫 NCFM 原料來自美國 Danisco。成品採用不是原料代理。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2027-01-01 以 NCFM、HOWARU NCFM、HOWARU Dophilus、Lactobacillus acidophilus NCFM、嗜酸乳桿菌、IFF、Danisco，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 IFF NCFM 頁、呈定 HOWARU 目錄、關於呈定、呈定經銷品牌頁、碧而優 Balance 成品頁、華儀成品頁。呈定關於頁寫代理 IFF，經銷品牌頁寫美國 IFF，兩處用詞不一致，都留下。這次打開的 IFF 頁沒有點名呈定，不升格成原廠證實或獨家。碧而優與華儀是成品頁。發布前又以「NCFM 台灣代理」「HOWARU NCFM Taiwan distributor」複查，仍是呈定與成品頁。查核日 2027-01-01。",
+            "supplierCountry": "美國",
+            "supplierName": "IFF Health Sciences（HOWARU 菌株。舊文獻亦見 Danisco、DuPont）",
+            "taiwanPartyName": "呈定企業有限公司（關於頁自述代理 IFF；經銷品牌頁把美國 IFF 列在經銷品牌；HOWARU 目錄列出 HOWARU Dophilus。碧而優成品含 NCFM，華儀成品寫原料來自 Danisco NCFM，成品採用不等於原料代理）"
+          },
+          "tfda": {
+            "evidenceNotes": "乳酸菌（id 17502）有列，學名 Lactobacillus acidophilus，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。NCFM 商品名是 0 筆。查詢日 2027-01-01。",
+            "lookupDate": "2027-01-01",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2027-01-01 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。嗜酸乳桿菌依查詢助手 details id 17502。NCFM 在助手 0 筆。資料時間 2027-01-01 06:10。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "NCFM",
+                "matchedName": "",
+                "note": "菌株商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Lactobacillus acidophilus",
+                "matchedName": "乳酸菌",
+                "note": "學名命中同一筆。中文「嗜酸乳桿菌」是 0 筆。",
+                "restrictionNote": "id 17502。學名 Lactobacillus acidophilus。部位菌體。備註：可供為食品原料或食品加工使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "NCFM",
+                "matchedName": "",
+                "note": "添加物 0 筆。Lactobacillus acidophilus 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "NCFM",
+                "matchedName": "",
+                "note": "更新歷程沒有 NCFM。資料時間戳 2027-01-01 06:10。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2026-02-02 成品稿看到 Saccharomyces boulardii，再對 Florastor、Biocodex、2015 年統合分析、US7799328B2 與台灣藥品及 SB-55 原料頁。SB-55 不是 CNCM I-745。",
+            "scoutDate": "2027-01-01"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Florastor 醫護頁：寫降低抗生素相關腹瀉風險，並寫菌株專一。這是成品頁的句子。",
+              "Alimentary Pharmacology & Therapeutics 2015，PMID 26216624：二十一項隨機試驗、4780 人。摘要寫抗生素相關腹瀉風險由 18.7% 降到 8.5%。這篇寫的是 S. boulardii，沒有限定 CNCM I-745。",
+              "食藥署億活評估報告：適應症寫緩解輕度急性腹瀉。報告寫預防抗生素相關腹瀉的效益沒有成立，沒有核准這個適應症。"
+            ],
+            "dosageNote": "250 mg 是成品與藥品標示。平台啤酒酵母列名沒有每日毫克限制。藥品適應症不能直接寫成食品功效。",
+            "suggestedDosage": "加拿大 Florastor 頁寫每粒 250 mg、25 億 CFU，成人與兩歲以上每日 2–4 粒。台灣億活評估報告寫成人每次 1–2 粒、使用少於一週，那是藥品用法。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "boulardii-cncm-i745",
+          "images": [
+            {
+              "caption": "Florastor 醫護頁的品牌圖。讀取日 2027-01-01 可下載，為 JPEG。",
+              "localPath": "assets/boulardii-florastor.jpg",
+              "source": "official_site",
+              "url": "https://cdn.shopify.com/s/files/1/0887/1693/5474/files/social.jpg?v=1727287066"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這篇已讀摘要的人體統合分析。統合分析沒有限定 CNCM I-745，Florastor 頁把結果算在該菌株名下，兩處都留下。",
+            "refs": [
+              {
+                "note": "Alimentary Pharmacology & Therapeutics 2015。PMID 26216624。讀取日 2027-01-01。",
+                "title": "Systematic review with meta-analysis: Saccharomyces boulardii in the prevention of antibiotic-associated diarrhoea",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/26216624/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Saccharomyces boulardii CNCM I-745",
+            "commonZh": "布拉酵母 CNCM I-745",
+            "scientific": "Saccharomyces boulardii CNCM I-745。Biocodex 頁寫寄存於巴斯德研究所。平台啤酒酵母這一筆的學名是 Saccharomyces boulardii，部位菌體。",
+            "trade": "Florastor（北美成品名。台灣藥品名是億活／Bioflor。原廠寫 Saccharomyces boulardii CNCM I-745®。專利亦寫 ATCC 74012。不是創百頁的 SB-55，也不是已收錄的啤酒酵母發酵物 EpiCor）"
+          },
+          "patent": {
+            "note": "這次打開這件美國專利。請求項是發炎性腸病體重相關用途，不是菌株本身的物質專利。",
+            "refs": [
+              {
+                "note": "受讓人寫 Biocodex。說明書寫 CNCM I-745（1988-03-28）與 ATCC 74012（1990-07-18）。讀取日 2027-01-01。",
+                "title": "US7799328B2 Method for treating weight loss in patients suffering from inflammatory bowel diseases",
+                "url": "https://patents.google.com/patent/US7799328B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2027-01-01",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "Active nutrition launches go ageless, clean and convenient",
+              "url": "https://www.nutraingredients.com/Article/2026/02/02/innovations-and-expansions-in-active-nutrition-supplements/",
+              "whatItContributes": "2026-02-02。BioAthletic 成品寫含 Saccharomyces boulardii，沒有寫 CNCM I-745。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "supplier_site",
+              "publisher": "Florastor",
+              "title": "There is no substitute for Florastor",
+              "url": "https://florastorhcp.com/pages/saccharomyces-boulardii-cncm-i-745",
+              "whatItContributes": "寫只有 Florastor 含 CNCM I-745，並列臨床方向。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "supplier_site",
+              "publisher": "Biocodex",
+              "title": "Taking care of microbiota",
+              "url": "https://www.biocodex.com/en/our-focus/biocodex-microbiota-care/",
+              "whatItContributes": "菌株寄存與 1953 年上市句子。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "paper",
+              "publisher": "Alimentary Pharmacology & Therapeutics",
+              "title": "S. boulardii antibiotic-associated diarrhoea meta-analysis 2015",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/26216624/",
+              "whatItContributes": "二十一項試驗。腹瀉風險下降。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US7799328B2",
+              "url": "https://patents.google.com/patent/US7799328B2/en",
+              "whatItContributes": "CNCM I-745 與 ATCC 74012。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "衛生福利部食品藥物管理署",
+              "title": "億活膠囊評估報告",
+              "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f638331459436438264&type=2",
+              "whatItContributes": "藥品許可。申請商寫微功。適應症是緩解輕度急性腹瀉。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "創百",
+              "title": "SB-55 Boulardii",
+              "url": "https://www.chambio.com/products/sacchromyces-boulardii-sb-55/",
+              "whatItContributes": "台灣原料頁。寫 SB-55，不是 CNCM I-745。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "林鼎生技",
+              "title": "食品原料",
+              "url": "https://lindin168.com/zh/material-zh-cn",
+              "whatItContributes": "列出 SB-55。沒有寫 CNCM I-745。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "麗豐實業",
+              "title": "保健食品原料",
+              "url": "https://tw.newbellus.com/shop/health-supplement-ingredients-50",
+              "whatItContributes": "列出布拉帝酵母菌。沒有寫 CNCM I-745。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2027-01-01 以 CNCM I-745、Florastor、Ultra-Levure、Bioflor、億活、布拉酵母、Saccharomyces boulardii、Biocodex，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Biocodex 頁、Florastor 菌株頁、食藥署億活評估報告、創百 SB-55 頁、林鼎原料表、麗豐原料表。微功與和聯出現在藥品許可資料，兩處申請商不一致，都留下；藥品許可不是食品原料代理。SB-55 是另一株布拉酵母。同菌種不等於這個菌株的代理。發布前又以「CNCM I-745 台灣代理」「Florastor Taiwan distributor」「布拉酵母 台灣 經銷」複查，仍沒有把 CNCM I-745 寫成台灣食品原料代理的頁。查核日 2027-01-01。",
+            "supplierCountry": "法國",
+            "supplierName": "Biocodex（Gentilly, France。Florastor 與 Bioflor 都是該公司菌株的成品名）",
+            "taiwanPartyName": "微功商行有限公司（食藥署評估報告寫億活膠囊申請商；主成分 Saccharomyces boulardii CNCM I-745）。和聯生技藥業股份有限公司（藥品資料轉載頁把億活散申請商寫成和聯）。創百（原料頁寫 SB-55，不是 CNCM I-745）。林鼎（原料表寫 SB-55）。麗豐（原料表列出布拉帝酵母菌，沒有寫 CNCM I-745）。本次查無 CNCM I-745 台灣食品原料代理"
+          },
+          "tfda": {
+            "evidenceNotes": "啤酒酵母（id 17605）有列，學名 Saccharomyces boulardii，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。CNCM I-745 與 Florastor 是 0 筆。台灣另有億活藥品許可，那不是這筆食品原料列名。查詢日 2027-01-01。",
+            "lookupDate": "2027-01-01",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2027-01-01 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。布拉酵母依查詢助手 details id 17605。CNCM I-745 在助手 0 筆。資料時間 2027-01-01 06:10。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "boulardii",
+                "matchedName": "啤酒酵母",
+                "note": "學名命中這一筆。",
+                "restrictionNote": "id 17605。學名 Saccharomyces boulardii。部位菌體。備註：可供為食品原料或食品加工使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "CNCM I-745",
+                "matchedName": "",
+                "note": "菌株編號 0 筆。Florastor 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "boulardii",
+                "matchedName": "",
+                "note": "添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "boulardii",
+                "matchedName": "",
+                "note": "更新歷程沒有 boulardii。資料時間戳 2027-01-01 06:10。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 BLIS 展商頁看到 BLIS K12，再對菌株頁、2014 與 2023 年人體試驗、US6773912B1 與台灣原料及成品頁。嗜熱鏈球菌列名不是這株 K12。",
+            "scoutDate": "2027-01-01"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "BLIS K12 頁：寫口腔、咽喉與口氣方向，並寫可抑制多種相關細菌。這是供應商頁的句子。",
+              "Drug, Healthcare and Patient Safety 2014：61 名反覆鏈球菌咽喉感染兒童，31 人每日含錠、不少於 10 億 CFU、九十日。摘要寫鏈球菌咽部感染次數下降。試驗品寫 Bactoblis。",
+              "JAMA Network Open 2023：827 名日間托育兒童、每日 10 億 CFU、六個月。摘要寫沒有降低急性中耳炎發生。"
+            ],
+            "dosageNote": "10 億 CFU 是文獻劑量。含片數字是成品頁。平台沒有 K12 列名，沒有每日 CFU 限制。2023 年中耳炎結果與供應商頁的耳部句子方向不同，都留下。",
+            "suggestedDosage": "2014 年試驗用每日不少於 10 億 CFU。2023 年中耳炎試驗用每日 10 億 CFU。BLIS 成品含片頁寫每粒至少 25 億或 12.5 億 CFU，每日 1–2 粒。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "blis-k12",
+          "images": [
+            {
+              "caption": "BLIS 原料頁的培養皿影像。讀取日 2027-01-01 可下載，本地轉成 JPEG。",
+              "localPath": "assets/blis-k12.jpg",
+              "source": "official_site",
+              "url": "https://blis.co.nz/wp-content/uploads/2026/01/17-scaled.png"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這兩篇已讀摘要、且寫明 K12 的人體試驗。結果方向不一致，都留下。",
+            "refs": [
+              {
+                "note": "Drug, Healthcare and Patient Safety 2014。讀取日 2027-01-01。",
+                "title": "Use of Streptococcus salivarius K12 in the prevention of streptococcal and viral pharyngotonsillitis in children",
+                "url": "https://www.dovepress.com/use-of-streptococcus-salivarius-k12-in-the-prevention-of-streptococcal-peer-reviewed-fulltext-article-DHPS"
+              },
+              {
+                "note": "JAMA Network Open 2023。主要終點沒有下降。讀取日 2027-01-01。",
+                "title": "Streptococcus salivarius Probiotics to Prevent Acute Otitis Media in Children",
+                "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2811238"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "Streptococcus salivarius K12",
+            "commonZh": "唾液鏈球菌 K12",
+            "scientific": "Streptococcus salivarius K12。BLIS 頁寫從健康兒童口腔分離。平台乳酸菌有一筆學名寫 Streptococcus thermophilus 與 Streptococcus salivarius subsp. thermophilus，沒有寫 K12，也沒有單列 Streptococcus salivarius。",
+            "trade": "BLIS K12（BLIS Technologies 的菌株商品名。頁上寫 BLIS K12™。專利寫 DSM 13084。Probi 頁註明在中國被命名為唾液鏈球菌嗜熱亞種。不是已收錄的嗜熱鏈球菌列名本身）"
+          },
+          "patent": {
+            "note": "這次打開這件美國專利。請求項同時列 K30／DSM 13085，不把 K30 併進這張卡。",
+            "refs": [
+              {
+                "note": "受讓人寫 University of Otago 與 BLIS Technologies。說明書寫 K12 寄存 DSM 13084，1999-10-08。讀取日 2027-01-01。",
+                "title": "US6773912B1 Lantibiotic",
+                "url": "https://patents.google.com/patent/US6773912B1/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2027-01-01",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global",
+              "title": "SupplySide Global 2026：Blis Technologies Ltd",
+              "url": "https://attendees.supplysideshow.com/event/supplyside-global-2026-1/exhibitor/RXhoaWJpdG9yXzI1MTMwOTU=",
+              "whatItContributes": "攤位 6253-A。展品列寫 BLIS K12 Oral Probiotic Ingredient。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "supplier_site",
+              "publisher": "BLIS Technologies",
+              "title": "BLIS K12",
+              "url": "https://blis.co.nz/blis-k12/",
+              "whatItContributes": "菌株專頁。寫口腔、咽喉與口氣方向。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "supplier_site",
+              "publisher": "BLIS Technologies",
+              "title": "Ingredients",
+              "url": "https://blis.co.nz/ingredients/",
+              "whatItContributes": "寫冷凍乾燥原料粉、紐西蘭製造。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "paper",
+              "publisher": "Drug, Healthcare and Patient Safety",
+              "title": "K12 pharyngitis trial 2014",
+              "url": "https://www.dovepress.com/use-of-streptococcus-salivarius-k12-in-the-prevention-of-streptococcal-peer-reviewed-fulltext-article-DHPS",
+              "whatItContributes": "兒童九十日。咽部感染次數。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "paper",
+              "publisher": "JAMA Network Open",
+              "title": "K12 otitis media trial 2023",
+              "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2811238",
+              "whatItContributes": "827 名兒童。中耳炎主要終點沒有下降。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US6773912B1",
+              "url": "https://patents.google.com/patent/US6773912B1/en",
+              "whatItContributes": "K12／DSM 13084。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "Probi",
+              "title": "Probi acquires newly issued shares in Blis Technologies",
+              "url": "https://www.probi.com/press-releases/2021/07/probi-acquires-newly-issued-shares-in-new-zealands-blis-technologies-and-enters-into-a-strategic-partnership/",
+              "whatItContributes": "2021-07-06。授權與經銷，Probi 可製造並供應。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "麥司克",
+              "title": "BLIS K12™口腔益生菌",
+              "url": "https://www.maxcarecorp.com/%E5%8F%A3%E8%85%94%E7%9B%8A%E7%94%9F%E8%8F%8C",
+              "whatItContributes": "台灣原料頁。沒有寫代理或經銷。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "大醫生技",
+              "title": "BLIS K12",
+              "url": "https://www.greencome.com.tw/BLIS_K12",
+              "whatItContributes": "成品頁。寫原廠授權原料。成品採用不是原料代理。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "生輝實業",
+              "title": "口腔益生菌及腸道健康",
+              "url": "http://www.biovirx.com.tw/?page_id=442",
+              "whatItContributes": "介紹頁寫 BLIS K12。沒有寫代理。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "Probi",
+              "title": "普諾碧 Blis",
+              "url": "https://probi.com.tw/health-solutions/probiotic-portfolio/blis-by-probi/",
+              "whatItContributes": "中文站列出 BLIS K12。聯絡處寫新加坡與瑞典。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2027-01-01 以 BLIS K12、BLIS、K12、Streptococcus salivarius K12、唾液鏈球菌、唾腺鏈球菌、Probi、BLIS Technologies，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 BLIS K12 頁、BLIS 原料頁、SupplySide 展商頁、Probi 2021 合作稿、Probi 中文站、麥司克原料頁、大醫生技成品頁、生輝介紹頁。麥司克有原料頁，沒有寫代理。大醫生技是成品。生輝沒有寫代理。Probi 中文站沒有台灣地址。發布前又以「BLIS K12 台灣代理」「BLIS K12 Taiwan distributor」複查，仍沒有寫明原料代理契約的頁。查核日 2027-01-01。",
+            "supplierCountry": "紐西蘭",
+            "supplierName": "BLIS Technologies Ltd（紐西蘭。2021 年 Probi 取得授權與經銷，可製造並向其客戶供應）",
+            "taiwanPartyName": "麥司克股份有限公司（原料頁列出 BLIS K12，沒有寫代理或經銷）。大醫生技（成品頁寫原廠授權原料，成品採用不等於原料代理）。生輝實業（介紹頁寫 BLIS K12，沒有寫代理）。Probi 中文站列出 BLIS K12，聯絡處寫新加坡與瑞典，沒有寫台灣公司。本次查無 BLIS K12 台灣原料代理"
+          },
+          "tfda": {
+            "evidenceNotes": "BLIS K12、K12、唾液鏈球菌在原料都是 0 筆。Streptococcus salivarius 命中乳酸菌一筆，學名是嗜熱鏈球菌與 Streptococcus salivarius subsp. thermophilus，不是 K12。添加物這些詞是 0 筆。查詢日 2027-01-01。",
+            "lookupDate": "2027-01-01",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2027-01-01 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。K12 與嗜熱鏈球菌列名依查詢助手。資料時間 2027-01-01 06:10。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "BLIS K12",
+                "matchedName": "",
+                "note": "商品名 0 筆。K12 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Streptococcus salivarius",
+                "matchedName": "乳酸菌",
+                "note": "命中的是嗜熱亞種那一筆，不是 K12。",
+                "restrictionNote": "id 17535。學名 Streptococcus thermophilus, Streptococcus salivarius subsp. thermophilus。部位菌體。備註：可供為食品原料或食品加工使用。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "BLIS K12",
+                "matchedName": "",
+                "note": "添加物 0 筆。Streptococcus salivarius 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "K12",
+                "matchedName": "",
+                "note": "更新歷程沒有 K12。資料時間戳 2027-01-01 06:10。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "needs_review"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Future Market Insights 玫瑰果萃取市場頁進入，再對 Hyben Vital、2003 年人體試驗、US8815313B2 與華莘成品頁。犬薔薇莖葉未確認，沒有併進這張卡。",
+            "scoutDate": "2027-01-01"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Hyben Vital 首頁：寫安慰劑對照試驗支持維持關節活動度。這是供應商頁的句子。",
+              "Current Therapeutic Research 2003，PMC4053021：100 名髖或膝骨關節炎病人、每日兩次各 2.5 g、四個月。摘要寫髖關節活動度與疼痛相對安慰劑改善。",
+              "華莘粉包頁：寫每日一包 2.5 g，可增至兩包。這是成品頁的食用方法。"
+            ],
+            "dosageNote": "5 g 是文獻劑量。2.5 g 是成品頁。平台玫瑰果列名沒有每日毫克限制。Hyben Vital 頁寫這些試驗不能轉用到其他玫瑰果產品。",
+            "suggestedDosage": "2003 年試驗用每日 5 g。華莘粉包頁寫每日 2.5 g，可增至 5 g。華莘膠囊頁寫每日兩顆、每顆 500 mg。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "hyben-rosehip",
+          "images": [
+            {
+              "caption": "Hyben Vital 生產圖庫的玫瑰果粉與膠囊。讀取日 2027-01-01 可下載，為 JPEG。",
+              "localPath": "assets/rosehip-hyben.jpg",
+              "source": "official_site",
+              "url": "https://www.hyben-vital.com/media/iqpnuyxu/powder-and-caps.jpg"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這篇已讀摘要、且寫明 Rosa canina 玫瑰果粉的人體試驗。",
+            "refs": [
+              {
+                "note": "Current Therapeutic Research 2003。PMC4053021。讀取日 2027-01-01。",
+                "title": "The Effects of a Standardized Herbal Remedy Made from a Subtype of Rosa canina in Patients with Osteoarthritis",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4053021/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "rosehip powder (Rosa canina fruit)",
+            "commonZh": "玫瑰果粉（犬薔薇果實）",
+            "scientific": "Rosa canina L.。Hyben Vital 關於頁寫栽培品種 Rosa Canina Lito。平台玫瑰果這一筆的學名含 Rosa canina L.，部位果實（含種子、果皮）。",
+            "trade": "Hyben Vital rosehip powder（Hyben Vital 的原料。成品名見 LitoFlex、Rose-Hip Vital、Litozin。專利寫 Rosa canina Lito。不是玫瑰花瓣，也不是犬薔薇的莖與葉）"
+          },
+          "patent": {
+            "note": "這次打開這件美國專利。Hyben Vital 頁寫乾燥製程有專利，沒有在首頁重印專利號。",
+            "refs": [
+              {
+                "note": "受讓人寫 Hyben Vital Licens ApS。說明書寫乾燥低於 50°C，並寫 Rosa canina。讀取日 2027-01-01。",
+                "title": "US8815313B2 Compositions of rose hips enriched with seeds of rose hips",
+                "url": "https://patents.google.com/patent/US8815313B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2027-01-01",
+              "channel": "industry_report",
+              "publisher": "Future Market Insights",
+              "title": "Rosehip Extract Market",
+              "url": "https://www.futuremarketinsights.com/reports/rosehip-extract-market",
+              "whatItContributes": "2025-10-20 更新。寫 2025 年市場規模與補充品用途。沒有寫 Hyben Vital。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "supplier_site",
+              "publisher": "Hyben Vital",
+              "title": "Welcome to Hyben Vital ApS",
+              "url": "https://www.hyben-vital.com/",
+              "whatItContributes": "公司頁。寫專利乾燥製程與關節活動度句子。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "supplier_site",
+              "publisher": "Hyben Vital",
+              "title": "About Hyben Vital ApS",
+              "url": "https://www.hyben-vital.com/about-hyben-vital-aps",
+              "whatItContributes": "寫 Rosa Canina Lito 與年產能。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "supplier_site",
+              "publisher": "Hyben Vital",
+              "title": "Research",
+              "url": "https://www.hyben-vital.com/research",
+              "whatItContributes": "寫安慰劑對照試驗，並寫結果不能轉到其他玫瑰果產品。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "paper",
+              "publisher": "Current Therapeutic Research",
+              "title": "Rosehip osteoarthritis trial 2003",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4053021/",
+              "whatItContributes": "100 人、四個月。髖關節活動度與疼痛。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US8815313B2",
+              "url": "https://patents.google.com/patent/US8815313B2/en",
+              "whatItContributes": "低溫乾燥與 Rosa canina。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "supplier_site",
+              "publisher": "Hyben Vital",
+              "title": "The production",
+              "url": "https://www.hyben-vital.com/gallery/the-production",
+              "whatItContributes": "粉與膠囊圖。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "華莘生醫",
+              "title": "Litoflex 華莘速捷玫瑰果",
+              "url": "https://www.huasyn.com.tw/products_detail_259.htm?pg=1",
+              "whatItContributes": "成品頁。原產地丹麥。沒有寫代理。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "華莘生醫",
+              "title": "關於華莘",
+              "url": "https://www.huasyn.com.tw/about.php",
+              "whatItContributes": "寫多家國際公司註冊經銷。沒有點名 Hyben Vital。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "FindCompany 轉載智慧局資料",
+              "title": "LITOFLEX 商標",
+              "url": "https://www.findcompany.com.tw/index.php/trademark/01873827_106011443",
+              "whatItContributes": "商標權人寫丹麥 Hyben Vital。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2027-01-01 以 Hyben Vital、LitoFlex、Litozin、GOPO、Rose-Hip Vital、玫瑰果、Rosa canina，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Hyben Vital 首頁、研究頁、關於頁、生產圖庫、華莘 LitoFlex 粉包頁、華莘關於頁、LITOFLEX 商標轉載頁。華莘成品頁沒有寫代理。關於頁寫多家國際公司的註冊經銷，沒有點名 Hyben Vital。商標權人寫埃里克農夫玫瑰果股份有限公司。博客來寵物粉頁這次開啟逾時，楷崴總代理只見摘要，關係待確認。發布前又以「Hyben Vital 台灣代理」「玫瑰果 台灣 經銷」「LitoFlex Taiwan distributor」複查，仍沒有打開寫明原料代理契約的頁。查核日 2027-01-01。",
+            "supplierCountry": "丹麥",
+            "supplierName": "Hyben Vital ApS（Langeland, Denmark）",
+            "taiwanPartyName": "華莘生醫科技股份有限公司（成品頁寫 LitoFlex、原產地丹麥、負責廠商華莘，沒有寫代理）。楷崴商貿科技股份有限公司（博客來寵物粉頁寫總代理，原料商寫 Hyben-Vital；該頁這次開啟逾時，只見搜尋摘要）。本次關係待確認"
+          },
+          "tfda": {
+            "evidenceNotes": "玫瑰果（id 17001）有列，學名含 Rosa canina L.，部位果實（含種子、果皮），沒有未確認標記。犬薔薇莖、葉（id 16314）是未確認，不是這張卡。Hyben、LitoFlex 是 0 筆。查詢日 2027-01-01。",
+            "lookupDate": "2027-01-01",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2027-01-01 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。玫瑰果依查詢助手 details id 17001。資料時間 2027-01-01 06:10。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "玫瑰果",
+                "matchedName": "玫瑰果",
+                "note": "果實列名。",
+                "restrictionNote": "id 17001。學名含 Rosa canina L.。部位果實(含種子、果皮(殼))。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Rosa canina",
+                "matchedName": "玫瑰果；玫瑰花瓣；犬薔薇",
+                "note": "未確認的是莖與葉，不是果實。",
+                "restrictionNote": "id 17001 玫瑰果可供食品使用。id 16851 玫瑰花瓣部位花。id 16314 犬薔薇莖、葉是未確認安全性尚不得使用。",
+                "resultCount": 3,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "玫瑰果",
+                "matchedName": "",
+                "note": "添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "玫瑰果",
+                "matchedName": "",
+                "note": "更新歷程沒有玫瑰果。資料時間戳 2027-01-01 06:10。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Future Market Insights 2026-11-17 麩醯胺酸市場頁進入，再對 Kyowa、Nature Cancer 2026、US8067211B2 與台灣原料及成品頁。Sustamine 是另一支二肽。",
+            "scoutDate": "2027-01-01"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Kyowa 美國新聞頁：寫腸道、免疫與肌肉方向。這是供應商頁的句子。",
+              "協和日本胺基酸頁：寫胃黏膜與免疫相關文獻題名。這次沒有逐篇打開那些論文。",
+              "Nature Cancer 2026：16 名晚期胰臟癌病人、臨床級麩醯胺酸最高每日 30 g、併用化療。摘要寫腫瘤縮小與存活，並寫這是單臂第一期試驗。"
+            ],
+            "dosageNote": "30 g 是該癌症試驗劑量，不是一般保健建議，也不是平台上限。添加物限制是補充食品中不足之營養素、視實際需要適量使用。",
+            "suggestedDosage": "Nature Cancer 2026 試驗最高用每日 30 g。赫而司成品頁寫一般建議每日 20–30 g，那是成品頁句子。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "kyowa-glutamine",
+          "images": [
+            {
+              "caption": "輝富生技 BioKyowa L-Glutamine 原料頁主視覺。讀取日 2027-01-01 可下載，本地轉成 JPEG。",
+              "localPath": "assets/glutamine-kyowa.jpg",
+              "source": "other",
+              "url": "https://www.hg-bio.com.tw/wp-content/uploads/2025/09/Key-Visual_BioKyowa｜L-Glutamine-1-1024x642.png"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這篇已讀摘要的人體試驗。試驗品不是 Kyowa 商品名，不把癌症結果寫成一般保健功效。",
+            "refs": [
+              {
+                "note": "Nature Cancer 2026。讀取日 2027-01-01。試驗品寫 Endari，沒有寫 Kyowa。",
+                "title": "l-Glutamine in combination with first-line gemcitabine and nab-paclitaxel in advanced pancreatic ductal adenocarcinoma: an open-label, single-arm, phase 1 GlutaPanc trial",
+                "url": "https://www.nature.com/articles/s43018-026-01225-z"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "L-glutamine",
+            "commonZh": "左旋麩醯胺酸",
+            "scientific": "不適用植物學名。化合物是 L-glutamine。平台添加物這一筆品名是麩醯胺酸，外文名 L-Glutamine。",
+            "trade": "Kyowa Quality L-Glutamine（Kyowa Hakko 的發酵麩醯胺酸。美國頁寫 Cape Girardeau 廠。不是 Sustamine 丙胺醯麩醯胺酸，也不是添加物麩酸）"
+          },
+          "patent": {
+            "note": "這次打開這件製程專利。早期 US3216906A 已過期，不寫進這張卡的現行保護結論。",
+            "refs": [
+              {
+                "note": "受讓人寫 Kyowa Hakko Bio。說明書寫生產 L-glutamine 的方法。讀取日 2027-01-01。",
+                "title": "US8067211B2 Method for production of L-glutamine",
+                "url": "https://patents.google.com/patent/US8067211B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2027-01-01",
+              "channel": "industry_report",
+              "publisher": "Future Market Insights",
+              "title": "Glutamine Market Size, Share, Trends 2036",
+              "url": "https://www.futuremarketinsights.com/reports/glutamine-market",
+              "whatItContributes": "2026-11-17 更新。頁首寫 2026 年 1.627 億美元，表內寫 5.084 億美元，兩處數字不一致，都留下。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "supplier_site",
+              "publisher": "Kyowa Hakko USA",
+              "title": "Kyowa Hakko L-Glutamine featured in Healthy Origins",
+              "url": "https://kyowa-usa.com/news/post/kyowa-hakko-l-glutamine-featured-new-healthy-origins",
+              "whatItContributes": "寫美國廠發酵生產與腸道、免疫句子。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "supplier_site",
+              "publisher": "協和發酵生化",
+              "title": "L-Glutamine 氨基酸ナビ",
+              "url": "https://www.kyowahakko-bio.co.jp/rd/aminonavi/function/modal_13.html",
+              "whatItContributes": "寫條件性必需胺基酸與文獻題名。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "paper",
+              "publisher": "Nature Cancer",
+              "title": "GlutaPanc trial 2026",
+              "url": "https://www.nature.com/articles/s43018-026-01225-z",
+              "whatItContributes": "16 人單臂第一期。最高每日 30 g。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US8067211B2",
+              "url": "https://patents.google.com/patent/US8067211B2/en",
+              "whatItContributes": "Kyowa 麩醯胺酸製程。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "亨元",
+              "title": "亨元關於頁",
+              "url": "https://www.llab.com.tw/about_tw_1.php",
+              "whatItContributes": "寫早期為協和在台獨家代理。沒有寫現行麩醯胺酸。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "裕元興業",
+              "title": "裕元興關係企業",
+              "url": "https://www.lynnbros-grp.com/affiliated_tw_1.php",
+              "whatItContributes": "寫亨元早期為協和在台獨家代理。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "食品添加物合法業者資訊網",
+              "title": "麩醯胺酸添加物登錄",
+              "url": "https://foodadditives.iwiki.tw/137350/",
+              "whatItContributes": "裕元登錄麩醯胺酸。沒有寫 Kyowa。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "輝富生技",
+              "title": "Plumino L-麩醯胺酸",
+              "url": "https://www.hg-bio.com.tw/products/l-glutamine/",
+              "whatItContributes": "原料頁。廠牌寫 BioKyowa。沒有寫代理。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "赫而司",
+              "title": "赫而司固力他命問答",
+              "url": "https://shop.healthwomen.com.tw/pages/l-glutamine-qa",
+              "whatItContributes": "成品頁。寫協和美國廠與商標授權。成品採用不是原料代理。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "other",
+              "publisher": "輝雄生研",
+              "title": "BodyBoss 優固命",
+              "url": "https://www.imperialbio.com.tw/products/l_glutamine-_powder_bodyboss",
+              "whatItContributes": "成品頁。寫 Kyowa Quality 原料。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2027-01-01 以 Kyowa、Kyowa Quality、BioKyowa、麩醯胺酸、左旋麩醯胺酸、L-Glutamine、協和，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Kyowa 美國新聞頁、協和日本胺基酸頁、亨元關於頁、裕元關係企業頁、添加物登錄轉載頁、輝富原料頁、赫而司成品頁、輝雄成品頁、良凱成品頁。亨元只寫早期獨家代理。裕元登錄沒有寫 Kyowa。輝富寫廠牌 BioKyowa，沒有寫代理。優諾頁 403，只見搜尋摘要。成品採用不是原料代理。發布前又以「Kyowa 麩醯胺酸 台灣代理」「L-Glutamine Taiwan distributor」複查，關係仍待確認。查核日 2027-01-01。",
+            "supplierCountry": "日本（美國頁寫美國廠生產）",
+            "supplierName": "Kyowa Hakko Bio Co., Ltd.（美國頁寫 Cape Girardeau, Missouri 廠）",
+            "taiwanPartyName": "亨元股份有限公司（關於頁寫早期為日本協和發酵工業在台獨家代理，現已轉型；沒有寫現行麩醯胺酸代理）。裕元興業股份有限公司（添加物登錄轉載頁寫麩醯胺酸輸入與販售，沒有寫 Kyowa）。輝富生技（原料頁廠牌寫 BioKyowa，沒有寫代理）。優諾生技（原料頁寫協和美國廠，該頁這次開啟 403）。赫而司、輝雄生研、良凱生醫是成品頁。本次關係待確認"
+          },
+          "tfda": {
+            "evidenceNotes": "原料分頁麩醯胺酸、L-Glutamine、Kyowa 都是 0 筆。添加物命中麩醯胺酸（id 257），類別營養添加劑，可於各類食品中視實際需要適量使用，限制是補充食品中不足之營養素。查詢日 2027-01-01。",
+            "lookupDate": "2027-01-01",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2027-01-01 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。麩醯胺酸依查詢助手 details id 257。資料時間 2027-01-01 06:10。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "麩醯胺酸",
+                "matchedName": "",
+                "note": "原料 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "麩醯胺酸",
+                "matchedName": "麩醯胺酸",
+                "note": "L-Glutamine、Glutamine 對到同一筆。",
+                "restrictionNote": "id 257。外文名 L-Glutamine。使用範圍：本品可於各類食品中視實際需要適量使用。使用限制：限於補充食品中不足之營養素。",
+                "resultCount": 1,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Kyowa",
+                "matchedName": "",
+                "note": "商品相關詞 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "麩醯胺酸",
+                "matchedName": "",
+                "note": "更新歷程沒有麩醯胺酸。資料時間戳 2027-01-01 06:10。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_additive"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2027-01-01 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2026-12-31",
       "example": false,
       "notes": "正式五筆。主管道：BB-12、HN019 為新聞；BB536 為展覽；PreticX、VitaFiber IMO 為產業報導。BB536 不是已收錄的 Esflorin1。BB-12 與 HN019 不是已收錄的 BPL1。PreticX 不是菊糖、半乳寡糖或蔗果三糖。VitaFiber IMO 不是 Palatinose 或 Fibryxa。",
@@ -54861,6 +55880,219 @@ window.INGREDIENT_CATALOG = {
     {
       "discovery": {
         "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 BLIS 展商頁看到 BLIS K12，再對菌株頁、2014 與 2023 年人體試驗、US6773912B1 與台灣原料及成品頁。嗜熱鏈球菌列名不是這株 K12。",
+        "scoutDate": "2027-01-01"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "BLIS K12 頁：寫口腔、咽喉與口氣方向，並寫可抑制多種相關細菌。這是供應商頁的句子。",
+          "Drug, Healthcare and Patient Safety 2014：61 名反覆鏈球菌咽喉感染兒童，31 人每日含錠、不少於 10 億 CFU、九十日。摘要寫鏈球菌咽部感染次數下降。試驗品寫 Bactoblis。",
+          "JAMA Network Open 2023：827 名日間托育兒童、每日 10 億 CFU、六個月。摘要寫沒有降低急性中耳炎發生。"
+        ],
+        "dosageNote": "10 億 CFU 是文獻劑量。含片數字是成品頁。平台沒有 K12 列名，沒有每日 CFU 限制。2023 年中耳炎結果與供應商頁的耳部句子方向不同，都留下。",
+        "suggestedDosage": "2014 年試驗用每日不少於 10 億 CFU。2023 年中耳炎試驗用每日 10 億 CFU。BLIS 成品含片頁寫每粒至少 25 億或 12.5 億 CFU，每日 1–2 粒。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "blis-k12",
+      "images": [
+        {
+          "caption": "BLIS 原料頁的培養皿影像。讀取日 2027-01-01 可下載，本地轉成 JPEG。",
+          "localPath": "assets/blis-k12.jpg",
+          "source": "official_site",
+          "url": "https://blis.co.nz/wp-content/uploads/2026/01/17-scaled.png"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這兩篇已讀摘要、且寫明 K12 的人體試驗。結果方向不一致，都留下。",
+        "refs": [
+          {
+            "note": "Drug, Healthcare and Patient Safety 2014。讀取日 2027-01-01。",
+            "title": "Use of Streptococcus salivarius K12 in the prevention of streptococcal and viral pharyngotonsillitis in children",
+            "url": "https://www.dovepress.com/use-of-streptococcus-salivarius-k12-in-the-prevention-of-streptococcal-peer-reviewed-fulltext-article-DHPS"
+          },
+          {
+            "note": "JAMA Network Open 2023。主要終點沒有下降。讀取日 2027-01-01。",
+            "title": "Streptococcus salivarius Probiotics to Prevent Acute Otitis Media in Children",
+            "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2811238"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Streptococcus salivarius K12",
+        "commonZh": "唾液鏈球菌 K12",
+        "scientific": "Streptococcus salivarius K12。BLIS 頁寫從健康兒童口腔分離。平台乳酸菌有一筆學名寫 Streptococcus thermophilus 與 Streptococcus salivarius subsp. thermophilus，沒有寫 K12，也沒有單列 Streptococcus salivarius。",
+        "trade": "BLIS K12（BLIS Technologies 的菌株商品名。頁上寫 BLIS K12™。專利寫 DSM 13084。Probi 頁註明在中國被命名為唾液鏈球菌嗜熱亞種。不是已收錄的嗜熱鏈球菌列名本身）"
+      },
+      "patent": {
+        "note": "這次打開這件美國專利。請求項同時列 K30／DSM 13085，不把 K30 併進這張卡。",
+        "refs": [
+          {
+            "note": "受讓人寫 University of Otago 與 BLIS Technologies。說明書寫 K12 寄存 DSM 13084，1999-10-08。讀取日 2027-01-01。",
+            "title": "US6773912B1 Lantibiotic",
+            "url": "https://patents.google.com/patent/US6773912B1/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2027-01-01",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global",
+          "title": "SupplySide Global 2026：Blis Technologies Ltd",
+          "url": "https://attendees.supplysideshow.com/event/supplyside-global-2026-1/exhibitor/RXhoaWJpdG9yXzI1MTMwOTU=",
+          "whatItContributes": "攤位 6253-A。展品列寫 BLIS K12 Oral Probiotic Ingredient。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "supplier_site",
+          "publisher": "BLIS Technologies",
+          "title": "BLIS K12",
+          "url": "https://blis.co.nz/blis-k12/",
+          "whatItContributes": "菌株專頁。寫口腔、咽喉與口氣方向。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "supplier_site",
+          "publisher": "BLIS Technologies",
+          "title": "Ingredients",
+          "url": "https://blis.co.nz/ingredients/",
+          "whatItContributes": "寫冷凍乾燥原料粉、紐西蘭製造。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "paper",
+          "publisher": "Drug, Healthcare and Patient Safety",
+          "title": "K12 pharyngitis trial 2014",
+          "url": "https://www.dovepress.com/use-of-streptococcus-salivarius-k12-in-the-prevention-of-streptococcal-peer-reviewed-fulltext-article-DHPS",
+          "whatItContributes": "兒童九十日。咽部感染次數。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "paper",
+          "publisher": "JAMA Network Open",
+          "title": "K12 otitis media trial 2023",
+          "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2811238",
+          "whatItContributes": "827 名兒童。中耳炎主要終點沒有下降。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US6773912B1",
+          "url": "https://patents.google.com/patent/US6773912B1/en",
+          "whatItContributes": "K12／DSM 13084。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "Probi",
+          "title": "Probi acquires newly issued shares in Blis Technologies",
+          "url": "https://www.probi.com/press-releases/2021/07/probi-acquires-newly-issued-shares-in-new-zealands-blis-technologies-and-enters-into-a-strategic-partnership/",
+          "whatItContributes": "2021-07-06。授權與經銷，Probi 可製造並供應。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "麥司克",
+          "title": "BLIS K12™口腔益生菌",
+          "url": "https://www.maxcarecorp.com/%E5%8F%A3%E8%85%94%E7%9B%8A%E7%94%9F%E8%8F%8C",
+          "whatItContributes": "台灣原料頁。沒有寫代理或經銷。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "大醫生技",
+          "title": "BLIS K12",
+          "url": "https://www.greencome.com.tw/BLIS_K12",
+          "whatItContributes": "成品頁。寫原廠授權原料。成品採用不是原料代理。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "生輝實業",
+          "title": "口腔益生菌及腸道健康",
+          "url": "http://www.biovirx.com.tw/?page_id=442",
+          "whatItContributes": "介紹頁寫 BLIS K12。沒有寫代理。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "Probi",
+          "title": "普諾碧 Blis",
+          "url": "https://probi.com.tw/health-solutions/probiotic-portfolio/blis-by-probi/",
+          "whatItContributes": "中文站列出 BLIS K12。聯絡處寫新加坡與瑞典。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2027-01-01 以 BLIS K12、BLIS、K12、Streptococcus salivarius K12、唾液鏈球菌、唾腺鏈球菌、Probi、BLIS Technologies，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 BLIS K12 頁、BLIS 原料頁、SupplySide 展商頁、Probi 2021 合作稿、Probi 中文站、麥司克原料頁、大醫生技成品頁、生輝介紹頁。麥司克有原料頁，沒有寫代理。大醫生技是成品。生輝沒有寫代理。Probi 中文站沒有台灣地址。發布前又以「BLIS K12 台灣代理」「BLIS K12 Taiwan distributor」複查，仍沒有寫明原料代理契約的頁。查核日 2027-01-01。",
+        "supplierCountry": "紐西蘭",
+        "supplierName": "BLIS Technologies Ltd（紐西蘭。2021 年 Probi 取得授權與經銷，可製造並向其客戶供應）",
+        "taiwanPartyName": "麥司克股份有限公司（原料頁列出 BLIS K12，沒有寫代理或經銷）。大醫生技（成品頁寫原廠授權原料，成品採用不等於原料代理）。生輝實業（介紹頁寫 BLIS K12，沒有寫代理）。Probi 中文站列出 BLIS K12，聯絡處寫新加坡與瑞典，沒有寫台灣公司。本次查無 BLIS K12 台灣原料代理"
+      },
+      "tfda": {
+        "evidenceNotes": "BLIS K12、K12、唾液鏈球菌在原料都是 0 筆。Streptococcus salivarius 命中乳酸菌一筆，學名是嗜熱鏈球菌與 Streptococcus salivarius subsp. thermophilus，不是 K12。添加物這些詞是 0 筆。查詢日 2027-01-01。",
+        "lookupDate": "2027-01-01",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2027-01-01 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。K12 與嗜熱鏈球菌列名依查詢助手。資料時間 2027-01-01 06:10。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "BLIS K12",
+            "matchedName": "",
+            "note": "商品名 0 筆。K12 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Streptococcus salivarius",
+            "matchedName": "乳酸菌",
+            "note": "命中的是嗜熱亞種那一筆，不是 K12。",
+            "restrictionNote": "id 17535。學名 Streptococcus thermophilus, Streptococcus salivarius subsp. thermophilus。部位菌體。備註：可供為食品原料或食品加工使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "BLIS K12",
+            "matchedName": "",
+            "note": "添加物 0 筆。Streptococcus salivarius 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "K12",
+            "matchedName": "",
+            "note": "更新歷程沒有 K12。資料時間戳 2027-01-01 06:10。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
         "notes": "從 Nexira 的 SupplySide Global 2026 預告與 Nutrition Insight 展場影片進到品牌頁、5 月新聞，再核對登盛、漢馨、GiWan 與晒亞。ViNitrox 是同一攤的另一支，葡萄與蘋果已有收錄，沒有併進來。阿拉伯膠已另有收錄。",
         "scoutDate": "2026-12-02"
       },
@@ -55019,6 +56251,198 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "needs_review"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2026-02-02 成品稿看到 Saccharomyces boulardii，再對 Florastor、Biocodex、2015 年統合分析、US7799328B2 與台灣藥品及 SB-55 原料頁。SB-55 不是 CNCM I-745。",
+        "scoutDate": "2027-01-01"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Florastor 醫護頁：寫降低抗生素相關腹瀉風險，並寫菌株專一。這是成品頁的句子。",
+          "Alimentary Pharmacology & Therapeutics 2015，PMID 26216624：二十一項隨機試驗、4780 人。摘要寫抗生素相關腹瀉風險由 18.7% 降到 8.5%。這篇寫的是 S. boulardii，沒有限定 CNCM I-745。",
+          "食藥署億活評估報告：適應症寫緩解輕度急性腹瀉。報告寫預防抗生素相關腹瀉的效益沒有成立，沒有核准這個適應症。"
+        ],
+        "dosageNote": "250 mg 是成品與藥品標示。平台啤酒酵母列名沒有每日毫克限制。藥品適應症不能直接寫成食品功效。",
+        "suggestedDosage": "加拿大 Florastor 頁寫每粒 250 mg、25 億 CFU，成人與兩歲以上每日 2–4 粒。台灣億活評估報告寫成人每次 1–2 粒、使用少於一週，那是藥品用法。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "boulardii-cncm-i745",
+      "images": [
+        {
+          "caption": "Florastor 醫護頁的品牌圖。讀取日 2027-01-01 可下載，為 JPEG。",
+          "localPath": "assets/boulardii-florastor.jpg",
+          "source": "official_site",
+          "url": "https://cdn.shopify.com/s/files/1/0887/1693/5474/files/social.jpg?v=1727287066"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這篇已讀摘要的人體統合分析。統合分析沒有限定 CNCM I-745，Florastor 頁把結果算在該菌株名下，兩處都留下。",
+        "refs": [
+          {
+            "note": "Alimentary Pharmacology & Therapeutics 2015。PMID 26216624。讀取日 2027-01-01。",
+            "title": "Systematic review with meta-analysis: Saccharomyces boulardii in the prevention of antibiotic-associated diarrhoea",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26216624/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Saccharomyces boulardii CNCM I-745",
+        "commonZh": "布拉酵母 CNCM I-745",
+        "scientific": "Saccharomyces boulardii CNCM I-745。Biocodex 頁寫寄存於巴斯德研究所。平台啤酒酵母這一筆的學名是 Saccharomyces boulardii，部位菌體。",
+        "trade": "Florastor（北美成品名。台灣藥品名是億活／Bioflor。原廠寫 Saccharomyces boulardii CNCM I-745®。專利亦寫 ATCC 74012。不是創百頁的 SB-55，也不是已收錄的啤酒酵母發酵物 EpiCor）"
+      },
+      "patent": {
+        "note": "這次打開這件美國專利。請求項是發炎性腸病體重相關用途，不是菌株本身的物質專利。",
+        "refs": [
+          {
+            "note": "受讓人寫 Biocodex。說明書寫 CNCM I-745（1988-03-28）與 ATCC 74012（1990-07-18）。讀取日 2027-01-01。",
+            "title": "US7799328B2 Method for treating weight loss in patients suffering from inflammatory bowel diseases",
+            "url": "https://patents.google.com/patent/US7799328B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2027-01-01",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "Active nutrition launches go ageless, clean and convenient",
+          "url": "https://www.nutraingredients.com/Article/2026/02/02/innovations-and-expansions-in-active-nutrition-supplements/",
+          "whatItContributes": "2026-02-02。BioAthletic 成品寫含 Saccharomyces boulardii，沒有寫 CNCM I-745。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "supplier_site",
+          "publisher": "Florastor",
+          "title": "There is no substitute for Florastor",
+          "url": "https://florastorhcp.com/pages/saccharomyces-boulardii-cncm-i-745",
+          "whatItContributes": "寫只有 Florastor 含 CNCM I-745，並列臨床方向。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "supplier_site",
+          "publisher": "Biocodex",
+          "title": "Taking care of microbiota",
+          "url": "https://www.biocodex.com/en/our-focus/biocodex-microbiota-care/",
+          "whatItContributes": "菌株寄存與 1953 年上市句子。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "paper",
+          "publisher": "Alimentary Pharmacology & Therapeutics",
+          "title": "S. boulardii antibiotic-associated diarrhoea meta-analysis 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26216624/",
+          "whatItContributes": "二十一項試驗。腹瀉風險下降。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US7799328B2",
+          "url": "https://patents.google.com/patent/US7799328B2/en",
+          "whatItContributes": "CNCM I-745 與 ATCC 74012。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "衛生福利部食品藥物管理署",
+          "title": "億活膠囊評估報告",
+          "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f638331459436438264&type=2",
+          "whatItContributes": "藥品許可。申請商寫微功。適應症是緩解輕度急性腹瀉。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "創百",
+          "title": "SB-55 Boulardii",
+          "url": "https://www.chambio.com/products/sacchromyces-boulardii-sb-55/",
+          "whatItContributes": "台灣原料頁。寫 SB-55，不是 CNCM I-745。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "林鼎生技",
+          "title": "食品原料",
+          "url": "https://lindin168.com/zh/material-zh-cn",
+          "whatItContributes": "列出 SB-55。沒有寫 CNCM I-745。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "麗豐實業",
+          "title": "保健食品原料",
+          "url": "https://tw.newbellus.com/shop/health-supplement-ingredients-50",
+          "whatItContributes": "列出布拉帝酵母菌。沒有寫 CNCM I-745。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2027-01-01 以 CNCM I-745、Florastor、Ultra-Levure、Bioflor、億活、布拉酵母、Saccharomyces boulardii、Biocodex，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Biocodex 頁、Florastor 菌株頁、食藥署億活評估報告、創百 SB-55 頁、林鼎原料表、麗豐原料表。微功與和聯出現在藥品許可資料，兩處申請商不一致，都留下；藥品許可不是食品原料代理。SB-55 是另一株布拉酵母。同菌種不等於這個菌株的代理。發布前又以「CNCM I-745 台灣代理」「Florastor Taiwan distributor」「布拉酵母 台灣 經銷」複查，仍沒有把 CNCM I-745 寫成台灣食品原料代理的頁。查核日 2027-01-01。",
+        "supplierCountry": "法國",
+        "supplierName": "Biocodex（Gentilly, France。Florastor 與 Bioflor 都是該公司菌株的成品名）",
+        "taiwanPartyName": "微功商行有限公司（食藥署評估報告寫億活膠囊申請商；主成分 Saccharomyces boulardii CNCM I-745）。和聯生技藥業股份有限公司（藥品資料轉載頁把億活散申請商寫成和聯）。創百（原料頁寫 SB-55，不是 CNCM I-745）。林鼎（原料表寫 SB-55）。麗豐（原料表列出布拉帝酵母菌，沒有寫 CNCM I-745）。本次查無 CNCM I-745 台灣食品原料代理"
+      },
+      "tfda": {
+        "evidenceNotes": "啤酒酵母（id 17605）有列，學名 Saccharomyces boulardii，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。CNCM I-745 與 Florastor 是 0 筆。台灣另有億活藥品許可，那不是這筆食品原料列名。查詢日 2027-01-01。",
+        "lookupDate": "2027-01-01",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2027-01-01 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。布拉酵母依查詢助手 details id 17605。CNCM I-745 在助手 0 筆。資料時間 2027-01-01 06:10。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "boulardii",
+            "matchedName": "啤酒酵母",
+            "note": "學名命中這一筆。",
+            "restrictionNote": "id 17605。學名 Saccharomyces boulardii。部位菌體。備註：可供為食品原料或食品加工使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "CNCM I-745",
+            "matchedName": "",
+            "note": "菌株編號 0 筆。Florastor 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "boulardii",
+            "matchedName": "",
+            "note": "添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "boulardii",
+            "matchedName": "",
+            "note": "更新歷程沒有 boulardii。資料時間戳 2027-01-01 06:10。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
       }
     },
     {
@@ -67972,6 +69396,198 @@ window.INGREDIENT_CATALOG = {
     {
       "discovery": {
         "channel": "news",
+        "notes": "從 NutraIngredients 2026-05-07 歐洲獎項稿看到 HOWARU GI Complete 含 NCFM，再對 IFF 菌株頁、2009 年兒童試驗、EP1796698B1 與呈定頁。HN019 與 La-14 是另外的菌株，沒有併進這張卡。",
+        "scoutDate": "2027-01-01"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "IFF NCFM 頁：寫消化與免疫方向，並寫單株與複方都有人體試驗。這是供應商頁的句子。",
+          "Pediatrics 2009，PMID 19651563：326 名 3–5 歲兒童、NCFM 單株或搭配 Bi-07、每日兩次、六個月。摘要寫單株組發燒發生率相對安慰劑下降 53.0%，咳嗽下降 41.4%。",
+          "IFF 頁轉述消化支持劑量寫每日 10 億至 100 億 CFU NCFM。這是供應商頁對文獻的劑量寫法。"
+        ],
+        "dosageNote": "10^9 至 10^10 級是文獻與供應商頁劑量，不是平台上限。乳酸菌列名沒有每日 CFU 限制。2009 年試驗同時有單株與複方組，不把複方結果寫成 NCFM 單株的效果。",
+        "suggestedDosage": "2009 年兒童試驗是每日兩次。IFF 頁寫消化支持每日 10 億至 100 億 CFU NCFM。碧而優成品頁寫成人每日 1 包、每包合計 240 億，那是 NCFM 加 HN019 的成品量。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "howaru-ncfm",
+      "images": [
+        {
+          "caption": "IFF HOWARU NCFM 產品頁菌株影像。讀取日 2027-01-01 可下載，為 JPEG。",
+          "localPath": "assets/ncfm-iff.jpg",
+          "source": "official_site",
+          "url": "https://www.iff.com/wp-content/uploads/2025/09/IFF_HS_Our-Products_HOWARU_Signature-Strains_Strains_NCFM.jpg"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這篇已讀摘要、且寫明 NCFM 的人體試驗。消化句子來自 IFF 頁，對應論文這次沒有另開全文。",
+        "refs": [
+          {
+            "note": "Pediatrics 2009。PMID 19651563。讀取日 2027-01-01。",
+            "title": "Probiotic effects on cold and influenza-like symptom incidence and duration in children",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19651563/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "Lactobacillus acidophilus NCFM",
+        "commonZh": "嗜酸乳桿菌 NCFM",
+        "scientific": "Lactobacillus acidophilus NCFM。IFF 頁寫 1970 年代早期從人體分離。平台乳酸菌這一筆的學名是 Lactobacillus acidophilus，部位菌體。",
+        "trade": "HOWARU NCFM（IFF 的菌株商品名。頁上寫 HOWARU® NCFM® 與 Lactobacillus acidophilus NCFM®。專利寫 ATCC PTA-4797。不是已收錄的 HN019，也不是 La-14）"
+      },
+      "patent": {
+        "note": "這次打開這件歐洲專利。EP2605669B1 也寫 NCFM 於 2003-01-03 寄存 ATCC PTA-4797。沒有把未打開的其他 NCFM 專利寫進 refs。",
+        "refs": [
+          {
+            "note": "請求項寫 ATCC PTA-4797，亦稱 Lactobacillus acidophilus NCFM。說明書寫該株由 Rhodia Chimie 寄存。讀取日 2027-01-01。",
+            "title": "EP1796698B1 Strain of Lactobacillus acidophilus having analgesic properties in the gastrointestinal system",
+            "url": "https://patents.google.com/patent/EP1796698B1/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2027-01-01",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "NutraIngredients Europe Awards 2026 winners announced!",
+          "url": "https://www.nutraingredients.com/Article/2026/05/07/nutraingredients-awards-2026-winners-announced/",
+          "whatItContributes": "2026-05-07。HOWARU GI Complete 配方點名 NCFM。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "supplier_site",
+          "publisher": "IFF",
+          "title": "HOWARU NCFM",
+          "url": "https://www.iff.com/health-sciences/our-products/howaru-ncfm/",
+          "whatItContributes": "菌株專頁。寫消化、免疫方向與支持劑量。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "paper",
+          "publisher": "Pediatrics",
+          "title": "NCFM cold symptom trial 2009",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19651563/",
+          "whatItContributes": "326 名兒童、六個月。發燒與咳嗽發生率。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "EP1796698B1",
+          "url": "https://patents.google.com/patent/EP1796698B1/en",
+          "whatItContributes": "NCFM／ATCC PTA-4797。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "呈定企業",
+          "title": "益生菌 Howaru",
+          "url": "https://www.chending.com.tw/cn/catalog-detail/probiotics-Howaru/",
+          "whatItContributes": "目錄列出 HOWARU Dophilus。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "呈定企業",
+          "title": "關於呈定",
+          "url": "https://www.chending.com.tw/about/",
+          "whatItContributes": "自述代理 IFF。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "呈定企業",
+          "title": "經銷品牌",
+          "url": "https://www.chending.com.tw/brand/",
+          "whatItContributes": "把美國 IFF 列在經銷品牌。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "三福生技／碧而優",
+          "title": "Balance 消化道機能益生菌240",
+          "url": "https://www.bio1.com.tw/products/howaru-balance-240-1",
+          "whatItContributes": "成品頁。含 NCFM 與 HN019。成品採用不是原料代理。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "華儀生研",
+          "title": "美迪美思-高機能益生菌",
+          "url": "http://www.hua-yi-bio.com/product_inside.php?pid=86",
+          "whatItContributes": "成品頁。寫 NCFM 原料來自美國 Danisco。成品採用不是原料代理。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2027-01-01 以 NCFM、HOWARU NCFM、HOWARU Dophilus、Lactobacillus acidophilus NCFM、嗜酸乳桿菌、IFF、Danisco，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 IFF NCFM 頁、呈定 HOWARU 目錄、關於呈定、呈定經銷品牌頁、碧而優 Balance 成品頁、華儀成品頁。呈定關於頁寫代理 IFF，經銷品牌頁寫美國 IFF，兩處用詞不一致，都留下。這次打開的 IFF 頁沒有點名呈定，不升格成原廠證實或獨家。碧而優與華儀是成品頁。發布前又以「NCFM 台灣代理」「HOWARU NCFM Taiwan distributor」複查，仍是呈定與成品頁。查核日 2027-01-01。",
+        "supplierCountry": "美國",
+        "supplierName": "IFF Health Sciences（HOWARU 菌株。舊文獻亦見 Danisco、DuPont）",
+        "taiwanPartyName": "呈定企業有限公司（關於頁自述代理 IFF；經銷品牌頁把美國 IFF 列在經銷品牌；HOWARU 目錄列出 HOWARU Dophilus。碧而優成品含 NCFM，華儀成品寫原料來自 Danisco NCFM，成品採用不等於原料代理）"
+      },
+      "tfda": {
+        "evidenceNotes": "乳酸菌（id 17502）有列，學名 Lactobacillus acidophilus，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。NCFM 商品名是 0 筆。查詢日 2027-01-01。",
+        "lookupDate": "2027-01-01",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2027-01-01 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。嗜酸乳桿菌依查詢助手 details id 17502。NCFM 在助手 0 筆。資料時間 2027-01-01 06:10。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "NCFM",
+            "matchedName": "",
+            "note": "菌株商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Lactobacillus acidophilus",
+            "matchedName": "乳酸菌",
+            "note": "學名命中同一筆。中文「嗜酸乳桿菌」是 0 筆。",
+            "restrictionNote": "id 17502。學名 Lactobacillus acidophilus。部位菌體。備註：可供為食品原料或食品加工使用。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "NCFM",
+            "matchedName": "",
+            "note": "添加物 0 筆。Lactobacillus acidophilus 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "NCFM",
+            "matchedName": "",
+            "note": "更新歷程沒有 NCFM。資料時間戳 2027-01-01 06:10。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
         "notes": "從 2026-12-10 的 Brain+ 拿鐵新聞進入，再對到公司研究頁與 medRxiv。平台列的是苦蕎種子。芸香苷純化物不是這張卡。本土黃金蕎麥也不是。",
         "scoutDate": "2026-12-17"
       },
@@ -68521,6 +70137,206 @@ window.INGREDIENT_CATALOG = {
             "keyword": "透明質酸鈉",
             "matchedName": "",
             "note": "助手更新歷程（11/01–11/10）沒有這筆異動。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 Future Market Insights 玫瑰果萃取市場頁進入，再對 Hyben Vital、2003 年人體試驗、US8815313B2 與華莘成品頁。犬薔薇莖葉未確認，沒有併進這張卡。",
+        "scoutDate": "2027-01-01"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Hyben Vital 首頁：寫安慰劑對照試驗支持維持關節活動度。這是供應商頁的句子。",
+          "Current Therapeutic Research 2003，PMC4053021：100 名髖或膝骨關節炎病人、每日兩次各 2.5 g、四個月。摘要寫髖關節活動度與疼痛相對安慰劑改善。",
+          "華莘粉包頁：寫每日一包 2.5 g，可增至兩包。這是成品頁的食用方法。"
+        ],
+        "dosageNote": "5 g 是文獻劑量。2.5 g 是成品頁。平台玫瑰果列名沒有每日毫克限制。Hyben Vital 頁寫這些試驗不能轉用到其他玫瑰果產品。",
+        "suggestedDosage": "2003 年試驗用每日 5 g。華莘粉包頁寫每日 2.5 g，可增至 5 g。華莘膠囊頁寫每日兩顆、每顆 500 mg。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "hyben-rosehip",
+      "images": [
+        {
+          "caption": "Hyben Vital 生產圖庫的玫瑰果粉與膠囊。讀取日 2027-01-01 可下載，為 JPEG。",
+          "localPath": "assets/rosehip-hyben.jpg",
+          "source": "official_site",
+          "url": "https://www.hyben-vital.com/media/iqpnuyxu/powder-and-caps.jpg"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這篇已讀摘要、且寫明 Rosa canina 玫瑰果粉的人體試驗。",
+        "refs": [
+          {
+            "note": "Current Therapeutic Research 2003。PMC4053021。讀取日 2027-01-01。",
+            "title": "The Effects of a Standardized Herbal Remedy Made from a Subtype of Rosa canina in Patients with Osteoarthritis",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4053021/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "rosehip powder (Rosa canina fruit)",
+        "commonZh": "玫瑰果粉（犬薔薇果實）",
+        "scientific": "Rosa canina L.。Hyben Vital 關於頁寫栽培品種 Rosa Canina Lito。平台玫瑰果這一筆的學名含 Rosa canina L.，部位果實（含種子、果皮）。",
+        "trade": "Hyben Vital rosehip powder（Hyben Vital 的原料。成品名見 LitoFlex、Rose-Hip Vital、Litozin。專利寫 Rosa canina Lito。不是玫瑰花瓣，也不是犬薔薇的莖與葉）"
+      },
+      "patent": {
+        "note": "這次打開這件美國專利。Hyben Vital 頁寫乾燥製程有專利，沒有在首頁重印專利號。",
+        "refs": [
+          {
+            "note": "受讓人寫 Hyben Vital Licens ApS。說明書寫乾燥低於 50°C，並寫 Rosa canina。讀取日 2027-01-01。",
+            "title": "US8815313B2 Compositions of rose hips enriched with seeds of rose hips",
+            "url": "https://patents.google.com/patent/US8815313B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2027-01-01",
+          "channel": "industry_report",
+          "publisher": "Future Market Insights",
+          "title": "Rosehip Extract Market",
+          "url": "https://www.futuremarketinsights.com/reports/rosehip-extract-market",
+          "whatItContributes": "2025-10-20 更新。寫 2025 年市場規模與補充品用途。沒有寫 Hyben Vital。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "supplier_site",
+          "publisher": "Hyben Vital",
+          "title": "Welcome to Hyben Vital ApS",
+          "url": "https://www.hyben-vital.com/",
+          "whatItContributes": "公司頁。寫專利乾燥製程與關節活動度句子。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "supplier_site",
+          "publisher": "Hyben Vital",
+          "title": "About Hyben Vital ApS",
+          "url": "https://www.hyben-vital.com/about-hyben-vital-aps",
+          "whatItContributes": "寫 Rosa Canina Lito 與年產能。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "supplier_site",
+          "publisher": "Hyben Vital",
+          "title": "Research",
+          "url": "https://www.hyben-vital.com/research",
+          "whatItContributes": "寫安慰劑對照試驗，並寫結果不能轉到其他玫瑰果產品。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "paper",
+          "publisher": "Current Therapeutic Research",
+          "title": "Rosehip osteoarthritis trial 2003",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4053021/",
+          "whatItContributes": "100 人、四個月。髖關節活動度與疼痛。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US8815313B2",
+          "url": "https://patents.google.com/patent/US8815313B2/en",
+          "whatItContributes": "低溫乾燥與 Rosa canina。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "supplier_site",
+          "publisher": "Hyben Vital",
+          "title": "The production",
+          "url": "https://www.hyben-vital.com/gallery/the-production",
+          "whatItContributes": "粉與膠囊圖。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "華莘生醫",
+          "title": "Litoflex 華莘速捷玫瑰果",
+          "url": "https://www.huasyn.com.tw/products_detail_259.htm?pg=1",
+          "whatItContributes": "成品頁。原產地丹麥。沒有寫代理。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "華莘生醫",
+          "title": "關於華莘",
+          "url": "https://www.huasyn.com.tw/about.php",
+          "whatItContributes": "寫多家國際公司註冊經銷。沒有點名 Hyben Vital。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "FindCompany 轉載智慧局資料",
+          "title": "LITOFLEX 商標",
+          "url": "https://www.findcompany.com.tw/index.php/trademark/01873827_106011443",
+          "whatItContributes": "商標權人寫丹麥 Hyben Vital。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2027-01-01 以 Hyben Vital、LitoFlex、Litozin、GOPO、Rose-Hip Vital、玫瑰果、Rosa canina，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Hyben Vital 首頁、研究頁、關於頁、生產圖庫、華莘 LitoFlex 粉包頁、華莘關於頁、LITOFLEX 商標轉載頁。華莘成品頁沒有寫代理。關於頁寫多家國際公司的註冊經銷，沒有點名 Hyben Vital。商標權人寫埃里克農夫玫瑰果股份有限公司。博客來寵物粉頁這次開啟逾時，楷崴總代理只見摘要，關係待確認。發布前又以「Hyben Vital 台灣代理」「玫瑰果 台灣 經銷」「LitoFlex Taiwan distributor」複查，仍沒有打開寫明原料代理契約的頁。查核日 2027-01-01。",
+        "supplierCountry": "丹麥",
+        "supplierName": "Hyben Vital ApS（Langeland, Denmark）",
+        "taiwanPartyName": "華莘生醫科技股份有限公司（成品頁寫 LitoFlex、原產地丹麥、負責廠商華莘，沒有寫代理）。楷崴商貿科技股份有限公司（博客來寵物粉頁寫總代理，原料商寫 Hyben-Vital；該頁這次開啟逾時，只見搜尋摘要）。本次關係待確認"
+      },
+      "tfda": {
+        "evidenceNotes": "玫瑰果（id 17001）有列，學名含 Rosa canina L.，部位果實（含種子、果皮），沒有未確認標記。犬薔薇莖、葉（id 16314）是未確認，不是這張卡。Hyben、LitoFlex 是 0 筆。查詢日 2027-01-01。",
+        "lookupDate": "2027-01-01",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2027-01-01 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。玫瑰果依查詢助手 details id 17001。資料時間 2027-01-01 06:10。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "玫瑰果",
+            "matchedName": "玫瑰果",
+            "note": "果實列名。",
+            "restrictionNote": "id 17001。學名含 Rosa canina L.。部位果實(含種子、果皮(殼))。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Rosa canina",
+            "matchedName": "玫瑰果；玫瑰花瓣；犬薔薇",
+            "note": "未確認的是莖與葉，不是果實。",
+            "restrictionNote": "id 17001 玫瑰果可供食品使用。id 16851 玫瑰花瓣部位花。id 16314 犬薔薇莖、葉是未確認安全性尚不得使用。",
+            "resultCount": 3,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "玫瑰果",
+            "matchedName": "",
+            "note": "添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "玫瑰果",
+            "matchedName": "",
+            "note": "更新歷程沒有玫瑰果。資料時間戳 2027-01-01 06:10。",
             "restrictionNote": "",
             "resultCount": 0,
             "tab": "history",
@@ -70853,6 +72669,214 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 Future Market Insights 2026-11-17 麩醯胺酸市場頁進入，再對 Kyowa、Nature Cancer 2026、US8067211B2 與台灣原料及成品頁。Sustamine 是另一支二肽。",
+        "scoutDate": "2027-01-01"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Kyowa 美國新聞頁：寫腸道、免疫與肌肉方向。這是供應商頁的句子。",
+          "協和日本胺基酸頁：寫胃黏膜與免疫相關文獻題名。這次沒有逐篇打開那些論文。",
+          "Nature Cancer 2026：16 名晚期胰臟癌病人、臨床級麩醯胺酸最高每日 30 g、併用化療。摘要寫腫瘤縮小與存活，並寫這是單臂第一期試驗。"
+        ],
+        "dosageNote": "30 g 是該癌症試驗劑量，不是一般保健建議，也不是平台上限。添加物限制是補充食品中不足之營養素、視實際需要適量使用。",
+        "suggestedDosage": "Nature Cancer 2026 試驗最高用每日 30 g。赫而司成品頁寫一般建議每日 20–30 g，那是成品頁句子。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "kyowa-glutamine",
+      "images": [
+        {
+          "caption": "輝富生技 BioKyowa L-Glutamine 原料頁主視覺。讀取日 2027-01-01 可下載，本地轉成 JPEG。",
+          "localPath": "assets/glutamine-kyowa.jpg",
+          "source": "other",
+          "url": "https://www.hg-bio.com.tw/wp-content/uploads/2025/09/Key-Visual_BioKyowa｜L-Glutamine-1-1024x642.png"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這篇已讀摘要的人體試驗。試驗品不是 Kyowa 商品名，不把癌症結果寫成一般保健功效。",
+        "refs": [
+          {
+            "note": "Nature Cancer 2026。讀取日 2027-01-01。試驗品寫 Endari，沒有寫 Kyowa。",
+            "title": "l-Glutamine in combination with first-line gemcitabine and nab-paclitaxel in advanced pancreatic ductal adenocarcinoma: an open-label, single-arm, phase 1 GlutaPanc trial",
+            "url": "https://www.nature.com/articles/s43018-026-01225-z"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "L-glutamine",
+        "commonZh": "左旋麩醯胺酸",
+        "scientific": "不適用植物學名。化合物是 L-glutamine。平台添加物這一筆品名是麩醯胺酸，外文名 L-Glutamine。",
+        "trade": "Kyowa Quality L-Glutamine（Kyowa Hakko 的發酵麩醯胺酸。美國頁寫 Cape Girardeau 廠。不是 Sustamine 丙胺醯麩醯胺酸，也不是添加物麩酸）"
+      },
+      "patent": {
+        "note": "這次打開這件製程專利。早期 US3216906A 已過期，不寫進這張卡的現行保護結論。",
+        "refs": [
+          {
+            "note": "受讓人寫 Kyowa Hakko Bio。說明書寫生產 L-glutamine 的方法。讀取日 2027-01-01。",
+            "title": "US8067211B2 Method for production of L-glutamine",
+            "url": "https://patents.google.com/patent/US8067211B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2027-01-01",
+          "channel": "industry_report",
+          "publisher": "Future Market Insights",
+          "title": "Glutamine Market Size, Share, Trends 2036",
+          "url": "https://www.futuremarketinsights.com/reports/glutamine-market",
+          "whatItContributes": "2026-11-17 更新。頁首寫 2026 年 1.627 億美元，表內寫 5.084 億美元，兩處數字不一致，都留下。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "supplier_site",
+          "publisher": "Kyowa Hakko USA",
+          "title": "Kyowa Hakko L-Glutamine featured in Healthy Origins",
+          "url": "https://kyowa-usa.com/news/post/kyowa-hakko-l-glutamine-featured-new-healthy-origins",
+          "whatItContributes": "寫美國廠發酵生產與腸道、免疫句子。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "supplier_site",
+          "publisher": "協和發酵生化",
+          "title": "L-Glutamine 氨基酸ナビ",
+          "url": "https://www.kyowahakko-bio.co.jp/rd/aminonavi/function/modal_13.html",
+          "whatItContributes": "寫條件性必需胺基酸與文獻題名。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "paper",
+          "publisher": "Nature Cancer",
+          "title": "GlutaPanc trial 2026",
+          "url": "https://www.nature.com/articles/s43018-026-01225-z",
+          "whatItContributes": "16 人單臂第一期。最高每日 30 g。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US8067211B2",
+          "url": "https://patents.google.com/patent/US8067211B2/en",
+          "whatItContributes": "Kyowa 麩醯胺酸製程。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "亨元",
+          "title": "亨元關於頁",
+          "url": "https://www.llab.com.tw/about_tw_1.php",
+          "whatItContributes": "寫早期為協和在台獨家代理。沒有寫現行麩醯胺酸。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "裕元興業",
+          "title": "裕元興關係企業",
+          "url": "https://www.lynnbros-grp.com/affiliated_tw_1.php",
+          "whatItContributes": "寫亨元早期為協和在台獨家代理。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "食品添加物合法業者資訊網",
+          "title": "麩醯胺酸添加物登錄",
+          "url": "https://foodadditives.iwiki.tw/137350/",
+          "whatItContributes": "裕元登錄麩醯胺酸。沒有寫 Kyowa。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "輝富生技",
+          "title": "Plumino L-麩醯胺酸",
+          "url": "https://www.hg-bio.com.tw/products/l-glutamine/",
+          "whatItContributes": "原料頁。廠牌寫 BioKyowa。沒有寫代理。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "赫而司",
+          "title": "赫而司固力他命問答",
+          "url": "https://shop.healthwomen.com.tw/pages/l-glutamine-qa",
+          "whatItContributes": "成品頁。寫協和美國廠與商標授權。成品採用不是原料代理。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "other",
+          "publisher": "輝雄生研",
+          "title": "BodyBoss 優固命",
+          "url": "https://www.imperialbio.com.tw/products/l_glutamine-_powder_bodyboss",
+          "whatItContributes": "成品頁。寫 Kyowa Quality 原料。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2027-01-01 以 Kyowa、Kyowa Quality、BioKyowa、麩醯胺酸、左旋麩醯胺酸、L-Glutamine、協和，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Kyowa 美國新聞頁、協和日本胺基酸頁、亨元關於頁、裕元關係企業頁、添加物登錄轉載頁、輝富原料頁、赫而司成品頁、輝雄成品頁、良凱成品頁。亨元只寫早期獨家代理。裕元登錄沒有寫 Kyowa。輝富寫廠牌 BioKyowa，沒有寫代理。優諾頁 403，只見搜尋摘要。成品採用不是原料代理。發布前又以「Kyowa 麩醯胺酸 台灣代理」「L-Glutamine Taiwan distributor」複查，關係仍待確認。查核日 2027-01-01。",
+        "supplierCountry": "日本（美國頁寫美國廠生產）",
+        "supplierName": "Kyowa Hakko Bio Co., Ltd.（美國頁寫 Cape Girardeau, Missouri 廠）",
+        "taiwanPartyName": "亨元股份有限公司（關於頁寫早期為日本協和發酵工業在台獨家代理，現已轉型；沒有寫現行麩醯胺酸代理）。裕元興業股份有限公司（添加物登錄轉載頁寫麩醯胺酸輸入與販售，沒有寫 Kyowa）。輝富生技（原料頁廠牌寫 BioKyowa，沒有寫代理）。優諾生技（原料頁寫協和美國廠，該頁這次開啟 403）。赫而司、輝雄生研、良凱生醫是成品頁。本次關係待確認"
+      },
+      "tfda": {
+        "evidenceNotes": "原料分頁麩醯胺酸、L-Glutamine、Kyowa 都是 0 筆。添加物命中麩醯胺酸（id 257），類別營養添加劑，可於各類食品中視實際需要適量使用，限制是補充食品中不足之營養素。查詢日 2027-01-01。",
+        "lookupDate": "2027-01-01",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2027-01-01 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。麩醯胺酸依查詢助手 details id 257。資料時間 2027-01-01 06:10。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "麩醯胺酸",
+            "matchedName": "",
+            "note": "原料 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "麩醯胺酸",
+            "matchedName": "麩醯胺酸",
+            "note": "L-Glutamine、Glutamine 對到同一筆。",
+            "restrictionNote": "id 257。外文名 L-Glutamine。使用範圍：本品可於各類食品中視實際需要適量使用。使用限制：限於補充食品中不足之營養素。",
+            "resultCount": 1,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Kyowa",
+            "matchedName": "",
+            "note": "商品相關詞 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "麩醯胺酸",
+            "matchedName": "",
+            "note": "更新歷程沒有麩醯胺酸。資料時間戳 2027-01-01 06:10。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_additive"
       }
     },
     {

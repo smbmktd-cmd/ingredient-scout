@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-01",
+  "example": false,
+  "title": "2027-01-01 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：NCFM、CNCM I-745 為新聞；BLIS K12 為展覽；Hyben Vital 玫瑰果、Kyowa 麩醯胺酸為產業報導。NCFM 不是已收錄的 HN019。CNCM I-745 不是 SB-55。BLIS K12 不是嗜熱鏈球菌列名本身。玫瑰果不是犬薔薇莖葉。麩醯胺酸不是 Sustamine。",
+  "picks": [
+    "howaru-ncfm",
+    "boulardii-cncm-i745",
+    "blis-k12",
+    "hyben-rosehip",
+    "kyowa-glutamine"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": "blis-k12",
+  "example": false,
+  "names": {
+    "commonZh": "唾液鏈球菌 K12",
+    "commonEn": "Streptococcus salivarius K12",
+    "trade": "BLIS K12（BLIS Technologies 的菌株商品名。頁上寫 BLIS K12™。專利寫 DSM 13084。Probi 頁註明在中國被命名為唾液鏈球菌嗜熱亞種。不是已收錄的嗜熱鏈球菌列名本身）",
+    "scientific": "Streptococcus salivarius K12。BLIS 頁寫從健康兒童口腔分離。平台乳酸菌有一筆學名寫 Streptococcus thermophilus 與 Streptococcus salivarius subsp. thermophilus，沒有寫 K12，也沒有單列 Streptococcus salivarius。"
+  },
+  "supply": {
+    "supplierName": "BLIS Technologies Ltd（紐西蘭。2021 年 Probi 取得授權與經銷，可製造並向其客戶供應）",
+    "supplierCountry": "紐西蘭",
+    "relationship": "unknown",
+    "taiwanPartyName": "麥司克股份有限公司（原料頁列出 BLIS K12，沒有寫代理或經銷）。大醫生技（成品頁寫原廠授權原料，成品採用不等於原料代理）。生輝實業（介紹頁寫 BLIS K12，沒有寫代理）。Probi 中文站列出 BLIS K12，聯絡處寫新加坡與瑞典，沒有寫台灣公司。本次查無 BLIS K12 台灣原料代理",
+    "relationshipNote": "2027-01-01 以 BLIS K12、BLIS、K12、Streptococcus salivarius K12、唾液鏈球菌、唾腺鏈球菌、Probi、BLIS Technologies，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 BLIS K12 頁、BLIS 原料頁、SupplySide 展商頁、Probi 2021 合作稿、Probi 中文站、麥司克原料頁、大醫生技成品頁、生輝介紹頁。麥司克有原料頁，沒有寫代理。大醫生技是成品。生輝沒有寫代理。Probi 中文站沒有台灣地址。發布前又以「BLIS K12 台灣代理」「BLIS K12 Taiwan distributor」複查，仍沒有寫明原料代理契約的頁。查核日 2027-01-01。"
+  },
+  "tfda": {
+    "usable": "needs_review",
+    "evidenceNotes": "BLIS K12、K12、唾液鏈球菌在原料都是 0 筆。Streptococcus salivarius 命中乳酸菌一筆，學名是嗜熱鏈球菌與 Streptococcus salivarius subsp. thermophilus，不是 K12。添加物這些詞是 0 筆。查詢日 2027-01-01。",
+    "lookupDate": "2027-01-01",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "BLIS K12",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。K12 同樣 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Streptococcus salivarius",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "id 17535。學名 Streptococcus thermophilus, Streptococcus salivarius subsp. thermophilus。部位菌體。備註：可供為食品原料或食品加工使用。",
+        "unconfirmedSafety": false,
+        "note": "命中的是嗜熱亞種那一筆，不是 K12。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "BLIS K12",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。Streptococcus salivarius 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "K12",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 K12。資料時間戳 2027-01-01 06:10。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2027-01-01 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。K12 與嗜熱鏈球菌列名依查詢助手。資料時間 2027-01-01 06:10。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "BLIS K12 頁：寫口腔、咽喉與口氣方向，並寫可抑制多種相關細菌。這是供應商頁的句子。",
+      "Drug, Healthcare and Patient Safety 2014：61 名反覆鏈球菌咽喉感染兒童，31 人每日含錠、不少於 10 億 CFU、九十日。摘要寫鏈球菌咽部感染次數下降。試驗品寫 Bactoblis。",
+      "JAMA Network Open 2023：827 名日間托育兒童、每日 10 億 CFU、六個月。摘要寫沒有降低急性中耳炎發生。"
+    ],
+    "suggestedDosage": "2014 年試驗用每日不少於 10 億 CFU。2023 年中耳炎試驗用每日 10 億 CFU。BLIS 成品含片頁寫每粒至少 25 億或 12.5 億 CFU，每日 1–2 粒。",
+    "dosageNote": "10 億 CFU 是文獻劑量。含片數字是成品頁。平台沒有 K12 列名，沒有每日 CFU 限制。2023 年中耳炎結果與供應商頁的耳部句子方向不同，都留下。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US6773912B1 Lantibiotic",
+        "url": "https://patents.google.com/patent/US6773912B1/en",
+        "note": "受讓人寫 University of Otago 與 BLIS Technologies。說明書寫 K12 寄存 DSM 13084，1999-10-08。讀取日 2027-01-01。"
+      }
+    ],
+    "note": "這次打開這件美國專利。請求項同時列 K30／DSM 13085，不把 K30 併進這張卡。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Use of Streptococcus salivarius K12 in the prevention of streptococcal and viral pharyngotonsillitis in children",
+        "url": "https://www.dovepress.com/use-of-streptococcus-salivarius-k12-in-the-prevention-of-streptococcal-peer-reviewed-fulltext-article-DHPS",
+        "note": "Drug, Healthcare and Patient Safety 2014。讀取日 2027-01-01。"
+      },
+      {
+        "title": "Streptococcus salivarius Probiotics to Prevent Acute Otitis Media in Children",
+        "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2811238",
+        "note": "JAMA Network Open 2023。主要終點沒有下降。讀取日 2027-01-01。"
+      }
+    ],
+    "note": "這張卡標這兩篇已讀摘要、且寫明 K12 的人體試驗。結果方向不一致，都留下。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://blis.co.nz/wp-content/uploads/2026/01/17-scaled.png",
+      "localPath": "assets/blis-k12.jpg",
+      "caption": "BLIS 原料頁的培養皿影像。讀取日 2027-01-01 可下載，本地轉成 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SupplySide Global 2026：Blis Technologies Ltd",
+      "url": "https://attendees.supplysideshow.com/event/supplyside-global-2026-1/exhibitor/RXhoaWJpdG9yXzI1MTMwOTU=",
+      "publisher": "SupplySide Global",
+      "channel": "exhibition",
+      "accessed": "2027-01-01",
+      "whatItContributes": "攤位 6253-A。展品列寫 BLIS K12 Oral Probiotic Ingredient。"
+    },
+    {
+      "title": "BLIS K12",
+      "url": "https://blis.co.nz/blis-k12/",
+      "publisher": "BLIS Technologies",
+      "channel": "supplier_site",
+      "accessed": "2027-01-01",
+      "whatItContributes": "菌株專頁。寫口腔、咽喉與口氣方向。"
+    },
+    {
+      "title": "Ingredients",
+      "url": "https://blis.co.nz/ingredients/",
+      "publisher": "BLIS Technologies",
+      "channel": "supplier_site",
+      "accessed": "2027-01-01",
+      "whatItContributes": "寫冷凍乾燥原料粉、紐西蘭製造。"
+    },
+    {
+      "title": "K12 pharyngitis trial 2014",
+      "url": "https://www.dovepress.com/use-of-streptococcus-salivarius-k12-in-the-prevention-of-streptococcal-peer-reviewed-fulltext-article-DHPS",
+      "publisher": "Drug, Healthcare and Patient Safety",
+      "channel": "paper",
+      "accessed": "2027-01-01",
+      "whatItContributes": "兒童九十日。咽部感染次數。"
+    },
+    {
+      "title": "K12 otitis media trial 2023",
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2811238",
+      "publisher": "JAMA Network Open",
+      "channel": "paper",
+      "accessed": "2027-01-01",
+      "whatItContributes": "827 名兒童。中耳炎主要終點沒有下降。"
+    },
+    {
+      "title": "US6773912B1",
+      "url": "https://patents.google.com/patent/US6773912B1/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2027-01-01",
+      "whatItContributes": "K12／DSM 13084。"
+    },
+    {
+      "title": "Probi acquires newly issued shares in Blis Technologies",
+      "url": "https://www.probi.com/press-releases/2021/07/probi-acquires-newly-issued-shares-in-new-zealands-blis-technologies-and-enters-into-a-strategic-partnership/",
+      "publisher": "Probi",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "2021-07-06。授權與經銷，Probi 可製造並供應。"
+    },
+    {
+      "title": "BLIS K12™口腔益生菌",
+      "url": "https://www.maxcarecorp.com/%E5%8F%A3%E8%85%94%E7%9B%8A%E7%94%9F%E8%8F%8C",
+      "publisher": "麥司克",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "台灣原料頁。沒有寫代理或經銷。"
+    },
+    {
+      "title": "BLIS K12",
+      "url": "https://www.greencome.com.tw/BLIS_K12",
+      "publisher": "大醫生技",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "成品頁。寫原廠授權原料。成品採用不是原料代理。"
+    },
+    {
+      "title": "口腔益生菌及腸道健康",
+      "url": "http://www.biovirx.com.tw/?page_id=442",
+      "publisher": "生輝實業",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "介紹頁寫 BLIS K12。沒有寫代理。"
+    },
+    {
+      "title": "普諾碧 Blis",
+      "url": "https://probi.com.tw/health-solutions/probiotic-portfolio/blis-by-probi/",
+      "publisher": "Probi",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "中文站列出 BLIS K12。聯絡處寫新加坡與瑞典。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2027-01-01",
+    "notes": "從 SupplySide Global 2026 BLIS 展商頁看到 BLIS K12，再對菌株頁、2014 與 2023 年人體試驗、US6773912B1 與台灣原料及成品頁。嗜熱鏈球菌列名不是這株 K12。"
+  }
+}

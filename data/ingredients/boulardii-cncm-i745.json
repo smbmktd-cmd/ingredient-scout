@@ -1,0 +1,192 @@
+{
+  "id": "boulardii-cncm-i745",
+  "example": false,
+  "names": {
+    "commonZh": "布拉酵母 CNCM I-745",
+    "commonEn": "Saccharomyces boulardii CNCM I-745",
+    "trade": "Florastor（北美成品名。台灣藥品名是億活／Bioflor。原廠寫 Saccharomyces boulardii CNCM I-745®。專利亦寫 ATCC 74012。不是創百頁的 SB-55，也不是已收錄的啤酒酵母發酵物 EpiCor）",
+    "scientific": "Saccharomyces boulardii CNCM I-745。Biocodex 頁寫寄存於巴斯德研究所。平台啤酒酵母這一筆的學名是 Saccharomyces boulardii，部位菌體。"
+  },
+  "supply": {
+    "supplierName": "Biocodex（Gentilly, France。Florastor 與 Bioflor 都是該公司菌株的成品名）",
+    "supplierCountry": "法國",
+    "relationship": "unknown",
+    "taiwanPartyName": "微功商行有限公司（食藥署評估報告寫億活膠囊申請商；主成分 Saccharomyces boulardii CNCM I-745）。和聯生技藥業股份有限公司（藥品資料轉載頁把億活散申請商寫成和聯）。創百（原料頁寫 SB-55，不是 CNCM I-745）。林鼎（原料表寫 SB-55）。麗豐（原料表列出布拉帝酵母菌，沒有寫 CNCM I-745）。本次查無 CNCM I-745 台灣食品原料代理",
+    "relationshipNote": "2027-01-01 以 CNCM I-745、Florastor、Ultra-Levure、Bioflor、億活、布拉酵母、Saccharomyces boulardii、Biocodex，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Biocodex 頁、Florastor 菌株頁、食藥署億活評估報告、創百 SB-55 頁、林鼎原料表、麗豐原料表。微功與和聯出現在藥品許可資料，兩處申請商不一致，都留下；藥品許可不是食品原料代理。SB-55 是另一株布拉酵母。同菌種不等於這個菌株的代理。發布前又以「CNCM I-745 台灣代理」「Florastor Taiwan distributor」「布拉酵母 台灣 經銷」複查，仍沒有把 CNCM I-745 寫成台灣食品原料代理的頁。查核日 2027-01-01。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "啤酒酵母（id 17605）有列，學名 Saccharomyces boulardii，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。CNCM I-745 與 Florastor 是 0 筆。台灣另有億活藥品許可，那不是這筆食品原料列名。查詢日 2027-01-01。",
+    "lookupDate": "2027-01-01",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "boulardii",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "啤酒酵母",
+        "restrictionNote": "id 17605。學名 Saccharomyces boulardii。部位菌體。備註：可供為食品原料或食品加工使用。",
+        "unconfirmedSafety": false,
+        "note": "學名命中這一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "CNCM I-745",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "菌株編號 0 筆。Florastor 同樣 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "boulardii",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "boulardii",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 boulardii。資料時間戳 2027-01-01 06:10。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2027-01-01 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。布拉酵母依查詢助手 details id 17605。CNCM I-745 在助手 0 筆。資料時間 2027-01-01 06:10。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Florastor 醫護頁：寫降低抗生素相關腹瀉風險，並寫菌株專一。這是成品頁的句子。",
+      "Alimentary Pharmacology & Therapeutics 2015，PMID 26216624：二十一項隨機試驗、4780 人。摘要寫抗生素相關腹瀉風險由 18.7% 降到 8.5%。這篇寫的是 S. boulardii，沒有限定 CNCM I-745。",
+      "食藥署億活評估報告：適應症寫緩解輕度急性腹瀉。報告寫預防抗生素相關腹瀉的效益沒有成立，沒有核准這個適應症。"
+    ],
+    "suggestedDosage": "加拿大 Florastor 頁寫每粒 250 mg、25 億 CFU，成人與兩歲以上每日 2–4 粒。台灣億活評估報告寫成人每次 1–2 粒、使用少於一週，那是藥品用法。",
+    "dosageNote": "250 mg 是成品與藥品標示。平台啤酒酵母列名沒有每日毫克限制。藥品適應症不能直接寫成食品功效。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US7799328B2 Method for treating weight loss in patients suffering from inflammatory bowel diseases",
+        "url": "https://patents.google.com/patent/US7799328B2/en",
+        "note": "受讓人寫 Biocodex。說明書寫 CNCM I-745（1988-03-28）與 ATCC 74012（1990-07-18）。讀取日 2027-01-01。"
+      }
+    ],
+    "note": "這次打開這件美國專利。請求項是發炎性腸病體重相關用途，不是菌株本身的物質專利。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Systematic review with meta-analysis: Saccharomyces boulardii in the prevention of antibiotic-associated diarrhoea",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26216624/",
+        "note": "Alimentary Pharmacology & Therapeutics 2015。PMID 26216624。讀取日 2027-01-01。"
+      }
+    ],
+    "note": "這張卡標這篇已讀摘要的人體統合分析。統合分析沒有限定 CNCM I-745，Florastor 頁把結果算在該菌株名下，兩處都留下。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0887/1693/5474/files/social.jpg?v=1727287066",
+      "localPath": "assets/boulardii-florastor.jpg",
+      "caption": "Florastor 醫護頁的品牌圖。讀取日 2027-01-01 可下載，為 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Active nutrition launches go ageless, clean and convenient",
+      "url": "https://www.nutraingredients.com/Article/2026/02/02/innovations-and-expansions-in-active-nutrition-supplements/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2027-01-01",
+      "whatItContributes": "2026-02-02。BioAthletic 成品寫含 Saccharomyces boulardii，沒有寫 CNCM I-745。"
+    },
+    {
+      "title": "There is no substitute for Florastor",
+      "url": "https://florastorhcp.com/pages/saccharomyces-boulardii-cncm-i-745",
+      "publisher": "Florastor",
+      "channel": "supplier_site",
+      "accessed": "2027-01-01",
+      "whatItContributes": "寫只有 Florastor 含 CNCM I-745，並列臨床方向。"
+    },
+    {
+      "title": "Taking care of microbiota",
+      "url": "https://www.biocodex.com/en/our-focus/biocodex-microbiota-care/",
+      "publisher": "Biocodex",
+      "channel": "supplier_site",
+      "accessed": "2027-01-01",
+      "whatItContributes": "菌株寄存與 1953 年上市句子。"
+    },
+    {
+      "title": "S. boulardii antibiotic-associated diarrhoea meta-analysis 2015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26216624/",
+      "publisher": "Alimentary Pharmacology & Therapeutics",
+      "channel": "paper",
+      "accessed": "2027-01-01",
+      "whatItContributes": "二十一項試驗。腹瀉風險下降。"
+    },
+    {
+      "title": "US7799328B2",
+      "url": "https://patents.google.com/patent/US7799328B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2027-01-01",
+      "whatItContributes": "CNCM I-745 與 ATCC 74012。"
+    },
+    {
+      "title": "億活膠囊評估報告",
+      "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f638331459436438264&type=2",
+      "publisher": "衛生福利部食品藥物管理署",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "藥品許可。申請商寫微功。適應症是緩解輕度急性腹瀉。"
+    },
+    {
+      "title": "SB-55 Boulardii",
+      "url": "https://www.chambio.com/products/sacchromyces-boulardii-sb-55/",
+      "publisher": "創百",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "台灣原料頁。寫 SB-55，不是 CNCM I-745。"
+    },
+    {
+      "title": "食品原料",
+      "url": "https://lindin168.com/zh/material-zh-cn",
+      "publisher": "林鼎生技",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "列出 SB-55。沒有寫 CNCM I-745。"
+    },
+    {
+      "title": "保健食品原料",
+      "url": "https://tw.newbellus.com/shop/health-supplement-ingredients-50",
+      "publisher": "麗豐實業",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "列出布拉帝酵母菌。沒有寫 CNCM I-745。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2027-01-01",
+    "notes": "從 NutraIngredients 2026-02-02 成品稿看到 Saccharomyces boulardii，再對 Florastor、Biocodex、2015 年統合分析、US7799328B2 與台灣藥品及 SB-55 原料頁。SB-55 不是 CNCM I-745。"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "id": "hyben-rosehip",
+  "example": false,
+  "names": {
+    "commonZh": "玫瑰果粉（犬薔薇果實）",
+    "commonEn": "rosehip powder (Rosa canina fruit)",
+    "trade": "Hyben Vital rosehip powder（Hyben Vital 的原料。成品名見 LitoFlex、Rose-Hip Vital、Litozin。專利寫 Rosa canina Lito。不是玫瑰花瓣，也不是犬薔薇的莖與葉）",
+    "scientific": "Rosa canina L.。Hyben Vital 關於頁寫栽培品種 Rosa Canina Lito。平台玫瑰果這一筆的學名含 Rosa canina L.，部位果實（含種子、果皮）。"
+  },
+  "supply": {
+    "supplierName": "Hyben Vital ApS（Langeland, Denmark）",
+    "supplierCountry": "丹麥",
+    "relationship": "unknown",
+    "taiwanPartyName": "華莘生醫科技股份有限公司（成品頁寫 LitoFlex、原產地丹麥、負責廠商華莘，沒有寫代理）。楷崴商貿科技股份有限公司（博客來寵物粉頁寫總代理，原料商寫 Hyben-Vital；該頁這次開啟逾時，只見搜尋摘要）。本次關係待確認",
+    "relationshipNote": "2027-01-01 以 Hyben Vital、LitoFlex、Litozin、GOPO、Rose-Hip Vital、玫瑰果、Rosa canina，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Hyben Vital 首頁、研究頁、關於頁、生產圖庫、華莘 LitoFlex 粉包頁、華莘關於頁、LITOFLEX 商標轉載頁。華莘成品頁沒有寫代理。關於頁寫多家國際公司的註冊經銷，沒有點名 Hyben Vital。商標權人寫埃里克農夫玫瑰果股份有限公司。博客來寵物粉頁這次開啟逾時，楷崴總代理只見摘要，關係待確認。發布前又以「Hyben Vital 台灣代理」「玫瑰果 台灣 經銷」「LitoFlex Taiwan distributor」複查，仍沒有打開寫明原料代理契約的頁。查核日 2027-01-01。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "玫瑰果（id 17001）有列，學名含 Rosa canina L.，部位果實（含種子、果皮），沒有未確認標記。犬薔薇莖、葉（id 16314）是未確認，不是這張卡。Hyben、LitoFlex 是 0 筆。查詢日 2027-01-01。",
+    "lookupDate": "2027-01-01",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "玫瑰果",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "玫瑰果",
+        "restrictionNote": "id 17001。學名含 Rosa canina L.。部位果實(含種子、果皮(殼))。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "果實列名。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Rosa canina",
+        "category": "",
+        "resultCount": 3,
+        "matchedName": "玫瑰果；玫瑰花瓣；犬薔薇",
+        "restrictionNote": "id 17001 玫瑰果可供食品使用。id 16851 玫瑰花瓣部位花。id 16314 犬薔薇莖、葉是未確認安全性尚不得使用。",
+        "unconfirmedSafety": false,
+        "note": "未確認的是莖與葉，不是果實。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "玫瑰果",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "玫瑰果",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有玫瑰果。資料時間戳 2027-01-01 06:10。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2027-01-01 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。玫瑰果依查詢助手 details id 17001。資料時間 2027-01-01 06:10。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Hyben Vital 首頁：寫安慰劑對照試驗支持維持關節活動度。這是供應商頁的句子。",
+      "Current Therapeutic Research 2003，PMC4053021：100 名髖或膝骨關節炎病人、每日兩次各 2.5 g、四個月。摘要寫髖關節活動度與疼痛相對安慰劑改善。",
+      "華莘粉包頁：寫每日一包 2.5 g，可增至兩包。這是成品頁的食用方法。"
+    ],
+    "suggestedDosage": "2003 年試驗用每日 5 g。華莘粉包頁寫每日 2.5 g，可增至 5 g。華莘膠囊頁寫每日兩顆、每顆 500 mg。",
+    "dosageNote": "5 g 是文獻劑量。2.5 g 是成品頁。平台玫瑰果列名沒有每日毫克限制。Hyben Vital 頁寫這些試驗不能轉用到其他玫瑰果產品。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US8815313B2 Compositions of rose hips enriched with seeds of rose hips",
+        "url": "https://patents.google.com/patent/US8815313B2/en",
+        "note": "受讓人寫 Hyben Vital Licens ApS。說明書寫乾燥低於 50°C，並寫 Rosa canina。讀取日 2027-01-01。"
+      }
+    ],
+    "note": "這次打開這件美國專利。Hyben Vital 頁寫乾燥製程有專利，沒有在首頁重印專利號。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "The Effects of a Standardized Herbal Remedy Made from a Subtype of Rosa canina in Patients with Osteoarthritis",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4053021/",
+        "note": "Current Therapeutic Research 2003。PMC4053021。讀取日 2027-01-01。"
+      }
+    ],
+    "note": "這張卡標這篇已讀摘要、且寫明 Rosa canina 玫瑰果粉的人體試驗。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.hyben-vital.com/media/iqpnuyxu/powder-and-caps.jpg",
+      "localPath": "assets/rosehip-hyben.jpg",
+      "caption": "Hyben Vital 生產圖庫的玫瑰果粉與膠囊。讀取日 2027-01-01 可下載，為 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rosehip Extract Market",
+      "url": "https://www.futuremarketinsights.com/reports/rosehip-extract-market",
+      "publisher": "Future Market Insights",
+      "channel": "industry_report",
+      "accessed": "2027-01-01",
+      "whatItContributes": "2025-10-20 更新。寫 2025 年市場規模與補充品用途。沒有寫 Hyben Vital。"
+    },
+    {
+      "title": "Welcome to Hyben Vital ApS",
+      "url": "https://www.hyben-vital.com/",
+      "publisher": "Hyben Vital",
+      "channel": "supplier_site",
+      "accessed": "2027-01-01",
+      "whatItContributes": "公司頁。寫專利乾燥製程與關節活動度句子。"
+    },
+    {
+      "title": "About Hyben Vital ApS",
+      "url": "https://www.hyben-vital.com/about-hyben-vital-aps",
+      "publisher": "Hyben Vital",
+      "channel": "supplier_site",
+      "accessed": "2027-01-01",
+      "whatItContributes": "寫 Rosa Canina Lito 與年產能。"
+    },
+    {
+      "title": "Research",
+      "url": "https://www.hyben-vital.com/research",
+      "publisher": "Hyben Vital",
+      "channel": "supplier_site",
+      "accessed": "2027-01-01",
+      "whatItContributes": "寫安慰劑對照試驗，並寫結果不能轉到其他玫瑰果產品。"
+    },
+    {
+      "title": "Rosehip osteoarthritis trial 2003",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4053021/",
+      "publisher": "Current Therapeutic Research",
+      "channel": "paper",
+      "accessed": "2027-01-01",
+      "whatItContributes": "100 人、四個月。髖關節活動度與疼痛。"
+    },
+    {
+      "title": "US8815313B2",
+      "url": "https://patents.google.com/patent/US8815313B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2027-01-01",
+      "whatItContributes": "低溫乾燥與 Rosa canina。"
+    },
+    {
+      "title": "The production",
+      "url": "https://www.hyben-vital.com/gallery/the-production",
+      "publisher": "Hyben Vital",
+      "channel": "supplier_site",
+      "accessed": "2027-01-01",
+      "whatItContributes": "粉與膠囊圖。"
+    },
+    {
+      "title": "Litoflex 華莘速捷玫瑰果",
+      "url": "https://www.huasyn.com.tw/products_detail_259.htm?pg=1",
+      "publisher": "華莘生醫",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "成品頁。原產地丹麥。沒有寫代理。"
+    },
+    {
+      "title": "關於華莘",
+      "url": "https://www.huasyn.com.tw/about.php",
+      "publisher": "華莘生醫",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "寫多家國際公司註冊經銷。沒有點名 Hyben Vital。"
+    },
+    {
+      "title": "LITOFLEX 商標",
+      "url": "https://www.findcompany.com.tw/index.php/trademark/01873827_106011443",
+      "publisher": "FindCompany 轉載智慧局資料",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "商標權人寫丹麥 Hyben Vital。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2027-01-01",
+    "notes": "從 Future Market Insights 玫瑰果萃取市場頁進入，再對 Hyben Vital、2003 年人體試驗、US8815313B2 與華莘成品頁。犬薔薇莖葉未確認，沒有併進這張卡。"
+  }
+}

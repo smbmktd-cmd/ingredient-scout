@@ -1,0 +1,192 @@
+{
+  "id": "howaru-ncfm",
+  "example": false,
+  "names": {
+    "commonZh": "嗜酸乳桿菌 NCFM",
+    "commonEn": "Lactobacillus acidophilus NCFM",
+    "trade": "HOWARU NCFM（IFF 的菌株商品名。頁上寫 HOWARU® NCFM® 與 Lactobacillus acidophilus NCFM®。專利寫 ATCC PTA-4797。不是已收錄的 HN019，也不是 La-14）",
+    "scientific": "Lactobacillus acidophilus NCFM。IFF 頁寫 1970 年代早期從人體分離。平台乳酸菌這一筆的學名是 Lactobacillus acidophilus，部位菌體。"
+  },
+  "supply": {
+    "supplierName": "IFF Health Sciences（HOWARU 菌株。舊文獻亦見 Danisco、DuPont）",
+    "supplierCountry": "美國",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "呈定企業有限公司（關於頁自述代理 IFF；經銷品牌頁把美國 IFF 列在經銷品牌；HOWARU 目錄列出 HOWARU Dophilus。碧而優成品含 NCFM，華儀成品寫原料來自 Danisco NCFM，成品採用不等於原料代理）",
+    "relationshipNote": "2027-01-01 以 NCFM、HOWARU NCFM、HOWARU Dophilus、Lactobacillus acidophilus NCFM、嗜酸乳桿菌、IFF、Danisco，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 IFF NCFM 頁、呈定 HOWARU 目錄、關於呈定、呈定經銷品牌頁、碧而優 Balance 成品頁、華儀成品頁。呈定關於頁寫代理 IFF，經銷品牌頁寫美國 IFF，兩處用詞不一致，都留下。這次打開的 IFF 頁沒有點名呈定，不升格成原廠證實或獨家。碧而優與華儀是成品頁。發布前又以「NCFM 台灣代理」「HOWARU NCFM Taiwan distributor」複查，仍是呈定與成品頁。查核日 2027-01-01。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "乳酸菌（id 17502）有列，學名 Lactobacillus acidophilus，部位菌體，備註可供食品原料或加工使用，沒有未確認標記。NCFM 商品名是 0 筆。查詢日 2027-01-01。",
+    "lookupDate": "2027-01-01",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "NCFM",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "菌株商品名 0 筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Lactobacillus acidophilus",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "乳酸菌",
+        "restrictionNote": "id 17502。學名 Lactobacillus acidophilus。部位菌體。備註：可供為食品原料或食品加工使用。",
+        "unconfirmedSafety": false,
+        "note": "學名命中同一筆。中文「嗜酸乳桿菌」是 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "NCFM",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。Lactobacillus acidophilus 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "NCFM",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有 NCFM。資料時間戳 2027-01-01 06:10。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2027-01-01 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。嗜酸乳桿菌依查詢助手 details id 17502。NCFM 在助手 0 筆。資料時間 2027-01-01 06:10。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "IFF NCFM 頁：寫消化與免疫方向，並寫單株與複方都有人體試驗。這是供應商頁的句子。",
+      "Pediatrics 2009，PMID 19651563：326 名 3–5 歲兒童、NCFM 單株或搭配 Bi-07、每日兩次、六個月。摘要寫單株組發燒發生率相對安慰劑下降 53.0%，咳嗽下降 41.4%。",
+      "IFF 頁轉述消化支持劑量寫每日 10 億至 100 億 CFU NCFM。這是供應商頁對文獻的劑量寫法。"
+    ],
+    "suggestedDosage": "2009 年兒童試驗是每日兩次。IFF 頁寫消化支持每日 10 億至 100 億 CFU NCFM。碧而優成品頁寫成人每日 1 包、每包合計 240 億，那是 NCFM 加 HN019 的成品量。",
+    "dosageNote": "10^9 至 10^10 級是文獻與供應商頁劑量，不是平台上限。乳酸菌列名沒有每日 CFU 限制。2009 年試驗同時有單株與複方組，不把複方結果寫成 NCFM 單株的效果。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "EP1796698B1 Strain of Lactobacillus acidophilus having analgesic properties in the gastrointestinal system",
+        "url": "https://patents.google.com/patent/EP1796698B1/en",
+        "note": "請求項寫 ATCC PTA-4797，亦稱 Lactobacillus acidophilus NCFM。說明書寫該株由 Rhodia Chimie 寄存。讀取日 2027-01-01。"
+      }
+    ],
+    "note": "這次打開這件歐洲專利。EP2605669B1 也寫 NCFM 於 2003-01-03 寄存 ATCC PTA-4797。沒有把未打開的其他 NCFM 專利寫進 refs。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Probiotic effects on cold and influenza-like symptom incidence and duration in children",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19651563/",
+        "note": "Pediatrics 2009。PMID 19651563。讀取日 2027-01-01。"
+      }
+    ],
+    "note": "這張卡標這篇已讀摘要、且寫明 NCFM 的人體試驗。消化句子來自 IFF 頁，對應論文這次沒有另開全文。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.iff.com/wp-content/uploads/2025/09/IFF_HS_Our-Products_HOWARU_Signature-Strains_Strains_NCFM.jpg",
+      "localPath": "assets/ncfm-iff.jpg",
+      "caption": "IFF HOWARU NCFM 產品頁菌株影像。讀取日 2027-01-01 可下載，為 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NutraIngredients Europe Awards 2026 winners announced!",
+      "url": "https://www.nutraingredients.com/Article/2026/05/07/nutraingredients-awards-2026-winners-announced/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2027-01-01",
+      "whatItContributes": "2026-05-07。HOWARU GI Complete 配方點名 NCFM。"
+    },
+    {
+      "title": "HOWARU NCFM",
+      "url": "https://www.iff.com/health-sciences/our-products/howaru-ncfm/",
+      "publisher": "IFF",
+      "channel": "supplier_site",
+      "accessed": "2027-01-01",
+      "whatItContributes": "菌株專頁。寫消化、免疫方向與支持劑量。"
+    },
+    {
+      "title": "NCFM cold symptom trial 2009",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19651563/",
+      "publisher": "Pediatrics",
+      "channel": "paper",
+      "accessed": "2027-01-01",
+      "whatItContributes": "326 名兒童、六個月。發燒與咳嗽發生率。"
+    },
+    {
+      "title": "EP1796698B1",
+      "url": "https://patents.google.com/patent/EP1796698B1/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2027-01-01",
+      "whatItContributes": "NCFM／ATCC PTA-4797。"
+    },
+    {
+      "title": "益生菌 Howaru",
+      "url": "https://www.chending.com.tw/cn/catalog-detail/probiotics-Howaru/",
+      "publisher": "呈定企業",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "目錄列出 HOWARU Dophilus。"
+    },
+    {
+      "title": "關於呈定",
+      "url": "https://www.chending.com.tw/about/",
+      "publisher": "呈定企業",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "自述代理 IFF。"
+    },
+    {
+      "title": "經銷品牌",
+      "url": "https://www.chending.com.tw/brand/",
+      "publisher": "呈定企業",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "把美國 IFF 列在經銷品牌。"
+    },
+    {
+      "title": "Balance 消化道機能益生菌240",
+      "url": "https://www.bio1.com.tw/products/howaru-balance-240-1",
+      "publisher": "三福生技／碧而優",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "成品頁。含 NCFM 與 HN019。成品採用不是原料代理。"
+    },
+    {
+      "title": "美迪美思-高機能益生菌",
+      "url": "http://www.hua-yi-bio.com/product_inside.php?pid=86",
+      "publisher": "華儀生研",
+      "channel": "other",
+      "accessed": "2027-01-01",
+      "whatItContributes": "成品頁。寫 NCFM 原料來自美國 Danisco。成品採用不是原料代理。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2027-01-01",
+    "notes": "從 NutraIngredients 2026-05-07 歐洲獎項稿看到 HOWARU GI Complete 含 NCFM，再對 IFF 菌株頁、2009 年兒童試驗、EP1796698B1 與呈定頁。HN019 與 La-14 是另外的菌株，沒有併進這張卡。"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "id": "mangosteen-fruit",
+  "example": false,
+  "names": {
+    "commonZh": "山竹果實",
+    "commonEn": "mangosteen fruit",
+    "trade": "無獨立商品名。MX3 是菲律賓成品名，試驗寫 Mangosteen Fruit Pulp Powder。潤鴻原料介紹頁寫山竹全果原汁與 α-Xones 山竹果粉；α-Xones 產品頁另寫山竹果殼。日本新藥與 Mangosqueen 寫的是果皮萃取，不是這張卡。",
+    "scientific": "Garcinia mangostana L.。平台山竹果這一筆的部位是果實。果皮沒有另列。不是藤黃果 Garcinia cambogia。"
+  },
+  "supply": {
+    "supplierName": "無單一原廠。MX3 試驗寫 DMI Medical Supply、菲律賓。潤鴻生物科技在台北供應山竹全果原汁。登盛目錄列出山竹果粉。由美生機山竹果粉頁寫產地中國。",
+    "supplierCountry": "試驗品寫菲律賓。潤鴻、登盛、由美生機在台灣。",
+    "relationship": "unknown",
+    "taiwanPartyName": "潤鴻生物科技股份有限公司（全果原汁頁寫整顆山竹果肉含果殼壓榨；α-Xones 果粉產品頁寫山竹果殼，沒有寫 MX3）。登盛企業股份有限公司（植物草粉表列出山竹果粉）。由美生機有限公司（山竹果粉頁寫產地中國，介紹文寫果肉與果皮都有山酮素）。仕琦代理的 Mangosqueen、創百的 Mangoselect 是萃取頁。恒宜的山竹果皮果泥粉是果皮。",
+    "relationshipNote": "2027-01-02 以山竹、山竹果、Mangosteen、Garcinia mangostana、MX3、α-Xones，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開潤鴻原料介紹頁、潤鴻全果原汁頁、潤鴻 α-Xones 果粉頁、登盛植物草粉表、登盛原料總覽、由美生機山竹果粉頁、仕琦 Mangosqueen 頁、創百 Mangoselect 頁、日本新藥果皮頁、恒宜水果粉表、MX3 常見問答。潤鴻全果原汁含果殼；α-Xones 產品頁寫果殼，與介紹頁只寫山竹果粉的句子不一致，都留下。登盛與由美生機有果粉頁，沒有寫 MX3 代理。仕琦頁寫獨家代理 Mangosqueen，創百頁寫 Mangoselect，都沒有寫這次全果粉試驗品。發布前又以「山竹果粉 台灣 代理」「mangosteen fruit Taiwan distributor」複查，仍沒有 MX3 台灣原料代理頁。查核日 2027-01-02。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "山竹果（id 16927）有列，學名 Garcinia mangostana L.，部位果實，備註空白，沒有未確認標記。果皮沒有另列。MX3 商品名是 0 筆。查詢日 2027-01-02。",
+    "lookupDate": "2027-01-02",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "山竹",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "山竹果；鳳果",
+        "restrictionNote": "id 16927。學名 Garcinia mangostana L.。部位果實。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "Mangosteen、Garcinia mangostana 對到同一筆。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "MX3",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "山竹",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "山竹",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有山竹。資料時間戳 2027-01-02 06:09。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2027-01-02 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。山竹果依查詢助手 details id 16927。資料時間 2027-01-02 06:09。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "JARLIFE 收錄的 MX3 先導試驗：36 人、每日 500 mg 一次或兩次、二十八日。摘要寫第二十八日 McGill 與 WOMAC 分數相對安慰劑下降，第十日沒有顯著差別。試驗品寫乾燥全果磨粉。",
+      "MX3 常見問答：寫山酮素集中在果皮，也可從葉與果實取得。這與試驗寫全果磨粉的句子不一致，都留下。",
+      "潤鴻原料介紹頁：寫山竹全果原汁定量 0.5% α-mangostin，山竹果粉定量 5% α-mangostin。全果原汁產品頁寫整顆山竹果肉含果殼壓榨。α-Xones 果粉產品頁寫山竹果殼。這是供應商頁規格，部位寫法不一致。"
+    ],
+    "suggestedDosage": "MX3 先導試驗用每日 500 mg 一次或兩次。潤鴻頁沒有寫每日毫克。",
+    "dosageNote": "500 mg 是文獻劑量，不是平台上限。山竹果列名沒有每日毫克限制。果皮萃取不是這張卡。試驗是先導、樣本小，第十日沒有顯著差別。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US6730333B1 Nutraceutical mangosteen composition",
+        "url": "https://patents.google.com/patent/US6730333B1/en",
+        "note": "受讓人寫 DBC LLC。說明書寫山竹果肉與果皮混合物。讀取日 2027-01-02。沒有寫 MX3。"
+      }
+    ],
+    "note": "這次打開這件美國專利。沒有找到以 MX3 為名的專利，不寫成無。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Consumption of mangosteen fruit pulp powder (MX3) provides beneficial effect on knee discomfort not associated with injury",
+        "url": "https://www.jarlife.net/480-consumption-of-mangosteen-fruit-pulp-powder-mx3-provides-beneficial-effect-on-knee-discomfort-not-associated-with-injury-a-double-blind-placebo-controlled-pilot-clinical-study.html",
+        "note": "JARLIFE 先導試驗。讀取日 2027-01-02。"
+      }
+    ],
+    "note": "這張卡標這篇已讀摘要的人體試驗。果皮萃取試驗這次沒有併進這張果實卡。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.ubiorganics.com/upload/product/202403251514580.jpg",
+      "localPath": "assets/mangosteen-fruit.jpg",
+      "caption": "由美生機山竹果粉商品頁的山竹果實與剖面圖。讀取日 2027-01-02 可下載，為 JPEG。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mangosteen Market Size, Trends 2026-2033",
+      "url": "https://www.coherentmarketinsights.com/industry-reports/mangosteen-market",
+      "publisher": "Coherent Market Insights",
+      "channel": "industry_report",
+      "accessed": "2027-01-02",
+      "whatItContributes": "2026-04-02 發布。寫 2026 年 4.230 億美元、新鮮果實佔 29.8%。"
+    },
+    {
+      "title": "MX3 knee discomfort pilot",
+      "url": "https://www.jarlife.net/480-consumption-of-mangosteen-fruit-pulp-powder-mx3-provides-beneficial-effect-on-knee-discomfort-not-associated-with-injury-a-double-blind-placebo-controlled-pilot-clinical-study.html",
+      "publisher": "JARLIFE",
+      "channel": "paper",
+      "accessed": "2027-01-02",
+      "whatItContributes": "三十六人、二十八日。全果磨粉。"
+    },
+    {
+      "title": "MX3 FAQ",
+      "url": "https://www.mx3ph.com/faq",
+      "publisher": "MX3",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "寫山酮素集中在果皮。與試驗的全果寫法不一致。"
+    },
+    {
+      "title": "US6730333B1",
+      "url": "https://patents.google.com/patent/US6730333B1/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2027-01-02",
+      "whatItContributes": "果肉與果皮混合物。"
+    },
+    {
+      "title": "原料介紹",
+      "url": "https://www.junhongbio.com/about/14",
+      "publisher": "潤鴻生物科技",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "台灣原料頁。寫山竹全果原汁與山竹果粉。"
+    },
+    {
+      "title": "山竹全果原汁",
+      "url": "https://www.junhongbio.com/autopage/3/4",
+      "publisher": "潤鴻生物科技",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "寫整顆山竹果肉含果殼壓榨。"
+    },
+    {
+      "title": "山竹果粉α-Xones Complex",
+      "url": "https://www.junhongbio.com/autopage/3/5",
+      "publisher": "潤鴻生物科技",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "產品頁寫山竹果殼製粉。與介紹頁的山竹果粉用詞不一致。"
+    },
+    {
+      "title": "山竹果粉 Mangosteen Powder",
+      "url": "https://www.ubiorganics.com/page/product/show.aspx?num=1208",
+      "publisher": "由美生機",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "台灣商品頁。寫產地中國。介紹文寫果肉與果皮都有山酮素。"
+    },
+    {
+      "title": "植物草粉",
+      "url": "https://www.masterasia.com.tw/content.php?id=5701",
+      "publisher": "登盛企業",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "目錄列出山竹果粉。沒有寫代理。"
+    },
+    {
+      "title": "マンゴスチンエキス詳細",
+      "url": "https://www.nippon-shinyaku.co.jp/foods/product/detail.php?id=5",
+      "publisher": "日本新藥",
+      "channel": "supplier_site",
+      "accessed": "2027-01-02",
+      "whatItContributes": "寫果皮來源萃取。不是這張果實卡。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2027-01-02",
+    "notes": "從 Coherent 2026 山竹市場頁進入，再對 MX3 全果粉試驗、潤鴻、登盛與由美生機台灣頁。潤鴻 α-Xones 產品頁寫果殼，沒有把那一筆寫成果實粉。果皮萃取 Mangosqueen 與日本新藥果皮頁沒有併進這張卡。平台只列果實，果皮沒有另列。"
+  }
+}

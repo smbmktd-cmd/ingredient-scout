@@ -1,0 +1,184 @@
+{
+  "id": "flexigo",
+  "example": false,
+  "names": {
+    "commonZh": "魔鬼爪根萃取物",
+    "commonEn": "devil's claw root extract",
+    "trade": "FlexiGO（Nexira 的魔鬼爪萃取商品名。頁上寫 FlexiGO™。專利製程寫 Harpagophytum procumbens。不是魔鬼爪葉）",
+    "scientific": "Nexira 頁寫 Harpagophytum procumbens 與 Harpagophytum zeyheri 的根。平台魔鬼爪根這一筆學名只寫 Harpagophytum procumbens，沒有寫 zeyheri。兩處學名範圍不一致，都留下。"
+  },
+  "supply": {
+    "supplierName": "Nexira（頁上寫法國製造、南非根）",
+    "supplierCountry": "法國",
+    "relationship": "unknown",
+    "taiwanPartyName": "韋鎮實業有限公司（產品頁列出 FlexiGO™ 魔鬼爪萃取物，寫原廠法國，沒有寫代理或經銷）。2027 亞洲生技大展產品頁把同一商品掛在韋鎮名下。登盛企業（關於頁列出 nexira，水溶性原料表列魔鬼爪萃取物，沒有寫 FlexiGO）。怡得國際、創百、優杏是其他魔鬼爪萃取原料頁，沒有寫 FlexiGO。Nexira 頁這次沒有點名台灣公司。",
+    "relationshipNote": "2027-01-02 以 FlexiGO、Flexigo、魔鬼爪、Devil's claw、Harpagophytum、Nexira，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Nexira FlexiGO 頁、韋鎮產品頁、韋鎮首頁、展昭產品頁、登盛關於頁、登盛 Nexira 品牌頁、登盛水溶性原料表、怡得原料表、創百魔鬼爪頁、優杏魔鬼爪頁。韋鎮有產品頁與展會頁，沒有寫代理契約。登盛關於頁列出 nexira，Nexira 品牌頁這次只寫 NeOpuntia、CactiNea、Serenzo、enoSTIM，沒有寫 FlexiGO。同化合物不等於同品牌代理。發布前又以「FlexiGO 台灣代理」「FlexiGO Taiwan distributor」「魔鬼爪 台灣 代理」複查，仍沒有寫明 FlexiGO 代理或獨家的頁。查核日 2027-01-02。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "魔鬼爪（id 17046）有列，部位根，每日限量以乾燥根計 4.5 公克或以哈巴俄苷計 100 毫克，並有警語。魔鬼爪葉是另一筆。zeyheri 在原料是 0 筆。FlexiGO 商品名是 0 筆。查詢日 2027-01-02。",
+    "lookupDate": "2027-01-02",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "魔鬼爪",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "魔鬼爪",
+        "restrictionNote": "id 17046。學名 Harpagophytum procumbens。部位根。每日食用限量以乾燥根計四點五公克，或以哈巴俄苷計一百毫克。應標示胃潰瘍、十二指腸潰瘍、心悸、胃酸過多、膽結石患者及孕婦忌食，且勿與抗生素、消炎藥、抗凝血劑同時食用。",
+        "unconfirmedSafety": false,
+        "note": "另一筆是魔鬼爪葉，限乾燥後沖泡茶飲。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "FlexiGO",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名 0 筆。zeyheri 同樣 0 筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "魔鬼爪",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。harpagoside 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "魔鬼爪",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "魔鬼爪；魔鬼爪葉",
+        "restrictionNote": "2026-12-24 更新歷程變更 id 17046 根與 id 16723 葉的附件欄。",
+        "unconfirmedSafety": false,
+        "note": "更新歷程命中根與葉。資料時間戳 2027-01-02 06:09。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2027-01-02 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。魔鬼爪根依查詢助手 details id 17046。資料時間 2027-01-02 06:09。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Nexira FlexiGO 頁：寫活動度、柔軟度與關節舒適方向，並寫哈巴俄苷最高 20%。這是供應商頁的句子。",
+      "Phytomedicine 2000，PMID 11143915：122 名膝或髖骨關節炎病人、Harpagophytum 每日 2,610 mg、四個月，對照 diacerhein。摘要寫疼痛與功能沒有顯著差異，止痛與消炎藥用量在魔鬼爪組較低。",
+      "韋鎮產品頁：寫含哈巴俄苷、法國製造。沒有另寫每日毫克。"
+    ],
+    "suggestedDosage": "2000 年試驗用每日 2,610 mg。平台根的上限是乾燥根每日 4.5 公克，或哈巴俄苷每日 100 毫克。",
+    "dosageNote": "2,610 mg 是文獻劑量，不是 FlexiGO 頁上的建議量。平台上限與警語要一起看。Nexira 頁寫的 zeyheri 沒有出現在平台學名。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US10111917B2 Method for preparing purified extracts of harpagophytum procumbens",
+        "url": "https://patents.google.com/patent/US10111917B2/en",
+        "note": "受讓人寫 Naturex。請求項寫哈巴俄苷 5% 至 50% 的 procumbens 萃取。讀取日 2027-01-02。專利頁沒有寫 FlexiGO 這個商品名。"
+      }
+    ],
+    "note": "這次打開這件美國專利。Nexira 頁沒有印專利號，不把這件製程專利寫成 FlexiGO 商標本身。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Harpagophytum procumbens in the treatment of knee and hip osteoarthritis",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11143915/",
+        "note": "Phytomedicine 2000。PMID 11143915。讀取日 2027-01-02。試驗品沒有寫 FlexiGO。"
+      }
+    ],
+    "note": "這張卡標這篇已讀摘要的人體試驗。Nexira 頁引用的 Chantre 2000 對到這篇。試驗品不是 FlexiGO 商品名。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://www.chanchao.com.tw/exhibitorservicefiles/products/DMCB2026_110997_223954_L.webp",
+      "localPath": "assets/flexigo-devils-claw.jpg",
+      "caption": "展昭大展 FlexiGO 產品圖。讀取日 2027-01-02 可下載，本地轉成 JPEG。",
+      "source": "exhibition"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FlexiGO™ 魔鬼爪萃取物",
+      "url": "https://www.chanchao.com.tw/healthcos/visitorProductDetail.asp?no=223954",
+      "publisher": "展昭國際",
+      "channel": "exhibition",
+      "accessed": "2027-01-02",
+      "whatItContributes": "2027 亞洲生技大展產品頁。廠商寫韋鎮。寫南非魔鬼爪與水萃取。"
+    },
+    {
+      "title": "Flexigo",
+      "url": "https://www.nexira.com/brand/flexigo/",
+      "publisher": "Nexira",
+      "channel": "supplier_site",
+      "accessed": "2027-01-02",
+      "whatItContributes": "品牌頁。寫 procumbens 與 zeyheri、法國製造、哈巴俄苷最高 20%。"
+    },
+    {
+      "title": "Harpagophytum osteoarthritis trial 2000",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11143915/",
+      "publisher": "Phytomedicine",
+      "channel": "paper",
+      "accessed": "2027-01-02",
+      "whatItContributes": "每日 2,610 mg、四個月。"
+    },
+    {
+      "title": "US10111917B2",
+      "url": "https://patents.google.com/patent/US10111917B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2027-01-02",
+      "whatItContributes": "Naturex 的 procumbens 純化製程。"
+    },
+    {
+      "title": "FlexiGO™ 魔鬼爪萃取物",
+      "url": "https://phfcorp.com.tw/page/product/show.aspx?num=265",
+      "publisher": "韋鎮實業",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "台灣產品頁。寫原廠法國。沒有寫代理。"
+    },
+    {
+      "title": "韋鎮首頁",
+      "url": "https://www.phfcorp.com.tw/",
+      "publisher": "韋鎮實業",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "自述進出口貿易商。最新商品列出 FlexiGO。"
+    },
+    {
+      "title": "關於登盛",
+      "url": "https://www.masterasia.com.tw/content.php?id=5656",
+      "publisher": "登盛企業",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "服務項目列出 nexira。沒有寫 FlexiGO。"
+    },
+    {
+      "title": "水溶性原料",
+      "url": "https://www.masterasia.com.tw/content.php?id=6252",
+      "publisher": "登盛企業",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "目錄列出魔鬼爪萃取物。沒有寫 FlexiGO。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2027-01-02",
+    "notes": "從展昭 2027 亞洲生技大展產品頁看到韋鎮的 FlexiGO，再對 Nexira 品牌頁、2000 年骨關節炎試驗、US10111917B2 與韋鎮產品頁。魔鬼爪葉不是這張卡。zeyheri 沒有出現在平台列名。"
+  }
+}

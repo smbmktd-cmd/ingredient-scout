@@ -7,6 +7,977 @@ window.INGREDIENT_CATALOG = {
         "exhibition",
         "industry_report"
       ],
+      "date": "2027-01-02",
+      "example": false,
+      "notes": "正式五筆。主管道：山楂果為新聞；FlexiGO、刺五加根為展覽；大溪地諾麗果汁、山竹果為產業報導。山楂果不是葉與花。FlexiGO 不是魔鬼爪葉。諾麗果不是諾麗葉。山竹果不是果皮萃取。刺五加根不是莖。",
+      "picks": [
+        {
+          "discovery": {
+            "channel": "news",
+            "notes": "從 NutraIngredients 2025-06-24 山楂果新聞追到 Nutrients 試驗、公開申請與台灣原料頁。葉與花、山楂油沒有併進這張卡。Naturex 18.75% OPC 沒有寫部位，沒有當成這張果實卡的規格。",
+            "scoutDate": "2027-01-02"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Nutrients 2025，PMID 40573097：36 名完成試驗的成人、每日 900 mg 山楂果粉、六個月。摘要寫補充組皮膚保濕分數相對安慰劑上升，其他表型與白血球端粒長度組間相近。",
+              "NutraIngredients 2025-06-24：轉述同一篇，寫保濕改善與皺紋分數，並寫作者認為還要更多基因型資料。",
+              "若亞方舟商品頁：寫每日建議 0.5–1.5 g。這是該公司商品頁句子，不是平台上限。"
+            ],
+            "dosageNote": "900 mg 是文獻劑量。0.5–1.5 g 是台灣商品頁句子。平台果實列名沒有每日毫克上限。試驗品寫 C. pinnatifida 果實萃取，不是葉與花。",
+            "suggestedDosage": "2025 年試驗用每日 900 mg 山楂果粉。若亞方舟頁寫每日 0.5–1.5 g。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "hawthorn-fruit",
+          "images": [
+            {
+              "caption": "若亞方舟山楂果萃取物FG 商品圖。讀取日 2027-01-02 可下載，為 JPEG。",
+              "localPath": "assets/hawthorn-fruit.jpg",
+              "source": "other",
+              "url": "https://shop.noahsark.com.tw/images/202507/goods_img/2332_G_1751339955576.jpg"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這篇已讀摘要、且寫明山楂果實的人體試驗。心血管方向這次沒有另開全文。",
+            "refs": [
+              {
+                "note": "Nutrients 2025。PMID 40573097。讀取日 2027-01-02。",
+                "title": "Effects of Hawthorn Fruit Supplementation on Facial Skin Phenotypes and Leukocyte Telomere Length Stratified by TERT Polymorphisms",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/40573097/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "hawthorn fruit",
+            "commonZh": "山楂果實",
+            "scientific": "試驗寫 Crataegus pinnatifida fruit。平台山楂果實這一筆的學名含 Crataegus pinnatifida Bunge 與 Crataegus oxyacantha L. 等，部位果實。不是山楂葉與花，也不是山楂油。",
+            "trade": "無獨立商品名。2025 年試驗用 BulkSupplements 的 Hawthorn Berry Extract Powder，頁上寫 100% C. pinnatifida fruit extract。聖馥欣頁的 Naturex Hawthorn PE 18.75% OPC 沒有寫部位，不併成這張果實卡。"
+          },
+          "patent": {
+            "note": "這次打開這件公開申請。沒有把未打開的其他山楂專利寫進 refs。",
+            "refs": [
+              {
+                "note": "公開申請。請求項寫 Crataegus pinnatifida 果實或萃取部位。讀取日 2027-01-02。這是申請案，不是已核准專利的結論。",
+                "title": "US20240016875A1 Shan-zha for the treatment of depression and anxiety disorders",
+                "url": "https://patents.google.com/patent/US20240016875A1/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2027-01-02",
+              "channel": "news",
+              "publisher": "NutraIngredients",
+              "title": "Hawthorn fruit may have anti-aging skincare potential",
+              "url": "https://www.nutraingredients.com/Article/2025/06/24/hawthorn-fruits-anti-aging-skincare-potential/",
+              "whatItContributes": "2025-06-24。轉述山楂果粉人體試驗。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "paper",
+              "publisher": "Nutrients",
+              "title": "Hawthorn fruit skin trial 2025",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40573097/",
+              "whatItContributes": "每日 900 mg、六個月。保濕分數。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "paper",
+              "publisher": "MDPI",
+              "title": "Hawthorn fruit full text",
+              "url": "https://www.mdpi.com/2072-6643/17/12/1983",
+              "whatItContributes": "試驗品寫 BulkSupplements、C. pinnatifida fruit extract。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US20240016875A1",
+              "url": "https://patents.google.com/patent/US20240016875A1/en",
+              "whatItContributes": "山楂果實公開申請。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "若亞方舟",
+              "title": "山楂果萃取物FG",
+              "url": "https://shop.noahsark.com.tw/product/2332",
+              "whatItContributes": "台灣商品頁。萃取部位果實。頁尾自寫代理商。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "聖馥欣",
+              "title": "Hawthorn",
+              "url": "https://en.sfstaiwan.com/product-detail-2484014.html",
+              "whatItContributes": "寫 Naturex 製造、PE 18.75% OPC。沒有寫部位。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "聖馥欣",
+              "title": "關於聖馥欣",
+              "url": "https://www.sfstaiwan.com/about-us.html",
+              "whatItContributes": "自述 2001 年代理 Naturex。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "綠茵生技",
+              "title": "代理原料植物萃取列表",
+              "url": "https://www.greenynbio.com/product/agent/plant/",
+              "whatItContributes": "代理原料列表列出山楂萃取粉3%、Crataegi Fructus Extract。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "美隆貿易",
+              "title": "山楂萃取物",
+              "url": "https://www.meelung.com.tw/zh/product/view/86/236",
+              "whatItContributes": "台灣原料頁。寫使用部位果實、產地中國。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2027-01-02 以山楂、山楂果、Hawthorn、Crataegus pinnatifida、Crataegi Fructus、Hawthorn Berry，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開若亞方舟商品頁、聖馥欣 Hawthorn 頁、聖馥欣關於頁、綠茵代理原料列表、荃新山楂頁、美隆山楂頁、登盛原料總覽、百康植萃表、怡得原料表、康葳植物萃取表。若亞方舟頁尾自寫代理商，沒有點名原廠。聖馥欣關於頁自述 2001 年代理 Naturex，Hawthorn 頁沒有寫果實。綠茵列表把山楂萃取粉列在代理原料，沒有寫這次試驗品。美隆頁寫果實。怡得頁首自寫代理，沒有寫原廠。發布前又以「山楂果 台灣 代理」「hawthorn fruit Taiwan distributor」複查，仍沒有把試驗品或 Naturex 果實規格寫成獨家代理的頁。查核日 2027-01-02。",
+            "supplierCountry": "試驗品寫美國內華達。聖馥欣頁寫法國 Naturex。",
+            "supplierName": "無單一原廠。2025 年試驗品寫 BulkSupplements.com, Henderson, NV。聖馥欣頁寫 Naturex 製造的 Hawthorn PE，部位未寫。",
+            "taiwanPartyName": "若亞方舟國際貿易有限公司（商品頁寫山楂果萃取物FG、萃取部位果實，頁尾自寫代理商，沒有寫原廠品牌）。聖馥欣有限公司（Hawthorn 頁寫 Naturex 製造，沒有寫部位）。綠茵生技（代理原料列表列出山楂萃取粉3%、Crataegi Fructus Extract）。美隆貿易（山楂萃取物頁寫使用部位果實）。怡得國際（原料表列山楂果萃取 10:1 水萃，頁首自寫代理機能性原料）。登盛、百康、康葳、荃新是目錄或原料頁，沒有寫這次試驗品品牌。"
+          },
+          "tfda": {
+            "evidenceNotes": "山楂（id 16905）有列，部位果實，備註空白，沒有未確認標記。山楂葉與花是另一筆。Hawthorn 命中葉花與山楂油，沒有單獨命中果實中文名以外的商品名。查詢日 2027-01-02。",
+            "lookupDate": "2027-01-02",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2027-01-02 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。山楂果實依查詢助手 details id 16905。資料時間 2027-01-02 06:09。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "山楂",
+                "matchedName": "山楂",
+                "note": "另兩筆是山楂葉與花、山楂油。",
+                "restrictionNote": "id 16905。學名含 Crataegus pinnatifida Bunge。部位果實。備註空白。",
+                "resultCount": 3,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Crataegus pinnatifida",
+                "matchedName": "山楂",
+                "note": "學名命中同一組。",
+                "restrictionNote": "果實那一筆 id 16905。",
+                "resultCount": 3,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "山楂",
+                "matchedName": "",
+                "note": "添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "山楂",
+                "matchedName": "",
+                "note": "更新歷程沒有山楂。資料時間戳 2027-01-02 06:09。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從展昭 2027 亞洲生技大展產品頁看到韋鎮的 FlexiGO，再對 Nexira 品牌頁、2000 年骨關節炎試驗、US10111917B2 與韋鎮產品頁。魔鬼爪葉不是這張卡。zeyheri 沒有出現在平台列名。",
+            "scoutDate": "2027-01-02"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Nexira FlexiGO 頁：寫活動度、柔軟度與關節舒適方向，並寫哈巴俄苷最高 20%。這是供應商頁的句子。",
+              "Phytomedicine 2000，PMID 11143915：122 名膝或髖骨關節炎病人、Harpagophytum 每日 2,610 mg、四個月，對照 diacerhein。摘要寫疼痛與功能沒有顯著差異，止痛與消炎藥用量在魔鬼爪組較低。",
+              "韋鎮產品頁：寫含哈巴俄苷、法國製造。沒有另寫每日毫克。"
+            ],
+            "dosageNote": "2,610 mg 是文獻劑量，不是 FlexiGO 頁上的建議量。平台上限與警語要一起看。Nexira 頁寫的 zeyheri 沒有出現在平台學名。",
+            "suggestedDosage": "2000 年試驗用每日 2,610 mg。平台根的上限是乾燥根每日 4.5 公克，或哈巴俄苷每日 100 毫克。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "flexigo",
+          "images": [
+            {
+              "caption": "展昭大展 FlexiGO 產品圖。讀取日 2027-01-02 可下載，本地轉成 JPEG。",
+              "localPath": "assets/flexigo-devils-claw.jpg",
+              "source": "exhibition",
+              "url": "https://www.chanchao.com.tw/exhibitorservicefiles/products/DMCB2026_110997_223954_L.webp"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這篇已讀摘要的人體試驗。Nexira 頁引用的 Chantre 2000 對到這篇。試驗品不是 FlexiGO 商品名。",
+            "refs": [
+              {
+                "note": "Phytomedicine 2000。PMID 11143915。讀取日 2027-01-02。試驗品沒有寫 FlexiGO。",
+                "title": "Harpagophytum procumbens in the treatment of knee and hip osteoarthritis",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/11143915/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "devil's claw root extract",
+            "commonZh": "魔鬼爪根萃取物",
+            "scientific": "Nexira 頁寫 Harpagophytum procumbens 與 Harpagophytum zeyheri 的根。平台魔鬼爪根這一筆學名只寫 Harpagophytum procumbens，沒有寫 zeyheri。兩處學名範圍不一致，都留下。",
+            "trade": "FlexiGO（Nexira 的魔鬼爪萃取商品名。頁上寫 FlexiGO™。專利製程寫 Harpagophytum procumbens。不是魔鬼爪葉）"
+          },
+          "patent": {
+            "note": "這次打開這件美國專利。Nexira 頁沒有印專利號，不把這件製程專利寫成 FlexiGO 商標本身。",
+            "refs": [
+              {
+                "note": "受讓人寫 Naturex。請求項寫哈巴俄苷 5% 至 50% 的 procumbens 萃取。讀取日 2027-01-02。專利頁沒有寫 FlexiGO 這個商品名。",
+                "title": "US10111917B2 Method for preparing purified extracts of harpagophytum procumbens",
+                "url": "https://patents.google.com/patent/US10111917B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2027-01-02",
+              "channel": "exhibition",
+              "publisher": "展昭國際",
+              "title": "FlexiGO™ 魔鬼爪萃取物",
+              "url": "https://www.chanchao.com.tw/healthcos/visitorProductDetail.asp?no=223954",
+              "whatItContributes": "2027 亞洲生技大展產品頁。廠商寫韋鎮。寫南非魔鬼爪與水萃取。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "supplier_site",
+              "publisher": "Nexira",
+              "title": "Flexigo",
+              "url": "https://www.nexira.com/brand/flexigo/",
+              "whatItContributes": "品牌頁。寫 procumbens 與 zeyheri、法國製造、哈巴俄苷最高 20%。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "paper",
+              "publisher": "Phytomedicine",
+              "title": "Harpagophytum osteoarthritis trial 2000",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/11143915/",
+              "whatItContributes": "每日 2,610 mg、四個月。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US10111917B2",
+              "url": "https://patents.google.com/patent/US10111917B2/en",
+              "whatItContributes": "Naturex 的 procumbens 純化製程。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "韋鎮實業",
+              "title": "FlexiGO™ 魔鬼爪萃取物",
+              "url": "https://phfcorp.com.tw/page/product/show.aspx?num=265",
+              "whatItContributes": "台灣產品頁。寫原廠法國。沒有寫代理。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "韋鎮實業",
+              "title": "韋鎮首頁",
+              "url": "https://www.phfcorp.com.tw/",
+              "whatItContributes": "自述進出口貿易商。最新商品列出 FlexiGO。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "登盛企業",
+              "title": "關於登盛",
+              "url": "https://www.masterasia.com.tw/content.php?id=5656",
+              "whatItContributes": "服務項目列出 nexira。沒有寫 FlexiGO。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "登盛企業",
+              "title": "水溶性原料",
+              "url": "https://www.masterasia.com.tw/content.php?id=6252",
+              "whatItContributes": "目錄列出魔鬼爪萃取物。沒有寫 FlexiGO。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2027-01-02 以 FlexiGO、Flexigo、魔鬼爪、Devil's claw、Harpagophytum、Nexira，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Nexira FlexiGO 頁、韋鎮產品頁、韋鎮首頁、展昭產品頁、登盛關於頁、登盛 Nexira 品牌頁、登盛水溶性原料表、怡得原料表、創百魔鬼爪頁、優杏魔鬼爪頁。韋鎮有產品頁與展會頁，沒有寫代理契約。登盛關於頁列出 nexira，Nexira 品牌頁這次只寫 NeOpuntia、CactiNea、Serenzo、enoSTIM，沒有寫 FlexiGO。同化合物不等於同品牌代理。發布前又以「FlexiGO 台灣代理」「FlexiGO Taiwan distributor」「魔鬼爪 台灣 代理」複查，仍沒有寫明 FlexiGO 代理或獨家的頁。查核日 2027-01-02。",
+            "supplierCountry": "法國",
+            "supplierName": "Nexira（頁上寫法國製造、南非根）",
+            "taiwanPartyName": "韋鎮實業有限公司（產品頁列出 FlexiGO™ 魔鬼爪萃取物，寫原廠法國，沒有寫代理或經銷）。2027 亞洲生技大展產品頁把同一商品掛在韋鎮名下。登盛企業（關於頁列出 nexira，水溶性原料表列魔鬼爪萃取物，沒有寫 FlexiGO）。怡得國際、創百、優杏是其他魔鬼爪萃取原料頁，沒有寫 FlexiGO。Nexira 頁這次沒有點名台灣公司。"
+          },
+          "tfda": {
+            "evidenceNotes": "魔鬼爪（id 17046）有列，部位根，每日限量以乾燥根計 4.5 公克或以哈巴俄苷計 100 毫克，並有警語。魔鬼爪葉是另一筆。zeyheri 在原料是 0 筆。FlexiGO 商品名是 0 筆。查詢日 2027-01-02。",
+            "lookupDate": "2027-01-02",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2027-01-02 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。魔鬼爪根依查詢助手 details id 17046。資料時間 2027-01-02 06:09。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "魔鬼爪",
+                "matchedName": "魔鬼爪",
+                "note": "另一筆是魔鬼爪葉，限乾燥後沖泡茶飲。",
+                "restrictionNote": "id 17046。學名 Harpagophytum procumbens。部位根。每日食用限量以乾燥根計四點五公克，或以哈巴俄苷計一百毫克。應標示胃潰瘍、十二指腸潰瘍、心悸、胃酸過多、膽結石患者及孕婦忌食，且勿與抗生素、消炎藥、抗凝血劑同時食用。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "FlexiGO",
+                "matchedName": "",
+                "note": "商品名 0 筆。zeyheri 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "魔鬼爪",
+                "matchedName": "",
+                "note": "添加物 0 筆。harpagoside 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "魔鬼爪",
+                "matchedName": "魔鬼爪；魔鬼爪葉",
+                "note": "更新歷程命中根與葉。資料時間戳 2027-01-02 06:09。",
+                "restrictionNote": "2026-12-24 更新歷程變更 id 17046 根與 id 16723 葉的附件欄。",
+                "resultCount": 2,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Persistence 2026 諾麗果汁市場頁進入，再對 Partner.Co 產品頁、2012 年吸菸者試驗、US8790727B2 與台灣分公司頁。諾麗葉不是這張卡。珍果與元弘的台灣諾麗不是 Tahitian Noni。",
+            "scoutDate": "2027-01-02"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "Partner.Co 產品頁：寫能量、免疫與整體健康方向，並寫每日 3–4 液量盎司有助維持正常膽固醇。這是供應商頁的句子。果汁另含藍莓與葡萄。",
+              "ScientificWorldJournal 2012，PMID 23097636：132 名重度吸菸者、每日 29.5 mL 或 118 mL Tahitian Noni Juice、三十日。摘要寫膽固醇、三酸甘油酯與 hs-CRP 下降。",
+              "ClinicalTrials.gov NCT01424748：96 人、每日 30、300 或 750 mL、二十八日的安全性試驗。登錄頁沒有貼結果表。"
+            ],
+            "dosageNote": "這些是文獻與供應商頁劑量，不是平台上限。諾麗果列名沒有每日毫升限制。諾麗葉的每日 1 公克不是這張果汁卡。成品含藍莓與葡萄，不把複方結果寫成單一諾麗果。",
+            "suggestedDosage": "2012 年試驗用每日 29.5 mL 或 118 mL。Partner.Co 頁寫每日 3–4 液量盎司。安全性登錄用到每日 750 mL。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "tahitian-noni",
+          "images": [
+            {
+              "caption": "Partner.Co Tahitian Noni ORIGINAL 產品頁影像。讀取日 2027-01-02 可下載，為 JPEG。",
+              "localPath": "assets/tahitian-noni.jpg",
+              "source": "official_site",
+              "url": "https://cdn.buttercms.com/0C975iQpQcKYKH8SPVHo"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這篇已讀摘要、且寫明 Tahitian Noni Juice 的人體試驗。試驗對象是吸菸者，不寫成一般人的血脂結論。",
+            "refs": [
+              {
+                "note": "ScientificWorldJournal 2012。PMID 23097636。讀取日 2027-01-02。",
+                "title": "Noni Juice Improves Serum Lipid Profiles and Other Risk Markers in Cigarette Smokers",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/23097636/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "noni fruit juice",
+            "commonZh": "諾麗果（大溪地諾麗果汁）",
+            "scientific": "Morinda citrifolia L.。平台諾麗果這一筆的部位是果實。不是諾麗葉。",
+            "trade": "Tahitian Noni ORIGINAL（Partner.Co 的成品果汁名。頁上寫 Tahitian Noni® ORIGINAL。台灣頁寫大溪地諾麗果汁。果汁另含藍莓與葡萄，不是單一諾麗果原料粉）"
+          },
+          "patent": {
+            "note": "這次打開這件美國專利。台灣頁寫申請全球多項專利，沒有在這次逐號核對。",
+            "refs": [
+              {
+                "note": "受讓人寫 Tahitian Noni International。請求項寫 Morinda citrifolia 加工品與虹彩醣苷配方。讀取日 2027-01-02。",
+                "title": "US8790727B2 Morinda citrifolia and iridoid based formulations",
+                "url": "https://patents.google.com/patent/US8790727B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2027-01-02",
+              "channel": "industry_report",
+              "publisher": "Persistence Market Research",
+              "title": "Noni Juice Market Forecast 2026-2033",
+              "url": "https://www.persistencemarketresearch.com/market-research/noni-juice-market.asp",
+              "whatItContributes": "2026-03 更新。頁首寫 2026 年約 3 億美元、2033 年約 6 億美元。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "supplier_site",
+              "publisher": "Partner.Co",
+              "title": "Tahitian Noni ORIGINAL",
+              "url": "https://partner.co/en-us/shop/product/tahitian-noni",
+              "whatItContributes": "成品頁。寫諾麗、藍莓與葡萄，以及每日 3–4 液量盎司。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "paper",
+              "publisher": "The Scientific World Journal",
+              "title": "Noni juice smoker trial 2012",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3477557/",
+              "whatItContributes": "132 人、三十日。血脂與 hs-CRP。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "ClinicalTrials.gov",
+              "title": "NCT01424748",
+              "url": "https://clinicaltrials.gov/study/NCT01424748",
+              "whatItContributes": "安全性登錄。每日 30、300、750 mL。頁上沒有結果表。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US8790727B2",
+              "url": "https://patents.google.com/patent/US8790727B2/en",
+              "whatItContributes": "諾麗與虹彩醣苷配方。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "noni.com.tw",
+              "title": "美商新世紀大溪地諾麗公司簡介",
+              "url": "https://www.noni.com.tw/nonicom.htm",
+              "whatItContributes": "寫百雅康台灣分公司地址，並寫本站經該公司審核許可。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "supplier_site",
+              "publisher": "Partner.Co",
+              "title": "Partner.Co 台灣站",
+              "url": "https://partner.co/zh-tw",
+              "whatItContributes": "頁尾寫美商百雅康國際股份有限公司台灣分公司。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "珍果生技",
+              "title": "珍果生技",
+              "url": "https://www.your-noni.com/",
+              "whatItContributes": "台灣諾麗原料頁。沒有寫 Tahitian Noni。"
+            }
+          ],
+          "supply": {
+            "relationship": "direct",
+            "relationshipNote": "2027-01-02 以 Tahitian Noni、大溪地諾麗、諾麗果、Morinda citrifolia、Partner.Co、百雅康、慕立達，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Partner.Co 產品頁、noni.com.tw 簡介頁、珍果生技首頁、元弘專利諾麗頁。百雅康台灣分公司頁寫成品果汁販售與分公司地址，這是原廠在台分支，不是另找的代理契約。珍果與元弘是其他台灣諾麗原料，沒有寫 Tahitian Noni。發布前又以「Tahitian Noni 台灣代理」「諾麗果汁 Taiwan distributor」複查，仍是百雅康分公司與其他台灣諾麗原料頁。查核日 2027-01-02。",
+            "supplierCountry": "美國",
+            "supplierName": "Partner.Co（原 Morinda／Tahitian Noni International。美國頁寫 Draper, Utah）",
+            "taiwanPartyName": "美商百雅康國際股份有限公司台灣分公司（noni.com.tw 寫 2024 年更名，台北地址南京西路 66 號 5 樓，並寫本站經該公司審核許可）。珍果生技、元弘草本是台灣自產諾麗原料頁，沒有寫 Tahitian Noni。"
+          },
+          "tfda": {
+            "evidenceNotes": "諾麗果（id 16960）有列，部位果實，備註空白，沒有未確認標記。諾麗葉是另一筆，限茶包、每日 1 公克。Tahitian 命中西印度醋栗，不是諾麗。查詢日 2027-01-02。",
+            "lookupDate": "2027-01-02",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2027-01-02 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。諾麗果依查詢助手 details id 16960。資料時間 2027-01-02 06:09。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "諾麗果",
+                "matchedName": "諾麗果；蘿梨果",
+                "note": "諾麗、Morinda citrifolia 另命中諾麗葉。",
+                "restrictionNote": "id 16960。學名 Morinda citrifolia L.。部位果實。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Tahitian Noni",
+                "matchedName": "",
+                "note": "商品名整詞 0 筆。單查 Tahitian 會撞到西印度醋栗。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "諾麗",
+                "matchedName": "",
+                "note": "添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "諾麗",
+                "matchedName": "諾麗葉；蘿梨葉",
+                "note": "更新歷程命中諾麗葉，不是這張果實卡。資料時間戳 2027-01-02 06:09。",
+                "restrictionNote": "2026-12-24 更新歷程變更 id 17713 葉的附件欄。諾麗果這次沒有出現在更新歷程。",
+                "resultCount": 1,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "industry_report",
+            "notes": "從 Coherent 2026 山竹市場頁進入，再對 MX3 全果粉試驗、潤鴻、登盛與由美生機台灣頁。潤鴻 α-Xones 產品頁寫果殼，沒有把那一筆寫成果實粉。果皮萃取 Mangosqueen 與日本新藥果皮頁沒有併進這張卡。平台只列果實，果皮沒有另列。",
+            "scoutDate": "2027-01-02"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "JARLIFE 收錄的 MX3 先導試驗：36 人、每日 500 mg 一次或兩次、二十八日。摘要寫第二十八日 McGill 與 WOMAC 分數相對安慰劑下降，第十日沒有顯著差別。試驗品寫乾燥全果磨粉。",
+              "MX3 常見問答：寫山酮素集中在果皮，也可從葉與果實取得。這與試驗寫全果磨粉的句子不一致，都留下。",
+              "潤鴻原料介紹頁：寫山竹全果原汁定量 0.5% α-mangostin，山竹果粉定量 5% α-mangostin。全果原汁產品頁寫整顆山竹果肉含果殼壓榨。α-Xones 果粉產品頁寫山竹果殼。這是供應商頁規格，部位寫法不一致。"
+            ],
+            "dosageNote": "500 mg 是文獻劑量，不是平台上限。山竹果列名沒有每日毫克限制。果皮萃取不是這張卡。試驗是先導、樣本小，第十日沒有顯著差別。",
+            "suggestedDosage": "MX3 先導試驗用每日 500 mg 一次或兩次。潤鴻頁沒有寫每日毫克。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "mangosteen-fruit",
+          "images": [
+            {
+              "caption": "由美生機山竹果粉商品頁的山竹果實與剖面圖。讀取日 2027-01-02 可下載，為 JPEG。",
+              "localPath": "assets/mangosteen-fruit.jpg",
+              "source": "other",
+              "url": "https://www.ubiorganics.com/upload/product/202403251514580.jpg"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這篇已讀摘要的人體試驗。果皮萃取試驗這次沒有併進這張果實卡。",
+            "refs": [
+              {
+                "note": "JARLIFE 先導試驗。讀取日 2027-01-02。",
+                "title": "Consumption of mangosteen fruit pulp powder (MX3) provides beneficial effect on knee discomfort not associated with injury",
+                "url": "https://www.jarlife.net/480-consumption-of-mangosteen-fruit-pulp-powder-mx3-provides-beneficial-effect-on-knee-discomfort-not-associated-with-injury-a-double-blind-placebo-controlled-pilot-clinical-study.html"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "mangosteen fruit",
+            "commonZh": "山竹果實",
+            "scientific": "Garcinia mangostana L.。平台山竹果這一筆的部位是果實。果皮沒有另列。不是藤黃果 Garcinia cambogia。",
+            "trade": "無獨立商品名。MX3 是菲律賓成品名，試驗寫 Mangosteen Fruit Pulp Powder。潤鴻原料介紹頁寫山竹全果原汁與 α-Xones 山竹果粉；α-Xones 產品頁另寫山竹果殼。日本新藥與 Mangosqueen 寫的是果皮萃取，不是這張卡。"
+          },
+          "patent": {
+            "note": "這次打開這件美國專利。沒有找到以 MX3 為名的專利，不寫成無。",
+            "refs": [
+              {
+                "note": "受讓人寫 DBC LLC。說明書寫山竹果肉與果皮混合物。讀取日 2027-01-02。沒有寫 MX3。",
+                "title": "US6730333B1 Nutraceutical mangosteen composition",
+                "url": "https://patents.google.com/patent/US6730333B1/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2027-01-02",
+              "channel": "industry_report",
+              "publisher": "Coherent Market Insights",
+              "title": "Mangosteen Market Size, Trends 2026-2033",
+              "url": "https://www.coherentmarketinsights.com/industry-reports/mangosteen-market",
+              "whatItContributes": "2026-04-02 發布。寫 2026 年 4.230 億美元、新鮮果實佔 29.8%。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "paper",
+              "publisher": "JARLIFE",
+              "title": "MX3 knee discomfort pilot",
+              "url": "https://www.jarlife.net/480-consumption-of-mangosteen-fruit-pulp-powder-mx3-provides-beneficial-effect-on-knee-discomfort-not-associated-with-injury-a-double-blind-placebo-controlled-pilot-clinical-study.html",
+              "whatItContributes": "三十六人、二十八日。全果磨粉。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "MX3",
+              "title": "MX3 FAQ",
+              "url": "https://www.mx3ph.com/faq",
+              "whatItContributes": "寫山酮素集中在果皮。與試驗的全果寫法不一致。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US6730333B1",
+              "url": "https://patents.google.com/patent/US6730333B1/en",
+              "whatItContributes": "果肉與果皮混合物。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "潤鴻生物科技",
+              "title": "原料介紹",
+              "url": "https://www.junhongbio.com/about/14",
+              "whatItContributes": "台灣原料頁。寫山竹全果原汁與山竹果粉。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "潤鴻生物科技",
+              "title": "山竹全果原汁",
+              "url": "https://www.junhongbio.com/autopage/3/4",
+              "whatItContributes": "寫整顆山竹果肉含果殼壓榨。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "潤鴻生物科技",
+              "title": "山竹果粉α-Xones Complex",
+              "url": "https://www.junhongbio.com/autopage/3/5",
+              "whatItContributes": "產品頁寫山竹果殼製粉。與介紹頁的山竹果粉用詞不一致。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "由美生機",
+              "title": "山竹果粉 Mangosteen Powder",
+              "url": "https://www.ubiorganics.com/page/product/show.aspx?num=1208",
+              "whatItContributes": "台灣商品頁。寫產地中國。介紹文寫果肉與果皮都有山酮素。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "登盛企業",
+              "title": "植物草粉",
+              "url": "https://www.masterasia.com.tw/content.php?id=5701",
+              "whatItContributes": "目錄列出山竹果粉。沒有寫代理。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "supplier_site",
+              "publisher": "日本新藥",
+              "title": "マンゴスチンエキス詳細",
+              "url": "https://www.nippon-shinyaku.co.jp/foods/product/detail.php?id=5",
+              "whatItContributes": "寫果皮來源萃取。不是這張果實卡。"
+            }
+          ],
+          "supply": {
+            "relationship": "unknown",
+            "relationshipNote": "2027-01-02 以山竹、山竹果、Mangosteen、Garcinia mangostana、MX3、α-Xones，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開潤鴻原料介紹頁、潤鴻全果原汁頁、潤鴻 α-Xones 果粉頁、登盛植物草粉表、登盛原料總覽、由美生機山竹果粉頁、仕琦 Mangosqueen 頁、創百 Mangoselect 頁、日本新藥果皮頁、恒宜水果粉表、MX3 常見問答。潤鴻全果原汁含果殼；α-Xones 產品頁寫果殼，與介紹頁只寫山竹果粉的句子不一致，都留下。登盛與由美生機有果粉頁，沒有寫 MX3 代理。仕琦頁寫獨家代理 Mangosqueen，創百頁寫 Mangoselect，都沒有寫這次全果粉試驗品。發布前又以「山竹果粉 台灣 代理」「mangosteen fruit Taiwan distributor」複查，仍沒有 MX3 台灣原料代理頁。查核日 2027-01-02。",
+            "supplierCountry": "試驗品寫菲律賓。潤鴻、登盛、由美生機在台灣。",
+            "supplierName": "無單一原廠。MX3 試驗寫 DMI Medical Supply、菲律賓。潤鴻生物科技在台北供應山竹全果原汁。登盛目錄列出山竹果粉。由美生機山竹果粉頁寫產地中國。",
+            "taiwanPartyName": "潤鴻生物科技股份有限公司（全果原汁頁寫整顆山竹果肉含果殼壓榨；α-Xones 果粉產品頁寫山竹果殼，沒有寫 MX3）。登盛企業股份有限公司（植物草粉表列出山竹果粉）。由美生機有限公司（山竹果粉頁寫產地中國，介紹文寫果肉與果皮都有山酮素）。仕琦代理的 Mangosqueen、創百的 Mangoselect 是萃取頁。恒宜的山竹果皮果泥粉是果皮。"
+          },
+          "tfda": {
+            "evidenceNotes": "山竹果（id 16927）有列，學名 Garcinia mangostana L.，部位果實，備註空白，沒有未確認標記。果皮沒有另列。MX3 商品名是 0 筆。查詢日 2027-01-02。",
+            "lookupDate": "2027-01-02",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2027-01-02 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。山竹果依查詢助手 details id 16927。資料時間 2027-01-02 06:09。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "山竹",
+                "matchedName": "山竹果；鳳果",
+                "note": "Mangosteen、Garcinia mangostana 對到同一筆。",
+                "restrictionNote": "id 16927。學名 Garcinia mangostana L.。部位果實。備註空白。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "MX3",
+                "matchedName": "",
+                "note": "商品名 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "山竹",
+                "matchedName": "",
+                "note": "添加物 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "山竹",
+                "matchedName": "",
+                "note": "更新歷程沒有山竹。資料時間戳 2027-01-02 06:09。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        },
+        {
+          "discovery": {
+            "channel": "exhibition",
+            "notes": "從 SupplySide Global 2026 Eleuthero 展商分類進入，再對聖馥欣 Naturex 頁、荃新生資原料頁、2010 年與 2005 年人體資料。刺五加莖是未確認分類，沒有併進這張根卡。",
+            "scoutDate": "2027-01-02"
+          },
+          "efficacy": {
+            "claimedBenefits": [
+              "聖馥欣 Eleuthero 頁：寫提神。這是供應商頁的句子。",
+              "Chinese Journal of Physiology 2010，PMID 21793317：9 名受訓男性、每日 800 mg、八週交叉試驗。摘要寫耐力時間上升 23%、VO2 peak 上升 12%。",
+              "International Journal of Sport Nutrition 2005 綜述，PMID 15902991：寫方法較嚴的試驗沒有看到耐力好處。與 2010 年小樣本結果方向不同，都留下。"
+            ],
+            "dosageNote": "800 mg 是文獻劑量，不是平台上限。刺五加根列名沒有每日毫克限制。莖不得作為食品原料。兩篇人體資料方向不一致，不寫成已證實的耐力功效。",
+            "suggestedDosage": "2010 年試驗用每日 800 mg。2005 年綜述寫到每日 1000 至 1200 mg。聖馥欣頁沒有寫每日毫克。"
+          },
+          "evidenceLevels": [
+            "clinical"
+          ],
+          "example": false,
+          "id": "eleuthero-root",
+          "images": [
+            {
+              "caption": "荃新刺五加原料頁的根部影像。讀取日 2027-01-02 可下載，本地轉成 JPEG。",
+              "localPath": "assets/eleuthero-root.jpg",
+              "source": "other",
+              "url": "https://newin.com.tw/wp-content/uploads/2024/06/scimgW6rLYJ.webp"
+            }
+          ],
+          "literature": {
+            "note": "這張卡標這兩篇已讀摘要的人體資料。結果方向不一致，都留下。",
+            "refs": [
+              {
+                "note": "Chinese Journal of Physiology 2010。PMID 21793317。讀取日 2027-01-02。",
+                "title": "The effect of eight weeks of supplementation with Eleutherococcus senticosus on endurance capacity and metabolism in human",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/21793317/"
+              },
+              {
+                "note": "2005 年綜述。寫嚴謹試驗沒有耐力好處。讀取日 2027-01-02。",
+                "title": "Assessment of the effects of eleutherococcus senticosus on endurance performance",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/15902991/"
+              }
+            ],
+            "status": "yes"
+          },
+          "names": {
+            "commonEn": "eleuthero root (Siberian ginseng)",
+            "commonZh": "刺五加根（西伯利亞人參）",
+            "scientific": "Eleutherococcus senticosus (Rupr. et Maxim.) Maxim.，平台亦列 Acanthopanax senticosus。部位根。不是刺五加莖，莖是未確認分類。",
+            "trade": "無獨立商品名。聖馥欣頁的品名是 Eleuthero，規格寫 PE 0.8% eleutherosides roots PE WS，並寫 Naturex 製造。荃新與生資頁也寫 0.8% eleutherosides，產地寫中國。"
+          },
+          "patent": {
+            "note": "這次打開這件美國專利。沒有把未打開的其他刺五加專利寫進 refs。",
+            "refs": [
+              {
+                "note": "說明書寫 Eleutherococcus senticosus 根的乙醇萃取。讀取日 2027-01-02。這件不是 Naturex 或聖馥欣的專利。",
+                "title": "US10842838B2 Method for the use of botanical extracts in the treatment of viral infections",
+                "url": "https://patents.google.com/patent/US10842838B2/en"
+              }
+            ],
+            "status": "yes"
+          },
+          "sources": [
+            {
+              "accessed": "2027-01-02",
+              "channel": "exhibition",
+              "publisher": "SupplySide Global",
+              "title": "SupplySide Global 2026：Eleuthero exhibitors",
+              "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/Exhibitors.aspx?SubCatID=1772",
+              "whatItContributes": "展商分類列出 Nuherbs、Jiaherb 等 Eleuthero 供應商。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "聖馥欣",
+              "title": "Eleuthero",
+              "url": "https://en.sfstaiwan.com/product-detail-2484261.html",
+              "whatItContributes": "寫 PE 0.8% eleutherosides、根、Naturex 製造。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "聖馥欣",
+              "title": "關於聖馥欣",
+              "url": "https://www.sfstaiwan.com/about-us.html",
+              "whatItContributes": "自述 2001 年代理 Naturex。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "paper",
+              "publisher": "Chinese Journal of Physiology",
+              "title": "Eleutherococcus endurance trial 2010",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/21793317/",
+              "whatItContributes": "每日 800 mg、八週。耐力時間。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "paper",
+              "publisher": "International Journal of Sport Nutrition and Exercise Metabolism",
+              "title": "Eleutherococcus endurance review 2005",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/15902991/",
+              "whatItContributes": "綜述寫嚴謹試驗沒有耐力好處。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "patent",
+              "publisher": "Google Patents",
+              "title": "US10842838B2",
+              "url": "https://patents.google.com/patent/US10842838B2/en",
+              "whatItContributes": "刺五加根萃取寫法。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "荃新",
+              "title": "西伯利亞人參（刺五加）",
+              "url": "https://newin.com.tw/materials/1800/",
+              "whatItContributes": "台灣原料頁。寫根、0.8% eleutherosides、產地中國。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "生資",
+              "title": "西伯利亞人參萃取0.8%",
+              "url": "https://www.nutrisense.com.tw/ingredients/acanthopanax-senticosus-extract/",
+              "whatItContributes": "台灣原料頁。寫根與刺五加苷。"
+            },
+            {
+              "accessed": "2027-01-02",
+              "channel": "other",
+              "publisher": "若亞方舟",
+              "title": "西伯利亞人蔘萃取物FG",
+              "url": "https://shop.noahsark.com.tw/product/2295",
+              "whatItContributes": "台灣商品頁。寫刺五加苷 0.8%、產地中國。頁尾自寫代理商。"
+            }
+          ],
+          "supply": {
+            "relationship": "taiwan_agent",
+            "relationshipNote": "2027-01-02 以 Eleuthero、刺五加、西伯利亞人參、Siberian ginseng、Eleutherococcus senticosus、Naturex，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開聖馥欣 Eleuthero 頁、聖馥欣關於頁、荃新刺五加頁、生資刺五加頁、登盛原料總覽、百康植萃表、華諾產品頁、若亞方舟西伯利亞人蔘頁、怡得原料表。聖馥欣關於頁自述代理 Naturex，產品頁寫 Naturex 製造，這是該公司自述，Naturex 現行頁這次沒有點名聖馥欣，不升格成原廠證實或獨家。荃新與生資沒有寫代理。若亞方舟頁尾自寫代理商，沒有寫 Naturex。怡得頁首自寫代理機能性原料，並列刺五加萃取。發布前又以「刺五加 台灣代理」「Eleuthero Taiwan distributor」複查，仍是聖馥欣自述與其他原料頁。查核日 2027-01-02。",
+            "supplierCountry": "聖馥欣頁寫法國 Naturex。荃新與生資頁寫中國。",
+            "supplierName": "聖馥欣頁寫 Naturex 製造。荃新與生資頁寫中國產地，沒有寫 Naturex。",
+            "taiwanPartyName": "聖馥欣有限公司（關於頁自述 2001 年代理 Naturex；Eleuthero 產品頁寫 Naturex 製造，沒有寫獨家）。荃新、生資、登盛、百康、華諾、若亞方舟、怡得是其他刺五加原料頁，沒有寫 Naturex。"
+          },
+          "tfda": {
+            "evidenceNotes": "刺五加根（id 16853）有列，部位根，備註空白，沒有未確認標記。刺五加莖（id 16463）是未確認，不得作為食品原料，不是這張根卡。查詢日 2027-01-02。",
+            "lookupDate": "2027-01-02",
+            "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+            "officialCrosscheck": {
+              "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+              "done": true,
+              "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+              "notes": "2027-01-02 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。刺五加根與莖依查詢助手 details id 16853 與 id 16463。資料時間 2027-01-02 06:09。"
+            },
+            "queries": [
+              {
+                "category": "",
+                "keyword": "刺五加",
+                "matchedName": "刺五加；西伯利亞人參",
+                "note": "另一筆 id 16463 是莖，未確認安全性，尚不得使用。",
+                "restrictionNote": "id 16853。部位根。備註空白。",
+                "resultCount": 2,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "Eleutherococcus senticosus",
+                "matchedName": "刺五加；西伯利亞人參",
+                "note": "學名只命中根那一筆。",
+                "restrictionNote": "id 16853。部位根。",
+                "resultCount": 1,
+                "tab": "ingredient",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "刺五加",
+                "matchedName": "",
+                "note": "添加物 0 筆。eleutheroside 同樣 0 筆。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "additive",
+                "unconfirmedSafety": false
+              },
+              {
+                "category": "",
+                "keyword": "刺五加",
+                "matchedName": "",
+                "note": "更新歷程沒有刺五加。資料時間戳 2027-01-02 06:09。",
+                "restrictionNote": "",
+                "resultCount": 0,
+                "tab": "history",
+                "unconfirmedSafety": false
+              }
+            ],
+            "usable": "listed_food_ingredient"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2027-01-02 正式日報"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "exhibition",
+        "industry_report"
+      ],
       "date": "2027-01-01",
       "example": false,
       "notes": "正式五筆。主管道：NCFM、CNCM I-745 為新聞；BLIS K12 為展覽；Hyben Vital 玫瑰果、Kyowa 麩醯胺酸為產業報導。NCFM 不是已收錄的 HN019。CNCM I-745 不是 SB-55。BLIS K12 不是嗜熱鏈球菌列名本身。玫瑰果不是犬薔薇莖葉。麩醯胺酸不是 Sustamine。",
@@ -62381,6 +63352,203 @@ window.INGREDIENT_CATALOG = {
     },
     {
       "discovery": {
+        "channel": "exhibition",
+        "notes": "從 SupplySide Global 2026 Eleuthero 展商分類進入，再對聖馥欣 Naturex 頁、荃新生資原料頁、2010 年與 2005 年人體資料。刺五加莖是未確認分類，沒有併進這張根卡。",
+        "scoutDate": "2027-01-02"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "聖馥欣 Eleuthero 頁：寫提神。這是供應商頁的句子。",
+          "Chinese Journal of Physiology 2010，PMID 21793317：9 名受訓男性、每日 800 mg、八週交叉試驗。摘要寫耐力時間上升 23%、VO2 peak 上升 12%。",
+          "International Journal of Sport Nutrition 2005 綜述，PMID 15902991：寫方法較嚴的試驗沒有看到耐力好處。與 2010 年小樣本結果方向不同，都留下。"
+        ],
+        "dosageNote": "800 mg 是文獻劑量，不是平台上限。刺五加根列名沒有每日毫克限制。莖不得作為食品原料。兩篇人體資料方向不一致，不寫成已證實的耐力功效。",
+        "suggestedDosage": "2010 年試驗用每日 800 mg。2005 年綜述寫到每日 1000 至 1200 mg。聖馥欣頁沒有寫每日毫克。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "eleuthero-root",
+      "images": [
+        {
+          "caption": "荃新刺五加原料頁的根部影像。讀取日 2027-01-02 可下載，本地轉成 JPEG。",
+          "localPath": "assets/eleuthero-root.jpg",
+          "source": "other",
+          "url": "https://newin.com.tw/wp-content/uploads/2024/06/scimgW6rLYJ.webp"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這兩篇已讀摘要的人體資料。結果方向不一致，都留下。",
+        "refs": [
+          {
+            "note": "Chinese Journal of Physiology 2010。PMID 21793317。讀取日 2027-01-02。",
+            "title": "The effect of eight weeks of supplementation with Eleutherococcus senticosus on endurance capacity and metabolism in human",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/21793317/"
+          },
+          {
+            "note": "2005 年綜述。寫嚴謹試驗沒有耐力好處。讀取日 2027-01-02。",
+            "title": "Assessment of the effects of eleutherococcus senticosus on endurance performance",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15902991/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "eleuthero root (Siberian ginseng)",
+        "commonZh": "刺五加根（西伯利亞人參）",
+        "scientific": "Eleutherococcus senticosus (Rupr. et Maxim.) Maxim.，平台亦列 Acanthopanax senticosus。部位根。不是刺五加莖，莖是未確認分類。",
+        "trade": "無獨立商品名。聖馥欣頁的品名是 Eleuthero，規格寫 PE 0.8% eleutherosides roots PE WS，並寫 Naturex 製造。荃新與生資頁也寫 0.8% eleutherosides，產地寫中國。"
+      },
+      "patent": {
+        "note": "這次打開這件美國專利。沒有把未打開的其他刺五加專利寫進 refs。",
+        "refs": [
+          {
+            "note": "說明書寫 Eleutherococcus senticosus 根的乙醇萃取。讀取日 2027-01-02。這件不是 Naturex 或聖馥欣的專利。",
+            "title": "US10842838B2 Method for the use of botanical extracts in the treatment of viral infections",
+            "url": "https://patents.google.com/patent/US10842838B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2027-01-02",
+          "channel": "exhibition",
+          "publisher": "SupplySide Global",
+          "title": "SupplySide Global 2026：Eleuthero exhibitors",
+          "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/Exhibitors.aspx?SubCatID=1772",
+          "whatItContributes": "展商分類列出 Nuherbs、Jiaherb 等 Eleuthero 供應商。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "聖馥欣",
+          "title": "Eleuthero",
+          "url": "https://en.sfstaiwan.com/product-detail-2484261.html",
+          "whatItContributes": "寫 PE 0.8% eleutherosides、根、Naturex 製造。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "聖馥欣",
+          "title": "關於聖馥欣",
+          "url": "https://www.sfstaiwan.com/about-us.html",
+          "whatItContributes": "自述 2001 年代理 Naturex。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "paper",
+          "publisher": "Chinese Journal of Physiology",
+          "title": "Eleutherococcus endurance trial 2010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21793317/",
+          "whatItContributes": "每日 800 mg、八週。耐力時間。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "paper",
+          "publisher": "International Journal of Sport Nutrition and Exercise Metabolism",
+          "title": "Eleutherococcus endurance review 2005",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15902991/",
+          "whatItContributes": "綜述寫嚴謹試驗沒有耐力好處。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US10842838B2",
+          "url": "https://patents.google.com/patent/US10842838B2/en",
+          "whatItContributes": "刺五加根萃取寫法。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "荃新",
+          "title": "西伯利亞人參（刺五加）",
+          "url": "https://newin.com.tw/materials/1800/",
+          "whatItContributes": "台灣原料頁。寫根、0.8% eleutherosides、產地中國。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "生資",
+          "title": "西伯利亞人參萃取0.8%",
+          "url": "https://www.nutrisense.com.tw/ingredients/acanthopanax-senticosus-extract/",
+          "whatItContributes": "台灣原料頁。寫根與刺五加苷。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "若亞方舟",
+          "title": "西伯利亞人蔘萃取物FG",
+          "url": "https://shop.noahsark.com.tw/product/2295",
+          "whatItContributes": "台灣商品頁。寫刺五加苷 0.8%、產地中國。頁尾自寫代理商。"
+        }
+      ],
+      "supply": {
+        "relationship": "taiwan_agent",
+        "relationshipNote": "2027-01-02 以 Eleuthero、刺五加、西伯利亞人參、Siberian ginseng、Eleutherococcus senticosus、Naturex，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開聖馥欣 Eleuthero 頁、聖馥欣關於頁、荃新刺五加頁、生資刺五加頁、登盛原料總覽、百康植萃表、華諾產品頁、若亞方舟西伯利亞人蔘頁、怡得原料表。聖馥欣關於頁自述代理 Naturex，產品頁寫 Naturex 製造，這是該公司自述，Naturex 現行頁這次沒有點名聖馥欣，不升格成原廠證實或獨家。荃新與生資沒有寫代理。若亞方舟頁尾自寫代理商，沒有寫 Naturex。怡得頁首自寫代理機能性原料，並列刺五加萃取。發布前又以「刺五加 台灣代理」「Eleuthero Taiwan distributor」複查，仍是聖馥欣自述與其他原料頁。查核日 2027-01-02。",
+        "supplierCountry": "聖馥欣頁寫法國 Naturex。荃新與生資頁寫中國。",
+        "supplierName": "聖馥欣頁寫 Naturex 製造。荃新與生資頁寫中國產地，沒有寫 Naturex。",
+        "taiwanPartyName": "聖馥欣有限公司（關於頁自述 2001 年代理 Naturex；Eleuthero 產品頁寫 Naturex 製造，沒有寫獨家）。荃新、生資、登盛、百康、華諾、若亞方舟、怡得是其他刺五加原料頁，沒有寫 Naturex。"
+      },
+      "tfda": {
+        "evidenceNotes": "刺五加根（id 16853）有列，部位根，備註空白，沒有未確認標記。刺五加莖（id 16463）是未確認，不得作為食品原料，不是這張根卡。查詢日 2027-01-02。",
+        "lookupDate": "2027-01-02",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2027-01-02 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。刺五加根與莖依查詢助手 details id 16853 與 id 16463。資料時間 2027-01-02 06:09。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "刺五加",
+            "matchedName": "刺五加；西伯利亞人參",
+            "note": "另一筆 id 16463 是莖，未確認安全性，尚不得使用。",
+            "restrictionNote": "id 16853。部位根。備註空白。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Eleutherococcus senticosus",
+            "matchedName": "刺五加；西伯利亞人參",
+            "note": "學名只命中根那一筆。",
+            "restrictionNote": "id 16853。部位根。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "刺五加",
+            "matchedName": "",
+            "note": "添加物 0 筆。eleutheroside 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "刺五加",
+            "matchedName": "",
+            "note": "更新歷程沒有刺五加。資料時間戳 2027-01-02 06:09。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
         "channel": "industry_report",
         "notes": "從 WholeFoods Magazine 2026-09-25 的原料綜述進到 TSI 產品頁、2023-09-01 經銷稿、2021 年試驗與 SupplySide Global 2026 的產品頁，再對恒宜的 myHMB 頁。咖啡因添加物沒有併進來。專利頁只寫已申請，沒有填成核准。",
         "scoutDate": "2026-12-05"
@@ -65030,6 +66198,190 @@ window.INGREDIENT_CATALOG = {
             "note": "2026-11-01 06:50 至 2026-12-18 06:19 的更新歷程沒有芝麻素、芝麻或 sesamin。詳細頁原料 1709 筆、添加物 804 筆。fetched 2026-12-18 06:06。",
             "restrictionNote": "",
             "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "exhibition",
+        "notes": "從展昭 2027 亞洲生技大展產品頁看到韋鎮的 FlexiGO，再對 Nexira 品牌頁、2000 年骨關節炎試驗、US10111917B2 與韋鎮產品頁。魔鬼爪葉不是這張卡。zeyheri 沒有出現在平台列名。",
+        "scoutDate": "2027-01-02"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Nexira FlexiGO 頁：寫活動度、柔軟度與關節舒適方向，並寫哈巴俄苷最高 20%。這是供應商頁的句子。",
+          "Phytomedicine 2000，PMID 11143915：122 名膝或髖骨關節炎病人、Harpagophytum 每日 2,610 mg、四個月，對照 diacerhein。摘要寫疼痛與功能沒有顯著差異，止痛與消炎藥用量在魔鬼爪組較低。",
+          "韋鎮產品頁：寫含哈巴俄苷、法國製造。沒有另寫每日毫克。"
+        ],
+        "dosageNote": "2,610 mg 是文獻劑量，不是 FlexiGO 頁上的建議量。平台上限與警語要一起看。Nexira 頁寫的 zeyheri 沒有出現在平台學名。",
+        "suggestedDosage": "2000 年試驗用每日 2,610 mg。平台根的上限是乾燥根每日 4.5 公克，或哈巴俄苷每日 100 毫克。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "flexigo",
+      "images": [
+        {
+          "caption": "展昭大展 FlexiGO 產品圖。讀取日 2027-01-02 可下載，本地轉成 JPEG。",
+          "localPath": "assets/flexigo-devils-claw.jpg",
+          "source": "exhibition",
+          "url": "https://www.chanchao.com.tw/exhibitorservicefiles/products/DMCB2026_110997_223954_L.webp"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這篇已讀摘要的人體試驗。Nexira 頁引用的 Chantre 2000 對到這篇。試驗品不是 FlexiGO 商品名。",
+        "refs": [
+          {
+            "note": "Phytomedicine 2000。PMID 11143915。讀取日 2027-01-02。試驗品沒有寫 FlexiGO。",
+            "title": "Harpagophytum procumbens in the treatment of knee and hip osteoarthritis",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11143915/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "devil's claw root extract",
+        "commonZh": "魔鬼爪根萃取物",
+        "scientific": "Nexira 頁寫 Harpagophytum procumbens 與 Harpagophytum zeyheri 的根。平台魔鬼爪根這一筆學名只寫 Harpagophytum procumbens，沒有寫 zeyheri。兩處學名範圍不一致，都留下。",
+        "trade": "FlexiGO（Nexira 的魔鬼爪萃取商品名。頁上寫 FlexiGO™。專利製程寫 Harpagophytum procumbens。不是魔鬼爪葉）"
+      },
+      "patent": {
+        "note": "這次打開這件美國專利。Nexira 頁沒有印專利號，不把這件製程專利寫成 FlexiGO 商標本身。",
+        "refs": [
+          {
+            "note": "受讓人寫 Naturex。請求項寫哈巴俄苷 5% 至 50% 的 procumbens 萃取。讀取日 2027-01-02。專利頁沒有寫 FlexiGO 這個商品名。",
+            "title": "US10111917B2 Method for preparing purified extracts of harpagophytum procumbens",
+            "url": "https://patents.google.com/patent/US10111917B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2027-01-02",
+          "channel": "exhibition",
+          "publisher": "展昭國際",
+          "title": "FlexiGO™ 魔鬼爪萃取物",
+          "url": "https://www.chanchao.com.tw/healthcos/visitorProductDetail.asp?no=223954",
+          "whatItContributes": "2027 亞洲生技大展產品頁。廠商寫韋鎮。寫南非魔鬼爪與水萃取。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "supplier_site",
+          "publisher": "Nexira",
+          "title": "Flexigo",
+          "url": "https://www.nexira.com/brand/flexigo/",
+          "whatItContributes": "品牌頁。寫 procumbens 與 zeyheri、法國製造、哈巴俄苷最高 20%。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "paper",
+          "publisher": "Phytomedicine",
+          "title": "Harpagophytum osteoarthritis trial 2000",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11143915/",
+          "whatItContributes": "每日 2,610 mg、四個月。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US10111917B2",
+          "url": "https://patents.google.com/patent/US10111917B2/en",
+          "whatItContributes": "Naturex 的 procumbens 純化製程。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "韋鎮實業",
+          "title": "FlexiGO™ 魔鬼爪萃取物",
+          "url": "https://phfcorp.com.tw/page/product/show.aspx?num=265",
+          "whatItContributes": "台灣產品頁。寫原廠法國。沒有寫代理。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "韋鎮實業",
+          "title": "韋鎮首頁",
+          "url": "https://www.phfcorp.com.tw/",
+          "whatItContributes": "自述進出口貿易商。最新商品列出 FlexiGO。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "登盛企業",
+          "title": "關於登盛",
+          "url": "https://www.masterasia.com.tw/content.php?id=5656",
+          "whatItContributes": "服務項目列出 nexira。沒有寫 FlexiGO。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "登盛企業",
+          "title": "水溶性原料",
+          "url": "https://www.masterasia.com.tw/content.php?id=6252",
+          "whatItContributes": "目錄列出魔鬼爪萃取物。沒有寫 FlexiGO。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2027-01-02 以 FlexiGO、Flexigo、魔鬼爪、Devil's claw、Harpagophytum、Nexira，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Nexira FlexiGO 頁、韋鎮產品頁、韋鎮首頁、展昭產品頁、登盛關於頁、登盛 Nexira 品牌頁、登盛水溶性原料表、怡得原料表、創百魔鬼爪頁、優杏魔鬼爪頁。韋鎮有產品頁與展會頁，沒有寫代理契約。登盛關於頁列出 nexira，Nexira 品牌頁這次只寫 NeOpuntia、CactiNea、Serenzo、enoSTIM，沒有寫 FlexiGO。同化合物不等於同品牌代理。發布前又以「FlexiGO 台灣代理」「FlexiGO Taiwan distributor」「魔鬼爪 台灣 代理」複查，仍沒有寫明 FlexiGO 代理或獨家的頁。查核日 2027-01-02。",
+        "supplierCountry": "法國",
+        "supplierName": "Nexira（頁上寫法國製造、南非根）",
+        "taiwanPartyName": "韋鎮實業有限公司（產品頁列出 FlexiGO™ 魔鬼爪萃取物，寫原廠法國，沒有寫代理或經銷）。2027 亞洲生技大展產品頁把同一商品掛在韋鎮名下。登盛企業（關於頁列出 nexira，水溶性原料表列魔鬼爪萃取物，沒有寫 FlexiGO）。怡得國際、創百、優杏是其他魔鬼爪萃取原料頁，沒有寫 FlexiGO。Nexira 頁這次沒有點名台灣公司。"
+      },
+      "tfda": {
+        "evidenceNotes": "魔鬼爪（id 17046）有列，部位根，每日限量以乾燥根計 4.5 公克或以哈巴俄苷計 100 毫克，並有警語。魔鬼爪葉是另一筆。zeyheri 在原料是 0 筆。FlexiGO 商品名是 0 筆。查詢日 2027-01-02。",
+        "lookupDate": "2027-01-02",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2027-01-02 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。魔鬼爪根依查詢助手 details id 17046。資料時間 2027-01-02 06:09。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "魔鬼爪",
+            "matchedName": "魔鬼爪",
+            "note": "另一筆是魔鬼爪葉，限乾燥後沖泡茶飲。",
+            "restrictionNote": "id 17046。學名 Harpagophytum procumbens。部位根。每日食用限量以乾燥根計四點五公克，或以哈巴俄苷計一百毫克。應標示胃潰瘍、十二指腸潰瘍、心悸、胃酸過多、膽結石患者及孕婦忌食，且勿與抗生素、消炎藥、抗凝血劑同時食用。",
+            "resultCount": 2,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "FlexiGO",
+            "matchedName": "",
+            "note": "商品名 0 筆。zeyheri 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "魔鬼爪",
+            "matchedName": "",
+            "note": "添加物 0 筆。harpagoside 同樣 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "魔鬼爪",
+            "matchedName": "魔鬼爪；魔鬼爪葉",
+            "note": "更新歷程命中根與葉。資料時間戳 2027-01-02 06:09。",
+            "restrictionNote": "2026-12-24 更新歷程變更 id 17046 根與 id 16723 葉的附件欄。",
+            "resultCount": 2,
             "tab": "history",
             "unconfirmedSafety": false
           }
@@ -68800,6 +70152,198 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "news",
+        "notes": "從 NutraIngredients 2025-06-24 山楂果新聞追到 Nutrients 試驗、公開申請與台灣原料頁。葉與花、山楂油沒有併進這張卡。Naturex 18.75% OPC 沒有寫部位，沒有當成這張果實卡的規格。",
+        "scoutDate": "2027-01-02"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Nutrients 2025，PMID 40573097：36 名完成試驗的成人、每日 900 mg 山楂果粉、六個月。摘要寫補充組皮膚保濕分數相對安慰劑上升，其他表型與白血球端粒長度組間相近。",
+          "NutraIngredients 2025-06-24：轉述同一篇，寫保濕改善與皺紋分數，並寫作者認為還要更多基因型資料。",
+          "若亞方舟商品頁：寫每日建議 0.5–1.5 g。這是該公司商品頁句子，不是平台上限。"
+        ],
+        "dosageNote": "900 mg 是文獻劑量。0.5–1.5 g 是台灣商品頁句子。平台果實列名沒有每日毫克上限。試驗品寫 C. pinnatifida 果實萃取，不是葉與花。",
+        "suggestedDosage": "2025 年試驗用每日 900 mg 山楂果粉。若亞方舟頁寫每日 0.5–1.5 g。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "hawthorn-fruit",
+      "images": [
+        {
+          "caption": "若亞方舟山楂果萃取物FG 商品圖。讀取日 2027-01-02 可下載，為 JPEG。",
+          "localPath": "assets/hawthorn-fruit.jpg",
+          "source": "other",
+          "url": "https://shop.noahsark.com.tw/images/202507/goods_img/2332_G_1751339955576.jpg"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這篇已讀摘要、且寫明山楂果實的人體試驗。心血管方向這次沒有另開全文。",
+        "refs": [
+          {
+            "note": "Nutrients 2025。PMID 40573097。讀取日 2027-01-02。",
+            "title": "Effects of Hawthorn Fruit Supplementation on Facial Skin Phenotypes and Leukocyte Telomere Length Stratified by TERT Polymorphisms",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40573097/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "hawthorn fruit",
+        "commonZh": "山楂果實",
+        "scientific": "試驗寫 Crataegus pinnatifida fruit。平台山楂果實這一筆的學名含 Crataegus pinnatifida Bunge 與 Crataegus oxyacantha L. 等，部位果實。不是山楂葉與花，也不是山楂油。",
+        "trade": "無獨立商品名。2025 年試驗用 BulkSupplements 的 Hawthorn Berry Extract Powder，頁上寫 100% C. pinnatifida fruit extract。聖馥欣頁的 Naturex Hawthorn PE 18.75% OPC 沒有寫部位，不併成這張果實卡。"
+      },
+      "patent": {
+        "note": "這次打開這件公開申請。沒有把未打開的其他山楂專利寫進 refs。",
+        "refs": [
+          {
+            "note": "公開申請。請求項寫 Crataegus pinnatifida 果實或萃取部位。讀取日 2027-01-02。這是申請案，不是已核准專利的結論。",
+            "title": "US20240016875A1 Shan-zha for the treatment of depression and anxiety disorders",
+            "url": "https://patents.google.com/patent/US20240016875A1/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2027-01-02",
+          "channel": "news",
+          "publisher": "NutraIngredients",
+          "title": "Hawthorn fruit may have anti-aging skincare potential",
+          "url": "https://www.nutraingredients.com/Article/2025/06/24/hawthorn-fruits-anti-aging-skincare-potential/",
+          "whatItContributes": "2025-06-24。轉述山楂果粉人體試驗。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "paper",
+          "publisher": "Nutrients",
+          "title": "Hawthorn fruit skin trial 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40573097/",
+          "whatItContributes": "每日 900 mg、六個月。保濕分數。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "paper",
+          "publisher": "MDPI",
+          "title": "Hawthorn fruit full text",
+          "url": "https://www.mdpi.com/2072-6643/17/12/1983",
+          "whatItContributes": "試驗品寫 BulkSupplements、C. pinnatifida fruit extract。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US20240016875A1",
+          "url": "https://patents.google.com/patent/US20240016875A1/en",
+          "whatItContributes": "山楂果實公開申請。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "若亞方舟",
+          "title": "山楂果萃取物FG",
+          "url": "https://shop.noahsark.com.tw/product/2332",
+          "whatItContributes": "台灣商品頁。萃取部位果實。頁尾自寫代理商。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "聖馥欣",
+          "title": "Hawthorn",
+          "url": "https://en.sfstaiwan.com/product-detail-2484014.html",
+          "whatItContributes": "寫 Naturex 製造、PE 18.75% OPC。沒有寫部位。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "聖馥欣",
+          "title": "關於聖馥欣",
+          "url": "https://www.sfstaiwan.com/about-us.html",
+          "whatItContributes": "自述 2001 年代理 Naturex。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "綠茵生技",
+          "title": "代理原料植物萃取列表",
+          "url": "https://www.greenynbio.com/product/agent/plant/",
+          "whatItContributes": "代理原料列表列出山楂萃取粉3%、Crataegi Fructus Extract。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "美隆貿易",
+          "title": "山楂萃取物",
+          "url": "https://www.meelung.com.tw/zh/product/view/86/236",
+          "whatItContributes": "台灣原料頁。寫使用部位果實、產地中國。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2027-01-02 以山楂、山楂果、Hawthorn、Crataegus pinnatifida、Crataegi Fructus、Hawthorn Berry，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開若亞方舟商品頁、聖馥欣 Hawthorn 頁、聖馥欣關於頁、綠茵代理原料列表、荃新山楂頁、美隆山楂頁、登盛原料總覽、百康植萃表、怡得原料表、康葳植物萃取表。若亞方舟頁尾自寫代理商，沒有點名原廠。聖馥欣關於頁自述 2001 年代理 Naturex，Hawthorn 頁沒有寫果實。綠茵列表把山楂萃取粉列在代理原料，沒有寫這次試驗品。美隆頁寫果實。怡得頁首自寫代理，沒有寫原廠。發布前又以「山楂果 台灣 代理」「hawthorn fruit Taiwan distributor」複查，仍沒有把試驗品或 Naturex 果實規格寫成獨家代理的頁。查核日 2027-01-02。",
+        "supplierCountry": "試驗品寫美國內華達。聖馥欣頁寫法國 Naturex。",
+        "supplierName": "無單一原廠。2025 年試驗品寫 BulkSupplements.com, Henderson, NV。聖馥欣頁寫 Naturex 製造的 Hawthorn PE，部位未寫。",
+        "taiwanPartyName": "若亞方舟國際貿易有限公司（商品頁寫山楂果萃取物FG、萃取部位果實，頁尾自寫代理商，沒有寫原廠品牌）。聖馥欣有限公司（Hawthorn 頁寫 Naturex 製造，沒有寫部位）。綠茵生技（代理原料列表列出山楂萃取粉3%、Crataegi Fructus Extract）。美隆貿易（山楂萃取物頁寫使用部位果實）。怡得國際（原料表列山楂果萃取 10:1 水萃，頁首自寫代理機能性原料）。登盛、百康、康葳、荃新是目錄或原料頁，沒有寫這次試驗品品牌。"
+      },
+      "tfda": {
+        "evidenceNotes": "山楂（id 16905）有列，部位果實，備註空白，沒有未確認標記。山楂葉與花是另一筆。Hawthorn 命中葉花與山楂油，沒有單獨命中果實中文名以外的商品名。查詢日 2027-01-02。",
+        "lookupDate": "2027-01-02",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2027-01-02 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。山楂果實依查詢助手 details id 16905。資料時間 2027-01-02 06:09。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "山楂",
+            "matchedName": "山楂",
+            "note": "另兩筆是山楂葉與花、山楂油。",
+            "restrictionNote": "id 16905。學名含 Crataegus pinnatifida Bunge。部位果實。備註空白。",
+            "resultCount": 3,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Crataegus pinnatifida",
+            "matchedName": "山楂",
+            "note": "學名命中同一組。",
+            "restrictionNote": "果實那一筆 id 16905。",
+            "resultCount": 3,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "山楂",
+            "matchedName": "",
+            "note": "添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "山楂",
+            "matchedName": "",
+            "note": "更新歷程沒有山楂。資料時間戳 2027-01-02 06:09。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
       }
     },
     {
@@ -77240,6 +78784,206 @@ window.INGREDIENT_CATALOG = {
           }
         ],
         "usable": "not_found"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 Coherent 2026 山竹市場頁進入，再對 MX3 全果粉試驗、潤鴻、登盛與由美生機台灣頁。潤鴻 α-Xones 產品頁寫果殼，沒有把那一筆寫成果實粉。果皮萃取 Mangosqueen 與日本新藥果皮頁沒有併進這張卡。平台只列果實，果皮沒有另列。",
+        "scoutDate": "2027-01-02"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "JARLIFE 收錄的 MX3 先導試驗：36 人、每日 500 mg 一次或兩次、二十八日。摘要寫第二十八日 McGill 與 WOMAC 分數相對安慰劑下降，第十日沒有顯著差別。試驗品寫乾燥全果磨粉。",
+          "MX3 常見問答：寫山酮素集中在果皮，也可從葉與果實取得。這與試驗寫全果磨粉的句子不一致，都留下。",
+          "潤鴻原料介紹頁：寫山竹全果原汁定量 0.5% α-mangostin，山竹果粉定量 5% α-mangostin。全果原汁產品頁寫整顆山竹果肉含果殼壓榨。α-Xones 果粉產品頁寫山竹果殼。這是供應商頁規格，部位寫法不一致。"
+        ],
+        "dosageNote": "500 mg 是文獻劑量，不是平台上限。山竹果列名沒有每日毫克限制。果皮萃取不是這張卡。試驗是先導、樣本小，第十日沒有顯著差別。",
+        "suggestedDosage": "MX3 先導試驗用每日 500 mg 一次或兩次。潤鴻頁沒有寫每日毫克。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "mangosteen-fruit",
+      "images": [
+        {
+          "caption": "由美生機山竹果粉商品頁的山竹果實與剖面圖。讀取日 2027-01-02 可下載，為 JPEG。",
+          "localPath": "assets/mangosteen-fruit.jpg",
+          "source": "other",
+          "url": "https://www.ubiorganics.com/upload/product/202403251514580.jpg"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這篇已讀摘要的人體試驗。果皮萃取試驗這次沒有併進這張果實卡。",
+        "refs": [
+          {
+            "note": "JARLIFE 先導試驗。讀取日 2027-01-02。",
+            "title": "Consumption of mangosteen fruit pulp powder (MX3) provides beneficial effect on knee discomfort not associated with injury",
+            "url": "https://www.jarlife.net/480-consumption-of-mangosteen-fruit-pulp-powder-mx3-provides-beneficial-effect-on-knee-discomfort-not-associated-with-injury-a-double-blind-placebo-controlled-pilot-clinical-study.html"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "mangosteen fruit",
+        "commonZh": "山竹果實",
+        "scientific": "Garcinia mangostana L.。平台山竹果這一筆的部位是果實。果皮沒有另列。不是藤黃果 Garcinia cambogia。",
+        "trade": "無獨立商品名。MX3 是菲律賓成品名，試驗寫 Mangosteen Fruit Pulp Powder。潤鴻原料介紹頁寫山竹全果原汁與 α-Xones 山竹果粉；α-Xones 產品頁另寫山竹果殼。日本新藥與 Mangosqueen 寫的是果皮萃取，不是這張卡。"
+      },
+      "patent": {
+        "note": "這次打開這件美國專利。沒有找到以 MX3 為名的專利，不寫成無。",
+        "refs": [
+          {
+            "note": "受讓人寫 DBC LLC。說明書寫山竹果肉與果皮混合物。讀取日 2027-01-02。沒有寫 MX3。",
+            "title": "US6730333B1 Nutraceutical mangosteen composition",
+            "url": "https://patents.google.com/patent/US6730333B1/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2027-01-02",
+          "channel": "industry_report",
+          "publisher": "Coherent Market Insights",
+          "title": "Mangosteen Market Size, Trends 2026-2033",
+          "url": "https://www.coherentmarketinsights.com/industry-reports/mangosteen-market",
+          "whatItContributes": "2026-04-02 發布。寫 2026 年 4.230 億美元、新鮮果實佔 29.8%。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "paper",
+          "publisher": "JARLIFE",
+          "title": "MX3 knee discomfort pilot",
+          "url": "https://www.jarlife.net/480-consumption-of-mangosteen-fruit-pulp-powder-mx3-provides-beneficial-effect-on-knee-discomfort-not-associated-with-injury-a-double-blind-placebo-controlled-pilot-clinical-study.html",
+          "whatItContributes": "三十六人、二十八日。全果磨粉。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "MX3",
+          "title": "MX3 FAQ",
+          "url": "https://www.mx3ph.com/faq",
+          "whatItContributes": "寫山酮素集中在果皮。與試驗的全果寫法不一致。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US6730333B1",
+          "url": "https://patents.google.com/patent/US6730333B1/en",
+          "whatItContributes": "果肉與果皮混合物。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "潤鴻生物科技",
+          "title": "原料介紹",
+          "url": "https://www.junhongbio.com/about/14",
+          "whatItContributes": "台灣原料頁。寫山竹全果原汁與山竹果粉。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "潤鴻生物科技",
+          "title": "山竹全果原汁",
+          "url": "https://www.junhongbio.com/autopage/3/4",
+          "whatItContributes": "寫整顆山竹果肉含果殼壓榨。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "潤鴻生物科技",
+          "title": "山竹果粉α-Xones Complex",
+          "url": "https://www.junhongbio.com/autopage/3/5",
+          "whatItContributes": "產品頁寫山竹果殼製粉。與介紹頁的山竹果粉用詞不一致。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "由美生機",
+          "title": "山竹果粉 Mangosteen Powder",
+          "url": "https://www.ubiorganics.com/page/product/show.aspx?num=1208",
+          "whatItContributes": "台灣商品頁。寫產地中國。介紹文寫果肉與果皮都有山酮素。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "登盛企業",
+          "title": "植物草粉",
+          "url": "https://www.masterasia.com.tw/content.php?id=5701",
+          "whatItContributes": "目錄列出山竹果粉。沒有寫代理。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "supplier_site",
+          "publisher": "日本新藥",
+          "title": "マンゴスチンエキス詳細",
+          "url": "https://www.nippon-shinyaku.co.jp/foods/product/detail.php?id=5",
+          "whatItContributes": "寫果皮來源萃取。不是這張果實卡。"
+        }
+      ],
+      "supply": {
+        "relationship": "unknown",
+        "relationshipNote": "2027-01-02 以山竹、山竹果、Mangosteen、Garcinia mangostana、MX3、α-Xones，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開潤鴻原料介紹頁、潤鴻全果原汁頁、潤鴻 α-Xones 果粉頁、登盛植物草粉表、登盛原料總覽、由美生機山竹果粉頁、仕琦 Mangosqueen 頁、創百 Mangoselect 頁、日本新藥果皮頁、恒宜水果粉表、MX3 常見問答。潤鴻全果原汁含果殼；α-Xones 產品頁寫果殼，與介紹頁只寫山竹果粉的句子不一致，都留下。登盛與由美生機有果粉頁，沒有寫 MX3 代理。仕琦頁寫獨家代理 Mangosqueen，創百頁寫 Mangoselect，都沒有寫這次全果粉試驗品。發布前又以「山竹果粉 台灣 代理」「mangosteen fruit Taiwan distributor」複查，仍沒有 MX3 台灣原料代理頁。查核日 2027-01-02。",
+        "supplierCountry": "試驗品寫菲律賓。潤鴻、登盛、由美生機在台灣。",
+        "supplierName": "無單一原廠。MX3 試驗寫 DMI Medical Supply、菲律賓。潤鴻生物科技在台北供應山竹全果原汁。登盛目錄列出山竹果粉。由美生機山竹果粉頁寫產地中國。",
+        "taiwanPartyName": "潤鴻生物科技股份有限公司（全果原汁頁寫整顆山竹果肉含果殼壓榨；α-Xones 果粉產品頁寫山竹果殼，沒有寫 MX3）。登盛企業股份有限公司（植物草粉表列出山竹果粉）。由美生機有限公司（山竹果粉頁寫產地中國，介紹文寫果肉與果皮都有山酮素）。仕琦代理的 Mangosqueen、創百的 Mangoselect 是萃取頁。恒宜的山竹果皮果泥粉是果皮。"
+      },
+      "tfda": {
+        "evidenceNotes": "山竹果（id 16927）有列，學名 Garcinia mangostana L.，部位果實，備註空白，沒有未確認標記。果皮沒有另列。MX3 商品名是 0 筆。查詢日 2027-01-02。",
+        "lookupDate": "2027-01-02",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2027-01-02 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。山竹果依查詢助手 details id 16927。資料時間 2027-01-02 06:09。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "山竹",
+            "matchedName": "山竹果；鳳果",
+            "note": "Mangosteen、Garcinia mangostana 對到同一筆。",
+            "restrictionNote": "id 16927。學名 Garcinia mangostana L.。部位果實。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "MX3",
+            "matchedName": "",
+            "note": "商品名 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "山竹",
+            "matchedName": "",
+            "note": "添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "山竹",
+            "matchedName": "",
+            "note": "更新歷程沒有山竹。資料時間戳 2027-01-02 06:09。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
       }
     },
     {
@@ -94305,6 +96049,190 @@ window.INGREDIENT_CATALOG = {
             "note": "2026-11-01 06:50 至 2026-12-15 06:19 的更新歷程沒有亞麻仁或 Linum。詳細頁 1709 筆、添加物 804 筆。fetched 2026-12-15 06:06。",
             "restrictionNote": "",
             "resultCount": 0,
+            "tab": "history",
+            "unconfirmedSafety": false
+          }
+        ],
+        "usable": "listed_food_ingredient"
+      }
+    },
+    {
+      "discovery": {
+        "channel": "industry_report",
+        "notes": "從 Persistence 2026 諾麗果汁市場頁進入，再對 Partner.Co 產品頁、2012 年吸菸者試驗、US8790727B2 與台灣分公司頁。諾麗葉不是這張卡。珍果與元弘的台灣諾麗不是 Tahitian Noni。",
+        "scoutDate": "2027-01-02"
+      },
+      "efficacy": {
+        "claimedBenefits": [
+          "Partner.Co 產品頁：寫能量、免疫與整體健康方向，並寫每日 3–4 液量盎司有助維持正常膽固醇。這是供應商頁的句子。果汁另含藍莓與葡萄。",
+          "ScientificWorldJournal 2012，PMID 23097636：132 名重度吸菸者、每日 29.5 mL 或 118 mL Tahitian Noni Juice、三十日。摘要寫膽固醇、三酸甘油酯與 hs-CRP 下降。",
+          "ClinicalTrials.gov NCT01424748：96 人、每日 30、300 或 750 mL、二十八日的安全性試驗。登錄頁沒有貼結果表。"
+        ],
+        "dosageNote": "這些是文獻與供應商頁劑量，不是平台上限。諾麗果列名沒有每日毫升限制。諾麗葉的每日 1 公克不是這張果汁卡。成品含藍莓與葡萄，不把複方結果寫成單一諾麗果。",
+        "suggestedDosage": "2012 年試驗用每日 29.5 mL 或 118 mL。Partner.Co 頁寫每日 3–4 液量盎司。安全性登錄用到每日 750 mL。"
+      },
+      "evidenceLevels": [
+        "clinical"
+      ],
+      "example": false,
+      "id": "tahitian-noni",
+      "images": [
+        {
+          "caption": "Partner.Co Tahitian Noni ORIGINAL 產品頁影像。讀取日 2027-01-02 可下載，為 JPEG。",
+          "localPath": "assets/tahitian-noni.jpg",
+          "source": "official_site",
+          "url": "https://cdn.buttercms.com/0C975iQpQcKYKH8SPVHo"
+        }
+      ],
+      "literature": {
+        "note": "這張卡標這篇已讀摘要、且寫明 Tahitian Noni Juice 的人體試驗。試驗對象是吸菸者，不寫成一般人的血脂結論。",
+        "refs": [
+          {
+            "note": "ScientificWorldJournal 2012。PMID 23097636。讀取日 2027-01-02。",
+            "title": "Noni Juice Improves Serum Lipid Profiles and Other Risk Markers in Cigarette Smokers",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23097636/"
+          }
+        ],
+        "status": "yes"
+      },
+      "names": {
+        "commonEn": "noni fruit juice",
+        "commonZh": "諾麗果（大溪地諾麗果汁）",
+        "scientific": "Morinda citrifolia L.。平台諾麗果這一筆的部位是果實。不是諾麗葉。",
+        "trade": "Tahitian Noni ORIGINAL（Partner.Co 的成品果汁名。頁上寫 Tahitian Noni® ORIGINAL。台灣頁寫大溪地諾麗果汁。果汁另含藍莓與葡萄，不是單一諾麗果原料粉）"
+      },
+      "patent": {
+        "note": "這次打開這件美國專利。台灣頁寫申請全球多項專利，沒有在這次逐號核對。",
+        "refs": [
+          {
+            "note": "受讓人寫 Tahitian Noni International。請求項寫 Morinda citrifolia 加工品與虹彩醣苷配方。讀取日 2027-01-02。",
+            "title": "US8790727B2 Morinda citrifolia and iridoid based formulations",
+            "url": "https://patents.google.com/patent/US8790727B2/en"
+          }
+        ],
+        "status": "yes"
+      },
+      "sources": [
+        {
+          "accessed": "2027-01-02",
+          "channel": "industry_report",
+          "publisher": "Persistence Market Research",
+          "title": "Noni Juice Market Forecast 2026-2033",
+          "url": "https://www.persistencemarketresearch.com/market-research/noni-juice-market.asp",
+          "whatItContributes": "2026-03 更新。頁首寫 2026 年約 3 億美元、2033 年約 6 億美元。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "supplier_site",
+          "publisher": "Partner.Co",
+          "title": "Tahitian Noni ORIGINAL",
+          "url": "https://partner.co/en-us/shop/product/tahitian-noni",
+          "whatItContributes": "成品頁。寫諾麗、藍莓與葡萄，以及每日 3–4 液量盎司。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "paper",
+          "publisher": "The Scientific World Journal",
+          "title": "Noni juice smoker trial 2012",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3477557/",
+          "whatItContributes": "132 人、三十日。血脂與 hs-CRP。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "ClinicalTrials.gov",
+          "title": "NCT01424748",
+          "url": "https://clinicaltrials.gov/study/NCT01424748",
+          "whatItContributes": "安全性登錄。每日 30、300、750 mL。頁上沒有結果表。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "patent",
+          "publisher": "Google Patents",
+          "title": "US8790727B2",
+          "url": "https://patents.google.com/patent/US8790727B2/en",
+          "whatItContributes": "諾麗與虹彩醣苷配方。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "noni.com.tw",
+          "title": "美商新世紀大溪地諾麗公司簡介",
+          "url": "https://www.noni.com.tw/nonicom.htm",
+          "whatItContributes": "寫百雅康台灣分公司地址，並寫本站經該公司審核許可。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "supplier_site",
+          "publisher": "Partner.Co",
+          "title": "Partner.Co 台灣站",
+          "url": "https://partner.co/zh-tw",
+          "whatItContributes": "頁尾寫美商百雅康國際股份有限公司台灣分公司。"
+        },
+        {
+          "accessed": "2027-01-02",
+          "channel": "other",
+          "publisher": "珍果生技",
+          "title": "珍果生技",
+          "url": "https://www.your-noni.com/",
+          "whatItContributes": "台灣諾麗原料頁。沒有寫 Tahitian Noni。"
+        }
+      ],
+      "supply": {
+        "relationship": "direct",
+        "relationshipNote": "2027-01-02 以 Tahitian Noni、大溪地諾麗、諾麗果、Morinda citrifolia、Partner.Co、百雅康、慕立達，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Partner.Co 產品頁、noni.com.tw 簡介頁、珍果生技首頁、元弘專利諾麗頁。百雅康台灣分公司頁寫成品果汁販售與分公司地址，這是原廠在台分支，不是另找的代理契約。珍果與元弘是其他台灣諾麗原料，沒有寫 Tahitian Noni。發布前又以「Tahitian Noni 台灣代理」「諾麗果汁 Taiwan distributor」複查，仍是百雅康分公司與其他台灣諾麗原料頁。查核日 2027-01-02。",
+        "supplierCountry": "美國",
+        "supplierName": "Partner.Co（原 Morinda／Tahitian Noni International。美國頁寫 Draper, Utah）",
+        "taiwanPartyName": "美商百雅康國際股份有限公司台灣分公司（noni.com.tw 寫 2024 年更名，台北地址南京西路 66 號 5 樓，並寫本站經該公司審核許可）。珍果生技、元弘草本是台灣自產諾麗原料頁，沒有寫 Tahitian Noni。"
+      },
+      "tfda": {
+        "evidenceNotes": "諾麗果（id 16960）有列，部位果實，備註空白，沒有未確認標記。諾麗葉是另一筆，限茶包、每日 1 公克。Tahitian 命中西印度醋栗，不是諾麗。查詢日 2027-01-02。",
+        "lookupDate": "2027-01-02",
+        "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+        "officialCrosscheck": {
+          "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+          "done": true,
+          "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+          "notes": "2027-01-02 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。諾麗果依查詢助手 details id 16960。資料時間 2027-01-02 06:09。"
+        },
+        "queries": [
+          {
+            "category": "",
+            "keyword": "諾麗果",
+            "matchedName": "諾麗果；蘿梨果",
+            "note": "諾麗、Morinda citrifolia 另命中諾麗葉。",
+            "restrictionNote": "id 16960。學名 Morinda citrifolia L.。部位果實。備註空白。",
+            "resultCount": 1,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "Tahitian Noni",
+            "matchedName": "",
+            "note": "商品名整詞 0 筆。單查 Tahitian 會撞到西印度醋栗。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "ingredient",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "諾麗",
+            "matchedName": "",
+            "note": "添加物 0 筆。",
+            "restrictionNote": "",
+            "resultCount": 0,
+            "tab": "additive",
+            "unconfirmedSafety": false
+          },
+          {
+            "category": "",
+            "keyword": "諾麗",
+            "matchedName": "諾麗葉；蘿梨葉",
+            "note": "更新歷程命中諾麗葉，不是這張果實卡。資料時間戳 2027-01-02 06:09。",
+            "restrictionNote": "2026-12-24 更新歷程變更 id 17713 葉的附件欄。諾麗果這次沒有出現在更新歷程。",
+            "resultCount": 1,
             "tab": "history",
             "unconfirmedSafety": false
           }

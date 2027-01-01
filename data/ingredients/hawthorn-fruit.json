@@ -1,0 +1,192 @@
+{
+  "id": "hawthorn-fruit",
+  "example": false,
+  "names": {
+    "commonZh": "山楂果實",
+    "commonEn": "hawthorn fruit",
+    "trade": "無獨立商品名。2025 年試驗用 BulkSupplements 的 Hawthorn Berry Extract Powder，頁上寫 100% C. pinnatifida fruit extract。聖馥欣頁的 Naturex Hawthorn PE 18.75% OPC 沒有寫部位，不併成這張果實卡。",
+    "scientific": "試驗寫 Crataegus pinnatifida fruit。平台山楂果實這一筆的學名含 Crataegus pinnatifida Bunge 與 Crataegus oxyacantha L. 等，部位果實。不是山楂葉與花，也不是山楂油。"
+  },
+  "supply": {
+    "supplierName": "無單一原廠。2025 年試驗品寫 BulkSupplements.com, Henderson, NV。聖馥欣頁寫 Naturex 製造的 Hawthorn PE，部位未寫。",
+    "supplierCountry": "試驗品寫美國內華達。聖馥欣頁寫法國 Naturex。",
+    "relationship": "unknown",
+    "taiwanPartyName": "若亞方舟國際貿易有限公司（商品頁寫山楂果萃取物FG、萃取部位果實，頁尾自寫代理商，沒有寫原廠品牌）。聖馥欣有限公司（Hawthorn 頁寫 Naturex 製造，沒有寫部位）。綠茵生技（代理原料列表列出山楂萃取粉3%、Crataegi Fructus Extract）。美隆貿易（山楂萃取物頁寫使用部位果實）。怡得國際（原料表列山楂果萃取 10:1 水萃，頁首自寫代理機能性原料）。登盛、百康、康葳、荃新是目錄或原料頁，沒有寫這次試驗品品牌。",
+    "relationshipNote": "2027-01-02 以山楂、山楂果、Hawthorn、Crataegus pinnatifida、Crataegi Fructus、Hawthorn Berry，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開若亞方舟商品頁、聖馥欣 Hawthorn 頁、聖馥欣關於頁、綠茵代理原料列表、荃新山楂頁、美隆山楂頁、登盛原料總覽、百康植萃表、怡得原料表、康葳植物萃取表。若亞方舟頁尾自寫代理商，沒有點名原廠。聖馥欣關於頁自述 2001 年代理 Naturex，Hawthorn 頁沒有寫果實。綠茵列表把山楂萃取粉列在代理原料，沒有寫這次試驗品。美隆頁寫果實。怡得頁首自寫代理，沒有寫原廠。發布前又以「山楂果 台灣 代理」「hawthorn fruit Taiwan distributor」複查，仍沒有把試驗品或 Naturex 果實規格寫成獨家代理的頁。查核日 2027-01-02。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "山楂（id 16905）有列，部位果實，備註空白，沒有未確認標記。山楂葉與花是另一筆。Hawthorn 命中葉花與山楂油，沒有單獨命中果實中文名以外的商品名。查詢日 2027-01-02。",
+    "lookupDate": "2027-01-02",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "山楂",
+        "category": "",
+        "resultCount": 3,
+        "matchedName": "山楂",
+        "restrictionNote": "id 16905。學名含 Crataegus pinnatifida Bunge。部位果實。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "另兩筆是山楂葉與花、山楂油。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Crataegus pinnatifida",
+        "category": "",
+        "resultCount": 3,
+        "matchedName": "山楂",
+        "restrictionNote": "果實那一筆 id 16905。",
+        "unconfirmedSafety": false,
+        "note": "學名命中同一組。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "山楂",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "山楂",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有山楂。資料時間戳 2027-01-02 06:09。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2027-01-02 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。山楂果實依查詢助手 details id 16905。資料時間 2027-01-02 06:09。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Nutrients 2025，PMID 40573097：36 名完成試驗的成人、每日 900 mg 山楂果粉、六個月。摘要寫補充組皮膚保濕分數相對安慰劑上升，其他表型與白血球端粒長度組間相近。",
+      "NutraIngredients 2025-06-24：轉述同一篇，寫保濕改善與皺紋分數，並寫作者認為還要更多基因型資料。",
+      "若亞方舟商品頁：寫每日建議 0.5–1.5 g。這是該公司商品頁句子，不是平台上限。"
+    ],
+    "suggestedDosage": "2025 年試驗用每日 900 mg 山楂果粉。若亞方舟頁寫每日 0.5–1.5 g。",
+    "dosageNote": "900 mg 是文獻劑量。0.5–1.5 g 是台灣商品頁句子。平台果實列名沒有每日毫克上限。試驗品寫 C. pinnatifida 果實萃取，不是葉與花。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US20240016875A1 Shan-zha for the treatment of depression and anxiety disorders",
+        "url": "https://patents.google.com/patent/US20240016875A1/en",
+        "note": "公開申請。請求項寫 Crataegus pinnatifida 果實或萃取部位。讀取日 2027-01-02。這是申請案，不是已核准專利的結論。"
+      }
+    ],
+    "note": "這次打開這件公開申請。沒有把未打開的其他山楂專利寫進 refs。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Effects of Hawthorn Fruit Supplementation on Facial Skin Phenotypes and Leukocyte Telomere Length Stratified by TERT Polymorphisms",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40573097/",
+        "note": "Nutrients 2025。PMID 40573097。讀取日 2027-01-02。"
+      }
+    ],
+    "note": "這張卡標這篇已讀摘要、且寫明山楂果實的人體試驗。心血管方向這次沒有另開全文。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://shop.noahsark.com.tw/images/202507/goods_img/2332_G_1751339955576.jpg",
+      "localPath": "assets/hawthorn-fruit.jpg",
+      "caption": "若亞方舟山楂果萃取物FG 商品圖。讀取日 2027-01-02 可下載，為 JPEG。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hawthorn fruit may have anti-aging skincare potential",
+      "url": "https://www.nutraingredients.com/Article/2025/06/24/hawthorn-fruits-anti-aging-skincare-potential/",
+      "publisher": "NutraIngredients",
+      "channel": "news",
+      "accessed": "2027-01-02",
+      "whatItContributes": "2025-06-24。轉述山楂果粉人體試驗。"
+    },
+    {
+      "title": "Hawthorn fruit skin trial 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40573097/",
+      "publisher": "Nutrients",
+      "channel": "paper",
+      "accessed": "2027-01-02",
+      "whatItContributes": "每日 900 mg、六個月。保濕分數。"
+    },
+    {
+      "title": "Hawthorn fruit full text",
+      "url": "https://www.mdpi.com/2072-6643/17/12/1983",
+      "publisher": "MDPI",
+      "channel": "paper",
+      "accessed": "2027-01-02",
+      "whatItContributes": "試驗品寫 BulkSupplements、C. pinnatifida fruit extract。"
+    },
+    {
+      "title": "US20240016875A1",
+      "url": "https://patents.google.com/patent/US20240016875A1/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2027-01-02",
+      "whatItContributes": "山楂果實公開申請。"
+    },
+    {
+      "title": "山楂果萃取物FG",
+      "url": "https://shop.noahsark.com.tw/product/2332",
+      "publisher": "若亞方舟",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "台灣商品頁。萃取部位果實。頁尾自寫代理商。"
+    },
+    {
+      "title": "Hawthorn",
+      "url": "https://en.sfstaiwan.com/product-detail-2484014.html",
+      "publisher": "聖馥欣",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "寫 Naturex 製造、PE 18.75% OPC。沒有寫部位。"
+    },
+    {
+      "title": "關於聖馥欣",
+      "url": "https://www.sfstaiwan.com/about-us.html",
+      "publisher": "聖馥欣",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "自述 2001 年代理 Naturex。"
+    },
+    {
+      "title": "代理原料植物萃取列表",
+      "url": "https://www.greenynbio.com/product/agent/plant/",
+      "publisher": "綠茵生技",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "代理原料列表列出山楂萃取粉3%、Crataegi Fructus Extract。"
+    },
+    {
+      "title": "山楂萃取物",
+      "url": "https://www.meelung.com.tw/zh/product/view/86/236",
+      "publisher": "美隆貿易",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "台灣原料頁。寫使用部位果實、產地中國。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2027-01-02",
+    "notes": "從 NutraIngredients 2025-06-24 山楂果新聞追到 Nutrients 試驗、公開申請與台灣原料頁。葉與花、山楂油沒有併進這張卡。Naturex 18.75% OPC 沒有寫部位，沒有當成這張果實卡的規格。"
+  }
+}

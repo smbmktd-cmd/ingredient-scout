@@ -1,0 +1,197 @@
+{
+  "id": "eleuthero-root",
+  "example": false,
+  "names": {
+    "commonZh": "刺五加根（西伯利亞人參）",
+    "commonEn": "eleuthero root (Siberian ginseng)",
+    "trade": "無獨立商品名。聖馥欣頁的品名是 Eleuthero，規格寫 PE 0.8% eleutherosides roots PE WS，並寫 Naturex 製造。荃新與生資頁也寫 0.8% eleutherosides，產地寫中國。",
+    "scientific": "Eleutherococcus senticosus (Rupr. et Maxim.) Maxim.，平台亦列 Acanthopanax senticosus。部位根。不是刺五加莖，莖是未確認分類。"
+  },
+  "supply": {
+    "supplierName": "聖馥欣頁寫 Naturex 製造。荃新與生資頁寫中國產地，沒有寫 Naturex。",
+    "supplierCountry": "聖馥欣頁寫法國 Naturex。荃新與生資頁寫中國。",
+    "relationship": "taiwan_agent",
+    "taiwanPartyName": "聖馥欣有限公司（關於頁自述 2001 年代理 Naturex；Eleuthero 產品頁寫 Naturex 製造，沒有寫獨家）。荃新、生資、登盛、百康、華諾、若亞方舟、怡得是其他刺五加原料頁，沒有寫 Naturex。",
+    "relationshipNote": "2027-01-02 以 Eleuthero、刺五加、西伯利亞人參、Siberian ginseng、Eleutherococcus senticosus、Naturex，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開聖馥欣 Eleuthero 頁、聖馥欣關於頁、荃新刺五加頁、生資刺五加頁、登盛原料總覽、百康植萃表、華諾產品頁、若亞方舟西伯利亞人蔘頁、怡得原料表。聖馥欣關於頁自述代理 Naturex，產品頁寫 Naturex 製造，這是該公司自述，Naturex 現行頁這次沒有點名聖馥欣，不升格成原廠證實或獨家。荃新與生資沒有寫代理。若亞方舟頁尾自寫代理商，沒有寫 Naturex。怡得頁首自寫代理機能性原料，並列刺五加萃取。發布前又以「刺五加 台灣代理」「Eleuthero Taiwan distributor」複查，仍是聖馥欣自述與其他原料頁。查核日 2027-01-02。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "刺五加根（id 16853）有列，部位根，備註空白，沒有未確認標記。刺五加莖（id 16463）是未確認，不得作為食品原料，不是這張根卡。查詢日 2027-01-02。",
+    "lookupDate": "2027-01-02",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "刺五加",
+        "category": "",
+        "resultCount": 2,
+        "matchedName": "刺五加；西伯利亞人參",
+        "restrictionNote": "id 16853。部位根。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "另一筆 id 16463 是莖，未確認安全性，尚不得使用。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Eleutherococcus senticosus",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "刺五加；西伯利亞人參",
+        "restrictionNote": "id 16853。部位根。",
+        "unconfirmedSafety": false,
+        "note": "學名只命中根那一筆。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "刺五加",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。eleutheroside 同樣 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "刺五加",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "更新歷程沒有刺五加。資料時間戳 2027-01-02 06:09。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2027-01-02 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。刺五加根與莖依查詢助手 details id 16853 與 id 16463。資料時間 2027-01-02 06:09。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "聖馥欣 Eleuthero 頁：寫提神。這是供應商頁的句子。",
+      "Chinese Journal of Physiology 2010，PMID 21793317：9 名受訓男性、每日 800 mg、八週交叉試驗。摘要寫耐力時間上升 23%、VO2 peak 上升 12%。",
+      "International Journal of Sport Nutrition 2005 綜述，PMID 15902991：寫方法較嚴的試驗沒有看到耐力好處。與 2010 年小樣本結果方向不同，都留下。"
+    ],
+    "suggestedDosage": "2010 年試驗用每日 800 mg。2005 年綜述寫到每日 1000 至 1200 mg。聖馥欣頁沒有寫每日毫克。",
+    "dosageNote": "800 mg 是文獻劑量，不是平台上限。刺五加根列名沒有每日毫克限制。莖不得作為食品原料。兩篇人體資料方向不一致，不寫成已證實的耐力功效。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US10842838B2 Method for the use of botanical extracts in the treatment of viral infections",
+        "url": "https://patents.google.com/patent/US10842838B2/en",
+        "note": "說明書寫 Eleutherococcus senticosus 根的乙醇萃取。讀取日 2027-01-02。這件不是 Naturex 或聖馥欣的專利。"
+      }
+    ],
+    "note": "這次打開這件美國專利。沒有把未打開的其他刺五加專利寫進 refs。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "The effect of eight weeks of supplementation with Eleutherococcus senticosus on endurance capacity and metabolism in human",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21793317/",
+        "note": "Chinese Journal of Physiology 2010。PMID 21793317。讀取日 2027-01-02。"
+      },
+      {
+        "title": "Assessment of the effects of eleutherococcus senticosus on endurance performance",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15902991/",
+        "note": "2005 年綜述。寫嚴謹試驗沒有耐力好處。讀取日 2027-01-02。"
+      }
+    ],
+    "note": "這張卡標這兩篇已讀摘要的人體資料。結果方向不一致，都留下。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://newin.com.tw/wp-content/uploads/2024/06/scimgW6rLYJ.webp",
+      "localPath": "assets/eleuthero-root.jpg",
+      "caption": "荃新刺五加原料頁的根部影像。讀取日 2027-01-02 可下載，本地轉成 JPEG。",
+      "source": "other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SupplySide Global 2026：Eleuthero exhibitors",
+      "url": "https://exhibitor.supplysideglobal.com/supplysideglobal26/Public/Exhibitors.aspx?SubCatID=1772",
+      "publisher": "SupplySide Global",
+      "channel": "exhibition",
+      "accessed": "2027-01-02",
+      "whatItContributes": "展商分類列出 Nuherbs、Jiaherb 等 Eleuthero 供應商。"
+    },
+    {
+      "title": "Eleuthero",
+      "url": "https://en.sfstaiwan.com/product-detail-2484261.html",
+      "publisher": "聖馥欣",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "寫 PE 0.8% eleutherosides、根、Naturex 製造。"
+    },
+    {
+      "title": "關於聖馥欣",
+      "url": "https://www.sfstaiwan.com/about-us.html",
+      "publisher": "聖馥欣",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "自述 2001 年代理 Naturex。"
+    },
+    {
+      "title": "Eleutherococcus endurance trial 2010",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21793317/",
+      "publisher": "Chinese Journal of Physiology",
+      "channel": "paper",
+      "accessed": "2027-01-02",
+      "whatItContributes": "每日 800 mg、八週。耐力時間。"
+    },
+    {
+      "title": "Eleutherococcus endurance review 2005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15902991/",
+      "publisher": "International Journal of Sport Nutrition and Exercise Metabolism",
+      "channel": "paper",
+      "accessed": "2027-01-02",
+      "whatItContributes": "綜述寫嚴謹試驗沒有耐力好處。"
+    },
+    {
+      "title": "US10842838B2",
+      "url": "https://patents.google.com/patent/US10842838B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2027-01-02",
+      "whatItContributes": "刺五加根萃取寫法。"
+    },
+    {
+      "title": "西伯利亞人參（刺五加）",
+      "url": "https://newin.com.tw/materials/1800/",
+      "publisher": "荃新",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "台灣原料頁。寫根、0.8% eleutherosides、產地中國。"
+    },
+    {
+      "title": "西伯利亞人參萃取0.8%",
+      "url": "https://www.nutrisense.com.tw/ingredients/acanthopanax-senticosus-extract/",
+      "publisher": "生資",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "台灣原料頁。寫根與刺五加苷。"
+    },
+    {
+      "title": "西伯利亞人蔘萃取物FG",
+      "url": "https://shop.noahsark.com.tw/product/2295",
+      "publisher": "若亞方舟",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "台灣商品頁。寫刺五加苷 0.8%、產地中國。頁尾自寫代理商。"
+    }
+  ],
+  "discovery": {
+    "channel": "exhibition",
+    "scoutDate": "2027-01-02",
+    "notes": "從 SupplySide Global 2026 Eleuthero 展商分類進入，再對聖馥欣 Naturex 頁、荃新生資原料頁、2010 年與 2005 年人體資料。刺五加莖是未確認分類，沒有併進這張根卡。"
+  }
+}

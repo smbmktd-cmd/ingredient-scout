@@ -1,0 +1,184 @@
+{
+  "id": "tahitian-noni",
+  "example": false,
+  "names": {
+    "commonZh": "諾麗果（大溪地諾麗果汁）",
+    "commonEn": "noni fruit juice",
+    "trade": "Tahitian Noni ORIGINAL（Partner.Co 的成品果汁名。頁上寫 Tahitian Noni® ORIGINAL。台灣頁寫大溪地諾麗果汁。果汁另含藍莓與葡萄，不是單一諾麗果原料粉）",
+    "scientific": "Morinda citrifolia L.。平台諾麗果這一筆的部位是果實。不是諾麗葉。"
+  },
+  "supply": {
+    "supplierName": "Partner.Co（原 Morinda／Tahitian Noni International。美國頁寫 Draper, Utah）",
+    "supplierCountry": "美國",
+    "relationship": "direct",
+    "taiwanPartyName": "美商百雅康國際股份有限公司台灣分公司（noni.com.tw 寫 2024 年更名，台北地址南京西路 66 號 5 樓，並寫本站經該公司審核許可）。珍果生技、元弘草本是台灣自產諾麗原料頁，沒有寫 Tahitian Noni。",
+    "relationshipNote": "2027-01-02 以 Tahitian Noni、大溪地諾麗、諾麗果、Morinda citrifolia、Partner.Co、百雅康、慕立達，搭配台灣、臺灣、Taiwan、代理、總代理、經銷、供應商交叉檢索，並打開 Partner.Co 產品頁、noni.com.tw 簡介頁、珍果生技首頁、元弘專利諾麗頁。百雅康台灣分公司頁寫成品果汁販售與分公司地址，這是原廠在台分支，不是另找的代理契約。珍果與元弘是其他台灣諾麗原料，沒有寫 Tahitian Noni。發布前又以「Tahitian Noni 台灣代理」「諾麗果汁 Taiwan distributor」複查，仍是百雅康分公司與其他台灣諾麗原料頁。查核日 2027-01-02。"
+  },
+  "tfda": {
+    "usable": "listed_food_ingredient",
+    "evidenceNotes": "諾麗果（id 16960）有列，部位果實，備註空白，沒有未確認標記。諾麗葉是另一筆，限茶包、每日 1 公克。Tahitian 命中西印度醋栗，不是諾麗。查詢日 2027-01-02。",
+    "lookupDate": "2027-01-02",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "queries": [
+      {
+        "tab": "ingredient",
+        "keyword": "諾麗果",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "諾麗果；蘿梨果",
+        "restrictionNote": "id 16960。學名 Morinda citrifolia L.。部位果實。備註空白。",
+        "unconfirmedSafety": false,
+        "note": "諾麗、Morinda citrifolia 另命中諾麗葉。"
+      },
+      {
+        "tab": "ingredient",
+        "keyword": "Tahitian Noni",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "商品名整詞 0 筆。單查 Tahitian 會撞到西印度醋栗。"
+      },
+      {
+        "tab": "additive",
+        "keyword": "諾麗",
+        "category": "",
+        "resultCount": 0,
+        "matchedName": "",
+        "restrictionNote": "",
+        "unconfirmedSafety": false,
+        "note": "添加物 0 筆。"
+      },
+      {
+        "tab": "history",
+        "keyword": "諾麗",
+        "category": "",
+        "resultCount": 1,
+        "matchedName": "諾麗葉；蘿梨葉",
+        "restrictionNote": "2026-12-24 更新歷程變更 id 17713 葉的附件欄。諾麗果這次沒有出現在更新歷程。",
+        "unconfirmedSafety": false,
+        "note": "更新歷程命中諾麗葉，不是這張果實卡。資料時間戳 2027-01-02 06:09。"
+      }
+    ],
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": true,
+      "notes": "2027-01-02 連線 consumer.fda.gov.tw 與 data.fda.gov.tw 出現 SSL_ERROR_SYSCALL，沒有取得官方 HTML 或開放資料。諾麗果依查詢助手 details id 16960。資料時間 2027-01-02 06:09。"
+    }
+  },
+  "efficacy": {
+    "claimedBenefits": [
+      "Partner.Co 產品頁：寫能量、免疫與整體健康方向，並寫每日 3–4 液量盎司有助維持正常膽固醇。這是供應商頁的句子。果汁另含藍莓與葡萄。",
+      "ScientificWorldJournal 2012，PMID 23097636：132 名重度吸菸者、每日 29.5 mL 或 118 mL Tahitian Noni Juice、三十日。摘要寫膽固醇、三酸甘油酯與 hs-CRP 下降。",
+      "ClinicalTrials.gov NCT01424748：96 人、每日 30、300 或 750 mL、二十八日的安全性試驗。登錄頁沒有貼結果表。"
+    ],
+    "suggestedDosage": "2012 年試驗用每日 29.5 mL 或 118 mL。Partner.Co 頁寫每日 3–4 液量盎司。安全性登錄用到每日 750 mL。",
+    "dosageNote": "這些是文獻與供應商頁劑量，不是平台上限。諾麗果列名沒有每日毫升限制。諾麗葉的每日 1 公克不是這張果汁卡。成品含藍莓與葡萄，不把複方結果寫成單一諾麗果。"
+  },
+  "patent": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "US8790727B2 Morinda citrifolia and iridoid based formulations",
+        "url": "https://patents.google.com/patent/US8790727B2/en",
+        "note": "受讓人寫 Tahitian Noni International。請求項寫 Morinda citrifolia 加工品與虹彩醣苷配方。讀取日 2027-01-02。"
+      }
+    ],
+    "note": "這次打開這件美國專利。台灣頁寫申請全球多項專利，沒有在這次逐號核對。"
+  },
+  "literature": {
+    "status": "yes",
+    "refs": [
+      {
+        "title": "Noni Juice Improves Serum Lipid Profiles and Other Risk Markers in Cigarette Smokers",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23097636/",
+        "note": "ScientificWorldJournal 2012。PMID 23097636。讀取日 2027-01-02。"
+      }
+    ],
+    "note": "這張卡標這篇已讀摘要、且寫明 Tahitian Noni Juice 的人體試驗。試驗對象是吸菸者，不寫成一般人的血脂結論。"
+  },
+  "evidenceLevels": [
+    "clinical"
+  ],
+  "images": [
+    {
+      "url": "https://cdn.buttercms.com/0C975iQpQcKYKH8SPVHo",
+      "localPath": "assets/tahitian-noni.jpg",
+      "caption": "Partner.Co Tahitian Noni ORIGINAL 產品頁影像。讀取日 2027-01-02 可下載，為 JPEG。",
+      "source": "official_site"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Noni Juice Market Forecast 2026-2033",
+      "url": "https://www.persistencemarketresearch.com/market-research/noni-juice-market.asp",
+      "publisher": "Persistence Market Research",
+      "channel": "industry_report",
+      "accessed": "2027-01-02",
+      "whatItContributes": "2026-03 更新。頁首寫 2026 年約 3 億美元、2033 年約 6 億美元。"
+    },
+    {
+      "title": "Tahitian Noni ORIGINAL",
+      "url": "https://partner.co/en-us/shop/product/tahitian-noni",
+      "publisher": "Partner.Co",
+      "channel": "supplier_site",
+      "accessed": "2027-01-02",
+      "whatItContributes": "成品頁。寫諾麗、藍莓與葡萄，以及每日 3–4 液量盎司。"
+    },
+    {
+      "title": "Noni juice smoker trial 2012",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3477557/",
+      "publisher": "The Scientific World Journal",
+      "channel": "paper",
+      "accessed": "2027-01-02",
+      "whatItContributes": "132 人、三十日。血脂與 hs-CRP。"
+    },
+    {
+      "title": "NCT01424748",
+      "url": "https://clinicaltrials.gov/study/NCT01424748",
+      "publisher": "ClinicalTrials.gov",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "安全性登錄。每日 30、300、750 mL。頁上沒有結果表。"
+    },
+    {
+      "title": "US8790727B2",
+      "url": "https://patents.google.com/patent/US8790727B2/en",
+      "publisher": "Google Patents",
+      "channel": "patent",
+      "accessed": "2027-01-02",
+      "whatItContributes": "諾麗與虹彩醣苷配方。"
+    },
+    {
+      "title": "美商新世紀大溪地諾麗公司簡介",
+      "url": "https://www.noni.com.tw/nonicom.htm",
+      "publisher": "noni.com.tw",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "寫百雅康台灣分公司地址，並寫本站經該公司審核許可。"
+    },
+    {
+      "title": "Partner.Co 台灣站",
+      "url": "https://partner.co/zh-tw",
+      "publisher": "Partner.Co",
+      "channel": "supplier_site",
+      "accessed": "2027-01-02",
+      "whatItContributes": "頁尾寫美商百雅康國際股份有限公司台灣分公司。"
+    },
+    {
+      "title": "珍果生技",
+      "url": "https://www.your-noni.com/",
+      "publisher": "珍果生技",
+      "channel": "other",
+      "accessed": "2027-01-02",
+      "whatItContributes": "台灣諾麗原料頁。沒有寫 Tahitian Noni。"
+    }
+  ],
+  "discovery": {
+    "channel": "industry_report",
+    "scoutDate": "2027-01-02",
+    "notes": "從 Persistence 2026 諾麗果汁市場頁進入，再對 Partner.Co 產品頁、2012 年吸菸者試驗、US8790727B2 與台灣分公司頁。諾麗葉不是這張卡。珍果與元弘的台灣諾麗不是 Tahitian Noni。"
+  }
+}

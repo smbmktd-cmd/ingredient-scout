@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-02",
+  "example": false,
+  "title": "2027-01-02 正式日報",
+  "targetCount": 5,
+  "channelsCovered": [
+    "news",
+    "exhibition",
+    "industry_report"
+  ],
+  "notes": "正式五筆。主管道：山楂果為新聞；FlexiGO、刺五加根為展覽；大溪地諾麗果汁、山竹果為產業報導。山楂果不是葉與花。FlexiGO 不是魔鬼爪葉。諾麗果不是諾麗葉。山竹果不是果皮萃取。刺五加根不是莖。",
+  "picks": [
+    "hawthorn-fruit",
+    "flexigo",
+    "tahitian-noni",
+    "mangosteen-fruit",
+    "eleuthero-root"
+  ]
+}
